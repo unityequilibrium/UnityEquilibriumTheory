@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1048,
+    "entries": 1049,
     "by_stream": {
       "book-history": 94,
       "operations": 149,
-      "research": 804,
+      "research": 805,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "08e4eb20354638366d9ad631dfd8d0193a7323e1f5406175b3eb14b4ac9cab02",
-      "entries": 1
+      "sha256": "69729e17b5da0436ea89d762cae35ea571f065ceb0a602e13ba5972fee3831c9",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -21396,9 +21396,29 @@
       "source": "2026/2026-11-29.md",
       "anchor": "dem-field-map-fast-granular-methods-and-where-uet-could-add-value-no-claim",
       "start_line": 3,
-      "end_line": 11,
+      "end_line": 12,
       "title": "DEM field map: fast granular methods and where UET could add value (no claim)",
-      "entry_sha256": "cbeef99ed1e61bcc50da86208cf92a9f0c3418928bedf1d179842391c7381114",
+      "entry_sha256": "51f8b1385e4c3dcf02b89a48b0d13b3db6ffaba39d40639a4b8f57f845c9a915",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#dem-field-map-round-2-column-collapse-data-shape-and-field-energy-models-no-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "dem-field-map-round-2-column-collapse-data-shape-and-field-energy-models-no-claim",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "DEM field map round 2: column-collapse data shape and field energy models (no claim)",
+      "entry_sha256": "bd150216b7103fb17778c42150ba78473586a5376ca11b501436da3b3499d6d6",
       "stream": "research",
       "areas": [
         "research-core"

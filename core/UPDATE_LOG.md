@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-11-29 — DEM field map round 2: is the column-collapse gap still open?
+ทำ: อ่าน Lube 2004, Staron & Hinch 2005, Larrieu 2006, Lagrée 2011, Siddani 2025 (ข้อความที่เปิดได้ฟรี)
+ผล: แบบจำลองงบพลังงานของ column collapse มีแล้ว ได้เลขชี้กำลังถูก แต่ prefactor ผิด 2 เท่าถ้าไม่ calibrate μ; μ(I) จูนจาก DEM; การทดลองขัดกันว่าระยะไหลขึ้นกับแรงเสียดทานหรือไม่; Lube ไม่มีตารางรายครั้ง
+ระดับ: ไม่มี claim; ช่องว่างที่ 1 แยกแยะได้ต่ำ จึงไม่เสนอ card; ช่องว่างที่ 2 วงการใช้ inertial number อยู่แล้วบางส่วน
+ถัดไป: derive ว่า τ = E/P ต่างจาก I หรือไม่; หาวิธีเร็วที่วงการยังต้อง calibrate ด้วย DEM แต่ UET derive ได้จากค่าที่วัดแยก
+
 ## 2026-11-29 — DEM field map: does UET make granular computation faster?
 ทำ: แผนที่วงการ DEM (core/03_lanes/game_physics/DEM_FIELD_MAP.md) จากบทคัดย่อ ไม่ดาวน์โหลดข้อมูล
 ผล: บัญชีพลังงาน โมเมนตัม และ burn law อยู่ในวิธีเร็วของวงการแล้ว (coarse-grained DEM, Haff, สมการ silo ของ Darias 2020); ช่องว่างที่เหลือ: ODE งบพลังงานแบบไม่ฟิตสำหรับ column collapse, เกณฑ์สลับแบบจำลองจากเวลาเผาผลาญ, sleep ช่วงเบาบาง
