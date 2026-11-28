@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 91,
-    "entries": 1047,
+    "sources": 92,
+    "entries": 1048,
     "by_stream": {
       "book-history": 94,
       "operations": 149,
-      "research": 803,
+      "research": 804,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -472,6 +472,11 @@
       "path": "2026/2026-11-28.md",
       "sha256": "9b1f06504b05f2336bbbdc0c80591f28f7acf6e9b2056a3ff32b385f3af1d37c",
       "entries": 8
+    },
+    {
+      "path": "2026/2026-11-29.md",
+      "sha256": "08e4eb20354638366d9ad631dfd8d0193a7323e1f5406175b3eb14b4ac9cab02",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -21384,6 +21389,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-11-28",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#dem-field-map-fast-granular-methods-and-where-uet-could-add-value-no-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "dem-field-map-fast-granular-methods-and-where-uet-could-add-value-no-claim",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "DEM field map: fast granular methods and where UET could add value (no claim)",
+      "entry_sha256": "cbeef99ed1e61bcc50da86208cf92a9f0c3418928bedf1d179842391c7381114",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
       "legacy_root_path": false
     },
     {

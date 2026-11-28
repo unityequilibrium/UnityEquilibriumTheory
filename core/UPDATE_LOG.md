@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-11-29 — DEM field map: does UET make granular computation faster?
+ทำ: แผนที่วงการ DEM (core/03_lanes/game_physics/DEM_FIELD_MAP.md) จากบทคัดย่อ ไม่ดาวน์โหลดข้อมูล
+ผล: บัญชีพลังงาน โมเมนตัม และ burn law อยู่ในวิธีเร็วของวงการแล้ว (coarse-grained DEM, Haff, สมการ silo ของ Darias 2020); ช่องว่างที่เหลือ: ODE งบพลังงานแบบไม่ฟิตสำหรับ column collapse, เกณฑ์สลับแบบจำลองจากเวลาเผาผลาญ, sleep ช่วงเบาบาง
+ระดับ: ไม่มี claim; การเลือก DEM และช่องว่างทั้งสามเป็นข้อเสนอของ AI
+ถัดไป: นับจุดข้อมูลของ Lajeunesse 2004/2005 กับ Lube 2004 และตรวจแบบจำลองพลังงานของ Staron & Hinch ก่อนเขียน question brief
+
 ## 2026-11-28 — Can UET physics make game physics cheaper? (game-physics lane)
 ทำ: field map ฟิสิกส์ในเกม, lane ใหม่ core/03_lanes/game_physics (debris_bath.py, energy_budget.py, physics test 48 ข้อ), benchmark ด้วย run_benchmarks.py
 ผล: แทนเศษวัตถุ 2,000 ชิ้นด้วยแรงลากจากทฤษฎีจลน์ + บัญชีพลังงานและโมเมนตัม ผิด 2–3% งานลด 2,000 เท่าต่อขั้น ไม่ต้อง calibrate; sleep ด้วยงบพลังงาน งานรวม −15% ฉากหลับเร็วขึ้นราว 30% ความคลาดเคลื่อนไม่เพิ่ม
