@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1049,
+    "entries": 1050,
     "by_stream": {
       "book-history": 94,
       "operations": 149,
-      "research": 805,
+      "research": 806,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "69729e17b5da0436ea89d762cae35ea571f065ceb0a602e13ba5972fee3831c9",
-      "entries": 2
+      "sha256": "378b75fab5dcd510c0866005160d4c52960f14c03d05f65501d2aac43c8e53da",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -21416,9 +21416,29 @@
       "source": "2026/2026-11-29.md",
       "anchor": "dem-field-map-round-2-column-collapse-data-shape-and-field-energy-models-no-claim",
       "start_line": 13,
-      "end_line": 21,
+      "end_line": 22,
       "title": "DEM field map round 2: column-collapse data shape and field energy models (no claim)",
-      "entry_sha256": "bd150216b7103fb17778c42150ba78473586a5376ca11b501436da3b3499d6d6",
+      "entry_sha256": "6636b37a7b09bffe15bac322213d2a12e7657be0de7aa5894667d92298792bad",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#dem-calibration-cost-lead-energy-bookkeeping-already-used-dem-closed-as-a-test-field-no-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "dem-calibration-cost-lead-energy-bookkeeping-already-used-dem-closed-as-a-test-field-no-claim",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "DEM calibration-cost lead: energy bookkeeping already used, DEM closed as a test field (no claim)",
+      "entry_sha256": "f084383523fbb85199d78b7b5471035431470f6c52193517152e218187ce6368",
       "stream": "research",
       "areas": [
         "research-core"

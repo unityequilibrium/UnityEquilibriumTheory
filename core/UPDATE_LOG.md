@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-11-29 — DEM calibration cost: does UET bookkeeping remove DEM calibration runs?
+ทำ: ตรวจว่าค่าไหนที่วงการยังต้องรัน DEM เพื่อจูน (Liu 2023, Lu 2014, Dufresne 2022, DeGiuli 2016, Dumont)
+ผล: ความแข็ง ค่า restitution ของ coarse-grained DEM และเลขชี้กำลังของ μ(I) วงการ derive ด้วยบัญชีพลังงานแล้ว ส่วนที่ยังต้องจูน (การไถล การกลิ้ง รูปทรง) บัญชีอย่างเดียวให้ไม่ได้
+ระดับ: ไม่มี claim; ปิด DEM ในฐานะโจทย์แสดงข้อดีด้านการคำนวณ เพราะไม่มีจุดที่แยกแยะได้ (§16)
+ถัดไป: ผู้เขียนเลือกทางต่อ (Card v2 กับข้อมูลพลังงานมืด หรือสาขาอื่น)
+
 ## 2026-11-29 — DEM field map round 2: is the column-collapse gap still open?
 ทำ: อ่าน Lube 2004, Staron & Hinch 2005, Larrieu 2006, Lagrée 2011, Siddani 2025 (ข้อความที่เปิดได้ฟรี)
 ผล: แบบจำลองงบพลังงานของ column collapse มีแล้ว ได้เลขชี้กำลังถูก แต่ prefactor ผิด 2 เท่าถ้าไม่ calibrate μ; μ(I) จูนจาก DEM; การทดลองขัดกันว่าระยะไหลขึ้นกับแรงเสียดทานหรือไม่; Lube ไม่มีตารางรายครั้ง
