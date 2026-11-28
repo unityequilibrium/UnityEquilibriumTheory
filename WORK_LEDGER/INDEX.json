@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1050,
+    "entries": 1051,
     "by_stream": {
       "book-history": 94,
       "operations": 149,
-      "research": 806,
+      "research": 807,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "378b75fab5dcd510c0866005160d4c52960f14c03d05f65501d2aac43c8e53da",
-      "entries": 3
+      "sha256": "9b3fd0844e1fdcda39a1b55325eeff55dcb82494fc32926c6dcdf3e678f68bf3",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -21436,9 +21436,29 @@
       "source": "2026/2026-11-29.md",
       "anchor": "dem-calibration-cost-lead-energy-bookkeeping-already-used-dem-closed-as-a-test-field-no-claim",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "DEM calibration-cost lead: energy bookkeeping already used, DEM closed as a test field (no claim)",
-      "entry_sha256": "f084383523fbb85199d78b7b5471035431470f6c52193517152e218187ce6368",
+      "entry_sha256": "0ee6274d42584939e84b79b1cd61b474071c8577f74e6b555c698cc482bba061",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#card-v2-dark-energy-screened-against-desi-dr2-no-card-mass-condition-load-bearing-no-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "card-v2-dark-energy-screened-against-desi-dr2-no-card-mass-condition-load-bearing-no-claim",
+      "start_line": 33,
+      "end_line": 41,
+      "title": "Card v2 dark energy screened against DESI DR2: no card, mass condition load-bearing (no claim)",
+      "entry_sha256": "e653e8ad8cf5412867a185719928a3f331c40704347256b9cb91062bfade3a7b",
       "stream": "research",
       "areas": [
         "research-core"
