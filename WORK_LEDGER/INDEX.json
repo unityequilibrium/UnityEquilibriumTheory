@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1065,
+    "entries": 1066,
     "by_stream": {
       "book-history": 94,
       "operations": 152,
-      "research": 818,
+      "research": 819,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "0415ff9c7db439decc8579c5382d3ed98649a364b7e9a5947c534d09abca0555",
-      "entries": 18
+      "sha256": "124f7de12eb08bca313b6bb40738cfbbae0ef737134bc80a40934cc959f207b5",
+      "entries": 19
     },
     {
       "path": "2026-08-14.md",
@@ -21736,12 +21736,32 @@
       "source": "2026/2026-11-29.md",
       "anchor": "wave-tr2-reading-the-trace-fixes-the-bound-on-beta-l1-claim",
       "start_line": 173,
-      "end_line": 181,
+      "end_line": 182,
       "title": "Wave TR2: reading the trace fixes the bound on beta (L1 claim)",
-      "entry_sha256": "ff9d65207076f3ab64abe4b681aa24f5e8af365cadd056046fbc8645d3fead65",
+      "entry_sha256": "2fa37d70d7d5199aa917cf5d77a531bad67d1a3089b0406e7998f3b7cc0b806e",
       "stream": "research",
       "areas": [
         "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#trace-test-screen-no-test-card-can-fail-for-tr1tr2-no-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "trace-test-screen-no-test-card-can-fail-for-tr1tr2-no-claim",
+      "start_line": 183,
+      "end_line": 191,
+      "title": "Trace test screen: no Test Card can fail for TR1/TR2 (no claim)",
+      "entry_sha256": "74f8d38d4c2c5dd629382fc612e5672e0dcf77cc6ebf31af7237effa81f7f67d",
+      "stream": "research",
+      "areas": [
+        "research-standards"
       ],
       "related_streams": [
         "research"

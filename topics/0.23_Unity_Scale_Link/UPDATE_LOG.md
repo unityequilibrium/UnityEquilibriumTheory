@@ -1,5 +1,12 @@
 # Topic 0.23 update log
 
+## 2026-11-29 - Trace test screen: no card can fail (section 16)
+
+- Question: which real system can test TR1 and TR2? Note: `Doc/PROPOSAL_TRACE_READING_SCREEN_2026-11-29.md`.
+- Best match to the author's channel: the honeybee waggle dance (a trace written by an earlier forager); measured gains run from a few percent to negative.
+- Screen: B1 the bound Delta G <= I is Kelly's theorem; B3 the UET part (energy cost) is 10-11 orders from binding, so a card cannot fail. No card drafted.
+- Next: a value, not a bound: derive rho (relevant fraction of the trace) from layer-3 selection, or test where energy per bit is near k_B T.
+
 ## 2026-11-29 - Wave TR2: what one bit of trace is worth (L1)
 
 - Question: which reading model fixes beta, the per-bit effect of the trace on a later system? Code: `core/03_lanes/persistence/uet_trace_reading.py`, 83 physics tests.
