@@ -1,0 +1,41 @@
+# 0.14 ระบบซับซ้อน (Complex Systems)
+
+> **สถานะ:** โฟลเดอร์โจทย์ คืนมา 2026-11-29 ตามคำสั่งผู้เขียน ยังไม่มีงานตาม Standard v2 ไม่มี claim
+> โจทย์และสรุปในหน้านี้ AI เขียนจากชื่อหัวข้อและงานเดิม ผู้เขียนแก้ได้ทุกข้อ
+
+## โจทย์
+
+มีตัววัดเดียวของ "ดุลยภาพ" หรือความซับซ้อนที่ใช้ได้กับหลายระบบไหม (หัวใจ, ระบบวิกฤต, เศรษฐกิจ, ภูมิอากาศ)
+
+## ปัญหาจริงในวงการตอนนี้
+
+self-organized criticality (Bak 1987), ตัววัด HRV และทฤษฎีวิกฤตใช้กันในหลายสาขา แต่ไม่มีตัววัดร่วมที่วงการยอมรับ
+
+(AI สรุปจากความรู้ทั่วไป ยังไม่ได้ทำ field map ตาม §16.1 ต้องตรวจแหล่งอ้างอิงก่อนใช้)
+
+## คำอธิบายของผู้เขียน
+
+เป้าหมายของผู้เขียน: โมเดลคำนวณชุดเดียวที่ใส่ข้อมูลอะไรก็ได้ ใช้กับหลายระบบซ้อนกัน (`core/AUTHOR_PROPOSITION.md` §4)
+
+## งานเดิม (`LEGACY_UNREVIEWED` ใช้เป็นหลักฐานไม่ได้)
+
+- **ทำอะไร:** ตัววัด HRV จาก PhysioNet และ engine ของ SOC กับเศรษฐศาสตร์
+- **ทำไมยังใช้ไม่ได้:** ค่า "equilibrium score" ภายในไม่ได้มาจากสมการแกน
+- **ดูงานเดิม:** [0.14_Complex_Systems ที่ tag `archive/legacy-2026-11`](https://github.com/unityequilibrium/UnityEquilibriumTheory/tree/archive/legacy-2026-11/topics/0.14_Complex_Systems) หรือ `git show archive/legacy-2026-11:topics/0.14_Complex_Systems/README.md`
+- **ข้อมูลภายนอกที่ใช้ได้:** `docs/data/external/biophysics/hrv`, `biophysics/eeg`
+
+## จุดเริ่มที่เสนอ (AI)
+
+เชื่อมกับชั้น 3 (อายุ τ = F/P และการคัดสรร) ก่อน แล้วเลือกระบบที่วัด F และ P ได้แยกกัน
+
+## วิธีเริ่มวิจัย
+
+1. ทำ field map ตาม `docs/STANDARD.md` §16.1 (โมเดลหลักของวงการ ข้อมูล และคู่แข่ง)
+2. เขียน question brief ตาม §16.2 ก่อนร่าง Test Card ทุกครั้ง
+3. โค้ดเดิมไม่ต้องดึงกลับ เขียนใหม่จากสมการแกน แต่อ่านงานเดิมเพื่อดูว่าผิดตรงไหนได้
+
+## โครงสร้าง
+
+ตาม `topics/For Work/10_Topic_Architecture_5x4.md`: `Code/`, `Data/`, `Doc/`, `Ref/`, `Result/`
+โฟลเดอร์ย่อย (`01_Engine`, `02_Proof`, `03_Research`, `04_Competitor`, ...) และไฟล์ราก (`METHOD.md`, `DATA_MANIFEST.md`, `VERIFICATION_SPEC.md`, `BASELINE_COMPARISON.md`, `LIMITATIONS.md`)
+สร้างเมื่อเริ่มใช้จริง จากแม่แบบใน `topics/For Work/`
