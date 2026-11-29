@@ -1,5 +1,12 @@
 # Topic 0.3 update log
 
+## 2026-11-29 - Card v2 dark energy screened against DESI DR2 (no card)
+
+- Question: does the Card v2 unimodular w(a) need its own Test Card? Note: `Doc/PROPOSAL_V2_DARK_ENERGY_SCREEN_2026-11-29.md`.
+- Finding: with U0 = 0 v2 is exactly exponential quintessence, already fitted to DESI DR2 by Akrami et al. 2025 (lambda = 0.698 +0.173/-0.202); the v2 bound lambda < 1.633 is about 5 sigma away, so section 16 B1/B3 rule out a difference card.
+- Inference from published lambda: xi_phi = 0.037 (0.017 to 0.066); with any fixed mass Cassini forces lambda <= 0.0096, about 3.4 sigma below the data, so v2 dark energy needs every mass, including QCD, to come from the field.
+- Next: L1 wave for the reduction and the mass-condition fork; author to decide whether Card v2 states the QCD mass condition explicitly.
+
 ## 2026-11-17 - Late-time G variation in the EMG branch
 
 - Question: does the Lambda term that separates UET from EMG give a measurable G change today?

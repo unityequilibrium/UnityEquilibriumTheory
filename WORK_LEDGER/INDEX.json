@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1049,
+    "entries": 1054,
     "by_stream": {
       "book-history": 94,
       "operations": 151,
-      "research": 803,
+      "research": 808,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "95abdda699df9bbd0611b8a07096a1453df5cceacc6a73033849dca5b234bd73",
-      "entries": 2
+      "sha256": "d55bb5e020429e4aafc9748fa57c5bcc6dfd3173d698dd42da856d34d0e9e710",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -21392,11 +21392,111 @@
       "legacy_root_path": false
     },
     {
+      "id": "2026/2026-11-29.md#dem-field-map-fast-granular-methods-and-where-uet-could-add-value-no-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "dem-field-map-fast-granular-methods-and-where-uet-could-add-value-no-claim",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "DEM field map: fast granular methods and where UET could add value (no claim)",
+      "entry_sha256": "51f8b1385e4c3dcf02b89a48b0d13b3db6ffaba39d40639a4b8f57f845c9a915",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#dem-field-map-round-2-column-collapse-data-shape-and-field-energy-models-no-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "dem-field-map-round-2-column-collapse-data-shape-and-field-energy-models-no-claim",
+      "start_line": 13,
+      "end_line": 22,
+      "title": "DEM field map round 2: column-collapse data shape and field energy models (no claim)",
+      "entry_sha256": "6636b37a7b09bffe15bac322213d2a12e7657be0de7aa5894667d92298792bad",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#dem-calibration-cost-lead-energy-bookkeeping-already-used-dem-closed-as-a-test-field-no-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "dem-calibration-cost-lead-energy-bookkeeping-already-used-dem-closed-as-a-test-field-no-claim",
+      "start_line": 23,
+      "end_line": 32,
+      "title": "DEM calibration-cost lead: energy bookkeeping already used, DEM closed as a test field (no claim)",
+      "entry_sha256": "0ee6274d42584939e84b79b1cd61b474071c8577f74e6b555c698cc482bba061",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#card-v2-dark-energy-screened-against-desi-dr2-no-card-mass-condition-load-bearing-no-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "card-v2-dark-energy-screened-against-desi-dr2-no-card-mass-condition-load-bearing-no-claim",
+      "start_line": 33,
+      "end_line": 42,
+      "title": "Card v2 dark energy screened against DESI DR2: no card, mass condition load-bearing (no claim)",
+      "entry_sha256": "73b0e3fdeec75b6adb619e110a90437b8fb3422c14dc9dce9416c3d888988751",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#card-v2-states-the-qcd-mass-condition-author-decision-no-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "card-v2-states-the-qcd-mass-condition-author-decision-no-claim",
+      "start_line": 43,
+      "end_line": 52,
+      "title": "Card v2 states the QCD mass condition (author decision, no claim)",
+      "entry_sha256": "378c6317679f086735eacb277201d67db8e6d7162e821741c4707bf8eb23c0a9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
       "id": "2026/2026-11-29.md#topic-result-logger-wrote-under-docs-and-crashed-on-windows-consoles",
       "source": "2026/2026-11-29.md",
       "anchor": "topic-result-logger-wrote-under-docs-and-crashed-on-windows-consoles",
-      "start_line": 3,
-      "end_line": 12,
+      "start_line": 53,
+      "end_line": 62,
       "title": "Topic result logger wrote under docs/ and crashed on Windows consoles",
       "entry_sha256": "019f187488c9b0d8ef7b2df7a130ab0e43e9a16bc98fe7aece88636774279efd",
       "stream": "operations",
@@ -21415,8 +21515,8 @@
       "id": "2026/2026-11-29.md#old-docstopics-paths-in-tools-6-fixed-96-scientific-scripts-blocked-by-the-contract-audit",
       "source": "2026/2026-11-29.md",
       "anchor": "old-docstopics-paths-in-tools-6-fixed-96-scientific-scripts-blocked-by-the-contract-audit",
-      "start_line": 13,
-      "end_line": 21,
+      "start_line": 63,
+      "end_line": 71,
       "title": "Old docs/topics paths in tools: 6 fixed, 96 scientific scripts blocked by the contract audit",
       "entry_sha256": "a4cb620f4e32a14fc85c9a9e9ac877dfae29c00be6874b2de4069a9bcb57de28",
       "stream": "operations",

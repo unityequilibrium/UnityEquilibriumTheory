@@ -2,6 +2,30 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-11-29 — Card v2 states the QCD mass condition (author decision)
+ทำ: ผู้เขียนสั่งในแชต ("Yes, state it"); เพิ่มใน §1, §10, §11 ข้อ 5 ของ THEORY_CARD_V2_DRAFT.md และ matter_condition_qcd ใน JSON
+ผล: ข้อกำหนดมวลดีกรี 1 รวม Λ_QCD ∝ φ ผ่าน regularization ที่รักษา scale symmetry (Shaposhnikov & Zenhäusern 2009); ผลพลังงานมืดของ v2 (ξ_φ ≈ 0.04) พึ่งพาข้อนี้
+ระดับ: ไม่มี claim ใหม่; เป็นสมมติฐานเสริมที่ระบุชัด ยังไม่ได้ derive ว่า dilaton ไม่ต่อกับสสารที่ one loop
+ถัดไป: wave L1 ลงทะเบียนการลดรูปเป็น exponential quintessence และทางแยกของเงื่อนไขมวล
+
+## 2026-11-29 — DEM calibration cost: does UET bookkeeping remove DEM calibration runs?
+ทำ: ตรวจว่าค่าไหนที่วงการยังต้องรัน DEM เพื่อจูน (Liu 2023, Lu 2014, Dufresne 2022, DeGiuli 2016, Dumont)
+ผล: ความแข็ง ค่า restitution ของ coarse-grained DEM และเลขชี้กำลังของ μ(I) วงการ derive ด้วยบัญชีพลังงานแล้ว ส่วนที่ยังต้องจูน (การไถล การกลิ้ง รูปทรง) บัญชีอย่างเดียวให้ไม่ได้
+ระดับ: ไม่มี claim; ปิด DEM ในฐานะโจทย์แสดงข้อดีด้านการคำนวณ เพราะไม่มีจุดที่แยกแยะได้ (§16)
+ถัดไป: ผู้เขียนเลือกทางต่อ (Card v2 กับข้อมูลพลังงานมืด หรือสาขาอื่น)
+
+## 2026-11-29 — DEM field map round 2: is the column-collapse gap still open?
+ทำ: อ่าน Lube 2004, Staron & Hinch 2005, Larrieu 2006, Lagrée 2011, Siddani 2025 (ข้อความที่เปิดได้ฟรี)
+ผล: แบบจำลองงบพลังงานของ column collapse มีแล้ว ได้เลขชี้กำลังถูก แต่ prefactor ผิด 2 เท่าถ้าไม่ calibrate μ; μ(I) จูนจาก DEM; การทดลองขัดกันว่าระยะไหลขึ้นกับแรงเสียดทานหรือไม่; Lube ไม่มีตารางรายครั้ง
+ระดับ: ไม่มี claim; ช่องว่างที่ 1 แยกแยะได้ต่ำ จึงไม่เสนอ card; ช่องว่างที่ 2 วงการใช้ inertial number อยู่แล้วบางส่วน
+ถัดไป: derive ว่า τ = E/P ต่างจาก I หรือไม่; หาวิธีเร็วที่วงการยังต้อง calibrate ด้วย DEM แต่ UET derive ได้จากค่าที่วัดแยก
+
+## 2026-11-29 — DEM field map: does UET make granular computation faster?
+ทำ: แผนที่วงการ DEM (core/03_lanes/game_physics/DEM_FIELD_MAP.md) จากบทคัดย่อ ไม่ดาวน์โหลดข้อมูล
+ผล: บัญชีพลังงาน โมเมนตัม และ burn law อยู่ในวิธีเร็วของวงการแล้ว (coarse-grained DEM, Haff, สมการ silo ของ Darias 2020); ช่องว่างที่เหลือ: ODE งบพลังงานแบบไม่ฟิตสำหรับ column collapse, เกณฑ์สลับแบบจำลองจากเวลาเผาผลาญ, sleep ช่วงเบาบาง
+ระดับ: ไม่มี claim; การเลือก DEM และช่องว่างทั้งสามเป็นข้อเสนอของ AI
+ถัดไป: นับจุดข้อมูลของ Lajeunesse 2004/2005 กับ Lube 2004 และตรวจแบบจำลองพลังงานของ Staron & Hinch ก่อนเขียน question brief
+
 ## 2026-11-28 — Can UET physics make game physics cheaper? (game-physics lane)
 ทำ: field map ฟิสิกส์ในเกม, lane ใหม่ core/03_lanes/game_physics (debris_bath.py, energy_budget.py, physics test 48 ข้อ), benchmark ด้วย run_benchmarks.py
 ผล: แทนเศษวัตถุ 2,000 ชิ้นด้วยแรงลากจากทฤษฎีจลน์ + บัญชีพลังงานและโมเมนตัม ผิด 2–3% งานลด 2,000 เท่าต่อขั้น ไม่ต้อง calibrate; sleep ด้วยงบพลังงาน งานรวม −15% ฉากหลับเร็วขึ้นราว 30% ความคลาดเคลื่อนไม่เพิ่ม
