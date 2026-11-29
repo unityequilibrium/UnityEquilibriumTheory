@@ -30,11 +30,14 @@ class UETPathManager:
 
         # Anchor paths to the repository containing this implementation, not
         # to the caller's working directory (which may be a topic subfolder).
+        # docs/ also holds leftover core/ and topics/ folders from before the 2026-11-19
+        # root move, so require the root-only AGENTS.md as well; otherwise docs/ wins
+        # and every topic result is written under docs/topics/.
         for parent in Path(__file__).resolve().parents:
-            if (parent / "core").is_dir() and (parent / "topics").is_dir():
+            if (parent / "AGENTS.md").is_file() and (parent / "core").is_dir() and (parent / "topics").is_dir():
                 UETPathManager._ROOT = parent
                 return UETPathManager._ROOT
-        raise FileNotFoundError("Could not find repository root containing core/ and topics/.")
+        raise FileNotFoundError("Could not find repository root containing AGENTS.md, core/ and topics/.")
 
     TOPIC_MAP = {
         "0.1": "0.1_Galaxy_Rotation_Problem",
@@ -212,14 +215,14 @@ class UETMetricLogger:
         # Warn about legacy patterns
         if output_dir and not topic_id or topic_id == "General":
             print(
-                f"⚠️ [UETMetricLogger] Using 'output_dir' directly is deprecated. "
+                f"[WARN] [UETMetricLogger] Using 'output_dir' directly is deprecated. "
                 f"Use 'topic_id' and 'category' parameters instead."
             )
             print(f"   Example: UETMetricLogger('Simulation', topic_id='0.1', category='showcase')")
 
         if not output_dir and topic_id == "General":
             print(
-                f"⚠️ [UETMetricLogger] No 'topic_id' provided. "
+                f"[WARN] [UETMetricLogger] No 'topic_id' provided. "
                 f"Using legacy fallback. Please specify 'topic_id' for proper output organization."
             )
 
@@ -266,7 +269,7 @@ class UETMetricLogger:
         self.metadata = {}
         self.csv_file = self.run_dir / "timeseries.csv"
         self._csv_handle, self._csv_writer = None, None
-        print(f"🔍 UET Glass Box: Logging (Streaming) to '{self.run_dir}'")
+        print(f"UET Glass Box: Logging (Streaming) to '{self.run_dir}'")
 
     def log_step(
         self,
@@ -312,9 +315,9 @@ class UETMetricLogger:
         tol_multiplier = 1e12 if is_discrete else 1.0
         tol = (UETValidator.DOMEGA_TOL_REL * scale + UETValidator.DOMEGA_TOL_ABS) * tol_multiplier
         if dOmega > tol:
-            print(f"⚠️ [UET Safety] Energy Violation: dOmega={dOmega:.2e}")
+            print(f"[WARN] [UET Safety] Energy Violation: dOmega={dOmega:.2e}")
         if not stable:
-            print(f"❌ CRITICAL FAILURE at step {step}: Instability!")
+            print(f"[FAIL] CRITICAL FAILURE at step {step}: Instability!")
             self.close()
 
     def _stream_to_csv(self, data: UETStepData):
@@ -356,7 +359,7 @@ class UETMetricLogger:
         }
         with open(summary_file, "w") as f:
             json.dump(report, f, indent=2)
-        print(f"📄 Report Saved: {self.run_dir}")
+        print(f"Report Saved: {self.run_dir}")
         return str(self.run_dir)
 
 

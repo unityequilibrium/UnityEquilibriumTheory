@@ -4,11 +4,11 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 91,
-    "entries": 1047,
+    "sources": 92,
+    "entries": 1048,
     "by_stream": {
       "book-history": 94,
-      "operations": 149,
+      "operations": 150,
       "research": 803,
       "review": 1
     },
@@ -472,6 +472,11 @@
       "path": "2026/2026-11-28.md",
       "sha256": "9b1f06504b05f2336bbbdc0c80591f28f7acf6e9b2056a3ff32b385f3af1d37c",
       "entries": 8
+    },
+    {
+      "path": "2026/2026-11-29.md",
+      "sha256": "4b934d2b32d3c2e24f6ad536c103ad88442bbf94d392bc5b48fca677e78b3db7",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -21384,6 +21389,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-11-28",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#topic-result-logger-wrote-under-docs-and-crashed-on-windows-consoles",
+      "source": "2026/2026-11-29.md",
+      "anchor": "topic-result-logger-wrote-under-docs-and-crashed-on-windows-consoles",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "Topic result logger wrote under docs/ and crashed on Windows consoles",
+      "entry_sha256": "a313e478b0c64a46408e5fa493cd91913746dd1a08a204b6373324270e6c1cc6",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
       "legacy_root_path": false
     },
     {
