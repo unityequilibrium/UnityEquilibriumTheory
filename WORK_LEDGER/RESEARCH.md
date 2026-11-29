@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 809. Counts describe records, not accomplishments.
+Indexed entries: 810. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-11-29 | [Wave V2-SC: Card v2 dark-energy slope equals the fixed-mass dilaton charge (L1 claim)](2026/2026-11-29.md#wave-v2-sc-card-v2-dark-energy-slope-equals-the-fixed-mass-dilaton-charge-l1-claim) (L93) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [Literature map: v2 dilaton loop-level decoupling from matter (no claim)](2026/2026-11-29.md#literature-map-v2-dilaton-loop-level-decoupling-from-matter-no-claim) (L73) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [Card v2 states the QCD mass condition (author decision, no claim)](2026/2026-11-29.md#card-v2-states-the-qcd-mass-condition-author-decision-no-claim) (L43) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [Card v2 dark energy screened against DESI DR2: no card, mass condition load-bearing (no claim)](2026/2026-11-29.md#card-v2-dark-energy-screened-against-desi-dr2-no-card-mass-condition-load-bearing-no-claim) (L33) | research-core | explicit_stream_and_area |

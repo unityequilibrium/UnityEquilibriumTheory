@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_V2_SC_SLOPE_CHARGE",
+  "claim_id": "C_V2_DE_SLOPE_CHARGE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "lam = 4 sqrt(F/J) along the dilaton orbit, general field points within 1e-10",
+      "value": "20/20",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "lam^2 = 8 alpha_DEF^2 for a fixed mass, points within 1e-10 (own routine) and 1e-8 (V2-EF routine)",
+      "value": "20/20",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "alpha_DEF = -(lam / 2 sqrt 2) m0 / m_J for m_J = m0 + y phi, points within 1e-10",
+      "value": "20/20",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "degree-1 masses with zero charge and nonzero slope",
+      "value": "20/20",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "lam_max for a fixed mass (Cassini |gamma - 1| <= 2.3e-5)",
+      "value": 0.00959,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "distance of the published lam = 0.698 above lam_max, in its lower error 0.202",
+      "value": 3.41,
+      "uncertainty": null,
+      "unit": "sigma"
+    },
+    {
+      "name": "largest fixed mass fraction f at lam = 0.698",
+      "value": 0.0137,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "|gamma - 1| a fixed mass would show at lam = 0.698, in Cassini widths",
+      "value": 4992,
+      "uncertainty": null,
+      "unit": "ratio"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_card_v2_slope_charge.py",
+    "commit": "b3e403642"
+  },
+  "artifacts": [],
+  "date": "2026-11-29",
+  "note": "Card v2 (parallel card, approved 2026-11-28) option (b) unimodular. Classical, Einstein frame, units M = 1. The identity holds at every field point because both lam and alpha_DEF are the rate of change of ln F along the dilaton orbit. The lam = 0.698 (+0.173/-0.202) value is the published exponential-quintessence fit to DESI DR2 of Akrami, Alestas & Nesseris 2025 (arXiv 2504.04226); the 3.41 sigma uses its lower error only and is not a likelihood of our own. The fixed-fraction bound treats f as universal and ignores composition dependence (AI inference). No Test Card: STANDARD section 16 B1/B3 screen (topics/0.3_Cosmology_Hubble_Tension/Doc/PROPOSAL_V2_DARK_ENERGY_SCREEN_2026-11-29.md). Quantum trace-anomaly coupling not included. Nearest known theory: unimodular Higgs-dilaton exponential quintessence; universally coupled quintessence bounded by solar-system tests. Not UET-distinct."
+}

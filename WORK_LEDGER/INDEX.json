@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1056,
+    "entries": 1057,
     "by_stream": {
       "book-history": 94,
       "operations": 152,
-      "research": 809,
+      "research": 810,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "ff46ca7695f77eb1e61937da6b7c622c4aeee6c4200c7322e968db5afb8535d0",
-      "entries": 9
+      "sha256": "fd12c3e57832aa0e5e5f27c25005ae264f96f3d4a1f285f3fffd1d007042799f",
+      "entries": 10
     },
     {
       "path": "2026-08-14.md",
@@ -21556,15 +21556,35 @@
       "source": "2026/2026-11-29.md",
       "anchor": "research-questions-and-topic-structure-back-for-topics-00-026-no-code-restored",
       "start_line": 83,
-      "end_line": 91,
+      "end_line": 92,
       "title": "Research questions and topic structure back for topics 0.0-0.26 (no code restored)",
-      "entry_sha256": "6a458e435375c02485504f846f45d945e26e7f313f36876ad2e0f8b3d2133030",
+      "entry_sha256": "3aedad701e5a30a17569a116fd101151a1a79e7cae6a200ba532f8f0b620bdc4",
       "stream": "operations",
       "areas": [
         "repo-ops"
       ],
       "related_streams": [
         "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#wave-v2-sc-card-v2-dark-energy-slope-equals-the-fixed-mass-dilaton-charge-l1-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "wave-v2-sc-card-v2-dark-energy-slope-equals-the-fixed-mass-dilaton-charge-l1-claim",
+      "start_line": 93,
+      "end_line": 101,
+      "title": "Wave V2-SC: Card v2 dark-energy slope equals the fixed-mass dilaton charge (L1 claim)",
+      "entry_sha256": "ecd9d03d5705991eb11ff195ed28ae676bedd26927a80a57d67315eebd3a4fb9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],
