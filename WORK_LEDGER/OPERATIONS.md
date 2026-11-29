@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 151. Counts describe records, not accomplishments.
+Indexed entries: 152. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-11-29 | [Research questions and topic structure back for topics 0.0-0.26 (no code restored)](2026/2026-11-29.md#research-questions-and-topic-structure-back-for-topics-00-026-no-code-restored) (L83) | repo-ops | explicit_stream_and_area |
 | 2026-11-29 | [Old docs/topics paths in tools: 6 fixed, 96 scientific scripts blocked by the contract audit](2026/2026-11-29.md#old-docstopics-paths-in-tools-6-fixed-96-scientific-scripts-blocked-by-the-contract-audit) (L63) | repo-ops | explicit_stream_and_area |
 | 2026-11-29 | [Topic result logger wrote under docs/ and crashed on Windows consoles](2026/2026-11-29.md#topic-result-logger-wrote-under-docs-and-crashed-on-windows-consoles) (L53) | repo-ops | explicit_stream_and_area |
 | 2026-11-28 | [Cleanup PR #98: keep docs/scripts/debug for the public-boundary check](2026/2026-11-28.md#cleanup-pr-98-keep-docsscriptsdebug-for-the-public-boundary-check) (L33) | repo-ops | explicit_stream_and_area |

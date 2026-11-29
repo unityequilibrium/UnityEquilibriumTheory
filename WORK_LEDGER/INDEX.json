@@ -5,10 +5,10 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1058,
+    "entries": 1059,
     "by_stream": {
       "book-history": 94,
-      "operations": 151,
+      "operations": 152,
       "research": 812,
       "review": 1
     },
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "a008e72c5e9af060b4bad618d7d4e58e8b1b414623cddc194d75ea09339b4da0",
-      "entries": 11
+      "sha256": "78a3d19b247931540903e01c2d76db6a3fce649f40e63aeea256f360514525d0",
+      "entries": 12
     },
     {
       "path": "2026-08-14.md",
@@ -21552,11 +21552,31 @@
       "legacy_root_path": false
     },
     {
+      "id": "2026/2026-11-29.md#research-questions-and-topic-structure-back-for-topics-00-026-no-code-restored",
+      "source": "2026/2026-11-29.md",
+      "anchor": "research-questions-and-topic-structure-back-for-topics-00-026-no-code-restored",
+      "start_line": 83,
+      "end_line": 92,
+      "title": "Research questions and topic structure back for topics 0.0-0.26 (no code restored)",
+      "entry_sha256": "3aedad701e5a30a17569a116fd101151a1a79e7cae6a200ba532f8f0b620bdc4",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
       "id": "2026/2026-11-29.md#stress-15-card-v2-difference-hunt-against-the-higgs-dilaton-class-no-claim",
       "source": "2026/2026-11-29.md",
       "anchor": "stress-15-card-v2-difference-hunt-against-the-higgs-dilaton-class-no-claim",
-      "start_line": 83,
-      "end_line": 92,
+      "start_line": 93,
+      "end_line": 102,
       "title": "Stress 15: Card v2 difference hunt against the Higgs-dilaton class (no claim)",
       "entry_sha256": "f2c6119f9c09434eec955bc3642310352b1c0ba5f54c059192e503fc120e4787",
       "stream": "research",
@@ -21575,8 +21595,8 @@
       "id": "2026/2026-11-29.md#wave-v2-gb-card-v2-global-o2-goldstone-width-versus-visible-couplings-no-claim",
       "source": "2026/2026-11-29.md",
       "anchor": "wave-v2-gb-card-v2-global-o2-goldstone-width-versus-visible-couplings-no-claim",
-      "start_line": 93,
-      "end_line": 102,
+      "start_line": 103,
+      "end_line": 112,
       "title": "Wave V2-GB: Card v2 global O(2) Goldstone width versus visible couplings (no claim)",
       "entry_sha256": "b7cdebcf272b7afa80cdde3fa4d435af62f0442c88a88e15da7ac2105f320e9f",
       "stream": "research",
@@ -21595,8 +21615,8 @@
       "id": "2026/2026-11-29.md#literature-map-card-v2-goldstone-through-higgs-mixing-author-choice-no-claim",
       "source": "2026/2026-11-29.md",
       "anchor": "literature-map-card-v2-goldstone-through-higgs-mixing-author-choice-no-claim",
-      "start_line": 103,
-      "end_line": 111,
+      "start_line": 113,
+      "end_line": 121,
       "title": "Literature map: Card v2 Goldstone through Higgs mixing (author choice, no claim)",
       "entry_sha256": "ee2e4496c28388df87d7c553d87e3ddb4825ae1b0884452e650d633b1d67d679",
       "stream": "research",
