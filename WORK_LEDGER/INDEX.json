@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1070,
+    "entries": 1071,
     "by_stream": {
       "book-history": 94,
       "operations": 152,
-      "research": 823,
+      "research": 824,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "b5603099ad5f5fe2e7f0ff3ab2ac395d5f0329126c9ef85b69edf08cf73d465d",
-      "entries": 23
+      "sha256": "3997b8a1ba67eab1881c4054305c4223540cf23fddc7b960b897646df58b3b9e",
+      "entries": 24
     },
     {
       "path": "2026-08-14.md",
@@ -21836,9 +21836,29 @@
       "source": "2026/2026-11-29.md",
       "anchor": "burn-game-screen-layer-2-3-game-reduces-to-the-rate-yield-trade-off-no-wave",
       "start_line": 223,
-      "end_line": 231,
+      "end_line": 232,
       "title": "Burn-game screen: layer 2-3 game reduces to the rate-yield trade-off (no wave)",
-      "entry_sha256": "281f2c1633ced937c31244b18daa23018774d0b9fd5b56c70bade4a78e89c425",
+      "entry_sha256": "4e2751c8df1937207757df219aba755fe341492c9f97cf60896e8f8546824145",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#blind-abundance-law-test-brief-t008-slope-against-the-gaia-40-pc-sample-no-data-opened",
+      "source": "2026/2026-11-29.md",
+      "anchor": "blind-abundance-law-test-brief-t008-slope-against-the-gaia-40-pc-sample-no-data-opened",
+      "start_line": 233,
+      "end_line": 241,
+      "title": "Blind abundance-law test brief: T008 slope against the Gaia 40 pc sample (no data opened)",
+      "entry_sha256": "3867caabc5d8446f15dbb82928cb296877e64736fe49fcf12d055632ed587340",
       "stream": "research",
       "areas": [
         "research-standards"

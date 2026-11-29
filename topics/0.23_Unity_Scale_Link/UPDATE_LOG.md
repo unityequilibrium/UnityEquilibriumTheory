@@ -1,5 +1,12 @@
 # Topic 0.23 update log
 
+## 2026-11-29 - Blind abundance-law test: question brief (Gaia 40 pc white dwarfs)
+
+- Question: does the T008 slope 2/7 (abundance law plus Mestel burn law) hold in an independent, unseen sample? Note: `Doc/PROPOSAL_BLIND_WD_LF_40PC_2026-11-29.md`.
+- Holdout: O'Brien et al. 2024 Gaia 40 pc white dwarf luminosity function, not opened; criteria fixed as in T008 (PASS |log10 ratio| <= 0.1, FAIL > 0.3).
+- Can fail: an observed slope outside 0.143-0.571. Not UET-distinct (Mestel); value is a blind replication of an L2 claim.
+- Next: author permission to download the table; masked shape check; draft T043.
+
 ## 2026-11-29 - Burn-fast vs burn-slow game: screen fails B1 (no wave)
 
 - Question: does the layer-2/3 burn game (author items 4 and 10) give a number the field lacks? Note: `Doc/PROPOSAL_BURN_GAME_SCREEN_2026-11-29.md`.
