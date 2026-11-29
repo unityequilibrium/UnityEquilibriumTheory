@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-11-29 — Literature map: does the v2 dilaton stay decoupled from matter at loop level?
+ทำ: แผนที่งานวิจัย (core/03_lanes/scalar_tensor/DILATON_LOOP_DECOUPLING_MAP_2026-11-29.md) จาก Shaposhnikov & Zenhäusern 2009, Blas et al. 2011, Brax & Davis 2014, Ferreira, Hill & Ross 2016, Ghilencea 2015–2017, Cao et al. 2026
+ผล: Brax & Davis 2014 ใช้แบบจำลองเดียวกับ v2 (λ = 4√f₀); ถ้า μ แปรตามสนามที่ให้ M_P ไดลาตอนไม่ต่อกับสสารทุกอันดับ เหลือ ≈ 8e-34 จาก graviton loop เทียบกับขอบ Cassini 3.4e-3; ถ้า μ คงที่ได้ α ระดับ 1
+ระดับ: ไม่มี claim; §16 B1 วงการตอบแล้ว จึงไม่ derive ใหม่; v2 รับคำถามเปิดเรื่องความสมบูรณ์ของ scale-invariant regularization มาด้วย
+ถัดไป: ถ้า ξ_χ ≠ 0 ผู้เขียนเลือกรูปของ μ; การทดสอบที่ทำให้ v2 ล้มได้ยังเป็น w(a)
+
 ## 2026-11-29 — Card v2 states the QCD mass condition (author decision)
 ทำ: ผู้เขียนสั่งในแชต ("Yes, state it"); เพิ่มใน §1, §10, §11 ข้อ 5 ของ THEORY_CARD_V2_DRAFT.md และ matter_condition_qcd ใน JSON
 ผล: ข้อกำหนดมวลดีกรี 1 รวม Λ_QCD ∝ φ ผ่าน regularization ที่รักษา scale symmetry (Shaposhnikov & Zenhäusern 2009); ผลพลังงานมืดของ v2 (ξ_φ ≈ 0.04) พึ่งพาข้อนี้
