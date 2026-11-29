@@ -14,6 +14,12 @@ Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/up
 ระดับ: ไม่มี claim (การ์ดเป็นร่างคู่ขนาน); แก้ข้อ 2.2 ของ STRESS_15 ที่ถือว่า coupling ของสสารคงที่เมื่อ ρ₀ โต
 ถัดไป: ผู้เขียนเลือก n ≥ 26, r เป็น scalar ที่ผสมกับ Higgs (Weinberg 2013) หรือ gauge O(2); ΔN_eff รอการเลือกนี้
 
+## 2026-11-29 — Card v2 lane ชั้น 2–3 บน radial mode หนัก: อัตราเผาในอ่าง (V2-L2R)
+ทำ: ผู้เขียนเลือก radial mode หนักเป็น lane ชั้น 2–3 (§11 ข้อ 8); โค้ด `03_lanes/scalar_tensor/uet_card_v2_radial_bath.py`, physics test 46 ตัว
+ผล: r ในอ่าง Goldstone และ fermion ได้ KMS (Π>/Π< = e^(E/T)) และกลับสู่ Bose–Einstein; Γ = Γ₀(m/E)⟨1 + s n₁ + s n₂⟩ ตรงกับ Weldon; หยุดนิ่งได้ coth(m/4T) และ tanh(m/4T); ที่ความถี่ต่ำ Γ ∝ ω² (ไม่ใช่ ohmic แบบ v1); อ่างร้อนดันไปทาง Goldstone (16T²/m² เท่าเมื่อ T ≫ m)
+ระดับ: `C_V2_L2_RADIAL_BURN` L1; ไม่เฉพาะกับ UET (thermal width ใน plasma)
+ถัดไป: Landau damping ที่ momentum แบบ spacelike และชั้น 3 (capture จาก stream) ด้วย r
+
 ## 2026-11-29 — Card v2 layer 2: อ่างสสารทำให้ dilaton มีแรงเสียดทานไหม (V2-L2)
 ทำ: ผู้เขียนเลือก derive ชั้น 2–3 ใหม่ด้วย mode ของ v2; โค้ด `03_lanes/scalar_tensor/uet_card_v2_dilaton_bath.py`, physics test 49 ตัว
 ผล: อ่างที่ต่อผ่านมวลจาก field ทำให้ Q = qᵀKq̇ คงที่ทุกประวัติของอ่าง แรงเสียดทานของ dilaton แบบ homogeneous เป็นศูนย์ พลังงาน Q²F/2J แลกไปกลับ; มวลคงที่เปลี่ยน Q ที่ 2ξ(t); คลื่นแลกแบบไม่ย้อนกลับได้เฉพาะ k = m_r/2 (อัตรา εk/2)

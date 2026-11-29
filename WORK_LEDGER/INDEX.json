@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1061,
+    "entries": 1062,
     "by_stream": {
       "book-history": 94,
       "operations": 152,
-      "research": 814,
+      "research": 815,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "85c31d4a5f5195ab678dc0784ff3b3f3d3a3c5c308b70f09688d4a8a1a510e6f",
-      "entries": 14
+      "sha256": "7e23d3729d26b6e072d5fae8b87a106a45d549c0ee3804d7a9eae30b5a8f99bd",
+      "entries": 15
     },
     {
       "path": "2026-08-14.md",
@@ -21656,9 +21656,29 @@
       "source": "2026/2026-11-29.md",
       "anchor": "wave-v2-l2-card-v2-dilaton-has-no-friction-from-a-matter-bath-l1-claim",
       "start_line": 133,
-      "end_line": 141,
+      "end_line": 142,
       "title": "Wave V2-L2: Card v2 dilaton has no friction from a matter bath (L1 claim)",
-      "entry_sha256": "bd4d3f76f86a20361eef6f2aa49dc47ad533ce4dd4df6c5ab9bd9a6fc9315152",
+      "entry_sha256": "8150380de9c3faee1330c6d63e805a7bc9d33c757c220a10874e3a7e90ba477c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#wave-v2-l2r-card-v2-radial-mode-burns-in-a-bath-under-kms-author-lane-choice-l1-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "wave-v2-l2r-card-v2-radial-mode-burns-in-a-bath-under-kms-author-lane-choice-l1-claim",
+      "start_line": 143,
+      "end_line": 151,
+      "title": "Wave V2-L2R: Card v2 radial mode burns in a bath under KMS (author lane choice, L1 claim)",
+      "entry_sha256": "3280bada0d568544fa82f7419280fa4833afc6665d23d5d4c85231174ac34c61",
       "stream": "research",
       "areas": [
         "research-core"

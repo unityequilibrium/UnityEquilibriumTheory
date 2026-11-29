@@ -556,6 +556,15 @@
       "note": "Card v2 counterpart of C_L2_FROM_ACTION: v1's layer-2 friction of the response field has no counterpart for the v2 dilaton. AI interpretation: a layer-2/3 mode that burns against matter in v2 would have to be the heavy ratio mode or the O(2) Goldstone (author's choice of lane). Classical, no expansion, bath modelled as an external drive. Not UET-distinct."
     },
     {
+      "claim_id": "C_V2_L2_RADIAL_BURN",
+      "statement": "In Card v2 the heavy radial mode r in a bath of Goldstones and fermions (vertices from the action) has Wightman functions with Pi>/Pi< = exp(E/T), relaxes to the Bose-Einstein occupation and burns a coherent excitation at Gamma(E,p,T) = Gamma0 (m/E) <1 + s n(E1) + s n(E - E1)> (Weldon's closed form; coth(m/4T) for Goldstones, tanh(m/4T) for fermions at rest); at q = 0 and low frequency Gamma grows as omega^2, so r has no zero-frequency friction, and a hot bath shifts its burn further into Goldstones.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_V2_L2R_RADIAL_BURN"
+      ],
+      "note": "Card v2 radial-mode counterpart of C_L2_FROM_ACTION and C_L2_SECOND_LAW, after the author chose r for the layer 2-3 lane (section 11 item 8). KMS, detailed balance and P = Gamma E carry over; the friction is resonant (near m_r), not ohmic. Spacelike Landau damping is not computed. Not UET-distinct."
+    },
+    {
       "claim_id": "C_L3_FROM_ACTION",
       "statement": "With the one-loop spectral function of the parent action, a phi mode in a chi medium grows at a_i R - 1/tau_i, where the death rate 1/tau_i is the layer 2 damping rate rho_sink/(2w) and the capture a_i = -rho_stream/(2w) is exact and linear in the stream strength R; isotropic pools of any distribution only damp phi, a chi stream moving at v feeds exactly the modes with w < v q, and with these rates layer 3 selection keeps only the lowest R* = 1/(a_i tau_i).",
       "level": "L1_CONSISTENT",
