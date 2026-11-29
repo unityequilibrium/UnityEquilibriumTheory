@@ -58,6 +58,15 @@
       "note": "Linear, quasi-static, massless inside the Compton length; no transfer function or sigma8 normalisation; nearest theory extended quintessence; not UET-distinct."
     },
     {
+      "claim_id": "C_V2_DE_SLOPE_CHARGE",
+      "statement": "In Card v2 option (b) (unimodular gravity) the exponential dark-energy slope is lam = 4 sqrt(F/J), and a species with a fixed mass fraction f carries the dilaton charge alpha_DEF = -(lam / 2 sqrt 2) f at every field point; with f = 1, Cassini allows lam <= 0.0096.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_V2_SC_SLOPE_CHARGE"
+      ],
+      "note": "First registered Card v2 claim (Card v2 is a parallel card; v1 claims unchanged). Reduction to exponential quintessence and lam(xi_phi) from wave V2-UM; the charge relation is wave V2-SC. With the published DESI DR2 fit lam = 0.698 (Akrami et al. 2025) a fixed mass fraction above about 1.4 % would conflict with Cassini, so v2 dark energy at that value needs the QCD mass condition the author stated (Card v2 section 11 item 5). Classical; no likelihood of our own. Not UET-distinct."
+    },
+    {
       "claim_id": "C_S1_SCALE_INVARIANT_RESTRICTION",
       "statement": "Imposing global scale symmetry on the parent action without adding terms keeps only xi phi^2 R, the kinetic terms and the two quartics, so 7 free parameters become 3 dimensionless ones and one scale; the result is induced gravity (Brans-Dicke, omega = 1/(4 xi_c), Cassini xi_c <= 5.75e-6) with a decoupled massless chi, no portal, no thawing dark energy, and a vacuum energy lambda/(4 xi_c^2) that needs lambda/xi_c^2 = 2.9e-120.",
       "level": "L1_CONSISTENT",

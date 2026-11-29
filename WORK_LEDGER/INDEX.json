@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1059,
+    "entries": 1060,
     "by_stream": {
       "book-history": 94,
       "operations": 152,
-      "research": 812,
+      "research": 813,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "78a3d19b247931540903e01c2d76db6a3fce649f40e63aeea256f360514525d0",
-      "entries": 12
+      "sha256": "db352b5deb4ef846ed55e03274a01ece882b1cb832f152ffa0154320309f9208",
+      "entries": 13
     },
     {
       "path": "2026-08-14.md",
@@ -21616,9 +21616,29 @@
       "source": "2026/2026-11-29.md",
       "anchor": "literature-map-card-v2-goldstone-through-higgs-mixing-author-choice-no-claim",
       "start_line": 113,
-      "end_line": 121,
+      "end_line": 122,
       "title": "Literature map: Card v2 Goldstone through Higgs mixing (author choice, no claim)",
-      "entry_sha256": "ee2e4496c28388df87d7c553d87e3ddb4825ae1b0884452e650d633b1d67d679",
+      "entry_sha256": "f9974b92b831e06cdd77671768ac904c84aa5f573e76f4a8c78aa4dae2d4aedf",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#wave-v2-sc-card-v2-dark-energy-slope-equals-the-fixed-mass-dilaton-charge-l1-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "wave-v2-sc-card-v2-dark-energy-slope-equals-the-fixed-mass-dilaton-charge-l1-claim",
+      "start_line": 123,
+      "end_line": 131,
+      "title": "Wave V2-SC: Card v2 dark-energy slope equals the fixed-mass dilaton charge (L1 claim)",
+      "entry_sha256": "ecd9d03d5705991eb11ff195ed28ae676bedd26927a80a57d67315eebd3a4fb9",
       "stream": "research",
       "areas": [
         "research-core"

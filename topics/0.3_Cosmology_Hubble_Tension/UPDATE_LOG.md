@@ -1,5 +1,11 @@
 # Topic 0.3 update log
 
+## 2026-11-29 - Card v2: dark-energy slope and fixed-mass charge are one number (wave V2-SC, L1)
+
+- Question: how exact is the screen's finding that v2 dark energy needs every mass to come from the fields? Code: `core/03_lanes/scalar_tensor/uet_card_v2_slope_charge.py`.
+- Derived (83 physics tests): lam^2 = 8 alpha_DEF^2 at every field point, because both are the rate of change of ln F along the dilaton orbit; a fixed mass fraction f gives alpha_DEF = -(lam / 2 sqrt 2) f.
+- Numbers: Cassini allows lam <= 0.0096 for f = 1 (3.41 sigma below the published 0.698) and f <= 1.4 % at lam = 0.698. Claim `C_V2_DE_SLOPE_CHARGE` at L1, the first Card v2 claim. Not UET-distinct.
+
 ## 2026-11-29 - Card v2 dark energy screened against DESI DR2 (no card)
 
 - Question: does the Card v2 unimodular w(a) need its own Test Card? Note: `Doc/PROPOSAL_V2_DARK_ENERGY_SCREEN_2026-11-29.md`.

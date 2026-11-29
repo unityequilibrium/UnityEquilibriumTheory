@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 812. Counts describe records, not accomplishments.
+Indexed entries: 813. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-11-29 | [Wave V2-SC: Card v2 dark-energy slope equals the fixed-mass dilaton charge (L1 claim)](2026/2026-11-29.md#wave-v2-sc-card-v2-dark-energy-slope-equals-the-fixed-mass-dilaton-charge-l1-claim) (L123) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [Literature map: Card v2 Goldstone through Higgs mixing (author choice, no claim)](2026/2026-11-29.md#literature-map-card-v2-goldstone-through-higgs-mixing-author-choice-no-claim) (L113) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [Wave V2-GB: Card v2 global O(2) Goldstone width versus visible couplings (no claim)](2026/2026-11-29.md#wave-v2-gb-card-v2-global-o2-goldstone-width-versus-visible-couplings-no-claim) (L103) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [Stress 15: Card v2 difference hunt against the Higgs-dilaton class (no claim)](2026/2026-11-29.md#stress-15-card-v2-difference-hunt-against-the-higgs-dilaton-class-no-claim) (L93) | research-core | explicit_stream_and_area |
