@@ -6,10 +6,15 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 803. Counts describe records, not accomplishments.
+Indexed entries: 808. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-11-29 | [Card v2 states the QCD mass condition (author decision, no claim)](2026/2026-11-29.md#card-v2-states-the-qcd-mass-condition-author-decision-no-claim) (L43) | research-core | explicit_stream_and_area |
+| 2026-11-29 | [Card v2 dark energy screened against DESI DR2: no card, mass condition load-bearing (no claim)](2026/2026-11-29.md#card-v2-dark-energy-screened-against-desi-dr2-no-card-mass-condition-load-bearing-no-claim) (L33) | research-core | explicit_stream_and_area |
+| 2026-11-29 | [DEM calibration-cost lead: energy bookkeeping already used, DEM closed as a test field (no claim)](2026/2026-11-29.md#dem-calibration-cost-lead-energy-bookkeeping-already-used-dem-closed-as-a-test-field-no-claim) (L23) | research-core | explicit_stream_and_area |
+| 2026-11-29 | [DEM field map round 2: column-collapse data shape and field energy models (no claim)](2026/2026-11-29.md#dem-field-map-round-2-column-collapse-data-shape-and-field-energy-models-no-claim) (L13) | research-core | explicit_stream_and_area |
+| 2026-11-29 | [DEM field map: fast granular methods and where UET could add value (no claim)](2026/2026-11-29.md#dem-field-map-fast-granular-methods-and-where-uet-could-add-value-no-claim) (L3) | research-core | explicit_stream_and_area |
 | 2026-11-28 | [Game-physics lane (debris coarse graining, energy-budget sleeping; no claim)](2026/2026-11-28.md#game-physics-lane-debris-coarse-graining-energy-budget-sleeping-no-claim) (L73) | research-core | explicit_stream_and_area |
 | 2026-11-28 | [Card v2 approved as a parallel card](2026/2026-11-28.md#card-v2-approved-as-a-parallel-card) (L63) | research-core | explicit_stream_and_area |
 | 2026-11-28 | [Card v2 author decisions recorded](2026/2026-11-28.md#card-v2-author-decisions-recorded) (L53) | research-core | explicit_stream_and_area |

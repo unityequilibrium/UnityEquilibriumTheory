@@ -187,6 +187,7 @@
   "draft_revision": 2,
   "revision_date": "2026-11-28",
   "matter_condition": "every matter mass outside chi comes from phi or chi through dimensionless couplings (degree-1 function of the fields); without it the dilaton is Brans-Dicke and Cassini needs xi_phi <= 5.75e-6",
+  "matter_condition_qcd": "Included explicitly (author, chat 2026-11-29: 'Yes, state it'): Lambda_QCD must be degree 1 (Lambda_QCD proportional to phi), which needs a scale-invariant quantum regularization with a field-dependent renormalization scale (Shaposhnikov & Zenhauser 2009) instead of a fixed-scale dimensional regularization. Reason: DESI DR2 exponential quintessence (Akrami et al. 2025, lambda about 0.70) needs xi_phi about 0.04, while any fixed mass makes Cassini force lambda <= 0.0096 (topics/0.3_Cosmology_Hubble_Tension/Doc/PROPOSAL_V2_DARK_ENERGY_SCREEN_2026-11-29.md section C). Not yet derived: that this regularization keeps the dilaton decoupled at one loop.",
   "gravity_options": {
     "a_ordinary": "w = -1 exactly (U0 = V/F^2 at the vacuum)",
     "b_unimodular": "V -> V + Lambda0; Einstein-frame U = U0 + A exp(-lam sigma), lam = 4 sqrt(xi_phi / (1 + 6 xi_phi)) < 1.633; one-parameter thawing w(a) if U0 = 0"
@@ -207,7 +208,8 @@
     "parallel_or_replace": "parallel to v1 (v1 stays in force)",
     "gravity": "b_unimodular",
     "chi_lane": "Higgs-like field giving masses to other matter",
-    "matter_condition": "accepted"
+    "matter_condition": "accepted",
+    "qcd_mass_condition": "stated explicitly (2026-11-29, chat: 'Yes, state it')"
   },
   "role": "PARALLEL",
   "approval": {
