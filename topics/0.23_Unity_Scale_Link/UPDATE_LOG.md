@@ -1,5 +1,11 @@
 # Topic 0.23 update log
 
+## 2026-11-29 - Wave TR1: the author's trace in one closed action (L1)
+
+- Question: can one closed action write, delay and pass on the trace of AUTHOR_PROPOSITION items 7-9? Code: `core/03_lanes/persistence/uet_trace_in_action.py`, 22 physics tests.
+- Derived: energy used is written into the shared medium at Z/M1 (energy conserved), seen only after d/c, reading does not push the writer, readable fraction ln(1+x)/x of the Landauer count.
+- Fixes the write rate w of C_L3_TRACE_FEEDBACK; the per-bit effect beta stays free for a catalytic trace, so S_c is not predicted yet. Claim C_TRACE_IN_CLOSED_ACTION at L1. Not UET-distinct.
+
 ## 2026-11-29 - Stress 16: where the author's ideas went in Card v2 (no claim)
 
 - Question: which author ideas (AUTHOR_PROPOSITION) are in the v1 and v2 core equations? Note: `Doc/STRESS_16_AUTHOR_IDEAS_IN_CARD_V2.md`.

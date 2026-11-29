@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1063,
+    "entries": 1064,
     "by_stream": {
       "book-history": 94,
       "operations": 152,
-      "research": 816,
+      "research": 817,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "6559d67b1561d3c0bb3f94ee1399f6ac3564fd24cdaf2b35ac977ac3e4763b45",
-      "entries": 16
+      "sha256": "a29945d1592810784e173b343aa4334a4416e50993dfd5bb7ceb7ba718420835",
+      "entries": 17
     },
     {
       "path": "2026-08-14.md",
@@ -21696,9 +21696,29 @@
       "source": "2026/2026-11-29.md",
       "anchor": "stress-16-authors-ideas-against-the-card-v1-and-v2-equations-no-claim",
       "start_line": 153,
-      "end_line": 161,
+      "end_line": 162,
       "title": "Stress 16: author's ideas against the Card v1 and v2 equations (no claim)",
-      "entry_sha256": "ad99e103e61bd53def814d0ce8d5d49037b510b2c0e9473401b545cb6fd4c93c",
+      "entry_sha256": "016c34122d1f2da10d4a53a84511e7022867175a4f3560ec1a73f893125c4907",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#wave-tr1-the-authors-trace-written-into-one-closed-action-l1-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "wave-tr1-the-authors-trace-written-into-one-closed-action-l1-claim",
+      "start_line": 163,
+      "end_line": 171,
+      "title": "Wave TR1: the author's trace written into one closed action (L1 claim)",
+      "entry_sha256": "159149b8d40ba0fd2c3fb15867716c994031aa181b0e458d1c25650932a0769d",
       "stream": "research",
       "areas": [
         "research-core"

@@ -825,6 +825,15 @@
       "note": "Derivation and numerical check; the functional form is an AI choice, the channel is the author's. Nearest known theory: niche construction, facilitation in succession, plant-soil feedback and alternative stable states. UET-specific only if w is tied to energy use (bits per joule), which is not yet tested."
     },
     {
+      "claim_id": "C_TRACE_IN_CLOSED_ACTION",
+      "statement": "In one closed action (a writer, a shared medium made by mass, a later system) the author's trace has all five properties he asked for: the energy a system uses is written into the medium at the impedance rate Gamma = Z / M1 with total energy conserved, it reaches a later system only after d / c, reading it does not push the writer before the round trip 2 d / c, and against a thermal background only r(x) = ln(1 + x) / x of the Landauer count x / ln 2 of written bits is readable (x = E / k_B T).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TR1_TRACE_IN_ACTION"
+      ],
+      "note": "Answers STRESS_16 option 1 (author 2026-11-29). Fixes the write rate w of C_L3_TRACE_FEEDBACK as r(x) / (k_B T ln 2) readable bits per joule; the per-bit effect beta is not fixed for a catalytic trace, so the switch supply S_c is still not predicted. Classical, linear medium. Not UET-distinct."
+    },
+    {
       "claim_id": "C_L3_TRACE_YEAST",
       "statement": "Under the trace-feedback model, the shared glucose released by yeast invertase is the trace; with measured invertase kinetics (Koschwanez et al. 2011) the fitted cooperative-growth switch density of yeast in 2 percent sucrose (Dai et al. 2012) corresponds to a shared glucose level G* of about 1.6 mM, an upper estimate, which an independent growth-versus-glucose measurement can confirm or refute.",
       "level": "FAILED",
