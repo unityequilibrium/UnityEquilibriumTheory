@@ -843,6 +843,15 @@
       "note": "Fixes the upper bound of beta that C_TRACE_IN_CLOSED_ACTION left open (author request 2026-11-29). Bound, not value: the actual beta of a system needs its I(E;C). AI interpretation: author item 8 is right as a count but not the binding limit. Not UET-distinct (fitness value of information)."
     },
     {
+      "claim_id": "C_TRACE_RELEVANCE_FADING",
+      "statement": "In a two-state environment that switches at rate k, the layer-3 trace (written in proportion to the resource used, fading at kappa) is itself the posterior of the current state, u = (1 + y)/2 ~ Beta(theta, theta) with theta = k / kappa, and carries exactly I = ln 2 - psi(2 theta + 1) + psi(theta + 1) nats about it, so the relevance is rho = I / ln 2 (1 for fast fading, 0.279 at k = kappa, about 1/(4 theta ln 2) for slow fading) and the trace help of C_TRACE_READING_BETA is at most ln 2 rho(theta) per generation; with Gaussian readout noise the fade rate that maximises the reader's gain satisfies q theta* -> sqrt(2 ln q) to leading order (q: readout signal-to-noise at kappa = k).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TR3_TRACE_RELEVANCE"
+      ],
+      "note": "Fixes rho, left free by C_TRACE_READING_BETA, as a function of one measurable ratio k / kappa (author request 2026-11-29). A value, not only a bound, for an optimal reader; k, kappa and q of a real system are measured, not derived. Two-state environment and shared-fate selection of kappa are AI choices. Not UET-distinct."
+    },
+    {
       "claim_id": "C_L3_TRACE_YEAST",
       "statement": "Under the trace-feedback model, the shared glucose released by yeast invertase is the trace; with measured invertase kinetics (Koschwanez et al. 2011) the fitted cooperative-growth switch density of yeast in 2 percent sucrose (Dai et al. 2012) corresponds to a shared glucose level G* of about 1.6 mM, an upper estimate, which an independent growth-versus-glucose measurement can confirm or refute.",
       "level": "FAILED",

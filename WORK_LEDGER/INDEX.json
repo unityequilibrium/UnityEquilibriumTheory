@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1066,
+    "entries": 1067,
     "by_stream": {
       "book-history": 94,
       "operations": 152,
-      "research": 819,
+      "research": 820,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "124f7de12eb08bca313b6bb40738cfbbae0ef737134bc80a40934cc959f207b5",
-      "entries": 19
+      "sha256": "3861ea8c178b920526f6cb2cc8677ce3a08bc9e42342a84f38fcc5f9a10093be",
+      "entries": 20
     },
     {
       "path": "2026-08-14.md",
@@ -21756,12 +21756,32 @@
       "source": "2026/2026-11-29.md",
       "anchor": "trace-test-screen-no-test-card-can-fail-for-tr1tr2-no-claim",
       "start_line": 183,
-      "end_line": 191,
+      "end_line": 192,
       "title": "Trace test screen: no Test Card can fail for TR1/TR2 (no claim)",
-      "entry_sha256": "74f8d38d4c2c5dd629382fc612e5672e0dcf77cc6ebf31af7237effa81f7f67d",
+      "entry_sha256": "2081fc64a8facc897526898975c5a527777922509bd79c11fe8a1a321a487acd",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#wave-tr3-relevance-rho-of-a-fading-trace-in-closed-form-l1-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "wave-tr3-relevance-rho-of-a-fading-trace-in-closed-form-l1-claim",
+      "start_line": 193,
+      "end_line": 201,
+      "title": "Wave TR3: relevance rho of a fading trace in closed form (L1 claim)",
+      "entry_sha256": "1032381c3490e5dd2a25316da844c1db839a5c9221ac57df6ed9d3a6fabac3fa",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"

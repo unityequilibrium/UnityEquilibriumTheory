@@ -1,5 +1,12 @@
 # Topic 0.23 update log
 
+## 2026-11-29 - Wave TR3: rho of a fading trace (L1)
+
+- Question: can the layer-3 dynamics fix rho? Code: `core/03_lanes/persistence/uet_trace_relevance.py`, 81 physics tests.
+- Derived: in a two-state environment switching at k, a trace fading at kappa carries exactly I = ln 2 - psi(2 theta + 1) + psi(theta + 1) nats, theta = k / kappa.
+- Numbers: rho = 0.279 at k = kappa, about 1/(4 theta ln 2) for slow fading; with noisy reading the best fade is q theta* ~ sqrt(2 ln q).
+- A value set by one measurable ratio, so a Test Card can now fail. Claim C_TRACE_RELEVANCE_FADING at L1. Not UET-distinct.
+
 ## 2026-11-29 - Trace test screen: no card can fail (section 16)
 
 - Question: which real system can test TR1 and TR2? Note: `Doc/PROPOSAL_TRACE_READING_SCREEN_2026-11-29.md`.
