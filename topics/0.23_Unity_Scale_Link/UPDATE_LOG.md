@@ -1,5 +1,12 @@
 # Topic 0.23 update log
 
+## 2026-11-29 - Ant trail fade: question brief for TR3 (section 16, no card yet)
+
+- Question: does the selected fade of ant recruitment pheromone follow C_TRACE_RELEVANCE_FADING? Note: `Doc/PROPOSAL_ANT_TRAIL_FADE_2026-11-29.md`.
+- Number that can fail: trail half-life about 5 to 300 times shorter than food-source lifetime (log10 ratio 0.5 to 2.7); rival "equal lifetimes" gives 0.
+- Screen: B1-B3 pass; B4 fails for now: no study pairs field food lifetime with pheromone half-life, and lifetimes are thresholds, not half-lives.
+- Next: author permission to collect a species table (review of ant trail pheromones plus field food lifetimes); stop if fewer than 8 species.
+
 ## 2026-11-29 - Wave TR3: rho of a fading trace (L1)
 
 - Question: can the layer-3 dynamics fix rho? Code: `core/03_lanes/persistence/uet_trace_relevance.py`, 81 physics tests.
