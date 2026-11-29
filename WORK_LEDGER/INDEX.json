@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1069,
+    "entries": 1070,
     "by_stream": {
       "book-history": 94,
       "operations": 152,
-      "research": 822,
+      "research": 823,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "99074fdeaeac16bc878371db3a0e1540a281e473e15c03fff86a4bbf25fa7675",
-      "entries": 22
+      "sha256": "b5603099ad5f5fe2e7f0ff3ab2ac395d5f0329126c9ef85b69edf08cf73d465d",
+      "entries": 23
     },
     {
       "path": "2026-08-14.md",
@@ -21816,9 +21816,29 @@
       "source": "2026/2026-11-29.md",
       "anchor": "ant-trail-data-count-0-species-with-both-values-no-test-card-inconclusive-before-test",
       "start_line": 213,
-      "end_line": 221,
+      "end_line": 222,
       "title": "Ant trail data count: 0 species with both values, no Test Card (INCONCLUSIVE before test)",
-      "entry_sha256": "f749b2b7ded28de088533cd212af0d3ea11473074079c821961b7b7d75a0684a",
+      "entry_sha256": "2e5033e83d40e4d71b3e7909ebc5cef3e0e706d47c564f9230b1a96ef9cf9213",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#burn-game-screen-layer-2-3-game-reduces-to-the-rate-yield-trade-off-no-wave",
+      "source": "2026/2026-11-29.md",
+      "anchor": "burn-game-screen-layer-2-3-game-reduces-to-the-rate-yield-trade-off-no-wave",
+      "start_line": 223,
+      "end_line": 231,
+      "title": "Burn-game screen: layer 2-3 game reduces to the rate-yield trade-off (no wave)",
+      "entry_sha256": "281f2c1633ced937c31244b18daa23018774d0b9fd5b56c70bade4a78e89c425",
       "stream": "research",
       "areas": [
         "research-standards"

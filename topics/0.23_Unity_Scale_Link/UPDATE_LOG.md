@@ -1,5 +1,11 @@
 # Topic 0.23 update log
 
+## 2026-11-29 - Burn-fast vs burn-slow game: screen fails B1 (no wave)
+
+- Question: does the layer-2/3 burn game (author items 4 and 10) give a number the field lacks? Note: `Doc/PROPOSAL_BURN_GAME_SCREEN_2026-11-29.md`.
+- Field: rate-yield trade-off game (Pfeiffer 2001; MacLean and Gudelj 2006; Gore 2009); our C_L3_TRACE_YEAST already FAILED on the same yeast system.
+- Screen: layer 3 gives lowest R* = P/(a F) wins in mixed systems and yield sets only abundance: the Tilman/Monod and rate-yield result. B1 fails; no wave.
+
 ## 2026-11-29 - Ant trail fade: data count is 0 species, INCONCLUSIVE before any test
 
 - Question: how many species have both a pheromone lifetime and a field food-source lifetime (B4)? Table in `Doc/PROPOSAL_ANT_TRAIL_FADE_2026-11-29.md` section F.

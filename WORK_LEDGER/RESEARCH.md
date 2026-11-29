@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 822. Counts describe records, not accomplishments.
+Indexed entries: 823. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-11-29 | [Burn-game screen: layer 2-3 game reduces to the rate-yield trade-off (no wave)](2026/2026-11-29.md#burn-game-screen-layer-2-3-game-reduces-to-the-rate-yield-trade-off-no-wave) (L223) | research-standards | explicit_stream_and_area |
 | 2026-11-29 | [Ant trail data count: 0 species with both values, no Test Card (INCONCLUSIVE before test)](2026/2026-11-29.md#ant-trail-data-count-0-species-with-both-values-no-test-card-inconclusive-before-test) (L213) | research-standards | explicit_stream_and_area |
 | 2026-11-29 | [Ant trail pheromone question brief for TR3 (no card, no data)](2026/2026-11-29.md#ant-trail-pheromone-question-brief-for-tr3-no-card-no-data) (L203) | research-standards | explicit_stream_and_area |
 | 2026-11-29 | [Wave TR3: relevance rho of a fading trace in closed form (L1 claim)](2026/2026-11-29.md#wave-tr3-relevance-rho-of-a-fading-trace-in-closed-form-l1-claim) (L193) | research-core | explicit_stream_and_area |
