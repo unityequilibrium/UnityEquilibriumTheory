@@ -32,7 +32,7 @@ class UETDataOrchestrator:
         current = Path(__file__).resolve()
         for parent in [current] + list(current.parents):
             # Check for the TRUE root marker: docs/core/01_contracts/units/uet_parameters.py
-            if (parent / "docs" / "core" / "01_contracts" / "units" / "uet_parameters.py").exists():
+            if (parent / "core" / "01_contracts" / "units" / "uet_parameters.py").exists():
                 return parent
         # Fallback to checking for uet_harness name if parents aren't helping
         for parent in [current] + list(current.parents):
@@ -46,7 +46,7 @@ class UETDataOrchestrator:
         if cache_key in self._cache:
             return self._cache[cache_key]
 
-        data_path = self.root / "docs" / "topics"
+        data_path = self.root / "topics"
         # Find the full topic directory (e.g., '0.25_Strategy_Power_Economics')
         topic_dir = None
         for d in data_path.iterdir():

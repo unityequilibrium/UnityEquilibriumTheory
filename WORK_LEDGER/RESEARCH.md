@@ -10,10 +10,10 @@ Indexed entries: 812. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
-| 2026-11-29 | [Literature map: Card v2 Goldstone through Higgs mixing (author choice, no claim)](2026/2026-11-29.md#literature-map-card-v2-goldstone-through-higgs-mixing-author-choice-no-claim) (L83) | research-core | explicit_stream_and_area |
-| 2026-11-29 | [Wave V2-GB: Card v2 global O(2) Goldstone width versus visible couplings (no claim)](2026/2026-11-29.md#wave-v2-gb-card-v2-global-o2-goldstone-width-versus-visible-couplings-no-claim) (L73) | research-core | explicit_stream_and_area |
-| 2026-11-29 | [Stress 15: Card v2 difference hunt against the Higgs-dilaton class (no claim)](2026/2026-11-29.md#stress-15-card-v2-difference-hunt-against-the-higgs-dilaton-class-no-claim) (L63) | research-core | explicit_stream_and_area |
-| 2026-11-29 | [Literature map: v2 dilaton loop-level decoupling from matter (no claim)](2026/2026-11-29.md#literature-map-v2-dilaton-loop-level-decoupling-from-matter-no-claim) (L53) | research-core | explicit_stream_and_area |
+| 2026-11-29 | [Literature map: Card v2 Goldstone through Higgs mixing (author choice, no claim)](2026/2026-11-29.md#literature-map-card-v2-goldstone-through-higgs-mixing-author-choice-no-claim) (L103) | research-core | explicit_stream_and_area |
+| 2026-11-29 | [Wave V2-GB: Card v2 global O(2) Goldstone width versus visible couplings (no claim)](2026/2026-11-29.md#wave-v2-gb-card-v2-global-o2-goldstone-width-versus-visible-couplings-no-claim) (L93) | research-core | explicit_stream_and_area |
+| 2026-11-29 | [Stress 15: Card v2 difference hunt against the Higgs-dilaton class (no claim)](2026/2026-11-29.md#stress-15-card-v2-difference-hunt-against-the-higgs-dilaton-class-no-claim) (L83) | research-core | explicit_stream_and_area |
+| 2026-11-29 | [Literature map: v2 dilaton loop-level decoupling from matter (no claim)](2026/2026-11-29.md#literature-map-v2-dilaton-loop-level-decoupling-from-matter-no-claim) (L73) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [Card v2 states the QCD mass condition (author decision, no claim)](2026/2026-11-29.md#card-v2-states-the-qcd-mass-condition-author-decision-no-claim) (L43) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [Card v2 dark energy screened against DESI DR2: no card, mass condition load-bearing (no claim)](2026/2026-11-29.md#card-v2-dark-energy-screened-against-desi-dr2-no-card-mass-condition-load-bearing-no-claim) (L33) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [DEM calibration-cost lead: energy bookkeeping already used, DEM closed as a test field (no claim)](2026/2026-11-29.md#dem-calibration-cost-lead-energy-bookkeeping-already-used-dem-closed-as-a-test-field-no-claim) (L23) | research-core | explicit_stream_and_area |

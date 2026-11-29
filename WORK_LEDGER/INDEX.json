@@ -5,10 +5,10 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1056,
+    "entries": 1058,
     "by_stream": {
       "book-history": 94,
-      "operations": 149,
+      "operations": 151,
       "research": 812,
       "review": 1
     },
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "493e0b209e7e2d83e2fda03baae55be1df3b9a38fbd151b33cdb574b5c0922f9",
-      "entries": 9
+      "sha256": "a008e72c5e9af060b4bad618d7d4e58e8b1b414623cddc194d75ea09339b4da0",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -21492,11 +21492,51 @@
       "legacy_root_path": false
     },
     {
+      "id": "2026/2026-11-29.md#topic-result-logger-wrote-under-docs-and-crashed-on-windows-consoles",
+      "source": "2026/2026-11-29.md",
+      "anchor": "topic-result-logger-wrote-under-docs-and-crashed-on-windows-consoles",
+      "start_line": 53,
+      "end_line": 62,
+      "title": "Topic result logger wrote under docs/ and crashed on Windows consoles",
+      "entry_sha256": "019f187488c9b0d8ef7b2df7a130ab0e43e9a16bc98fe7aece88636774279efd",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#old-docstopics-paths-in-tools-6-fixed-96-scientific-scripts-blocked-by-the-contract-audit",
+      "source": "2026/2026-11-29.md",
+      "anchor": "old-docstopics-paths-in-tools-6-fixed-96-scientific-scripts-blocked-by-the-contract-audit",
+      "start_line": 63,
+      "end_line": 72,
+      "title": "Old docs/topics paths in tools: 6 fixed, 96 scientific scripts blocked by the contract audit",
+      "entry_sha256": "095e707e8842f0646f66d57cbae72fe8318d4273e0c85253bc3af0fda53db16c",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
       "id": "2026/2026-11-29.md#literature-map-v2-dilaton-loop-level-decoupling-from-matter-no-claim",
       "source": "2026/2026-11-29.md",
       "anchor": "literature-map-v2-dilaton-loop-level-decoupling-from-matter-no-claim",
-      "start_line": 53,
-      "end_line": 62,
+      "start_line": 73,
+      "end_line": 82,
       "title": "Literature map: v2 dilaton loop-level decoupling from matter (no claim)",
       "entry_sha256": "c497ca7211d516340ddbf279688b604d98c2bed1c325176c172f99012620c1f8",
       "stream": "research",
@@ -21515,8 +21555,8 @@
       "id": "2026/2026-11-29.md#stress-15-card-v2-difference-hunt-against-the-higgs-dilaton-class-no-claim",
       "source": "2026/2026-11-29.md",
       "anchor": "stress-15-card-v2-difference-hunt-against-the-higgs-dilaton-class-no-claim",
-      "start_line": 63,
-      "end_line": 72,
+      "start_line": 83,
+      "end_line": 92,
       "title": "Stress 15: Card v2 difference hunt against the Higgs-dilaton class (no claim)",
       "entry_sha256": "f2c6119f9c09434eec955bc3642310352b1c0ba5f54c059192e503fc120e4787",
       "stream": "research",
@@ -21535,8 +21575,8 @@
       "id": "2026/2026-11-29.md#wave-v2-gb-card-v2-global-o2-goldstone-width-versus-visible-couplings-no-claim",
       "source": "2026/2026-11-29.md",
       "anchor": "wave-v2-gb-card-v2-global-o2-goldstone-width-versus-visible-couplings-no-claim",
-      "start_line": 73,
-      "end_line": 82,
+      "start_line": 93,
+      "end_line": 102,
       "title": "Wave V2-GB: Card v2 global O(2) Goldstone width versus visible couplings (no claim)",
       "entry_sha256": "b7cdebcf272b7afa80cdde3fa4d435af62f0442c88a88e15da7ac2105f320e9f",
       "stream": "research",
@@ -21555,8 +21595,8 @@
       "id": "2026/2026-11-29.md#literature-map-card-v2-goldstone-through-higgs-mixing-author-choice-no-claim",
       "source": "2026/2026-11-29.md",
       "anchor": "literature-map-card-v2-goldstone-through-higgs-mixing-author-choice-no-claim",
-      "start_line": 83,
-      "end_line": 91,
+      "start_line": 103,
+      "end_line": 111,
       "title": "Literature map: Card v2 Goldstone through Higgs mixing (author choice, no claim)",
       "entry_sha256": "ee2e4496c28388df87d7c553d87e3ddb4825ae1b0884452e650d633b1d67d679",
       "stream": "research",
