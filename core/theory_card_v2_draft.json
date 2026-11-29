@@ -209,8 +209,10 @@
     "gravity": "b_unimodular",
     "chi_lane": "Higgs-like field giving masses to other matter",
     "matter_condition": "accepted",
-    "qcd_mass_condition": "stated explicitly (2026-11-29, chat: 'Yes, state it')"
+    "qcd_mass_condition": "stated explicitly (2026-11-29, chat: 'Yes, state it')",
+    "o2_symmetry": "global O(2) with small lambda_chi (2026-11-29, chat: 'Global, small lambda_chi'; option (c) of topics/0.23_Unity_Scale_Link/Doc/STRESS_15_CARD_V2_DIFFERENCE_HUNT.md)"
   },
+  "o2_goldstone_note": "Wave V2-GB (core/03_lanes/scalar_tensor/uet_card_v2_goldstone.py): if the radial mode is the 125 GeV Higgs and its visible couplings come from degree-1 masses m ~ phi^(1-n) X^(n/2), BR(r -> Goldstones) = 1 / (1 + R^2 c) with R -> n and c = 0.0128, independent of lambda_chi and rho0. n = 1 gives 0.987; the ATLAS limit 0.107 needs n >= 26. A small lambda_chi alone does not satisfy the LHC limit.",
   "role": "PARALLEL",
   "approval": {
     "approved_by": "santxkoz",

@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-11-29 — Card v2 global O(2): does a small λ_χ save the invisible Higgs width? (V2-GB)
+ทำ: ผู้เขียนเลือก O(2) แบบ global ที่ λ_χ เล็ก; คำนวณ vertex r–Goldstone และ coupling ของ r กับสสารผ่าน metric Einstein frame (uet_card_v2_goldstone.py, physics test 82 ข้อ)
+ผล: K_θθ = X/F; BR_inv = 1/(1 + R²c), c = 0.0128, R → n สำหรับมวล φ^(1−n)X^(n/2); ไม่ขึ้นกับ λ_χ, ρ₀; n = 1 ได้ 0.987, ขอบ ATLAS 0.107 ต้อง n ≥ 26
+ระดับ: ไม่มี claim (การ์ดเป็นร่างคู่ขนาน); แก้ข้อ 2.2 ของ STRESS_15 ที่ถือว่า coupling ของสสารคงที่เมื่อ ρ₀ โต
+ถัดไป: ผู้เขียนเลือก n ≥ 26, r เป็น scalar ที่ผสมกับ Higgs (Weinberg 2013) หรือ gauge O(2); ΔN_eff รอการเลือกนี้
+
 ## 2026-11-29 — Literature map: does the v2 dilaton stay decoupled from matter at loop level?
 ทำ: แผนที่งานวิจัย (core/03_lanes/scalar_tensor/DILATON_LOOP_DECOUPLING_MAP_2026-11-29.md) จาก Shaposhnikov & Zenhäusern 2009, Blas et al. 2011, Brax & Davis 2014, Ferreira, Hill & Ross 2016, Ghilencea 2015–2017, Cao et al. 2026
 ผล: Brax & Davis 2014 ใช้แบบจำลองเดียวกับ v2 (λ = 4√f₀); ถ้า μ แปรตามสนามที่ให้ M_P ไดลาตอนไม่ต่อกับสสารทุกอันดับ เหลือ ≈ 8e-34 จาก graviton loop เทียบกับขอบ Cassini 3.4e-3; ถ้า μ คงที่ได้ α ระดับ 1

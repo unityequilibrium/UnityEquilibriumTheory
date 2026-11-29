@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1054,
+    "entries": 1055,
     "by_stream": {
       "book-history": 94,
       "operations": 149,
-      "research": 810,
+      "research": 811,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "de6da96879fc5429d61c21effd03f0a68e6f7db483e0ed0f8d51053dfb28f92b",
-      "entries": 7
+      "sha256": "ea6e3f624e44055300ca7b97d20d09b77680b01f925a7a14736c534e636f5bc7",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -21516,9 +21516,29 @@
       "source": "2026/2026-11-29.md",
       "anchor": "stress-15-card-v2-difference-hunt-against-the-higgs-dilaton-class-no-claim",
       "start_line": 63,
-      "end_line": 71,
+      "end_line": 72,
       "title": "Stress 15: Card v2 difference hunt against the Higgs-dilaton class (no claim)",
-      "entry_sha256": "d17b91d7c442b6557de6d1721dd18363b2886424fac461b507e90329d9588be0",
+      "entry_sha256": "f2c6119f9c09434eec955bc3642310352b1c0ba5f54c059192e503fc120e4787",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#wave-v2-gb-card-v2-global-o2-goldstone-width-versus-visible-couplings-no-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "wave-v2-gb-card-v2-global-o2-goldstone-width-versus-visible-couplings-no-claim",
+      "start_line": 73,
+      "end_line": 81,
+      "title": "Wave V2-GB: Card v2 global O(2) Goldstone width versus visible couplings (no claim)",
+      "entry_sha256": "3b00628b34372ec5a816817ed4fd70ba957c003f5a6cea3e98db7b3ef5525cb8",
       "stream": "research",
       "areas": [
         "research-core"

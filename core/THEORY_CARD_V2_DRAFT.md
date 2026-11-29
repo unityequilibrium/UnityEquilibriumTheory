@@ -3,7 +3,7 @@
 > **สถานะ: APPROVED เป็นการ์ดคู่ขนาน** — ผู้เขียน (santxkoz) อนุมัติในแชต 2026-11-28 ("Approve parallel card") ร่างโดย Claude 2026-11-27 (ร่างแรก) และ 2026-11-28 (ร่างที่ 2) **v1 ([`THEORY_CARD.md`](THEORY_CARD.md)) ยังเป็นการ์ดหลักที่ใช้อยู่** ชื่อไฟล์ยังมีคำว่า DRAFT เพื่อไม่ให้ลิงก์ในโค้ดและบันทึกเดิมเสีย
 > **ผู้เขียนตัดสินแล้ว 4 ข้อ (ในแชต 2026-11-28, §11):** v2 เป็นการ์ดคู่ขนานกับ v1, ใช้ unimodular gravity (ข), χ คล้าย Higgs, รับข้อกำหนดมวลทุกตัวมาจาก field ส่วนการอนุมัติการ์ดยังไม่ได้ทำ
 > Machine-readable: [`theory_card_v2_draft.json`](theory_card_v2_draft.json) · Standard: [`docs/STANDARD.md`](../docs/STANDARD.md) §3
-> **ที่มา:** topic 0.23 [`STRESS_12`](../topics/0.23_Unity_Scale_Link/Doc/STRESS_12_PARAMETER_SCALING_RETURNS.md), [`STRESS_13`](../topics/0.23_Unity_Scale_Link/Doc/STRESS_13_WHERE_COMBINING_FORCES_RELATIONS.md), [`STRESS_14`](../topics/0.23_Unity_Scale_Link/Doc/STRESS_14_OPEN_ITEMS_AND_CARD_V2_PHYSICS.md); wave S1, D1, C1, B1, A2 (2026-11-27) และ V2-W4, V2-EF, V2-UM (2026-11-28)
+> **ที่มา:** topic 0.23 [`STRESS_12`](../topics/0.23_Unity_Scale_Link/Doc/STRESS_12_PARAMETER_SCALING_RETURNS.md), [`STRESS_13`](../topics/0.23_Unity_Scale_Link/Doc/STRESS_13_WHERE_COMBINING_FORCES_RELATIONS.md), [`STRESS_14`](../topics/0.23_Unity_Scale_Link/Doc/STRESS_14_OPEN_ITEMS_AND_CARD_V2_PHYSICS.md); wave S1, D1, C1, B1, A2 (2026-11-27) และ V2-W4, V2-EF, V2-UM (2026-11-28), V2-GB (2026-11-29)
 > **ระดับ:** สมการทุกบรรทัดยังเป็น `L0_SPECULATIVE` เพราะการ์ดยังไม่อนุมัติ แต่ **derivation check ผ่านแล้ว** (202 physics test) จึงพร้อมใช้ทันทีที่อนุมัติ
 > เหตุผลและการเลือกทั้งหมดเป็น **ข้อเสนอของ AI** ยกเว้นที่เขียนว่าผู้เขียนตัดสิน
 
@@ -82,6 +82,7 @@ T_μν = Σ ∂_μf ∂_νf − g_μν[½(∇φ)² + ½(∇χ)² + V] และ 
 - ใน Higgs-dilaton χ คือ Higgs และเป็น inflaton จึงได้ความสัมพันธ์ n_s–w₀ และขอบ ξ_dilaton < 0.00328 (Trashorras et al. 2016)
 - ใน UET χ ไม่จำเป็นต้องเป็น inflaton ความสัมพันธ์และขอบนั้นจึง **ไม่ผูก UET** ผลคือ UET มีอิสระมากกว่าคลาสเดิม ไม่ใช่น้อยกว่า (ข้อนี้ไม่ใช่ข้อดีในการทดสอบ)
 - **การไล่หาความต่าง 2026-11-29** ([`STRESS_15`](../topics/0.23_Unity_Scale_Link/Doc/STRESS_15_CARD_V2_DIFFERENCE_HUNT.md), เลขคณิตของ AI ยังไม่มี physics test): ความต่างที่วัดได้มีข้อเดียว คือ phase ของ O(2) แบบ global เป็น Goldstone ที่ไม่ถูกกิน ถ้า radial mode คือ Higgs 125 GeV และ λ_χ ≈ 0.13 Higgs จะสลายเป็น Goldstone 98.7% ขัดกับ ATLAS (BR_inv < 0.107) ต้องมี λ_χ < 2e-4 หรือ gauge O(2) ซึ่งทำให้ความต่างหายไป การเลือกเป็นของผู้เขียน
+- **wave V2-GB 2026-11-29** (`03_lanes/scalar_tensor/uet_card_v2_goldstone.py`, physics test 82 ข้อ, ผู้เขียนเลือก O(2) แบบ global ที่ λ_χ เล็ก): ถ้า coupling ของ radial mode กับสสารที่มองเห็นได้มาจากมวลดีกรี 1 รูป m ∝ φ^(1−n) X^(n/2) จะได้ BR_inv = 1/(1 + R²c) โดย R → n และ c = 0.0128 **ค่านี้ไม่ขึ้นกับ λ_χ หรือ ρ₀** เพราะการลด λ_χ ทำให้ ρ₀ โต แล้ว coupling ของ Goldstone และของสสารเล็กลงด้วยตัวคูณ 1/ρ₀ เท่ากัน n = 1 ได้ 0.987 ถ้าจะผ่านขอบ 0.107 ของ ATLAS ต้องมี n ≥ 26 (ρ₀ = 26v = 6.3 TeV) **λ_χ เล็กอย่างเดียวจึงไม่พอ** และ Card ยังไม่มี gauge sector ของ electroweak จึงยังไม่มี coupling ของ r กับ W/Z
 
 ## 5. Parameter ที่ซ้ำซ้อน
 
@@ -179,6 +180,7 @@ C ไม่ใช่มวลโดยทั่วไป และ Φ ไม่�
 | 3 | χ เป็นนิวคลีออนหรือคล้าย Higgs | **คล้าย Higgs** | มวล fermion มาจาก Yukawa กับ χ; α ≈ 1.3e-33 ξ_φ; ระยะของ mode หนัก 1.6e-18 m |
 | 4 | รับข้อกำหนดมวลทุกตัวมาจาก field | **รับ** | dilaton ไม่ต่อกับสสาร, ไม่มีขอบ Cassini บน ξ_φ (ระดับคลาสสิก) |
 | 5 (2026-11-29) | ระบุว่าข้อ 4 รวมมวลจาก QCD หรือไม่ | **ระบุ** ("Yes, state it") | Λ_QCD ∝ φ ผ่าน regularization ที่รักษา scale symmetry (§1); เป็นสมมติฐานเสริมที่ผลพลังงานมืดของ v2 พึ่งพา |
+| 6 (2026-11-29) | O(2) แบบ global หรือ gauge (STRESS_15 §3) | **global, λ_χ เล็ก** ("Global, small λ_χ") | wave V2-GB พบว่า BR_inv ไม่ขึ้นกับ λ_χ เมื่อ coupling กับสสารมาจาก action เดียวกัน (§4) ทางที่เหลือต้องให้ผู้เขียนเลือกใหม่ |
 
 ที่เหลือ: ผู้เขียนอนุมัติการ์ดหรือไม่ (§12) หลังอนุมัติ งานแรกคือ derive ชั้น 2–3 ใหม่ด้วย mode ของ v2 และคำถามระดับควอนตัม (§10)
 
