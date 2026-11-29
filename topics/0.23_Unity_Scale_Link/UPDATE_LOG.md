@@ -1,5 +1,11 @@
 # Topic 0.23 update log
 
+## 2026-11-29 - Wave TR2: what one bit of trace is worth (L1)
+
+- Question: which reading model fixes beta, the per-bit effect of the trace on a later system? Code: `core/03_lanes/persistence/uet_trace_reading.py`, 83 physics tests.
+- Derived (Kelly cue model): a cue adds exactly I(E;C) to growth per generation, so beta <= ln 2 per relevant readable bit; with TR1, w beta <= r rho / (k_B T).
+- Number: a full ln 2 gain costs the writer 2.9e-21 J at 300 K, 10-11 orders below a cell's division energy: relevance and fading, not the reversed-Landauer cost, limit trace feedback. Claim C_TRACE_READING_BETA at L1. Not UET-distinct.
+
 ## 2026-11-29 - Wave TR1: the author's trace in one closed action (L1)
 
 - Question: can one closed action write, delay and pass on the trace of AUTHOR_PROPOSITION items 7-9? Code: `core/03_lanes/persistence/uet_trace_in_action.py`, 22 physics tests.

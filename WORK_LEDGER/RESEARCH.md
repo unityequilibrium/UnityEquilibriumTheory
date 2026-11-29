@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 817. Counts describe records, not accomplishments.
+Indexed entries: 818. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-11-29 | [Wave TR2: reading the trace fixes the bound on beta (L1 claim)](2026/2026-11-29.md#wave-tr2-reading-the-trace-fixes-the-bound-on-beta-l1-claim) (L173) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [Wave TR1: the author's trace written into one closed action (L1 claim)](2026/2026-11-29.md#wave-tr1-the-authors-trace-written-into-one-closed-action-l1-claim) (L163) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [Stress 16: author's ideas against the Card v1 and v2 equations (no claim)](2026/2026-11-29.md#stress-16-authors-ideas-against-the-card-v1-and-v2-equations-no-claim) (L153) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [Wave V2-L2R: Card v2 radial mode burns in a bath under KMS (author lane choice, L1 claim)](2026/2026-11-29.md#wave-v2-l2r-card-v2-radial-mode-burns-in-a-bath-under-kms-author-lane-choice-l1-claim) (L143) | research-core | explicit_stream_and_area |

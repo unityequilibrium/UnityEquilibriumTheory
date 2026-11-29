@@ -834,6 +834,15 @@
       "note": "Answers STRESS_16 option 1 (author 2026-11-29). Fixes the write rate w of C_L3_TRACE_FEEDBACK as r(x) / (k_B T ln 2) readable bits per joule; the per-bit effect beta is not fixed for a catalytic trace, so the switch supply S_c is still not predicted. Classical, linear medium. Not UET-distinct."
     },
     {
+      "claim_id": "C_TRACE_READING_BETA",
+      "statement": "If a later system reads the trace as a cue about its varying environment (Kelly model), the most the cue can add to its growth per generation is the mutual information I(E;C), so in the layer-3 trace feedback beta <= ln 2 per relevant readable bit at the resident state; with the write rate of C_TRACE_IN_CLOSED_ACTION the feedback per joule used is at most r rho / (k_B T), and the energy needed for a full ln 2 gain (k_B T ln 2 / r, 2.9e-21 J at 300 K) is 10 to 11 orders below a cell's division energy, so relevance rho and fading kappa, not the reversed-Landauer cost, limit trace feedback.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TR2_TRACE_READING"
+      ],
+      "note": "Fixes the upper bound of beta that C_TRACE_IN_CLOSED_ACTION left open (author request 2026-11-29). Bound, not value: the actual beta of a system needs its I(E;C). AI interpretation: author item 8 is right as a count but not the binding limit. Not UET-distinct (fitness value of information)."
+    },
+    {
       "claim_id": "C_L3_TRACE_YEAST",
       "statement": "Under the trace-feedback model, the shared glucose released by yeast invertase is the trace; with measured invertase kinetics (Koschwanez et al. 2011) the fitted cooperative-growth switch density of yeast in 2 percent sucrose (Dai et al. 2012) corresponds to a shared glucose level G* of about 1.6 mM, an upper estimate, which an independent growth-versus-glucose measurement can confirm or refute.",
       "level": "FAILED",

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1064,
+    "entries": 1065,
     "by_stream": {
       "book-history": 94,
       "operations": 152,
-      "research": 817,
+      "research": 818,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "a29945d1592810784e173b343aa4334a4416e50993dfd5bb7ceb7ba718420835",
-      "entries": 17
+      "sha256": "0415ff9c7db439decc8579c5382d3ed98649a364b7e9a5947c534d09abca0555",
+      "entries": 18
     },
     {
       "path": "2026-08-14.md",
@@ -21716,9 +21716,29 @@
       "source": "2026/2026-11-29.md",
       "anchor": "wave-tr1-the-authors-trace-written-into-one-closed-action-l1-claim",
       "start_line": 163,
-      "end_line": 171,
+      "end_line": 172,
       "title": "Wave TR1: the author's trace written into one closed action (L1 claim)",
-      "entry_sha256": "159149b8d40ba0fd2c3fb15867716c994031aa181b0e458d1c25650932a0769d",
+      "entry_sha256": "a89fa714f491ee158c73b1f5f6b6498b149ae6d76f9a4e7502765dd92f1e63e2",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#wave-tr2-reading-the-trace-fixes-the-bound-on-beta-l1-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "wave-tr2-reading-the-trace-fixes-the-bound-on-beta-l1-claim",
+      "start_line": 173,
+      "end_line": 181,
+      "title": "Wave TR2: reading the trace fixes the bound on beta (L1 claim)",
+      "entry_sha256": "ff9d65207076f3ab64abe4b681aa24f5e8af365cadd056046fbc8645d3fead65",
       "stream": "research",
       "areas": [
         "research-core"
