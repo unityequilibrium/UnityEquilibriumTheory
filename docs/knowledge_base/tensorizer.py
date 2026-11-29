@@ -16,7 +16,7 @@ Usage:
     from docs.knowledge_base.tensorizer import UetTensorizer
 
     tensorizer = UetTensorizer()
-    vector = tensorizer.tensorize_file("docs/topics/0.1_Quantum_Mechanics/Research_QM.py")
+    vector = tensorizer.tensorize_file("topics/0.13_Thermodynamic_Bridge/README.md")
     print(vector)  # UetVector(omega=1.234, kappa=0.1, beta=0.05, ...)
 
 Rust Equivalent:
@@ -178,7 +178,7 @@ class UetTensorizer:
         Tensorize a single file into a UetVector.
 
         Args:
-            filepath: Path to any file in docs/topics/
+            filepath: Path to any file in topics/
 
         Returns:
             UetVector with physics-derived features

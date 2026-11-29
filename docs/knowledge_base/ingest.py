@@ -1,7 +1,7 @@
 """
 UET Ingestion Pipeline
 ======================
-Scan → Tensorize → Store — bulk pipeline for docs/topics/
+Scan → Tensorize → Store — bulk pipeline for topics/
 
 Processes the entire research corpus:
     1. Walk topics/ directory (9K+ files)
@@ -127,7 +127,7 @@ class IngestionPipeline:
     """
     Bulk ingestion pipeline for UET research files.
 
-    Scans docs/topics/ → tensorizes each file → stores in VectorStore.
+    Scans topics/ → tensorizes each file → stores in VectorStore.
     """
 
     def __init__(
@@ -143,7 +143,7 @@ class IngestionPipeline:
 
         # Default topics directory
         if topics_dir is None:
-            self.topics_dir = Path(__file__).resolve().parent.parent / "topics"
+            self.topics_dir = Path(__file__).resolve().parents[2] / "topics"
         else:
             self.topics_dir = Path(topics_dir)
 

@@ -13,7 +13,7 @@ from pathlib import Path as _UETPath
 _UET_REPO_ROOT = None
 _UET_HERE = _UETPath(__file__).resolve()
 for _UET_CANDIDATE in (_UET_HERE.parent, *_UET_HERE.parents):
-    if (_UET_CANDIDATE / "docs" / "core" / "core_paths.py").is_file():
+    if (_UET_CANDIDATE / "AGENTS.md").is_file() and (_UET_CANDIDATE / "core" / "core_paths.py").is_file():
         _UET_REPO_ROOT = _UET_CANDIDATE
         break
 if _UET_REPO_ROOT is None:
@@ -243,7 +243,7 @@ def generate_health_report(topics_root):
 
 def main():
     """Main entry point."""
-    topics_root = _UET_REPO_ROOT / "docs" / "topics"
+    topics_root = _UET_REPO_ROOT / "topics"
     generate_health_report(topics_root)
 
 

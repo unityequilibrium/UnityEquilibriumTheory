@@ -5,10 +5,10 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1048,
+    "entries": 1049,
     "by_stream": {
       "book-history": 94,
-      "operations": 150,
+      "operations": 151,
       "research": 803,
       "review": 1
     },
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "4b934d2b32d3c2e24f6ad536c103ad88442bbf94d392bc5b48fca677e78b3db7",
-      "entries": 1
+      "sha256": "95abdda699df9bbd0611b8a07096a1453df5cceacc6a73033849dca5b234bd73",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -21396,9 +21396,29 @@
       "source": "2026/2026-11-29.md",
       "anchor": "topic-result-logger-wrote-under-docs-and-crashed-on-windows-consoles",
       "start_line": 3,
-      "end_line": 11,
+      "end_line": 12,
       "title": "Topic result logger wrote under docs/ and crashed on Windows consoles",
-      "entry_sha256": "a313e478b0c64a46408e5fa493cd91913746dd1a08a204b6373324270e6c1cc6",
+      "entry_sha256": "019f187488c9b0d8ef7b2df7a130ab0e43e9a16bc98fe7aece88636774279efd",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#old-docstopics-paths-in-tools-6-fixed-96-scientific-scripts-blocked-by-the-contract-audit",
+      "source": "2026/2026-11-29.md",
+      "anchor": "old-docstopics-paths-in-tools-6-fixed-96-scientific-scripts-blocked-by-the-contract-audit",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "Old docs/topics paths in tools: 6 fixed, 96 scientific scripts blocked by the contract audit",
+      "entry_sha256": "a4cb620f4e32a14fc85c9a9e9ac877dfae29c00be6874b2de4069a9bcb57de28",
       "stream": "operations",
       "areas": [
         "repo-ops"
