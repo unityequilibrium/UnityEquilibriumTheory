@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-11-29 — Card v2 states the QCD mass condition (author decision)
+ทำ: ผู้เขียนสั่งในแชต ("Yes, state it"); เพิ่มใน §1, §10, §11 ข้อ 5 ของ THEORY_CARD_V2_DRAFT.md และ matter_condition_qcd ใน JSON
+ผล: ข้อกำหนดมวลดีกรี 1 รวม Λ_QCD ∝ φ ผ่าน regularization ที่รักษา scale symmetry (Shaposhnikov & Zenhäusern 2009); ผลพลังงานมืดของ v2 (ξ_φ ≈ 0.04) พึ่งพาข้อนี้
+ระดับ: ไม่มี claim ใหม่; เป็นสมมติฐานเสริมที่ระบุชัด ยังไม่ได้ derive ว่า dilaton ไม่ต่อกับสสารที่ one loop
+ถัดไป: wave L1 ลงทะเบียนการลดรูปเป็น exponential quintessence และทางแยกของเงื่อนไขมวล
+
 ## 2026-11-29 — DEM calibration cost: does UET bookkeeping remove DEM calibration runs?
 ทำ: ตรวจว่าค่าไหนที่วงการยังต้องรัน DEM เพื่อจูน (Liu 2023, Lu 2014, Dufresne 2022, DeGiuli 2016, Dumont)
 ผล: ความแข็ง ค่า restitution ของ coarse-grained DEM และเลขชี้กำลังของ μ(I) วงการ derive ด้วยบัญชีพลังงานแล้ว ส่วนที่ยังต้องจูน (การไถล การกลิ้ง รูปทรง) บัญชีอย่างเดียวให้ไม่ได้

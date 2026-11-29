@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1051,
+    "entries": 1052,
     "by_stream": {
       "book-history": 94,
       "operations": 149,
-      "research": 807,
+      "research": 808,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "9b3fd0844e1fdcda39a1b55325eeff55dcb82494fc32926c6dcdf3e678f68bf3",
-      "entries": 4
+      "sha256": "476fa37bd8120f5de7c7b333aca6cc86034eee0d9117ee07818cd2b700131ca3",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -21456,9 +21456,29 @@
       "source": "2026/2026-11-29.md",
       "anchor": "card-v2-dark-energy-screened-against-desi-dr2-no-card-mass-condition-load-bearing-no-claim",
       "start_line": 33,
-      "end_line": 41,
+      "end_line": 42,
       "title": "Card v2 dark energy screened against DESI DR2: no card, mass condition load-bearing (no claim)",
-      "entry_sha256": "e653e8ad8cf5412867a185719928a3f331c40704347256b9cb91062bfade3a7b",
+      "entry_sha256": "73b0e3fdeec75b6adb619e110a90437b8fb3422c14dc9dce9416c3d888988751",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#card-v2-states-the-qcd-mass-condition-author-decision-no-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "card-v2-states-the-qcd-mass-condition-author-decision-no-claim",
+      "start_line": 43,
+      "end_line": 51,
+      "title": "Card v2 states the QCD mass condition (author decision, no claim)",
+      "entry_sha256": "6a573d5b7136ff04e2fbfaf75ed57a46b705594c296117a7f24043f5e6fa1fe4",
       "stream": "research",
       "areas": [
         "research-core"
