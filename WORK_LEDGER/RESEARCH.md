@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 809. Counts describe records, not accomplishments.
+Indexed entries: 810. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-11-29 | [Stress 15: Card v2 difference hunt against the Higgs-dilaton class (no claim)](2026/2026-11-29.md#stress-15-card-v2-difference-hunt-against-the-higgs-dilaton-class-no-claim) (L63) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [Literature map: v2 dilaton loop-level decoupling from matter (no claim)](2026/2026-11-29.md#literature-map-v2-dilaton-loop-level-decoupling-from-matter-no-claim) (L53) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [Card v2 states the QCD mass condition (author decision, no claim)](2026/2026-11-29.md#card-v2-states-the-qcd-mass-condition-author-decision-no-claim) (L43) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [Card v2 dark energy screened against DESI DR2: no card, mass condition load-bearing (no claim)](2026/2026-11-29.md#card-v2-dark-energy-screened-against-desi-dr2-no-card-mass-condition-load-bearing-no-claim) (L33) | research-core | explicit_stream_and_area |
