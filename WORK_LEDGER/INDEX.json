@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1055,
+    "entries": 1056,
     "by_stream": {
       "book-history": 94,
       "operations": 149,
-      "research": 811,
+      "research": 812,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "ea6e3f624e44055300ca7b97d20d09b77680b01f925a7a14736c534e636f5bc7",
-      "entries": 8
+      "sha256": "493e0b209e7e2d83e2fda03baae55be1df3b9a38fbd151b33cdb574b5c0922f9",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -21536,9 +21536,29 @@
       "source": "2026/2026-11-29.md",
       "anchor": "wave-v2-gb-card-v2-global-o2-goldstone-width-versus-visible-couplings-no-claim",
       "start_line": 73,
-      "end_line": 81,
+      "end_line": 82,
       "title": "Wave V2-GB: Card v2 global O(2) Goldstone width versus visible couplings (no claim)",
-      "entry_sha256": "3b00628b34372ec5a816817ed4fd70ba957c003f5a6cea3e98db7b3ef5525cb8",
+      "entry_sha256": "b7cdebcf272b7afa80cdde3fa4d435af62f0442c88a88e15da7ac2105f320e9f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#literature-map-card-v2-goldstone-through-higgs-mixing-author-choice-no-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "literature-map-card-v2-goldstone-through-higgs-mixing-author-choice-no-claim",
+      "start_line": 83,
+      "end_line": 91,
+      "title": "Literature map: Card v2 Goldstone through Higgs mixing (author choice, no claim)",
+      "entry_sha256": "ee2e4496c28388df87d7c553d87e3ddb4825ae1b0884452e650d633b1d67d679",
       "stream": "research",
       "areas": [
         "research-core"
