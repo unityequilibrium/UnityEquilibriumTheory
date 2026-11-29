@@ -1,5 +1,12 @@
 # Topic 0.23 update log
 
+## 2026-11-29 - Stress 16: where the author's ideas went in Card v2 (no claim)
+
+- Question: which author ideas (AUTHOR_PROPOSITION) are in the v1 and v2 core equations? Note: `Doc/STRESS_16_AUTHOR_IDEAS_IN_CARD_V2.md`.
+- Finding: items 1, 4, 5, 7-10 were never in either action (v1 card section 4 already said so); item 3 is kept; item 2 (matter exchanging with a light space field) was in v1 and is removed by v2's degree-1 mass condition (AI proposal, author accepted).
+- The v2 steps toward Higgs-dilaton (S1, A2, mass condition) were AI choices made on technical criteria, not from the author's ideas.
+- Next: author chooses: move work to layers 2-3 and the trace, write the trace into the action, or keep v1 for item 2.
+
 ## 2026-11-15 — Test-admission review, no scientific rerun
 - Reviewed all 13 test-named candidate modules in this Topic; source-bound roles, evidence symbols, reasons and reopening prerequisites are in `topics/test_suite_config.json`.
 - Findings include numerical candidates whose outcomes are not enforced, document/report producers, simulated submission/peer review, synthetic laboratory labels and literal proof-status dictionaries. None are accepted as an independent physical result or automatic regression by these labels.
