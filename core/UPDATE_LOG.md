@@ -14,6 +14,12 @@ Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/up
 ระดับ: ไม่มี claim (การ์ดเป็นร่างคู่ขนาน); แก้ข้อ 2.2 ของ STRESS_15 ที่ถือว่า coupling ของสสารคงที่เมื่อ ρ₀ โต
 ถัดไป: ผู้เขียนเลือก n ≥ 26, r เป็น scalar ที่ผสมกับ Higgs (Weinberg 2013) หรือ gauge O(2); ΔN_eff รอการเลือกนี้
 
+## 2026-11-29 — Card v2 layer 2: อ่างสสารทำให้ dilaton มีแรงเสียดทานไหม (V2-L2)
+ทำ: ผู้เขียนเลือก derive ชั้น 2–3 ใหม่ด้วย mode ของ v2; โค้ด `03_lanes/scalar_tensor/uet_card_v2_dilaton_bath.py`, physics test 49 ตัว
+ผล: อ่างที่ต่อผ่านมวลจาก field ทำให้ Q = qᵀKq̇ คงที่ทุกประวัติของอ่าง แรงเสียดทานของ dilaton แบบ homogeneous เป็นศูนย์ พลังงาน Q²F/2J แลกไปกลับ; มวลคงที่เปลี่ยน Q ที่ 2ξ(t); คลื่นแลกแบบไม่ย้อนกลับได้เฉพาะ k = m_r/2 (อัตรา εk/2)
+ระดับ: `C_V2_L2_DILATON_NO_FRICTION` L1; ไม่เฉพาะกับ UET (scalar ที่มี shift symmetry, Mathieu)
+ถัดไป: burn law ของ v1 ใช้กับ dilaton ไม่ได้; ผู้เขียนเลือก mode ของ lane ชั้น 2–3 (radial mode หนักหรือ Goldstone)
+
 ## 2026-11-29 — Literature map: does the v2 dilaton stay decoupled from matter at loop level?
 ทำ: แผนที่งานวิจัย (core/03_lanes/scalar_tensor/DILATON_LOOP_DECOUPLING_MAP_2026-11-29.md) จาก Shaposhnikov & Zenhäusern 2009, Blas et al. 2011, Brax & Davis 2014, Ferreira, Hill & Ross 2016, Ghilencea 2015–2017, Cao et al. 2026
 ผล: Brax & Davis 2014 ใช้แบบจำลองเดียวกับ v2 (λ = 4√f₀); ถ้า μ แปรตามสนามที่ให้ M_P ไดลาตอนไม่ต่อกับสสารทุกอันดับ เหลือ ≈ 8e-34 จาก graviton loop เทียบกับขอบ Cassini 3.4e-3; ถ้า μ คงที่ได้ α ระดับ 1

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1060,
+    "entries": 1061,
     "by_stream": {
       "book-history": 94,
       "operations": 152,
-      "research": 813,
+      "research": 814,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "db352b5deb4ef846ed55e03274a01ece882b1cb832f152ffa0154320309f9208",
-      "entries": 13
+      "sha256": "85c31d4a5f5195ab678dc0784ff3b3f3d3a3c5c308b70f09688d4a8a1a510e6f",
+      "entries": 14
     },
     {
       "path": "2026-08-14.md",
@@ -21636,9 +21636,29 @@
       "source": "2026/2026-11-29.md",
       "anchor": "wave-v2-sc-card-v2-dark-energy-slope-equals-the-fixed-mass-dilaton-charge-l1-claim",
       "start_line": 123,
-      "end_line": 131,
+      "end_line": 132,
       "title": "Wave V2-SC: Card v2 dark-energy slope equals the fixed-mass dilaton charge (L1 claim)",
-      "entry_sha256": "ecd9d03d5705991eb11ff195ed28ae676bedd26927a80a57d67315eebd3a4fb9",
+      "entry_sha256": "b545d86dd1e19434f5076c95b64189f9d71dd808aacc0acd2880bacd6640221b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#wave-v2-l2-card-v2-dilaton-has-no-friction-from-a-matter-bath-l1-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "wave-v2-l2-card-v2-dilaton-has-no-friction-from-a-matter-bath-l1-claim",
+      "start_line": 133,
+      "end_line": 141,
+      "title": "Wave V2-L2: Card v2 dilaton has no friction from a matter bath (L1 claim)",
+      "entry_sha256": "bd4d3f76f86a20361eef6f2aa49dc47ad533ce4dd4df6c5ab9bd9a6fc9315152",
       "stream": "research",
       "areas": [
         "research-core"
