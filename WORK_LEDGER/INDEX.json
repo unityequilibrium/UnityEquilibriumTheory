@@ -5,10 +5,10 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1053,
+    "entries": 1055,
     "by_stream": {
       "book-history": 94,
-      "operations": 149,
+      "operations": 151,
       "research": 809,
       "review": 1
     },
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "36d026079ae12f19c19247c26b17435ec943e957717bd1c764d783e17b241705",
-      "entries": 6
+      "sha256": "08601a4e397cfe3ed5683f6e364f3ff91193b34e7976fbd3cb918789eef3d733",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -21492,11 +21492,51 @@
       "legacy_root_path": false
     },
     {
+      "id": "2026/2026-11-29.md#topic-result-logger-wrote-under-docs-and-crashed-on-windows-consoles",
+      "source": "2026/2026-11-29.md",
+      "anchor": "topic-result-logger-wrote-under-docs-and-crashed-on-windows-consoles",
+      "start_line": 53,
+      "end_line": 62,
+      "title": "Topic result logger wrote under docs/ and crashed on Windows consoles",
+      "entry_sha256": "019f187488c9b0d8ef7b2df7a130ab0e43e9a16bc98fe7aece88636774279efd",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#old-docstopics-paths-in-tools-6-fixed-96-scientific-scripts-blocked-by-the-contract-audit",
+      "source": "2026/2026-11-29.md",
+      "anchor": "old-docstopics-paths-in-tools-6-fixed-96-scientific-scripts-blocked-by-the-contract-audit",
+      "start_line": 63,
+      "end_line": 72,
+      "title": "Old docs/topics paths in tools: 6 fixed, 96 scientific scripts blocked by the contract audit",
+      "entry_sha256": "095e707e8842f0646f66d57cbae72fe8318d4273e0c85253bc3af0fda53db16c",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
       "id": "2026/2026-11-29.md#literature-map-v2-dilaton-loop-level-decoupling-from-matter-no-claim",
       "source": "2026/2026-11-29.md",
       "anchor": "literature-map-v2-dilaton-loop-level-decoupling-from-matter-no-claim",
-      "start_line": 53,
-      "end_line": 61,
+      "start_line": 73,
+      "end_line": 81,
       "title": "Literature map: v2 dilaton loop-level decoupling from matter (no claim)",
       "entry_sha256": "d8d058f58e6cbb812b469750eb576d8e9bc5a4bac4aaef06e43c68ce804a9c2d",
       "stream": "research",
