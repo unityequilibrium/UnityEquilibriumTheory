@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1052,
+    "entries": 1053,
     "by_stream": {
       "book-history": 94,
       "operations": 149,
-      "research": 808,
+      "research": 809,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "476fa37bd8120f5de7c7b333aca6cc86034eee0d9117ee07818cd2b700131ca3",
-      "entries": 5
+      "sha256": "36d026079ae12f19c19247c26b17435ec943e957717bd1c764d783e17b241705",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -21476,9 +21476,29 @@
       "source": "2026/2026-11-29.md",
       "anchor": "card-v2-states-the-qcd-mass-condition-author-decision-no-claim",
       "start_line": 43,
-      "end_line": 51,
+      "end_line": 52,
       "title": "Card v2 states the QCD mass condition (author decision, no claim)",
-      "entry_sha256": "6a573d5b7136ff04e2fbfaf75ed57a46b705594c296117a7f24043f5e6fa1fe4",
+      "entry_sha256": "378c6317679f086735eacb277201d67db8e6d7162e821741c4707bf8eb23c0a9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#literature-map-v2-dilaton-loop-level-decoupling-from-matter-no-claim",
+      "source": "2026/2026-11-29.md",
+      "anchor": "literature-map-v2-dilaton-loop-level-decoupling-from-matter-no-claim",
+      "start_line": 53,
+      "end_line": 61,
+      "title": "Literature map: v2 dilaton loop-level decoupling from matter (no claim)",
+      "entry_sha256": "d8d058f58e6cbb812b469750eb576d8e9bc5a4bac4aaef06e43c68ce804a9c2d",
       "stream": "research",
       "areas": [
         "research-core"
