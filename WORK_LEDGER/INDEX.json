@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1068,
+    "entries": 1069,
     "by_stream": {
       "book-history": 94,
       "operations": 152,
-      "research": 821,
+      "research": 822,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "8febf4dbf202aba512e0b7c1d8e17db6943add21c47d8793358c40b3660e0309",
-      "entries": 21
+      "sha256": "99074fdeaeac16bc878371db3a0e1540a281e473e15c03fff86a4bbf25fa7675",
+      "entries": 22
     },
     {
       "path": "2026-08-14.md",
@@ -21796,9 +21796,29 @@
       "source": "2026/2026-11-29.md",
       "anchor": "ant-trail-pheromone-question-brief-for-tr3-no-card-no-data",
       "start_line": 203,
-      "end_line": 211,
+      "end_line": 212,
       "title": "Ant trail pheromone question brief for TR3 (no card, no data)",
-      "entry_sha256": "6f97767bb41a974786863137f732a92088fae94ad0bfad57bf783cb14523c134",
+      "entry_sha256": "9c56a9ac1b5a9a3b72b31243dc6535d83ea83bebe6336f249824f9befc211bc7",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#ant-trail-data-count-0-species-with-both-values-no-test-card-inconclusive-before-test",
+      "source": "2026/2026-11-29.md",
+      "anchor": "ant-trail-data-count-0-species-with-both-values-no-test-card-inconclusive-before-test",
+      "start_line": 213,
+      "end_line": 221,
+      "title": "Ant trail data count: 0 species with both values, no Test Card (INCONCLUSIVE before test)",
+      "entry_sha256": "f749b2b7ded28de088533cd212af0d3ea11473074079c821961b7b7d75a0684a",
       "stream": "research",
       "areas": [
         "research-standards"

@@ -1,5 +1,12 @@
 # Topic 0.23 update log
 
+## 2026-11-29 - Ant trail fade: data count is 0 species, INCONCLUSIVE before any test
+
+- Question: how many species have both a pheromone lifetime and a field food-source lifetime (B4)? Table in `Doc/PROPOSAL_ANT_TRAIL_FADE_2026-11-29.md` section F.
+- Count: 6 species with a trail or pheromone lifetime, 1 with a field trail-site lifetime, 0 with both; the stop rule (8 species) was committed before collection.
+- Cause: field studies do not measure food lifetimes, and field trail persistence comes from reinforcement, not slow fading (AI mapping problem). No Test Card.
+- Testable route: a lab colony with food switched at set rates k; TR3 fixes the shape of the gain against k / kappa for L. niger.
+
 ## 2026-11-29 - Ant trail fade: question brief for TR3 (section 16, no card yet)
 
 - Question: does the selected fade of ant recruitment pheromone follow C_TRACE_RELEVANCE_FADING? Note: `Doc/PROPOSAL_ANT_TRAIL_FADE_2026-11-29.md`.
