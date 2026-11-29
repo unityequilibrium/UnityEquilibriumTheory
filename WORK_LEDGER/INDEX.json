@@ -5,10 +5,10 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1060,
+    "entries": 1061,
     "by_stream": {
       "book-history": 94,
-      "operations": 152,
+      "operations": 153,
       "research": 813,
       "review": 1
     },
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "db352b5deb4ef846ed55e03274a01ece882b1cb832f152ffa0154320309f9208",
-      "entries": 13
+      "sha256": "74743b0b10e9ec2a421aa3ddc381acf1f0bcaa018d2f16a3ff3d490e8396124b",
+      "entries": 14
     },
     {
       "path": "2026-08-14.md",
@@ -21636,15 +21636,35 @@
       "source": "2026/2026-11-29.md",
       "anchor": "wave-v2-sc-card-v2-dark-energy-slope-equals-the-fixed-mass-dilaton-charge-l1-claim",
       "start_line": 123,
-      "end_line": 131,
+      "end_line": 132,
       "title": "Wave V2-SC: Card v2 dark-energy slope equals the fixed-mass dilaton charge (L1 claim)",
-      "entry_sha256": "ecd9d03d5705991eb11ff195ed28ae676bedd26927a80a57d67315eebd3a4fb9",
+      "entry_sha256": "b545d86dd1e19434f5076c95b64189f9d71dd808aacc0acd2880bacd6640221b",
       "stream": "research",
       "areas": [
         "research-core"
       ],
       "related_streams": [
         "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#real-external-data-of-the-restored-topics-back-in-their-data-folders-no-code",
+      "source": "2026/2026-11-29.md",
+      "anchor": "real-external-data-of-the-restored-topics-back-in-their-data-folders-no-code",
+      "start_line": 133,
+      "end_line": 141,
+      "title": "Real external data of the restored topics back in their Data folders (no code)",
+      "entry_sha256": "61fcbe067496cb2991b362c828f1b390dc819e7089113da9c7e862d413033781",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],
