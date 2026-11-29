@@ -5,10 +5,10 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1055,
+    "entries": 1056,
     "by_stream": {
       "book-history": 94,
-      "operations": 151,
+      "operations": 152,
       "research": 809,
       "review": 1
     },
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "08601a4e397cfe3ed5683f6e364f3ff91193b34e7976fbd3cb918789eef3d733",
-      "entries": 8
+      "sha256": "ff46ca7695f77eb1e61937da6b7c622c4aeee6c4200c7322e968db5afb8535d0",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -21536,15 +21536,35 @@
       "source": "2026/2026-11-29.md",
       "anchor": "literature-map-v2-dilaton-loop-level-decoupling-from-matter-no-claim",
       "start_line": 73,
-      "end_line": 81,
+      "end_line": 82,
       "title": "Literature map: v2 dilaton loop-level decoupling from matter (no claim)",
-      "entry_sha256": "d8d058f58e6cbb812b469750eb576d8e9bc5a4bac4aaef06e43c68ce804a9c2d",
+      "entry_sha256": "c497ca7211d516340ddbf279688b604d98c2bed1c325176c172f99012620c1f8",
       "stream": "research",
       "areas": [
         "research-core"
       ],
       "related_streams": [
         "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#research-questions-and-topic-structure-back-for-topics-00-026-no-code-restored",
+      "source": "2026/2026-11-29.md",
+      "anchor": "research-questions-and-topic-structure-back-for-topics-00-026-no-code-restored",
+      "start_line": 83,
+      "end_line": 91,
+      "title": "Research questions and topic structure back for topics 0.0-0.26 (no code restored)",
+      "entry_sha256": "6a458e435375c02485504f846f45d945e26e7f313f36876ad2e0f8b3d2133030",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],
