@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 843. Counts describe records, not accomplishments.
+Indexed entries: 844. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-11-30 | [Research direction page, draft 2 (draft 1 was wrong)](2026/2026-11-30.md#research-direction-page-draft-2-draft-1-was-wrong) (L223) | research-standards | explicit_stream_and_area |
 | 2026-11-30 | [Topic 0.1: which premises create the galaxy rotation problem](2026/2026-11-30.md#topic-01-which-premises-create-the-galaxy-rotation-problem) (L213) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [One-page draft of the main logic](2026/2026-11-30.md#one-page-draft-of-the-main-logic) (L203) | research-standards | explicit_stream_and_area |
 | 2026-11-30 | [AGENTS.md: physics before mathematics; commit often, PRs rarely](2026/2026-11-30.md#agentsmd-physics-before-mathematics-commit-often-prs-rarely) (L193) | research-standards | explicit_stream_and_area |

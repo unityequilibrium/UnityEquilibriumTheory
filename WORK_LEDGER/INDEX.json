@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1094,
+    "entries": 1095,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 843,
+      "research": 844,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "d8433082f7446576224a8f93d5d8872e60b3292d898fe86779c32a3d5726d352",
-      "entries": 22
+      "sha256": "8850fabd4be2fa5b6b48d0d8a46697489d0dd48e4d083bc2de88d7bb5a47c0b5",
+      "entries": 23
     },
     {
       "path": "2026-08-14.md",
@@ -22321,12 +22321,32 @@
       "source": "2026/2026-11-30.md",
       "anchor": "topic-01-which-premises-create-the-galaxy-rotation-problem",
       "start_line": 213,
-      "end_line": 221,
+      "end_line": 222,
       "title": "Topic 0.1: which premises create the galaxy rotation problem",
-      "entry_sha256": "2b0e4def13f4ff5c47c9e09513051cf9dd8f518f8c265e0b6d62da2f83d03324",
+      "entry_sha256": "d25720816594112c65f42cc36c91634a710279fa9d79ea0733842f5480f362e7",
       "stream": "research",
       "areas": [
         "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#research-direction-page-draft-2-draft-1-was-wrong",
+      "source": "2026/2026-11-30.md",
+      "anchor": "research-direction-page-draft-2-draft-1-was-wrong",
+      "start_line": 223,
+      "end_line": 231,
+      "title": "Research direction page, draft 2 (draft 1 was wrong)",
+      "entry_sha256": "b076ad6b6727999c32d815ffae8a4f7b5035a24e33bed2d93aa10da80130e223",
+      "stream": "research",
+      "areas": [
+        "research-standards"
       ],
       "related_streams": [
         "research"
