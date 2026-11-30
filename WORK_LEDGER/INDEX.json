@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1081,
+    "entries": 1082,
     "by_stream": {
       "book-history": 94,
       "operations": 153,
-      "research": 833,
+      "research": 834,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "4bb684ad9b0e95bb2537381b3a7b871f3aef4206328877839006cbadb24eee2f",
-      "entries": 9
+      "sha256": "2fb9e269ee0777cd0a987dca092bfe9e43720056930fefa471a3cbc083767ece",
+      "entries": 10
     },
     {
       "path": "2026-08-14.md",
@@ -22061,9 +22061,29 @@
       "source": "2026/2026-11-30.md",
       "anchor": "wave-tb1-one-entropy-ledger-for-layer-2-burn-and-horizon-area",
       "start_line": 83,
-      "end_line": 91,
+      "end_line": 92,
       "title": "Wave TB1: one entropy ledger for layer-2 burn and horizon area",
-      "entry_sha256": "4c05b45721bb9dd941393d5b68d96c61569c1714d48a21127c250eb1d653c4b5",
+      "entry_sha256": "6ba5bb6bcdce5f1fee4c49120d20d6ddf9121a2ecb7fc5b72046331fd162db28",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#topic-012-field-map-and-wave-vt1-where-the-accumulated-trace-is",
+      "source": "2026/2026-11-30.md",
+      "anchor": "topic-012-field-map-and-wave-vt1-where-the-accumulated-trace-is",
+      "start_line": 93,
+      "end_line": 101,
+      "title": "Topic 0.12: field map and wave VT1 (where the accumulated trace is)",
+      "entry_sha256": "afdc3a2ae9697bff09b017597e4aff3de45cf243bd81be8832d228ceb3abb609",
       "stream": "research",
       "areas": [
         "research-core"

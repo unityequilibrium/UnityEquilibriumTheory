@@ -835,6 +835,15 @@
       "note": "Joins layer 1 (GR limit) and layer 2 for author points 2 and 7; restricts point 8. Uses the Einstein equation, does not derive it or Lambda. Does not cover ordinary dissipative structures (stars, cells) or layer 3. Seven-mutation check passed. Not UET-distinct. Mapping is an AI choice from the cited sources."
     },
     {
+      "claim_id": "C_TRACE_IN_RADIATION",
+      "statement": "For energy use that conserves energy, the accumulated trace is in matter and radiation and not in the vacuum: in the unimodular route only energy that goes missing (J = div T) is recorded in Lambda, so a conserving burn changes Lambda by exactly zero. In the photon field the trace D (relative entropy from the equal-energy blackbody, the entropy still to be made) is conserved per comoving volume under expansion, although its energy falls as 1/a, and is erased only by thermalisation, as the visibility squared. For a small relative release eps into an early blackbody the record is second order while the reversed-Landauer count Q/T is first order, so the readable fraction is at most r = 0.1945 eps for a mu distortion and 0.550 eps for a y distortion; a dilute late trace such as starlight is nearly all record.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_VT1_TRACE_IN_RADIATION"
+      ],
+      "note": "Topic 0.12, author point 9 with the 2026-11-22 statement that the trace is not space. Gives a law for r of stress test 11 in one channel. Records in neutrinos, gravitational waves, nuclear abundances and matter are not covered; the value of Lambda is not explained. Not UET-distinct; the relative-entropy reading is an AI composition, not claimed new."
+    },
+    {
       "claim_id": "C_TRACE_IN_CLOSED_ACTION",
       "statement": "In one closed action (a writer, a shared medium made by mass, a later system) the author's trace has all five properties he asked for: the energy a system uses is written into the medium at the impedance rate Gamma = Z / M1 with total energy conserved, it reaches a later system only after d / c, reading it does not push the writer before the round trip 2 d / c, and against a thermal background only r(x) = ln(1 + x) / x of the Landauer count x / ln 2 of written bits is readable (x = E / k_B T).",
       "level": "L1_CONSISTENT",

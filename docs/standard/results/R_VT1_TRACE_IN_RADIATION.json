@@ -1,0 +1,88 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_VT1_TRACE_IN_RADIATION",
+  "claim_id": "C_TRACE_IN_RADIATION",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "current J of an energy-conserving burn, random rows",
+      "value": "20/20 zero within 1e-12",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "published CSL shift of Josset, Perez and Sudarsky 2017 (known limit)",
+      "value": "recovered within 5 percent of their rounded value; 1e-6 of their closed form",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "record equals the entropy still to be made, random fields",
+      "value": "20/20 within 1e-6",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "record per comoving volume under free streaming, expansion 1.7 to 40",
+      "value": "15/15 conserved within 1e-11; energy falls as 1/a",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "mu / eps",
+      "value": 1.40066,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "D per photon / mu^2",
+      "value": 0.26773,
+      "uncertainty": null,
+      "unit": "nats"
+    },
+    {
+      "name": "D per photon / y^2",
+      "value": 23.768,
+      "uncertainty": null,
+      "unit": "nats"
+    },
+    {
+      "name": "readable fraction r / eps for mu and y distortions",
+      "value": "0.19445 and 0.54995",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "r if the release were at the FIRAS 95 percent limits (|mu| < 9e-5, |y| < 15e-6)",
+      "value": "below 1.25e-5 and 3.3e-5 (conditional arithmetic, not a test)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "half-record redshift over z_th",
+      "value": 0.6546,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "half-record redshift and time for z_th about 2e6 (value from a tertiary source)",
+      "value": "about 1.3e6, about 5 months after the start (Omega_r = 9.1e-5, H0 = 67.4)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "sunlight at the Earth against a 2.7255 K bath, upper readable fraction",
+      "value": 0.9973,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_trace_in_radiation.py",
+    "commit": "f4beda1f4"
+  },
+  "artifacts": [],
+  "date": "2026-11-30",
+  "note": "Nine deliberate code mutations all failed the tests; one first survived because a 1e-52 comparison used the default absolute tolerance, and the test was corrected. Photon field only; product of mode states; reference blackbody of equal energy; linear distortions; r is an upper limit for any reader. Nothing on why Lambda is small. Nearest theory: unimodular gravity with non-conservation (Josset et al. 2017), CMB spectral distortions (Chluba 2016; Fixsen et al. 1996), Jaffe 2005 on Casimir, wave R3 (Esposito et al. 2010). Not UET-distinct."
+}

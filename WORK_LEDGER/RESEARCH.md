@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 833. Counts describe records, not accomplishments.
+Indexed entries: 834. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-11-30 | [Topic 0.12: field map and wave VT1 (where the accumulated trace is)](2026/2026-11-30.md#topic-012-field-map-and-wave-vt1-where-the-accumulated-trace-is) (L93) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Wave TB1: one entropy ledger for layer-2 burn and horizon area](2026/2026-11-30.md#wave-tb1-one-entropy-ledger-for-layer-2-burn-and-horizon-area) (L83) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Synthesis trunk and the 26 topic questions](2026/2026-11-30.md#synthesis-trunk-and-the-26-topic-questions) (L73) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [STANDARD section 16.6: no guessing (author approval)](2026/2026-11-30.md#standard-section-166-no-guessing-author-approval) (L63) | research-standards | explicit_stream_and_area |
