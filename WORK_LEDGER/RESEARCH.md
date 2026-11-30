@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 830. Counts describe records, not accomplishments.
+Indexed entries: 831. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-11-30 | [STANDARD section 16.6: no guessing (author approval)](2026/2026-11-30.md#standard-section-166-no-guessing-author-approval) (L63) | research-standards | explicit_stream_and_area |
 | 2026-11-30 | [Correction to stress test 17 after the author's objection](2026/2026-11-30.md#correction-to-stress-test-17-after-the-authors-objection) (L53) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Stress test 17: screen of the author's ideas for a distinct, decidable number](2026/2026-11-30.md#stress-test-17-screen-of-the-authors-ideas-for-a-distinct-decidable-number) (L43) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [T043 result recorded at L2 (author approval)](2026/2026-11-30.md#t043-result-recorded-at-l2-author-approval) (L33) | research-standards | explicit_stream_and_area |

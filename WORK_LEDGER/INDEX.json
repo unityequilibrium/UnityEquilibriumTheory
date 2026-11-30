@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1078,
+    "entries": 1079,
     "by_stream": {
       "book-history": 94,
       "operations": 153,
-      "research": 830,
+      "research": 831,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "9929618091f4de7c5ffbef739da57a91db117a931d268e1bf50509bb98990fa4",
-      "entries": 6
+      "sha256": "cd75911ea41d6b6cc843744e18266f4ae254a529c350775f530b9c24e3a878ad",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -22001,12 +22001,32 @@
       "source": "2026/2026-11-30.md",
       "anchor": "correction-to-stress-test-17-after-the-authors-objection",
       "start_line": 53,
-      "end_line": 61,
+      "end_line": 62,
       "title": "Correction to stress test 17 after the author's objection",
-      "entry_sha256": "81110f9d7c85c979f8455173e72ce46138ed54a6daeb7b0961838fd7e07a5f74",
+      "entry_sha256": "c356d586196c2d2f87525e1fe639aad9008e3ac38826b572119234577734f237",
       "stream": "research",
       "areas": [
         "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#standard-section-166-no-guessing-author-approval",
+      "source": "2026/2026-11-30.md",
+      "anchor": "standard-section-166-no-guessing-author-approval",
+      "start_line": 63,
+      "end_line": 71,
+      "title": "STANDARD section 16.6: no guessing (author approval)",
+      "entry_sha256": "25bb134fe493063cba950a4416737e353cf0e799e20c8e6c7e9201bee2962502",
+      "stream": "research",
+      "areas": [
+        "research-standards"
       ],
       "related_streams": [
         "research"
