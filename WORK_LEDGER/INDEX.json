@@ -4,11 +4,11 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 92,
-    "entries": 1061,
+    "sources": 93,
+    "entries": 1062,
     "by_stream": {
       "book-history": 94,
-      "operations": 153,
+      "operations": 154,
       "research": 813,
       "review": 1
     },
@@ -477,6 +477,11 @@
       "path": "2026/2026-11-29.md",
       "sha256": "74743b0b10e9ec2a421aa3ddc381acf1f0bcaa018d2f16a3ff3d490e8396124b",
       "entries": 14
+    },
+    {
+      "path": "2026/2026-11-30.md",
+      "sha256": "42819b3cf2f3709fcfad6e87aa4c658b27fc274e3b109caa9ce49d55d863dd29",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -21669,6 +21674,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#report-how-the-author-wants-uet-researched-and-where-ai-agents-kept-going-wrong",
+      "source": "2026/2026-11-30.md",
+      "anchor": "report-how-the-author-wants-uet-researched-and-where-ai-agents-kept-going-wrong",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "Report: how the author wants UET researched and where AI agents kept going wrong",
+      "entry_sha256": "78d91439a7abb51637505ce310a0e80417df16828a0f2df001c37ecd4788cd39",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
       "legacy_root_path": false
     },
     {
