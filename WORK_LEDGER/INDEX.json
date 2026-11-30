@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1082,
+    "entries": 1083,
     "by_stream": {
       "book-history": 94,
       "operations": 153,
-      "research": 834,
+      "research": 835,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "2fb9e269ee0777cd0a987dca092bfe9e43720056930fefa471a3cbc083767ece",
-      "entries": 10
+      "sha256": "ca02554209e1adbf0a5cee7184edb95c1606b5a3d2c61b3e6a6117afa3ec5844",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -22081,9 +22081,29 @@
       "source": "2026/2026-11-30.md",
       "anchor": "topic-012-field-map-and-wave-vt1-where-the-accumulated-trace-is",
       "start_line": 93,
-      "end_line": 101,
+      "end_line": 102,
       "title": "Topic 0.12: field map and wave VT1 (where the accumulated trace is)",
-      "entry_sha256": "afdc3a2ae9697bff09b017597e4aff3de45cf243bd81be8832d228ceb3abb609",
+      "entry_sha256": "5caa343144a1f75d3eafaa0f034346d74d5faa3b2d233b59a25dc0232b152442",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#wave-mt1-the-trace-in-matter-ash-light-and-lifetime",
+      "source": "2026/2026-11-30.md",
+      "anchor": "wave-mt1-the-trace-in-matter-ash-light-and-lifetime",
+      "start_line": 103,
+      "end_line": 111,
+      "title": "Wave MT1: the trace in matter (ash, light and lifetime)",
+      "entry_sha256": "f176a0a577c7634aff70305077f44623c918500b0423c8ad36e53ea365b35877",
       "stream": "research",
       "areas": [
         "research-core"

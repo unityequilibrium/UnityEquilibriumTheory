@@ -844,6 +844,15 @@
       "note": "Topic 0.12, author point 9 with the 2026-11-22 statement that the trace is not space. Gives a law for r of stress test 11 in one channel. Records in neutrinos, gravitational waves, nuclear abundances and matter are not covered; the value of Lambda is not explained. Not UET-distinct; the relative-entropy reading is an AI composition, not claimed new."
     },
     {
+      "claim_id": "C_ASH_AND_LIGHT",
+      "statement": "Ash, light and lifetime of one energy-conserving burn form one ledger: with comoving emissivity e, the ash is int e dt and does not fade, the light is (1 - f_nu) ash <1/(1+z)>, so light over ash bounds the burn-weighted mean of 1 + z from below and dates the burn without a star model; the spent fuel E/T_0 splits into entropy made at emission and free energy that stays in the light as its relative entropy against the bath; and in a steady layer 3 population with burn P ~ F^n the mean ash fraction per member is fixed by the burn law, (1 - x)/2 for constant burn down to x F_0.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_MT1_ASH_AND_LIGHT"
+      ],
+      "note": "Joins layer 2 (VT1, R3) and layer 3 (N = b tau) through the spent store. Reproduces the factors of Fukugita and Peebles 2004, who already compared cosmic ash and light; no Test Card. Not UET-distinct."
+    },
+    {
       "claim_id": "C_TRACE_IN_CLOSED_ACTION",
       "statement": "In one closed action (a writer, a shared medium made by mass, a later system) the author's trace has all five properties he asked for: the energy a system uses is written into the medium at the impedance rate Gamma = Z / M1 with total energy conserved, it reaches a later system only after d / c, reading it does not push the writer before the round trip 2 d / c, and against a thermal background only r(x) = ln(1 + x) / x of the Landauer count x / ln 2 of written bits is readable (x = E / k_B T).",
       "level": "L1_CONSISTENT",

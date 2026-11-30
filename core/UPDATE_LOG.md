@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-11-30 - Wave MT1: ash, light and lifetime of one burn are one ledger (L1)
+
+- Question: does the ledger that gives the light also give the ash and the lifetime? Code: `core/03_lanes/persistence/uet_ash_and_light.py`, 78 physics tests.
+- Derived: light = ash (1 - f_nu) <1/(1+z)>; free energy moves into the light; mean ash per member from the layer 3 burn law. Claim C_ASH_AND_LIGHT at L1.
+- Field: Fukugita and Peebles 2004 already compared cosmic ash and light (5.3 +- 1.1 against 4.8 +- 1.4), so no Test Card. Not UET-distinct.
+- Open: chemical and biological ash; what a reader gets from the ash.
+
 ## 2026-11-30 - Wave VT1: the accumulated trace is in radiation and matter, not in the vacuum (L1)
 
 - Question (topic 0.12, author item 9): does the accumulated trace make the vacuum depend on history, or where is it? Code: `core/03_lanes/open_system/uet_trace_in_radiation.py`, 68 physics tests.
