@@ -23,6 +23,7 @@ self-organized criticality (Bak 1987), ตัววัด HRV และทฤษ
 - **ทำไมยังใช้ไม่ได้:** ค่า "equilibrium score" ภายในไม่ได้มาจากสมการแกน
 - **ดูงานเดิม:** [0.14_Complex_Systems ที่ tag `archive/legacy-2026-11`](https://github.com/unityequilibrium/UnityEquilibriumTheory/tree/archive/legacy-2026-11/topics/0.14_Complex_Systems) หรือ `git show archive/legacy-2026-11:topics/0.14_Complex_Systems/README.md`
 - **ข้อมูลภายนอกที่ใช้ได้:** `docs/data/external/biophysics/hrv`, `biophysics/eeg`
+- **ข้อมูลที่คืนมา 2026-11-29:** 44 ไฟล์ใน `Data/` (ข้อมูลจริงและไฟล์อ้างอิงของงานเดิม ไม่รวมโค้ด ผลลัพธ์ของโมเดล และไฟล์ governance) ยังไม่ได้ตรวจกับแหล่งต้นทางและยังไม่ลงทะเบียนใน `docs/standard/data_manifest.json` ก่อนใช้ใน Test Card ต้องตรวจและลงทะเบียนตาม STANDARD §7
 
 ## จุดเริ่มที่เสนอ (AI)
 

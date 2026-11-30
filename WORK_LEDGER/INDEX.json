@@ -5,10 +5,10 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 92,
-    "entries": 1062,
+    "entries": 1063,
     "by_stream": {
       "book-history": 94,
-      "operations": 152,
+      "operations": 153,
       "research": 815,
       "review": 1
     },
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "7e23d3729d26b6e072d5fae8b87a106a45d549c0ee3804d7a9eae30b5a8f99bd",
-      "entries": 15
+      "sha256": "6958a4a5f73bc80c94733080d36bbf81f9ac72c4c37d2bdc1f77a2cf8db60efd",
+      "entries": 16
     },
     {
       "path": "2026-08-14.md",
@@ -21676,15 +21676,35 @@
       "source": "2026/2026-11-29.md",
       "anchor": "wave-v2-l2r-card-v2-radial-mode-burns-in-a-bath-under-kms-author-lane-choice-l1-claim",
       "start_line": 143,
-      "end_line": 151,
+      "end_line": 152,
       "title": "Wave V2-L2R: Card v2 radial mode burns in a bath under KMS (author lane choice, L1 claim)",
-      "entry_sha256": "3280bada0d568544fa82f7419280fa4833afc6665d23d5d4c85231174ac34c61",
+      "entry_sha256": "59bfd8a95c6a8f3e6b3049385490b9e78d982adbbc2806083b4f445ed4d79953",
       "stream": "research",
       "areas": [
         "research-core"
       ],
       "related_streams": [
         "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#real-external-data-of-the-restored-topics-back-in-their-data-folders-no-code",
+      "source": "2026/2026-11-29.md",
+      "anchor": "real-external-data-of-the-restored-topics-back-in-their-data-folders-no-code",
+      "start_line": 153,
+      "end_line": 161,
+      "title": "Real external data of the restored topics back in their Data folders (no code)",
+      "entry_sha256": "61fcbe067496cb2991b362c828f1b390dc819e7089113da9c7e862d413033781",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],

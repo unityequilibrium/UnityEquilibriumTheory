@@ -23,6 +23,7 @@ GR ผ่านทุกการทดสอบจนถึงตอนนี�
 - **ทำไมยังใช้ไม่ได้:** เป็นการเทียบค่าคงที่ ไม่ได้ derive GR
 - **ดูงานเดิม:** [0.19_Gravity_GR ที่ tag `archive/legacy-2026-11`](https://github.com/unityequilibrium/UnityEquilibriumTheory/tree/archive/legacy-2026-11/topics/0.19_Gravity_GR) หรือ `git show archive/legacy-2026-11:topics/0.19_Gravity_GR/README.md`
 - **ข้อมูลภายนอกที่ใช้ได้:** `docs/data/external/gravity/` (binary_pulsar_def, gpb, llr_equivalence, microscope, yukawa_fifth_force ฯลฯ)
+- **ข้อมูลที่คืนมา 2026-11-29:** 4 ไฟล์ใน `Data/` (ข้อมูลจริงและไฟล์อ้างอิงของงานเดิม ไม่รวมโค้ด ผลลัพธ์ของโมเดล และไฟล์ governance) ยังไม่ได้ตรวจกับแหล่งต้นทางและยังไม่ลงทะเบียนใน `docs/standard/data_manifest.json` ก่อนใช้ใน Test Card ต้องตรวจและลงทะเบียนตาม STANDARD §7
 
 ## จุดเริ่มที่เสนอ (AI)
 
