@@ -1,5 +1,10 @@
 # Topic 0.23 update log
 
+## 2026-11-30 - Correction: stress test 17 asked the wrong question
+
+- "Differs from the field" does not judge a synthesis theory; the drag row used the author's analogy as a model; four values were AI guesses. Section 0 added; section 5 options withdrawn.
+- Still true: no UET-only numerical prediction yet; earlier FAILED results stand. No claim or card affected.
+
 ## 2026-11-30 - Stress test 17: no author idea passes the distinct-number screen
 
 - Question: which idea in AUTHOR_PROPOSITION fixes a number itself, differs from the field, and has deciding data? Note: `Doc/STRESS_17_IDEAS_WITH_A_DISTINCT_NUMBER.md`.

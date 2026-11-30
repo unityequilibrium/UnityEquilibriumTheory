@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1077,
+    "entries": 1078,
     "by_stream": {
       "book-history": 94,
       "operations": 153,
-      "research": 829,
+      "research": 830,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "0306706e15418b226ca60eea6ff29e59fedfa230beb21cf67fd594f5af417b46",
-      "entries": 5
+      "sha256": "9929618091f4de7c5ffbef739da57a91db117a931d268e1bf50509bb98990fa4",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -21981,9 +21981,29 @@
       "source": "2026/2026-11-30.md",
       "anchor": "stress-test-17-screen-of-the-authors-ideas-for-a-distinct-decidable-number",
       "start_line": 43,
-      "end_line": 51,
+      "end_line": 52,
       "title": "Stress test 17: screen of the author's ideas for a distinct, decidable number",
-      "entry_sha256": "5aace08f0fd23a3a7ad172ce956bf515cc239b7759cde632fe3ce4b8812e0257",
+      "entry_sha256": "fa189b0495277039eca489184225e7bf5aed565d9119803bf078e0c8bf156b0d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#correction-to-stress-test-17-after-the-authors-objection",
+      "source": "2026/2026-11-30.md",
+      "anchor": "correction-to-stress-test-17-after-the-authors-objection",
+      "start_line": 53,
+      "end_line": 61,
+      "title": "Correction to stress test 17 after the author's objection",
+      "entry_sha256": "81110f9d7c85c979f8455173e72ce46138ed54a6daeb7b0961838fd7e07a5f74",
       "stream": "research",
       "areas": [
         "research-core"
