@@ -871,6 +871,87 @@
       "note": "Topic 0.2, author 2026-11-17 (what orbits a hole uses energy together with it). The channel is an AI choice from the field; discs, jets, interior and information are not covered, and nothing is said about holes organising galaxies. Field results reproduced; no Test Card (STANDARD 16 B1, B3)."
     },
     {
+      "claim_id": "C_HOLE_ENGINE",
+      "statement": "A spinning black hole has a store M - M_irr and its area is the trace that cannot be used again. A load turning at k times the hole's rate with torque linear in the slip takes the fraction k of the rotational work while the hole burns T_H dS = g (Omega_H - Omega_F)^2, so P = T sigma with a burn quadratic in the slip and the load's power is largest when the hole burns as much as it gives. From full spin the matched load receives 1 - e^(1/4)/sqrt 2 = 9.2% of the mass, 31% of the store. Matter from the last stable orbit splits into radiated, stored and locked parts.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_BH2_HOLE_ENGINE"
+      ],
+      "note": "Topic 0.2, author 2026-11-17. Membrane torque assumed (its reading is disputed, Komissarov 2004); plasma, jets, interior and information not covered; does not lengthen a free orbit. Field results reproduced. Nearest theory: Blandford-Znajek, membrane paradigm, Bardeen 1970 (from memory, re-integrated). Not UET-distinct."
+    },
+    {
+      "claim_id": "C_L3_STORE_CLOSURE",
+      "statement": "If every structure lives on its own store (de/dt = c R - P, gone at zero, dividing at E), the steady threshold is R* = P / c for every store size, store-conserving division and uptake noise, the same as the registered 1/(a tau); a larger store gives no advantage under steady supply and is a cost (P + mu e_bar)/c when structures are lost from outside. Without supply nobody dies for half of the full life and all die in the other half, unlike the registered exponential. With gaps in supply the best store is one to two and a half times the burn over the gap.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SC1_STORE_CLOSURE"
+      ],
+      "note": "Topics 0.22 and 0.25; replaces the birth closure where LT1 found it fails. Equal division, constant burn, one gap length: AI choices. Nearest theory: stored-nutrient competition (Grover, Revilla and Weissing), Kooi and Troost 2006, Schink 2019. Any comparison needs a new system (16.4). Not UET-distinct."
+    },
+    {
+      "claim_id": "C_HORIZON_LEDGER_SCALAR",
+      "statement": "With F(psi) R the horizon ledger keeps its form with A replaced by F A: d(F A)/4G = 2 pi int lam (T_kk + K_ab q'^a q'^b), every source being non-negative when T_kk is, while A alone can fall. The fields of Card v1 and Card v2 carry heat into the horizon like matter. The potential, Lambda and the unimodular constant do not enter, and the temperature is the same in both frames. The trunk does not need psi and does not exclude it.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_KV1_HORIZON_LEDGER_SCALAR"
+      ],
+      "note": "Audit item K2. First order in the heat, nearly stationary horizons, area law assumed; the FRW apparent horizon needs an extra term (Cai and Cao 2006). Nearest theory: Kang 1996, Koga and Maeda 1998, Chatterjee, Easson and Parikh 2012. Whether the cards are kept is the author's decision. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_BURN_GRAVITY",
+      "statement": "In general relativity with conserved energy-momentum, energy use moves gravity and adds none: trapped light and its walls have no net stress, escaping light lowers the mass. Streaming light gives a flat rotation curve (v^2 = M/r + 2L) but its share is twice the light-crossing time over the rest-mass burn time, 1.3e-8 for solar mass-to-light at 30 kpc, and no slower carrier helps. Burning lowers the late expansion for the same early universe, the wrong sign and at most 3e-6 against the needed 7e-2. Traces of conserved energy use therefore answer neither 0.1, 0.15 nor 0.3.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_NM1_BURN_GRAVITY"
+      ],
+      "note": "Closes one route with its conditions; not a failure of any registered claim. Open routes: non-conserved energy (conflicts with Jacobson's condition), a changed response of space, a new field or particle; none chosen. Mapping trace = carrier of burnt energy: AI (VT1, MT1). Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SHARED_STORE",
+      "statement": "The layer-2 store of two systems is F_A + F_B + T I(A:B): the shared part belongs to neither, cannot be seen locally, and is the record term of R3. A bath at one side burns it without changing anything at the other side. Any CHSH value obeys B <= 2 + 4 sqrt(I), so nonlocality is paid for with shared store. In thermal baths CHSH violation dies first, then entanglement, both at finite times, while the shared store decays only asymptotically.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_NL1_SHARED_STORE"
+      ],
+      "note": "Topic 0.9. Does not say why quantum correlations stop at 2 sqrt 2 or why one result occurs; no thread is found or needed. Reading the January 2026 'shared address' as T I is AI. Nearest theory: Oppenheim et al. 2002, Perarnau-Llobet et al. 2015, Costa et al. 2016. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_RIPENING_SELECTION",
+      "statement": "For stores living on one closed pool without births, a small difference grows at -c(e) dR*/de with R*(e) = P(e)/c(e): they last together if and only if a bigger store needs a richer pool (P ~ e^p, c ~ e^q: together for p > q, one takes all for p < q). Droplets (R* = 1/r) take all, which is Lifshitz-Slyozov-Wagner ripening with burn equal to the loss of surface energy; black holes in a bath take all and bodies with positive heat capacity share.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_RP1_RIPENING_SELECTION"
+      ],
+      "note": "Topics 0.11 and 0.25, author 2026-11-17 on shared behaviour. Fast common pool, no space, no births. In animals the criterion is the known maintenance resource density (Persson et al. 1998, Hin and de Roos 2019). Nearest theory: LSW, Bray and Rutenberg 1994, size-structured competition. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_ONE_MEASURE",
+      "statement": "The registered layer 3 has an exact distance to balance, V = h(R, R1*) + F_1 h(n_1, n_1*) + sum F_j n_j, whose rate is -(delta + a_1 F_1 n_1*)(R - R1*)^2/R - sum a_j F_j n_j (R_j* - R1*). It is relative entropy with the balance first; layer 2 has relative entropy with the state first, and that order is not monotone in layer 3. At zero distance layer 3 still burns its whole supply, so distance and upkeep are two numbers; they coincide only where the balance is equilibrium.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_EQ1_ONE_MEASURE"
+      ],
+      "note": "Topic 0.14. One resource, known balance point, no data. Nearest theory: Volterra-Lyapunov functions, Baez and Pollard 2016, Wilming et al. 2017 (uniqueness of relative entropy), Hatano and Sasa 2001 (from memory). Not UET-distinct."
+    },
+    {
+      "claim_id": "C_LEDGER_ANY_MATTER",
+      "statement": "The horizon ledger does not depend on what the matter is: an operator of scaling dimension D in the vacuum seen at acceleration a is a bath at a / 2 pi for every D (scalar 1, Dirac field 3/2, electric field 2, Dirac density 3), P = T sigma >= 0 holds for each, and heat counts through T_kk alone. Only the friction depends on D, and the ohmic bath of layer 2 is special to the scalar. For the same reason the ledger fixes no mass, coupling, gap or mixing.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_GF1_LEDGER_ANY_MATTER"
+      ],
+      "note": "Audit 7.5 group C: the missing gauge and fermion fields are not the only block; a principle that fixes parameters is missing. Massless fields, weak coupling; gauge contact terms left to the references. Nearest theory: Arrechea et al. 2021, Louko and Toussaint 2016. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SCALE_FREE_BURN",
+      "statement": "If the burn is a power of the store, P = k F^m, the store decays as t^(-n) with n = 1/(m-1) for m > 1, the life left F/P tends to t/n, and an ensemble with steady births has number per unit ln F ~ F^(1-m): decay in time and abundance share one exponent. Turbulence with u^2 l^s kept has m = 3/2 + 1/s (n = 6/5 for s = 3, 10/7 for s = 5), conserved and non-conserved coarsening have m = 4 and 3, Mestel cooling m = 7/2, and a loss falling as t^(-1/3) has m = 4.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_AG1_SCALE_FREE_BURN"
+      ],
+      "note": "Topics 0.10, 0.11, 0.24. m is set by the system (an invariant or size law), not by UET; the learning loss is a distance, not energy, and its m is only a coincidence of numbers. No data. Nearest theory: Saffman, Kolmogorov, Bray and Rutenberg 1994, Henighan et al. 2020. Not UET-distinct."
+    },
+    {
       "claim_id": "C_TRACE_IN_CLOSED_ACTION",
       "statement": "In one closed action (a writer, a shared medium made by mass, a later system) the author's trace has all five properties he asked for: the energy a system uses is written into the medium at the impedance rate Gamma = Z / M1 with total energy conserved, it reaches a later system only after d / c, reading it does not push the writer before the round trip 2 d / c, and against a thermal background only r(x) = ln(1 + x) / x of the Landauer count x / ln 2 of written bits is readable (x = E / k_B T).",
       "level": "L1_CONSISTENT",

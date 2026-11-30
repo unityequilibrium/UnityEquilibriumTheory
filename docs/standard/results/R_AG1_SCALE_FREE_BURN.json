@@ -1,0 +1,40 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_AG1_SCALE_FREE_BURN",
+  "claim_id": "C_SCALE_FREE_BURN",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "turbulence decay exponents, s = 3 and 5",
+      "value": "1.2, 1.4286",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "2-D field runs, m conserved and not conserved",
+      "value": "4.3, 3.3 (exact 4, 3)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "abundance slope against 1 - m",
+      "value": "within 2%",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics tests",
+      "value": 36,
+      "uncertainty": null,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_scale_free_burn.py",
+    "commit": "6c169d865aaf1fc845785de13a1b639b00077e5e"
+  },
+  "artifacts": [],
+  "date": "2026-11-30",
+  "note": "11 deliberate code mutations all failed the tests. Topics 0.10, 0.11, 0.24. m is set by the system (an invariant or size law), not by UET; the learning loss is a distance, not energy, and its m is only a coincidence of numbers. No data. Nearest theory: Saffman, Kolmogorov, Bray and Rutenberg 1994, Henighan et al. 2020. Agreement with the field is not evidence for UET over it."
+}

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1089,
+    "entries": 1090,
     "by_stream": {
       "book-history": 94,
       "operations": 155,
-      "research": 839,
+      "research": 840,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "6523eef01d6b39b1cf37124274a9349672adce23d34d126ef2d71601f7183138",
-      "entries": 17
+      "sha256": "0849c12bda24be3ef5107a0ac204d29668123eab271c476ea94b4685536d09c3",
+      "entries": 18
     },
     {
       "path": "2026-08-14.md",
@@ -22221,9 +22221,29 @@
       "source": "2026/2026-11-30.md",
       "anchor": "waves-bh2-sc1-kv1-nm1-nl1-code-and-tests-only-not-registered",
       "start_line": 163,
-      "end_line": 171,
+      "end_line": 172,
       "title": "Waves BH2, SC1, KV1, NM1, NL1: code and tests only, not registered",
-      "entry_sha256": "793e0ecd1b6c39fac314968f701cb73b0f695d43e9ea28768bfca4f3f03a233d",
+      "entry_sha256": "c300ab0e295c77dd3e376a734abd7fad397039d1882f2f16c5b331de3155aa4f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#nine-waves-registered-at-l1-bh2-sc1-kv1-nm1-nl1-rp1-eq1-gf1-ag1",
+      "source": "2026/2026-11-30.md",
+      "anchor": "nine-waves-registered-at-l1-bh2-sc1-kv1-nm1-nl1-rp1-eq1-gf1-ag1",
+      "start_line": 173,
+      "end_line": 181,
+      "title": "Nine waves registered at L1 (BH2, SC1, KV1, NM1, NL1, RP1, EQ1, GF1, AG1)",
+      "entry_sha256": "ef2fbc0f84c104eabcabdff82807da5dd576558a024c57ee221b6adb2956b71e",
       "stream": "research",
       "areas": [
         "research-core"

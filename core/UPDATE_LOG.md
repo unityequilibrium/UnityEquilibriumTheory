@@ -2,6 +2,69 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-11-30 - Wave AG1: one exponent for burns without a scale (L1)
+
+- Topic 0.10. Code: `core/03_lanes/persistence/uet_scale_free_burn.py`, 36 physics tests, 11 mutations caught. Claim `C_SCALE_FREE_BURN`.
+- Derived: If the burn is a power of the store, P = k F^m, the store decays as t^(-n) with n = 1/(m-1) for m > 1, the life left F/P tends to t/n, and an ensemble with steady births has number per unit ln F ~ F^(1-m): decay in time and abundance share one exponent.
+- Limits: Topics 0.10, 0.11, 0.24. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-11-30 - Wave GF1: the horizon ledger for gauge and fermion matter (L1)
+
+- Topic 0.13. Code: `core/03_lanes/open_system/uet_ledger_any_matter.py`, 86 physics tests, 10 mutations caught. Claim `C_LEDGER_ANY_MATTER`.
+- Derived: The horizon ledger does not depend on what the matter is: an operator of scaling dimension D in the vacuum seen at acceleration a is a bath at a / 2 pi for every D (scalar 1, Dirac field 3/2, electric field 2, Dirac density 3), P = T sigma >= 0 holds for each, and heat counts through T_kk alone.
+- Limits: Audit 7.5 group C: the missing gauge and fermion fields are not the only block; a principle that fixes parameters is missing. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-11-30 - Wave EQ1: one measure of distance, another of upkeep (L1)
+
+- Topic 0.14. Code: `core/03_lanes/persistence/uet_one_measure.py`, 55 physics tests, 10 mutations caught. Claim `C_ONE_MEASURE`.
+- Derived: The registered layer 3 has an exact distance to balance, V = h(R, R1*) + F_1 h(n_1, n_1*) + sum F_j n_j, whose rate is -(delta + a_1 F_1 n_1*)(R - R1*)^2/R - sum a_j F_j n_j (R_j* - R1*).
+- Limits: Topic 0.14. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-11-30 - Wave RP1: when stores on one pool last together (L1)
+
+- Topic 0.11. Code: `core/03_lanes/persistence/uet_ripening_selection.py`, 50 physics tests, 10 mutations caught. Claim `C_RIPENING_SELECTION`.
+- Derived: For stores living on one closed pool without births, a small difference grows at -c(e) dR*/de with R*(e) = P(e)/c(e): they last together if and only if a bigger store needs a richer pool (P ~ e^p, c ~ e^q: together for p > q, one takes all for p < q).
+- Limits: Topics 0.11 and 0.25, author 2026-11-17 on shared behaviour. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-11-30 - Wave NL1: the store two systems hold together (L1)
+
+- Topic 0.9. Code: `core/03_lanes/open_system/uet_shared_store.py`, 71 physics tests, 10 mutations caught. Claim `C_SHARED_STORE`.
+- Derived: The layer-2 store of two systems is F_A + F_B + T I(A:B): the shared part belongs to neither, cannot be seen locally, and is the record term of R3.
+- Limits: Topic 0.9. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-11-30 - Wave NM1: traces of energy use are not the missing gravity (L1)
+
+- Topic 0.1. Code: `core/03_lanes/persistence/uet_burn_gravity.py`, 65 physics tests, 10 mutations caught. Claim `C_BURN_GRAVITY`.
+- Derived: In general relativity with conserved energy-momentum, energy use moves gravity and adds none: trapped light and its walls have no net stress, escaping light lowers the mass.
+- Limits: Closes one route with its conditions; not a failure of any registered claim. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-11-30 - Wave KV1: the horizon ledger in Card v1 and Card v2 (L1)
+
+- Topic 0.13. Code: `core/03_lanes/open_system/uet_horizon_ledger_scalar.py`, 43 physics tests, 9 mutations caught. Claim `C_HORIZON_LEDGER_SCALAR`.
+- Derived: With F(psi) R the horizon ledger keeps its form with A replaced by F A: d(F A)/4G = 2 pi int lam (T_kk + K_ab q'^a q'^b), every source being non-negative when T_kk is, while A alone can fall.
+- Limits: Audit item K2. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-11-30 - Wave SC1: layer 3 with a store in each structure (L1)
+
+- Topic 0.22. Code: `core/03_lanes/persistence/uet_store_closure.py`, 63 physics tests, 11 mutations caught. Claim `C_L3_STORE_CLOSURE`.
+- Derived: If every structure lives on its own store (de/dt = c R - P, gone at zero, dividing at E), the steady threshold is R* = P / c for every store size, store-conserving division and uptake noise, the same as the registered 1/(a tau); a larger store gives no advantage under steady supply and is a cost (P + mu e_bar)/c when structures are lost from outside.
+- Limits: Topics 0.22 and 0.25; replaces the birth closure where LT1 found it fails. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-11-30 - Wave BH2: a spinning hole as store, burn and trace (L1)
+
+- Topic 0.2. Code: `core/03_lanes/persistence/uet_hole_engine.py`, 65 physics tests, 12 mutations caught. Claim `C_HOLE_ENGINE`.
+- Derived: A spinning black hole has a store M - M_irr and its area is the trace that cannot be used again.
+- Limits: Topic 0.2, author 2026-11-17. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
 ## 2026-11-30 - Wave BH1: an orbiting body and its black hole share energy through the horizon's shear (L1)
 
 - Question (topic 0.2, author 2026-11-17): does what orbits a hole use energy together with it? Code: `core/03_lanes/persistence/uet_orbit_hole_exchange.py`, 57 physics tests.
