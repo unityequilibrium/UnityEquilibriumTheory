@@ -5,10 +5,10 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1085,
+    "entries": 1087,
     "by_stream": {
       "book-history": 94,
-      "operations": 153,
+      "operations": 155,
       "research": 837,
       "review": 1
     },
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "e555ff7fb55914916354b234f7dee2bb6573b885dcf3287460bd950b06b519b6",
-      "entries": 13
+      "sha256": "4d6aba33974ccff023d81b428ff3635676f4e19e07d77e1570968b4f74125c2f",
+      "entries": 15
     },
     {
       "path": "2026-08-14.md",
@@ -22141,15 +22141,55 @@
       "source": "2026/2026-11-30.md",
       "anchor": "topic-022-mixture-test-stopped-before-a-test-card",
       "start_line": 123,
-      "end_line": 131,
+      "end_line": 132,
       "title": "Topic 0.22: mixture test stopped before a Test Card",
-      "entry_sha256": "e221dcdd6a6ac5d7134952a7dfad904ee06198ba76264a4cb8a1d8d221b79929",
+      "entry_sha256": "83cbecc168b1159907d54f289c826bc7a43c666cfd7e0c1f83ceddb1fe377945",
       "stream": "research",
       "areas": [
         "research-core"
       ],
       "related_streams": [
         "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#report-how-the-author-wants-uet-researched-and-where-ai-agents-kept-going-wrong",
+      "source": "2026/2026-11-30.md",
+      "anchor": "report-how-the-author-wants-uet-researched-and-where-ai-agents-kept-going-wrong",
+      "start_line": 133,
+      "end_line": 142,
+      "title": "Report: how the author wants UET researched and where AI agents kept going wrong",
+      "entry_sha256": "e4a5a35a1a3a072ff873af73eac91a9b72b4c8cc1340902862c87375c89ef1ec",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#authors-frame-added-to-agentsmd",
+      "source": "2026/2026-11-30.md",
+      "anchor": "authors-frame-added-to-agentsmd",
+      "start_line": 143,
+      "end_line": 151,
+      "title": "Author's frame added to AGENTS.md",
+      "entry_sha256": "de165760f42f86ab9851d256289684ef7ae3f088a7e53500e82a5add6aecb832",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],
