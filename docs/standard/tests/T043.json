@@ -1,7 +1,7 @@
 {
   "schema": "uet-test-card-v2",
   "test_id": "T043",
-  "status": "DRAFT",
+  "status": "APPROVED",
   "claim_id": "C_T008_WHITE_DWARF_COOLING_ABUNDANCE",
   "theory_card": {
     "card_id": "UET_PARENT",
@@ -38,5 +38,10 @@
   "pass_criterion": "PASS if at least 100 stars are in range, s > 0 and |log10((2/7)/s)| <= 0.1.",
   "fail_criterion": "FAIL if at least 100 stars are in range and (s <= 0 or |log10((2/7)/s)| > 0.3). INCONCLUSIVE otherwise.",
   "drafted_by": "claude",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-11-30",
+    "role": "AUTHOR"
+  },
   "note": "Brief: topics/0.23_Unity_Scale_Link/Doc/PROPOSAL_BLIND_WD_40PC_CATALOGUE_2026-11-30.md. Disclosure: a blind replication, not UET-distinct (2/7 is Mestel's result; no power to separate UET from the field's cooling models). The drafter knows the Hu 2007 slope 0.320 and the general shape of the white dwarf luminosity function and expects PASS; no value in this catalogue was seen, only row counts, missing cells and that at least 100 stars are in range. Some stars may also be in the Hu 2007 sample. T008 used a published slope, so the estimator here is new. Reported, not deciding: DA only, Teffc and Massc, range 7.0-12.0."
 }
