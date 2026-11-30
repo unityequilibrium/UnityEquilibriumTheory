@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1096,
+    "entries": 1097,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 845,
+      "research": 846,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "83dfd409e0ade7b65cef71be6a322386d7c7bea4f10ec0d8e2cbc07f3a4a4d12",
-      "entries": 24
+      "sha256": "23492d4df941ac853a64be1317d8b82d9cd47d76659ee330de256a254a6cb3ac",
+      "entries": 25
     },
     {
       "path": "2026-08-14.md",
@@ -22361,9 +22361,29 @@
       "source": "2026/2026-11-30.md",
       "anchor": "r1-topic-026-which-now-is-the-universe-averaged-over",
       "start_line": 233,
-      "end_line": 241,
+      "end_line": 242,
       "title": "R1 (topic 0.26): which \"now\" is the universe averaged over",
-      "entry_sha256": "e2536712d339fb3e463d309c266355625f6b932617b4d73810b990a9fa93a7d6",
+      "entry_sha256": "8213bf4a9e1628f41d599a8d8b627459de7c0fbe2536c93642b8c09aa576a46c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#r3-first-part-topic-026-supernova-age-correction-and-the-delay-law",
+      "source": "2026/2026-11-30.md",
+      "anchor": "r3-first-part-topic-026-supernova-age-correction-and-the-delay-law",
+      "start_line": 243,
+      "end_line": 251,
+      "title": "R3 first part (topic 0.26): supernova age correction and the delay law",
+      "entry_sha256": "401fed83b6b7179799bd9366dfbd76f8b983d7d4268271a54b865135b0ceb6b6",
       "stream": "research",
       "areas": [
         "research-core"

@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 845. Counts describe records, not accomplishments.
+Indexed entries: 846. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-11-30 | [R3 first part (topic 0.26): supernova age correction and the delay law](2026/2026-11-30.md#r3-first-part-topic-026-supernova-age-correction-and-the-delay-law) (L243) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [R1 (topic 0.26): which "now" is the universe averaged over](2026/2026-11-30.md#r1-topic-026-which-now-is-the-universe-averaged-over) (L233) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Research direction page, draft 2 (draft 1 was wrong)](2026/2026-11-30.md#research-direction-page-draft-2-draft-1-was-wrong) (L223) | research-standards | explicit_stream_and_area |
 | 2026-11-30 | [Topic 0.1: which premises create the galaxy rotation problem](2026/2026-11-30.md#topic-01-which-premises-create-the-galaxy-rotation-problem) (L213) | research-core | explicit_stream_and_area |
