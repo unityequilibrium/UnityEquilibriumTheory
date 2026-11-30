@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1090,
+    "entries": 1091,
     "by_stream": {
       "book-history": 94,
       "operations": 155,
-      "research": 840,
+      "research": 841,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "7eeea06d04528ba3d0036d3e1daecfe51a049191844a0594f0c3fad29b52b7ca",
-      "entries": 18
+      "sha256": "292a85220d4240bc55fbaa358511f001496e9056cd8a3ba53ee4bf7bf2e6d52a",
+      "entries": 19
     },
     {
       "path": "2026-08-14.md",
@@ -22241,9 +22241,29 @@
       "source": "2026/2026-11-30.md",
       "anchor": "wave-gt1-topic-01-energy-budget-of-the-trace-a-galaxy-writes-l1-claim",
       "start_line": 173,
-      "end_line": 181,
+      "end_line": 182,
       "title": "Wave GT1 (topic 0.1): energy budget of the trace a galaxy writes (L1 claim)",
-      "entry_sha256": "8f32df63e617e31b62edc0194ad473018e05ad9543b0d9e4c515ffa77dc0491c",
+      "entry_sha256": "4bdcb4d7ab9c9b2180b6097b76875990cf444b528d9c106eb769b7b0698162d9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#wave-en1-topic-01-entropy-assumptions-that-add-a-pull-l1-claim",
+      "source": "2026/2026-11-30.md",
+      "anchor": "wave-en1-topic-01-entropy-assumptions-that-add-a-pull-l1-claim",
+      "start_line": 183,
+      "end_line": 191,
+      "title": "Wave EN1 (topic 0.1): entropy assumptions that add a pull (L1 claim)",
+      "entry_sha256": "0989eae1974ed3db47e216e714122de09e8514d21578230e8a641a2eb3f351e2",
       "stream": "research",
       "areas": [
         "research-core"

@@ -12,3 +12,10 @@
 ระดับ: C_TRACE_ENERGY_BUDGET → L1_CONSISTENT; ไม่ UET-distinct; สิ่งที่ตกคือการอ่านแบบพลังงาน
 ถัดไป: entropy แบบไหนให้แรงเพิ่ม (คำถามที่ 2 ในแผนที่)
 commit: bcfcec429 (code) + this commit (records)
+
+## 2026-11-30 — Which entropy assumption gives an extra pull? (wave EN1)
+ทำ: ตรวจ 3 ทางจากวงการ (AI เลือก): entropy ตามรูปทรง, อุณหภูมิ de Sitter–Unruh, Verlinde และถามว่าพลังงานมาจาก Λ ได้ไหม
+ผล: เงื่อนไขคือแรงเพิ่มต้อง ∝ √มวล (p = 0.538 ± 0.023); A ได้ ∝ มวล; B ได้ √ แต่ a0 เกิน 7–9 เท่าและชนขอบดาวเสาร์; C ขนาดใกล้แต่ √ มาจากการถืออสมการเป็นสมการ; Λ ในพื้นที่จ่ายไม่พอในรัศมีไม่กี่ Mpc
+ระดับ: C_ENTROPY_EXTRA_PULL → L1_CONSISTENT; ไม่ UET-distinct; ไม่ได้ตัด entropy แบบอื่น
+ถัดไป: ขั้นใดที่ให้ √ โดยไม่ต้องเพิ่มสมมติฐาน หรือพักสายนี้
+commit: 36ab91a95 (code) + this commit (records)

@@ -844,6 +844,15 @@
       "note": "Covers energy traces from the galaxy's own matter only, not an entropy effect. Nearest known theory: Vaidya null dust; Kutschera and Jalocha 2004. Not UET-distinct."
     },
     {
+      "claim_id": "C_ENTROPY_EXTRA_PULL",
+      "statement": "For a static isolated spherical mass, an entropy that depends on geometry only gives an extra pull linear in mass (Tully-Fisher slope 2); taking the excess of the de Sitter-Unruh temperature as inertia gives g = sqrt(g_N^2 + 2 c H_L g_N), the right square root with a0 = 2 c H_L and a constant pull left at high acceleration; Verlinde's elastic response gives g_D^2 = a_M (1/r^2) d(GMr)/dr with a_M = cH/6 but only by taking an inequality as an equality; and the local Lambda energy is smaller than that apparent mass inside a radius of megaparsecs.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_EN1_ENTROPY_EXTRA_PULL"
+      ],
+      "note": "None of the three literature routes fits conservation, the solar system and the author's unforced free fall together. Other entropy assumptions are not excluded. Nearest known theory: Verlinde, Milgrom, Jacobson. Not UET-distinct."
+    },
+    {
       "claim_id": "C_TRACE_IN_RADIATION",
       "statement": "For energy use that conserves energy, the accumulated trace is in matter and radiation and not in the vacuum: in the unimodular route only energy that goes missing (J = div T) is recorded in Lambda, so a conserving burn changes Lambda by exactly zero. In the photon field the trace D (relative entropy from the equal-energy blackbody, the entropy still to be made) is conserved per comoving volume under expansion, although its energy falls as 1/a, and is erased only by thermalisation, as the visibility squared. For a small relative release eps into an early blackbody the record is second order while the reversed-Landauer count Q/T is first order, so the readable fraction is at most r = 0.1945 eps for a mu distortion and 0.550 eps for a y distortion; a dilute late trace such as starlight is nearly all record.",
       "level": "L1_CONSISTENT",
