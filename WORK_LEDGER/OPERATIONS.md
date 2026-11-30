@@ -6,10 +6,12 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 153. Counts describe records, not accomplishments.
+Indexed entries: 155. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-11-30 | [Author's frame added to AGENTS.md](2026/2026-11-30.md#authors-frame-added-to-agentsmd) (L53) | repo-ops | explicit_stream_and_area |
+| 2026-11-30 | [Report: how the author wants UET researched and where AI agents kept going wrong](2026/2026-11-30.md#report-how-the-author-wants-uet-researched-and-where-ai-agents-kept-going-wrong) (L43) | repo-ops | explicit_stream_and_area |
 | 2026-11-29 | [Real external data of the restored topics back in their Data folders (no code)](2026/2026-11-29.md#real-external-data-of-the-restored-topics-back-in-their-data-folders-no-code) (L243) | repo-ops | explicit_stream_and_area |
 | 2026-11-29 | [Research questions and topic structure back for topics 0.0-0.26 (no code restored)](2026/2026-11-29.md#research-questions-and-topic-structure-back-for-topics-00-026-no-code-restored) (L83) | repo-ops | explicit_stream_and_area |
 | 2026-11-29 | [Old docs/topics paths in tools: 6 fixed, 96 scientific scripts blocked by the contract audit](2026/2026-11-29.md#old-docstopics-paths-in-tools-6-fixed-96-scientific-scripts-blocked-by-the-contract-audit) (L63) | repo-ops | explicit_stream_and_area |

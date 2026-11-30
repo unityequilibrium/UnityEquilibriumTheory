@@ -38,6 +38,13 @@ Its old status vocabularies and workflow ladders are replaced.
 0. **Author intent first:** read [`core/AUTHOR_PROPOSITION.md`](core/AUTHOR_PROPOSITION.md) before you interpret UET.
    It replaces earlier AI reconstructions of the author's meaning (for example "open universe" and "learning").
    Label your own interpretations as AI interpretations.
+   **Stay inside the author's frame** (author, 2026-11-30; background: `docs/meta/AUTHOR_METHOD_REPORT_2026-11-30.md`):
+   - UET is a synthesis physics theory built from cited principles, and it is judged as physics. Never reduce it to "just a tool" or "just mathematics", and never offer "tool or new physics" as a choice. The goal is the author's: do not change it when stuck.
+   - Do not use "already exists" or "not different from the field" as the verdict. Check that each principle fits its source's conditions, that they fit together, and where the result holds or fails. Still report honestly that agreement with the field is not evidence for UET over it.
+   - Before work: which of the author's questions is this, and what is gained if the result only matches the field (faster, simpler, wider use, common language)? No answer, no work. A claimed gain must be measured.
+   - Analogies only explain; never model them. Unknown values are research questions: do not guess them (STANDARD §16.6) and do not ask the author for them. Newer author words correct older ones.
+   - If a proposal drops one of the author's ideas, say so before asking for approval.
+   - End with four lines: what was done / good or bad / gain over existing methods / what blocks it (theory, mapping, question or data).
 1. **Evidence levels** (§1): `L0_SPECULATIVE`, `L1_CONSISTENT`, `L2_CONFRONTED`, `L3_REPLICATED`, `FAILED`.
    Do not invent any other status value in new records.
 2. **Zones** (§2): sandbox work is free. Claims must be registered in `docs/standard/claims.json`.
