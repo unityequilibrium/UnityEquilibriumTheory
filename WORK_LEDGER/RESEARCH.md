@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 840. Counts describe records, not accomplishments.
+Indexed entries: 841. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-11-30 | [AGENTS.md: physics before mathematics; commit often, PRs rarely](2026/2026-11-30.md#agentsmd-physics-before-mathematics-commit-often-prs-rarely) (L193) | research-standards | explicit_stream_and_area |
 | 2026-11-30 | [Nine waves registered at L1 (BH2, SC1, KV1, NM1, NL1, RP1, EQ1, GF1, AG1)](2026/2026-11-30.md#nine-waves-registered-at-l1-bh2-sc1-kv1-nm1-nl1-rp1-eq1-gf1-ag1) (L173) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Waves BH2, SC1, KV1, NM1, NL1: code and tests only, not registered](2026/2026-11-30.md#waves-bh2-sc1-kv1-nm1-nl1-code-and-tests-only-not-registered) (L163) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Topic 0.2: field map and wave BH1 (an orbit and its black hole)](2026/2026-11-30.md#topic-02-field-map-and-wave-bh1-an-orbit-and-its-black-hole) (L153) | research-core | explicit_stream_and_area |

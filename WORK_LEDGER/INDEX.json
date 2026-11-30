@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1091,
+    "entries": 1092,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 840,
+      "research": 841,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "8087db6616d2a22dfb4a10249818c8dfa95dde172e3655fab7e5cea44025ef69",
-      "entries": 19
+      "sha256": "1fa52f43aeda26313cb6f5b243f2b053517132c35930675b36481528d9737d21",
+      "entries": 20
     },
     {
       "path": "2026-08-14.md",
@@ -22261,15 +22261,35 @@
       "source": "2026/2026-11-30.md",
       "anchor": "correct-the-labels-of-the-data-restored-in-pr-108",
       "start_line": 183,
-      "end_line": 191,
+      "end_line": 192,
       "title": "Correct the labels of the data restored in PR #108",
-      "entry_sha256": "25a8c3d91efd2980528f790795f3d59854f4d1d32d1b090856a80e4acb20bbab",
+      "entry_sha256": "749835ea48caf9397b4d7d634e1020dfdd566889b66970a26532866681a2dd30",
       "stream": "operations",
       "areas": [
         "repo-ops"
       ],
       "related_streams": [
         "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#agentsmd-physics-before-mathematics-commit-often-prs-rarely",
+      "source": "2026/2026-11-30.md",
+      "anchor": "agentsmd-physics-before-mathematics-commit-often-prs-rarely",
+      "start_line": 193,
+      "end_line": 201,
+      "title": "AGENTS.md: physics before mathematics; commit often, PRs rarely",
+      "entry_sha256": "5a090a940288e76fecfaa9dd83cf6cd1d30834bd9ee9106216f2b6dd95f97054",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],
