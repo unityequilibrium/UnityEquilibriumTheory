@@ -859,7 +859,7 @@
       "evidence": [
         "R_LT1_SHARED_ASH"
       ],
-      "note": "Single-type law is Schink et al. 2019. The added-nutrient lag they published has the form of the store closure, not of the registered layer-3 birth closure: a scope limit on C_L3_SELECTION_FORMAL for starving cells. Predictions A, B and null were frozen before the data of doi 10.64898/2026.05.19.726047 were opened. Not UET-distinct."
+      "note": "Single-type law is Schink et al. 2019. The added-nutrient lag they published has the form of the store closure, not of the registered layer-3 birth closure: a scope limit on C_L3_SELECTION_FORMAL for starving cells. Predictions A, B and null were frozen before the data of doi 10.64898/2026.05.19.726047 were opened, but its abstract, seen first, reports several-fold changes over four decades of ratio, which excludes unlimited growth of A; the ceiling is not predicted, so no Test Card (brief section E, 2026-11-30). Not UET-distinct."
     },
     {
       "claim_id": "C_TRACE_IN_CLOSED_ACTION",

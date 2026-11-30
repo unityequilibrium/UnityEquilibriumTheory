@@ -1,5 +1,11 @@
 # Topic 0.22 update log
 
+## 2026-11-30 - Mixture test stopped before a card (INCONCLUSIVE): AI question design
+
+- Masked look at preprint v2 (author permission): figures only, no data repository, no table of death rates; a caption showed two-sided limits, so the shape is no longer blind.
+- Prediction A without a ceiling contradicts the abstract already seen (several-fold over four decades); B needs an unmeasured recycled fraction. Brief section E; claim note corrected.
+- No evidence against the population law gamma = P/F. Any bounded form must be a new L0 claim on another system (16.4).
+
 ## 2026-11-30 - Wave LT1: persistence on shared ash; two-type predictions frozen before the data (L1)
 
 - Question (topic 0.22): what does layer 3 give for survival on the ash of the dead, alone and in a mixture? Code: `core/03_lanes/persistence/uet_shared_ash.py`, 103 physics tests.
