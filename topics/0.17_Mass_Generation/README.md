@@ -23,6 +23,7 @@ Higgs ให้มวลผ่าน Yukawa แต่ค่า Yukawa และ�
 - **ทำไมยังใช้ไม่ได้:** κ = 1 คือค่าของ SM เอง และ Koide ถูกใส่เข้าไปเอง
 - **ดูงานเดิม:** [0.17_Mass_Generation ที่ tag `archive/legacy-2026-11`](https://github.com/unityequilibrium/UnityEquilibriumTheory/tree/archive/legacy-2026-11/topics/0.17_Mass_Generation) หรือ `git show archive/legacy-2026-11:topics/0.17_Mass_Generation/README.md`
 - **ข้อมูลภายนอกที่ใช้ได้:** `docs/data/external/particle_physics/pdg`
+- **ข้อมูลที่คืนมา 2026-11-29:** 6 ไฟล์ใน `Data/` (ข้อมูลจริงและไฟล์อ้างอิงของงานเดิม ไม่รวมโค้ด ผลลัพธ์ของโมเดล และไฟล์ governance) ยังไม่ได้ตรวจกับแหล่งต้นทางและยังไม่ลงทะเบียนใน `docs/standard/data_manifest.json` ก่อนใช้ใน Test Card ต้องตรวจและลงทะเบียนตาม STANDARD §7
 
 ## จุดเริ่มที่เสนอ (AI)
 
