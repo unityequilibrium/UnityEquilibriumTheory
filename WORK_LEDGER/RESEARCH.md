@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 835. Counts describe records, not accomplishments.
+Indexed entries: 836. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-11-30 | [Topic 0.22: wave LT1, persistence on shared ash, predictions frozen before data](2026/2026-11-30.md#topic-022-wave-lt1-persistence-on-shared-ash-predictions-frozen-before-data) (L113) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Wave MT1: the trace in matter (ash, light and lifetime)](2026/2026-11-30.md#wave-mt1-the-trace-in-matter-ash-light-and-lifetime) (L103) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Topic 0.12: field map and wave VT1 (where the accumulated trace is)](2026/2026-11-30.md#topic-012-field-map-and-wave-vt1-where-the-accumulated-trace-is) (L93) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Wave TB1: one entropy ledger for layer-2 burn and horizon area](2026/2026-11-30.md#wave-tb1-one-entropy-ledger-for-layer-2-burn-and-horizon-area) (L83) | research-core | explicit_stream_and_area |

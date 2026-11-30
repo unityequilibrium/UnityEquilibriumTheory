@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1083,
+    "entries": 1084,
     "by_stream": {
       "book-history": 94,
       "operations": 153,
-      "research": 835,
+      "research": 836,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "ca02554209e1adbf0a5cee7184edb95c1606b5a3d2c61b3e6a6117afa3ec5844",
-      "entries": 11
+      "sha256": "06c530ef9f37568098a7fc4a0d4c494b32cd4b6e2dca315f924b166aaed45a62",
+      "entries": 12
     },
     {
       "path": "2026-08-14.md",
@@ -22101,9 +22101,29 @@
       "source": "2026/2026-11-30.md",
       "anchor": "wave-mt1-the-trace-in-matter-ash-light-and-lifetime",
       "start_line": 103,
-      "end_line": 111,
+      "end_line": 112,
       "title": "Wave MT1: the trace in matter (ash, light and lifetime)",
-      "entry_sha256": "f176a0a577c7634aff70305077f44623c918500b0423c8ad36e53ea365b35877",
+      "entry_sha256": "73a705a1a5ec77dc5fefccc829a26a12ac67a04b3edf68d5492cee86093cd1c2",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#topic-022-wave-lt1-persistence-on-shared-ash-predictions-frozen-before-data",
+      "source": "2026/2026-11-30.md",
+      "anchor": "topic-022-wave-lt1-persistence-on-shared-ash-predictions-frozen-before-data",
+      "start_line": 113,
+      "end_line": 121,
+      "title": "Topic 0.22: wave LT1, persistence on shared ash, predictions frozen before data",
+      "entry_sha256": "6d086c1cc26a61b2a5035ee80429de695cf73f62bcaf9bfc96e779ed2fdd1f37",
       "stream": "research",
       "areas": [
         "research-core"

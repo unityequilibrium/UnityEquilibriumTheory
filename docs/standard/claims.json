@@ -853,6 +853,15 @@
       "note": "Joins layer 2 (VT1, R3) and layer 3 (N = b tau) through the spent store. Reproduces the factors of Fukugita and Peebles 2004, who already compared cosmic ash and light; no Test Card. Not UET-distinct."
     },
     {
+      "claim_id": "C_SHARED_ASH",
+      "statement": "After the supply stops, living structures that recycle the ash of their dead lose stock only by burning, so one type decays exponentially at gamma = P/F with F the recycled store per structure, where structures without sharing would each last exactly F/P. Two types on one ash pool in the store closure obey: the type with the lower R = P/c stops dying and the other dies at gamma_2 (1 + (c_1/c_2) N_1/N_2) up to a ceiling, so lowest R* wins in a closed system and the loser is its resource; the birth closure of the registered layer 3 gives a saturating rate instead, and no sharing gives a constant one.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_LT1_SHARED_ASH"
+      ],
+      "note": "Single-type law is Schink et al. 2019. The added-nutrient lag they published has the form of the store closure, not of the registered layer-3 birth closure: a scope limit on C_L3_SELECTION_FORMAL for starving cells. Predictions A, B and null were frozen before the data of doi 10.64898/2026.05.19.726047 were opened. Not UET-distinct."
+    },
+    {
       "claim_id": "C_TRACE_IN_CLOSED_ACTION",
       "statement": "In one closed action (a writer, a shared medium made by mass, a later system) the author's trace has all five properties he asked for: the energy a system uses is written into the medium at the impedance rate Gamma = Z / M1 with total energy conserved, it reaches a later system only after d / c, reading it does not push the writer before the round trip 2 d / c, and against a thermal background only r(x) = ln(1 + x) / x of the Landauer count x / ln 2 of written bits is readable (x = E / k_B T).",
       "level": "L1_CONSISTENT",
