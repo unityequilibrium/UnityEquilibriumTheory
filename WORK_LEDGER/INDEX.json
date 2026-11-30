@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1079,
+    "entries": 1080,
     "by_stream": {
       "book-history": 94,
       "operations": 153,
-      "research": 831,
+      "research": 832,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "cd75911ea41d6b6cc843744e18266f4ae254a529c350775f530b9c24e3a878ad",
-      "entries": 7
+      "sha256": "b7d4ab7744ffe6c247cd88fa5523b908d4200ce9d84aacde3b47e424232e4458",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -22021,12 +22021,32 @@
       "source": "2026/2026-11-30.md",
       "anchor": "standard-section-166-no-guessing-author-approval",
       "start_line": 63,
-      "end_line": 71,
+      "end_line": 72,
       "title": "STANDARD section 16.6: no guessing (author approval)",
-      "entry_sha256": "25bb134fe493063cba950a4416737e353cf0e799e20c8e6c7e9201bee2962502",
+      "entry_sha256": "a52c154dc5a37435dd1745587d9ceca74fc4ac3f2d7fe93927300fade26e7380",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#synthesis-trunk-and-the-26-topic-questions",
+      "source": "2026/2026-11-30.md",
+      "anchor": "synthesis-trunk-and-the-26-topic-questions",
+      "start_line": 73,
+      "end_line": 81,
+      "title": "Synthesis trunk and the 26 topic questions",
+      "entry_sha256": "f90482c45a27bbae89d9e8386d594df21840b2a9fcc875f41d952da9c495f4b7",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"

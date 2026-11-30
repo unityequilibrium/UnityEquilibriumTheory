@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-11-30 - Synthesis audit part 7: the thermodynamics-of-spacetime trunk and the 26 topics
+
+- Question: what source joins the author's thermodynamics to space, and how does each topic's problem attach to it? `SYNTHESIS_AUDIT.md` part 7.
+- Finding: Jacobson (1995), a pillar of topic 0.13 in January 2026, was dropped from the core; verdict C2 ("no theory for space receiving heat") was incomplete. Sources P13-P17 with conditions; conflicts K1-K4.
+- Number: matter-side over space-side bit count u = hbar c/(2 pi R k T) = 9.1e-17 for the Sun, 1 for a Schwarzschild hole (arithmetic, not a test).
+- Topics: 10 attach directly, 6 through layers 2-3, 9 have no route yet, 3 integrate or check. No claim or card. Next: wave TB1 (layer 2 to 1 without psi).
+
 ## 2026-11-29 — Literature map: global O(2) Goldstone through Higgs mixing (author choice)
 ทำ: ผู้เขียนเลือก "Separate scalar + mixing"; แผนที่ (core/03_lanes/scalar_tensor/GOLDSTONE_HIGGS_PORTAL_MAP_2026-11-29.md) จาก Weinberg 2013 และงานที่ทดสอบต่อ (LHC, SN 1987A, ดาวนิวตรอน) กับ N_eff ล่าสุด
 ผล: v2 ระดับ tree = Higgs-dilaton + Higgs portal ของ Weinberg ไม่มีข้อจำกัดเพิ่ม; ΔN_eff < 0.107 (Goldstein & Hill 2026) ตัด 0.39 ของ Weinberg; Goldstone ต้องหลุดสมดุลก่อน QCD (g* > 37.8), ΔN_eff ≥ 0.027 ถ้าเคยอยู่ในสมดุล
