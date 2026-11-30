@@ -5,10 +5,10 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1063,
+    "entries": 1064,
     "by_stream": {
       "book-history": 94,
-      "operations": 155,
+      "operations": 156,
       "research": 813,
       "review": 1
     },
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "5ec40d0b82db830c1c31ee56183c8baf23c7ceee30fb5cddd9c935707dc6b842",
-      "entries": 2
+      "sha256": "509aeaf885e84b47ccdbcc6cc740b9d1e53b99cc40e08175daae19baa24fe09c",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -21701,9 +21701,29 @@
       "source": "2026/2026-11-30.md",
       "anchor": "authors-frame-added-to-agentsmd",
       "start_line": 13,
-      "end_line": 21,
+      "end_line": 22,
       "title": "Author's frame added to AGENTS.md",
-      "entry_sha256": "de165760f42f86ab9851d256289684ef7ae3f088a7e53500e82a5add6aecb832",
+      "entry_sha256": "24c1f48997979fbb1eabead8f1a2ad2ed0fb5acc9c5c385028c24bff17b070a2",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#correct-the-labels-of-the-data-restored-in-pr-108",
+      "source": "2026/2026-11-30.md",
+      "anchor": "correct-the-labels-of-the-data-restored-in-pr-108",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "Correct the labels of the data restored in PR #108",
+      "entry_sha256": "25a8c3d91efd2980528f790795f3d59854f4d1d32d1b090856a80e4acb20bbab",
       "stream": "operations",
       "areas": [
         "repo-ops"
