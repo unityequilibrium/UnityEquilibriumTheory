@@ -26,6 +26,7 @@ uet_history/** linguist-documentation
 /docs/data/external/gravity/solar_mass_loss/t006_solar_mass_loss.csv -text
 /docs/data/external/ecology/tilman1977_chemostat/tilman1977_chemostat.csv -text
 /docs/data/external/astronomy/white_dwarf_lf/hu2007_sdss_da_wd_lf.csv -text
+/docs/data/external/astronomy/white_dwarf_lf/obrien2024_40pc_tablea1.tsv -text -whitespace
 /docs/data/external/nuclear/u234_half_life/u234_half_life.csv -text
 # AnAge Build 15 raw download keeps its CRLF bytes (hash-locked in the data manifest).
 /docs/data/external/biology/anage/anage_build15_data.txt -text -whitespace

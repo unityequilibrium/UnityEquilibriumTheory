@@ -1,5 +1,12 @@
 # Topic 0.23 update log
 
+## 2026-11-30 - T043 drafted: blind slope test on the 40 pc per-star catalogue (DRAFT, not run)
+
+- Question: does the T008 slope 2/7 hold in the Gaia 40 pc sample? Brief: `Doc/PROPOSAL_BLIND_WD_40PC_CATALOGUE_2026-11-30.md`, committed before the download.
+- Data: 1078 rows, 27 without Teff, logg or Mass; at least 100 stars in range (yes). No star value or slope seen.
+- Expected power: at N = 100 a true slope of 0.286 passes with probability 0.96, a true 0.20 with 0.20. Not UET-distinct.
+- Next: author approval of T043, then one run.
+
 ## 2026-11-30 - Blind abundance-law test: stopped at B4, INCONCLUSIVE, no data opened
 
 - Question: does O'Brien et al. 2024 publish a 40 pc luminosity-function table with at least 8 bins in Mbol 6.0-13.5?

@@ -1,0 +1,42 @@
+{
+  "schema": "uet-test-card-v2",
+  "test_id": "T043",
+  "status": "DRAFT",
+  "claim_id": "C_T008_WHITE_DWARF_COOLING_ABUNDANCE",
+  "theory_card": {
+    "card_id": "UET_PARENT",
+    "version": 1
+  },
+  "hypothesis": "The slope 2/7 of the T008 claim (burn law P ~ F^(7/2) from Mestel cooling, A4 lifetime, abundance law N = b tau with constant b) holds for the volume-complete Gaia 40 pc white dwarf sample of O'Brien et al. 2024.",
+  "observable": {
+    "quantity": "maximum-likelihood slope s of log10 Phi versus Mbol, Mbol from Teff, logg and Mass of each star",
+    "unit": "dex per magnitude",
+    "domain": "white dwarfs within 40 pc, all spectral types, 6.0 <= Mbol < 13.5"
+  },
+  "test_kind": "BLIND_PREDICTION",
+  "data_sources": [
+    {
+      "data_id": "OBRIEN2024_WD_40PC_TABLEA1",
+      "role": "HOLDOUT",
+      "exposure": "UNSEEN"
+    }
+  ],
+  "prediction_method": {
+    "script": "core/03_lanes/persistence/t043_white_dwarf_40pc_slope.py",
+    "description": "Predicted slope 0.4 (n-1)/n with n = 3.5 from uet_path_a_models.py. Observed slope: L = 4 pi sigma (G M/g) Teff^4, Mbol = 4.74 - 2.5 log10(L/Lsun), truncated-exponential maximum likelihood; Fisher error reported only."
+  },
+  "free_parameters": [],
+  "fixed_parameters": [
+    "Mestel exponent 7/2 (as T008)",
+    "constant formation rate b (as T008)",
+    "Mbol range 6.0-13.5 (as T008)",
+    "uncorrected Teff, logg, Mass; rows missing any are dropped (AI choice)",
+    "all spectral types, no binary correction, no volume weights (AI choice)",
+    "unbinned truncated-exponential maximum likelihood (AI choice)",
+    "minimum 100 stars in range (AI choice)"
+  ],
+  "pass_criterion": "PASS if at least 100 stars are in range, s > 0 and |log10((2/7)/s)| <= 0.1.",
+  "fail_criterion": "FAIL if at least 100 stars are in range and (s <= 0 or |log10((2/7)/s)| > 0.3). INCONCLUSIVE otherwise.",
+  "drafted_by": "claude",
+  "note": "Brief: topics/0.23_Unity_Scale_Link/Doc/PROPOSAL_BLIND_WD_40PC_CATALOGUE_2026-11-30.md. Disclosure: a blind replication, not UET-distinct (2/7 is Mestel's result; no power to separate UET from the field's cooling models). The drafter knows the Hu 2007 slope 0.320 and the general shape of the white dwarf luminosity function and expects PASS; no value in this catalogue was seen, only row counts, missing cells and that at least 100 stars are in range. Some stars may also be in the Hu 2007 sample. T008 used a published slope, so the estimator here is new. Reported, not deciding: DA only, Teffc and Massc, range 7.0-12.0."
+}

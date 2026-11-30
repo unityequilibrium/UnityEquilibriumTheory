@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1072,
+    "entries": 1073,
     "by_stream": {
       "book-history": 94,
       "operations": 152,
-      "research": 825,
+      "research": 826,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "0778abb448e8d366ac7db62ac2d8c92d0af75043dd6fb1584bc100c061520b85",
-      "entries": 1
+      "sha256": "3e32cb733c89a3692ed1c40541f86d9d5f72e1c6edfde32c73de4e93f3605398",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -21881,9 +21881,29 @@
       "source": "2026/2026-11-30.md",
       "anchor": "blind-abundance-law-test-stopped-at-the-data-shape-check-inconclusive-no-data-opened",
       "start_line": 3,
-      "end_line": 11,
+      "end_line": 12,
       "title": "Blind abundance-law test: stopped at the data-shape check (INCONCLUSIVE, no data opened)",
-      "entry_sha256": "d17d67822fdde9a6e04df08dfe2cd92f2d2371daa67dd578eb24656ec4713e2f",
+      "entry_sha256": "27feaa6a180c284ebc4fcb894ebaac5fc54e3d5c9d49addb71ba84e6fdd9b29b",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#t043-drafted-white-dwarf-slope-test-on-the-gaia-40-pc-per-star-catalogue-not-run",
+      "source": "2026/2026-11-30.md",
+      "anchor": "t043-drafted-white-dwarf-slope-test-on-the-gaia-40-pc-per-star-catalogue-not-run",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "T043 drafted: white dwarf slope test on the Gaia 40 pc per-star catalogue (not run)",
+      "entry_sha256": "01db509ba99f4d086906c9ee277dfff5d170238c0ed08970c6908809b20e61c4",
       "stream": "research",
       "areas": [
         "research-standards"
