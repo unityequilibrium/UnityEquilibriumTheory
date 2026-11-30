@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1080,
+    "entries": 1081,
     "by_stream": {
       "book-history": 94,
       "operations": 153,
-      "research": 832,
+      "research": 833,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "b7d4ab7744ffe6c247cd88fa5523b908d4200ce9d84aacde3b47e424232e4458",
-      "entries": 8
+      "sha256": "4bb684ad9b0e95bb2537381b3a7b871f3aef4206328877839006cbadb24eee2f",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -22041,9 +22041,29 @@
       "source": "2026/2026-11-30.md",
       "anchor": "synthesis-trunk-and-the-26-topic-questions",
       "start_line": 73,
-      "end_line": 81,
+      "end_line": 82,
       "title": "Synthesis trunk and the 26 topic questions",
-      "entry_sha256": "f90482c45a27bbae89d9e8386d594df21840b2a9fcc875f41d952da9c495f4b7",
+      "entry_sha256": "94b8f00a866fcc2dd03a00d7457a718bc11a460d91be69a6cadf8ae29993dd9d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#wave-tb1-one-entropy-ledger-for-layer-2-burn-and-horizon-area",
+      "source": "2026/2026-11-30.md",
+      "anchor": "wave-tb1-one-entropy-ledger-for-layer-2-burn-and-horizon-area",
+      "start_line": 83,
+      "end_line": 91,
+      "title": "Wave TB1: one entropy ledger for layer-2 burn and horizon area",
+      "entry_sha256": "4c05b45721bb9dd941393d5b68d96c61569c1714d48a21127c250eb1d653c4b5",
       "stream": "research",
       "areas": [
         "research-core"

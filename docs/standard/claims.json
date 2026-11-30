@@ -826,6 +826,15 @@
       "note": "Derivation and numerical check; the functional form is an AI choice, the channel is the author's. Nearest known theory: niche construction, facilitation in succession, plant-soil feedback and alternative stable states. UET-specific only if w is tied to energy use (bits per joule), which is not yet tested."
     },
     {
+      "claim_id": "C_HORIZON_LEDGER",
+      "statement": "When the environment of layer 2 is a causal horizon, the layer-2 burn and the horizon area share one entropy ledger without the response scalar psi: on a uniformly accelerated trajectory the vacuum is the ohmic bath that layer 2 assumed (T = a/2pi, gamma = lam^2/4pi for every a), the burn is P = T sigma = -dF/dt with sigma = d/dt (S_sys + A/4G), and over a process the relative entropy lost equals Delta S_sys + Delta A/4G to first order in G. The area records heat, not burn (Delta A/4G = Q/T = int sigma dt - Delta S_sys), so the reversed-Landauer count P/(T ln 2) equals the area count only if the system's entropy does not change, and only at the horizon's temperature: heat left in an ordinary bath at T_b a distance l from a horizon gives an area count l/l_T times the bath count, l_T = hbar c/(2 pi k T_b).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TB1_HORIZON_LEDGER"
+      ],
+      "note": "Joins layer 1 (GR limit) and layer 2 for author points 2 and 7; restricts point 8. Uses the Einstein equation, does not derive it or Lambda. Does not cover ordinary dissipative structures (stars, cells) or layer 3. Seven-mutation check passed. Not UET-distinct. Mapping is an AI choice from the cited sources."
+    },
+    {
       "claim_id": "C_TRACE_IN_CLOSED_ACTION",
       "statement": "In one closed action (a writer, a shared medium made by mass, a later system) the author's trace has all five properties he asked for: the energy a system uses is written into the medium at the impedance rate Gamma = Z / M1 with total energy conserved, it reaches a later system only after d / c, reading it does not push the writer before the round trip 2 d / c, and against a thermal background only r(x) = ln(1 + x) / x of the Landauer count x / ln 2 of written bits is readable (x = E / k_B T).",
       "level": "L1_CONSISTENT",

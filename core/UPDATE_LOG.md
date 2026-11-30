@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-11-30 - Wave TB1: layer-2 burn and horizon area are one ledger, for horizons only (L1)
+
+- Question: do P = T sigma (layer 2) and the area of space share one entropy account, without psi? Code: `core/03_lanes/open_system/uet_horizon_ledger.py`, 136 physics tests.
+- Derived: sigma = d/dt(S_sys + A/4G); the accelerated vacuum is the ohmic bath layer 2 assumed (T = a/2pi). Claim C_HORIZON_LEDGER at L1.
+- Limits: area counts heat, not burn; only at the horizon temperature (l_T = 1.2 um at 300 K); finite holes 1 + Q/2M; shear separate. Not UET-distinct.
+- Synthesis audit 7.8. Next: where an ordinary structure's trace is counted (topics 0.12 and 0.2).
+
 ## 2026-11-30 - Synthesis audit part 7: the thermodynamics-of-spacetime trunk and the 26 topics
 
 - Question: what source joins the author's thermodynamics to space, and how does each topic's problem attach to it? `SYNTHESIS_AUDIT.md` part 7.

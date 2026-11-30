@@ -29,6 +29,13 @@
   declared historical gaps. Only then seek publication approval; no push/PR/merge
   performed during this preparation. Original worktree and463old statuses preserved.
 
+## 2026-11-30 - Wave TB1: layer-2 burn and horizon area are one ledger, for horizons only (L1)
+
+- Question: do P = T sigma (layer 2) and the area of space share one entropy account, without psi? Code: `core/03_lanes/open_system/uet_horizon_ledger.py`, 136 physics tests.
+- Derived: sigma = d/dt(S_sys + A/4G); the accelerated vacuum is the ohmic bath layer 2 assumed (T = a/2pi). Claim C_HORIZON_LEDGER at L1.
+- Limits: area counts heat, not burn; only at the horizon temperature (l_T = 1.2 um at 300 K); finite holes 1 + Q/2M; shear separate. Not UET-distinct.
+- Next: where an ordinary structure's trace is counted (topics 0.12 and 0.2).
+
 ## 2026-10-26 - BaTiO3 B1-B3: static potential and measurement correspondence
 
 - Scope/area: research-core, secondary result-artifacts. Completed the approved

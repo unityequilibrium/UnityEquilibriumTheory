@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 832. Counts describe records, not accomplishments.
+Indexed entries: 833. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-11-30 | [Wave TB1: one entropy ledger for layer-2 burn and horizon area](2026/2026-11-30.md#wave-tb1-one-entropy-ledger-for-layer-2-burn-and-horizon-area) (L83) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Synthesis trunk and the 26 topic questions](2026/2026-11-30.md#synthesis-trunk-and-the-26-topic-questions) (L73) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [STANDARD section 16.6: no guessing (author approval)](2026/2026-11-30.md#standard-section-166-no-guessing-author-approval) (L63) | research-standards | explicit_stream_and_area |
 | 2026-11-30 | [Correction to stress test 17 after the author's objection](2026/2026-11-30.md#correction-to-stress-test-17-after-the-authors-objection) (L53) | research-core | explicit_stream_and_area |
