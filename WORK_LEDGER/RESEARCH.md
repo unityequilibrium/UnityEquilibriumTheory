@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 842. Counts describe records, not accomplishments.
+Indexed entries: 843. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-11-30 | [Topic 0.1: which premises create the galaxy rotation problem](2026/2026-11-30.md#topic-01-which-premises-create-the-galaxy-rotation-problem) (L213) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [One-page draft of the main logic](2026/2026-11-30.md#one-page-draft-of-the-main-logic) (L203) | research-standards | explicit_stream_and_area |
 | 2026-11-30 | [AGENTS.md: physics before mathematics; commit often, PRs rarely](2026/2026-11-30.md#agentsmd-physics-before-mathematics-commit-often-prs-rarely) (L193) | research-standards | explicit_stream_and_area |
 | 2026-11-30 | [Nine waves registered at L1 (BH2, SC1, KV1, NM1, NL1, RP1, EQ1, GF1, AG1)](2026/2026-11-30.md#nine-waves-registered-at-l1-bh2-sc1-kv1-nm1-nl1-rp1-eq1-gf1-ag1) (L173) | research-core | explicit_stream_and_area |

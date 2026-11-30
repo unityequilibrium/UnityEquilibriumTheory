@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1093,
+    "entries": 1094,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 842,
+      "research": 843,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "9a730303d40baf3e87e02da7d4c28df26141e985ff6dda1014bb7a183ebab0c9",
-      "entries": 21
+      "sha256": "d8433082f7446576224a8f93d5d8872e60b3292d898fe86779c32a3d5726d352",
+      "entries": 22
     },
     {
       "path": "2026-08-14.md",
@@ -22301,12 +22301,32 @@
       "source": "2026/2026-11-30.md",
       "anchor": "one-page-draft-of-the-main-logic",
       "start_line": 203,
-      "end_line": 211,
+      "end_line": 212,
       "title": "One-page draft of the main logic",
-      "entry_sha256": "56f7fbc29bd8e7c269685a38a48f68e4ac271c7b498e9b7e5662c53fb380ff9e",
+      "entry_sha256": "751db203d9f3d7b087c4ac3502192f76a23fb4c3e5832f23249cafb372329d6c",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#topic-01-which-premises-create-the-galaxy-rotation-problem",
+      "source": "2026/2026-11-30.md",
+      "anchor": "topic-01-which-premises-create-the-galaxy-rotation-problem",
+      "start_line": 213,
+      "end_line": 221,
+      "title": "Topic 0.1: which premises create the galaxy rotation problem",
+      "entry_sha256": "2b0e4def13f4ff5c47c9e09513051cf9dd8f518f8c265e0b6d62da2f83d03324",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"
