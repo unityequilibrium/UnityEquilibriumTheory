@@ -1,5 +1,12 @@
 # Topic 0.23 update log
 
+## 2026-11-30 - T043 run: PASS, close to the limit
+
+- Result: slope 0.2300 +/- 0.0143 (372 stars) against 2/7 = 0.2857; |log10| = 0.0942, PASS limit 0.1. `R_T043_WHITE_DWARF_40PC`, recorded at L1.
+- Limit: 3.9 sampling sigma below 2/7; the ratio rule is looser than the data. DA only (not deciding) 0.2114 +/- 0.0154 would be INCONCLUSIVE.
+- Cause of the offset: not determined; a rise in recent star formation has the right sign and was not tested. Not UET-distinct.
+- Next: author decides the level of the result.
+
 ## 2026-11-30 - T043 drafted: blind slope test on the 40 pc per-star catalogue (DRAFT, not run)
 
 - Question: does the T008 slope 2/7 hold in the Gaia 40 pc sample? Brief: `Doc/PROPOSAL_BLIND_WD_40PC_CATALOGUE_2026-11-30.md`, committed before the download.

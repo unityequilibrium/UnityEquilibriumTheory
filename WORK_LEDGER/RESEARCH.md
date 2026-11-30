@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 826. Counts describe records, not accomplishments.
+Indexed entries: 827. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-11-30 | [T043 approved and run: PASS, close to the limit (recorded at L1)](2026/2026-11-30.md#t043-approved-and-run-pass-close-to-the-limit-recorded-at-l1) (L23) | research-standards | explicit_stream_and_area |
 | 2026-11-30 | [T043 drafted: white dwarf slope test on the Gaia 40 pc per-star catalogue (not run)](2026/2026-11-30.md#t043-drafted-white-dwarf-slope-test-on-the-gaia-40-pc-per-star-catalogue-not-run) (L13) | research-standards | explicit_stream_and_area |
 | 2026-11-30 | [Blind abundance-law test: stopped at the data-shape check (INCONCLUSIVE, no data opened)](2026/2026-11-30.md#blind-abundance-law-test-stopped-at-the-data-shape-check-inconclusive-no-data-opened) (L3) | research-standards | explicit_stream_and_area |
 | 2026-11-29 | [Blind abundance-law test brief: T008 slope against the Gaia 40 pc sample (no data opened)](2026/2026-11-29.md#blind-abundance-law-test-brief-t008-slope-against-the-gaia-40-pc-sample-no-data-opened) (L233) | research-standards | explicit_stream_and_area |

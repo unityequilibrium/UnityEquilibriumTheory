@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1074,
+    "entries": 1075,
     "by_stream": {
       "book-history": 94,
       "operations": 153,
-      "research": 826,
+      "research": 827,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "3e32cb733c89a3692ed1c40541f86d9d5f72e1c6edfde32c73de4e93f3605398",
-      "entries": 2
+      "sha256": "6f29c74cb1a6262a8080965b34644e4571354512136aa0e29d5268cb26301a0f",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -21921,9 +21921,29 @@
       "source": "2026/2026-11-30.md",
       "anchor": "t043-drafted-white-dwarf-slope-test-on-the-gaia-40-pc-per-star-catalogue-not-run",
       "start_line": 13,
-      "end_line": 21,
+      "end_line": 22,
       "title": "T043 drafted: white dwarf slope test on the Gaia 40 pc per-star catalogue (not run)",
-      "entry_sha256": "01db509ba99f4d086906c9ee277dfff5d170238c0ed08970c6908809b20e61c4",
+      "entry_sha256": "8d8eec00c132bd82cdef4d7efd118c16db7cc60c0e17a2cb0539fe82eb4ceb8a",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#t043-approved-and-run-pass-close-to-the-limit-recorded-at-l1",
+      "source": "2026/2026-11-30.md",
+      "anchor": "t043-approved-and-run-pass-close-to-the-limit-recorded-at-l1",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "T043 approved and run: PASS, close to the limit (recorded at L1)",
+      "entry_sha256": "efb291e2938e147fff0afe542fa7db1c4be1e9830c476ce8c5d35dcc20845309",
       "stream": "research",
       "areas": [
         "research-standards"
