@@ -1,5 +1,12 @@
 # Topic 0.23 update log
 
+## 2026-11-30 - Stress test 17: no author idea passes the distinct-number screen
+
+- Question: which idea in AUTHOR_PROPOSITION fixes a number itself, differs from the field, and has deciding data? Note: `Doc/STRESS_17_IDEAS_WITH_A_DISTINCT_NUMBER.md`.
+- Result: none of 19 rows. Most give the field's number; the rest need a value the author did not set, and the values the AI filled in conflict with published data.
+- New derivation: a linear drag against space at rate Gamma shrinks any orbit at 2 Gamma whatever the rest frame; MESSENGER gives Gamma < 4.1e-14 per year (not an ephemeris refit), 1,400 times below sqrt(Omega_L) H0.
+- State: synthesis framework, no UET-distinct prediction. No claim, no card. Next: author chooses one of section 5.
+
 ## 2026-11-30 - T043 result approved at L2 by the author
 
 - `R_T043_WHITE_DWARF_40PC` is L2 with its limits (3.9 sigma below 2/7; DA only INCONCLUSIVE); linked to `C_T008_WHITE_DWARF_COOLING_ABUNDANCE`, whose level and statement are unchanged. Not L3.
