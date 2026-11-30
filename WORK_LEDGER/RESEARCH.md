@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 838. Counts describe records, not accomplishments.
+Indexed entries: 839. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-11-30 | [Waves BH2, SC1, KV1, NM1, NL1: code and tests only, not registered](2026/2026-11-30.md#waves-bh2-sc1-kv1-nm1-nl1-code-and-tests-only-not-registered) (L163) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Topic 0.2: field map and wave BH1 (an orbit and its black hole)](2026/2026-11-30.md#topic-02-field-map-and-wave-bh1-an-orbit-and-its-black-hole) (L153) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Topic 0.22: mixture test stopped before a Test Card](2026/2026-11-30.md#topic-022-mixture-test-stopped-before-a-test-card) (L123) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Topic 0.22: wave LT1, persistence on shared ash, predictions frozen before data](2026/2026-11-30.md#topic-022-wave-lt1-persistence-on-shared-ash-predictions-frozen-before-data) (L113) | research-core | explicit_stream_and_area |

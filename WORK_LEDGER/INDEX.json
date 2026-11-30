@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1088,
+    "entries": 1089,
     "by_stream": {
       "book-history": 94,
       "operations": 155,
-      "research": 838,
+      "research": 839,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "8534a064002566a1415b006ddc5032b4d6126c17c19d2a2992a6cc60bc2d04bb",
-      "entries": 16
+      "sha256": "6523eef01d6b39b1cf37124274a9349672adce23d34d126ef2d71601f7183138",
+      "entries": 17
     },
     {
       "path": "2026-08-14.md",
@@ -22201,9 +22201,29 @@
       "source": "2026/2026-11-30.md",
       "anchor": "topic-02-field-map-and-wave-bh1-an-orbit-and-its-black-hole",
       "start_line": 153,
-      "end_line": 161,
+      "end_line": 162,
       "title": "Topic 0.2: field map and wave BH1 (an orbit and its black hole)",
-      "entry_sha256": "f0099adcc2d9f088c93cdc400f7265dea5d0f1d3e6109ebe74cacbec69c757cc",
+      "entry_sha256": "892fb951eb45b7a8d9f3b1682afe1c126e96471c45819f7c634d1b0ea1497b5e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#waves-bh2-sc1-kv1-nm1-nl1-code-and-tests-only-not-registered",
+      "source": "2026/2026-11-30.md",
+      "anchor": "waves-bh2-sc1-kv1-nm1-nl1-code-and-tests-only-not-registered",
+      "start_line": 163,
+      "end_line": 171,
+      "title": "Waves BH2, SC1, KV1, NM1, NL1: code and tests only, not registered",
+      "entry_sha256": "793e0ecd1b6c39fac314968f701cb73b0f695d43e9ea28768bfca4f3f03a233d",
       "stream": "research",
       "areas": [
         "research-core"
