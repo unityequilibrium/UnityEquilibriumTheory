@@ -167,6 +167,7 @@ Test criteria were committed and approved before each comparison. None of these 
 | T006 | The Sun's mass loss (gravity) | L2 PASS: −8.76×10⁻¹⁴/yr calculated vs −6.13×10⁻¹⁴/yr MESSENGER, z = 1.48 |
 | T007 | Diatom chemostats (ecology) | L2 PASS: Si/P boundaries 86.9 and 6.2 vs about 80 and 6 observed |
 | T008 | White dwarf luminosity function (astronomy) | L2 PASS: slope 0.286 calculated vs 0.320 observed |
+| T043 | Same slope, blind, in the Gaia 40 pc white dwarfs (astronomy) | L2 PASS, close to the limit: 0.286 calculated vs 0.230 ± 0.014 observed, 3.9σ apart; DA stars only would be INCONCLUSIVE |
 | T009 | ²³⁸U–²³⁴U decay chain (nuclear) | L2 PASS: half-life 245,670 ± 260 yr from abundances vs 244,900 ± 1,340 yr measured |
 | T010 | GW170817: gravitational waves and light from one event (gravity) | L2 PASS: same speed within the bound −3×10⁻¹⁵ to +7×10⁻¹⁶ |
 | T011 | Pulsating stars in binaries (astronomy) | L2 PASS: timing delay equals light-travel age from the orbit, ratio 1.006 and 1.021 |

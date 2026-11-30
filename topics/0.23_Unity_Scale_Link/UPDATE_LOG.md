@@ -1,5 +1,9 @@
 # Topic 0.23 update log
 
+## 2026-11-30 - T043 result approved at L2 by the author
+
+- `R_T043_WHITE_DWARF_40PC` is L2 with its limits (3.9 sigma below 2/7; DA only INCONCLUSIVE); linked to `C_T008_WHITE_DWARF_COOLING_ABUNDANCE`, whose level and statement are unchanged. Not L3.
+
 ## 2026-11-30 - T043 run: PASS, close to the limit
 
 - Result: slope 0.2300 +/- 0.0143 (372 stars) against 2/7 = 0.2857; |log10| = 0.0942, PASS limit 0.1. `R_T043_WHITE_DWARF_40PC`, recorded at L1.

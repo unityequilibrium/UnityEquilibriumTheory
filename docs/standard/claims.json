@@ -271,9 +271,10 @@
       "statement": "The burn-law lifetime of a passive burner (P ~ F^(7/2), Mestel cooling) plus the abundance law reproduces the slope of the SDSS white dwarf luminosity function: predicted 2/7 = 0.286 against observed 0.320 per magnitude (|log10| = 0.049).",
       "level": "L2_CONFRONTED",
       "evidence": [
-        "R_T008_WHITE_DWARF_LF"
+        "R_T008_WHITE_DWARF_LF",
+        "R_T043_WHITE_DWARF_40PC"
       ],
-      "note": "Path-A test in astronomy. L2 approved by the author on 2026-11-10."
+      "note": "Path-A test in astronomy. L2 approved by the author on 2026-11-10. Blind repeat T043 (Gaia 40 pc, 2026-11-30): slope 0.230 +/- 0.014, PASS close to the limit (|log10| 0.094 of 0.1), 3.9 sampling sigma below 2/7; DA stars only would be INCONCLUSIVE; cause of the offset not determined. Not L3."
     },
     {
       "claim_id": "C_T009_DECAY_CHAIN_ABUNDANCE",
