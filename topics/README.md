@@ -14,7 +14,8 @@ have their folders again with the five pillars (`Code/`, `Data/`, `Doc/`, `Ref/`
 and a `README.md` that states the question, the open problem in the field, the author's explanation where one exists,
 what the old work did and why it is not evidence, and a link to the old work. The old code was not restored: it will be
 rewritten from the core equations. The full list of questions is in [`RESEARCH_AGENDA.md`](./RESEARCH_AGENDA.md).
-The real external data and reference files of the old work (175 files in 19 topics) are back in each topic's `Data/`.
+**Corrected 2026-11-30:** these files were first described as real external data; some are not (see `docs/meta/RESTORED_DATA_AUDIT_2026-11-30.md`).
+The data and reference files of the old work (175 files in 19 topics) are back in each topic's `Data/`.
 They are not yet checked against their sources or registered in `docs/standard/data_manifest.json`: check and register them (STANDARD §7) before any Test Card uses them.
 
 ## Topics with Standard v2 work

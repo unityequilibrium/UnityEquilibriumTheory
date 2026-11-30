@@ -5,10 +5,10 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1090,
+    "entries": 1091,
     "by_stream": {
       "book-history": 94,
-      "operations": 155,
+      "operations": 156,
       "research": 840,
       "review": 1
     },
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "0849c12bda24be3ef5107a0ac204d29668123eab271c476ea94b4685536d09c3",
-      "entries": 18
+      "sha256": "8087db6616d2a22dfb4a10249818c8dfa95dde172e3655fab7e5cea44025ef69",
+      "entries": 19
     },
     {
       "path": "2026-08-14.md",
@@ -22241,15 +22241,35 @@
       "source": "2026/2026-11-30.md",
       "anchor": "nine-waves-registered-at-l1-bh2-sc1-kv1-nm1-nl1-rp1-eq1-gf1-ag1",
       "start_line": 173,
-      "end_line": 181,
+      "end_line": 182,
       "title": "Nine waves registered at L1 (BH2, SC1, KV1, NM1, NL1, RP1, EQ1, GF1, AG1)",
-      "entry_sha256": "ef2fbc0f84c104eabcabdff82807da5dd576558a024c57ee221b6adb2956b71e",
+      "entry_sha256": "54e5bf5b957b618a924fad3e66cd7f811bfe09b3abadd748a6ad2ed033772784",
       "stream": "research",
       "areas": [
         "research-core"
       ],
       "related_streams": [
         "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#correct-the-labels-of-the-data-restored-in-pr-108",
+      "source": "2026/2026-11-30.md",
+      "anchor": "correct-the-labels-of-the-data-restored-in-pr-108",
+      "start_line": 183,
+      "end_line": 191,
+      "title": "Correct the labels of the data restored in PR #108",
+      "entry_sha256": "25a8c3d91efd2980528f790795f3d59854f4d1d32d1b090856a80e4acb20bbab",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],
