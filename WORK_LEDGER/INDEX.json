@@ -4,11 +4,11 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 92,
-    "entries": 1061,
+    "sources": 93,
+    "entries": 1063,
     "by_stream": {
       "book-history": 94,
-      "operations": 153,
+      "operations": 155,
       "research": 813,
       "review": 1
     },
@@ -477,6 +477,11 @@
       "path": "2026/2026-11-29.md",
       "sha256": "74743b0b10e9ec2a421aa3ddc381acf1f0bcaa018d2f16a3ff3d490e8396124b",
       "entries": 14
+    },
+    {
+      "path": "2026/2026-11-30.md",
+      "sha256": "5ec40d0b82db830c1c31ee56183c8baf23c7ceee30fb5cddd9c935707dc6b842",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -21669,6 +21674,46 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#report-how-the-author-wants-uet-researched-and-where-ai-agents-kept-going-wrong",
+      "source": "2026/2026-11-30.md",
+      "anchor": "report-how-the-author-wants-uet-researched-and-where-ai-agents-kept-going-wrong",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Report: how the author wants UET researched and where AI agents kept going wrong",
+      "entry_sha256": "e4a5a35a1a3a072ff873af73eac91a9b72b4c8cc1340902862c87375c89ef1ec",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#authors-frame-added-to-agentsmd",
+      "source": "2026/2026-11-30.md",
+      "anchor": "authors-frame-added-to-agentsmd",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "Author's frame added to AGENTS.md",
+      "entry_sha256": "de165760f42f86ab9851d256289684ef7ae3f088a7e53500e82a5add6aecb832",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
       "legacy_root_path": false
     },
     {
