@@ -1,5 +1,13 @@
 # Topic 0.23 update log
 
+## 2026-11-30 - Blind abundance-law test: stopped at B4, INCONCLUSIVE, no data opened
+
+- Question: does O'Brien et al. 2024 publish a 40 pc luminosity-function table with at least 8 bins in Mbol 6.0-13.5?
+- Finding: no. Its captions and VizieR tables list no luminosity function; it has a per-star catalogue and a binary table. The committed stop rule applies; no T043, no data file downloaded, exposure still UNSEEN.
+- Cause: AI question error (table assumed from the abstract). Correction: T008 used a published slope, so brief section D's "same method as T008" was wrong.
+- New number (no data): slope sigma for an unbinned fit is 0.058, 0.032, 0.022, 0.016 at N = 30, 100, 200, 400 stars (brief section F).
+- Next: author decides whether to download the per-star catalogue under a revised brief.
+
 ## 2026-11-29 - Blind abundance-law test: question brief (Gaia 40 pc white dwarfs)
 
 - Question: does the T008 slope 2/7 (abundance law plus Mestel burn law) hold in an independent, unseen sample? Note: `Doc/PROPOSAL_BLIND_WD_LF_40PC_2026-11-29.md`.

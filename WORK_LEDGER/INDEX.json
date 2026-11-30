@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 92,
-    "entries": 1071,
+    "sources": 93,
+    "entries": 1072,
     "by_stream": {
       "book-history": 94,
       "operations": 152,
-      "research": 824,
+      "research": 825,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -477,6 +477,11 @@
       "path": "2026/2026-11-29.md",
       "sha256": "3997b8a1ba67eab1881c4054305c4223540cf23fddc7b960b897646df58b3b9e",
       "entries": 24
+    },
+    {
+      "path": "2026/2026-11-30.md",
+      "sha256": "0778abb448e8d366ac7db62ac2d8c92d0af75043dd6fb1584bc100c061520b85",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -21869,6 +21874,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#blind-abundance-law-test-stopped-at-the-data-shape-check-inconclusive-no-data-opened",
+      "source": "2026/2026-11-30.md",
+      "anchor": "blind-abundance-law-test-stopped-at-the-data-shape-check-inconclusive-no-data-opened",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "Blind abundance-law test: stopped at the data-shape check (INCONCLUSIVE, no data opened)",
+      "entry_sha256": "d17d67822fdde9a6e04df08dfe2cd92f2d2371daa67dd578eb24656ec4713e2f",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
       "legacy_root_path": false
     },
     {
