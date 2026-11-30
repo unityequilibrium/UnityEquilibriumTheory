@@ -53,6 +53,7 @@
 | กฎข้อ 2 จาก action (2026-11-18) | `03_lanes/open_system/uet_layer2_second_law.py`: spectral function เป็นบวก ความร้อนไหลจากร้อนไปเย็น การผลิต entropy ≥ 0 และโหมดที่สั่นแบบ coherent เผา F ด้วย P = ΓE เขียน P/(T ln2) บิต (`C_L2_SECOND_LAW`, L1) |
 | เถ้ากับแสงเป็นบัญชีเดียว (2026-11-30) | `03_lanes/persistence/uet_ash_and_light.py`: แสง = เถ้า × (1 − f_ν) × <1/(1+z)>; พลังงานอิสระย้ายไปอยู่ในแสง; เถ้าเฉลี่ยของประชากรกำหนดด้วยกฎการเผาของชั้น 3 |
 | ร่องรอยอยู่ในรังสี ไม่ได้อยู่ในสุญญากาศ (2026-11-30) | `03_lanes/open_system/uet_trace_in_radiation.py`: การเผาที่อนุรักษ์พลังงานไม่เปลี่ยน Λ; ร่องรอย D คงอยู่ต่อปริมาตรร่วมขณะจักรวาลขยาย และหายด้วยการเข้าสมดุลเท่านั้น; r ≤ 0.19 ε (μ), 0.55 ε (y) |
+| งบพลังงานของร่องรอยดาราจักร (2026-11-30) | `03_lanes/open_system/uet_trace_energy_budget.py`: ร่องรอยที่เป็นพลังงานให้เส้นแบนจริงแต่เล็กเกินมาก (`C_TRACE_ENERGY_BUDGET`, L1) |
 | รอยต่อชั้น 2 กับชั้น 1 ผ่านขอบฟ้า (2026-11-30) | `03_lanes/open_system/uet_horizon_ledger.py`: σ = d/dt(S_ระบบ + A/4G) โดยไม่มี ψ; พื้นที่นับความร้อน ไม่ได้นับการเผา และใช้ได้ที่อุณหภูมิของขอบฟ้าเท่านั้น |
 | สมการและโมเดล | `03_lanes/open_system/uet_layer2_dissipation.py` (ระบบปิดให้ระบบเปิดเอง), `uet_r3_trace_decomposition.py` (ร่องรอย = บันทึก + ความต่างศักย์), `uet_r1_writing_channels.py`, `uet_portal_drag.py`, `uet_portal_drag_bound.py` (ขอบเขตของแรงลาก portal จากการที่วงโคจรอยู่รอด) |
 | ตัวตรวจ | `05_tests/physics/test_layer2_dissipation.py`, `test_r3_trace_decomposition.py`, `test_r1_writing_channels.py`, `test_distinctness.py` |

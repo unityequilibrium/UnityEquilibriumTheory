@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 839. Counts describe records, not accomplishments.
+Indexed entries: 840. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-11-30 | [Wave GT1 (topic 0.1): energy budget of the trace a galaxy writes (L1 claim)](2026/2026-11-30.md#wave-gt1-topic-01-energy-budget-of-the-trace-a-galaxy-writes-l1-claim) (L173) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Topic 0.1 field map, and correction of the data restored in PR #108](2026/2026-11-30.md#topic-01-field-map-and-correction-of-the-data-restored-in-pr-108) (L163) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Topic 0.2: field map and wave BH1 (an orbit and its black hole)](2026/2026-11-30.md#topic-02-field-map-and-wave-bh1-an-orbit-and-its-black-hole) (L153) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Topic 0.22: mixture test stopped before a Test Card](2026/2026-11-30.md#topic-022-mixture-test-stopped-before-a-test-card) (L123) | research-core | explicit_stream_and_area |
