@@ -23,6 +23,7 @@ Standard Model fit ข้อมูลได้ดีมาก จุดที่
 - **ทำไมยังใช้ไม่ได้:** action ของ UET ไม่มี gauge sector จึงยังไม่ได้คำนวณค่าเหล่านี้จากทฤษฎีจริง
 - **ดูงานเดิม:** [0.6_Electroweak_Physics ที่ tag `archive/legacy-2026-11`](https://github.com/unityequilibrium/UnityEquilibriumTheory/tree/archive/legacy-2026-11/topics/0.6_Electroweak_Physics) หรือ `git show archive/legacy-2026-11:topics/0.6_Electroweak_Physics/README.md`
 - **ข้อมูลภายนอกที่ใช้ได้:** `docs/data/external/particle_physics/pdg`
+- **ข้อมูลที่คืนมา 2026-11-29:** 10 ไฟล์ใน `Data/` (ข้อมูลจริงและไฟล์อ้างอิงของงานเดิม ไม่รวมโค้ด ผลลัพธ์ของโมเดล และไฟล์ governance) ยังไม่ได้ตรวจกับแหล่งต้นทางและยังไม่ลงทะเบียนใน `docs/standard/data_manifest.json` ก่อนใช้ใน Test Card ต้องตรวจและลงทะเบียนตาม STANDARD §7
 
 ## จุดเริ่มที่เสนอ (AI)
 

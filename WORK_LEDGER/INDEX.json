@@ -5,10 +5,10 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1073,
+    "entries": 1074,
     "by_stream": {
       "book-history": 94,
-      "operations": 152,
+      "operations": 153,
       "research": 826,
       "review": 1
     },
@@ -475,8 +475,8 @@
     },
     {
       "path": "2026/2026-11-29.md",
-      "sha256": "3997b8a1ba67eab1881c4054305c4223540cf23fddc7b960b897646df58b3b9e",
-      "entries": 24
+      "sha256": "247f32dbb7ccfa283acbfd2d3d5b966373895d9cfe137990aa8882dedfe91d26",
+      "entries": 25
     },
     {
       "path": "2026/2026-11-30.md",
@@ -21861,15 +21861,35 @@
       "source": "2026/2026-11-29.md",
       "anchor": "blind-abundance-law-test-brief-t008-slope-against-the-gaia-40-pc-sample-no-data-opened",
       "start_line": 233,
-      "end_line": 241,
+      "end_line": 242,
       "title": "Blind abundance-law test brief: T008 slope against the Gaia 40 pc sample (no data opened)",
-      "entry_sha256": "3867caabc5d8446f15dbb82928cb296877e64736fe49fcf12d055632ed587340",
+      "entry_sha256": "33a0d0e503a966bd0a3daba61311dc7fcf29e70eeec8bd785c30b3cd81640ff2",
       "stream": "research",
       "areas": [
         "research-standards"
       ],
       "related_streams": [
         "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-29",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-29.md#real-external-data-of-the-restored-topics-back-in-their-data-folders-no-code",
+      "source": "2026/2026-11-29.md",
+      "anchor": "real-external-data-of-the-restored-topics-back-in-their-data-folders-no-code",
+      "start_line": 243,
+      "end_line": 251,
+      "title": "Real external data of the restored topics back in their Data folders (no code)",
+      "entry_sha256": "61fcbe067496cb2991b362c828f1b390dc819e7089113da9c7e862d413033781",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],

@@ -8,7 +8,7 @@
 # Scientific inputs and reference archives retain their committed bytes,
 # including deliberate CRLF. Never normalize raw inputs to satisfy a checker.
 /core/06_data/** -text
-/topics/**/Data/** -text
+/topics/**/Data/** -text -whitespace
 /topics/**/Ref/** -text
 /docs/data/external/** -text
 *.pdf -text
