@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1095,
+    "entries": 1096,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 844,
+      "research": 845,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "8850fabd4be2fa5b6b48d0d8a46697489d0dd48e4d083bc2de88d7bb5a47c0b5",
-      "entries": 23
+      "sha256": "83dfd409e0ade7b65cef71be6a322386d7c7bea4f10ec0d8e2cbc07f3a4a4d12",
+      "entries": 24
     },
     {
       "path": "2026-08-14.md",
@@ -22341,12 +22341,32 @@
       "source": "2026/2026-11-30.md",
       "anchor": "research-direction-page-draft-2-draft-1-was-wrong",
       "start_line": 223,
-      "end_line": 231,
+      "end_line": 232,
       "title": "Research direction page, draft 2 (draft 1 was wrong)",
-      "entry_sha256": "b076ad6b6727999c32d815ffae8a4f7b5035a24e33bed2d93aa10da80130e223",
+      "entry_sha256": "8fcd3908cfe6dd4e9db6811f035bd8febbea666926f9a4c68a82c31a9c279038",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#r1-topic-026-which-now-is-the-universe-averaged-over",
+      "source": "2026/2026-11-30.md",
+      "anchor": "r1-topic-026-which-now-is-the-universe-averaged-over",
+      "start_line": 233,
+      "end_line": 241,
+      "title": "R1 (topic 0.26): which \"now\" is the universe averaged over",
+      "entry_sha256": "e2536712d339fb3e463d309c266355625f6b932617b4d73810b990a9fa93a7d6",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"
