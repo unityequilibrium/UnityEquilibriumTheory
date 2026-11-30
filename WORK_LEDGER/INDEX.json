@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1087,
+    "entries": 1088,
     "by_stream": {
       "book-history": 94,
       "operations": 155,
-      "research": 837,
+      "research": 838,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "4d6aba33974ccff023d81b428ff3635676f4e19e07d77e1570968b4f74125c2f",
-      "entries": 15
+      "sha256": "8534a064002566a1415b006ddc5032b4d6126c17c19d2a2992a6cc60bc2d04bb",
+      "entries": 16
     },
     {
       "path": "2026-08-14.md",
@@ -22181,15 +22181,35 @@
       "source": "2026/2026-11-30.md",
       "anchor": "authors-frame-added-to-agentsmd",
       "start_line": 143,
-      "end_line": 151,
+      "end_line": 152,
       "title": "Author's frame added to AGENTS.md",
-      "entry_sha256": "de165760f42f86ab9851d256289684ef7ae3f088a7e53500e82a5add6aecb832",
+      "entry_sha256": "24c1f48997979fbb1eabead8f1a2ad2ed0fb5acc9c5c385028c24bff17b070a2",
       "stream": "operations",
       "areas": [
         "repo-ops"
       ],
       "related_streams": [
         "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#topic-02-field-map-and-wave-bh1-an-orbit-and-its-black-hole",
+      "source": "2026/2026-11-30.md",
+      "anchor": "topic-02-field-map-and-wave-bh1-an-orbit-and-its-black-hole",
+      "start_line": 153,
+      "end_line": 161,
+      "title": "Topic 0.2: field map and wave BH1 (an orbit and its black hole)",
+      "entry_sha256": "f0099adcc2d9f088c93cdc400f7265dea5d0f1d3e6109ebe74cacbec69c757cc",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],

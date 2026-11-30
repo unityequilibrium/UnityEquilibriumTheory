@@ -862,6 +862,15 @@
       "note": "Single-type law is Schink et al. 2019. The added-nutrient lag they published has the form of the store closure, not of the registered layer-3 birth closure: a scope limit on C_L3_SELECTION_FORMAL for starving cells. Predictions A, B and null were frozen before the data of doi 10.64898/2026.05.19.726047 were opened, but its abstract, seen first, reports several-fold changes over four decades of ratio, which excludes unlimited growth of A; the ceiling is not predicted, so no Test Card (brief section E, 2026-11-30). Not UET-distinct."
     },
     {
+      "claim_id": "C_ORBIT_HOLE_EXCHANGE",
+      "statement": "A body orbiting a black hole exchanges energy with it through the shear burn of the horizon, the term left open by the horizon ledger: the resistance F = <Edot^2> of the tidal settling law times (16/45) M^6, which is area growth at T_H. For a non-spinning hole the share is v^8 of the gravitational-wave loss and shortens the orbit; a hole spinning faster than the orbit gives energy to it (leading order), so the sharing exists in both directions and its sign is set by spin. In the common lag notation a hole of radius R has k2 Dt = R/(60 c), the same law as for planets and stars with one number changed.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_BH1_ORBIT_HOLE_EXCHANGE"
+      ],
+      "note": "Topic 0.2, author 2026-11-17 (what orbits a hole uses energy together with it). The channel is an AI choice from the field; discs, jets, interior and information are not covered, and nothing is said about holes organising galaxies. Field results reproduced; no Test Card (STANDARD 16 B1, B3)."
+    },
+    {
       "claim_id": "C_TRACE_IN_CLOSED_ACTION",
       "statement": "In one closed action (a writer, a shared medium made by mass, a later system) the author's trace has all five properties he asked for: the energy a system uses is written into the medium at the impedance rate Gamma = Z / M1 with total energy conserved, it reaches a later system only after d / c, reading it does not push the writer before the round trip 2 d / c, and against a thermal background only r(x) = ln(1 + x) / x of the Landauer count x / ln 2 of written bits is readable (x = E / k_B T).",
       "level": "L1_CONSISTENT",
