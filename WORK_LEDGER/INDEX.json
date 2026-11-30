@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1092,
+    "entries": 1093,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 841,
+      "research": 842,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "1fa52f43aeda26313cb6f5b243f2b053517132c35930675b36481528d9737d21",
-      "entries": 20
+      "sha256": "9a730303d40baf3e87e02da7d4c28df26141e985ff6dda1014bb7a183ebab0c9",
+      "entries": 21
     },
     {
       "path": "2026-08-14.md",
@@ -22281,9 +22281,29 @@
       "source": "2026/2026-11-30.md",
       "anchor": "agentsmd-physics-before-mathematics-commit-often-prs-rarely",
       "start_line": 193,
-      "end_line": 201,
+      "end_line": 202,
       "title": "AGENTS.md: physics before mathematics; commit often, PRs rarely",
-      "entry_sha256": "5a090a940288e76fecfaa9dd83cf6cd1d30834bd9ee9106216f2b6dd95f97054",
+      "entry_sha256": "2d08b2fe53ca2be1b9c78e51254d533167acf4098446138102f384669df79ab0",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#one-page-draft-of-the-main-logic",
+      "source": "2026/2026-11-30.md",
+      "anchor": "one-page-draft-of-the-main-logic",
+      "start_line": 203,
+      "end_line": 211,
+      "title": "One-page draft of the main logic",
+      "entry_sha256": "56f7fbc29bd8e7c269685a38a48f68e4ac271c7b498e9b7e5662c53fb380ff9e",
       "stream": "research",
       "areas": [
         "research-standards"
