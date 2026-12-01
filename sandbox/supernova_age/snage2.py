@@ -1,4 +1,4 @@
-# level: L0_SPECULATIVE (sandbox; run: python snage2.py, checks and sensitivity table)
+# level: L0_SPECULATIVE (sandbox; not citable as a claim)
 import numpy as np, snage as s
 # 1 analytic check: constant SFR, beta=-1 -> mean=(T-tp)/ln(T/tp), median=sqrt(tp T)
 T = s.T0 - 1e-3; m = s.summ(*s.weights(lambda t: np.ones_like(t), 0.0, 0.3, -1.0), [1.0])
@@ -20,7 +20,7 @@ for nm, f in csf.items():
         print(nm, be, tp, "mean z0,z1 %.2f %.2f  median z0,z1 %.2f %.2f  young<1Gyr z0,z1 %.2f %.2f" % (a[0], b[0], a[1], b[1], 1 - a[2][0], 1 - b[2][0]))
 # 4 sensitivity of the ratio steep-law / gentle-law and size in host-Gyr
 thr = [0.4, 0.5, 1.0, 2.4, 3.0, 5.0]; rows = []
-for tl, tr in (("nominal", s.tracks()), ("nominal sig1.1", s.tracks(sig=1.1)), ("alt", s.tracks(alt=True)), ("alt sig1.1", s.tracks(alt=True, sig=1.1))):
+for tl, tr in (("nominal", s.tracks()), ("nominal sig1.1", s.tracks(sig=1.1))):
     for nm, f in csf.items():
         for lo, hi in ((1.5, 8.0), (3.0, 8.0)):
             for wl in ("SN", "equal"):

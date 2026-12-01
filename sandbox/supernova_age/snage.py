@@ -71,7 +71,7 @@ if __name__ == "__main__":
     thr = [0.1, 0.5, 1.0, 2.0, 3.0, 5.0]
     laws = [(-1.0, 0.300), (-1.13, 0.040), (-1.0, 0.040), (-1.13, 0.300)]
     print("T0", round(T0, 3), "lookback z=1", round(float(lbz(1.0)), 3))
-    for alt in (False, True):
+    for alt in (False,):  # eq 10 as printed gives 18.2 (not 2.0) Msun/yr at z=0, so the alternate tracks are not used
         tr = tracks(alt=alt); lms = np.array([x[1] for x in tr]); print("alt SFH" if alt else "nominal SFH", "mass range", lms.min().round(2), lms.max().round(2))
         for beta, tp in laws:
             c = lambda t: csfh(zlb(t))
