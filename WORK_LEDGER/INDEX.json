@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 94,
-    "entries": 1107,
+    "entries": 1108,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 856,
+      "research": 857,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -485,8 +485,8 @@
     },
     {
       "path": "2026/2026-12-01.md",
-      "sha256": "737a61dc16eb590a8f34244f5c759e892200df0ffe77030d2fa764b7c07b9b9a",
-      "entries": 10
+      "sha256": "5e63f5e32929a75ed91f672f2803b7810666e057531e68f6ee2581218537b6b9",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -22586,9 +22586,29 @@
       "source": "2026/2026-12-01.md",
       "anchor": "r3-original-burning-by-own-clock-and-two-ways-to-die",
       "start_line": 93,
-      "end_line": 101,
+      "end_line": 102,
       "title": "R3 original: burning by own clock, and two ways to die",
-      "entry_sha256": "fe28051e8e6c31321c201183b52b4cda5c619b228020f6a9d008a39f24782522",
+      "entry_sha256": "4a6b6287bb7e72cb30e8f3a2f0d434eff2c4b1a5c57c476ec11906c16e904538",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r3d-what-picks-the-edge-of-a-system",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r3d-what-picks-the-edge-of-a-system",
+      "start_line": 103,
+      "end_line": 111,
+      "title": "R3D: what picks the edge of a system",
+      "entry_sha256": "ea99e5f7ba648ba75140136c59f13e7a148c5031bae389642621332178ddf484",
       "stream": "research",
       "areas": [
         "research-core"

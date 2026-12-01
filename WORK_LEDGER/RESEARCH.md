@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 856. Counts describe records, not accomplishments.
+Indexed entries: 857. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-01 | [R3D: what picks the edge of a system](2026/2026-12-01.md#r3d-what-picks-the-edge-of-a-system) (L103) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R3 original: burning by own clock, and two ways to die](2026/2026-12-01.md#r3-original-burning-by-own-clock-and-two-ways-to-die) (L93) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [Wave HS1 (topic 0.14, step R2): a house that is itself a store, L1](2026/2026-12-01.md#wave-hs1-topic-014-step-r2-a-house-that-is-itself-a-store-l1) (L83) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [Topic 0.25: age of reported capital at bank failure, exploration](2026/2026-12-01.md#topic-025-age-of-reported-capital-at-bank-failure-exploration) (L73) | research-core | explicit_stream_and_area |
