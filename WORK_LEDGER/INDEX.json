@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 94,
-    "entries": 1104,
+    "entries": 1105,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 853,
+      "research": 854,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -485,8 +485,8 @@
     },
     {
       "path": "2026/2026-12-01.md",
-      "sha256": "df02b4d9f96073448f4b8a6449d4036bd17fa20ab01f14dd77d1f9117f37c8cf",
-      "entries": 7
+      "sha256": "1eca32f7336bdab43846be88e57987e0097423483e16b47c026086bd7c3aecbe",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -22526,9 +22526,29 @@
       "source": "2026/2026-12-01.md",
       "anchor": "topic-025-field-map-of-firms-and-banks-as-stores-that-can-run-out",
       "start_line": 63,
-      "end_line": 71,
+      "end_line": 72,
       "title": "Topic 0.25: field map of firms and banks as stores that can run out",
-      "entry_sha256": "476a530aaf0d9837ccd6a28cd86f5d48081f5df6a35a302cc4a5f9e2ad4507a6",
+      "entry_sha256": "79c49a8e5a7b964674e1d22f9de230a869253e444bc27501554ab1d7b4042ba8",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#topic-025-age-of-reported-capital-at-bank-failure-exploration",
+      "source": "2026/2026-12-01.md",
+      "anchor": "topic-025-age-of-reported-capital-at-bank-failure-exploration",
+      "start_line": 73,
+      "end_line": 81,
+      "title": "Topic 0.25: age of reported capital at bank failure, exploration",
+      "entry_sha256": "e3bb5509427a717101f558771ce695320b11a7df02d266a91a73d46da1d0efcd",
       "stream": "research",
       "areas": [
         "research-core"
