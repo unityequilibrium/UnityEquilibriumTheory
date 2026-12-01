@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 94,
-    "entries": 1098,
+    "entries": 1099,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 847,
+      "research": 848,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -485,8 +485,8 @@
     },
     {
       "path": "2026/2026-12-01.md",
-      "sha256": "fee1148cfd912386cc71ef80ecc603d9f9c17156fdb94076d04d309a6da5822f",
-      "entries": 1
+      "sha256": "82fb7b97088bf9e753524b4d3df3fb6f7811450fc8cf6835ad611dfed6a778e3",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -22406,9 +22406,29 @@
       "source": "2026/2026-12-01.md",
       "anchor": "r3-second-part-topic-026-mass-step-sets-the-size-of-the-age-correction",
       "start_line": 3,
-      "end_line": 11,
+      "end_line": 12,
       "title": "R3 second part (topic 0.26): mass step sets the size of the age correction",
-      "entry_sha256": "101d1911be1db68bb104745042677b3b418a355b30b1bfca79ec03e3d36f849f",
+      "entry_sha256": "c6a916b28bb5ce0a6bbfdcdc0ad0dac99dc26ea2423e25f68555da8332488cc4",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r2-topic-014-nested-systems-what-the-field-has-already-written",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r2-topic-014-nested-systems-what-the-field-has-already-written",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "R2 (topic 0.14): nested systems, what the field has already written",
+      "entry_sha256": "d22e62fcb50cb9da934f48d571f264740d32e4654f255332a1256c5395025d20",
       "stream": "research",
       "areas": [
         "research-core"
