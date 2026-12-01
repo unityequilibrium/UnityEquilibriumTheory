@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 94,
-    "entries": 1108,
+    "entries": 1109,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 857,
+      "research": 858,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -485,8 +485,8 @@
     },
     {
       "path": "2026/2026-12-01.md",
-      "sha256": "5e63f5e32929a75ed91f672f2803b7810666e057531e68f6ee2581218537b6b9",
-      "entries": 11
+      "sha256": "42a2bc3b3406f6519a8258748bfc0d81c741e6ec68eb280d250014b7fa61875f",
+      "entries": 12
     },
     {
       "path": "2026-08-14.md",
@@ -22606,9 +22606,29 @@
       "source": "2026/2026-12-01.md",
       "anchor": "r3d-what-picks-the-edge-of-a-system",
       "start_line": 103,
-      "end_line": 111,
+      "end_line": 112,
       "title": "R3D: what picks the edge of a system",
-      "entry_sha256": "ea99e5f7ba648ba75140136c59f13e7a148c5031bae389642621332178ddf484",
+      "entry_sha256": "162479851c73dc00b015ac67ea7a19bb59bae02c9e7c2dae4c939f0a18331aa6",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r3e-sharing-a-store-against-fighting-over-it",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r3e-sharing-a-store-against-fighting-over-it",
+      "start_line": 113,
+      "end_line": 121,
+      "title": "R3E: sharing a store against fighting over it",
+      "entry_sha256": "d19827a2186b8dc66a4afbfad8caafaa1e5deaab6c64e2fdccc8b79a6391f2a2",
       "stream": "research",
       "areas": [
         "research-core"
