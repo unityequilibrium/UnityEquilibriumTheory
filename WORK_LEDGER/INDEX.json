@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 94,
-    "entries": 1121,
+    "entries": 1122,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 870,
+      "research": 871,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -485,8 +485,8 @@
     },
     {
       "path": "2026/2026-12-01.md",
-      "sha256": "f6aa254f4a30d078ce83287ff69500e0add09177bfc87096d9469bc5ee5afe1c",
-      "entries": 24
+      "sha256": "47796ee8ade371ddb767006317a4d74e738dda0cd0740da16b70680f9c1019ee",
+      "entries": 25
     },
     {
       "path": "2026-08-14.md",
@@ -22866,9 +22866,29 @@
       "source": "2026/2026-12-01.md",
       "anchor": "r9-stopped-before-a-test-card",
       "start_line": 233,
-      "end_line": 241,
+      "end_line": 242,
       "title": "R9 stopped before a Test Card",
-      "entry_sha256": "1048ff26a0ce374a4dcc8d4a56cf88e5889a048aead0a611425610c067dd367d",
+      "entry_sha256": "4e1712b74f0aa66e8cf6cf4ae8c4351bd8ea008fa6273020aaf3348af52786bc",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r10-field-map-starving-together-against-alone",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r10-field-map-starving-together-against-alone",
+      "start_line": 243,
+      "end_line": 251,
+      "title": "R10: field map, starving together against alone",
+      "entry_sha256": "aab36e8b7660ef0e8d6a90f8074ace01236b295afc48d2233a59634b681e9257",
       "stream": "research",
       "areas": [
         "research-core"
