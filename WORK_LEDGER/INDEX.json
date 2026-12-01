@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 94,
-    "entries": 1101,
+    "entries": 1102,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 850,
+      "research": 851,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -485,8 +485,8 @@
     },
     {
       "path": "2026/2026-12-01.md",
-      "sha256": "cabef97dc296187bfca3cbf3f6bb702a28f5a095cd9d2720497a1640dd8835c7",
-      "entries": 4
+      "sha256": "3b668f4f9f0efc0af836a581b9e5f1bf53858f9338376eaaf44b61505fc1b067",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -22466,9 +22466,29 @@
       "source": "2026/2026-12-01.md",
       "anchor": "r2c-topic-014-a-house-as-a-depletable-store-calculated",
       "start_line": 33,
-      "end_line": 41,
+      "end_line": 42,
       "title": "R2C (topic 0.14): a house as a depletable store, calculated",
-      "entry_sha256": "79cb84d42458fe6e14bd5e99fa00b210f56b64e1a5195fe6afd816d9447d94e1",
+      "entry_sha256": "a32c191eec2e4ad74a923a8d4797550455705d72586fe5131bdba0a73981a4ef",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r2d-topic-014-stale-information-about-the-house",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r2d-topic-014-stale-information-about-the-house",
+      "start_line": 43,
+      "end_line": 51,
+      "title": "R2D (topic 0.14): stale information about the house",
+      "entry_sha256": "9c9a76a73ba8e4849d4588ab3942ebaf5ed882c2a9f73b2a63773b4e3b6c408a",
       "stream": "research",
       "areas": [
         "research-core"
