@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 94,
-    "entries": 1110,
+    "entries": 1111,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 859,
+      "research": 860,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -485,8 +485,8 @@
     },
     {
       "path": "2026/2026-12-01.md",
-      "sha256": "6b131b7151e2b14e7a6a86b77c66a248b7c98e5c03fe66544185cecc3a194ace",
-      "entries": 13
+      "sha256": "39cf65de6cf21735ff567f51a3b2caf55a7efe0ed9ed0a0dec8654ad48a11bc3",
+      "entries": 14
     },
     {
       "path": "2026-08-14.md",
@@ -22646,9 +22646,29 @@
       "source": "2026/2026-12-01.md",
       "anchor": "r3f-one-store-equation",
       "start_line": 123,
-      "end_line": 131,
+      "end_line": 132,
       "title": "R3F: one store equation",
-      "entry_sha256": "6c3418516f74a67bfcf8e122e9bed7bfcaeffee69669122e786f4fef98dc4307",
+      "entry_sha256": "c9ab24bc5917ea664a97f0a63a95c4b3d23c7c2caaaee16e1d6c83d846fcc016",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r3g-the-place-waste-goes-in-the-store-equation",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r3g-the-place-waste-goes-in-the-store-equation",
+      "start_line": 133,
+      "end_line": 141,
+      "title": "R3G: the place waste goes, in the store equation",
+      "entry_sha256": "992856d9a29f5e99041125d760b9dc2b040032e1ddbd3b4b05067112e2e00854",
       "stream": "research",
       "areas": [
         "research-core"
