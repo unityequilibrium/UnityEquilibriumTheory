@@ -988,6 +988,15 @@
       "note": "Topics 0.9 and 0.14, page R6. One temperature and a product thermal reference; one-sided measurement and one message; size bound in global equilibrium. Field: Oppenheim et al. 2002, Manzano et al. 2018, Zurek, Wolf et al. 2008, Ollivier et al. 2004 (abstracts). Does not say why quantum correlations have their strength, why one result occurs, or what time is. The worth of news that steers a large store (agreements, sandbox R3E) is not T I and is not covered. Reading information as boundary store is AI. Not UET-distinct."
     },
     {
+      "claim_id": "C_NEWS_VALUE",
+      "statement": "For payoffs that add, news is worth at most w sqrt(I/2) (w the largest spread over states of the payoff difference of two acts), and a faint cue at indifference reaches that up to a factor, while growth that multiplies gains at most I. For a member that eats or hides in a world that switches at rate L, news of the state a time a ago is worth exactly nothing from a date a* on, a* = ln[(1-p)/(q-p)]/L or ln[p/(p-q)]/L with p the chance of danger and q the break-even odds, and from the same date a reader who takes it for the present is worse off than without it. In the store law the steady pool obeys W(R) = P + p_news, so news pays if it burns less than its worth at the pool that is there; bought at a price it is best refreshed when its worth has fallen to the mean net gain, before a*. The news that keeps n members from breaking an agreement on one store may be as old as n V/((n-1) M), V the worth of the agreement per member and M the speed at which one can take; none is needed if the barrier a <= g/b.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_NV1_NEWS_VALUE"
+      ],
+      "note": "Topics 0.14 and 0.24, page R7. Two states and two acts, memoryless switching, one fully rational reader, payoffs that add while the store is not empty. If all act on the same news their fates become alike (C_PAIR_STORE, result 7): not covered. Field: value of information, Kelly and Bergstrom and Lachmann, the square-root bound in 2608.08377, costly sensing (Field and Bonsall 2017), age of information, marginal value theorem (abstracts or memory as marked in the module). Mapping to alarm cues, animals or societies is AI and untested. Not UET-distinct."
+    },
+    {
       "claim_id": "C_TRACE_IN_CLOSED_ACTION",
       "statement": "In one closed action (a writer, a shared medium made by mass, a later system) the author's trace has all five properties he asked for: the energy a system uses is written into the medium at the impedance rate Gamma = Z / M1 with total energy conserved, it reaches a later system only after d / c, reading it does not push the writer before the round trip 2 d / c, and against a thermal background only r(x) = ln(1 + x) / x of the Landauer count x / ln 2 of written bits is readable (x = E / k_B T).",
       "level": "L1_CONSISTENT",

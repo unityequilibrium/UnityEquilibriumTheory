@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 94,
-    "entries": 1117,
+    "entries": 1118,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 866,
+      "research": 867,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -485,8 +485,8 @@
     },
     {
       "path": "2026/2026-12-01.md",
-      "sha256": "3b0025fe47d63a1ccc0069f15be32d5563509b6ccf93538ed13314c075522368",
-      "entries": 20
+      "sha256": "f0d6b1ef0ec4d4e2c8def628482be1af658b73b0873187254c12901167a60c7d",
+      "entries": 21
     },
     {
       "path": "2026-08-14.md",
@@ -22786,9 +22786,29 @@
       "source": "2026/2026-12-01.md",
       "anchor": "wave-ps1-topics-09-and-014-the-store-a-boundary-holds-l1",
       "start_line": 193,
-      "end_line": 201,
+      "end_line": 202,
       "title": "Wave PS1 (topics 0.9 and 0.14): the store a boundary holds, L1",
-      "entry_sha256": "82ec864a6d2ae0e9c381df1093f5790bf4c8939a5377e03e80f49841c77029e6",
+      "entry_sha256": "e124ad43193d320b09f6770d9852a3c0867d03a4e83cacf4f785c049a274319f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#wave-nv1-topics-014-and-024-what-news-is-worth-to-a-store-l1",
+      "source": "2026/2026-12-01.md",
+      "anchor": "wave-nv1-topics-014-and-024-what-news-is-worth-to-a-store-l1",
+      "start_line": 203,
+      "end_line": 211,
+      "title": "Wave NV1 (topics 0.14 and 0.24): what news is worth to a store, L1",
+      "entry_sha256": "a95d843c05b7f531c2b43a8de124e5ae9cbe880183645f30267c881fad774647",
       "stream": "research",
       "areas": [
         "research-core"
