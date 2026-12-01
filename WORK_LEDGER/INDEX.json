@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 94,
-    "entries": 1106,
+    "entries": 1107,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 855,
+      "research": 856,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -485,8 +485,8 @@
     },
     {
       "path": "2026/2026-12-01.md",
-      "sha256": "106a1979b9824bbddac52baa4dbb65331f9b61a0f2fb6e382df46c11869a68c5",
-      "entries": 9
+      "sha256": "737a61dc16eb590a8f34244f5c759e892200df0ffe77030d2fa764b7c07b9b9a",
+      "entries": 10
     },
     {
       "path": "2026-08-14.md",
@@ -22566,9 +22566,29 @@
       "source": "2026/2026-12-01.md",
       "anchor": "wave-hs1-topic-014-step-r2-a-house-that-is-itself-a-store-l1",
       "start_line": 83,
-      "end_line": 91,
+      "end_line": 92,
       "title": "Wave HS1 (topic 0.14, step R2): a house that is itself a store, L1",
-      "entry_sha256": "431534b4f1dc3b44751eff76c34eb1b473ead7388974da22416b1e3145646795",
+      "entry_sha256": "bde7f262c01022e8195d675ae6fb0e2e6863603cae4c20c5cea90054dd179c7d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r3-original-burning-by-own-clock-and-two-ways-to-die",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r3-original-burning-by-own-clock-and-two-ways-to-die",
+      "start_line": 93,
+      "end_line": 101,
+      "title": "R3 original: burning by own clock, and two ways to die",
+      "entry_sha256": "fe28051e8e6c31321c201183b52b4cda5c619b228020f6a9d008a39f24782522",
       "stream": "research",
       "areas": [
         "research-core"
