@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 869. Counts describe records, not accomplishments.
+Indexed entries: 870. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-01 | [R9 stopped before a Test Card](2026/2026-12-01.md#r9-stopped-before-a-test-card) (L233) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R9: question brief, a mixture of two starving types (prediction frozen before data)](2026/2026-12-01.md#r9-question-brief-a-mixture-of-two-starving-types-prediction-frozen-before-data) (L223) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R8: data check for the expiry of news](2026/2026-12-01.md#r8-data-check-for-the-expiry-of-news) (L213) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [Wave NV1 (topics 0.14 and 0.24): what news is worth to a store, L1](2026/2026-12-01.md#wave-nv1-topics-014-and-024-what-news-is-worth-to-a-store-l1) (L203) | research-core | explicit_stream_and_area |

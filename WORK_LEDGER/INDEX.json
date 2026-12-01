@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 94,
-    "entries": 1120,
+    "entries": 1121,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 869,
+      "research": 870,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -485,8 +485,8 @@
     },
     {
       "path": "2026/2026-12-01.md",
-      "sha256": "9adde53a80e57725d0c76d2a489d1325544a647836422f2e818784e54c37814c",
-      "entries": 23
+      "sha256": "f6aa254f4a30d078ce83287ff69500e0add09177bfc87096d9469bc5ee5afe1c",
+      "entries": 24
     },
     {
       "path": "2026-08-14.md",
@@ -22846,9 +22846,29 @@
       "source": "2026/2026-12-01.md",
       "anchor": "r9-question-brief-a-mixture-of-two-starving-types-prediction-frozen-before-data",
       "start_line": 223,
-      "end_line": 231,
+      "end_line": 232,
       "title": "R9: question brief, a mixture of two starving types (prediction frozen before data)",
-      "entry_sha256": "d4df76e4c67ad8bb222f0e18d4e11eb2e398b52191d6bae609755eb685fcf4ce",
+      "entry_sha256": "f23c389739739a426fd25e0eb25c9e7139bacbf4cae2a5e705737ff10735c1c2",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r9-stopped-before-a-test-card",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r9-stopped-before-a-test-card",
+      "start_line": 233,
+      "end_line": 241,
+      "title": "R9 stopped before a Test Card",
+      "entry_sha256": "1048ff26a0ce374a4dcc8d4a56cf88e5889a048aead0a611425610c067dd367d",
       "stream": "research",
       "areas": [
         "research-core"
