@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 94,
-    "entries": 1114,
+    "entries": 1115,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 863,
+      "research": 864,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -485,8 +485,8 @@
     },
     {
       "path": "2026/2026-12-01.md",
-      "sha256": "edc734d62225f1433a0b03843cae213f915581b885ea8d16bfcfbb1cde7ba3a3",
-      "entries": 17
+      "sha256": "630caa0e572dbb82640c61211ff33103df1c94ebd1225f442adb6791a0171d73",
+      "entries": 18
     },
     {
       "path": "2026-08-14.md",
@@ -22726,9 +22726,29 @@
       "source": "2026/2026-12-01.md",
       "anchor": "r1-to-r4-as-one-story",
       "start_line": 163,
-      "end_line": 171,
+      "end_line": 172,
       "title": "R1 to R4 as one story",
-      "entry_sha256": "d29cdd1f7293a1d848f23b6e106a83c3d142b1234b6b81884729261c6800c02f",
+      "entry_sha256": "0796913e9d7ce3ab85653745cb305576c7a79f7270c50678dcfb65950447d717",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r5-store-left-at-death-data-search-and-exploration",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r5-store-left-at-death-data-search-and-exploration",
+      "start_line": 173,
+      "end_line": 181,
+      "title": "R5: store left at death, data search and exploration",
+      "entry_sha256": "bcbcfd6399cecb96676303119311ca9ba9768d2af9b64a045fdc0598a3a859d1",
       "stream": "research",
       "areas": [
         "research-core"
