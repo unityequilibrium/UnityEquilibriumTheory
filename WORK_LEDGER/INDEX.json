@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 94,
-    "entries": 1115,
+    "entries": 1116,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 864,
+      "research": 865,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -485,8 +485,8 @@
     },
     {
       "path": "2026/2026-12-01.md",
-      "sha256": "630caa0e572dbb82640c61211ff33103df1c94ebd1225f442adb6791a0171d73",
-      "entries": 18
+      "sha256": "2cfb3bec70efbbfb1f0cea7480fc4e2ae53f4fb32c8557ab7ec8e584a750241b",
+      "entries": 19
     },
     {
       "path": "2026-08-14.md",
@@ -22746,9 +22746,29 @@
       "source": "2026/2026-12-01.md",
       "anchor": "r5-store-left-at-death-data-search-and-exploration",
       "start_line": 173,
-      "end_line": 181,
+      "end_line": 182,
       "title": "R5: store left at death, data search and exploration",
-      "entry_sha256": "bcbcfd6399cecb96676303119311ca9ba9768d2af9b64a045fdc0598a3a859d1",
+      "entry_sha256": "0be256af0e83439ef79cbc3bbb29854aa3d3b525552d83370ee3cf81a577dbd8",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#wave-os2-topic-014-step-r5-hits-that-depend-on-the-store-l1",
+      "source": "2026/2026-12-01.md",
+      "anchor": "wave-os2-topic-014-step-r5-hits-that-depend-on-the-store-l1",
+      "start_line": 183,
+      "end_line": 191,
+      "title": "Wave OS2 (topic 0.14, step R5): hits that depend on the store, L1",
+      "entry_sha256": "2c870f10c45fa0709d69c60399e78fb148b0268caf0f841cbd1928330eba46f4",
       "stream": "research",
       "areas": [
         "research-core"

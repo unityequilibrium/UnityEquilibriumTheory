@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-01 - Wave OS2: hits that depend on the store, a hit as a meal (L1)
+
+- Topic 0.14, step R5. Code: `core/03_lanes/persistence/uet_store_network.py`, 66 physics tests, 29 mutations caught. Claim `C_L3_STORE_NETWORK`.
+- Derived: balance with E[l(F)]; takers and taken; one pool and one sink keep one type; sink powers; trace as a store; negative heat capacity.
+- Led by an exploration on published salmon means (seen data, no test).
+- Field has the parts; mapping untested; no Test Card.
+
 ## 2026-12-01 - Wave OS1: one store law, food and sink in one threshold (L1)
 
 - Topic 0.14, steps R3F and R3G. Code: `core/03_lanes/persistence/uet_one_store.py`, 106 physics tests, 30 mutations caught. Claim `C_L3_ONE_STORE`.
