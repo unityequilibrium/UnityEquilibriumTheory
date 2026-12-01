@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 94,
-    "entries": 1112,
+    "entries": 1113,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 861,
+      "research": 862,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -485,8 +485,8 @@
     },
     {
       "path": "2026/2026-12-01.md",
-      "sha256": "ebdd163b5ba03ff89bb7ddfd4b533d55a1d83f71eec4f182de027ec6eed23c0c",
-      "entries": 15
+      "sha256": "af1fbd20da6afe294caa3fdc9014044a777b6c4f84cf7b185e7b21d88ac313b6",
+      "entries": 16
     },
     {
       "path": "2026-08-14.md",
@@ -22686,9 +22686,29 @@
       "source": "2026/2026-12-01.md",
       "anchor": "wave-os1-topic-014-steps-r3f-and-r3g-one-store-law-l1",
       "start_line": 143,
-      "end_line": 151,
+      "end_line": 152,
       "title": "Wave OS1 (topic 0.14, steps R3F and R3G): one store law, L1",
-      "entry_sha256": "5253592fd6ed55bad7a568dca15b86fb4d8738e589a7daf3840c273952a6b170",
+      "entry_sha256": "422b0ba52d5b0be9d8569f6d906f22f208f2169a6f34366d1b49ce452a959da1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r4-looking-back-at-topics-01-and-03",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r4-looking-back-at-topics-01-and-03",
+      "start_line": 153,
+      "end_line": 161,
+      "title": "R4: looking back at topics 0.1 and 0.3",
+      "entry_sha256": "7577661a9cfd9007d1bd5071ee1820841a71356f5d090c092f606e71281e1006",
       "stream": "research",
       "areas": [
         "research-core"
