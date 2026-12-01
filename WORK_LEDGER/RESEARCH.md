@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 852. Counts describe records, not accomplishments.
+Indexed entries: 853. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-01 | [Topic 0.25: field map of firms and banks as stores that can run out](2026/2026-12-01.md#topic-025-field-map-of-firms-and-banks-as-stores-that-can-run-out) (L63) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R2 closed; status of R1 to R4 written on the direction page](2026/2026-12-01.md#r2-closed-status-of-r1-to-r4-written-on-the-direction-page) (L53) | research-standards | explicit_stream_and_area |
 | 2026-12-01 | [R2D (topic 0.14): stale information about the house](2026/2026-12-01.md#r2d-topic-014-stale-information-about-the-house) (L43) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R2C (topic 0.14): a house as a depletable store, calculated](2026/2026-12-01.md#r2c-topic-014-a-house-as-a-depletable-store-calculated) (L33) | research-core | explicit_stream_and_area |

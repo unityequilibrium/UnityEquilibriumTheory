@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 94,
-    "entries": 1103,
+    "entries": 1104,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 852,
+      "research": 853,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -485,8 +485,8 @@
     },
     {
       "path": "2026/2026-12-01.md",
-      "sha256": "666c7f48d5495fd796b67c98a3500eba2cf9c3095c62418670a11d251642c649",
-      "entries": 6
+      "sha256": "df02b4d9f96073448f4b8a6449d4036bd17fa20ab01f14dd77d1f9117f37c8cf",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -22506,12 +22506,32 @@
       "source": "2026/2026-12-01.md",
       "anchor": "r2-closed-status-of-r1-to-r4-written-on-the-direction-page",
       "start_line": 53,
-      "end_line": 61,
+      "end_line": 62,
       "title": "R2 closed; status of R1 to R4 written on the direction page",
-      "entry_sha256": "b311422c7232147f83283c087094540bb5fcbaacb12bfb13823e8b1af7a930d6",
+      "entry_sha256": "03129c00fd1b692c371f9a02f35e401a601b9794853df010fd12de9a9466c824",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#topic-025-field-map-of-firms-and-banks-as-stores-that-can-run-out",
+      "source": "2026/2026-12-01.md",
+      "anchor": "topic-025-field-map-of-firms-and-banks-as-stores-that-can-run-out",
+      "start_line": 63,
+      "end_line": 71,
+      "title": "Topic 0.25: field map of firms and banks as stores that can run out",
+      "entry_sha256": "476a530aaf0d9837ccd6a28cd86f5d48081f5df6a35a302cc4a5f9e2ad4507a6",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"
