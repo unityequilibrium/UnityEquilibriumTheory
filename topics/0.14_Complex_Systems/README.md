@@ -1,6 +1,7 @@
 # 0.14 ระบบซับซ้อน (Complex Systems)
 
 > **สถานะ:** โฟลเดอร์โจทย์ คืนมา 2026-11-29 ตามคำสั่งผู้เขียน งานตาม Standard v2 เริ่ม 2026-11-30
+> Waves 2026-12-01: OS1 (`C_L3_ONE_STORE`, L1) สมการทุนเดียว ดู `Doc/R3F*`, `Doc/R3G*`
 > Waves 2026-12-01: HS1 (`C_L3_HOUSE_STORE`, L1) ขั้น R2 ดู `Doc/R2*`
 > Waves 2026-11-30: EQ1 (`C_ONE_MEASURE`, L1) ดู [`core/SYNTHESIS_AUDIT.md`](../../core/SYNTHESIS_AUDIT.md) 7.13 และ [`docs/meta/FIELD_MAPS_2026-11-30.md`](../../docs/meta/FIELD_MAPS_2026-11-30.md)
 > โจทย์และสรุปในหน้านี้ AI เขียนจากชื่อหัวข้อและงานเดิม ผู้เขียนแก้ได้ทุกข้อ

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 94,
-    "entries": 1111,
+    "entries": 1112,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 860,
+      "research": 861,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -485,8 +485,8 @@
     },
     {
       "path": "2026/2026-12-01.md",
-      "sha256": "39cf65de6cf21735ff567f51a3b2caf55a7efe0ed9ed0a0dec8654ad48a11bc3",
-      "entries": 14
+      "sha256": "ebdd163b5ba03ff89bb7ddfd4b533d55a1d83f71eec4f182de027ec6eed23c0c",
+      "entries": 15
     },
     {
       "path": "2026-08-14.md",
@@ -22666,9 +22666,29 @@
       "source": "2026/2026-12-01.md",
       "anchor": "r3g-the-place-waste-goes-in-the-store-equation",
       "start_line": 133,
-      "end_line": 141,
+      "end_line": 142,
       "title": "R3G: the place waste goes, in the store equation",
-      "entry_sha256": "992856d9a29f5e99041125d760b9dc2b040032e1ddbd3b4b05067112e2e00854",
+      "entry_sha256": "e81ffaf8b0d4b634bfd91b7e42de67944b41c89ca252076718a15672a5128d46",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#wave-os1-topic-014-steps-r3f-and-r3g-one-store-law-l1",
+      "source": "2026/2026-12-01.md",
+      "anchor": "wave-os1-topic-014-steps-r3f-and-r3g-one-store-law-l1",
+      "start_line": 143,
+      "end_line": 151,
+      "title": "Wave OS1 (topic 0.14, steps R3F and R3G): one store law, L1",
+      "entry_sha256": "5253592fd6ed55bad7a568dca15b86fb4d8738e589a7daf3840c273952a6b170",
       "stream": "research",
       "areas": [
         "research-core"

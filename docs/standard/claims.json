@@ -590,7 +590,7 @@
       "evidence": [
         "R_D1_ENTROPY_DIVIDER"
       ],
-      "note": "Exergy and endoreversible (Novikov) thermodynamics; not UET-distinct. Adds the divider temperature to the layer-3 resource and persistence language. Linear heat transfer, fixed divider temperature, no chains. Holds for stores with positive heat capacity only; systems held together by gravity behave oppositely (C_L3_GRAVITATING_DIVIDER)."
+      "note": "Exergy and endoreversible (Novikov) thermodynamics; not UET-distinct. Adds the divider temperature to the layer-3 resource and persistence language. Linear heat transfer, fixed divider temperature, no chains. Holds for stores with positive heat capacity only; systems held together by gravity behave oppositely (C_L3_GRAVITATING_DIVIDER). Scope (OS1, 2026-12-01): work that is exported; work burnt for own upkeep has another ceiling, see C_L3_ONE_STORE."
     },
     {
       "claim_id": "C_L3_ENTROPY_CHAIN",
@@ -599,7 +599,7 @@
       "evidence": [
         "R_D2_ENTROPY_CHAIN"
       ],
-      "note": "Extends C_L3_ENTROPY_DIVIDER to chains. Endoreversible series engines with linear contacts; not UET-distinct. Radiative contacts and warming dividers are open."
+      "note": "Extends C_L3_ENTROPY_DIVIDER to chains. Endoreversible series engines with linear contacts; not UET-distinct. Radiative contacts and warming dividers are open. Scope (OS1, 2026-12-01): work that is exported; work burnt for own upkeep has another ceiling, see C_L3_ONE_STORE."
     },
     {
       "claim_id": "C_L3_ENTROPY_CHAIN_RADIATIVE",
@@ -959,6 +959,15 @@
         "R_HS1_HOUSE_STORE"
       ],
       "note": "Topic 0.14, step R2 of core/MAIN_LOGIC_DRAFT.md. Fixed draws, constant g and hazard, one house, no new houses, no moving, no births of occupants; first order in the emptying time for the general-life statement. Above gam_n there are two points where no rival gains alone; only the slow one holds under a common small shift. Neighbouring results exist: virulence trade-off (Anderson and May; Alizon and van Baalen 2005), Ebert and Weisser 1997, Hall et al. 2007 and 2009 and Clark 1973 (abstracts only), Tarui et al. 2008, de Finetti's dividend problem, Johnson et al. 2016. Mapping to parasites, harvests or firms is AI and untested. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_L3_ONE_STORE",
+      "statement": "One store law, dF = [(1 - Tc/Th) c(F) R - P(F) + transfers + inflow - draw] dt + noise - (S - S0) dTc, with death at F = 0 or by hits at rate h and division of the store, has the layer-3 store waves as cases: loss only by hits is the registered layer 3, loss only by burn is SC1, and RP1, AG1 and HS1 follow from the same flow. Transfers, division and mean-zero noise leave the total store alone, so a steady population needs R (1 - Tc/Th) = (E[P] + h E[F]) / E[c] (Tc steady): food and sink enter as one product, and with one Th the lowest right-hand side wins under either limit. With equal constant burn and no intake the sum of the lives is total store / burn whether members share or eat each other. On a full table one linear sink carries G (Th - Ts)^2/(4 Th P) members at most. Work burnt for own upkeep has its own ceiling (below the exported one if burnt at the cold end, (1 + sqrt(Tc/Th))^2/4 of it for a good hot contact), and at given heat a row of structures that hand their heat on uses up to J ln(T0/TN) in total, limited by contact drops.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_OS1_ONE_STORE"
+      ],
+      "note": "Topic 0.14, steps R3F and R3G of core/MAIN_LOGIC_DRAFT.md. c, P, h, E and exchange rates are inputs; linear exchange, one heat source temperature, linear sink contact, positive heat capacity. Sharing lowers the threshold for burn F^2 and raises it for F^(1/2) in one set of values only. Radiation, black holes, waste that is not heat, stores of pairs (C_SHARED_STORE), agreements, and the distance of C_ONE_MEASURE (sandbox: it does not extend to individual stores in step) are outside. The law is a simple case of structured-population and energy-budget models (abstracts and search passages read); heat-limited endotherms: Speakman and Krol 2010 (abstract); internal dissipation in engines is disputed for storms (Makarieva et al. 2010). Mapping to real systems is AI and untested. Not UET-distinct."
     },
     {
       "claim_id": "C_TRACE_IN_CLOSED_ACTION",

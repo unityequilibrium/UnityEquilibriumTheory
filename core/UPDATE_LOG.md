@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-01 - Wave OS1: one store law, food and sink in one threshold (L1)
+
+- Topic 0.14, steps R3F and R3G. Code: `core/03_lanes/persistence/uet_one_store.py`, 106 physics tests, 30 mutations caught. Claim `C_L3_ONE_STORE`.
+- Derived: one threshold; earlier store waves as cases; sum of lives; crowd on one sink; own-use ceilings; rows.
+- Scope notes added to C_L3_ENTROPY_DIVIDER and C_L3_ENTROPY_CHAIN (exported work). R3C, R3D noise results and R3E stay L0.
+- Field has the parts; mapping to real systems untested; no Test Card, no data.
+
 ## 2026-12-01 - Wave HS1: an occupant of a house that is itself a store (L1)
 
 - Topic 0.14, step R2. Code: `core/03_lanes/persistence/uet_house_store.py`, 134 physics tests, 25 mutations caught. Claim `C_L3_HOUSE_STORE`.

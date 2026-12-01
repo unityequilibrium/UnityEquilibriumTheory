@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 860. Counts describe records, not accomplishments.
+Indexed entries: 861. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-01 | [Wave OS1 (topic 0.14, steps R3F and R3G): one store law, L1](2026/2026-12-01.md#wave-os1-topic-014-steps-r3f-and-r3g-one-store-law-l1) (L143) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R3G: the place waste goes, in the store equation](2026/2026-12-01.md#r3g-the-place-waste-goes-in-the-store-equation) (L133) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R3F: one store equation](2026/2026-12-01.md#r3f-one-store-equation) (L123) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R3E: sharing a store against fighting over it](2026/2026-12-01.md#r3e-sharing-a-store-against-fighting-over-it) (L113) | research-core | explicit_stream_and_area |
