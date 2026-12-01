@@ -994,7 +994,7 @@
       "evidence": [
         "R_NV1_NEWS_VALUE"
       ],
-      "note": "Topics 0.14 and 0.24, page R7. Two states and two acts, memoryless switching, one fully rational reader, payoffs that add while the store is not empty. If all act on the same news their fates become alike (C_PAIR_STORE, result 7): not covered. Field: value of information, Kelly and Bergstrom and Lachmann, the square-root bound in 2608.08377, costly sensing (Field and Bonsall 2017), age of information, marginal value theorem (abstracts or memory as marked in the module). Mapping to alarm cues, animals or societies is AI and untested. Not UET-distinct."
+      "note": "Topics 0.14 and 0.24, page R7. Two states and two acts, memoryless switching, one fully rational reader, payoffs that add while the store is not empty. If all act on the same news their fates become alike (C_PAIR_STORE, result 7): not covered. Field: value of information, Kelly and Bergstrom and Lachmann, the square-root bound in 2608.08377, costly sensing (Field and Bonsall 2017), age of information, marginal value theorem (abstracts or memory as marked in the module). Mapping to alarm cues, animals or societies is AI and untested. Not UET-distinct. Added 2026-12-01 (R8): the date of expiry is known in the field as the cost-loss model of forecasts (Murphy, Richardson; from memory) and as optimal hiding time (Sih; Cooper and Frederick); not new."
     },
     {
       "claim_id": "C_TRACE_IN_CLOSED_ACTION",

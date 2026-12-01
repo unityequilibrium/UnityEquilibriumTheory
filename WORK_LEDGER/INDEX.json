@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 94,
-    "entries": 1118,
+    "entries": 1119,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 867,
+      "research": 868,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -485,8 +485,8 @@
     },
     {
       "path": "2026/2026-12-01.md",
-      "sha256": "f0d6b1ef0ec4d4e2c8def628482be1af658b73b0873187254c12901167a60c7d",
-      "entries": 21
+      "sha256": "6925db96c928aba367d4be8f98831dbba2b0af312285d86d2ef12300252dbb0b",
+      "entries": 22
     },
     {
       "path": "2026-08-14.md",
@@ -22806,9 +22806,29 @@
       "source": "2026/2026-12-01.md",
       "anchor": "wave-nv1-topics-014-and-024-what-news-is-worth-to-a-store-l1",
       "start_line": 203,
-      "end_line": 211,
+      "end_line": 212,
       "title": "Wave NV1 (topics 0.14 and 0.24): what news is worth to a store, L1",
-      "entry_sha256": "a95d843c05b7f531c2b43a8de124e5ae9cbe880183645f30267c881fad774647",
+      "entry_sha256": "12c87da1c0a93f0667d390ba49a18a47cbda719bb22ca8bc97e8a35aa62f5bc6",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r8-data-check-for-the-expiry-of-news",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r8-data-check-for-the-expiry-of-news",
+      "start_line": 213,
+      "end_line": 221,
+      "title": "R8: data check for the expiry of news",
+      "entry_sha256": "5a389617a470375ccb4eb61ca6b9260072a522a55297ba6443232faa3cb70f76",
       "stream": "research",
       "areas": [
         "research-core"
