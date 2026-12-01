@@ -979,6 +979,15 @@
       "note": "Topic 0.14, step R5 of core/MAIN_LOGIC_DRAFT.md; the need came from an exploration (not a test) on published sockeye salmon means in which a constant hit rate is wrong in all six creeks. h, phi, X, y are inputs; well-mixed encounters, mean-zero noise, no learning or defence; the one-type result needs all heat eaten to be dumped in one sink. Field: condition-dependent predation and healthy herds (Packer et al. 2003 through Richards et al. 2023; no such effect in a laboratory test, Gutierrez et al. 2025), Lotka-Volterra, competitive exclusion. Stores of pairs, agreements and quantum parts are outside. Mapping to real systems is AI and untested. Not UET-distinct."
     },
     {
+      "claim_id": "C_PAIR_STORE",
+      "statement": "Every boundary between two systems holds a store T I(X:Y); merging n parts along any hierarchy adds the same total, T (sum S_i - S_all). What is done on each side alone only lowers it; contact can fill it. If the world outside A is pure with it and S(A) does not change, what A loses with B it gains with the environment, so whether it is burnt depends on the boundary drawn. A measurement on A and a message reach at most T J(B|A) <= T I (all of a classical correlation, half of a singlet's), nothing is reached without the message, and B's bath only lowers J before it comes (for a bit flipped at rate g and small correlation as e^(-4 g t)). In equilibrium T I(X:Y) is at most the energy the contact gains by being correlated, which bounds the correlation part left out when stores of parts are added. I does not tell help from harm: shocks of correlation r and -r have the same I and opposite effect on two members that share.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_PS1_PAIR_STORE"
+      ],
+      "note": "Topics 0.9 and 0.14, page R6. One temperature and a product thermal reference; one-sided measurement and one message; size bound in global equilibrium. Field: Oppenheim et al. 2002, Manzano et al. 2018, Zurek, Wolf et al. 2008, Ollivier et al. 2004 (abstracts). Does not say why quantum correlations have their strength, why one result occurs, or what time is. The worth of news that steers a large store (agreements, sandbox R3E) is not T I and is not covered. Reading information as boundary store is AI. Not UET-distinct."
+    },
+    {
       "claim_id": "C_TRACE_IN_CLOSED_ACTION",
       "statement": "In one closed action (a writer, a shared medium made by mass, a later system) the author's trace has all five properties he asked for: the energy a system uses is written into the medium at the impedance rate Gamma = Z / M1 with total energy conserved, it reaches a later system only after d / c, reading it does not push the writer before the round trip 2 d / c, and against a thermal background only r(x) = ln(1 + x) / x of the Landauer count x / ln 2 of written bits is readable (x = E / k_B T).",
       "level": "L1_CONSISTENT",

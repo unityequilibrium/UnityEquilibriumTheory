@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 865. Counts describe records, not accomplishments.
+Indexed entries: 866. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-01 | [Wave PS1 (topics 0.9 and 0.14): the store a boundary holds, L1](2026/2026-12-01.md#wave-ps1-topics-09-and-014-the-store-a-boundary-holds-l1) (L193) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [Wave OS2 (topic 0.14, step R5): hits that depend on the store, L1](2026/2026-12-01.md#wave-os2-topic-014-step-r5-hits-that-depend-on-the-store-l1) (L183) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R5: store left at death, data search and exploration](2026/2026-12-01.md#r5-store-left-at-death-data-search-and-exploration) (L173) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R1 to R4 as one story](2026/2026-12-01.md#r1-to-r4-as-one-story) (L163) | research-core | explicit_stream_and_area |

@@ -1,6 +1,7 @@
 # 0.14 ระบบซับซ้อน (Complex Systems)
 
 > **สถานะ:** โฟลเดอร์โจทย์ คืนมา 2026-11-29 ตามคำสั่งผู้เขียน งานตาม Standard v2 เริ่ม 2026-11-30
+> Waves 2026-12-01: PS1 (`C_PAIR_STORE`, L1) ดู `Doc/R6*`
 > Waves 2026-12-01: OS2 (`C_L3_STORE_NETWORK`, L1) ดู `Doc/R5*`
 > Waves 2026-12-01: OS1 (`C_L3_ONE_STORE`, L1) สมการทุนเดียว ดู `Doc/R3F*`, `Doc/R3G*`
 > Waves 2026-12-01: HS1 (`C_L3_HOUSE_STORE`, L1) ขั้น R2 ดู `Doc/R2*`

@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-01 - Wave PS1: the store a boundary holds (L1)
+
+- Topics 0.9 and 0.14, page R6. Code: `core/03_lanes/open_system/uet_pair_store.py`, 82 physics tests, 21 mutations caught. Claim `C_PAIR_STORE`.
+- Derived: boundary stores of a hierarchy, local burn, environment balance, usable part and late message, size in equilibrium, help and harm.
+- Gives the range in which the stores of OS1 and OS2 may be added.
+- Field has the parts; no Test Card, no data.
+
 ## 2026-12-01 - Wave OS2: hits that depend on the store, a hit as a meal (L1)
 
 - Topic 0.14, step R5. Code: `core/03_lanes/persistence/uet_store_network.py`, 66 physics tests, 29 mutations caught. Claim `C_L3_STORE_NETWORK`.
