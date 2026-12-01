@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 94,
-    "entries": 1099,
+    "entries": 1100,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 848,
+      "research": 849,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -485,8 +485,8 @@
     },
     {
       "path": "2026/2026-12-01.md",
-      "sha256": "82fb7b97088bf9e753524b4d3df3fb6f7811450fc8cf6835ad611dfed6a778e3",
-      "entries": 2
+      "sha256": "2dbce840daf6ecd2a994c325615bb84fa00b2a3ccd03c5b1bbc9a2006ff82fbd",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -22426,9 +22426,29 @@
       "source": "2026/2026-12-01.md",
       "anchor": "r2-topic-014-nested-systems-what-the-field-has-already-written",
       "start_line": 13,
-      "end_line": 21,
+      "end_line": 22,
       "title": "R2 (topic 0.14): nested systems, what the field has already written",
-      "entry_sha256": "d22e62fcb50cb9da934f48d571f264740d32e4654f255332a1256c5395025d20",
+      "entry_sha256": "021a0c7000c9f51c9214c1b465fca1ce750737e837b5a2eff0ef423efbbd5c36",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r2b-topic-014-how-fast-should-an-occupant-eat-its-house",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r2b-topic-014-how-fast-should-an-occupant-eat-its-house",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "R2B (topic 0.14): how fast should an occupant eat its house",
+      "entry_sha256": "553c9be4ebac8f9a08fc3adbc0f8fa95f36021abfe8c8ba58bedeff83cbb2f65",
       "stream": "research",
       "areas": [
         "research-core"

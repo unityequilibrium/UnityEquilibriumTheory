@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 848. Counts describe records, not accomplishments.
+Indexed entries: 849. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-01 | [R2B (topic 0.14): how fast should an occupant eat its house](2026/2026-12-01.md#r2b-topic-014-how-fast-should-an-occupant-eat-its-house) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R2 (topic 0.14): nested systems, what the field has already written](2026/2026-12-01.md#r2-topic-014-nested-systems-what-the-field-has-already-written) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R3 second part (topic 0.26): mass step sets the size of the age correction](2026/2026-12-01.md#r3-second-part-topic-026-mass-step-sets-the-size-of-the-age-correction) (L3) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [R3 first part (topic 0.26): supernova age correction and the delay law](2026/2026-11-30.md#r3-first-part-topic-026-supernova-age-correction-and-the-delay-law) (L243) | research-core | explicit_stream_and_area |
