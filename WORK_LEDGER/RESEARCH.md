@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 849. Counts describe records, not accomplishments.
+Indexed entries: 850. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-01 | [R2C (topic 0.14): a house as a depletable store, calculated](2026/2026-12-01.md#r2c-topic-014-a-house-as-a-depletable-store-calculated) (L33) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R2B (topic 0.14): how fast should an occupant eat its house](2026/2026-12-01.md#r2b-topic-014-how-fast-should-an-occupant-eat-its-house) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R2 (topic 0.14): nested systems, what the field has already written](2026/2026-12-01.md#r2-topic-014-nested-systems-what-the-field-has-already-written) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R3 second part (topic 0.26): mass step sets the size of the age correction](2026/2026-12-01.md#r3-second-part-topic-026-mass-step-sets-the-size-of-the-age-correction) (L3) | research-core | explicit_stream_and_area |

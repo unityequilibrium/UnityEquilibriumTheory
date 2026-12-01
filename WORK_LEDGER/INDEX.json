@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 94,
-    "entries": 1100,
+    "entries": 1101,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 849,
+      "research": 850,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -485,8 +485,8 @@
     },
     {
       "path": "2026/2026-12-01.md",
-      "sha256": "2dbce840daf6ecd2a994c325615bb84fa00b2a3ccd03c5b1bbc9a2006ff82fbd",
-      "entries": 3
+      "sha256": "cabef97dc296187bfca3cbf3f6bb702a28f5a095cd9d2720497a1640dd8835c7",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -22446,9 +22446,29 @@
       "source": "2026/2026-12-01.md",
       "anchor": "r2b-topic-014-how-fast-should-an-occupant-eat-its-house",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "R2B (topic 0.14): how fast should an occupant eat its house",
-      "entry_sha256": "553c9be4ebac8f9a08fc3adbc0f8fa95f36021abfe8c8ba58bedeff83cbb2f65",
+      "entry_sha256": "eda5fd8518802a4ad669d5d9c1e2cf31dcb20b7b7f8aad0a7a32870ba75df82e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r2c-topic-014-a-house-as-a-depletable-store-calculated",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r2c-topic-014-a-house-as-a-depletable-store-calculated",
+      "start_line": 33,
+      "end_line": 41,
+      "title": "R2C (topic 0.14): a house as a depletable store, calculated",
+      "entry_sha256": "79cb84d42458fe6e14bd5e99fa00b210f56b64e1a5195fe6afd816d9447d94e1",
       "stream": "research",
       "areas": [
         "research-core"
