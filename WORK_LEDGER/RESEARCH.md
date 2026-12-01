@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 858. Counts describe records, not accomplishments.
+Indexed entries: 859. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-01 | [R3F: one store equation](2026/2026-12-01.md#r3f-one-store-equation) (L123) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R3E: sharing a store against fighting over it](2026/2026-12-01.md#r3e-sharing-a-store-against-fighting-over-it) (L113) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R3D: what picks the edge of a system](2026/2026-12-01.md#r3d-what-picks-the-edge-of-a-system) (L103) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R3 original: burning by own clock, and two ways to die](2026/2026-12-01.md#r3-original-burning-by-own-clock-and-two-ways-to-die) (L93) | research-core | explicit_stream_and_area |
