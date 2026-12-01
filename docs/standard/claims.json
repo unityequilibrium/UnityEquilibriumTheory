@@ -952,6 +952,15 @@
       "note": "Topics 0.10, 0.11, 0.24. m is set by the system (an invariant or size law), not by UET; the learning loss is a distance, not energy, and its m is only a coincidence of numbers. No data. Nearest theory: Saffman, Kolmogorov, Bray and Rutenberg 1994, Henighan et al. 2020. Not UET-distinct."
     },
     {
+      "claim_id": "C_L3_HOUSE_STORE",
+      "statement": "An occupant living on a house that is itself a layer-3 store (it can spare g, starts with F, dies empty or by its own hazard, h0 at birth) takes a saturating share c/(P + c) when the house gets nothing in, with no best draw; with a surplus and a fixed draw, taking everything at once is beaten by a slower draw, to first order, if and only if g/(h0 F) > 1/2, and for constant hazard the best draw obeys e^u = 1 + u + gam u^2. n rivals leave the house standing only above gam_n = min_u [n(e^u - 1) - u]/u^2 (0.5, 2.388, 3.962, 7.069 for n = 1, 2, 3, 5). No rule takes more than F + g D on any path. Old information costs nothing if nothing is random and the occupant counts its own draws; one that takes the old value for the present overshoots by (M - g) tau; noise s leaves the variance s^2 tau.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_HS1_HOUSE_STORE"
+      ],
+      "note": "Topic 0.14, step R2 of core/MAIN_LOGIC_DRAFT.md. Fixed draws, constant g and hazard, one house, no new houses, no moving, no births of occupants; first order in the emptying time for the general-life statement. Above gam_n there are two points where no rival gains alone; only the slow one holds under a common small shift. Neighbouring results exist: virulence trade-off (Anderson and May; Alizon and van Baalen 2005), Ebert and Weisser 1997, Hall et al. 2007 and 2009 and Clark 1973 (abstracts only), Tarui et al. 2008, de Finetti's dividend problem, Johnson et al. 2016. Mapping to parasites, harvests or firms is AI and untested. Not UET-distinct."
+    },
+    {
       "claim_id": "C_TRACE_IN_CLOSED_ACTION",
       "statement": "In one closed action (a writer, a shared medium made by mass, a later system) the author's trace has all five properties he asked for: the energy a system uses is written into the medium at the impedance rate Gamma = Z / M1 with total energy conserved, it reaches a later system only after d / c, reading it does not push the writer before the round trip 2 d / c, and against a thermal background only r(x) = ln(1 + x) / x of the Landauer count x / ln 2 of written bits is readable (x = E / k_B T).",
       "level": "L1_CONSISTENT",

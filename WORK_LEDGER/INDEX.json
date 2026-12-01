@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 94,
-    "entries": 1105,
+    "entries": 1106,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 854,
+      "research": 855,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -485,8 +485,8 @@
     },
     {
       "path": "2026/2026-12-01.md",
-      "sha256": "1eca32f7336bdab43846be88e57987e0097423483e16b47c026086bd7c3aecbe",
-      "entries": 8
+      "sha256": "106a1979b9824bbddac52baa4dbb65331f9b61a0f2fb6e382df46c11869a68c5",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -22546,9 +22546,29 @@
       "source": "2026/2026-12-01.md",
       "anchor": "topic-025-age-of-reported-capital-at-bank-failure-exploration",
       "start_line": 73,
-      "end_line": 81,
+      "end_line": 82,
       "title": "Topic 0.25: age of reported capital at bank failure, exploration",
-      "entry_sha256": "e3bb5509427a717101f558771ce695320b11a7df02d266a91a73d46da1d0efcd",
+      "entry_sha256": "984fba18f7f44279d3881db02b2beab5aebf97a2c6e67ea23beab6aca6547155",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#wave-hs1-topic-014-step-r2-a-house-that-is-itself-a-store-l1",
+      "source": "2026/2026-12-01.md",
+      "anchor": "wave-hs1-topic-014-step-r2-a-house-that-is-itself-a-store-l1",
+      "start_line": 83,
+      "end_line": 91,
+      "title": "Wave HS1 (topic 0.14, step R2): a house that is itself a store, L1",
+      "entry_sha256": "431534b4f1dc3b44751eff76c34eb1b473ead7388974da22416b1e3145646795",
       "stream": "research",
       "areas": [
         "research-core"

@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_HS1_HOUSE_STORE",
+  "claim_id": "C_L3_HOUSE_STORE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "surplus number at which taking everything at once stops being best",
+      "value": 0.5,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "threshold for 2, 3 and 5 rivals",
+      "value": "2.388, 3.962, 7.069",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "limit of threshold per rival",
+      "value": "1.544 = min (e^u - 1)/u^2",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "simulated houses at three draws",
+      "value": "400000 each, within 5 standard errors",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "no-delay barrier value against simulation",
+      "value": "within 5 standard errors + 0.01",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics tests",
+      "value": 134,
+      "uncertainty": null,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_house_store.py",
+    "commit": "6483418b3bfc8a2755627b6cf19218b58eaa3df0"
+  },
+  "artifacts": [],
+  "date": "2026-12-01",
+  "note": "25 deliberate code mutations all failed the tests. Topic 0.14, step R2 of core/MAIN_LOGIC_DRAFT.md. Fixed draws, constant g and hazard, one house, no new houses, no moving, no births of occupants; first order in the emptying time for the general-life statement. Above gam_n there are two points where no rival gains alone; only the slow one holds under a common small shift. Neighbouring results exist: virulence trade-off (Anderson and May; Alizon and van Baalen 2005), Ebert and Weisser 1997, Hall et al. 2007 and 2009 and Clark 1973 (abstracts only), Tarui et al. 2008, de Finetti's dividend problem, Johnson et al. 2016. Mapping to parasites, harvests or firms is AI and untested. Agreement with the field is not evidence for UET over it."
+}

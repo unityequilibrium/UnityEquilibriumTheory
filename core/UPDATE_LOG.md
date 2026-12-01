@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-01 - Wave HS1: an occupant of a house that is itself a store (L1)
+
+- Topic 0.14, step R2. Code: `core/03_lanes/persistence/uet_house_store.py`, 134 physics tests, 25 mutations caught. Claim `C_L3_HOUSE_STORE`.
+- Derived: fixed draw on a house store (threshold 1/2 from the risk at birth), rivals, ceiling F + g D, cost of old information.
+- Corrected: above the threshold there are two points where no rival gains alone, not one (sandbox page R2C).
+- Neighbouring results exist in four fields; mapping to real systems untested; no Test Card, no data.
+
 ## 2026-11-30 - Wave AG1: one exponent for burns without a scale (L1)
 
 - Topic 0.10. Code: `core/03_lanes/persistence/uet_scale_free_burn.py`, 36 physics tests, 11 mutations caught. Claim `C_SCALE_FREE_BURN`.

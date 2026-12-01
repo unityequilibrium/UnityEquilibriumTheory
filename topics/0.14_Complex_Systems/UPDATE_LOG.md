@@ -1,5 +1,12 @@
 # Topic 0.14 update log
 
+## 2026-12-01 - Wave HS1: an occupant of a house that is itself a store (L1)
+
+- Topic 0.14, step R2. Code: `core/03_lanes/persistence/uet_house_store.py`, 134 physics tests, 25 mutations caught. Claim `C_L3_HOUSE_STORE`.
+- Derived: fixed draw on a house store (threshold 1/2 from the risk at birth), rivals, ceiling F + g D, cost of old information.
+- Corrected: above the threshold there are two points where no rival gains alone, not one (sandbox page R2C).
+- Neighbouring results exist in four fields; mapping to real systems untested; no Test Card, no data.
+
 ## 2026-11-30 - Wave EQ1: one measure of distance, another of upkeep (L1)
 
 - Topic 0.14. Code: `core/03_lanes/persistence/uet_one_measure.py`, 55 physics tests, 10 mutations caught. Claim `C_ONE_MEASURE`.
