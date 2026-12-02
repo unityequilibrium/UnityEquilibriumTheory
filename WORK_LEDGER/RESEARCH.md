@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 895. Counts describe records, not accomplishments.
+Indexed entries: 896. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-02 | [Reading: Padmanabhan's mode count and holographic equipartition](2026/2026-12-02.md#reading-padmanabhans-mode-count-and-holographic-equipartition) (L243) | research-standards | explicit_stream_and_area |
 | 2026-12-02 | [Author choice: one universe only](2026/2026-12-02.md#author-choice-one-universe-only) (L233) | research-standards | explicit_stream_and_area |
 | 2026-12-02 | [Reading: capacity fills up, and the field's answers to "why now"](2026/2026-12-02.md#reading-capacity-fills-up-and-the-fields-answers-to-why-now) (L223) | research-standards | explicit_stream_and_area |
 | 2026-12-02 | [Split of the T044 dchi2 = 112 (sandbox diagnostic)](2026/2026-12-02.md#split-of-the-t044-dchi2--112-sandbox-diagnostic) (L213) | research-core | explicit_stream_and_area |

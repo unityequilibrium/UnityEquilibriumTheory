@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1146,
+    "entries": 1147,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 895,
+      "research": 896,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "26ceb2d45898c7afd312f648800e710d30237c4eb4bff8a406159f4e04413b7e",
-      "entries": 24
+      "sha256": "663030a096a979c91289a286e1addbae7f61ae348c3ad836a501ce6034a4e6aa",
+      "entries": 25
     },
     {
       "path": "2026-08-14.md",
@@ -23371,9 +23371,29 @@
       "source": "2026/2026-12-02.md",
       "anchor": "author-choice-one-universe-only",
       "start_line": 233,
-      "end_line": 241,
+      "end_line": 242,
       "title": "Author choice: one universe only",
-      "entry_sha256": "f1e9fa07548266758e850d56b1d5c29805d4a56ad9e9f3ed17091ee5988b904d",
+      "entry_sha256": "6ff65b28afd882eb992d2d18be742690747dea6df832c955b495a1fdd68b6eac",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#reading-padmanabhans-mode-count-and-holographic-equipartition",
+      "source": "2026/2026-12-02.md",
+      "anchor": "reading-padmanabhans-mode-count-and-holographic-equipartition",
+      "start_line": 243,
+      "end_line": 251,
+      "title": "Reading: Padmanabhan's mode count and holographic equipartition",
+      "entry_sha256": "37fbe1fa26033b4cd1b2ff84a6cb49aa1b8c085c43abd7d114dc2780cc678d4c",
       "stream": "research",
       "areas": [
         "research-standards"
