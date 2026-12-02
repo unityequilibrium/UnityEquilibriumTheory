@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1140,
+    "entries": 1141,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 889,
+      "research": 890,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "eb5d47512e089def7f86499d56d21a912b223588eee139b751344721deeb6285",
-      "entries": 18
+      "sha256": "00cd25e9901aeae8b7f8dff089e1a42ef1713931f22f751d1e3b1b0090f867ea",
+      "entries": 19
     },
     {
       "path": "2026-08-14.md",
@@ -23251,12 +23251,32 @@
       "source": "2026/2026-12-02.md",
       "anchor": "field-map-the-c--1-prediction-against-published-data-theory-problem-5",
       "start_line": 173,
-      "end_line": 181,
+      "end_line": 182,
       "title": "Field map: the c = 1 prediction against published data (theory problem 5)",
-      "entry_sha256": "35f9c723d2126ff408b3d63f666908d17fd9fd4209868e46ac9f37ea6b1d8442",
+      "entry_sha256": "395cb8c0678daad5094aa93f2d1b753dffd48a9fe453157e697c87a8f445d724",
       "stream": "research",
       "areas": [
         "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#test-card-t044-drafted-holographic-dark-energy-at-c--1-against-bao-sn-and-cmb-priors",
+      "source": "2026/2026-12-02.md",
+      "anchor": "test-card-t044-drafted-holographic-dark-energy-at-c--1-against-bao-sn-and-cmb-priors",
+      "start_line": 183,
+      "end_line": 191,
+      "title": "Test Card T044 drafted: holographic dark energy at c = 1 against BAO, SN and CMB priors",
+      "entry_sha256": "6afabf2dd2c7ae2349d2ab7facb722e6a0fe3909aee6be51bf80324748dec321",
+      "stream": "research",
+      "areas": [
+        "research-standards"
       ],
       "related_streams": [
         "research"

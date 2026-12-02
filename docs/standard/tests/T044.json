@@ -1,0 +1,69 @@
+{
+  "schema": "uet-test-card-v2",
+  "test_id": "T044",
+  "status": "DRAFT",
+  "claim_id": "C_HORIZON_CAPACITY_C",
+  "theory_card": {
+    "card_id": "UET_PARENT",
+    "version": 1
+  },
+  "hypothesis": "Holographic dark energy with the future event horizon and c = 1, fixed by wave HC1 (no collapse inside the horizon sphere and a horizon area that never falls) and so with no free parameter beyond LambdaCDM, fits Planck 2018 distance priors plus DESI DR2 BAO and Pantheon+ as well as LambdaCDM.",
+  "observable": {
+    "quantity": "dchi2 = chi2_min(HDE, c = 1) - chi2_min(LambdaCDM) for CMB distance priors (R, l_A, omega_b) + BAO + SN, both with free Omega_m, omega_b, omega_m",
+    "unit": "1",
+    "domain": "flat FRW with matter, radiation and dark energy; BAO and SN at 0.01 < z < 2.5; CMB at z* (background only)"
+  },
+  "test_kind": "CONSTRAINT",
+  "data_sources": [
+    {
+      "data_id": "CHEN2019_DISTANCE_PRIORS_TEX",
+      "role": "COMPARISON",
+      "exposure": "SEEN_SUMMARY"
+    },
+    {
+      "data_id": "DESI_DR2_BAO_MEAN",
+      "role": "COMPARISON",
+      "exposure": "SEEN_FULL"
+    },
+    {
+      "data_id": "DESI_DR2_BAO_COV",
+      "role": "COMPARISON",
+      "exposure": "SEEN_FULL"
+    },
+    {
+      "data_id": "PANTHEON_PLUS_HD",
+      "role": "COMPARISON",
+      "exposure": "SEEN_FULL"
+    },
+    {
+      "data_id": "PANTHEON_PLUS_COV",
+      "role": "COMPARISON",
+      "exposure": "SEEN_FULL"
+    }
+  ],
+  "prediction_method": {
+    "script": "core/03_lanes/scalar_tensor/t044_hde_c1_bao_sn_cmb.py",
+    "description": "HDE background with radiation: dOmega/dlna = Omega[(1 - Omega)(1 + 2 sqrt(Omega)/c) + Omega_r], E^2 = (Om a^-3 + Or a^-4)/(1 - Omega), Omega(0) = 1 - Om - Or, integrated back to ln a = -20 (reduces to Li 2004 eq. 18 without radiation). LCDM and HDE (c = 1) each fitted over (Omega_m, omega_b, omega_m) by Nelder-Mead from 2 starts; free-c HDE over 4 parameters from 3 starts (reported). CMB chi2 on (R, l_A, omega_b) of the base LambdaCDM block of Chen et al. (2019), n_s marginalised, z* from Hu-Sugiyama; BAO and SN exactly as in T040/T041 (BAO amplitude and SN offset profiled analytically; zHD > 0.01)."
+  },
+  "free_parameters": [
+    "Omega_m",
+    "omega_b",
+    "omega_m",
+    "c (free-c HDE only, reported, not deciding)",
+    "c/(H0 r_d) (nuisance)",
+    "SN offset M (nuisance)"
+  ],
+  "fixed_parameters": [
+    "c = 1 from wave HC1 (C_HORIZON_CAPACITY_C)",
+    "infrared cutoff = future event horizon (author's choice, 2026-12-02)",
+    "only vacuum energy is bounded (author confirmed, 2026-12-02)",
+    "flat FRW; massless neutrinos, N_eff = 3.046, T_CMB = 2.7255 K (AI choice, as T041)",
+    "no interaction between dark energy and matter; no dark-energy perturbations (AI choice)",
+    "CMB as background distance priors only, base LambdaCDM block, n_s marginalised; asymmetric errors symmetrised (AI choice, as T041)",
+    "CMB compression Chen, Huang & Wang 2019 (author's choice for T041, 2026-11-26)"
+  ],
+  "pass_criterion": "PASS if dchi2 <= 4.",
+  "fail_criterion": "FAIL if dchi2 > 9. INCONCLUSIVE if 4 < dchi2 <= 9.",
+  "drafted_by": "claude",
+  "note": "Proposal: topics/0.3_Cosmology_Hubble_Tension/Doc/PROPOSAL_T044_HDE_C1_2026-12-02.md. Disclosure: not blind. The drafter knows the published free-c fits (late-time c about 1.0 to 1.09; CMB sets c about 0.46 to 0.73; Wu et al. 2025 report a 5.2 sigma Planck vs DESI+DESY5 split inside the model), the T040 and T041 results on the same data, the approximate Planck l_A (about 301.5) and R (about 1.75), and that at Omega_m 0.31, omega_b 0.0224, omega_m 0.142 the c = 1 model gives l_A 294.6 and R 1.701 against 302.4 and 1.747 for LambdaCDM (computed without the data). Expected: FAIL with the CMB, PASS on BAO + SN alone. Reported, not deciding: dchi2 on BAO + SN only, free-c best c with and without the CMB, CMB part of each chi2, w0 of the c = 1 best fit, Omega_de at z*."
+}
