@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1132,
+    "entries": 1133,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 881,
+      "research": 882,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "61ccc0f3d589998a4b7d660da82c513503f52e09afb7999b0b2abb60068a0ab1",
-      "entries": 10
+      "sha256": "73811c7acbb79d3f1fa0db750976bb6f8907a87e2e4eb07f38b66258dacde32a",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -23091,9 +23091,29 @@
       "source": "2026/2026-12-02.md",
       "anchor": "wave-mb1-when-motion-turns-into-burning-registered-at-l1",
       "start_line": 93,
-      "end_line": 101,
+      "end_line": 102,
       "title": "Wave MB1: when motion turns into burning, registered at L1",
-      "entry_sha256": "286a4719732b8a0a8d90b36714d0cfe691ace954163e6367555dc20c38456ae5",
+      "entry_sha256": "e50a85eb235bf2704db1c479ba92fdc82d58b86de81bc55336a2de68bcf4385f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#theory-problem-2-what-behaviour-resource-and-balance-measure",
+      "source": "2026/2026-12-02.md",
+      "anchor": "theory-problem-2-what-behaviour-resource-and-balance-measure",
+      "start_line": 103,
+      "end_line": 111,
+      "title": "Theory problem 2: what behaviour, resource and balance measure",
+      "entry_sha256": "cad26f69052cffa1b4f95d3be2a7a7eb28b465087ee40b823640f4481a56037c",
       "stream": "research",
       "areas": [
         "research-core"
