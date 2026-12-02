@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1142,
+    "entries": 1143,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 891,
+      "research": 892,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "9e8d0e0959dc784071fd92f06ef4402ee1747d132782084a23bc53563fc2eb91",
-      "entries": 20
+      "sha256": "5d971ec3d1148636af342ebec0be0fa0adc2675a524ee7b84b078d08106c9da6",
+      "entries": 21
     },
     {
       "path": "2026-08-14.md",
@@ -23291,9 +23291,29 @@
       "source": "2026/2026-12-02.md",
       "anchor": "test-card-t044-run-and-recorded-holographic-dark-energy-at-c--1-is-failed",
       "start_line": 193,
-      "end_line": 201,
+      "end_line": 202,
       "title": "Test Card T044 run and recorded: holographic dark energy at c = 1 is FAILED",
-      "entry_sha256": "beb699092a2ea144106cc5d7deeb5b181afd17d29978d0153a49b7930920bb94",
+      "entry_sha256": "34908d2c6df3c02b03f9b1a200a1193b37ad065428d45646bc5295d94ca34f2f",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#reading-why-holographic-dark-energy-fails-the-cmb",
+      "source": "2026/2026-12-02.md",
+      "anchor": "reading-why-holographic-dark-energy-fails-the-cmb",
+      "start_line": 203,
+      "end_line": 211,
+      "title": "Reading: why holographic dark energy fails the CMB",
+      "entry_sha256": "935a4e10c778329bd95759706334e095c8b1c4af41f2005d36283e72780e349f",
       "stream": "research",
       "areas": [
         "research-standards"
