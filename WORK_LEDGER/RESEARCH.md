@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 886. Counts describe records, not accomplishments.
+Indexed entries: 887. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-02 | [Reading: which energy the no-collapse bound counts (HC1 weak point)](2026/2026-12-02.md#reading-which-energy-the-no-collapse-bound-counts-hc1-weak-point) (L153) | research-core | explicit_stream_and_area |
 | 2026-12-02 | [Wave HC1: the horizon fixes the holographic constant c = 1, registered at L1](2026/2026-12-02.md#wave-hc1-the-horizon-fixes-the-holographic-constant-c--1-registered-at-l1) (L143) | research-core | explicit_stream_and_area |
 | 2026-12-02 | [Author choice: the capacity horizon is the edge of what can be seen](2026/2026-12-02.md#author-choice-the-capacity-horizon-is-the-edge-of-what-can-be-seen) (L133) | research-core | explicit_stream_and_area |
 | 2026-12-02 | [Reading R14: horizon capacity and the size of the vacuum energy (theory problem 4)](2026/2026-12-02.md#reading-r14-horizon-capacity-and-the-size-of-the-vacuum-energy-theory-problem-4) (L123) | research-core | explicit_stream_and_area |

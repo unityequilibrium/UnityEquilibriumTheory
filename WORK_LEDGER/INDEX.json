@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1137,
+    "entries": 1138,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 886,
+      "research": 887,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "ef0670c57729cc381d8dba921f2eda3dd118428070729bcf85e34474a9b4700a",
-      "entries": 15
+      "sha256": "7957c8db25a3e4e87ca92a8b6630ee82d40715dad25ca8b62a9d8895c527e613",
+      "entries": 16
     },
     {
       "path": "2026-08-14.md",
@@ -23191,9 +23191,29 @@
       "source": "2026/2026-12-02.md",
       "anchor": "wave-hc1-the-horizon-fixes-the-holographic-constant-c--1-registered-at-l1",
       "start_line": 143,
-      "end_line": 151,
+      "end_line": 152,
       "title": "Wave HC1: the horizon fixes the holographic constant c = 1, registered at L1",
-      "entry_sha256": "08c916ce562e8d3011452592a0ef8b8098681928fbd79d51dec2f4ce57c3dc65",
+      "entry_sha256": "cbabe3b1666acc5ca3902b518b4608438f3935d119d26b770f2bdb54efe406cb",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#reading-which-energy-the-no-collapse-bound-counts-hc1-weak-point",
+      "source": "2026/2026-12-02.md",
+      "anchor": "reading-which-energy-the-no-collapse-bound-counts-hc1-weak-point",
+      "start_line": 153,
+      "end_line": 161,
+      "title": "Reading: which energy the no-collapse bound counts (HC1 weak point)",
+      "entry_sha256": "7602d153573899c64baca97c5f33c1e5b6b7e1654da0f526f32ceba503e579e5",
       "stream": "research",
       "areas": [
         "research-core"
