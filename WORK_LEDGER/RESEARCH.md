@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 874. Counts describe records, not accomplishments.
+Indexed entries: 875. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-02 | [R11: the trace ceiling from the store law](2026/2026-12-02.md#r11-the-trace-ceiling-from-the-store-law) (L33) | research-core | explicit_stream_and_area |
 | 2026-12-02 | [R11 loop checked step by step](2026/2026-12-02.md#r11-loop-checked-step-by-step) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-02 | [R11: field map, where the direction of time comes from](2026/2026-12-02.md#r11-field-map-where-the-direction-of-time-comes-from) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-02 | [Stop the starvation card line, review direction](2026/2026-12-02.md#stop-the-starvation-card-line-review-direction) (L3) | research-core | explicit_stream_and_area |

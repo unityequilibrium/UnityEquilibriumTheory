@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1125,
+    "entries": 1126,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 874,
+      "research": 875,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "067b8643eb8308f8130a1ee13b0627ab0151a567c304aa06ab5fc1c24232c3c3",
-      "entries": 3
+      "sha256": "37e00740450332aff0011ad59f1fb7d24c269c4e1a15629cf6e4d7c38c97e8d3",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -22951,9 +22951,29 @@
       "source": "2026/2026-12-02.md",
       "anchor": "r11-loop-checked-step-by-step",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "R11 loop checked step by step",
-      "entry_sha256": "ca15c150150a5b05fa6285a987c26309e49e02bc81832a3d09b102c865a7b4f9",
+      "entry_sha256": "b8fc0461b02f56d060cf64f8a06a2105b38adb872e91495a01e9251816cf9342",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#r11-the-trace-ceiling-from-the-store-law",
+      "source": "2026/2026-12-02.md",
+      "anchor": "r11-the-trace-ceiling-from-the-store-law",
+      "start_line": 33,
+      "end_line": 41,
+      "title": "R11: the trace ceiling from the store law",
+      "entry_sha256": "84b4afc59753a24cfd5fbea864260432231d5dfa723373242065f8297464dad9",
       "stream": "research",
       "areas": [
         "research-core"
