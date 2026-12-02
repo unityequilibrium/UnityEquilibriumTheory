@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1143,
+    "entries": 1144,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 892,
+      "research": 893,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "5d971ec3d1148636af342ebec0be0fa0adc2675a524ee7b84b078d08106c9da6",
-      "entries": 21
+      "sha256": "1c636cb5274b5359348c23654271b3061f6dfd942b3f15f980413a30b069d1fc",
+      "entries": 22
     },
     {
       "path": "2026-08-14.md",
@@ -23311,12 +23311,32 @@
       "source": "2026/2026-12-02.md",
       "anchor": "reading-why-holographic-dark-energy-fails-the-cmb",
       "start_line": 203,
-      "end_line": 211,
+      "end_line": 212,
       "title": "Reading: why holographic dark energy fails the CMB",
-      "entry_sha256": "935a4e10c778329bd95759706334e095c8b1c4af41f2005d36283e72780e349f",
+      "entry_sha256": "a4ac820033587028494f7d7d72a74ad3e237d0ad073ac6d7bf32c2e1f8c3aa7b",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#split-of-the-t044-dchi2--112-sandbox-diagnostic",
+      "source": "2026/2026-12-02.md",
+      "anchor": "split-of-the-t044-dchi2--112-sandbox-diagnostic",
+      "start_line": 213,
+      "end_line": 221,
+      "title": "Split of the T044 dchi2 = 112 (sandbox diagnostic)",
+      "entry_sha256": "958607df29a3db2e15c9900a309a65d149564bd6300c0c56a0230ca2a8de2aca",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"
