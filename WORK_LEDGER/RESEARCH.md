@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 893. Counts describe records, not accomplishments.
+Indexed entries: 894. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-02 | [Reading: capacity fills up, and the field's answers to "why now"](2026/2026-12-02.md#reading-capacity-fills-up-and-the-fields-answers-to-why-now) (L223) | research-standards | explicit_stream_and_area |
 | 2026-12-02 | [Split of the T044 dchi2 = 112 (sandbox diagnostic)](2026/2026-12-02.md#split-of-the-t044-dchi2--112-sandbox-diagnostic) (L213) | research-core | explicit_stream_and_area |
 | 2026-12-02 | [Reading: why holographic dark energy fails the CMB](2026/2026-12-02.md#reading-why-holographic-dark-energy-fails-the-cmb) (L203) | research-standards | explicit_stream_and_area |
 | 2026-12-02 | [Test Card T044 run and recorded: holographic dark energy at c = 1 is FAILED](2026/2026-12-02.md#test-card-t044-run-and-recorded-holographic-dark-energy-at-c--1-is-failed) (L193) | research-standards | explicit_stream_and_area |
