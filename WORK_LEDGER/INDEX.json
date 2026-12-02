@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1138,
+    "entries": 1139,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 887,
+      "research": 888,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "7957c8db25a3e4e87ca92a8b6630ee82d40715dad25ca8b62a9d8895c527e613",
-      "entries": 16
+      "sha256": "d2ed95c632668085cc8c37196f8bdf8970c5c529d2b8eefb3a248cd29fa6ae80",
+      "entries": 17
     },
     {
       "path": "2026-08-14.md",
@@ -23211,9 +23211,29 @@
       "source": "2026/2026-12-02.md",
       "anchor": "reading-which-energy-the-no-collapse-bound-counts-hc1-weak-point",
       "start_line": 153,
-      "end_line": 161,
+      "end_line": 162,
       "title": "Reading: which energy the no-collapse bound counts (HC1 weak point)",
-      "entry_sha256": "7602d153573899c64baca97c5f33c1e5b6b7e1654da0f526f32ceba503e579e5",
+      "entry_sha256": "eee5e693836d68f4a259f177fbc6addd9e0239120d8ba1a2616e7b690bc1a9c6",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#author-confirmed-horizon-capacity-belongs-to-space-of-kind-1-matter-is-kind-2",
+      "source": "2026/2026-12-02.md",
+      "anchor": "author-confirmed-horizon-capacity-belongs-to-space-of-kind-1-matter-is-kind-2",
+      "start_line": 163,
+      "end_line": 171,
+      "title": "Author confirmed: horizon capacity belongs to space of kind 1, matter is kind 2",
+      "entry_sha256": "b652239982d4aaac135ca56926920206630568fe7ad27ddd2104e13a15242527",
       "stream": "research",
       "areas": [
         "research-core"

@@ -904,7 +904,7 @@
       "evidence": [
         "R_HC1_HORIZON_CAPACITY"
       ],
-      "note": "AI choice: the no-collapse bound counts only the vacuum energy; counting all energy leaves only pure de Sitter. Exact factor from Li 2004. No external comparison; not UET-distinct."
+      "note": "The no-collapse bound counts only the vacuum energy: the author confirmed (chat 2026-12-02) that horizon capacity belongs to space of kind 1 (there before mass) and matter is kind 2 (information), matching CKN's meaning (a cutoff on zero-point modes); counting all energy is not a valid bound for an expanding region (Bousso 2002). Still open: a static-box bound applied to an expanding horizon (Li's step). Exact factor from Li 2004. No external comparison; not UET-distinct."
     },
     {
       "claim_id": "C_BURN_GRAVITY",
