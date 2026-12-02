@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1139,
+    "entries": 1140,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 888,
+      "research": 889,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "d2ed95c632668085cc8c37196f8bdf8970c5c529d2b8eefb3a248cd29fa6ae80",
-      "entries": 17
+      "sha256": "eb5d47512e089def7f86499d56d21a912b223588eee139b751344721deeb6285",
+      "entries": 18
     },
     {
       "path": "2026-08-14.md",
@@ -23231,9 +23231,29 @@
       "source": "2026/2026-12-02.md",
       "anchor": "author-confirmed-horizon-capacity-belongs-to-space-of-kind-1-matter-is-kind-2",
       "start_line": 163,
-      "end_line": 171,
+      "end_line": 172,
       "title": "Author confirmed: horizon capacity belongs to space of kind 1, matter is kind 2",
-      "entry_sha256": "b652239982d4aaac135ca56926920206630568fe7ad27ddd2104e13a15242527",
+      "entry_sha256": "5a1271912687637edf3f90235ccc68d947c10e45f65dc2e0a90b641ddd0b8bbb",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#field-map-the-c--1-prediction-against-published-data-theory-problem-5",
+      "source": "2026/2026-12-02.md",
+      "anchor": "field-map-the-c--1-prediction-against-published-data-theory-problem-5",
+      "start_line": 173,
+      "end_line": 181,
+      "title": "Field map: the c = 1 prediction against published data (theory problem 5)",
+      "entry_sha256": "35f9c723d2126ff408b3d63f666908d17fd9fd4209868e46ac9f37ea6b1d8442",
       "stream": "research",
       "areas": [
         "research-core"
