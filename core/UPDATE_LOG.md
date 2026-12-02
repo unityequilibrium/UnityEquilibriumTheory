@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-02 - Wave HC1: the horizon fixes the holographic constant c = 1 (L1)
+
+- Topic 0.26, page R14; theory problem 4. Code: `core/03_lanes/observation/uet_horizon_capacity.py`, 9 physics tests, 8 mutations caught. Claim `C_HORIZON_CAPACITY_C`.
+- Derived: no collapse in the horizon sphere gives c <= 1; dR_h/dt = c/sqrt(Omega_de) - 1, so the area never falls only for c >= 1 (same as w >= -1); hence c = 1, w0 = -0.891 at 0.70.
+- Joins the author's choice (horizon of what can be seen) to the registered horizon ledger; the CMB-preferred 0.725 shrinks the horizon today.
+- Field has the model (Li 2004 prefers c = 1); AI choice: the bound counts only vacuum energy; no card.
+
 ## 2026-12-02 - Wave HB1: when a new house is born (L1)
 
 - Topics 0.14 and 0.26, page R13; theory problem 3. Code: `core/03_lanes/observation/uet_house_birth.py`, 7 physics tests, 8 mutations caught. Claim `C_HOUSE_BIRTH`.

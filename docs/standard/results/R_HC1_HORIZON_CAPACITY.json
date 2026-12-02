@@ -1,0 +1,76 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_HC1_HORIZON_CAPACITY",
+  "claim_id": "C_HORIZON_CAPACITY_C",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "vacuum energy in the horizon sphere over the black-hole mass of that radius",
+      "value": "c^2",
+      "uncertainty": null,
+      "unit": "none"
+    },
+    {
+      "name": "horizon growth rate",
+      "value": "dR_h/dt = c/sqrt(Omega_de) - 1",
+      "uncertainty": null,
+      "unit": "c = 1 units"
+    },
+    {
+      "name": "smallest c on a 0.01 grid keeping the horizon area from falling at Omega_de0 = 0.65, 0.70, 0.73",
+      "value": 1.0,
+      "uncertainty": 0.01,
+      "unit": "none"
+    },
+    {
+      "name": "event horizon by direct integral against H R_h = c/sqrt(Omega_de)",
+      "value": "agree",
+      "uncertainty": 2e-06,
+      "unit": "relative"
+    },
+    {
+      "name": "w today at c = 1, Omega_de0 = 0.70",
+      "value": -0.8911,
+      "uncertainty": null,
+      "unit": "none"
+    },
+    {
+      "name": "instantaneous dw/dz today at c = 1, Omega_de0 = 0.70",
+      "value": 0.2237,
+      "uncertainty": null,
+      "unit": "per unit z"
+    },
+    {
+      "name": "Li 2004 eq. 29 reproduced at Omega_de0 = 0.73 (w0, half of dw/dz)",
+      "value": "-0.903, 0.104",
+      "uncertainty": null,
+      "unit": "none"
+    },
+    {
+      "name": "horizon growth rate today at the CMB-preferred c = 0.725 (2509.02945), Omega_de0 = 0.70",
+      "value": -0.1335,
+      "uncertainty": null,
+      "unit": "c per H0^-1"
+    },
+    {
+      "name": "physics tests",
+      "value": 9,
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "code mutations caught",
+      "value": "8 of 8",
+      "uncertainty": null,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_horizon_capacity.py",
+    "commit": "8aa1b44a7ad507cb5f2f15b2aaed27c4d6f439ed"
+  },
+  "artifacts": [],
+  "date": "2026-12-02",
+  "note": "Topic 0.26, page R14; theory problem 4 of core/MAIN_LOGIC_DRAFT.md. Author chose (chat 2026-12-02) that the capacity horizon is the edge of what can be seen, i.e. Li 2004's future event horizon. Upper bound: Cohen-Kaplan-Nelson 1999 no-collapse bound as an inequality with Li's exact factor (CKN give orders of magnitude). Lower bound: the area ledger C_HORIZON_LEDGER_SCALAR; a falling horizon is the same as w < -1. Counting only the vacuum energy in the no-collapse bound is an AI choice (Li's); counting all energy allows only H R_h <= 1 and leaves only pure de Sitter. Omega_de0 is an input. c = 1 is Li's preferred value; new here is that it follows from two inequalities instead of assumed saturation. Data fits read through an extractor only: late-time c near 1 (2607.09732), with CMB 0.725 (2509.02945). No Test Card; not a prediction. Not UET-distinct in form."
+}

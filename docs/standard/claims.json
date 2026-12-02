@@ -898,6 +898,15 @@
       "note": "Audit item K2. First order in the heat, nearly stationary horizons, area law assumed; the FRW apparent horizon needs an extra term (Cai and Cao 2006). Nearest theory: Kang 1996, Koga and Maeda 1998, Chatterjee, Easson and Parikh 2012. Whether the cards are kept is the author's decision. Not UET-distinct."
     },
     {
+      "claim_id": "C_HORIZON_CAPACITY_C",
+      "statement": "With the author's capacity horizon taken as the future event horizon (holographic dark energy rho_de = 3 c^2 M_P^2/R_h^2, Li 2004), the vacuum energy inside the horizon sphere is c^2 times the black-hole mass of that radius, so the no-collapse bound gives c <= 1, while dR_h/dt = c/sqrt(Omega_de) - 1 and Omega_de -> 1, so the horizon area never falls (the registered horizon ledger) only if c >= 1, the same condition as w >= -1; together c = 1, giving w = -0.891 today at Omega_de = 0.70 and de Sitter later, while c = 0.725 shrinks the horizon already today.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_HC1_HORIZON_CAPACITY"
+      ],
+      "note": "AI choice: the no-collapse bound counts only the vacuum energy; counting all energy leaves only pure de Sitter. Exact factor from Li 2004. No external comparison; not UET-distinct."
+    },
+    {
       "claim_id": "C_BURN_GRAVITY",
       "statement": "In general relativity with conserved energy-momentum, energy use moves gravity and adds none: trapped light and its walls have no net stress, escaping light lowers the mass. Streaming light gives a flat rotation curve (v^2 = M/r + 2L) but its share is twice the light-crossing time over the rest-mass burn time, 1.3e-8 for solar mass-to-light at 30 kpc, and no slower carrier helps. Burning lowers the late expansion for the same early universe, the wrong sign and at most 3e-6 against the needed 7e-2. Traces of conserved energy use therefore answer neither 0.1, 0.15 nor 0.3.",
       "level": "L1_CONSISTENT",

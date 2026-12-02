@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1136,
+    "entries": 1137,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 885,
+      "research": 886,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "1a30051c344d802f09d421c3ce8450900b1e28cb790bce42e8b15d4b2358de31",
-      "entries": 14
+      "sha256": "ef0670c57729cc381d8dba921f2eda3dd118428070729bcf85e34474a9b4700a",
+      "entries": 15
     },
     {
       "path": "2026-08-14.md",
@@ -23171,9 +23171,29 @@
       "source": "2026/2026-12-02.md",
       "anchor": "author-choice-the-capacity-horizon-is-the-edge-of-what-can-be-seen",
       "start_line": 133,
-      "end_line": 141,
+      "end_line": 142,
       "title": "Author choice: the capacity horizon is the edge of what can be seen",
-      "entry_sha256": "6edc7be9a6312d8b97cadd5b80a2aa4d594d6e1ad72ec7de7f1c08f147476e3a",
+      "entry_sha256": "4ef99495e39ea070ea8f047006199f3278f99d3d786ed7be5b29d54e91170ac4",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#wave-hc1-the-horizon-fixes-the-holographic-constant-c--1-registered-at-l1",
+      "source": "2026/2026-12-02.md",
+      "anchor": "wave-hc1-the-horizon-fixes-the-holographic-constant-c--1-registered-at-l1",
+      "start_line": 143,
+      "end_line": 151,
+      "title": "Wave HC1: the horizon fixes the holographic constant c = 1, registered at L1",
+      "entry_sha256": "08c916ce562e8d3011452592a0ef8b8098681928fbd79d51dec2f4ce57c3dc65",
       "stream": "research",
       "areas": [
         "research-core"

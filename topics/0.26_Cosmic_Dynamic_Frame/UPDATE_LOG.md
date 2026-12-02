@@ -1,5 +1,12 @@
 # 0.26 update log
 
+## 2026-12-02 - Wave HC1: the horizon fixes the holographic constant c = 1 (L1)
+
+- Topic 0.26, page R14; theory problem 4. Code: `core/03_lanes/observation/uet_horizon_capacity.py`, 9 physics tests, 8 mutations caught. Claim `C_HORIZON_CAPACITY_C`.
+- Derived: no collapse in the horizon sphere gives c <= 1; dR_h/dt = c/sqrt(Omega_de) - 1, so the area never falls only for c >= 1 (same as w >= -1); hence c = 1, w0 = -0.891 at 0.70.
+- Joins the author's choice (horizon of what can be seen) to the registered horizon ledger; the CMB-preferred 0.725 shrinks the horizon today.
+- Field has the model (Li 2004 prefers c = 1); AI choice: the bound counts only vacuum energy; no card.
+
 ## 2026-12-02 - Wave MB1: when motion turns into burning (L1)
 
 - Topic 0.26, page R12; theory problem 1. Code: `core/03_lanes/observation/uet_motion_store.py`, 10 physics tests, 10 mutations caught. Claim `C_MOTION_STORE`.
