@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1126,
+    "entries": 1127,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 875,
+      "research": 876,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "37e00740450332aff0011ad59f1fb7d24c269c4e1a15629cf6e4d7c38c97e8d3",
-      "entries": 4
+      "sha256": "f3fd938511447de290915832a99e741433291e99bc14a5a7928518b3a5d7a9e6",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -22971,9 +22971,29 @@
       "source": "2026/2026-12-02.md",
       "anchor": "r11-the-trace-ceiling-from-the-store-law",
       "start_line": 33,
-      "end_line": 41,
+      "end_line": 42,
       "title": "R11: the trace ceiling from the store law",
-      "entry_sha256": "84b4afc59753a24cfd5fbea864260432231d5dfa723373242065f8297464dad9",
+      "entry_sha256": "d0e94c1b43b55e123a9d0c838a3154f756f1d077c0ecb339a0ec8a04d89d7e0e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#wave-tr1-trace-store-registered-at-l1",
+      "source": "2026/2026-12-02.md",
+      "anchor": "wave-tr1-trace-store-registered-at-l1",
+      "start_line": 43,
+      "end_line": 51,
+      "title": "Wave TR1: trace store registered at L1",
+      "entry_sha256": "ea099c30fbe1a286c49b31ad88bc6e5e683a62448ed8597da15af7ecfcc19989",
       "stream": "research",
       "areas": [
         "research-core"

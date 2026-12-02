@@ -997,6 +997,15 @@
       "note": "Topics 0.14 and 0.24, page R7. Two states and two acts, memoryless switching, one fully rational reader, payoffs that add while the store is not empty. If all act on the same news their fates become alike (C_PAIR_STORE, result 7): not covered. Field: value of information, Kelly and Bergstrom and Lachmann, the square-root bound in 2608.08377, costly sensing (Field and Bonsall 2017), age of information, marginal value theorem (abstracts or memory as marked in the module). Mapping to alarm cues, animals or societies is AI and untested. Not UET-distinct. Added 2026-12-01 (R8): the date of expiry is known in the field as the cost-loss model of forecasts (Murphy, Richardson; from memory) and as optimal hiding time (Sih; Cooper and Frederick); not new."
     },
     {
+      "claim_id": "C_TRACE_STORE",
+      "statement": "A trace of the past is a store: a memory at Tm in the state p holds F(p) - F_eq = Tm D(p || p_eq). Energy dE that reaches it from a side at Te >= Tm leaves at most the Carnot share (1 - Tm/Te) dE, so the information a trace can hold is at most dE (Te - Tm)/(Te Tm), the entropy the flow would produce; heating by contact stays below this and a reversible engine writing its work reaches it. With Rovelli's energy this is his 2022 bound term for term. A small trace on a two-level memory relaxing at rate g fades as exp(-2 g t). One joule of sunlight kept at 300 K holds at most 3.3e20 bits.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TR1_TRACE_STORE"
+      ],
+      "note": "Topic 0.26, page R11. One hot side and one memory temperature; the memory fades in contact with one bath; fading checked for a two-level memory. Rovelli's energy dE is his model input, the store law does not set it. Agreement with Rovelli 2022 eq. (6) is an algebraic identity (entropy produced = Carnot share / Tm), a re-reading, not a prediction. Field: Rovelli 2022 (read in part), Esposito and Van den Broeck 2011 (abstract), Clausius. Does not say why the past had the temperature difference (expansion faster than equilibration, open in the field) nor what time is. Reading a trace as a store is AI. Not UET-distinct."
+    },
+    {
       "claim_id": "C_TRACE_IN_CLOSED_ACTION",
       "statement": "In one closed action (a writer, a shared medium made by mass, a later system) the author's trace has all five properties he asked for: the energy a system uses is written into the medium at the impedance rate Gamma = Z / M1 with total energy conserved, it reaches a later system only after d / c, reading it does not push the writer before the round trip 2 d / c, and against a thermal background only r(x) = ln(1 + x) / x of the Landauer count x / ln 2 of written bits is readable (x = E / k_B T).",
       "level": "L1_CONSISTENT",
