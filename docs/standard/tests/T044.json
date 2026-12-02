@@ -1,7 +1,7 @@
 {
   "schema": "uet-test-card-v2",
   "test_id": "T044",
-  "status": "DRAFT",
+  "status": "APPROVED",
   "claim_id": "C_HORIZON_CAPACITY_C",
   "theory_card": {
     "card_id": "UET_PARENT",
@@ -65,5 +65,10 @@
   "pass_criterion": "PASS if dchi2 <= 4.",
   "fail_criterion": "FAIL if dchi2 > 9. INCONCLUSIVE if 4 < dchi2 <= 9.",
   "drafted_by": "claude",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-02",
+    "role": "AUTHOR"
+  },
   "note": "Proposal: topics/0.3_Cosmology_Hubble_Tension/Doc/PROPOSAL_T044_HDE_C1_2026-12-02.md. Disclosure: not blind. The drafter knows the published free-c fits (late-time c about 1.0 to 1.09; CMB sets c about 0.46 to 0.73; Wu et al. 2025 report a 5.2 sigma Planck vs DESI+DESY5 split inside the model), the T040 and T041 results on the same data, the approximate Planck l_A (about 301.5) and R (about 1.75), and that at Omega_m 0.31, omega_b 0.0224, omega_m 0.142 the c = 1 model gives l_A 294.6 and R 1.701 against 302.4 and 1.747 for LambdaCDM (computed without the data). Expected: FAIL with the CMB, PASS on BAO + SN alone. Reported, not deciding: dchi2 on BAO + SN only, free-c best c with and without the CMB, CMB part of each chi2, w0 of the c = 1 best fit, Omega_de at z*."
 }
