@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1124,
+    "entries": 1125,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 873,
+      "research": 874,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "a548131a041addb224a53f991d3d3018c62d18ad49a2e4f490fdbfbab37a07ae",
-      "entries": 2
+      "sha256": "067b8643eb8308f8130a1ee13b0627ab0151a567c304aa06ab5fc1c24232c3c3",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -22931,9 +22931,29 @@
       "source": "2026/2026-12-02.md",
       "anchor": "r11-field-map-where-the-direction-of-time-comes-from",
       "start_line": 13,
-      "end_line": 21,
+      "end_line": 22,
       "title": "R11: field map, where the direction of time comes from",
-      "entry_sha256": "8538f5065f0ad515c5f2b6556955848feeba97895738ef0f128f38ff2ccff15e",
+      "entry_sha256": "ca8901cb980e9a470e1b8b7acab332ec1ef94c43c7e15b2c31e25963afa4c4a0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#r11-loop-checked-step-by-step",
+      "source": "2026/2026-12-02.md",
+      "anchor": "r11-loop-checked-step-by-step",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "R11 loop checked step by step",
+      "entry_sha256": "ca15c150150a5b05fa6285a987c26309e49e02bc81832a3d09b102c865a7b4f9",
       "stream": "research",
       "areas": [
         "research-core"
