@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 871. Counts describe records, not accomplishments.
+Indexed entries: 872. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-02 | [Stop the starvation card line, review direction](2026/2026-12-02.md#stop-the-starvation-card-line-review-direction) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R10: field map, starving together against alone](2026/2026-12-01.md#r10-field-map-starving-together-against-alone) (L243) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R9 stopped before a Test Card](2026/2026-12-01.md#r9-stopped-before-a-test-card) (L233) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R9: question brief, a mixture of two starving types (prediction frozen before data)](2026/2026-12-01.md#r9-question-brief-a-mixture-of-two-starving-types-prediction-frozen-before-data) (L223) | research-core | explicit_stream_and_area |

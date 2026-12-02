@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 94,
-    "entries": 1122,
+    "sources": 95,
+    "entries": 1123,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 871,
+      "research": 872,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -487,6 +487,11 @@
       "path": "2026/2026-12-01.md",
       "sha256": "47796ee8ade371ddb767006317a4d74e738dda0cd0740da16b70680f9c1019ee",
       "entries": 25
+    },
+    {
+      "path": "2026/2026-12-02.md",
+      "sha256": "ea04a2653f4afdbe513a4227a11f02e7c361ef56ff168c476d9a0c8fe9b5772c",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -22899,6 +22904,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#stop-the-starvation-card-line-review-direction",
+      "source": "2026/2026-12-02.md",
+      "anchor": "stop-the-starvation-card-line-review-direction",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "Stop the starvation card line, review direction",
+      "entry_sha256": "c367ce93866db9f3894ff6eda24859812e7a2df40b9be063e4b7f500a2a8b53f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
       "legacy_root_path": false
     },
     {
