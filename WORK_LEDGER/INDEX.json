@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1145,
+    "entries": 1146,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 894,
+      "research": 895,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "8dff7fc66f33c3001b5db4ab5930b9cbd2427f38fdce7e49453188c7cfe8ac72",
-      "entries": 23
+      "sha256": "26ceb2d45898c7afd312f648800e710d30237c4eb4bff8a406159f4e04413b7e",
+      "entries": 24
     },
     {
       "path": "2026-08-14.md",
@@ -23351,9 +23351,29 @@
       "source": "2026/2026-12-02.md",
       "anchor": "reading-capacity-fills-up-and-the-fields-answers-to-why-now",
       "start_line": 223,
-      "end_line": 231,
+      "end_line": 232,
       "title": "Reading: capacity fills up, and the field's answers to \"why now\"",
-      "entry_sha256": "0e12b7c327ce8b86b6ec0869c39fc36fb9e554938518b568a6394d3348e142b0",
+      "entry_sha256": "4484adedc328929cf6fa90b8d6546d8a8c733c226e3c5b2ef1b57bdb1925e5d1",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#author-choice-one-universe-only",
+      "source": "2026/2026-12-02.md",
+      "anchor": "author-choice-one-universe-only",
+      "start_line": 233,
+      "end_line": 241,
+      "title": "Author choice: one universe only",
+      "entry_sha256": "f1e9fa07548266758e850d56b1d5c29805d4a56ad9e9f3ed17091ee5988b904d",
       "stream": "research",
       "areas": [
         "research-standards"
