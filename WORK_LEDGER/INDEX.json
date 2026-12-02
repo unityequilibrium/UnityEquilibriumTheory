@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1135,
+    "entries": 1136,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 884,
+      "research": 885,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "08ed1825d0d61d5b5a243e6695296e8290183dc09e9e31432fe91e760159cc6f",
-      "entries": 13
+      "sha256": "1a30051c344d802f09d421c3ce8450900b1e28cb790bce42e8b15d4b2358de31",
+      "entries": 14
     },
     {
       "path": "2026-08-14.md",
@@ -23151,9 +23151,29 @@
       "source": "2026/2026-12-02.md",
       "anchor": "reading-r14-horizon-capacity-and-the-size-of-the-vacuum-energy-theory-problem-4",
       "start_line": 123,
-      "end_line": 131,
+      "end_line": 132,
       "title": "Reading R14: horizon capacity and the size of the vacuum energy (theory problem 4)",
-      "entry_sha256": "99d665f468f15bd9eea07357bf607d3a9f608234206525608c850c25e34838d7",
+      "entry_sha256": "85d3cad06a07cf73d7ecc90b93986874e2ba1a39e6a2bb570269b6dca1e7cf56",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#author-choice-the-capacity-horizon-is-the-edge-of-what-can-be-seen",
+      "source": "2026/2026-12-02.md",
+      "anchor": "author-choice-the-capacity-horizon-is-the-edge-of-what-can-be-seen",
+      "start_line": 133,
+      "end_line": 141,
+      "title": "Author choice: the capacity horizon is the edge of what can be seen",
+      "entry_sha256": "6edc7be9a6312d8b97cadd5b80a2aa4d594d6e1ad72ec7de7f1c08f147476e3a",
       "stream": "research",
       "areas": [
         "research-core"

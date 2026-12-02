@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 884. Counts describe records, not accomplishments.
+Indexed entries: 885. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-02 | [Author choice: the capacity horizon is the edge of what can be seen](2026/2026-12-02.md#author-choice-the-capacity-horizon-is-the-edge-of-what-can-be-seen) (L133) | research-core | explicit_stream_and_area |
 | 2026-12-02 | [Reading R14: horizon capacity and the size of the vacuum energy (theory problem 4)](2026/2026-12-02.md#reading-r14-horizon-capacity-and-the-size-of-the-vacuum-energy-theory-problem-4) (L123) | research-core | explicit_stream_and_area |
 | 2026-12-02 | [Wave HB1: when a new house is born, registered at L1](2026/2026-12-02.md#wave-hb1-when-a-new-house-is-born-registered-at-l1) (L113) | research-core | explicit_stream_and_area |
 | 2026-12-02 | [Theory problem 2: what behaviour, resource and balance measure](2026/2026-12-02.md#theory-problem-2-what-behaviour-resource-and-balance-measure) (L103) | research-core | explicit_stream_and_area |
