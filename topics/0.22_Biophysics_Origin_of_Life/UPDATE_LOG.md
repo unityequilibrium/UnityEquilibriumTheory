@@ -1,0 +1,21 @@
+# Topic 0.22 update log
+
+## 2026-11-30 - Wave SC1: layer 3 with a store in each structure (L1)
+
+- Topic 0.22. Code: `core/03_lanes/persistence/uet_store_closure.py`, 63 physics tests, 11 mutations caught. Claim `C_L3_STORE_CLOSURE`.
+- Derived: If every structure lives on its own store (de/dt = c R - P, gone at zero, dividing at E), the steady threshold is R* = P / c for every store size, store-conserving division and uptake noise, the same as the registered 1/(a tau); a larger store gives no advantage under steady supply and is a cost (P + mu e_bar)/c when structures are lost from outside.
+- Limits: Topics 0.22 and 0.25; replaces the birth closure where LT1 found it fails. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-11-30 - Mixture test stopped before a card (INCONCLUSIVE): AI question design
+
+- Masked look at preprint v2 (author permission): figures only, no data repository, no table of death rates; a caption showed two-sided limits, so the shape is no longer blind.
+- Prediction A without a ceiling contradicts the abstract already seen (several-fold over four decades); B needs an unmeasured recycled fraction. Brief section E; claim note corrected.
+- No evidence against the population law gamma = P/F. Any bounded form must be a new L0 claim on another system (16.4).
+
+## 2026-11-30 - Wave LT1: persistence on shared ash; two-type predictions frozen before the data (L1)
+
+- Question (topic 0.22): what does layer 3 give for survival on the ash of the dead, alone and in a mixture? Code: `core/03_lanes/persistence/uet_shared_ash.py`, 103 physics tests.
+- Derived: gamma = P/F for a recycling population (a step without sharing); loser of a mixture dies at gamma (1 + (c1/c2) N1/N2), winner stops dying.
+- Scope limit: the published lag (Schink 2019, seen) fits the store closure; the registered layer-3 birth closure would give growth instead.
+- Frozen: predictions A (linear), B (saturating), null. Preprint with data: abstract seen only. Claim C_SHARED_ASH at L1. Next: author permission for a masked data-shape check.

@@ -1,0 +1,70 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_LT1_SHARED_ASH",
+  "claim_id": "C_SHARED_ASH",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "one type decays at burn over recycled ash, random parameters",
+      "value": "20/20 within 0.2 percent",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "stock lost only by burning, random parameters",
+      "value": "20/20 within 2e-4",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "lag from added ash against the published law (N_dead/N)/gamma",
+      "value": "3/3 within 5 percent",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "birth closure (registered layer 3 with recycling) on the same added ash",
+      "value": "numbers rise by more than 1.4 instead of a halt",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "loser formula, random two-type mixtures",
+      "value": "20/20 within 2 percent; first-order convergence in the store size",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "prediction A (frozen): loser rate over its rate alone",
+      "value": "1 + (c1/c2)(N1/N2); winner rate falls towards 0",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "prediction A trajectory",
+      "value": "N2(t) = (N2 + k N1) exp(-g t) - k N1, gone at ln(1 + N2/(k N1))/g",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "prediction B (frozen, birth closure): limit of the loser rate",
+      "value": "1/tau2 - a2 y1/(a1 tau1), saturating, 20/20 within 1e-5",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "null (no sharing)",
+      "value": "1 at every ratio",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_shared_ash.py",
+    "commit": "cbf774685"
+  },
+  "artifacts": [],
+  "date": "2026-11-30",
+  "note": "11 deliberate code mutations all failed the tests. Single-type law and lag: Schink et al. 2019 (seen, parts read). Two types: derived before the preprint doi 10.64898/2026.05.19.726047 was found; its abstract and one truncated sentence were then seen, nothing else. The published lag (seen) favours the store closure, so the registered layer-3 birth closure does not describe starving cells; a scope limit. Exponential gamma(e) is an illustration. Common pool, uptake c N and no waste are AI choices. Not UET-distinct."
+}

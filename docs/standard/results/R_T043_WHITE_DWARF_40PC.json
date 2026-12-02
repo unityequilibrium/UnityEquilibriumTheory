@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_T043_WHITE_DWARF_40PC",
+  "claim_id": "C_T008_WHITE_DWARF_COOLING_ABUNDANCE",
+  "test_card_id": "T043",
+  "level": "L2_CONFRONTED",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "predicted_slope",
+      "value": "0.2857 (2/7, n = 3.5)",
+      "uncertainty": null,
+      "unit": "dex/mag"
+    },
+    {
+      "name": "observed_slope",
+      "value": "0.2300 +/- 0.0143 (Fisher sampling error; 372 stars, Mbol 6.0-13.5; 27 rows dropped)",
+      "uncertainty": null,
+      "unit": "dex/mag"
+    },
+    {
+      "name": "log10_deviation",
+      "value": "0.0942 (PASS limit 0.1, FAIL limit 0.3)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "distance_from_prediction",
+      "value": "3.9 sampling sigma below 2/7 (not a criterion)",
+      "uncertainty": null,
+      "unit": "sigma"
+    },
+    {
+      "name": "reported_only_DA",
+      "value": "0.2114 +/- 0.0154 (296 stars; log10 deviation 0.131, outside the PASS limit)",
+      "uncertainty": null,
+      "unit": "dex/mag"
+    },
+    {
+      "name": "reported_only_corrected_Teff_Mass",
+      "value": "0.2357 +/- 0.0144 (380 stars; log10 deviation 0.084)",
+      "uncertainty": null,
+      "unit": "dex/mag"
+    },
+    {
+      "name": "reported_only_range_7_12",
+      "value": "0.2533 +/- 0.0273 (178 stars; log10 deviation 0.052)",
+      "uncertainty": null,
+      "unit": "dex/mag"
+    }
+  ],
+  "producer": {
+    "script": "core/03_lanes/persistence/t043_white_dwarf_40pc_slope.py",
+    "commit": "91baf88a1"
+  },
+  "artifacts": [],
+  "date": "2026-11-30",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-11-30",
+    "role": "AUTHOR"
+  },
+  "note": "PASS under Test Card T043 (approved 91baf88a1 before the catalogue values were opened; one run), close to the limit: the PASS range was 0.227-0.360. The fixed ratio rule is loose compared with the sampling error, so the exact value 2/7 is excluded at 3.9 sampling sigma; the drafter expected a PASS but not this offset. DA stars only, the like-for-like class with the SDSS sample of T008 (observed 0.320), would be INCONCLUSIVE under the same rule; it was fixed beforehand as reported, not deciding. Cause of the offset not determined: the brief named a rise in recent star formation (constant b fails) as a rival that lowers the slope, and the sign agrees, but that was not tested; the Mestel law over the whole range, catalogue errors and unresolved binaries are other candidates. Not UET-distinct (2/7 is Mestel's result). Some stars may also be in the Hu 2007 sample. L2 approved by the author on 2026-11-30 with these limits stated (chat: 'Yes, L2')."
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_TB1_HORIZON_LEDGER",
+  "claim_id": "C_HORIZON_LEDGER",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "KMS at a/2pi and ohmic commutator from the Minkowski two-point function, random (w, a), w/a in [0.1, 1.5]",
+      "value": "20/20 within 1e-8",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "P = -dF/dt >= 0 for random displaced thermal states",
+      "value": "20/20 within 1e-7",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "classical limit to the B7 burn power, convergence order in Omega/T",
+      "value": "2.0 (3 steps)",
+      "uncertainty": null,
+      "unit": "order"
+    },
+    {
+      "name": "Delta A / 4G against 2 pi K from the full Raychaudhuri equation, random pulses",
+      "value": "20/20 within 3e-6 at G = 1e-8",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "back-reaction correction, convergence order in G",
+      "value": "1.0 (3 steps)",
+      "uncertainty": null,
+      "unit": "order"
+    },
+    {
+      "name": "one ledger: relative entropy lost = Delta S_sys + Delta A / 4G, random states",
+      "value": "20/20 within 3e-5",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "burn over area rate for a hot state (n = N + 2, Omega = 1, a = 3) and the coherent state of equal energy",
+      "value": "0.817 and 1",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "matching distance l_T = hbar c/(2 pi k T) at 2.7255, 300, 5772 K",
+      "value": "1.34e-4, 1.21e-6, 6.31e-8",
+      "uncertainty": null,
+      "unit": "m"
+    },
+    {
+      "name": "shear term equals 2 eta sigma^2 with eta = 1/(16 pi G)",
+      "value": "5/5 within 3e-6",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "Schwarzschild finite-size factor",
+      "value": "1 + Q/(2M), exact",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_horizon_ledger.py",
+    "commit": "b32802e11"
+  },
+  "artifacts": [],
+  "date": "2026-11-30",
+  "note": "Seven deliberate code mutations all failed the tests. Weak coupling, rotating wave, one oscillator on a uniformly accelerated trajectory, all heat crossing a future horizon, first order in G; the agent that keeps the detector accelerated and the late-time radiation reaction are not modelled. The Einstein equation is used, not derived. Nearest theory: Sorkin 1997 and Casini 2008 (generalised second law as decrease of relative entropy), Jacobson 1995, Eling, Guedens and Jacobson 2006, Raine, Sciama and Grove 1991, Lin and Hu 2006. Not UET-distinct. Layer-2 environment = horizon is an AI mapping from these sources."
+}

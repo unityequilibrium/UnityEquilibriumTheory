@@ -170,6 +170,9 @@ C ไม่ใช่มวลโดยทั่วไป และ Φ ไม่�
 1. ระดับควอนตัม: dilaton ยังไม่ต่อกับสสารไหมเมื่อมี one loop (ผู้เขียนกำหนดแล้วว่าใช้ regularization ที่รักษา scale symmetry ตาม §1 แต่ยังไม่ได้ derive ผล)
    - แผนที่งานวิจัย 2026-11-29 (`03_lanes/scalar_tensor/DILATON_LOOP_DECOUPLING_MAP_2026-11-29.md`): วงการตอบแล้ว ถ้า μ แปรตามสนามชุดเดียวกับที่ให้ M_P ไดลาตอนไม่ต่อกับสสารในทุกอันดับของ perturbation theory เหลือแค่ผลจาก graviton ราว 1e-33 (Brax & Davis 2014 ใช้แบบจำลองเดียวกับ v2) ถ้า μ คงที่ จะได้ α ระดับ 1 ข้อนี้เป็นผลของวงการ ไม่ใช่ derivation ของ UET; ถ้า ξ_χ ≠ 0 ผู้เขียนต้องเลือกรูปของ μ
 2. การ derive ชั้น 2–3 ใหม่ด้วย mode ของ v2 (KMS, burn law) ว่า dilaton มีแรงเสียดทานในอ่างสสารผ่าน derivative coupling เท่าไร
+   - **V2-L2 (2026-11-29, `C_V2_L2_DILATON_NO_FRICTION`, L1):** อ่างที่ต่อกับสสารผ่านมวลที่มาจาก field ทำให้ dilaton แบบ homogeneous มีแรงเสียดทาน**เป็นศูนย์พอดี** เพราะประจุ Q = qᵀKq̇ คงที่ไม่ว่าอ่างจะทำอะไร พลังงานแลกกันไปกลับได้ (E = Q²F/2J) ช่องที่ไม่ย้อนกลับเหลือสองช่อง คือมวลคงที่ (แรงเท่ากับ α_DEF ของ V2-SC) และ parametric resonance ของคลื่นที่ k = m_r/2
+   - ผล (AI interpretation): burn law ของชั้น 2 แบบ v1 ใช้กับ dilaton ของ v2 ไม่ได้ ถ้าชั้น 2–3 ต้องมี mode ที่เผาพลังงานกับสสาร ต้องเป็น radial mode หนักหรือ Goldstone ซึ่งเป็นการเลือก lane ของผู้เขียน
+   - **V2-L2R (2026-11-29, `C_V2_L2_RADIAL_BURN`, L1; ผู้เขียนเลือก radial mode, §11 ข้อ 8):** r ในอ่าง Goldstone และ fermion มี Π>/Π< = e^(E/T) (KMS) และกลับสู่ Bose–Einstein; อัตราเผา Γ₀(m/E)⟨1 + s n₁ + s n₂⟩ ตรงกับสูตรปิดของ Weldon; ตอนหยุดนิ่งได้ coth(m/4T) สำหรับ Goldstone และ tanh(m/4T) สำหรับ fermion; ที่ความถี่ต่ำ Γ ∝ ω² จึงไม่มีแรงเสียดทานที่ความถี่ศูนย์ ต่างจาก v1 ที่ได้ ohmic; อ่างร้อนดันการเผาไปทาง Goldstone มากขึ้น; ยังไม่ได้คิด Landau damping ที่ momentum แบบ spacelike
 3. การเติบโตของโครงสร้างและ CMB ภายใต้ (ข) (background เท่านั้น)
 4. ค่าของ coupling ทุกตัวยังไม่ถูกทำนาย (hierarchy ยังอยู่)
 
@@ -184,6 +187,7 @@ C ไม่ใช่มวลโดยทั่วไป และ Φ ไม่�
 | 5 (2026-11-29) | ระบุว่าข้อ 4 รวมมวลจาก QCD หรือไม่ | **ระบุ** ("Yes, state it") | Λ_QCD ∝ φ ผ่าน regularization ที่รักษา scale symmetry (§1); เป็นสมมติฐานเสริมที่ผลพลังงานมืดของ v2 พึ่งพา |
 | 6 (2026-11-29) | O(2) แบบ global หรือ gauge (STRESS_15 §3) | **global, λ_χ เล็ก** ("Global, small λ_χ") | wave V2-GB พบว่า BR_inv ไม่ขึ้นกับ λ_χ เมื่อ coupling กับสสารมาจาก action เดียวกัน (§4) ทางที่เหลือต้องให้ผู้เขียนเลือกใหม่ |
 | 7 (2026-11-29) | ทางต่อจากข้อ 6: n ≥ 26, scalar แยกที่ผสมกับ Higgs หรือ gauge O(2) | **scalar แยกที่ผสมกับ Higgs** ("Separate scalar + mixing") | χ เป็น scalar ซ่อนที่ผสมกับ Higgs ผ่าน portal ไม่ใช่ Higgs เอง ข้อ 3 จึงเปลี่ยนความหมาย; v2 ระดับ tree กลายเป็น Higgs-dilaton + Higgs portal ของ Weinberg 2013 (`03_lanes/scalar_tensor/GOLDSTONE_HIGGS_PORTAL_MAP_2026-11-29.md`) |
+| 8 (2026-11-29) | mode ของ lane ชั้น 2–3: radial mode หนักหรือ Goldstone (หลัง V2-L2) | **radial mode หนัก** ("Heavy radial mode") | r เผาพลังงานในอ่าง Goldstone และ fermion ตาม KMS ด้วยอัตรา Γ₀(m/E)⟨1 + s n₁ + s n₂⟩ (V2-L2R); ไม่มีแรงเสียดทานที่ความถี่ศูนย์; พลังงานส่วนใหญ่ไปเป็น Goldstone |
 
 ที่เหลือ: ผู้เขียนอนุมัติการ์ดหรือไม่ (§12) หลังอนุมัติ งานแรกคือ derive ชั้น 2–3 ใหม่ด้วย mode ของ v2 และคำถามระดับควอนตัม (§10)
 

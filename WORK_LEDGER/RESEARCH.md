@@ -6,10 +6,76 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 813. Counts describe records, not accomplishments.
+Indexed entries: 879. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-02 | [Wave FR1: the store a frame counts, registered at L1](2026/2026-12-02.md#wave-fr1-the-store-a-frame-counts-registered-at-l1) (L73) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [R11: frame and store, field reading](2026/2026-12-02.md#r11-frame-and-store-field-reading) (L63) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [R11: the author's 'frame' means constraints](2026/2026-12-02.md#r11-the-authors-frame-means-constraints) (L53) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [Wave TR1: trace store registered at L1](2026/2026-12-02.md#wave-tr1-trace-store-registered-at-l1) (L43) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [R11: the trace ceiling from the store law](2026/2026-12-02.md#r11-the-trace-ceiling-from-the-store-law) (L33) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [R11 loop checked step by step](2026/2026-12-02.md#r11-loop-checked-step-by-step) (L23) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [R11: field map, where the direction of time comes from](2026/2026-12-02.md#r11-field-map-where-the-direction-of-time-comes-from) (L13) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [Stop the starvation card line, review direction](2026/2026-12-02.md#stop-the-starvation-card-line-review-direction) (L3) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R10: field map, starving together against alone](2026/2026-12-01.md#r10-field-map-starving-together-against-alone) (L243) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R9 stopped before a Test Card](2026/2026-12-01.md#r9-stopped-before-a-test-card) (L233) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R9: question brief, a mixture of two starving types (prediction frozen before data)](2026/2026-12-01.md#r9-question-brief-a-mixture-of-two-starving-types-prediction-frozen-before-data) (L223) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R8: data check for the expiry of news](2026/2026-12-01.md#r8-data-check-for-the-expiry-of-news) (L213) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [Wave NV1 (topics 0.14 and 0.24): what news is worth to a store, L1](2026/2026-12-01.md#wave-nv1-topics-014-and-024-what-news-is-worth-to-a-store-l1) (L203) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [Wave PS1 (topics 0.9 and 0.14): the store a boundary holds, L1](2026/2026-12-01.md#wave-ps1-topics-09-and-014-the-store-a-boundary-holds-l1) (L193) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [Wave OS2 (topic 0.14, step R5): hits that depend on the store, L1](2026/2026-12-01.md#wave-os2-topic-014-step-r5-hits-that-depend-on-the-store-l1) (L183) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R5: store left at death, data search and exploration](2026/2026-12-01.md#r5-store-left-at-death-data-search-and-exploration) (L173) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R1 to R4 as one story](2026/2026-12-01.md#r1-to-r4-as-one-story) (L163) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R4: looking back at topics 0.1 and 0.3](2026/2026-12-01.md#r4-looking-back-at-topics-01-and-03) (L153) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [Wave OS1 (topic 0.14, steps R3F and R3G): one store law, L1](2026/2026-12-01.md#wave-os1-topic-014-steps-r3f-and-r3g-one-store-law-l1) (L143) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R3G: the place waste goes, in the store equation](2026/2026-12-01.md#r3g-the-place-waste-goes-in-the-store-equation) (L133) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R3F: one store equation](2026/2026-12-01.md#r3f-one-store-equation) (L123) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R3E: sharing a store against fighting over it](2026/2026-12-01.md#r3e-sharing-a-store-against-fighting-over-it) (L113) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R3D: what picks the edge of a system](2026/2026-12-01.md#r3d-what-picks-the-edge-of-a-system) (L103) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R3 original: burning by own clock, and two ways to die](2026/2026-12-01.md#r3-original-burning-by-own-clock-and-two-ways-to-die) (L93) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [Wave HS1 (topic 0.14, step R2): a house that is itself a store, L1](2026/2026-12-01.md#wave-hs1-topic-014-step-r2-a-house-that-is-itself-a-store-l1) (L83) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [Topic 0.25: age of reported capital at bank failure, exploration](2026/2026-12-01.md#topic-025-age-of-reported-capital-at-bank-failure-exploration) (L73) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [Topic 0.25: field map of firms and banks as stores that can run out](2026/2026-12-01.md#topic-025-field-map-of-firms-and-banks-as-stores-that-can-run-out) (L63) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R2 closed; status of R1 to R4 written on the direction page](2026/2026-12-01.md#r2-closed-status-of-r1-to-r4-written-on-the-direction-page) (L53) | research-standards | explicit_stream_and_area |
+| 2026-12-01 | [R2D (topic 0.14): stale information about the house](2026/2026-12-01.md#r2d-topic-014-stale-information-about-the-house) (L43) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R2C (topic 0.14): a house as a depletable store, calculated](2026/2026-12-01.md#r2c-topic-014-a-house-as-a-depletable-store-calculated) (L33) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R2B (topic 0.14): how fast should an occupant eat its house](2026/2026-12-01.md#r2b-topic-014-how-fast-should-an-occupant-eat-its-house) (L23) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R2 (topic 0.14): nested systems, what the field has already written](2026/2026-12-01.md#r2-topic-014-nested-systems-what-the-field-has-already-written) (L13) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R3 second part (topic 0.26): mass step sets the size of the age correction](2026/2026-12-01.md#r3-second-part-topic-026-mass-step-sets-the-size-of-the-age-correction) (L3) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [R3 first part (topic 0.26): supernova age correction and the delay law](2026/2026-11-30.md#r3-first-part-topic-026-supernova-age-correction-and-the-delay-law) (L243) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [R1 (topic 0.26): which "now" is the universe averaged over](2026/2026-11-30.md#r1-topic-026-which-now-is-the-universe-averaged-over) (L233) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Research direction page, draft 2 (draft 1 was wrong)](2026/2026-11-30.md#research-direction-page-draft-2-draft-1-was-wrong) (L223) | research-standards | explicit_stream_and_area |
+| 2026-11-30 | [Topic 0.1: which premises create the galaxy rotation problem](2026/2026-11-30.md#topic-01-which-premises-create-the-galaxy-rotation-problem) (L213) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [One-page draft of the main logic](2026/2026-11-30.md#one-page-draft-of-the-main-logic) (L203) | research-standards | explicit_stream_and_area |
+| 2026-11-30 | [AGENTS.md: physics before mathematics; commit often, PRs rarely](2026/2026-11-30.md#agentsmd-physics-before-mathematics-commit-often-prs-rarely) (L193) | research-standards | explicit_stream_and_area |
+| 2026-11-30 | [Nine waves registered at L1 (BH2, SC1, KV1, NM1, NL1, RP1, EQ1, GF1, AG1)](2026/2026-11-30.md#nine-waves-registered-at-l1-bh2-sc1-kv1-nm1-nl1-rp1-eq1-gf1-ag1) (L173) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Waves BH2, SC1, KV1, NM1, NL1: code and tests only, not registered](2026/2026-11-30.md#waves-bh2-sc1-kv1-nm1-nl1-code-and-tests-only-not-registered) (L163) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Topic 0.2: field map and wave BH1 (an orbit and its black hole)](2026/2026-11-30.md#topic-02-field-map-and-wave-bh1-an-orbit-and-its-black-hole) (L153) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Topic 0.22: mixture test stopped before a Test Card](2026/2026-11-30.md#topic-022-mixture-test-stopped-before-a-test-card) (L123) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Topic 0.22: wave LT1, persistence on shared ash, predictions frozen before data](2026/2026-11-30.md#topic-022-wave-lt1-persistence-on-shared-ash-predictions-frozen-before-data) (L113) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Wave MT1: the trace in matter (ash, light and lifetime)](2026/2026-11-30.md#wave-mt1-the-trace-in-matter-ash-light-and-lifetime) (L103) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Topic 0.12: field map and wave VT1 (where the accumulated trace is)](2026/2026-11-30.md#topic-012-field-map-and-wave-vt1-where-the-accumulated-trace-is) (L93) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Wave TB1: one entropy ledger for layer-2 burn and horizon area](2026/2026-11-30.md#wave-tb1-one-entropy-ledger-for-layer-2-burn-and-horizon-area) (L83) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Synthesis trunk and the 26 topic questions](2026/2026-11-30.md#synthesis-trunk-and-the-26-topic-questions) (L73) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [STANDARD section 16.6: no guessing (author approval)](2026/2026-11-30.md#standard-section-166-no-guessing-author-approval) (L63) | research-standards | explicit_stream_and_area |
+| 2026-11-30 | [Correction to stress test 17 after the author's objection](2026/2026-11-30.md#correction-to-stress-test-17-after-the-authors-objection) (L53) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Stress test 17: screen of the author's ideas for a distinct, decidable number](2026/2026-11-30.md#stress-test-17-screen-of-the-authors-ideas-for-a-distinct-decidable-number) (L43) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [T043 result recorded at L2 (author approval)](2026/2026-11-30.md#t043-result-recorded-at-l2-author-approval) (L33) | research-standards | explicit_stream_and_area |
+| 2026-11-30 | [T043 approved and run: PASS, close to the limit (recorded at L1)](2026/2026-11-30.md#t043-approved-and-run-pass-close-to-the-limit-recorded-at-l1) (L23) | research-standards | explicit_stream_and_area |
+| 2026-11-30 | [T043 drafted: white dwarf slope test on the Gaia 40 pc per-star catalogue (not run)](2026/2026-11-30.md#t043-drafted-white-dwarf-slope-test-on-the-gaia-40-pc-per-star-catalogue-not-run) (L13) | research-standards | explicit_stream_and_area |
+| 2026-11-30 | [Blind abundance-law test: stopped at the data-shape check (INCONCLUSIVE, no data opened)](2026/2026-11-30.md#blind-abundance-law-test-stopped-at-the-data-shape-check-inconclusive-no-data-opened) (L3) | research-standards | explicit_stream_and_area |
+| 2026-11-29 | [Blind abundance-law test brief: T008 slope against the Gaia 40 pc sample (no data opened)](2026/2026-11-29.md#blind-abundance-law-test-brief-t008-slope-against-the-gaia-40-pc-sample-no-data-opened) (L233) | research-standards | explicit_stream_and_area |
+| 2026-11-29 | [Burn-game screen: layer 2-3 game reduces to the rate-yield trade-off (no wave)](2026/2026-11-29.md#burn-game-screen-layer-2-3-game-reduces-to-the-rate-yield-trade-off-no-wave) (L223) | research-standards | explicit_stream_and_area |
+| 2026-11-29 | [Ant trail data count: 0 species with both values, no Test Card (INCONCLUSIVE before test)](2026/2026-11-29.md#ant-trail-data-count-0-species-with-both-values-no-test-card-inconclusive-before-test) (L213) | research-standards | explicit_stream_and_area |
+| 2026-11-29 | [Ant trail pheromone question brief for TR3 (no card, no data)](2026/2026-11-29.md#ant-trail-pheromone-question-brief-for-tr3-no-card-no-data) (L203) | research-standards | explicit_stream_and_area |
+| 2026-11-29 | [Wave TR3: relevance rho of a fading trace in closed form (L1 claim)](2026/2026-11-29.md#wave-tr3-relevance-rho-of-a-fading-trace-in-closed-form-l1-claim) (L193) | research-core | explicit_stream_and_area |
+| 2026-11-29 | [Trace test screen: no Test Card can fail for TR1/TR2 (no claim)](2026/2026-11-29.md#trace-test-screen-no-test-card-can-fail-for-tr1tr2-no-claim) (L183) | research-standards | explicit_stream_and_area |
+| 2026-11-29 | [Wave TR2: reading the trace fixes the bound on beta (L1 claim)](2026/2026-11-29.md#wave-tr2-reading-the-trace-fixes-the-bound-on-beta-l1-claim) (L173) | research-core | explicit_stream_and_area |
+| 2026-11-29 | [Wave TR1: the author's trace written into one closed action (L1 claim)](2026/2026-11-29.md#wave-tr1-the-authors-trace-written-into-one-closed-action-l1-claim) (L163) | research-core | explicit_stream_and_area |
+| 2026-11-29 | [Stress 16: author's ideas against the Card v1 and v2 equations (no claim)](2026/2026-11-29.md#stress-16-authors-ideas-against-the-card-v1-and-v2-equations-no-claim) (L153) | research-core | explicit_stream_and_area |
+| 2026-11-29 | [Wave V2-L2R: Card v2 radial mode burns in a bath under KMS (author lane choice, L1 claim)](2026/2026-11-29.md#wave-v2-l2r-card-v2-radial-mode-burns-in-a-bath-under-kms-author-lane-choice-l1-claim) (L143) | research-core | explicit_stream_and_area |
+| 2026-11-29 | [Wave V2-L2: Card v2 dilaton has no friction from a matter bath (L1 claim)](2026/2026-11-29.md#wave-v2-l2-card-v2-dilaton-has-no-friction-from-a-matter-bath-l1-claim) (L133) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [Wave V2-SC: Card v2 dark-energy slope equals the fixed-mass dilaton charge (L1 claim)](2026/2026-11-29.md#wave-v2-sc-card-v2-dark-energy-slope-equals-the-fixed-mass-dilaton-charge-l1-claim) (L123) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [Literature map: Card v2 Goldstone through Higgs mixing (author choice, no claim)](2026/2026-11-29.md#literature-map-card-v2-goldstone-through-higgs-mixing-author-choice-no-claim) (L113) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [Wave V2-GB: Card v2 global O(2) Goldstone width versus visible couplings (no claim)](2026/2026-11-29.md#wave-v2-gb-card-v2-global-o2-goldstone-width-versus-visible-couplings-no-claim) (L103) | research-core | explicit_stream_and_area |

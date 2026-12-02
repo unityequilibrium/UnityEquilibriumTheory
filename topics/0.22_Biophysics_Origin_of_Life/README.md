@@ -1,6 +1,7 @@
 # 0.22 ชีวฟิสิกส์และต้นกำเนิดชีวิต (Biophysics Origin of Life)
 
-> **สถานะ:** โฟลเดอร์โจทย์ คืนมา 2026-11-29 ตามคำสั่งผู้เขียน ยังไม่มีงานตาม Standard v2 ไม่มี claim
+> **สถานะ:** โฟลเดอร์โจทย์ คืนมา 2026-11-29 ตามคำสั่งผู้เขียน งานแรกตาม Standard v2: wave LT1 2026-11-30 (`C_SHARED_ASH`, L1) ดู [`Doc/PROPOSAL_SHARED_ASH_MIXTURE_2026-11-30.md`](Doc/PROPOSAL_SHARED_ASH_MIXTURE_2026-11-30.md)
+> Waves 2026-11-30: SC1 (`C_L3_STORE_CLOSURE`, L1) ดู [`core/SYNTHESIS_AUDIT.md`](../../core/SYNTHESIS_AUDIT.md) 7.13 และ [`docs/meta/FIELD_MAPS_2026-11-30.md`](../../docs/meta/FIELD_MAPS_2026-11-30.md)
 > โจทย์และสรุปในหน้านี้ AI เขียนจากชื่อหัวข้อและงานเดิม ผู้เขียนแก้ได้ทุกข้อ
 
 ## โจทย์

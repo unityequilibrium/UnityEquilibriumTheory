@@ -271,9 +271,10 @@
       "statement": "The burn-law lifetime of a passive burner (P ~ F^(7/2), Mestel cooling) plus the abundance law reproduces the slope of the SDSS white dwarf luminosity function: predicted 2/7 = 0.286 against observed 0.320 per magnitude (|log10| = 0.049).",
       "level": "L2_CONFRONTED",
       "evidence": [
-        "R_T008_WHITE_DWARF_LF"
+        "R_T008_WHITE_DWARF_LF",
+        "R_T043_WHITE_DWARF_40PC"
       ],
-      "note": "Path-A test in astronomy. L2 approved by the author on 2026-11-10."
+      "note": "Path-A test in astronomy. L2 approved by the author on 2026-11-10. Blind repeat T043 (Gaia 40 pc, 2026-11-30): slope 0.230 +/- 0.014, PASS close to the limit (|log10| 0.094 of 0.1), 3.9 sampling sigma below 2/7; DA stars only would be INCONCLUSIVE; cause of the offset not determined. Not L3."
     },
     {
       "claim_id": "C_T009_DECAY_CHAIN_ABUNDANCE",
@@ -547,6 +548,24 @@
       "note": "Layer 2 second law and burn chain for the portal channel follow from the action. Nearest known theory: Kubo linear response, detailed balance, Landauer. Not UET-distinct."
     },
     {
+      "claim_id": "C_V2_L2_DILATON_NO_FRICTION",
+      "statement": "In Card v2 a bath that acts on matter through field-made (degree-1) masses cannot put friction on the homogeneous dilaton: the dilatation charge Q = q^T K qdot is conserved for any bath history and the dilaton energy Q^2 F / (2 J) depends on the ratio fields only, so exchange is reversible; a fixed mass changes Q at 2 xi(t), and dilaton waves exchange energy irreversibly only by parametric resonance at k = m_r / 2 (rate eps k / 2).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_V2_L2_DILATON_BATH"
+      ],
+      "note": "Card v2 counterpart of C_L2_FROM_ACTION: v1's layer-2 friction of the response field has no counterpart for the v2 dilaton. AI interpretation: a layer-2/3 mode that burns against matter in v2 would have to be the heavy ratio mode or the O(2) Goldstone (author's choice of lane). Classical, no expansion, bath modelled as an external drive. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_V2_L2_RADIAL_BURN",
+      "statement": "In Card v2 the heavy radial mode r in a bath of Goldstones and fermions (vertices from the action) has Wightman functions with Pi>/Pi< = exp(E/T), relaxes to the Bose-Einstein occupation and burns a coherent excitation at Gamma(E,p,T) = Gamma0 (m/E) <1 + s n(E1) + s n(E - E1)> (Weldon's closed form; coth(m/4T) for Goldstones, tanh(m/4T) for fermions at rest); at q = 0 and low frequency Gamma grows as omega^2, so r has no zero-frequency friction, and a hot bath shifts its burn further into Goldstones.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_V2_L2R_RADIAL_BURN"
+      ],
+      "note": "Card v2 radial-mode counterpart of C_L2_FROM_ACTION and C_L2_SECOND_LAW, after the author chose r for the layer 2-3 lane (section 11 item 8). KMS, detailed balance and P = Gamma E carry over; the friction is resonant (near m_r), not ohmic. Spacelike Landau damping is not computed. Not UET-distinct."
+    },
+    {
       "claim_id": "C_L3_FROM_ACTION",
       "statement": "With the one-loop spectral function of the parent action, a phi mode in a chi medium grows at a_i R - 1/tau_i, where the death rate 1/tau_i is the layer 2 damping rate rho_sink/(2w) and the capture a_i = -rho_stream/(2w) is exact and linear in the stream strength R; isotropic pools of any distribution only damp phi, a chi stream moving at v feeds exactly the modes with w < v q, and with these rates layer 3 selection keeps only the lowest R* = 1/(a_i tau_i).",
       "level": "L1_CONSISTENT",
@@ -571,7 +590,7 @@
       "evidence": [
         "R_D1_ENTROPY_DIVIDER"
       ],
-      "note": "Exergy and endoreversible (Novikov) thermodynamics; not UET-distinct. Adds the divider temperature to the layer-3 resource and persistence language. Linear heat transfer, fixed divider temperature, no chains. Holds for stores with positive heat capacity only; systems held together by gravity behave oppositely (C_L3_GRAVITATING_DIVIDER)."
+      "note": "Exergy and endoreversible (Novikov) thermodynamics; not UET-distinct. Adds the divider temperature to the layer-3 resource and persistence language. Linear heat transfer, fixed divider temperature, no chains. Holds for stores with positive heat capacity only; systems held together by gravity behave oppositely (C_L3_GRAVITATING_DIVIDER). Scope (OS1, 2026-12-01): work that is exported; work burnt for own upkeep has another ceiling, see C_L3_ONE_STORE."
     },
     {
       "claim_id": "C_L3_ENTROPY_CHAIN",
@@ -580,7 +599,7 @@
       "evidence": [
         "R_D2_ENTROPY_CHAIN"
       ],
-      "note": "Extends C_L3_ENTROPY_DIVIDER to chains. Endoreversible series engines with linear contacts; not UET-distinct. Radiative contacts and warming dividers are open."
+      "note": "Extends C_L3_ENTROPY_DIVIDER to chains. Endoreversible series engines with linear contacts; not UET-distinct. Radiative contacts and warming dividers are open. Scope (OS1, 2026-12-01): work that is exported; work burnt for own upkeep has another ceiling, see C_L3_ONE_STORE."
     },
     {
       "claim_id": "C_L3_ENTROPY_CHAIN_RADIATIVE",
@@ -805,6 +824,222 @@
         "R_L3_TRACE_FEEDBACK"
       ],
       "note": "Derivation and numerical check; the functional form is an AI choice, the channel is the author's. Nearest known theory: niche construction, facilitation in succession, plant-soil feedback and alternative stable states. UET-specific only if w is tied to energy use (bits per joule), which is not yet tested."
+    },
+    {
+      "claim_id": "C_HORIZON_LEDGER",
+      "statement": "When the environment of layer 2 is a causal horizon, the layer-2 burn and the horizon area share one entropy ledger without the response scalar psi: on a uniformly accelerated trajectory the vacuum is the ohmic bath that layer 2 assumed (T = a/2pi, gamma = lam^2/4pi for every a), the burn is P = T sigma = -dF/dt with sigma = d/dt (S_sys + A/4G), and over a process the relative entropy lost equals Delta S_sys + Delta A/4G to first order in G. The area records heat, not burn (Delta A/4G = Q/T = int sigma dt - Delta S_sys), so the reversed-Landauer count P/(T ln 2) equals the area count only if the system's entropy does not change, and only at the horizon's temperature: heat left in an ordinary bath at T_b a distance l from a horizon gives an area count l/l_T times the bath count, l_T = hbar c/(2 pi k T_b).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TB1_HORIZON_LEDGER"
+      ],
+      "note": "Joins layer 1 (GR limit) and layer 2 for author points 2 and 7; restricts point 8. Uses the Einstein equation, does not derive it or Lambda. Does not cover ordinary dissipative structures (stars, cells) or layer 3. Seven-mutation check passed. Not UET-distinct. Mapping is an AI choice from the cited sources."
+    },
+    {
+      "claim_id": "C_TRACE_IN_RADIATION",
+      "statement": "For energy use that conserves energy, the accumulated trace is in matter and radiation and not in the vacuum: in the unimodular route only energy that goes missing (J = div T) is recorded in Lambda, so a conserving burn changes Lambda by exactly zero. In the photon field the trace D (relative entropy from the equal-energy blackbody, the entropy still to be made) is conserved per comoving volume under expansion, although its energy falls as 1/a, and is erased only by thermalisation, as the visibility squared. For a small relative release eps into an early blackbody the record is second order while the reversed-Landauer count Q/T is first order, so the readable fraction is at most r = 0.1945 eps for a mu distortion and 0.550 eps for a y distortion; a dilute late trace such as starlight is nearly all record.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_VT1_TRACE_IN_RADIATION"
+      ],
+      "note": "Topic 0.12, author point 9 with the 2026-11-22 statement that the trace is not space. Gives a law for r of stress test 11 in one channel. Records in neutrinos, gravitational waves, nuclear abundances and matter are not covered; the value of Lambda is not explained. Not UET-distinct; the relative-entropy reading is an AI composition, not claimed new."
+    },
+    {
+      "claim_id": "C_ASH_AND_LIGHT",
+      "statement": "Ash, light and lifetime of one energy-conserving burn form one ledger: with comoving emissivity e, the ash is int e dt and does not fade, the light is (1 - f_nu) ash <1/(1+z)>, so light over ash bounds the burn-weighted mean of 1 + z from below and dates the burn without a star model; the spent fuel E/T_0 splits into entropy made at emission and free energy that stays in the light as its relative entropy against the bath; and in a steady layer 3 population with burn P ~ F^n the mean ash fraction per member is fixed by the burn law, (1 - x)/2 for constant burn down to x F_0.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_MT1_ASH_AND_LIGHT"
+      ],
+      "note": "Joins layer 2 (VT1, R3) and layer 3 (N = b tau) through the spent store. Reproduces the factors of Fukugita and Peebles 2004, who already compared cosmic ash and light; no Test Card. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SHARED_ASH",
+      "statement": "After the supply stops, living structures that recycle the ash of their dead lose stock only by burning, so one type decays exponentially at gamma = P/F with F the recycled store per structure, where structures without sharing would each last exactly F/P. Two types on one ash pool in the store closure obey: the type with the lower R = P/c stops dying and the other dies at gamma_2 (1 + (c_1/c_2) N_1/N_2) up to a ceiling, so lowest R* wins in a closed system and the loser is its resource; the birth closure of the registered layer 3 gives a saturating rate instead, and no sharing gives a constant one.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_LT1_SHARED_ASH"
+      ],
+      "note": "Single-type law is Schink et al. 2019. The added-nutrient lag they published has the form of the store closure, not of the registered layer-3 birth closure: a scope limit on C_L3_SELECTION_FORMAL for starving cells. Predictions A, B and null were frozen before the data of doi 10.64898/2026.05.19.726047 were opened, but its abstract, seen first, reports several-fold changes over four decades of ratio, which excludes unlimited growth of A; the ceiling is not predicted, so no Test Card (brief section E, 2026-11-30). Not UET-distinct. Scope added 2026-12-01: the constant rate P/F needs constant P and F and a small pool; most populations of soil bacteria in Shoemaker et al. 2021 (passages read) die at a falling rate, so it does not describe them."
+    },
+    {
+      "claim_id": "C_ORBIT_HOLE_EXCHANGE",
+      "statement": "A body orbiting a black hole exchanges energy with it through the shear burn of the horizon, the term left open by the horizon ledger: the resistance F = <Edot^2> of the tidal settling law times (16/45) M^6, which is area growth at T_H. For a non-spinning hole the share is v^8 of the gravitational-wave loss and shortens the orbit; a hole spinning faster than the orbit gives energy to it (leading order), so the sharing exists in both directions and its sign is set by spin. In the common lag notation a hole of radius R has k2 Dt = R/(60 c), the same law as for planets and stars with one number changed.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_BH1_ORBIT_HOLE_EXCHANGE"
+      ],
+      "note": "Topic 0.2, author 2026-11-17 (what orbits a hole uses energy together with it). The channel is an AI choice from the field; discs, jets, interior and information are not covered, and nothing is said about holes organising galaxies. Field results reproduced; no Test Card (STANDARD 16 B1, B3)."
+    },
+    {
+      "claim_id": "C_HOLE_ENGINE",
+      "statement": "A spinning black hole has a store M - M_irr and its area is the trace that cannot be used again. A load turning at k times the hole's rate with torque linear in the slip takes the fraction k of the rotational work while the hole burns T_H dS = g (Omega_H - Omega_F)^2, so P = T sigma with a burn quadratic in the slip and the load's power is largest when the hole burns as much as it gives. From full spin the matched load receives 1 - e^(1/4)/sqrt 2 = 9.2% of the mass, 31% of the store. Matter from the last stable orbit splits into radiated, stored and locked parts.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_BH2_HOLE_ENGINE"
+      ],
+      "note": "Topic 0.2, author 2026-11-17. Membrane torque assumed (its reading is disputed, Komissarov 2004); plasma, jets, interior and information not covered; does not lengthen a free orbit. Field results reproduced. Nearest theory: Blandford-Znajek, membrane paradigm, Bardeen 1970 (from memory, re-integrated). Not UET-distinct."
+    },
+    {
+      "claim_id": "C_L3_STORE_CLOSURE",
+      "statement": "If every structure lives on its own store (de/dt = c R - P, gone at zero, dividing at E), the steady threshold is R* = P / c for every store size, store-conserving division and uptake noise, the same as the registered 1/(a tau); a larger store gives no advantage under steady supply and is a cost (P + mu e_bar)/c when structures are lost from outside. Without supply nobody dies for half of the full life and all die in the other half, unlike the registered exponential. With gaps in supply the best store is one to two and a half times the burn over the gap.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SC1_STORE_CLOSURE"
+      ],
+      "note": "Topics 0.22 and 0.25; replaces the birth closure where LT1 found it fails. Equal division, constant burn, one gap length: AI choices. Nearest theory: stored-nutrient competition (Grover, Revilla and Weissing), Kooi and Troost 2006, Schink 2019. Any comparison needs a new system (16.4). Not UET-distinct."
+    },
+    {
+      "claim_id": "C_HORIZON_LEDGER_SCALAR",
+      "statement": "With F(psi) R the horizon ledger keeps its form with A replaced by F A: d(F A)/4G = 2 pi int lam (T_kk + K_ab q'^a q'^b), every source being non-negative when T_kk is, while A alone can fall. The fields of Card v1 and Card v2 carry heat into the horizon like matter. The potential, Lambda and the unimodular constant do not enter, and the temperature is the same in both frames. The trunk does not need psi and does not exclude it.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_KV1_HORIZON_LEDGER_SCALAR"
+      ],
+      "note": "Audit item K2. First order in the heat, nearly stationary horizons, area law assumed; the FRW apparent horizon needs an extra term (Cai and Cao 2006). Nearest theory: Kang 1996, Koga and Maeda 1998, Chatterjee, Easson and Parikh 2012. Whether the cards are kept is the author's decision. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_BURN_GRAVITY",
+      "statement": "In general relativity with conserved energy-momentum, energy use moves gravity and adds none: trapped light and its walls have no net stress, escaping light lowers the mass. Streaming light gives a flat rotation curve (v^2 = M/r + 2L) but its share is twice the light-crossing time over the rest-mass burn time, 1.3e-8 for solar mass-to-light at 30 kpc, and no slower carrier helps. Burning lowers the late expansion for the same early universe, the wrong sign and at most 3e-6 against the needed 7e-2. Traces of conserved energy use therefore answer neither 0.1, 0.15 nor 0.3.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_NM1_BURN_GRAVITY"
+      ],
+      "note": "Closes one route with its conditions; not a failure of any registered claim. Open routes: non-conserved energy (conflicts with Jacobson's condition), a changed response of space, a new field or particle; none chosen. Mapping trace = carrier of burnt energy: AI (VT1, MT1). Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SHARED_STORE",
+      "statement": "The layer-2 store of two systems is F_A + F_B + T I(A:B): the shared part belongs to neither, cannot be seen locally, and is the record term of R3. A bath at one side burns it without changing anything at the other side. Any CHSH value obeys B <= 2 + 4 sqrt(I), so nonlocality is paid for with shared store. In thermal baths CHSH violation dies first, then entanglement, both at finite times, while the shared store decays only asymptotically.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_NL1_SHARED_STORE"
+      ],
+      "note": "Topic 0.9. Does not say why quantum correlations stop at 2 sqrt 2 or why one result occurs; no thread is found or needed. Reading the January 2026 'shared address' as T I is AI. Nearest theory: Oppenheim et al. 2002, Perarnau-Llobet et al. 2015, Costa et al. 2016. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_RIPENING_SELECTION",
+      "statement": "For stores living on one closed pool without births, a small difference grows at -c(e) dR*/de with R*(e) = P(e)/c(e): they last together if and only if a bigger store needs a richer pool (P ~ e^p, c ~ e^q: together for p > q, one takes all for p < q). Droplets (R* = 1/r) take all, which is Lifshitz-Slyozov-Wagner ripening with burn equal to the loss of surface energy; black holes in a bath take all and bodies with positive heat capacity share.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_RP1_RIPENING_SELECTION"
+      ],
+      "note": "Topics 0.11 and 0.25, author 2026-11-17 on shared behaviour. Fast common pool, no space, no births. In animals the criterion is the known maintenance resource density (Persson et al. 1998, Hin and de Roos 2019). Nearest theory: LSW, Bray and Rutenberg 1994, size-structured competition. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_ONE_MEASURE",
+      "statement": "The registered layer 3 has an exact distance to balance, V = h(R, R1*) + F_1 h(n_1, n_1*) + sum F_j n_j, whose rate is -(delta + a_1 F_1 n_1*)(R - R1*)^2/R - sum a_j F_j n_j (R_j* - R1*). It is relative entropy with the balance first; layer 2 has relative entropy with the state first, and that order is not monotone in layer 3. At zero distance layer 3 still burns its whole supply, so distance and upkeep are two numbers; they coincide only where the balance is equilibrium.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_EQ1_ONE_MEASURE"
+      ],
+      "note": "Topic 0.14. One resource, known balance point, no data. Nearest theory: Volterra-Lyapunov functions, Baez and Pollard 2016, Wilming et al. 2017 (uniqueness of relative entropy), Hatano and Sasa 2001 (from memory). Not UET-distinct."
+    },
+    {
+      "claim_id": "C_LEDGER_ANY_MATTER",
+      "statement": "The horizon ledger does not depend on what the matter is: an operator of scaling dimension D in the vacuum seen at acceleration a is a bath at a / 2 pi for every D (scalar 1, Dirac field 3/2, electric field 2, Dirac density 3), P = T sigma >= 0 holds for each, and heat counts through T_kk alone. Only the friction depends on D, and the ohmic bath of layer 2 is special to the scalar. For the same reason the ledger fixes no mass, coupling, gap or mixing.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_GF1_LEDGER_ANY_MATTER"
+      ],
+      "note": "Audit 7.5 group C: the missing gauge and fermion fields are not the only block; a principle that fixes parameters is missing. Massless fields, weak coupling; gauge contact terms left to the references. Nearest theory: Arrechea et al. 2021, Louko and Toussaint 2016. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SCALE_FREE_BURN",
+      "statement": "If the burn is a power of the store, P = k F^m, the store decays as t^(-n) with n = 1/(m-1) for m > 1, the life left F/P tends to t/n, and an ensemble with steady births has number per unit ln F ~ F^(1-m): decay in time and abundance share one exponent. Turbulence with u^2 l^s kept has m = 3/2 + 1/s (n = 6/5 for s = 3, 10/7 for s = 5), conserved and non-conserved coarsening have m = 4 and 3, Mestel cooling m = 7/2, and a loss falling as t^(-1/3) has m = 4.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_AG1_SCALE_FREE_BURN"
+      ],
+      "note": "Topics 0.10, 0.11, 0.24. m is set by the system (an invariant or size law), not by UET; the learning loss is a distance, not energy, and its m is only a coincidence of numbers. No data. Nearest theory: Saffman, Kolmogorov, Bray and Rutenberg 1994, Henighan et al. 2020. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_L3_HOUSE_STORE",
+      "statement": "An occupant living on a house that is itself a layer-3 store (it can spare g, starts with F, dies empty or by its own hazard, h0 at birth) takes a saturating share c/(P + c) when the house gets nothing in, with no best draw; with a surplus and a fixed draw, taking everything at once is beaten by a slower draw, to first order, if and only if g/(h0 F) > 1/2, and for constant hazard the best draw obeys e^u = 1 + u + gam u^2. n rivals leave the house standing only above gam_n = min_u [n(e^u - 1) - u]/u^2 (0.5, 2.388, 3.962, 7.069 for n = 1, 2, 3, 5). No rule takes more than F + g D on any path. Old information costs nothing if nothing is random and the occupant counts its own draws; one that takes the old value for the present overshoots by (M - g) tau; noise s leaves the variance s^2 tau.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_HS1_HOUSE_STORE"
+      ],
+      "note": "Topic 0.14, step R2 of core/MAIN_LOGIC_DRAFT.md. Fixed draws, constant g and hazard, one house, no new houses, no moving, no births of occupants; first order in the emptying time for the general-life statement. Above gam_n there are two points where no rival gains alone; only the slow one holds under a common small shift. Neighbouring results exist: virulence trade-off (Anderson and May; Alizon and van Baalen 2005), Ebert and Weisser 1997, Hall et al. 2007 and 2009 and Clark 1973 (abstracts only), Tarui et al. 2008, de Finetti's dividend problem, Johnson et al. 2016. Mapping to parasites, harvests or firms is AI and untested. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_L3_ONE_STORE",
+      "statement": "One store law, dF = [(1 - Tc/Th) c(F) R - P(F) + transfers + inflow - draw] dt + noise - (S - S0) dTc, with death at F = 0 or by hits at rate h and division of the store, has the layer-3 store waves as cases: loss only by hits is the registered layer 3, loss only by burn is SC1, and RP1, AG1 and HS1 follow from the same flow. Transfers, division and mean-zero noise leave the total store alone, so a steady population needs R (1 - Tc/Th) = (E[P] + h E[F]) / E[c] (Tc steady): food and sink enter as one product, and with one Th the lowest right-hand side wins under either limit. With equal constant burn and no intake the sum of the lives is total store / burn whether members share or eat each other. On a full table one linear sink carries G (Th - Ts)^2/(4 Th P) members at most. Work burnt for own upkeep has its own ceiling (below the exported one if burnt at the cold end, (1 + sqrt(Tc/Th))^2/4 of it for a good hot contact), and at given heat a row of structures that hand their heat on uses up to J ln(T0/TN) in total, limited by contact drops.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_OS1_ONE_STORE"
+      ],
+      "note": "Topic 0.14, steps R3F and R3G of core/MAIN_LOGIC_DRAFT.md. c, P, h, E and exchange rates are inputs; linear exchange, one heat source temperature, linear sink contact, positive heat capacity. Sharing lowers the threshold for burn F^2 and raises it for F^(1/2) in one set of values only. Radiation, black holes, waste that is not heat, stores of pairs (C_SHARED_STORE), agreements, and the distance of C_ONE_MEASURE (sandbox: it does not extend to individual stores in step) are outside. The law is a simple case of structured-population and energy-budget models (abstracts and search passages read); heat-limited endotherms: Speakman and Krol 2010 (abstract); internal dissipation in engines is disputed for storms (Makarieva et al. 2010). Mapping to real systems is AI and untested. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_L3_STORE_NETWORK",
+      "statement": "In the one store law, hits at a rate h(F) that take X cost a member l(F) = h(F) min(X, F) on average, and a steady population needs R (1 - Tc/Th) = (E[P] + E[l]) / E[c]; for hits that kill, E[l] = E[h] E[F] + cov(h, F), so at one kill rate takers of lean members cost less store than takers of fat ones. What is struck from one is the meal of another: takers hold steady at N = (E[P2] + E[l2]) / (y a E[phi F]) members, constant stores give Lotka-Volterra, and the ledger closes with the part not assimilated as heat. With one pool of heat and one sink the rest states lie on S - delta R = G(Tc) - G(Ts) whatever the types, so in general one type stays, the one whose curve R (1 - Tc/Th) = k meets that line at the lowest R, and the winner can turn with the supply when source temperatures differ. Sink contacts of any power, a trace that changes the uptake (C_L3_TRACE_FEEDBACK as the case of constant stores) and heat stores of negative heat capacity, which have no floor and so are never empty, fit the same law.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_OS2_STORE_NETWORK"
+      ],
+      "note": "Topic 0.14, step R5 of core/MAIN_LOGIC_DRAFT.md; the need came from an exploration (not a test) on published sockeye salmon means in which a constant hit rate is wrong in all six creeks. h, phi, X, y are inputs; well-mixed encounters, mean-zero noise, no learning or defence; the one-type result needs all heat eaten to be dumped in one sink. Field: condition-dependent predation and healthy herds (Packer et al. 2003 through Richards et al. 2023; no such effect in a laboratory test, Gutierrez et al. 2025), Lotka-Volterra, competitive exclusion. Stores of pairs, agreements and quantum parts are outside. Mapping to real systems is AI and untested. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_PAIR_STORE",
+      "statement": "Every boundary between two systems holds a store T I(X:Y); merging n parts along any hierarchy adds the same total, T (sum S_i - S_all). What is done on each side alone only lowers it; contact can fill it. If the world outside A is pure with it and S(A) does not change, what A loses with B it gains with the environment, so whether it is burnt depends on the boundary drawn. A measurement on A and a message reach at most T J(B|A) <= T I (all of a classical correlation, half of a singlet's), nothing is reached without the message, and B's bath only lowers J before it comes (for a bit flipped at rate g and small correlation as e^(-4 g t)). In equilibrium T I(X:Y) is at most the energy the contact gains by being correlated, which bounds the correlation part left out when stores of parts are added. I does not tell help from harm: shocks of correlation r and -r have the same I and opposite effect on two members that share.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_PS1_PAIR_STORE"
+      ],
+      "note": "Topics 0.9 and 0.14, page R6. One temperature and a product thermal reference; one-sided measurement and one message; size bound in global equilibrium. Field: Oppenheim et al. 2002, Manzano et al. 2018, Zurek, Wolf et al. 2008, Ollivier et al. 2004 (abstracts). Does not say why quantum correlations have their strength, why one result occurs, or what time is. The worth of news that steers a large store (agreements, sandbox R3E) is not T I and is not covered. Reading information as boundary store is AI. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_NEWS_VALUE",
+      "statement": "For payoffs that add, news is worth at most w sqrt(I/2) (w the largest spread over states of the payoff difference of two acts), and a faint cue at indifference reaches that up to a factor, while growth that multiplies gains at most I. For a member that eats or hides in a world that switches at rate L, news of the state a time a ago is worth exactly nothing from a date a* on, a* = ln[(1-p)/(q-p)]/L or ln[p/(p-q)]/L with p the chance of danger and q the break-even odds, and from the same date a reader who takes it for the present is worse off than without it. In the store law the steady pool obeys W(R) = P + p_news, so news pays if it burns less than its worth at the pool that is there; bought at a price it is best refreshed when its worth has fallen to the mean net gain, before a*. The news that keeps n members from breaking an agreement on one store may be as old as n V/((n-1) M), V the worth of the agreement per member and M the speed at which one can take; none is needed if the barrier a <= g/b.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_NV1_NEWS_VALUE"
+      ],
+      "note": "Topics 0.14 and 0.24, page R7. Two states and two acts, memoryless switching, one fully rational reader, payoffs that add while the store is not empty. If all act on the same news their fates become alike (C_PAIR_STORE, result 7): not covered. Field: value of information, Kelly and Bergstrom and Lachmann, the square-root bound in 2608.08377, costly sensing (Field and Bonsall 2017), age of information, marginal value theorem (abstracts or memory as marked in the module). Mapping to alarm cues, animals or societies is AI and untested. Not UET-distinct. Added 2026-12-01 (R8): the date of expiry is known in the field as the cost-loss model of forecasts (Murphy, Richardson; from memory) and as optimal hiding time (Sih; Cooper and Frederick); not new."
+    },
+    {
+      "claim_id": "C_TRACE_STORE",
+      "statement": "A trace of the past is a store: a memory at Tm in the state p holds F(p) - F_eq = Tm D(p || p_eq). Energy dE that reaches it from a side at Te >= Tm leaves at most the Carnot share (1 - Tm/Te) dE, so the information a trace can hold is at most dE (Te - Tm)/(Te Tm), the entropy the flow would produce; heating by contact stays below this and a reversible engine writing its work reaches it. With Rovelli's energy this is his 2022 bound term for term. A small trace on a two-level memory relaxing at rate g fades as exp(-2 g t). One joule of sunlight kept at 300 K holds at most 3.3e20 bits.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TR1_TRACE_STORE"
+      ],
+      "note": "Topic 0.26, page R11. One hot side and one memory temperature; the memory fades in contact with one bath; fading checked for a two-level memory. Rovelli's energy dE is his model input, the store law does not set it. Agreement with Rovelli 2022 eq. (6) is an algebraic identity (entropy produced = Carnot share / Tm), a re-reading, not a prediction. Field: Rovelli 2022 (read in part), Esposito and Van den Broeck 2011 (abstract), Clausius. Does not say why the past had the temperature difference (expansion faster than equilibration, open in the field) nor what time is. Reading a trace as a store is AI. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_FRAME_STORE",
+      "statement": "A thing that can tell apart only the cells of its frame counts the store T D(P || Q) of the cell weights. A finer frame counts at least as much, so two frames on the same matter can count different stores. Two gases mixing give Jaynes' W = T dS to the frame that tells them apart and zero to the frame that cannot (1.73 kJ per mole, half and half, at 300 K). A reading widens the frame and adds T I(X;M) on average (a Szilard box read with error eps gives T[ln 2 - h(eps)] by an explicit piston). Resetting the memory costs at least T H(M), so a read-and-reset cycle falls short by T H(M|X) and breaks even only for an exact reading.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_FR1_FRAME_STORE"
+      ],
+      "note": "Topic 0.26, page R11 sections 10-11. The author chose 'frame' = the limits a thing lives under (chat 2026-12-02); reading a frame as a sharp partition of microstates (the states a thing can tell apart) is AI. Classical, discrete states; reading cost from Landauer's bound, not a device model; a frame's running cost beyond reading and reset is not counted. Field: Jaynes 1992 The Gibbs Paradox sections 3-5 and Sagawa and Ueda 2008 (0710.0956 eq. 12) and 2009 (0809.4098 eqs. 2-4), read through a summarising tool; Esposito and Van den Broeck 2011 (abstract). All results are known; this is the store law reproducing them, not a prediction. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_TRACE_IN_CLOSED_ACTION",
+      "statement": "In one closed action (a writer, a shared medium made by mass, a later system) the author's trace has all five properties he asked for: the energy a system uses is written into the medium at the impedance rate Gamma = Z / M1 with total energy conserved, it reaches a later system only after d / c, reading it does not push the writer before the round trip 2 d / c, and against a thermal background only r(x) = ln(1 + x) / x of the Landauer count x / ln 2 of written bits is readable (x = E / k_B T).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TR1_TRACE_IN_ACTION"
+      ],
+      "note": "Answers STRESS_16 option 1 (author 2026-11-29). Fixes the write rate w of C_L3_TRACE_FEEDBACK as r(x) / (k_B T ln 2) readable bits per joule; the per-bit effect beta is not fixed for a catalytic trace, so the switch supply S_c is still not predicted. Classical, linear medium. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_TRACE_READING_BETA",
+      "statement": "If a later system reads the trace as a cue about its varying environment (Kelly model), the most the cue can add to its growth per generation is the mutual information I(E;C), so in the layer-3 trace feedback beta <= ln 2 per relevant readable bit at the resident state; with the write rate of C_TRACE_IN_CLOSED_ACTION the feedback per joule used is at most r rho / (k_B T), and the energy needed for a full ln 2 gain (k_B T ln 2 / r, 2.9e-21 J at 300 K) is 10 to 11 orders below a cell's division energy, so relevance rho and fading kappa, not the reversed-Landauer cost, limit trace feedback.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TR2_TRACE_READING"
+      ],
+      "note": "Fixes the upper bound of beta that C_TRACE_IN_CLOSED_ACTION left open (author request 2026-11-29). Bound, not value: the actual beta of a system needs its I(E;C). AI interpretation: author item 8 is right as a count but not the binding limit. Not UET-distinct (fitness value of information)."
+    },
+    {
+      "claim_id": "C_TRACE_RELEVANCE_FADING",
+      "statement": "In a two-state environment that switches at rate k, the layer-3 trace (written in proportion to the resource used, fading at kappa) is itself the posterior of the current state, u = (1 + y)/2 ~ Beta(theta, theta) with theta = k / kappa, and carries exactly I = ln 2 - psi(2 theta + 1) + psi(theta + 1) nats about it, so the relevance is rho = I / ln 2 (1 for fast fading, 0.279 at k = kappa, about 1/(4 theta ln 2) for slow fading) and the trace help of C_TRACE_READING_BETA is at most ln 2 rho(theta) per generation; with Gaussian readout noise the fade rate that maximises the reader's gain satisfies q theta* -> sqrt(2 ln q) to leading order (q: readout signal-to-noise at kappa = k).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TR3_TRACE_RELEVANCE"
+      ],
+      "note": "Fixes rho, left free by C_TRACE_READING_BETA, as a function of one measurable ratio k / kappa (author request 2026-11-29). A value, not only a bound, for an optimal reader; k, kappa and q of a real system are measured, not derived. Two-state environment and shared-fate selection of kappa are AI choices. Not UET-distinct."
     },
     {
       "claim_id": "C_L3_TRACE_YEAST",

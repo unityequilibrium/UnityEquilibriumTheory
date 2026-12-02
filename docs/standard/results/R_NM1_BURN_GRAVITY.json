@@ -1,0 +1,46 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_NM1_BURN_GRAVITY",
+  "claim_id": "C_BURN_GRAVITY",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "halo share at 30 kpc, solar mass-to-light",
+      "value": "1.3e-8",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "luminosity for a flat 200 km/s",
+      "value": "8.1e45 W = 2.1e19 suns",
+      "uncertainty": null,
+      "unit": "W"
+    },
+    {
+      "name": "factor asked by the radial acceleration relation at 1e-12 m/s^2",
+      "value": "10.9 (deep limit)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "change of H from the cosmic ash",
+      "value": "below 3e-6, negative",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics tests",
+      "value": 65,
+      "uncertainty": null,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_burn_gravity.py",
+    "commit": "6c169d865aaf1fc845785de13a1b639b00077e5e"
+  },
+  "artifacts": [],
+  "date": "2026-11-30",
+  "note": "10 deliberate code mutations all failed the tests. Closes one route with its conditions; not a failure of any registered claim. Open routes: non-conserved energy (conflicts with Jacobson's condition), a changed response of space, a new field or particle; none chosen. Mapping trace = carrier of burnt energy: AI (VT1, MT1). Agreement with the field is not evidence for UET over it."
+}

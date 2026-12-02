@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_TR3_TRACE_RELEVANCE",
+  "claim_id": "C_TRACE_RELEVANCE_FADING",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "closed form I(theta) against entropy quadrature, random theta in [0.3, 30]",
+      "value": "20/20 within 1e-10",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "stationary density solves both master equations (complex step), random points",
+      "value": "20/20 within 1e-10",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "rho at k = kappa, 1 - 1/(2 ln 2)",
+      "value": 0.278652,
+      "uncertainty": null,
+      "unit": "relevant bits per state bit"
+    },
+    {
+      "name": "rho at theta = 0.1 and theta = 10",
+      "value": "0.806 and 0.0352",
+      "uncertainty": null,
+      "unit": "relevant bits per state bit"
+    },
+    {
+      "name": "slow-fading limit 4 theta I -> 1, error ratio per doubling",
+      "value": "1.8 to 2.2 (first order)",
+      "uncertainty": null,
+      "unit": "ratio"
+    },
+    {
+      "name": "exact event-driven simulation: E[x y] and binned information",
+      "value": "3/3 within 5 s.e. and 0.006 nats",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "selected fade with noisy reading, kappa*/k at q = 10, 100, 1000",
+      "value": "4.6, 33.8, 270",
+      "uncertainty": null,
+      "unit": "ratio"
+    },
+    {
+      "name": "q theta* / sqrt(2 ln q) for q = 10 to 1e5",
+      "value": "0.975 to 1.06",
+      "uncertainty": null,
+      "unit": "ratio"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_trace_relevance.py",
+    "commit": "c9db6b2ee"
+  },
+  "artifacts": [],
+  "date": "2026-11-29",
+  "note": "Two-state telegraph environment and linear fading trace (the trace dynamics of C_L3_TRACE_FEEDBACK) are AI choices; the state is taken as constant within a generation. Selection of the fade rate assumes writer and reader share fate (AI extension). Nearest theory: dichotomous noise filtered by linear relaxation (Horsthemke and Lefever), optimal filtering of switching signals in cell sensing, fitness value of information. Not UET-distinct."
+}

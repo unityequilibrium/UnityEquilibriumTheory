@@ -1,0 +1,70 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_BH1_ORBIT_HOLE_EXCHANGE",
+  "claim_id": "C_ORBIT_HOLE_EXCHANGE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "horizon value over the r^3 coefficient of the static l = 2 solution, both parities",
+      "value": "8 M^3 within 1e-5",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "P_hole / <Edot^2>",
+      "value": "16/45 M^6 (Poisson 2004) within 2e-5",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "low-frequency absorption over (256/225)(M w)^6 at M w = 0.02, 0.01, 0.005",
+      "value": "1.154, 1.070, 1.033 (first order)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "resistance F of wave D18 gives the share v^8, random orbits",
+      "value": "20/20 within 1e-8",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "share of the hole at v = 0.01, 0.1 and 1/sqrt(6) (leading order)",
+      "value": "1e-16, 1e-8, 7.7e-4",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "remaining life from v = 0.1 to 1/sqrt(6) shortened by",
+      "value": "1.1e-7",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "spin share at v = 0.3 for chi = 0.7 and 0.9 (leading order, Alvi 2001)",
+      "value": "-9.1e-4 and -1.7e-3 (the hole gives)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "dissipation number k2 Dt c / R of a non-spinning hole",
+      "value": "1/60",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "dissipation number H",
+      "value": "32/45",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_orbit_hole_exchange.py",
+    "commit": "50a168ced"
+  },
+  "artifacts": [],
+  "date": "2026-11-30",
+  "note": "14 deliberate code mutations all failed the tests; one first survived (spin factor) and an independent absorption check was added. Slow motion, test-mass orbit, leading order. Alvi's spin formula is quoted, its spin factor checked against the low-frequency Kerr absorption formula (from memory, verified here at zero spin). Discs and magnetic extraction are not included. Nearest theory: Poisson and Sasaki 1995, Alvi 2001, Poisson 2004, membrane paradigm. Agreement with them is not evidence for UET over them."
+}

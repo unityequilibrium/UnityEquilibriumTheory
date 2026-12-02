@@ -2,6 +2,160 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-02 - Wave FR1: the store a frame can count, and the price of widening it (L1)
+
+- Topic 0.26, page R11 sections 10-11. Code: `core/03_lanes/observation/uet_frame_store.py`, 13 physics tests, 16 mutations caught. Claim `C_FRAME_STORE`.
+- Derived: a frame counts T D of its cells; finer frames count more; Gibbs mixing gives Jaynes' T dS to one frame and 0 to the other; a reading adds T I; read-and-reset falls short by T H(M|X).
+- Joins the author's frame (limits, bias, opportunity cost) to the store ledger with traces and burning.
+- Field has it all (Jaynes 1992; Sagawa and Ueda 2008, 2009); no Test Card, no data.
+
+## 2026-12-02 - Wave TR1: how much a trace of the past can hold (L1)
+
+- Topic 0.26, page R11. Code: `core/03_lanes/observation/uet_trace_store.py`, 14 physics tests, 16 mutations caught. Claim `C_TRACE_STORE`.
+- Derived: trace = store T D; ceiling = Carnot share / Tm = entropy the flow would produce (Rovelli 2022 eq. 6, identity); reached by a reversible engine; fades at 2g.
+- Joins the direction of time (page R11), burning (store law) and seeing the past: one ledger.
+- Field has the parts; no Test Card, no data.
+
+## 2026-12-01 - Wave NV1: what news of a given age is worth to a store (L1)
+
+- Topics 0.14 and 0.24, page R7. Code: `core/03_lanes/observation/uet_news_value.py`, 60 physics tests, 30 mutations caught. Claim `C_NEWS_VALUE`.
+- Derived: square-root bound, date of expiry, harm of believing old news, store law with news, refreshing, agreement expiry.
+- Joins delay (observation layer), burn (store law) and living together (agreements).
+- Field has the parts; no Test Card, no data.
+
+## 2026-12-01 - Wave PS1: the store a boundary holds (L1)
+
+- Topics 0.9 and 0.14, page R6. Code: `core/03_lanes/open_system/uet_pair_store.py`, 82 physics tests, 21 mutations caught. Claim `C_PAIR_STORE`.
+- Derived: boundary stores of a hierarchy, local burn, environment balance, usable part and late message, size in equilibrium, help and harm.
+- Gives the range in which the stores of OS1 and OS2 may be added.
+- Field has the parts; no Test Card, no data.
+
+## 2026-12-01 - Wave OS2: hits that depend on the store, a hit as a meal (L1)
+
+- Topic 0.14, step R5. Code: `core/03_lanes/persistence/uet_store_network.py`, 66 physics tests, 29 mutations caught. Claim `C_L3_STORE_NETWORK`.
+- Derived: balance with E[l(F)]; takers and taken; one pool and one sink keep one type; sink powers; trace as a store; negative heat capacity.
+- Led by an exploration on published salmon means (seen data, no test).
+- Field has the parts; mapping untested; no Test Card.
+
+## 2026-12-01 - Wave OS1: one store law, food and sink in one threshold (L1)
+
+- Topic 0.14, steps R3F and R3G. Code: `core/03_lanes/persistence/uet_one_store.py`, 106 physics tests, 30 mutations caught. Claim `C_L3_ONE_STORE`.
+- Derived: one threshold; earlier store waves as cases; sum of lives; crowd on one sink; own-use ceilings; rows.
+- Scope notes added to C_L3_ENTROPY_DIVIDER and C_L3_ENTROPY_CHAIN (exported work). R3C, R3D noise results and R3E stay L0.
+- Field has the parts; mapping to real systems untested; no Test Card, no data.
+
+## 2026-12-01 - Wave HS1: an occupant of a house that is itself a store (L1)
+
+- Topic 0.14, step R2. Code: `core/03_lanes/persistence/uet_house_store.py`, 134 physics tests, 25 mutations caught. Claim `C_L3_HOUSE_STORE`.
+- Derived: fixed draw on a house store (threshold 1/2 from the risk at birth), rivals, ceiling F + g D, cost of old information.
+- Corrected: above the threshold there are two points where no rival gains alone, not one (sandbox page R2C).
+- Neighbouring results exist in four fields; mapping to real systems untested; no Test Card, no data.
+
+## 2026-11-30 - Wave AG1: one exponent for burns without a scale (L1)
+
+- Topic 0.10. Code: `core/03_lanes/persistence/uet_scale_free_burn.py`, 36 physics tests, 11 mutations caught. Claim `C_SCALE_FREE_BURN`.
+- Derived: If the burn is a power of the store, P = k F^m, the store decays as t^(-n) with n = 1/(m-1) for m > 1, the life left F/P tends to t/n, and an ensemble with steady births has number per unit ln F ~ F^(1-m): decay in time and abundance share one exponent.
+- Limits: Topics 0.10, 0.11, 0.24. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-11-30 - Wave GF1: the horizon ledger for gauge and fermion matter (L1)
+
+- Topic 0.13. Code: `core/03_lanes/open_system/uet_ledger_any_matter.py`, 86 physics tests, 10 mutations caught. Claim `C_LEDGER_ANY_MATTER`.
+- Derived: The horizon ledger does not depend on what the matter is: an operator of scaling dimension D in the vacuum seen at acceleration a is a bath at a / 2 pi for every D (scalar 1, Dirac field 3/2, electric field 2, Dirac density 3), P = T sigma >= 0 holds for each, and heat counts through T_kk alone.
+- Limits: Audit 7.5 group C: the missing gauge and fermion fields are not the only block; a principle that fixes parameters is missing. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-11-30 - Wave EQ1: one measure of distance, another of upkeep (L1)
+
+- Topic 0.14. Code: `core/03_lanes/persistence/uet_one_measure.py`, 55 physics tests, 10 mutations caught. Claim `C_ONE_MEASURE`.
+- Derived: The registered layer 3 has an exact distance to balance, V = h(R, R1*) + F_1 h(n_1, n_1*) + sum F_j n_j, whose rate is -(delta + a_1 F_1 n_1*)(R - R1*)^2/R - sum a_j F_j n_j (R_j* - R1*).
+- Limits: Topic 0.14. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-11-30 - Wave RP1: when stores on one pool last together (L1)
+
+- Topic 0.11. Code: `core/03_lanes/persistence/uet_ripening_selection.py`, 50 physics tests, 10 mutations caught. Claim `C_RIPENING_SELECTION`.
+- Derived: For stores living on one closed pool without births, a small difference grows at -c(e) dR*/de with R*(e) = P(e)/c(e): they last together if and only if a bigger store needs a richer pool (P ~ e^p, c ~ e^q: together for p > q, one takes all for p < q).
+- Limits: Topics 0.11 and 0.25, author 2026-11-17 on shared behaviour. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-11-30 - Wave NL1: the store two systems hold together (L1)
+
+- Topic 0.9. Code: `core/03_lanes/open_system/uet_shared_store.py`, 71 physics tests, 10 mutations caught. Claim `C_SHARED_STORE`.
+- Derived: The layer-2 store of two systems is F_A + F_B + T I(A:B): the shared part belongs to neither, cannot be seen locally, and is the record term of R3.
+- Limits: Topic 0.9. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-11-30 - Wave NM1: traces of energy use are not the missing gravity (L1)
+
+- Topic 0.1. Code: `core/03_lanes/persistence/uet_burn_gravity.py`, 65 physics tests, 10 mutations caught. Claim `C_BURN_GRAVITY`.
+- Derived: In general relativity with conserved energy-momentum, energy use moves gravity and adds none: trapped light and its walls have no net stress, escaping light lowers the mass.
+- Limits: Closes one route with its conditions; not a failure of any registered claim. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-11-30 - Wave KV1: the horizon ledger in Card v1 and Card v2 (L1)
+
+- Topic 0.13. Code: `core/03_lanes/open_system/uet_horizon_ledger_scalar.py`, 43 physics tests, 9 mutations caught. Claim `C_HORIZON_LEDGER_SCALAR`.
+- Derived: With F(psi) R the horizon ledger keeps its form with A replaced by F A: d(F A)/4G = 2 pi int lam (T_kk + K_ab q'^a q'^b), every source being non-negative when T_kk is, while A alone can fall.
+- Limits: Audit item K2. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-11-30 - Wave SC1: layer 3 with a store in each structure (L1)
+
+- Topic 0.22. Code: `core/03_lanes/persistence/uet_store_closure.py`, 63 physics tests, 11 mutations caught. Claim `C_L3_STORE_CLOSURE`.
+- Derived: If every structure lives on its own store (de/dt = c R - P, gone at zero, dividing at E), the steady threshold is R* = P / c for every store size, store-conserving division and uptake noise, the same as the registered 1/(a tau); a larger store gives no advantage under steady supply and is a cost (P + mu e_bar)/c when structures are lost from outside.
+- Limits: Topics 0.22 and 0.25; replaces the birth closure where LT1 found it fails. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-11-30 - Wave BH2: a spinning hole as store, burn and trace (L1)
+
+- Topic 0.2. Code: `core/03_lanes/persistence/uet_hole_engine.py`, 65 physics tests, 12 mutations caught. Claim `C_HOLE_ENGINE`.
+- Derived: A spinning black hole has a store M - M_irr and its area is the trace that cannot be used again.
+- Limits: Topic 0.2, author 2026-11-17. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-11-30 - Wave BH1: an orbiting body and its black hole share energy through the horizon's shear (L1)
+
+- Question (topic 0.2, author 2026-11-17): does what orbits a hole use energy together with it? Code: `core/03_lanes/persistence/uet_orbit_hole_exchange.py`, 57 physics tests.
+- Derived: P = (16/45) M^6 F with the F of C_L3_TIDAL_SETTLING; it is the shear term of C_HORIZON_LEDGER; k2 Dt = R/60c.
+- Result: a non-spinning hole takes v^8 of the wave power (shortens the orbit); a fast spinning one gives. Too small to be why orbits last.
+- Field: Poisson 2004 and Alvi 2001 reproduced; no Test Card. Open: discs, magnetic extraction, interior, information.
+
+## 2026-11-30 - Wave LT1: persistence on shared ash; two-type predictions frozen before the data (L1)
+
+- Question (topic 0.22): what does layer 3 give for survival on the ash of the dead, alone and in a mixture? Code: `core/03_lanes/persistence/uet_shared_ash.py`, 103 physics tests.
+- Derived: gamma = P/F for a recycling population (a step without sharing); loser of a mixture dies at gamma (1 + (c1/c2) N1/N2), winner stops dying.
+- Scope limit: the published lag (Schink 2019, seen) fits the store closure; the registered layer-3 birth closure would give growth instead.
+- Frozen: predictions A (linear), B (saturating), null. Preprint with data: abstract seen only. Claim C_SHARED_ASH at L1. Next: author permission for a masked data-shape check.
+
+## 2026-11-30 - Wave MT1: ash, light and lifetime of one burn are one ledger (L1)
+
+- Question: does the ledger that gives the light also give the ash and the lifetime? Code: `core/03_lanes/persistence/uet_ash_and_light.py`, 78 physics tests.
+- Derived: light = ash (1 - f_nu) <1/(1+z)>; free energy moves into the light; mean ash per member from the layer 3 burn law. Claim C_ASH_AND_LIGHT at L1.
+- Field: Fukugita and Peebles 2004 already compared cosmic ash and light (5.3 +- 1.1 against 4.8 +- 1.4), so no Test Card. Not UET-distinct.
+- Open: chemical and biological ash; what a reader gets from the ash.
+
+## 2026-11-30 - Wave VT1: the accumulated trace is in radiation and matter, not in the vacuum (L1)
+
+- Question (topic 0.12, author item 9): does the accumulated trace make the vacuum depend on history, or where is it? Code: `core/03_lanes/open_system/uet_trace_in_radiation.py`, 68 physics tests.
+- Derived: a conserving burn changes Lambda by exactly zero; the photon record D is conserved under expansion and erased only by thermalisation (visibility squared).
+- Numbers: readable fraction at most 0.1945 eps (mu) and 0.550 eps (y); half the record is lost above 0.655 z_th. Claim C_TRACE_IN_RADIATION at L1. Not UET-distinct.
+- Open: the value of Lambda; records in neutrinos, gravitational waves and matter. No Test Card (screen B1, B3).
+
+## 2026-11-30 - Wave TB1: layer-2 burn and horizon area are one ledger, for horizons only (L1)
+
+- Question: do P = T sigma (layer 2) and the area of space share one entropy account, without psi? Code: `core/03_lanes/open_system/uet_horizon_ledger.py`, 136 physics tests.
+- Derived: sigma = d/dt(S_sys + A/4G); the accelerated vacuum is the ohmic bath layer 2 assumed (T = a/2pi). Claim C_HORIZON_LEDGER at L1.
+- Limits: area counts heat, not burn; only at the horizon temperature (l_T = 1.2 um at 300 K); finite holes 1 + Q/2M; shear separate. Not UET-distinct.
+- Synthesis audit 7.8. Next: where an ordinary structure's trace is counted (topics 0.12 and 0.2).
+
+## 2026-11-30 - Synthesis audit part 7: the thermodynamics-of-spacetime trunk and the 26 topics
+
+- Question: what source joins the author's thermodynamics to space, and how does each topic's problem attach to it? `SYNTHESIS_AUDIT.md` part 7.
+- Finding: Jacobson (1995), a pillar of topic 0.13 in January 2026, was dropped from the core; verdict C2 ("no theory for space receiving heat") was incomplete. Sources P13-P17 with conditions; conflicts K1-K4.
+- Number: matter-side over space-side bit count u = hbar c/(2 pi R k T) = 9.1e-17 for the Sun, 1 for a Schwarzschild hole (arithmetic, not a test).
+- Topics (27, 0.0-0.26): 9 in the direct group (some only as open questions), 6 through layers 2-3, 9 have no route yet, 3 integrate or check. No claim or card. Next: wave TB1 (layer 2 to 1 without psi).
+
 ## 2026-11-29 — Literature map: global O(2) Goldstone through Higgs mixing (author choice)
 ทำ: ผู้เขียนเลือก "Separate scalar + mixing"; แผนที่ (core/03_lanes/scalar_tensor/GOLDSTONE_HIGGS_PORTAL_MAP_2026-11-29.md) จาก Weinberg 2013 และงานที่ทดสอบต่อ (LHC, SN 1987A, ดาวนิวตรอน) กับ N_eff ล่าสุด
 ผล: v2 ระดับ tree = Higgs-dilaton + Higgs portal ของ Weinberg ไม่มีข้อจำกัดเพิ่ม; ΔN_eff < 0.107 (Goldstein & Hill 2026) ตัด 0.39 ของ Weinberg; Goldstone ต้องหลุดสมดุลก่อน QCD (g* > 37.8), ΔN_eff ≥ 0.027 ถ้าเคยอยู่ในสมดุล
@@ -13,6 +167,18 @@ Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/up
 ผล: K_θθ = X/F; BR_inv = 1/(1 + R²c), c = 0.0128, R → n สำหรับมวล φ^(1−n)X^(n/2); ไม่ขึ้นกับ λ_χ, ρ₀; n = 1 ได้ 0.987, ขอบ ATLAS 0.107 ต้อง n ≥ 26
 ระดับ: ไม่มี claim (การ์ดเป็นร่างคู่ขนาน); แก้ข้อ 2.2 ของ STRESS_15 ที่ถือว่า coupling ของสสารคงที่เมื่อ ρ₀ โต
 ถัดไป: ผู้เขียนเลือก n ≥ 26, r เป็น scalar ที่ผสมกับ Higgs (Weinberg 2013) หรือ gauge O(2); ΔN_eff รอการเลือกนี้
+
+## 2026-11-29 — Card v2 lane ชั้น 2–3 บน radial mode หนัก: อัตราเผาในอ่าง (V2-L2R)
+ทำ: ผู้เขียนเลือก radial mode หนักเป็น lane ชั้น 2–3 (§11 ข้อ 8); โค้ด `03_lanes/scalar_tensor/uet_card_v2_radial_bath.py`, physics test 46 ตัว
+ผล: r ในอ่าง Goldstone และ fermion ได้ KMS (Π>/Π< = e^(E/T)) และกลับสู่ Bose–Einstein; Γ = Γ₀(m/E)⟨1 + s n₁ + s n₂⟩ ตรงกับ Weldon; หยุดนิ่งได้ coth(m/4T) และ tanh(m/4T); ที่ความถี่ต่ำ Γ ∝ ω² (ไม่ใช่ ohmic แบบ v1); อ่างร้อนดันไปทาง Goldstone (16T²/m² เท่าเมื่อ T ≫ m)
+ระดับ: `C_V2_L2_RADIAL_BURN` L1; ไม่เฉพาะกับ UET (thermal width ใน plasma)
+ถัดไป: Landau damping ที่ momentum แบบ spacelike และชั้น 3 (capture จาก stream) ด้วย r
+
+## 2026-11-29 — Card v2 layer 2: อ่างสสารทำให้ dilaton มีแรงเสียดทานไหม (V2-L2)
+ทำ: ผู้เขียนเลือก derive ชั้น 2–3 ใหม่ด้วย mode ของ v2; โค้ด `03_lanes/scalar_tensor/uet_card_v2_dilaton_bath.py`, physics test 49 ตัว
+ผล: อ่างที่ต่อผ่านมวลจาก field ทำให้ Q = qᵀKq̇ คงที่ทุกประวัติของอ่าง แรงเสียดทานของ dilaton แบบ homogeneous เป็นศูนย์ พลังงาน Q²F/2J แลกไปกลับ; มวลคงที่เปลี่ยน Q ที่ 2ξ(t); คลื่นแลกแบบไม่ย้อนกลับได้เฉพาะ k = m_r/2 (อัตรา εk/2)
+ระดับ: `C_V2_L2_DILATON_NO_FRICTION` L1; ไม่เฉพาะกับ UET (scalar ที่มี shift symmetry, Mathieu)
+ถัดไป: burn law ของ v1 ใช้กับ dilaton ไม่ได้; ผู้เขียนเลือก mode ของ lane ชั้น 2–3 (radial mode หนักหรือ Goldstone)
 
 ## 2026-11-29 — Literature map: does the v2 dilaton stay decoupled from matter at loop level?
 ทำ: แผนที่งานวิจัย (core/03_lanes/scalar_tensor/DILATON_LOOP_DECOUPLING_MAP_2026-11-29.md) จาก Shaposhnikov & Zenhäusern 2009, Blas et al. 2011, Brax & Davis 2014, Ferreira, Hill & Ross 2016, Ghilencea 2015–2017, Cao et al. 2026

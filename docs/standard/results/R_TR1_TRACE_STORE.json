@@ -1,0 +1,40 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_TR1_TRACE_STORE",
+  "claim_id": "C_TRACE_STORE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "fading rate of a small trace over its relaxation rate",
+      "value": 2,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "most bits one joule of sunlight (5800 K) can leave as a trace at 300 K",
+      "value": 3.3e+20,
+      "uncertainty": null,
+      "unit": "bit/J"
+    },
+    {
+      "name": "physics tests",
+      "value": 14,
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "code mutations caught",
+      "value": "16 of 16",
+      "uncertainty": null,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_trace_store.py",
+    "commit": "21019ee051df581e7795ae7005d2e82c27c56798"
+  },
+  "artifacts": [],
+  "date": "2026-12-02",
+  "note": "Topic 0.26, page R11. One hot side and one memory temperature; the memory fades in contact with one bath; fading checked for a two-level memory. Rovelli's energy dE is his model input, the store law does not set it. Agreement with Rovelli 2022 eq. (6) is an algebraic identity (entropy produced = Carnot share / Tm), a re-reading, not a prediction. Field: Rovelli 2022 (read in part), Esposito and Van den Broeck 2011 (abstract), Clausius. Does not say why the past had the temperature difference (expansion faster than equilibration, open in the field) nor what time is. Reading a trace as a store is AI. Not UET-distinct."
+}

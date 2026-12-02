@@ -1,6 +1,8 @@
 # 0.24 ปัญญาประดิษฐ์ (Artificial Intelligence)
 
-> **สถานะ:** โฟลเดอร์โจทย์ คืนมา 2026-11-29 ตามคำสั่งผู้เขียน ยังไม่มีงานตาม Standard v2 ไม่มี claim
+> **สถานะ:** โฟลเดอร์โจทย์ คืนมา 2026-11-29 ตามคำสั่งผู้เขียน งานตาม Standard v2 เริ่ม 2026-11-30
+> Waves 2026-12-01: NV1 (`C_NEWS_VALUE`, L1) ดู `topics/0.14_Complex_Systems/Doc/R7*`
+> Waves 2026-11-30: AG1 (`C_SCALE_FREE_BURN`, L1), EQ1 (`C_ONE_MEASURE`, L1) ดู [`core/SYNTHESIS_AUDIT.md`](../../core/SYNTHESIS_AUDIT.md) 7.13 และ [`docs/meta/FIELD_MAPS_2026-11-30.md`](../../docs/meta/FIELD_MAPS_2026-11-30.md)
 > โจทย์และสรุปในหน้านี้ AI เขียนจากชื่อหัวข้อและงานเดิม ผู้เขียนแก้ได้ทุกข้อ
 
 ## โจทย์
@@ -15,7 +17,7 @@ scaling law (Kaplan 2020, Chinchilla 2022) และสถาปัตยกร�
 
 ## คำอธิบายของผู้เขียน
 
-ยังว่าง ผู้เขียนเติมได้: ถ้าโจทย์เป็นแบบนี้ ผู้เขียนอธิบายว่าอย่างไร
+ภาพเดิมของหัวข้อ (มกราคม 2026) ดู `git show aa4df9750:research_uet/topics/0.24_Artificial_Intelligence/README.md` ถ้อยคำในหน้านั้น AI ช่วยเขียน ใช้เป็นเจตนาของโจทย์ได้ ส่วนตัวเลขและคำอ้างเป็น `LEGACY_UNREVIEWED`
 
 ## งานเดิม (`LEGACY_UNREVIEWED` ใช้เป็นหลักฐานไม่ได้)
 

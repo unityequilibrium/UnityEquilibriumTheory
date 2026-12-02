@@ -1,0 +1,34 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_NV1_NEWS_VALUE",
+  "claim_id": "C_NEWS_VALUE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "power of the information in the worth bound",
+      "value": 0.5,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics tests",
+      "value": 60,
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "code mutations caught",
+      "value": "30 of 30 (after adding two tests)",
+      "uncertainty": null,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_news_value.py",
+    "commit": "8bf43b737cfedaf326ac2db0a8aa626880c76552"
+  },
+  "artifacts": [],
+  "date": "2026-12-01",
+  "note": "Topics 0.14 and 0.24, page R7. Two states and two acts, memoryless switching, one fully rational reader, payoffs that add while the store is not empty. If all act on the same news their fates become alike (C_PAIR_STORE, result 7): not covered. Field: value of information, Kelly and Bergstrom and Lachmann, the square-root bound in 2608.08377, costly sensing (Field and Bonsall 2017), age of information, marginal value theorem (abstracts or memory as marked in the module). Mapping to alarm cues, animals or societies is AI and untested. Agreement with the field is not evidence for UET over it."
+}

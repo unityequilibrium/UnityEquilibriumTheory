@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_TR2_TRACE_READING",
+  "claim_id": "C_TRACE_READING_BETA",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "growth gain of proportional reading equals I(E;C), random tables and payoffs, within 1e-12",
+      "value": "20/20",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "general optimiser (BFGS) reaches the same optimum and gain within 1e-8",
+      "value": "20/20",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "random readings never beat the optimum (50 each)",
+      "value": "20/20",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "simulated population growth error scaling",
+      "value": "n^(-1/2) (ratios 1.6 to 2.5 on 3 grids)",
+      "uncertainty": null,
+      "unit": "order"
+    },
+    {
+      "name": "beta upper bound per relevant readable bit at the resident state",
+      "value": 0.693147,
+      "uncertainty": null,
+      "unit": "per bit per generation"
+    },
+    {
+      "name": "writer energy for a full ln 2 gain at 300 K, r = 1",
+      "value": 2.87e-21,
+      "uncertainty": null,
+      "unit": "J"
+    },
+    {
+      "name": "orders of magnitude below a cell's division energy (1e-10 to 1e-9 J, from memory)",
+      "value": "10 to 11",
+      "uncertainty": null,
+      "unit": "log10"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_trace_reading.py",
+    "commit": "c1bdd6aa7"
+  },
+  "artifacts": [],
+  "date": "2026-11-29",
+  "note": "Reading model: Kelly cue model of the fitness value of information (Kelly 1956; Bergstrom and Lachmann 2004; Donaldson-Matasci et al. 2010; Rivoire and Leibler 2011), an AI choice of the field's standard model. beta <= ln 2 holds at the resident steady state of C_L3_TRACE_FEEDBACK (a R* = d, generation 1/d) for bits relevant to the varying state; reached only by optimal reading. Combined with C_TRACE_IN_CLOSED_ACTION: w beta <= r rho / (k_B T). The cell energy per division is an illustrative value from memory. Sensing costs on the reader's side are not included. Not UET-distinct."
+}

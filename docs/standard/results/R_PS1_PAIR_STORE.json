@@ -1,0 +1,40 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_PS1_PAIR_STORE",
+  "claim_id": "C_PAIR_STORE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "usable part of a singlet over its store",
+      "value": 0.5,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "fall of the usable part per flip rate and time, small correlation",
+      "value": 4,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics tests",
+      "value": 82,
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "code mutations caught",
+      "value": "21 of 21 (after adding one test and replacing one mutation that changed nothing)",
+      "uncertainty": null,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_pair_store.py",
+    "commit": "38e5fb41f1057b0baf842f1887406e0b54815f75"
+  },
+  "artifacts": [],
+  "date": "2026-12-01",
+  "note": "Topics 0.9 and 0.14, page R6. One temperature and a product thermal reference; one-sided measurement and one message; size bound in global equilibrium. Field: Oppenheim et al. 2002, Manzano et al. 2018, Zurek, Wolf et al. 2008, Ollivier et al. 2004 (abstracts). Does not say why quantum correlations have their strength, why one result occurs, or what time is. The worth of news that steers a large store (agreements, sandbox R3E) is not T I and is not covered. Reading information as boundary store is AI. Agreement with the field is not evidence for UET over it."
+}

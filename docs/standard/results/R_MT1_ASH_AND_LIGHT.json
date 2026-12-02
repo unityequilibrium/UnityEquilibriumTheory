@@ -1,0 +1,70 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_MT1_ASH_AND_LIGHT",
+  "claim_id": "C_ASH_AND_LIGHT",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "light and neutrinos from ash against the fluid continuity equations, random burns",
+      "value": "20/20 within 1e-7",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "dating bound and log-convexity of records, random burns",
+      "value": "20/20",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "release fraction H to He-4 from AME2020 masses",
+      "value": "0.00712 (published 0.0071)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "redshift factor of the Madau and Dickinson 2014 history for cutoffs z = 2, 3, 5",
+      "value": "1.83, 2.00, 2.09 (Fukugita and Peebles 2004: 2.0 +- 0.15, other history; the first is just below)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "free energy left in blackbody light equals its relative entropy",
+      "value": "4/4 within 1e-8",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "entropy made at emission over spent fuel for T_s = 5772 K against 2.7255 K",
+      "value": 0.00063,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "mean ash fraction of a steady population, random burn laws",
+      "value": "20/20 within 2e-8",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "mean ash fraction for constant burn, full exhaustion",
+      "value": 0.5,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "published balance, not a test here: ash 5.3 +- 1.1, light 4.8 +- 1.4 (Fukugita and Peebles 2004)",
+      "value": "consistent in their paper",
+      "uncertainty": null,
+      "unit": "1e-6 of critical density"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_ash_and_light.py",
+    "commit": "45d637fd8"
+  },
+  "artifacts": [],
+  "date": "2026-11-30",
+  "note": "Ten deliberate code mutations all failed the tests. The field already made the ash-light comparison, so there is no Test Card (STANDARD 16 B1). Instantaneous emission, no reburning, homogeneous universe. Nearest theory: cosmic energy inventory (Fukugita and Peebles 2004), Little's law, relative entropy of radiation. Not UET-distinct."
+}

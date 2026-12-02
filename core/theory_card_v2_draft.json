@@ -211,7 +211,8 @@
     "matter_condition": "accepted",
     "qcd_mass_condition": "stated explicitly (2026-11-29, chat: 'Yes, state it')",
     "o2_symmetry": "global O(2) with small lambda_chi (2026-11-29, chat: 'Global, small lambda_chi'; option (c) of topics/0.23_Unity_Scale_Link/Doc/STRESS_15_CARD_V2_DIFFERENCE_HUNT.md)",
-    "radial_mode": "separate hidden scalar mixing with the SM Higgs through a portal, not the Higgs itself (2026-11-29, chat: 'Separate scalar + mixing'); changes the meaning of chi_lane"
+    "radial_mode": "separate hidden scalar mixing with the SM Higgs through a portal, not the Higgs itself (2026-11-29, chat: 'Separate scalar + mixing'); changes the meaning of chi_lane",
+    "layer23_lane_mode": "heavy radial mode r of chi carries the layer 2-3 lane (2026-11-29, chat: 'Heavy radial mode'), after wave V2-L2 showed a matter bath cannot damp the dilaton"
   },
   "goldstone_portal_note": "core/03_lanes/scalar_tensor/GOLDSTONE_HIGGS_PORTAL_MAP_2026-11-29.md: at tree level v2 is the Higgs-dilaton model plus Weinberg's 2013 Higgs portal with a global U(1); v2 adds no constraint on the mixing angle, m_r or rho0. Delta N_eff < 0.107 (Goldstein & Hill 2026) excludes Weinberg's 0.39; a thermalised Goldstone must decouple above the QCD transition and gives Delta N_eff >= 0.027.",
   "o2_goldstone_note": "Wave V2-GB (core/03_lanes/scalar_tensor/uet_card_v2_goldstone.py): if the radial mode is the 125 GeV Higgs and its visible couplings come from degree-1 masses m ~ phi^(1-n) X^(n/2), BR(r -> Goldstones) = 1 / (1 + R^2 c) with R -> n and c = 0.0128, independent of lambda_chi and rho0. n = 1 gives 0.987; the ATLAS limit 0.107 needs n >= 26. A small lambda_chi alone does not satisfy the LHC limit.",

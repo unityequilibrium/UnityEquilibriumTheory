@@ -3,6 +3,20 @@
 > **Scope:** `docs/topics/0.25_Strategy_Power_Economics`
 > **Purpose:** Record auditable hardening waves for the economic diagnostic lane.
 
+## 2026-11-30 - Wave SC1: layer 3 with a store in each structure (L1)
+
+- Topic 0.22. Code: `core/03_lanes/persistence/uet_store_closure.py`, 63 physics tests, 11 mutations caught. Claim `C_L3_STORE_CLOSURE`.
+- Derived: If every structure lives on its own store (de/dt = c R - P, gone at zero, dividing at E), the steady threshold is R* = P / c for every store size, store-conserving division and uptake noise, the same as the registered 1/(a tau); a larger store gives no advantage under steady supply and is a cost (P + mu e_bar)/c when structures are lost from outside.
+- Limits: Topics 0.22 and 0.25; replaces the birth closure where LT1 found it fails. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-11-30 - Wave RP1: when stores on one pool last together (L1)
+
+- Topic 0.11. Code: `core/03_lanes/persistence/uet_ripening_selection.py`, 50 physics tests, 10 mutations caught. Claim `C_RIPENING_SELECTION`.
+- Derived: For stores living on one closed pool without births, a small difference grows at -c(e) dR*/de with R*(e) = P(e)/c(e): they last together if and only if a bigger store needs a richer pool (P ~ e^p, c ~ e^q: together for p > q, one takes all for p < q).
+- Limits: Topics 0.11 and 0.25, author 2026-11-17 on shared behaviour. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
 ## Entries
 
 ### 2026-08-11 - Book 1 research reset and integrity repair

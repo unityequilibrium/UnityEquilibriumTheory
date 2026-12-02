@@ -1,0 +1,43 @@
+# Topic 0.14 update log
+
+## 2026-12-01 - Wave NV1: what news of a given age is worth to a store (L1)
+
+- Topics 0.14 and 0.24, page R7. Code: `core/03_lanes/observation/uet_news_value.py`, 60 physics tests, 30 mutations caught. Claim `C_NEWS_VALUE`.
+- Derived: square-root bound, date of expiry, harm of believing old news, store law with news, refreshing, agreement expiry.
+- Joins delay (observation layer), burn (store law) and living together (agreements).
+- Field has the parts; no Test Card, no data.
+
+## 2026-12-01 - Wave PS1: the store a boundary holds (L1)
+
+- Topics 0.9 and 0.14, page R6. Code: `core/03_lanes/open_system/uet_pair_store.py`, 82 physics tests, 21 mutations caught. Claim `C_PAIR_STORE`.
+- Derived: boundary stores of a hierarchy, local burn, environment balance, usable part and late message, size in equilibrium, help and harm.
+- Gives the range in which the stores of OS1 and OS2 may be added.
+- Field has the parts; no Test Card, no data.
+
+## 2026-12-01 - Wave OS2: hits that depend on the store, a hit as a meal (L1)
+
+- Topic 0.14, step R5. Code: `core/03_lanes/persistence/uet_store_network.py`, 66 physics tests, 29 mutations caught. Claim `C_L3_STORE_NETWORK`.
+- Derived: balance with E[l(F)]; takers and taken; one pool and one sink keep one type; sink powers; trace as a store; negative heat capacity.
+- Led by an exploration on published salmon means (seen data, no test).
+- Field has the parts; mapping untested; no Test Card.
+
+## 2026-12-01 - Wave OS1: one store law, food and sink in one threshold (L1)
+
+- Topic 0.14, steps R3F and R3G. Code: `core/03_lanes/persistence/uet_one_store.py`, 106 physics tests, 30 mutations caught. Claim `C_L3_ONE_STORE`.
+- Derived: one threshold; earlier store waves as cases; sum of lives; crowd on one sink; own-use ceilings; rows.
+- Scope notes added to C_L3_ENTROPY_DIVIDER and C_L3_ENTROPY_CHAIN (exported work). R3C, R3D noise results and R3E stay L0.
+- Field has the parts; mapping to real systems untested; no Test Card, no data.
+
+## 2026-12-01 - Wave HS1: an occupant of a house that is itself a store (L1)
+
+- Topic 0.14, step R2. Code: `core/03_lanes/persistence/uet_house_store.py`, 134 physics tests, 25 mutations caught. Claim `C_L3_HOUSE_STORE`.
+- Derived: fixed draw on a house store (threshold 1/2 from the risk at birth), rivals, ceiling F + g D, cost of old information.
+- Corrected: above the threshold there are two points where no rival gains alone, not one (sandbox page R2C).
+- Neighbouring results exist in four fields; mapping to real systems untested; no Test Card, no data.
+
+## 2026-11-30 - Wave EQ1: one measure of distance, another of upkeep (L1)
+
+- Topic 0.14. Code: `core/03_lanes/persistence/uet_one_measure.py`, 55 physics tests, 10 mutations caught. Claim `C_ONE_MEASURE`.
+- Derived: The registered layer 3 has an exact distance to balance, V = h(R, R1*) + F_1 h(n_1, n_1*) + sum F_j n_j, whose rate is -(delta + a_1 F_1 n_1*)(R - R1*)^2/R - sum a_j F_j n_j (R_j* - R1*).
+- Limits: Topic 0.14. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.

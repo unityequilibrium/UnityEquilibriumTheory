@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_V2_L2_DILATON_BATH",
+  "claim_id": "C_V2_L2_DILATON_NO_FRICTION",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "runs with a random ratio bath where the shift charge stays within 1e-6 (observed 2e-12 to 4e-9)",
+      "value": "20/20",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "dilaton energy equals Q0^2 F / (2 J) along each run, within 1e-6, while the bath moves it by up to 4 %",
+      "value": "20/20",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "shift-charge error order under RK4 step halving",
+      "value": "4 (ratios 12 to 20 on 3 grids)",
+      "uncertainty": null,
+      "unit": "order"
+    },
+    {
+      "name": "fixed-mass bath: Q(t) - Q(0) = 2 int xi dt within 1e-7",
+      "value": "5/5",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "parametric growth rate at Omega = 2k over eps k / 2, eps = 0.02",
+      "value": 1.0001,
+      "uncertainty": null,
+      "unit": "ratio"
+    },
+    {
+      "name": "energy change after 5 slow cycles (Omega = 0.1 k, eps = 0.05)",
+      "value": 5e-10,
+      "uncertainty": null,
+      "unit": "fraction"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_card_v2_dilaton_bath.py",
+    "commit": "5046db929"
+  },
+  "artifacts": [],
+  "date": "2026-11-29",
+  "note": "Card v2 (parallel card) layer 2, classical, homogeneous fields on a fixed Einstein metric (no expansion), units M = 1. The bath is an external drive xi(t) through a coupling W(q) (AI model); degree-0 W stands for any interaction through field-made masses. v1's ohmic friction (C_L2_FROM_ACTION) comes from a portal linear in phi; v2's dilaton has no such term, so matter made by the fields cannot damp it. Irreversible channels left: fixed masses (strength alpha_DEF = -(lam / 2 sqrt 2) f, C_V2_DE_SLOPE_CHARGE) and parametric resonance at k = m_r / 2 (the dilaton-pair vertex of wave V2-GB, suppressed by X0 / F0). Quantum and thermal loops, expansion and the damping of the heavy ratio mode are not covered. Nearest known theory: shift-symmetric scalars, Higgs-dilaton derivative coupling, Mathieu parametric resonance. Not UET-distinct."
+}
