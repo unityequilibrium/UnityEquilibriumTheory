@@ -1,0 +1,301 @@
+{
+  "schema_version": "uet-calculation-contract-v1",
+  "contract_id": "TOPIC03_T044_SPLIT_DIAGNOSTIC_V1",
+  "profile": "PHYSICAL_COMPARISON",
+  "review": {
+    "status": "INCOMPLETE",
+    "reviewer": "agent:claude-t044-split",
+    "rationale": "Methodological contract for a sandbox diagnostic after Test Card T044 (no claim, no card): splits the T044 chi2 at its published best-fit points. Same data handling as T044.",
+    "coverage_evidence": [
+      "docs/data/external/cosmology/bao_sn/desi_dr2/desi_gaussian_bao_ALL_GCcomb_mean.txt",
+      "docs/data/external/cosmology/bao_sn/desi_dr2/desi_gaussian_bao_ALL_GCcomb_cov.txt",
+      "docs/data/external/cosmology/bao_sn/pantheon_plus/Pantheon+SH0ES.dat",
+      "docs/data/external/cosmology/bao_sn/pantheon_plus/Pantheon+SH0ES_STAT+SYS.cov"
+    ]
+  },
+  "question": "Where does the T044 dchi2 = 112 of holographic dark energy with c = 1 come from: which CMB number, which data set and which redshift band?",
+  "output": {
+    "quantity": "CMB pulls of (R, l_A, omega_b), BAO + SN chi2 at the T044 best fits, distance to z* by redshift band at equal densities",
+    "unit": "1",
+    "domain": "flat FRW with matter, radiation and holographic dark energy; BAO and SN at 0.01 < z < 2.5; CMB background distance priors at z*",
+    "accuracy": "Nelder-Mead profile minima from 2 (3 for free c) starts; DOP853 rtol 1e-10 for Omega_de(ln a); 2000-point Gauss-Legendre distances",
+    "claim_intent": "DIAGNOSTIC"
+  },
+  "model": {
+    "formula_ids": [
+      "UET-HC1-HDE-C1"
+    ],
+    "assumptions": "Flat FRW; matter and radiation conserved separately from the holographic energy rho_de = 3 c^2 M_P^2 / R_h^2 with R_h the future event horizon; c = 1 from wave HC1.",
+    "approximation": "Background only (no perturbations); Hu-Sugiyama z*; massless neutrinos; no dark-energy interaction.",
+    "initial_boundary": "Omega_de(today) = 1 - Omega_m - Omega_r; integrated back to ln a = -20.",
+    "drive_environment": "None.",
+    "parameters": "Omega_m, omega_b, omega_m fitted for LambdaCDM and HDE c = 1; c also fitted for the reported free-c HDE; nuisance c/(H0 r_d) and SN offset profiled analytically."
+  },
+  "data_policy": {
+    "uses_observations": true,
+    "calibration_ids": [],
+    "comparison_ids": [
+      "CHEN2019_DISTANCE_PRIORS_TEX",
+      "DESI_DR2_BAO_MEAN",
+      "DESI_DR2_BAO_COV",
+      "PANTHEON_PLUS_HD",
+      "PANTHEON_PLUS_COV"
+    ],
+    "independent_validation": false,
+    "holdout_policy": "Diagnostic of the completed T044 run; uses the best-fit points of topics/0.3_Cosmology_Hubble_Tension/Result/T044_run_2026-12-02.json; decides nothing."
+  },
+  "observation": {
+    "system_partition": {
+      "role_mode": "RELATIONAL",
+      "accounting_component_id": "system_state",
+      "boundary": "Published distance measurements; values used as released.",
+      "systems": [
+        {
+          "id": "universe",
+          "state": "Homogeneous expansion history",
+          "state_accounting": {
+            "kind": "INDEPENDENT",
+            "state_ids": [
+              "universe.expansion"
+            ],
+            "owner_ids": [],
+            "rule": "One background history per parameter point."
+          }
+        },
+        {
+          "id": "camera",
+          "state": "Survey catalogues",
+          "state_accounting": {
+            "kind": "INDEPENDENT",
+            "state_ids": [
+              "camera.record"
+            ],
+            "owner_ids": [],
+            "rule": "Observer record only."
+          }
+        }
+      ],
+      "couplings": [
+        {
+          "id": "imaging",
+          "source": "universe",
+          "target": "camera",
+          "kind": "DETECTION",
+          "component_id": "detector",
+          "map": "BAO scale and SN light curves as reduced by the collaborations"
+        },
+        {
+          "id": "illumination_backaction",
+          "source": "camera",
+          "target": "universe",
+          "kind": "BACKACTION",
+          "component_id": "detector",
+          "map": "None"
+        }
+      ],
+      "observables": [
+        {
+          "id": "distances",
+          "detector_id": "camera",
+          "target_systems": [
+            "universe"
+          ],
+          "backaction_targets": [
+            "universe"
+          ],
+          "backaction_scope_reason": "Single assessed owner.",
+          "quantity": "D_M/r_d, D_H/r_d, D_V/r_d; corrected SN magnitudes",
+          "readout_map": "released tables; read only",
+          "component_id": "detector"
+        }
+      ]
+    },
+    "source_state": "Large-scale structure and SNe Ia as in the cited releases.",
+    "generated_trace": "Not a UET trace variable.",
+    "carrier": "Light.",
+    "observer_state": "Released likelihood files.",
+    "readout": "BAO distance ratios and SN distance moduli up to an offset.",
+    "backaction": "None.",
+    "frame": "CMB frame redshifts (zHD) as released",
+    "time_convention": "Scale factor a = 1 today",
+    "product_level": "released reduced data (not raw images)",
+    "corrections": [
+      {
+        "id": "published_analysis_upstream",
+        "state": "APPLIED_UPSTREAM",
+        "evidence": "docs/data/external/cosmology/bao_sn/pantheon_plus/Pantheon+SH0ES.dat"
+      }
+    ]
+  },
+  "components": [
+    {
+      "id": "system_state",
+      "group": "system_state",
+      "disposition": "MODELED",
+      "reason": "Holographic background from t044_hde_c1_bao_sn_cmb.py; LambdaCDM from t041.",
+      "evidence": [
+        "topics/0.3_Cosmology_Hubble_Tension/Code/t044_split_cmb_chi2.py",
+        "core/03_lanes/scalar_tensor/t044_hde_c1_bao_sn_cmb.py"
+      ]
+    },
+    {
+      "id": "drive_environment",
+      "group": "drive_environment",
+      "disposition": "NOT_APPLICABLE",
+      "reason": "No drive.",
+      "evidence": []
+    },
+    {
+      "id": "propagation",
+      "group": "propagation",
+      "disposition": "MODELED",
+      "reason": "Comoving distance integral over 1/E(z).",
+      "evidence": [
+        "topics/0.3_Cosmology_Hubble_Tension/Code/t044_split_cmb_chi2.py",
+        "core/03_lanes/scalar_tensor/t044_hde_c1_bao_sn_cmb.py",
+        "core/03_lanes/scalar_tensor/t041_w_of_a_cmb_bao_sn.py"
+      ]
+    },
+    {
+      "id": "frame_time",
+      "group": "frame_time",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Peculiar-velocity and frame corrections applied in the releases.",
+      "evidence": [
+        "docs/data/external/cosmology/bao_sn/pantheon_plus/Pantheon+SH0ES.dat"
+      ]
+    },
+    {
+      "id": "detector",
+      "group": "detector",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Light-curve standardisation and BAO reconstruction applied in the releases.",
+      "evidence": [
+        "docs/data/external/cosmology/bao_sn/desi_dr2/desi_gaussian_bao_ALL_GCcomb_mean.txt",
+        "docs/data/external/cosmology/bao_sn/pantheon_plus/Pantheon+SH0ES.dat"
+      ]
+    },
+    {
+      "id": "processing",
+      "group": "processing",
+      "disposition": "MODELED",
+      "reason": "Pulls, chi2 parts and band integrals at fixed best-fit points; no fit.",
+      "evidence": [
+        "topics/0.3_Cosmology_Hubble_Tension/Code/t044_split_cmb_chi2.py",
+        "core/03_lanes/scalar_tensor/t044_hde_c1_bao_sn_cmb.py",
+        "core/03_lanes/scalar_tensor/t041_w_of_a_cmb_bao_sn.py"
+      ]
+    },
+    {
+      "id": "numerics",
+      "group": "numerics",
+      "disposition": "MODELED",
+      "reason": "DOP853 for Omega_de, Gauss-Legendre distances, Nelder-Mead fits.",
+      "evidence": [
+        "topics/0.3_Cosmology_Hubble_Tension/Code/t044_split_cmb_chi2.py",
+        "core/03_lanes/scalar_tensor/t044_hde_c1_bao_sn_cmb.py",
+        "core/03_lanes/scalar_tensor/t041_w_of_a_cmb_bao_sn.py",
+        "core/03_lanes/scalar_tensor/uet_frw_cmb.py"
+      ]
+    }
+  ],
+  "error_budget": {
+    "unit": "1",
+    "numerical": "Radiation-free limit of the Omega_de path equals the HC1 path (Li 2004 eq. 18) to 1e-11.",
+    "approximation": "Background distance priors stand in for the full CMB likelihood; validated by Chen et al. for wCDM and CPL.",
+    "measurement": "Released covariances (DESI 13 x 13; Pantheon+ STAT+SYS; Chen et al. 3 x 3 from correlation and symmetrised errors).",
+    "systematic": "As in the released covariances.",
+    "omissions": "Pantheon+ rows with zHD <= 0.01 dropped.",
+    "dependence": "BAO, SN and CMB treated as independent.",
+    "acceptance": "Outcome categories fixed in Test Card T044.",
+    "omission_limit": null
+  },
+  "identities": [
+    {
+      "path": "docs/data/external/cosmology/cmb_priors/chen2019/private/distance-priors-2018.tex",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "b63854bd0fd48bd80d6bff224be64b3ab0bb0b8a730486da04bf2fc2883e2888",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "path": "docs/data/external/cosmology/bao_sn/desi_dr2/desi_gaussian_bao_ALL_GCcomb_mean.txt",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/cosmology/bao_sn/desi_dr2/desi_gaussian_bao_ALL_GCcomb_cov.txt",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/cosmology/bao_sn/pantheon_plus/Pantheon+SH0ES.dat",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/cosmology/bao_sn/pantheon_plus/Pantheon+SH0ES_STAT+SYS.cov",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/t044_hde_c1_bao_sn_cmb.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "1e0f464790e6d27b46c0fadd5e041c51538f3b04111f0232fad80406f79293c1",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/t041_w_of_a_cmb_bao_sn.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "87e2383d1f52a313e81fe51454e06c6f63b1017807e322339e4c0b26e3d8d68d",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/uet_frw_cmb.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "32e91b1eb43ab4bee8b4ea12a7ad333a69b0e3506289ddc6cc88f32d9bb1e14e",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/t040_w_of_a_bao_sn.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "db1e1bd9ffc660e1df9a90c1ac19e9a27868a603ec774680d09939d8041abd58",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "topics/0.3_Cosmology_Hubble_Tension/Code/t044_split_cmb_chi2.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "1fd7426a42fbab57c3b7dd6ea9494c51a8c369dd9be285cde4e811bcf15f5c9b",
+      "availability": "REQUIRED"
+    }
+  ],
+  "entrypoints": [
+    "topics/0.3_Cosmology_Hubble_Tension/Code/t044_split_cmb_chi2.py"
+  ],
+  "evidence": [
+    "topics/0.3_Cosmology_Hubble_Tension/Code/t044_split_cmb_chi2.py",
+    "core/03_lanes/scalar_tensor/t044_hde_c1_bao_sn_cmb.py",
+    "core/03_lanes/scalar_tensor/t041_w_of_a_cmb_bao_sn.py",
+    "core/03_lanes/scalar_tensor/uet_frw_cmb.py",
+    "core/03_lanes/scalar_tensor/t040_w_of_a_bao_sn.py",
+    "docs/data/external/cosmology/bao_sn/desi_dr2/desi_gaussian_bao_ALL_GCcomb_mean.txt",
+    "docs/data/external/cosmology/bao_sn/desi_dr2/desi_gaussian_bao_ALL_GCcomb_cov.txt",
+    "docs/data/external/cosmology/bao_sn/pantheon_plus/Pantheon+SH0ES.dat",
+    "docs/data/external/cosmology/bao_sn/pantheon_plus/Pantheon+SH0ES_STAT+SYS.cov"
+  ],
+  "claim_boundary": "Sandbox diagnostic of the T044 FAIL only; no claim, no Test Card. The model form is Li 2004 holographic dark energy.",
+  "next_action": "None; the split is recorded in topic 0.26 page R14."
+}
