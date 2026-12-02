@@ -1,5 +1,12 @@
 # Topic 0.3 update log
 
+## 2026-12-02 - Test Card T044: holographic dark energy with c = 1 is FAILED
+
+- Brief `Doc/PROPOSAL_T044_HDE_C1_2026-12-02.md`; card approved 3ec71784f; run `Result/T044_run_2026-12-02.json`.
+- dchi2 = +112 against LambdaCDM with the CMB (limit 9); CMB part 53 vs 0.6. Free c = 0.69 still 35 worse.
+- BAO + SN alone: c = 1 better than LambdaCDM by 3.4, free c = 0.99.
+- Cause: model form of the holographic family; result `R_T044_HDE_C1`.
+
 ## 2026-11-30 - Wave NM1: traces of energy use are not the missing gravity (L1)
 
 - Topic 0.1. Code: `core/03_lanes/persistence/uet_burn_gravity.py`, 65 physics tests, 10 mutations caught. Claim `C_BURN_GRAVITY`.

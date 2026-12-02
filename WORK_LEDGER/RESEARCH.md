@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 890. Counts describe records, not accomplishments.
+Indexed entries: 891. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-02 | [Test Card T044 run and recorded: holographic dark energy at c = 1 is FAILED](2026/2026-12-02.md#test-card-t044-run-and-recorded-holographic-dark-energy-at-c--1-is-failed) (L193) | research-standards | explicit_stream_and_area |
 | 2026-12-02 | [Test Card T044 drafted: holographic dark energy at c = 1 against BAO, SN and CMB priors](2026/2026-12-02.md#test-card-t044-drafted-holographic-dark-energy-at-c--1-against-bao-sn-and-cmb-priors) (L183) | research-standards | explicit_stream_and_area |
 | 2026-12-02 | [Field map: the c = 1 prediction against published data (theory problem 5)](2026/2026-12-02.md#field-map-the-c--1-prediction-against-published-data-theory-problem-5) (L173) | research-core | explicit_stream_and_area |
 | 2026-12-02 | [Author confirmed: horizon capacity belongs to space of kind 1, matter is kind 2](2026/2026-12-02.md#author-confirmed-horizon-capacity-belongs-to-space-of-kind-1-matter-is-kind-2) (L163) | research-core | explicit_stream_and_area |

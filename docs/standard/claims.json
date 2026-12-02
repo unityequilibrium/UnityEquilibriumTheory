@@ -900,11 +900,12 @@
     {
       "claim_id": "C_HORIZON_CAPACITY_C",
       "statement": "With the author's capacity horizon taken as the future event horizon (holographic dark energy rho_de = 3 c^2 M_P^2/R_h^2, Li 2004), the vacuum energy inside the horizon sphere is c^2 times the black-hole mass of that radius, so the no-collapse bound gives c <= 1, while dR_h/dt = c/sqrt(Omega_de) - 1 and Omega_de -> 1, so the horizon area never falls (the registered horizon ledger) only if c >= 1, the same condition as w >= -1; together c = 1, giving w = -0.891 today at Omega_de = 0.70 and de Sitter later, while c = 0.725 shrinks the horizon already today.",
-      "level": "L1_CONSISTENT",
+      "level": "FAILED",
       "evidence": [
-        "R_HC1_HORIZON_CAPACITY"
+        "R_HC1_HORIZON_CAPACITY",
+        "R_T044_HDE_C1"
       ],
-      "note": "The no-collapse bound counts only the vacuum energy: the author confirmed (chat 2026-12-02) that horizon capacity belongs to space of kind 1 (there before mass) and matter is kind 2 (information), matching CKN's meaning (a cutoff on zero-point modes); counting all energy is not a valid bound for an expanding region (Bousso 2002). Still open: a static-box bound applied to an expanding horizon (Li's step). Exact factor from Li 2004. No external comparison; not UET-distinct."
+      "note": "FAILED in Test Card T044 (2026-12-02): with BAO, SN and the Planck 2018 distance priors c = 1 is 112 worse in chi2 than LambdaCDM; free c (0.69) is still 35 worse, so the holographic model form fails, not only c = 1; late-time data alone prefer c = 1 by 3.4. The derivation (R_HC1_HORIZON_CAPACITY) stands as L1 mathematics. The no-collapse bound counts only the vacuum energy: the author confirmed (chat 2026-12-02) that horizon capacity belongs to space of kind 1 (there before mass) and matter is kind 2 (information), matching CKN's meaning (a cutoff on zero-point modes); counting all energy is not a valid bound for an expanding region (Bousso 2002). Still open: a static-box bound applied to an expanding horizon (Li's step). Exact factor from Li 2004. No external comparison; not UET-distinct."
     },
     {
       "claim_id": "C_BURN_GRAVITY",

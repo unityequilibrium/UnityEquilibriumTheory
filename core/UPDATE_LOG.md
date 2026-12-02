@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-02 - Test Card T044: holographic dark energy with c = 1 is FAILED
+
+- Theory problem 5: the first value fixed by the theory's own principles (c = 1, wave HC1) against DESI DR2 BAO, Pantheon+ and Planck 2018 distance priors.
+- Result: dchi2 = +112 against LambdaCDM (FAIL > 9), 53 from the CMB; free c = 0.69 is still 35 worse. Late-time only: c = 1 better by 3.4.
+- Cause: the holographic model form (Li 2004, AI_FROM_FIELD) cannot fit the CMB angle and late distances together; not UET's core equation.
+- Claim `C_HORIZON_CAPACITY_C` is FAILED; the HC1 derivation stays as L1 mathematics. No rescue started.
+
 ## 2026-12-02 - Wave HC1: the horizon fixes the holographic constant c = 1 (L1)
 
 - Topic 0.26, page R14; theory problem 4. Code: `core/03_lanes/observation/uet_horizon_capacity.py`, 9 physics tests, 8 mutations caught. Claim `C_HORIZON_CAPACITY_C`.

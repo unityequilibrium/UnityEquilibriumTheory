@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1141,
+    "entries": 1142,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 890,
+      "research": 891,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "00cd25e9901aeae8b7f8dff089e1a42ef1713931f22f751d1e3b1b0090f867ea",
-      "entries": 19
+      "sha256": "9e8d0e0959dc784071fd92f06ef4402ee1747d132782084a23bc53563fc2eb91",
+      "entries": 20
     },
     {
       "path": "2026-08-14.md",
@@ -23271,9 +23271,29 @@
       "source": "2026/2026-12-02.md",
       "anchor": "test-card-t044-drafted-holographic-dark-energy-at-c--1-against-bao-sn-and-cmb-priors",
       "start_line": 183,
-      "end_line": 191,
+      "end_line": 192,
       "title": "Test Card T044 drafted: holographic dark energy at c = 1 against BAO, SN and CMB priors",
-      "entry_sha256": "6afabf2dd2c7ae2349d2ab7facb722e6a0fe3909aee6be51bf80324748dec321",
+      "entry_sha256": "f4126e269bf79cdbaec1e06baef47f4dea3b10d5fe6b3bf229bf0c7c166390ff",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#test-card-t044-run-and-recorded-holographic-dark-energy-at-c--1-is-failed",
+      "source": "2026/2026-12-02.md",
+      "anchor": "test-card-t044-run-and-recorded-holographic-dark-energy-at-c--1-is-failed",
+      "start_line": 193,
+      "end_line": 201,
+      "title": "Test Card T044 run and recorded: holographic dark energy at c = 1 is FAILED",
+      "entry_sha256": "beb699092a2ea144106cc5d7deeb5b181afd17d29978d0153a49b7930920bb94",
       "stream": "research",
       "areas": [
         "research-standards"
