@@ -908,6 +908,15 @@
       "note": "FAILED in Test Card T044 (2026-12-02): with BAO, SN and the Planck 2018 distance priors c = 1 is 112 worse in chi2 than LambdaCDM; free c (0.69) is still 35 worse, so the holographic model form fails, not only c = 1; late-time data alone prefer c = 1 by 3.4. The derivation (R_HC1_HORIZON_CAPACITY) stands as L1 mathematics. The no-collapse bound counts only the vacuum energy: the author confirmed (chat 2026-12-02) that horizon capacity belongs to space of kind 1 (there before mass) and matter is kind 2 (information), matching CKN's meaning (a cutoff on zero-point modes); counting all energy is not a valid bound for an expanding region (Bousso 2002). Still open: a static-box bound applied to an expanding horizon (Li's step). Exact factor from Li 2004. No external comparison; not UET-distinct."
     },
     {
+      "claim_id": "C_HORIZON_MODE_COUNT",
+      "statement": "Counted at the author's horizon (the future event horizon) instead of the Hubble radius, the modes that cross the horizon in the late Lambda phase number (2/3pi) ln Q as in Padmanabhan's count, so his relation Lambda L_P^2 = 3 exp(-6 pi N) and its free number are unchanged; but the comoving event horizon shrinks at one unit per unit conformal time and never readmits a mode, so inflation and the radiation era add only (2/3pi) ln(3/2) = 0.086 and (2/3pi) ln 2 = 0.147 instead of 14.9 each, and the three-phase equality behind N = 4 pi is lost.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_MC1_HORIZON_MODE_COUNT"
+      ],
+      "note": "Padmanabhan's sharp three-phase toy universe; the late-phase formula is his. Does not fix N, mu or the inflation scale. Not UET-distinct. Next question it leaves: what, at the author's horizon, would fix the late-phase count."
+    },
+    {
       "claim_id": "C_BURN_GRAVITY",
       "statement": "In general relativity with conserved energy-momentum, energy use moves gravity and adds none: trapped light and its walls have no net stress, escaping light lowers the mass. Streaming light gives a flat rotation curve (v^2 = M/r + 2L) but its share is twice the light-crossing time over the rest-mass burn time, 1.3e-8 for solar mass-to-light at 30 kpc, and no slower carrier helps. Burning lowers the late expansion for the same early universe, the wrong sign and at most 3e-6 against the needed 7e-2. Traces of conserved energy use therefore answer neither 0.1, 0.15 nor 0.3.",
       "level": "L1_CONSISTENT",

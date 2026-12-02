@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-02 - Wave MC1: counting modes at the author's horizon (L1)
+
+- Topic 0.26, page R14; theory problem 4. Code: `core/03_lanes/observation/uet_horizon_mode_count.py`, 9 physics tests, 7 of 8 mutations caught. Claim `C_HORIZON_MODE_COUNT`.
+- Derived: the comoving event horizon shrinks one unit per unit conformal time and never readmits a mode; per phase it is crossed by 0.086, 0.147 and 14.9 modes, against 14.9 each at the Hubble radius.
+- Padmanabhan's Lambda formula and its free number are unchanged; his three-phase equality (the reason for N = 4 pi) does not hold at the author's horizon.
+- Negative for the hope that the author's horizon removes the free number; no card.
+
 ## 2026-12-02 - Test Card T044: holographic dark energy with c = 1 is FAILED
 
 - Theory problem 5: the first value fixed by the theory's own principles (c = 1, wave HC1) against DESI DR2 BAO, Pantheon+ and Planck 2018 distance priors.

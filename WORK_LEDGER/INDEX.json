@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1147,
+    "entries": 1148,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 896,
+      "research": 897,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "663030a096a979c91289a286e1addbae7f61ae348c3ad836a501ce6034a4e6aa",
-      "entries": 25
+      "sha256": "f023fa7f1981bd197ca9cb25abd33a8ce8d6997d62fc250ff1b41015678587cb",
+      "entries": 26
     },
     {
       "path": "2026-08-14.md",
@@ -23391,12 +23391,32 @@
       "source": "2026/2026-12-02.md",
       "anchor": "reading-padmanabhans-mode-count-and-holographic-equipartition",
       "start_line": 243,
-      "end_line": 251,
+      "end_line": 252,
       "title": "Reading: Padmanabhan's mode count and holographic equipartition",
-      "entry_sha256": "37fbe1fa26033b4cd1b2ff84a6cb49aa1b8c085c43abd7d114dc2780cc678d4c",
+      "entry_sha256": "7db92791816a2c48d9473ad9b82ca84d7193ca38e029c09c0062812a65356743",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#wave-mc1-padmanabhans-mode-count-at-the-authors-horizon-l1",
+      "source": "2026/2026-12-02.md",
+      "anchor": "wave-mc1-padmanabhans-mode-count-at-the-authors-horizon-l1",
+      "start_line": 253,
+      "end_line": 261,
+      "title": "Wave MC1: Padmanabhan's mode count at the author's horizon (L1)",
+      "entry_sha256": "4174cb18eba9977a79c93fabf1791f94559b2bb36e03c0caf8ad6dc9037181f4",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"
