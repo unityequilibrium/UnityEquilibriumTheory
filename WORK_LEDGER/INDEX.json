@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1134,
+    "entries": 1135,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 883,
+      "research": 884,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "0de11a23ad7406b355945718fe8c652d4d515c5c16765967dded70e7b99517e1",
-      "entries": 12
+      "sha256": "08ed1825d0d61d5b5a243e6695296e8290183dc09e9e31432fe91e760159cc6f",
+      "entries": 13
     },
     {
       "path": "2026-08-14.md",
@@ -23131,9 +23131,29 @@
       "source": "2026/2026-12-02.md",
       "anchor": "wave-hb1-when-a-new-house-is-born-registered-at-l1",
       "start_line": 113,
-      "end_line": 121,
+      "end_line": 122,
       "title": "Wave HB1: when a new house is born, registered at L1",
-      "entry_sha256": "cf897196ebe97c08e6c239ef41829000f33e8c09ccee3d41ec3a5f4ab90e4b77",
+      "entry_sha256": "a60444b9fae5b1a79394bdbe288a561a16cf6b5e95b877545dc3a504ee336c3b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#reading-r14-horizon-capacity-and-the-size-of-the-vacuum-energy-theory-problem-4",
+      "source": "2026/2026-12-02.md",
+      "anchor": "reading-r14-horizon-capacity-and-the-size-of-the-vacuum-energy-theory-problem-4",
+      "start_line": 123,
+      "end_line": 131,
+      "title": "Reading R14: horizon capacity and the size of the vacuum energy (theory problem 4)",
+      "entry_sha256": "99d665f468f15bd9eea07357bf607d3a9f608234206525608c850c25e34838d7",
       "stream": "research",
       "areas": [
         "research-core"
