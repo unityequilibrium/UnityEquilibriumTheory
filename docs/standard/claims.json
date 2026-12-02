@@ -1015,6 +1015,15 @@
       "note": "Topic 0.26, page R11 sections 10-11. The author chose 'frame' = the limits a thing lives under (chat 2026-12-02); reading a frame as a sharp partition of microstates (the states a thing can tell apart) is AI. Classical, discrete states; reading cost from Landauer's bound, not a device model; a frame's running cost beyond reading and reset is not counted. Field: Jaynes 1992 The Gibbs Paradox sections 3-5 and Sagawa and Ueda 2008 (0710.0956 eq. 12) and 2009 (0809.4098 eqs. 2-4), read through a summarising tool; Esposito and Van den Broeck 2011 (abstract). All results are known; this is the store law reproducing them, not a prediction. Not UET-distinct."
     },
     {
+      "claim_id": "C_HEAT_REVERSAL",
+      "statement": "Two parts that start in their own Gibbs states but know each other (mutual information I) obey beta_A Q_A + beta_B Q_B = dI + D_A + D_B under any global unitary, the D being the stores by which each part leaves its start. With energy kept, heat can run from the cold part to the hot one only by using up knowledge, and at most -dI/(beta_cold - beta_hot); the bound is reached when neither part leaves its Gibbs state. Classical knowledge does it too. At Micadei's spin temperatures (4.30 and 3.66 peV) that is 24.6 peV per nat.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_HR1_HEAT_REVERSAL"
+      ],
+      "note": "Topic 0.26, page R11 section 12. Mapping 'two things that know each other' = mutual information and 'opposite arrow' = heat into the hot side is AI. Closed pairs under one global unitary, both parts starting in their own Gibbs states; no bath, no time scale (how long a reversal lasts is not derived); says nothing on whether large opposite-arrow regions survive (Schulman 1999 cond-mat/9911101 read in full: weak coupling keeps both arrows; Kupervasser, Nikolic and Zlatic 1011.4173 abstract: decay to one arrow). Field: Micadei et al. 2019 Nat. Commun. 10:2456 eqs. 2 and 5 (read from the text), Partovi 2008 and Jennings and Rudolph 2010 (abstracts). All results are known; this is the store ledger of FR1 reproducing them, not a prediction. Not UET-distinct."
+    },
+    {
       "claim_id": "C_TRACE_IN_CLOSED_ACTION",
       "statement": "In one closed action (a writer, a shared medium made by mass, a later system) the author's trace has all five properties he asked for: the energy a system uses is written into the medium at the impedance rate Gamma = Z / M1 with total energy conserved, it reaches a later system only after d / c, reading it does not push the writer before the round trip 2 d / c, and against a thermal background only r(x) = ln(1 + x) / x of the Landauer count x / ln 2 of written bits is readable (x = E / k_B T).",
       "level": "L1_CONSISTENT",

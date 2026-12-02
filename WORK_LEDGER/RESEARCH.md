@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 879. Counts describe records, not accomplishments.
+Indexed entries: 880. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-02 | [Wave HR1: knowledge two things share can run heat backwards, registered at L1](2026/2026-12-02.md#wave-hr1-knowledge-two-things-share-can-run-heat-backwards-registered-at-l1) (L83) | research-core | explicit_stream_and_area |
 | 2026-12-02 | [Wave FR1: the store a frame counts, registered at L1](2026/2026-12-02.md#wave-fr1-the-store-a-frame-counts-registered-at-l1) (L73) | research-core | explicit_stream_and_area |
 | 2026-12-02 | [R11: frame and store, field reading](2026/2026-12-02.md#r11-frame-and-store-field-reading) (L63) | research-core | explicit_stream_and_area |
 | 2026-12-02 | [R11: the author's 'frame' means constraints](2026/2026-12-02.md#r11-the-authors-frame-means-constraints) (L53) | research-core | explicit_stream_and_area |

@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-02 - Wave HR1: knowledge two things share can run heat backwards, and how far (L1)
+
+- Topic 0.26, page R11 section 12. Code: `core/03_lanes/observation/uet_heat_reversal.py`, 9 physics tests, 8 mutations caught. Claim `C_HEAT_REVERSAL`.
+- Derived: beta_A Q_A + beta_B Q_B = dI + D_A + D_B; heat cold to hot only by using up I, at most -dI/(beta_cold - beta_hot); bound reachable; classical knowledge works too.
+- Joins the author's conflicting frames to the direction of time: a local backward arrow is paid from the frame store of FR1.
+- Field has it (Micadei 2019 eq. 5; Partovi 2008); Schulman dispute on large opposite-arrow regions untouched; no card.
+
 ## 2026-12-02 - Wave FR1: the store a frame can count, and the price of widening it (L1)
 
 - Topic 0.26, page R11 sections 10-11. Code: `core/03_lanes/observation/uet_frame_store.py`, 13 physics tests, 16 mutations caught. Claim `C_FRAME_STORE`.

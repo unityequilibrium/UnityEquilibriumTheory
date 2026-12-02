@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1130,
+    "entries": 1131,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 879,
+      "research": 880,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "173200a3a5e8a40d4b60f1307c0a24c685e30d1b467d30fec43cb686fc215f32",
-      "entries": 8
+      "sha256": "fd4ea95a9ea5a927821a236f71aca5e9be16b73d83d395fe2d08e8eabdfc1045",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -23051,9 +23051,29 @@
       "source": "2026/2026-12-02.md",
       "anchor": "wave-fr1-the-store-a-frame-counts-registered-at-l1",
       "start_line": 73,
-      "end_line": 81,
+      "end_line": 82,
       "title": "Wave FR1: the store a frame counts, registered at L1",
-      "entry_sha256": "145984d3a7a2f447a9657be982563147ea0c68751202ef3233b51dd825fd5f09",
+      "entry_sha256": "9d72850413a4f2b083917537779c6028e64ef861847d832901d1062bd3eb0bfe",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#wave-hr1-knowledge-two-things-share-can-run-heat-backwards-registered-at-l1",
+      "source": "2026/2026-12-02.md",
+      "anchor": "wave-hr1-knowledge-two-things-share-can-run-heat-backwards-registered-at-l1",
+      "start_line": 83,
+      "end_line": 91,
+      "title": "Wave HR1: knowledge two things share can run heat backwards, registered at L1",
+      "entry_sha256": "50804798c382ea048d28e7f4680ae106029ba8e52ccb79584d897bbb0f558f75",
       "stream": "research",
       "areas": [
         "research-core"

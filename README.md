@@ -4,7 +4,7 @@
 >
 > The Thai and English files have the same content. Edit both together.
 
-![Evidence](https://img.shields.io/badge/claims-86_L1_·_25_L2_·_6_FAILED-blue)
+![Evidence](https://img.shields.io/badge/claims-87_L1_·_25_L2_·_6_FAILED-blue)
 ![Topics](https://img.shields.io/badge/topics-6_research_·_13_future_concepts-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
