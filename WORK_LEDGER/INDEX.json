@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1123,
+    "entries": 1124,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 872,
+      "research": 873,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "ea04a2653f4afdbe513a4227a11f02e7c361ef56ff168c476d9a0c8fe9b5772c",
-      "entries": 1
+      "sha256": "a548131a041addb224a53f991d3d3018c62d18ad49a2e4f490fdbfbab37a07ae",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -22911,9 +22911,29 @@
       "source": "2026/2026-12-02.md",
       "anchor": "stop-the-starvation-card-line-review-direction",
       "start_line": 3,
-      "end_line": 11,
+      "end_line": 12,
       "title": "Stop the starvation card line, review direction",
-      "entry_sha256": "c367ce93866db9f3894ff6eda24859812e7a2df40b9be063e4b7f500a2a8b53f",
+      "entry_sha256": "606610c7c1651da4d305c2da4b976dd51635746e8a5ac15e89bd84aabde5d0d8",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#r11-field-map-where-the-direction-of-time-comes-from",
+      "source": "2026/2026-12-02.md",
+      "anchor": "r11-field-map-where-the-direction-of-time-comes-from",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "R11: field map, where the direction of time comes from",
+      "entry_sha256": "8538f5065f0ad515c5f2b6556955848feeba97895738ef0f128f38ff2ccff15e",
       "stream": "research",
       "areas": [
         "research-core"
