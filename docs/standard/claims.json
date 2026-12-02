@@ -1006,6 +1006,15 @@
       "note": "Topic 0.26, page R11. One hot side and one memory temperature; the memory fades in contact with one bath; fading checked for a two-level memory. Rovelli's energy dE is his model input, the store law does not set it. Agreement with Rovelli 2022 eq. (6) is an algebraic identity (entropy produced = Carnot share / Tm), a re-reading, not a prediction. Field: Rovelli 2022 (read in part), Esposito and Van den Broeck 2011 (abstract), Clausius. Does not say why the past had the temperature difference (expansion faster than equilibration, open in the field) nor what time is. Reading a trace as a store is AI. Not UET-distinct."
     },
     {
+      "claim_id": "C_FRAME_STORE",
+      "statement": "A thing that can tell apart only the cells of its frame counts the store T D(P || Q) of the cell weights. A finer frame counts at least as much, so two frames on the same matter can count different stores. Two gases mixing give Jaynes' W = T dS to the frame that tells them apart and zero to the frame that cannot (1.73 kJ per mole, half and half, at 300 K). A reading widens the frame and adds T I(X;M) on average (a Szilard box read with error eps gives T[ln 2 - h(eps)] by an explicit piston). Resetting the memory costs at least T H(M), so a read-and-reset cycle falls short by T H(M|X) and breaks even only for an exact reading.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_FR1_FRAME_STORE"
+      ],
+      "note": "Topic 0.26, page R11 sections 10-11. The author chose 'frame' = the limits a thing lives under (chat 2026-12-02); reading a frame as a sharp partition of microstates (the states a thing can tell apart) is AI. Classical, discrete states; reading cost from Landauer's bound, not a device model; a frame's running cost beyond reading and reset is not counted. Field: Jaynes 1992 The Gibbs Paradox sections 3-5 and Sagawa and Ueda 2008 (0710.0956 eq. 12) and 2009 (0809.4098 eqs. 2-4), read through a summarising tool; Esposito and Van den Broeck 2011 (abstract). All results are known; this is the store law reproducing them, not a prediction. Not UET-distinct."
+    },
+    {
       "claim_id": "C_TRACE_IN_CLOSED_ACTION",
       "statement": "In one closed action (a writer, a shared medium made by mass, a later system) the author's trace has all five properties he asked for: the energy a system uses is written into the medium at the impedance rate Gamma = Z / M1 with total energy conserved, it reaches a later system only after d / c, reading it does not push the writer before the round trip 2 d / c, and against a thermal background only r(x) = ln(1 + x) / x of the Landauer count x / ln 2 of written bits is readable (x = E / k_B T).",
       "level": "L1_CONSISTENT",

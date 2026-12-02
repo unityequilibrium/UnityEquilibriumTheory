@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1129,
+    "entries": 1130,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 878,
+      "research": 879,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "ba7bc9d50b52f8b11b2181453f5578afc2aa285c115f8b4cf6ad9d6827d93c1b",
-      "entries": 7
+      "sha256": "173200a3a5e8a40d4b60f1307c0a24c685e30d1b467d30fec43cb686fc215f32",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -23031,9 +23031,29 @@
       "source": "2026/2026-12-02.md",
       "anchor": "r11-frame-and-store-field-reading",
       "start_line": 63,
-      "end_line": 71,
+      "end_line": 72,
       "title": "R11: frame and store, field reading",
-      "entry_sha256": "7813c0ae1625e27a0978511e6ecdae70fe56ae149f15bc8a3a4224b67daa8079",
+      "entry_sha256": "674c84643e2b98f7a67ec8d9e45e2e6ce46b8117294530eb03e21267528fa009",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#wave-fr1-the-store-a-frame-counts-registered-at-l1",
+      "source": "2026/2026-12-02.md",
+      "anchor": "wave-fr1-the-store-a-frame-counts-registered-at-l1",
+      "start_line": 73,
+      "end_line": 81,
+      "title": "Wave FR1: the store a frame counts, registered at L1",
+      "entry_sha256": "145984d3a7a2f447a9657be982563147ea0c68751202ef3233b51dd825fd5f09",
       "stream": "research",
       "areas": [
         "research-core"

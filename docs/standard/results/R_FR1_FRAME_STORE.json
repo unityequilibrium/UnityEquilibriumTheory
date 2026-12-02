@@ -1,0 +1,46 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_FR1_FRAME_STORE",
+  "claim_id": "C_FRAME_STORE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "work one mole of two gases (half and half, 300 K) can give to the frame that tells them apart",
+      "value": 1728.94,
+      "uncertainty": null,
+      "unit": "J"
+    },
+    {
+      "name": "same, to the frame that cannot tell them apart",
+      "value": 0,
+      "uncertainty": null,
+      "unit": "J"
+    },
+    {
+      "name": "shortfall of a read-and-reset cycle over T",
+      "value": "H(M|X)",
+      "uncertainty": null,
+      "unit": "nat"
+    },
+    {
+      "name": "physics tests",
+      "value": 13,
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "code mutations caught",
+      "value": "16 of 16",
+      "uncertainty": null,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_frame_store.py",
+    "commit": "b5b59d54d955083a9b623bc54985c63bd75018b2"
+  },
+  "artifacts": [],
+  "date": "2026-12-02",
+  "note": "Topic 0.26, page R11 sections 10-11. The author chose 'frame' = the limits a thing lives under (chat 2026-12-02); reading a frame as a sharp partition of microstates (the states a thing can tell apart) is AI. Classical, discrete states; reading cost from Landauer's bound, not a device model; a frame's running cost beyond reading and reset is not counted. Field: Jaynes 1992 The Gibbs Paradox sections 3-5 and Sagawa and Ueda 2008 (0710.0956 eq. 12) and 2009 (0809.4098 eqs. 2-4), read through a summarising tool; Esposito and Van den Broeck 2011 (abstract). All results are known; this is the store law reproducing them, not a prediction. Not UET-distinct."
+}
