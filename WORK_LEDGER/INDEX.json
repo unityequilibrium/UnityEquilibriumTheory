@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1128,
+    "entries": 1129,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 877,
+      "research": 878,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "b2d8b80f42a540d7b920baf5f04b08343fd10187e92de8e72bab97e849056cdc",
-      "entries": 6
+      "sha256": "ba7bc9d50b52f8b11b2181453f5578afc2aa285c115f8b4cf6ad9d6827d93c1b",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -23011,9 +23011,29 @@
       "source": "2026/2026-12-02.md",
       "anchor": "r11-the-authors-frame-means-constraints",
       "start_line": 53,
-      "end_line": 61,
+      "end_line": 62,
       "title": "R11: the author's 'frame' means constraints",
-      "entry_sha256": "2e0faeb31c05c08901c957ce008c9c0e3f7d34b3b84a94daf0757c3c06676355",
+      "entry_sha256": "c398587819b84ebfdbeb5606db4ce5675279eb1d90f5b047a309e4ba6231941c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#r11-frame-and-store-field-reading",
+      "source": "2026/2026-12-02.md",
+      "anchor": "r11-frame-and-store-field-reading",
+      "start_line": 63,
+      "end_line": 71,
+      "title": "R11: frame and store, field reading",
+      "entry_sha256": "7813c0ae1625e27a0978511e6ecdae70fe56ae149f15bc8a3a4224b67daa8079",
       "stream": "research",
       "areas": [
         "research-core"
