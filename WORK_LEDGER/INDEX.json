@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1127,
+    "entries": 1128,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 876,
+      "research": 877,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "f3fd938511447de290915832a99e741433291e99bc14a5a7928518b3a5d7a9e6",
-      "entries": 5
+      "sha256": "b2d8b80f42a540d7b920baf5f04b08343fd10187e92de8e72bab97e849056cdc",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -22991,9 +22991,29 @@
       "source": "2026/2026-12-02.md",
       "anchor": "wave-tr1-trace-store-registered-at-l1",
       "start_line": 43,
-      "end_line": 51,
+      "end_line": 52,
       "title": "Wave TR1: trace store registered at L1",
-      "entry_sha256": "ea099c30fbe1a286c49b31ad88bc6e5e683a62448ed8597da15af7ecfcc19989",
+      "entry_sha256": "a6c4abf0aea8deef245648f90564298dc78e063019d129811fae65bce1467414",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#r11-the-authors-frame-means-constraints",
+      "source": "2026/2026-12-02.md",
+      "anchor": "r11-the-authors-frame-means-constraints",
+      "start_line": 53,
+      "end_line": 61,
+      "title": "R11: the author's 'frame' means constraints",
+      "entry_sha256": "2e0faeb31c05c08901c957ce008c9c0e3f7d34b3b84a94daf0757c3c06676355",
       "stream": "research",
       "areas": [
         "research-core"

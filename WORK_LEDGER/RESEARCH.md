@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 876. Counts describe records, not accomplishments.
+Indexed entries: 877. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-02 | [R11: the author's 'frame' means constraints](2026/2026-12-02.md#r11-the-authors-frame-means-constraints) (L53) | research-core | explicit_stream_and_area |
 | 2026-12-02 | [Wave TR1: trace store registered at L1](2026/2026-12-02.md#wave-tr1-trace-store-registered-at-l1) (L43) | research-core | explicit_stream_and_area |
 | 2026-12-02 | [R11: the trace ceiling from the store law](2026/2026-12-02.md#r11-the-trace-ceiling-from-the-store-law) (L33) | research-core | explicit_stream_and_area |
 | 2026-12-02 | [R11 loop checked step by step](2026/2026-12-02.md#r11-loop-checked-step-by-step) (L23) | research-core | explicit_stream_and_area |
