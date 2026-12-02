@@ -1,7 +1,7 @@
 # 0.26 กรอบการเคลื่อนที่ของจักรวาล (Cosmic Dynamic Frame)
 
 > **สถานะ:** โฟลเดอร์โจทย์ คืนมา 2026-11-29 ตามคำสั่งผู้เขียน ยังไม่มีงานตาม Standard v2 ไม่มี claim
-> Wave 2026-12-02: TR1 (`C_TRACE_STORE`, L1) FR1 (`C_FRAME_STORE`, L1) และ HR1 (`C_HEAT_REVERSAL`, L1) ดู `Doc/R11*`
+> Wave 2026-12-02: TR1 (`C_TRACE_STORE`, L1) FR1 (`C_FRAME_STORE`, L1) HR1 (`C_HEAT_REVERSAL`, L1) และ MB1 (`C_MOTION_STORE`, L1, ดู `Doc/R12*`) ดู `Doc/R11*`
 > โจทย์และสรุปในหน้านี้ AI เขียนจากชื่อหัวข้อและงานเดิม ผู้เขียนแก้ได้ทุกข้อ
 
 ## โจทย์

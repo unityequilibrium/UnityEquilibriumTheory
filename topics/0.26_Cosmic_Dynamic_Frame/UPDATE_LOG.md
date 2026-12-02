@@ -1,5 +1,12 @@
 # 0.26 update log
 
+## 2026-12-02 - Wave MB1: when motion turns into burning (L1)
+
+- Topic 0.26, page R12; theory problem 1. Code: `core/03_lanes/observation/uet_motion_store.py`, 10 physics tests, 10 mutations caught. Claim `C_MOTION_STORE`.
+- Derived: W - dF = T D + T Sigma; Gamma * duration >> 1 spends ~1/duration (Sivak-Crooks), ~1 burns at once, << 1 keeps a store; freeze-out keeps neutrons.
+- Joins 'nothing stands still' to 'must burn': motion faster than relaxation leaves the fuel (R11 loop).
+- Field has it (Sivak and Crooks 2012; Grohs and Fuller 2023); model n/p 0.219 overshoots the source's 1/6 (smooth freeze, no decay); no card.
+
 ## 2026-12-02 - Wave HR1: knowledge two things share can run heat backwards, and how far (L1)
 
 - Topic 0.26, page R11 section 12. Code: `core/03_lanes/observation/uet_heat_reversal.py`, 9 physics tests, 8 mutations caught. Claim `C_HEAT_REVERSAL`.

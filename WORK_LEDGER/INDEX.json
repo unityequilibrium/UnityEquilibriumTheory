@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 95,
-    "entries": 1131,
+    "entries": 1132,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 880,
+      "research": 881,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -490,8 +490,8 @@
     },
     {
       "path": "2026/2026-12-02.md",
-      "sha256": "fd4ea95a9ea5a927821a236f71aca5e9be16b73d83d395fe2d08e8eabdfc1045",
-      "entries": 9
+      "sha256": "61ccc0f3d589998a4b7d660da82c513503f52e09afb7999b0b2abb60068a0ab1",
+      "entries": 10
     },
     {
       "path": "2026-08-14.md",
@@ -23071,9 +23071,29 @@
       "source": "2026/2026-12-02.md",
       "anchor": "wave-hr1-knowledge-two-things-share-can-run-heat-backwards-registered-at-l1",
       "start_line": 83,
-      "end_line": 91,
+      "end_line": 92,
       "title": "Wave HR1: knowledge two things share can run heat backwards, registered at L1",
-      "entry_sha256": "50804798c382ea048d28e7f4680ae106029ba8e52ccb79584d897bbb0f558f75",
+      "entry_sha256": "52ff5c3a07678adaa7cf5560ccafa4acc2a9521eb0de8af87dd5dd25fc0871df",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#wave-mb1-when-motion-turns-into-burning-registered-at-l1",
+      "source": "2026/2026-12-02.md",
+      "anchor": "wave-mb1-when-motion-turns-into-burning-registered-at-l1",
+      "start_line": 93,
+      "end_line": 101,
+      "title": "Wave MB1: when motion turns into burning, registered at L1",
+      "entry_sha256": "286a4719732b8a0a8d90b36714d0cfe691ace954163e6367555dc20c38456ae5",
       "stream": "research",
       "areas": [
         "research-core"

@@ -1024,6 +1024,15 @@
       "note": "Topic 0.26, page R11 section 12. Mapping 'two things that know each other' = mutual information and 'opposite arrow' = heat into the hot side is AI. Closed pairs under one global unitary, both parts starting in their own Gibbs states; no bath, no time scale (how long a reversal lasts is not derived); says nothing on whether large opposite-arrow regions survive (Schulman 1999 cond-mat/9911101 read in full: weak coupling keeps both arrows; Kupervasser, Nikolic and Zlatic 1011.4173 abstract: decay to one arrow). Field: Micadei et al. 2019 Nat. Commun. 10:2456 eqs. 2 and 5 (read from the text), Partovi 2008 and Jennings and Rudolph 2010 (abstracts). All results are known; this is the store ledger of FR1 reproducing them, not a prediction. Not UET-distinct."
     },
     {
+      "claim_id": "C_MOTION_STORE",
+      "statement": "When a thing's surroundings change while its insides relax at rate Gamma, the work beyond the free-energy change splits exactly into a store left over (T D) and what is burned (T Sigma). One number, Gamma times the time of the change, sets the share: much above 1 almost nothing is spent and the excess falls as 1/duration with Sivak and Crooks' friction T tau Fisher (tau = 1/Gamma); near 1 much is burned at once; much below 1 nothing is burned and the excess stays as store. A falling temperature with Gamma/H ~ T^3 freezes the neutron share above equilibrium and keeps a store. Motion is not burning; motion faster than relaxation is what leaves something to burn.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_MB1_MOTION_STORE"
+      ],
+      "note": "Topic 0.26, page R12; theory problem 1 of core/MAIN_LOGIC_DRAFT.md. One two-state thing, one temperature during a change, Markov relaxation with one rate; mapping 'motion of the surroundings = change of eps or T' is AI. Freeze-out with Gamma/H = (T/T_f)^3 and T_f = 0.7 MeV is an AI choice from the source's numbers; it freezes n/p at 0.219, above the source's 1/6, because the freeze is smooth (the source says it plays out over hundreds of Hubble times); neutron decay is left out; T_f was not tuned to hit 1/6. The hydrogen left for stars comes from the nuclear freeze-out, not computed here. Field: Sivak and Crooks 2012 PRL 108:190602 eq. 13; Grohs and Fuller 2023 (2301.12299) on weak freeze-out and Yp; both read through a text tool; Esposito and Van den Broeck 2011 (abstract). All known; not a prediction. Not UET-distinct."
+    },
+    {
       "claim_id": "C_TRACE_IN_CLOSED_ACTION",
       "statement": "In one closed action (a writer, a shared medium made by mass, a later system) the author's trace has all five properties he asked for: the energy a system uses is written into the medium at the impedance rate Gamma = Z / M1 with total energy conserved, it reaches a later system only after d / c, reading it does not push the writer before the round trip 2 d / c, and against a thermal background only r(x) = ln(1 + x) / x of the Landauer count x / ln 2 of written bits is readable (x = E / k_B T).",
       "level": "L1_CONSISTENT",

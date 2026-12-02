@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_MB1_MOTION_STORE",
+  "claim_id": "C_MOTION_STORE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "largest gap in W - dF = T D + T Sigma over random protocols",
+      "value": "below 1e-9 relative (test tolerance)",
+      "uncertainty": null,
+      "unit": "ratio"
+    },
+    {
+      "name": "slow limit: excess work times duration against Sivak-Crooks integral, duration 1000/Gamma",
+      "value": "within 1e-3 relative",
+      "uncertainty": null,
+      "unit": "ratio"
+    },
+    {
+      "name": "share burned at once, ramp with Gamma * duration = 1",
+      "value": 0.46,
+      "uncertainty": null,
+      "unit": "ratio"
+    },
+    {
+      "name": "frozen n/p in this model (T_f = 0.7 MeV, Gamma/H ~ T^3, no neutron decay)",
+      "value": 0.219,
+      "uncertainty": null,
+      "unit": "ratio"
+    },
+    {
+      "name": "equilibrium n/p at 0.7 MeV (source: about 1/6)",
+      "value": 0.1577,
+      "uncertainty": null,
+      "unit": "ratio"
+    },
+    {
+      "name": "store kept per nucleon at 0.1 MeV in this model",
+      "value": 0.185,
+      "uncertainty": null,
+      "unit": "MeV"
+    },
+    {
+      "name": "physics tests",
+      "value": 10,
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "code mutations caught",
+      "value": "10 of 10 (one caught after a test fix)",
+      "uncertainty": null,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_motion_store.py",
+    "commit": "4a10fdb668f4f9b7933a7f255e8f2eca4df167b6"
+  },
+  "artifacts": [],
+  "date": "2026-12-02",
+  "note": "Topic 0.26, page R12; theory problem 1 of core/MAIN_LOGIC_DRAFT.md. One two-state thing, one temperature during a change, Markov relaxation with one rate; mapping 'motion of the surroundings = change of eps or T' is AI. Freeze-out with Gamma/H = (T/T_f)^3 and T_f = 0.7 MeV is an AI choice from the source's numbers; it freezes n/p at 0.219, above the source's 1/6, because the freeze is smooth (the source says it plays out over hundreds of Hubble times); neutron decay is left out; T_f was not tuned to hit 1/6. The hydrogen left for stars comes from the nuclear freeze-out, not computed here. Field: Sivak and Crooks 2012 PRL 108:190602 eq. 13; Grohs and Fuller 2023 (2301.12299) on weak freeze-out and Yp; both read through a text tool; Esposito and Van den Broeck 2011 (abstract). All known; not a prediction. Not UET-distinct."
+}
