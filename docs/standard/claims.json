@@ -1033,6 +1033,15 @@
       "note": "Topic 0.26, page R12; theory problem 1 of core/MAIN_LOGIC_DRAFT.md. One two-state thing, one temperature during a change, Markov relaxation with one rate; mapping 'motion of the surroundings = change of eps or T' is AI. Freeze-out with Gamma/H = (T/T_f)^3 and T_f = 0.7 MeV is an AI choice from the source's numbers; it freezes n/p at 0.219, above the source's 1/6, because the freeze is smooth (the source says it plays out over hundreds of Hubble times); neutron decay is left out; T_f was not tuned to hit 1/6. The hydrogen left for stars comes from the nuclear freeze-out, not computed here. Field: Sivak and Crooks 2012 PRL 108:190602 eq. 13; Grohs and Fuller 2023 (2301.12299) on weak freeze-out and Yp; both read through a text tool; Esposito and Van den Broeck 2011 (abstract). All known; not a prediction. Not UET-distinct."
     },
     {
+      "claim_id": "C_HOUSE_BIRTH",
+      "statement": "In a fluid layer heated from below (Lorenz 1963 truncation), a ripple fed by the heat flowing through grows once feeding beats fading, at Ra/Ra_c = 1 exactly; below it every ripple fades. The born rolls carry Nu = 1 + 2(r-1)/r times the conducted heat, so the new house raises the energy flowing through (the author's behaviour) and the entropy made with it; just above birth the roll strength grows as (r-1)^(1/2) and the extra heat as (r-1). Ra_c = 27 pi^4/4 = 657.51 for free walls comes from minimising over roll shape, and the steady rolls end at r = 470/19.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_HB1_HOUSE_BIRTH"
+      ],
+      "note": "Topic 0.14 with 0.26, page R13; theory problem 3 of core/MAIN_LOGIC_DRAFT.md. Lorenz 1963 three-mode free-free truncation (read through a text tool), valid only slightly above onset; Ra_c values 1707.76 / 1100.65 / 657.51 from web summaries and Hebert et al. 2010 abstract. Nu = 1 + 2Z/r derived by AI from Lorenz's temperature expansion. Mapping 'house = roll, birth = onset, behaviour = heat through' is AI. The dispute over whether the most-burning state is chosen (Endres 2017 yes; Meysman and Bruers 2010 no in food webs; Volk and Pauluis 2010) is read, not settled. All results are known; not a prediction. Not UET-distinct."
+    },
+    {
       "claim_id": "C_TRACE_IN_CLOSED_ACTION",
       "statement": "In one closed action (a writer, a shared medium made by mass, a later system) the author's trace has all five properties he asked for: the energy a system uses is written into the medium at the impedance rate Gamma = Z / M1 with total energy conserved, it reaches a later system only after d / c, reading it does not push the writer before the round trip 2 d / c, and against a thermal background only r(x) = ln(1 + x) / x of the Landauer count x / ln 2 of written bits is readable (x = E / k_B T).",
       "level": "L1_CONSISTENT",

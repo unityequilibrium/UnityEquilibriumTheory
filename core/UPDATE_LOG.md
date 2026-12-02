@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-02 - Wave HB1: when a new house is born (L1)
+
+- Topics 0.14 and 0.26, page R13; theory problem 3. Code: `core/03_lanes/observation/uet_house_birth.py`, 7 physics tests, 8 mutations caught. Claim `C_HOUSE_BIRTH`.
+- Derived: birth at Ra/Ra_c = 1 (growth beats fading); born rolls carry Nu = 1 + 2(r-1)/r; strength ~ (r-1)^1/2; Ra_c = 27 pi^4/4; rolls end at 470/19.
+- Joins D13 (stay alive) and HS1 (die): born, live and die in one ledger; behaviour = energy through rises at birth.
+- Field has it (Rayleigh, Lorenz 1963); 'most burning wins' disputed (Meysman and Bruers 2010 against); no card.
+
 ## 2026-12-02 - Wave MB1: when motion turns into burning (L1)
 
 - Topic 0.26, page R12; theory problem 1. Code: `core/03_lanes/observation/uet_motion_store.py`, 10 physics tests, 10 mutations caught. Claim `C_MOTION_STORE`.

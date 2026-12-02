@@ -1,6 +1,7 @@
 # 0.14 ระบบซับซ้อน (Complex Systems)
 
 > **สถานะ:** โฟลเดอร์โจทย์ คืนมา 2026-11-29 ตามคำสั่งผู้เขียน งานตาม Standard v2 เริ่ม 2026-11-30
+> Wave 2026-12-02: HB1 (`C_HOUSE_BIRTH`, L1) บ้านที่เกิดใหม่ ดู `Doc/R13*`
 > Waves 2026-12-01: NV1 (`C_NEWS_VALUE`, L1) ดู `Doc/R7*`
 > Waves 2026-12-01: PS1 (`C_PAIR_STORE`, L1) ดู `Doc/R6*`
 > Waves 2026-12-01: OS2 (`C_L3_STORE_NETWORK`, L1) ดู `Doc/R5*`

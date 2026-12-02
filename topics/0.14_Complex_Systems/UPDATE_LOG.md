@@ -1,5 +1,12 @@
 # Topic 0.14 update log
 
+## 2026-12-02 - Wave HB1: when a new house is born (L1)
+
+- Topics 0.14 and 0.26, page R13; theory problem 3. Code: `core/03_lanes/observation/uet_house_birth.py`, 7 physics tests, 8 mutations caught. Claim `C_HOUSE_BIRTH`.
+- Derived: birth at Ra/Ra_c = 1 (growth beats fading); born rolls carry Nu = 1 + 2(r-1)/r; strength ~ (r-1)^1/2; Ra_c = 27 pi^4/4; rolls end at 470/19.
+- Joins D13 (stay alive) and HS1 (die): born, live and die in one ledger; behaviour = energy through rises at birth.
+- Field has it (Rayleigh, Lorenz 1963); 'most burning wins' disputed (Meysman and Bruers 2010 against); no card.
+
 ## 2026-12-01 - Wave NV1: what news of a given age is worth to a store (L1)
 
 - Topics 0.14 and 0.24, page R7. Code: `core/03_lanes/observation/uet_news_value.py`, 60 physics tests, 30 mutations caught. Claim `C_NEWS_VALUE`.
