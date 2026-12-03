@@ -57,6 +57,15 @@
       "note": "Background forecast, no data (author chose this over Test Card T045, 2026-12-03). Closes the one-psi-two-roles band of C_QH1_ONE_PSI_TWO_ROLES as a Hubble-tension route: it needs lower, not higher, H0. Cross-checked with a patched hi_class. Not UET-distinct."
     },
     {
+      "claim_id": "C_QH3_NEGATIVE_XI_EARLY_GRAVITY",
+      "statement": "With a negative curvature coupling xi_c and no potential, a displaced psi makes gravity at BBN 1/(1 + xi_c psi_i^2) times today's and fades in the matter era by itself; holding the CMB angle fixed then needs a higher H0. Psi that fades slowly enough to keep gravity stronger at recombination (xi_c = -0.05) breaks Cassini and lunar laser ranging; psi that fades fast enough to pass them (xi_c <= -0.5) is gone by recombination. Among 15 runs, those allowed today and inside the BBN 2-sigma band reach at most h = 0.707 (reference 0.689).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_QH3_NEGATIVE_XI_EARLY_GRAVITY"
+      ],
+      "note": "Background forecast, no data (author chose the negative-xi branch, 2026-12-03, chat). Ye's 5 percent stronger early gravity sits at the BBN 2-sigma edge. Same direction as Ballardini et al. 2020: tension reduced, not removed. Not UET-distinct."
+    },
+    {
       "claim_id": "C_C2_FRW_CMB_ANGLE",
       "statement": "With radiation added and psi released in the radiation era, the parent action's minimal-coupling w(a) is unchanged from C1, while xi_c != 0 shifts w0 by up to 0.05 through the matter-era F' R drive; at fixed physical densities the thawing family moves the CMB acoustic angle theta* from LambdaCDM by +0.57% at the T040 best point and up to +1.6% on the points computed.",
       "level": "L2_CONFRONTED",

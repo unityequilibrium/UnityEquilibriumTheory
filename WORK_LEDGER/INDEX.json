@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 96,
-    "entries": 1159,
+    "entries": 1160,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 908,
+      "research": 909,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -495,8 +495,8 @@
     },
     {
       "path": "2026/2026-12-03.md",
-      "sha256": "98ca5acf155c7e092683e695c6e39b47441f0c7577107e07922b28977807db7b",
-      "entries": 11
+      "sha256": "0b5e1f217a703fe45b5362f779a5fbc9e23fd55cf76928bab5c5c2031bb6adce",
+      "entries": 12
     },
     {
       "path": "2026-08-14.md",
@@ -23636,9 +23636,29 @@
       "source": "2026/2026-12-03.md",
       "anchor": "wave-qh2-one-psi-window-vs-cmb-angle-topic-03",
       "start_line": 103,
-      "end_line": 111,
+      "end_line": 112,
       "title": "Wave QH2: one-psi window vs CMB angle (topic 0.3)",
-      "entry_sha256": "8020e34838cb7cdff1a0653e33d7cb658abe268963c1db5aa47cf6a2c1c3ed83",
+      "entry_sha256": "9b9bbcdd6ab500640eb4b94cb04241e38a7f26df211b8c20d0724f1410b92680",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#wave-qh3-negative-xi_c-early-gravity-vs-bbn-and-the-cmb-angle-topic-03",
+      "source": "2026/2026-12-03.md",
+      "anchor": "wave-qh3-negative-xi_c-early-gravity-vs-bbn-and-the-cmb-angle-topic-03",
+      "start_line": 113,
+      "end_line": 121,
+      "title": "Wave QH3: negative xi_c, early gravity vs BBN and the CMB angle (topic 0.3)",
+      "entry_sha256": "c4e84c2a1db87e03ea004c66a3deb5a116b7cdb0ffd6f0e1939ba1836c7d8f9a",
       "stream": "research",
       "areas": [
         "research-core"

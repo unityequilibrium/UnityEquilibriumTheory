@@ -1,0 +1,70 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_QH3_NEGATIVE_XI_EARLY_GRAVITY",
+  "claim_id": "C_QH3_NEGATIVE_XI_EARLY_GRAVITY",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "runs",
+      "value": "15: xi_c in {-0.05, -1/6, -0.5, -1, -3} x s = xi_c psi_i^2 in {-0.02, -0.05, -0.08} (AI scan values)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "G_BBN_over_G0",
+      "value": "1/(1+s) for |xi_c| >= 1/6: 1.020, 1.053, 1.087 (BBN 2 sigma: 0.94-1.05, Alvey et al. 2020)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "slow_decay_xi_-0.05",
+      "value": "G_rec/G0 1.012-1.052, h restoring theta* 0.709-0.774, gamma-1 -(0.7-3.0)e-3, dG/dt/G -(1.2-5.0)e-3 H0: fails Cassini and LLR at all s",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "conformal_xi_-1/6",
+      "value": "allowed today only at s = -0.02: h = 0.707, gamma-1 = -1.3e-5, G_rec/G0 = 1.009",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "fast_decay_xi_le_-0.5",
+      "value": "allowed today at all s (|gamma-1| <= 6e-8), G_rec/G0 <= 1.006, h <= 0.711 (xi = -0.5, s = -0.08, G_BBN 1.087)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "max_h_allowed_today_and_BBN_2sigma",
+      "value": 0.707,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "h_reference",
+      "value": 0.6889,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "theta_star_shift_fixed_densities",
+      "value": "-0.0001 to -0.023 (negative at every run)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "bao_DM_over_rs_shift_at_matched_points",
+      "value": "-0.0001 to -0.065 at z = 0.51, 1.32, 2.33 (about 3 times the angle shift)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_negative_xi_early_gravity.py",
+    "commit": "151af5da442e14a329946fd0629457a77e13fa7d"
+  },
+  "artifacts": [],
+  "date": "2026-12-03",
+  "note": "Background-only forecast, no data opened: theta* uses the Hu-Sugiyama z* fit and GR sound speed (as C2 and QH2); r_s(z*) stands in for r_drag; omega_b, omega_m are AI reference values held fixed while h moves; m_psi = lambda_psi = 0. Cause of the ceiling: one number, the matter-era decay rate of psi (q = (-3/2 + sqrt(9/4 + 12 xi))/2, or envelope a^-3/4 for xi < -3/16), sets both how much stronger gravity stays until recombination and how far psi is from zero today. Field: negative-xi nonminimal coupling (Ballardini et al. 2020, arXiv:2004.14349 [abstract]) reduces, not removes, the H0 tension; this forecast points the same way. beta0 = -2 xi_c > 0, so no neutron-star scalarization. Not UET-distinct."
+}

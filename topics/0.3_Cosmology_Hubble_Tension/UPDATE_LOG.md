@@ -1,5 +1,12 @@
 # Topic 0.3 update log
 
+## 2026-12-03 - Wave QH3: negative xi_c, stronger early gravity
+
+- Question: can psi with xi_c < 0 make early gravity stronger and fade by itself within Cassini, LLR and BBN? Code `core/03_lanes/scalar_tensor/uet_negative_xi_early_gravity.py`, claim `C_QH3_NEGATIVE_XI_EARLY_GRAVITY` (L1).
+- G_BBN/G0 = 1/(1 + xi psi_i^2); 5 percent sits at the BBN 2-sigma edge. Holding theta* fixed needs a higher H0 (opposite to QH2).
+- Slow decay keeps G strong to recombination (h up to 0.77) but breaks Cassini/LLR; fast decay passes them but psi is gone by recombination.
+- Allowed today and BBN-safe: h at most 0.707 (reference 0.689). Background forecast, no data.
+
 ## 2026-12-03 - Wave QH2: the QH1 window against the CMB angle
 
 - Question: can the one-psi window of QH1 keep the CMB angle? Code `core/03_lanes/scalar_tensor/uet_one_psi_cmb_forecast.py`, claim `C_QH2_ONE_PSI_CMB_ANGLE` (L1); hi_class patch for the cross-check.
