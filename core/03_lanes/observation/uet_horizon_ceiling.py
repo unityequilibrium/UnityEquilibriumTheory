@@ -141,13 +141,14 @@ def ceiling(m: Model, **kw) -> dict:
     HR = m.E(hz.N) * np.exp(hz.N) * hz.chi
     f = m.omega_de(hz.N) * HR**2
     past, fut = hz.N <= 0.0, hz.N > 0.0
-    today = int(np.argmin(np.abs(hz.N)))
+    chi0 = float(hz.sol(0.0)[0])  # exactly at N = 0 (not the nearest grid point)
+    HR0 = float(m.E(0.0)) * chi0
     out = {
         "horizon": True,
-        "HR_today": float(HR[today]),
-        "fill_today": float(f[today]),
-        "min_HR_past": float(HR[past].min()),
-        "max_fill_past": float(f[past].max()),
+        "HR_today": HR0,
+        "fill_today": float(m.omega_de(0.0)) * HR0**2,
+        "min_HR_past": min(float(HR[past].min()), HR0),
+        "max_fill_past": max(float(f[past].max()), float(m.omega_de(0.0)) * HR0**2),
         "min_HR_future": float(HR[fut].min()),
         "max_fill_future": float(f[fut].max()),
         "N": hz.N, "HR": HR, "fill": f,
