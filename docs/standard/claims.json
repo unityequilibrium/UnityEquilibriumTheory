@@ -75,6 +75,15 @@
       "note": "Author asked for this wave (2026-12-03, chat) before any card on xi_c < 0 vs CMB + BAO (T046 brief). Closes Ye's Thawing Gravity region to UET without an added term; adding one (e.g. Ye's X^2) is the author's decision. Not UET-distinct."
     },
     {
+      "claim_id": "C_SY1_SYMMETRON_SCREENING",
+      "statement": "With mu2 < 0 and xi_c < 0 the parent action's psi is a symmetron that can screen the Sun, but a body screened to psi = 0 limits the gap between its gravity and the vacuum's to |ln(F_v/F_in)| <= 2 eps GM/(Rc^2), about 1e-7 for a Cassini-screened Sun, for any potential. Screening the Sun needs |xi_c| >= 2.7e6, which makes psi heavy before BBN, so G at BBN, at recombination and today equals the laboratory value; the 5 percent stronger early gravity of Ye 2026 is out of reach.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SY1_SYMMETRON_SCREENING"
+      ],
+      "note": "Author asked for this wave after SC1 (2026-12-03, chat). With C_SC1_CURVATURE_SCREENING: the parent action cannot screen psi and still change cosmological G. Not UET-distinct."
+    },
+    {
       "claim_id": "C_C2_FRW_CMB_ANGLE",
       "statement": "With radiation added and psi released in the radiation era, the parent action's minimal-coupling w(a) is unchanged from C1, while xi_c != 0 shifts w0 by up to 0.05 through the matter-era F' R drive; at fixed physical densities the thawing family moves the CMB acoustic angle theta* from LambdaCDM by +0.57% at the T040 best point and up to +1.6% on the points computed.",
       "level": "L2_CONFRONTED",

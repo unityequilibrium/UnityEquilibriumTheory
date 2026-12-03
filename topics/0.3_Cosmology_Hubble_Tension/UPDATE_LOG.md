@@ -1,5 +1,12 @@
 # Topic 0.3 update log
 
+## 2026-12-03 - Wave SY1: UET's potential as a symmetron
+
+- Question: with mu2 < 0, can psi screen the Sun as a symmetron and still change cosmological G? Code `core/03_lanes/scalar_tensor/uet_symmetron_screening.py`, claim `C_SY1_SYMMETRON_SCREENING` (L1).
+- A screened body bounds |ln(F_v/F_in)| <= 2 eps Phi_N (any potential): about 1e-7 for the Sun under Cassini.
+- Screening the Sun needs |xi_c| >= 2.7e6; psi is then heavy before BBN, so early G equals laboratory G.
+- With SC1: the parent action cannot screen psi and keep Ye's 5 percent. No T046 difference card.
+
 ## 2026-12-03 - Wave SC1: can the parent action screen psi in the Sun?
 
 - Question: Ye's xi_c < 0 fit needs screening; can UET's own xi_c psi^2 R term provide it? Code `core/03_lanes/scalar_tensor/uet_curvature_screening.py`, claim `C_SC1_CURVATURE_SCREENING` (L1).

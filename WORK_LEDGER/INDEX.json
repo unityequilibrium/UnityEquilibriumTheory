@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 96,
-    "entries": 1162,
+    "entries": 1163,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 911,
+      "research": 912,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -495,8 +495,8 @@
     },
     {
       "path": "2026/2026-12-03.md",
-      "sha256": "a5fdf47c12faa400397e563278d970569652998176f4d7dbe5677fa29c5ecb85",
-      "entries": 14
+      "sha256": "4519bdaecd50cb84de3beb198ee87d8a369e5ccac89f71e46700e16cbb3cef51",
+      "entries": 15
     },
     {
       "path": "2026-08-14.md",
@@ -23696,9 +23696,29 @@
       "source": "2026/2026-12-03.md",
       "anchor": "wave-sc1-curvature-screening-of-psi-in-the-sun-topic-03",
       "start_line": 133,
-      "end_line": 141,
+      "end_line": 142,
       "title": "Wave SC1: curvature screening of psi in the Sun (topic 0.3)",
-      "entry_sha256": "c16c6fe49bae7818df62a00d802ec6949f6d61ebbfd78af238d225cb558492e1",
+      "entry_sha256": "875910fd08ea357205e51a7538c169ec57edc61f8c8bcaf66e2db48fe66c847d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#wave-sy1-symmetron-screening-from-uets-own-potential-topic-03",
+      "source": "2026/2026-12-03.md",
+      "anchor": "wave-sy1-symmetron-screening-from-uets-own-potential-topic-03",
+      "start_line": 143,
+      "end_line": 151,
+      "title": "Wave SY1: symmetron screening from UET's own potential (topic 0.3)",
+      "entry_sha256": "1fdb02e2d4f4f366a86e1f943bd1f3a4a080b7063ea4e43ca4646c3f274439e1",
       "stream": "research",
       "areas": [
         "research-core"
