@@ -1,5 +1,12 @@
 # Topic 0.3 update log
 
+## 2026-12-03 - Wave QH1: one psi for early modified gravity and late dark energy
+
+- Question (author chose Q-H1): can one psi be both EMG and late thawing dark energy? Code `core/03_lanes/scalar_tensor/uet_one_psi_two_roles.py`, claim `C_QH1_ONE_PSI_TWO_ROLES` (L1).
+- No quartic: psi breaks Cassini. Large quartic: psi drained, w0 = -1. A narrow band (lambda about 1e3, xi 0.02-0.05) gives both: change of F at recombination 3.6-4.1 percent, w0 -0.89 to -0.97, within Cassini.
+- In that band wa >= -0.003 (w falls toward today), not the thawing shape of T040/T041; clearly negative wa breaks Cassini. The words-only estimate (no window) was wrong for small lambda.
+- Background only; the CMB and structure growth need a Boltzmann code and a card.
+
 ## 2026-12-03 - Field map: the Hubble tension
 
 - Question: where does the field stand on the Hubble tension, and where does UET sit in it? Note: `Doc/LITERATURE_MAP_HUBBLE_TENSION_2026-12-03.md`.

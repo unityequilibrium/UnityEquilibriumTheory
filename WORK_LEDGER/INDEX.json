@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 96,
-    "entries": 1157,
+    "entries": 1158,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 906,
+      "research": 907,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -495,8 +495,8 @@
     },
     {
       "path": "2026/2026-12-03.md",
-      "sha256": "f23ed53cc633bf89265dd04ffb39a263b22819a9b382fec9a9f8b63f93154b9f",
-      "entries": 9
+      "sha256": "7e2eb2b7d96e6729cf11013a3d92f6e8954b25e8de15089edfab792bc34e8e8b",
+      "entries": 10
     },
     {
       "path": "2026-08-14.md",
@@ -23596,9 +23596,29 @@
       "source": "2026/2026-12-03.md",
       "anchor": "field-map-hubble-tension-topic-03",
       "start_line": 83,
-      "end_line": 91,
+      "end_line": 92,
       "title": "Field map: Hubble tension (topic 0.3)",
-      "entry_sha256": "95d1e8a9c2cece3a6d24ec4a45ad6de4a0e4b2ccb3b5b615c30c63bb6c97d942",
+      "entry_sha256": "93a150253084c693a09322b9e90e63ac37e6367456bd3572e3945b36bfd0cc00",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#wave-qh1-one-psi-for-two-roles-topic-03",
+      "source": "2026/2026-12-03.md",
+      "anchor": "wave-qh1-one-psi-for-two-roles-topic-03",
+      "start_line": 93,
+      "end_line": 101,
+      "title": "Wave QH1: one psi for two roles (topic 0.3)",
+      "entry_sha256": "3ccc3b3518d766fed0134feea7daab8f113c74702a3e6e4d7bc6718880cc983c",
       "stream": "research",
       "areas": [
         "research-core"
