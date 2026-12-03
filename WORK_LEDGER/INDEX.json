@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 96,
-    "entries": 1166,
+    "sources": 97,
+    "entries": 1167,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 915,
+      "research": 916,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -497,6 +497,11 @@
       "path": "2026/2026-12-03.md",
       "sha256": "17de53a4e7569a9e37b7823366ff578117e53dc2f8e1f8d8b1ba0be28fceab14",
       "entries": 18
+    },
+    {
+      "path": "2026/2026-12-04.md",
+      "sha256": "32e7a271f5cfcc29da842bab5a343321fd98054efe5a0e32c3700ad26d50b12d",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -23789,6 +23794,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#author-answer-rolling-psi-is-kind-2-topic-026",
+      "source": "2026/2026-12-04.md",
+      "anchor": "author-answer-rolling-psi-is-kind-2-topic-026",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "Author answer: rolling psi is kind 2 (topic 0.26)",
+      "entry_sha256": "d03db584cd71baf48e9bb53f13f32fa5c56a387da8a3b579c8dcd31d65fd2202",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
       "legacy_root_path": false
     },
     {

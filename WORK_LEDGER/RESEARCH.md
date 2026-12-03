@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 915. Counts describe records, not accomplishments.
+Indexed entries: 916. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-04 | [Author answer: rolling psi is kind 2 (topic 0.26)](2026/2026-12-04.md#author-answer-rolling-psi-is-kind-2-topic-026) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-03 | [Wave CF1: UET's own thawing psi under the horizon ceiling (topic 0.26)](2026/2026-12-03.md#wave-cf1-uets-own-thawing-psi-under-the-horizon-ceiling-topic-026) (L173) | research-core | explicit_stream_and_area |
 | 2026-12-03 | [Wave CE1: the author's horizon as a ceiling (topic 0.26)](2026/2026-12-03.md#wave-ce1-the-authors-horizon-as-a-ceiling-topic-026) (L163) | research-core | explicit_stream_and_area |
 | 2026-12-03 | [Reading: holographic equipartition at the author's horizon (topic 0.26)](2026/2026-12-03.md#reading-holographic-equipartition-at-the-authors-horizon-topic-026) (L153) | research-core | explicit_stream_and_area |

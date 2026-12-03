@@ -48,3 +48,9 @@
 - Derived: psi rolls to the bottom of U and rho* remains, so the future is Lambda with no chosen rate; the area never falls on the 200 allowed T040-grid runs.
 - psi not counted with the vacuum: all pass. psi counted: 93 pass; overdamped psi (m < 1.255 H0) or a large displacement overfills (T040 best 1.013 today).
 - Also corrected CE1's today values (exact N = 0). Not UET-distinct; no data opened.
+
+## 2026-12-04 Author answer: a rolling psi is stuff (kind 2)
+- Author chose kind 2 in chat: the rolling psi of C1 is not counted in the horizon capacity; only the leftover Lambda (rho*) is.
+- Recorded in core/AUTHOR_PROPOSITION.md section 4 and page R14.
+- Consequence (from CF1, no new run): the ceiling passes all 200 T040-grid runs and cuts nothing in that family.
+- Left open: what law fixes the leftover Lambda (Padmanabhan mode-count route).
