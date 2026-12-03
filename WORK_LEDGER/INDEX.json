@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 96,
-    "entries": 1151,
+    "entries": 1152,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 900,
+      "research": 901,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -495,8 +495,8 @@
     },
     {
       "path": "2026/2026-12-03.md",
-      "sha256": "23250ccfde3e476039f9b7ca64636db6d634d22d056922473c7fe6fb6ea8da9f",
-      "entries": 3
+      "sha256": "0ad36e81a90e87a8da3f6bbb0e503337df5bdbc95932ab6fdcb428a25ab39448",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -23476,9 +23476,29 @@
       "source": "2026/2026-12-03.md",
       "anchor": "field-map-house-threshold-gamma--12-across-scales-topic-014-problem-5",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "Field map: house threshold gamma = 1/2 across scales (topic 0.14, problem 5)",
-      "entry_sha256": "30da0bb0c2ffcbdba604b4040fbfe5361141aef9b59b979988a0349367fe1869",
+      "entry_sha256": "bdfd267b26954372c8d7bc1172f08c3720b3e2fea8cb07c8a7bb802a03f78f04",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#field-map-addendum-one-more-search-for-the-gamma-threshold-topic-014",
+      "source": "2026/2026-12-03.md",
+      "anchor": "field-map-addendum-one-more-search-for-the-gamma-threshold-topic-014",
+      "start_line": 33,
+      "end_line": 41,
+      "title": "Field map addendum: one more search for the gamma threshold (topic 0.14)",
+      "entry_sha256": "969a899553db5bed23bb952603f36488e5ce0eaa81dca7488cb0a32039de9c89",
       "stream": "research",
       "areas": [
         "research-core"
