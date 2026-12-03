@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 96,
-    "entries": 1165,
+    "entries": 1166,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 914,
+      "research": 915,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -495,8 +495,8 @@
     },
     {
       "path": "2026/2026-12-03.md",
-      "sha256": "e77b418b274d09720647f4d886447afc175ba661c38b695b6c581dd69aa59230",
-      "entries": 17
+      "sha256": "17de53a4e7569a9e37b7823366ff578117e53dc2f8e1f8d8b1ba0be28fceab14",
+      "entries": 18
     },
     {
       "path": "2026-08-14.md",
@@ -23756,9 +23756,29 @@
       "source": "2026/2026-12-03.md",
       "anchor": "wave-ce1-the-authors-horizon-as-a-ceiling-topic-026",
       "start_line": 163,
-      "end_line": 171,
+      "end_line": 172,
       "title": "Wave CE1: the author's horizon as a ceiling (topic 0.26)",
-      "entry_sha256": "6366d99df46ba9e82ac926dc2c392dda57c8ea0e9c9e8ba0711bd166b440319d",
+      "entry_sha256": "2f5dfbe5a82941da8c25f6df87b4e73d275dc4590c0246c01043667accf0ea08",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#wave-cf1-uets-own-thawing-psi-under-the-horizon-ceiling-topic-026",
+      "source": "2026/2026-12-03.md",
+      "anchor": "wave-cf1-uets-own-thawing-psi-under-the-horizon-ceiling-topic-026",
+      "start_line": 173,
+      "end_line": 181,
+      "title": "Wave CF1: UET's own thawing psi under the horizon ceiling (topic 0.26)",
+      "entry_sha256": "dd5a0120cdc1508f6614128bd7c000b02e4c5e2d5f9b166a9bc140a10cdce6ce",
       "stream": "research",
       "areas": [
         "research-core"

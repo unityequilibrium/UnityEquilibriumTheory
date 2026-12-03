@@ -41,3 +41,10 @@
 - Derived: Friedmann kept, R_E only bounds; LambdaCDM passes (fill 0.907); constant w != -1 for ever fails both ways; temporary phantom allowed.
 - The past verdict depends on the unseen future: a DESI-like past passes only if w returns to -1 soon (0.94 vs 1.05 by future choice).
 - Not UET-distinct; no Test Card, no data opened.
+
+## 2026-12-03 - Wave CF1: UET's own psi run into the future under the ceiling (L1)
+
+- Topic 0.26, page R14. Code: `core/03_lanes/observation/uet_psi_future_ceiling.py`, 26 physics tests. Claim `C_PSI_FUTURE_CEILING`.
+- Derived: psi rolls to the bottom of U and rho* remains, so the future is Lambda with no chosen rate; the area never falls on the 200 allowed T040-grid runs.
+- psi not counted with the vacuum: all pass. psi counted: 93 pass; overdamped psi (m < 1.255 H0) or a large displacement overfills (T040 best 1.013 today).
+- Also corrected CE1's today values (exact N = 0). Not UET-distinct; no data opened.

@@ -980,6 +980,15 @@
       "note": "Background only; Omega_m, Omega_r and the future histories are AI choices; vacuum-only counting carried from HC1. Not UET-distinct. The ceiling demands a Lambda future but cannot judge a past history from past data alone."
     },
     {
+      "claim_id": "C_PSI_FUTURE_CEILING",
+      "statement": "Run into the future with its own equations, UET's thawing psi (wave C1, the T040 grid allowed today) rolls to the bottom of its potential and leaves rho* as Lambda, so the future becomes Lambda without a chosen rate; under the author's horizon ceiling the area never falls, all 200 runs pass if psi's energy is not counted with the vacuum, and 93 of 200 pass if it is: an overdamped psi (m below 1.5 H_inf = 1.255 H0) overfills for ever after and a large displacement overfills today (T040's best point 1.013).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_CF1_PSI_FUTURE_CEILING"
+      ],
+      "note": "Background only; Omega_m = 0.30 and the grid are AI choices; radiation neglected. Which counting applies depends on whether a rolling psi is space (kind 1) or stuff (kind 2), an author question. Not UET-distinct."
+    },
+    {
       "claim_id": "C_BURN_GRAVITY",
       "statement": "In general relativity with conserved energy-momentum, energy use moves gravity and adds none: trapped light and its walls have no net stress, escaping light lowers the mass. Streaming light gives a flat rotation curve (v^2 = M/r + 2L) but its share is twice the light-crossing time over the rest-mass burn time, 1.3e-8 for solar mass-to-light at 30 kpc, and no slower carrier helps. Burning lowers the late expansion for the same early universe, the wrong sign and at most 3e-6 against the needed 7e-2. Traces of conserved energy use therefore answer neither 0.1, 0.15 nor 0.3.",
       "level": "L1_CONSISTENT",
