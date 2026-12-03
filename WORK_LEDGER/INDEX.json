@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 96,
-    "entries": 1164,
+    "entries": 1165,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 913,
+      "research": 914,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -495,8 +495,8 @@
     },
     {
       "path": "2026/2026-12-03.md",
-      "sha256": "cde81ab4aa93dc5063a71775a2db3f4132a812324e8e58636252b8ff4dca22af",
-      "entries": 16
+      "sha256": "e77b418b274d09720647f4d886447afc175ba661c38b695b6c581dd69aa59230",
+      "entries": 17
     },
     {
       "path": "2026-08-14.md",
@@ -23736,9 +23736,29 @@
       "source": "2026/2026-12-03.md",
       "anchor": "reading-holographic-equipartition-at-the-authors-horizon-topic-026",
       "start_line": 153,
-      "end_line": 161,
+      "end_line": 162,
       "title": "Reading: holographic equipartition at the author's horizon (topic 0.26)",
-      "entry_sha256": "e02b6168a3ffad6ba6c1f52ffe74f83a38bee8de6caa6187f074e33a93c4580b",
+      "entry_sha256": "6e68c85e252b9635ed96266615e7005d81dccaabc27467b1f85f0e329870b204",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#wave-ce1-the-authors-horizon-as-a-ceiling-topic-026",
+      "source": "2026/2026-12-03.md",
+      "anchor": "wave-ce1-the-authors-horizon-as-a-ceiling-topic-026",
+      "start_line": 163,
+      "end_line": 171,
+      "title": "Wave CE1: the author's horizon as a ceiling (topic 0.26)",
+      "entry_sha256": "6366d99df46ba9e82ac926dc2c392dda57c8ea0e9c9e8ba0711bd166b440319d",
       "stream": "research",
       "areas": [
         "research-core"

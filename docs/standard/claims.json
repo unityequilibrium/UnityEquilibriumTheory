@@ -971,6 +971,15 @@
       "note": "Padmanabhan's sharp three-phase toy universe; the late-phase formula is his. Does not fix N, mu or the inflation scale. Not UET-distinct. Next question it leaves: what, at the author's horizon, would fix the late-phase count."
     },
     {
+      "claim_id": "C_HORIZON_CEILING",
+      "statement": "With the Friedmann dynamics kept and the author's horizon (future event horizon) used only as a ceiling (vacuum energy inside it never above the black-hole mass of its radius, its area never falling), LambdaCDM passes (fill 0.907 today), any constant w != -1 for ever fails (overfill above -1, shrinking area below), and CPL continued with wa < 0 has no event horizon; a temporary phantom past is allowed, but the past verdict is set by the unseen future: a DESI-like past (w0 = -0.75, wa = -0.8) passes only if dark energy becomes Lambda soon after today (max past fill 0.94 with w = -1 from today, 1.05 when relaxing as a^-5).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_CE1_HORIZON_CEILING"
+      ],
+      "note": "Background only; Omega_m, Omega_r and the future histories are AI choices; vacuum-only counting carried from HC1. Not UET-distinct. The ceiling demands a Lambda future but cannot judge a past history from past data alone."
+    },
+    {
       "claim_id": "C_BURN_GRAVITY",
       "statement": "In general relativity with conserved energy-momentum, energy use moves gravity and adds none: trapped light and its walls have no net stress, escaping light lowers the mass. Streaming light gives a flat rotation curve (v^2 = M/r + 2L) but its share is twice the light-crossing time over the rest-mass burn time, 1.3e-8 for solar mass-to-light at 30 kpc, and no slower carrier helps. Burning lowers the late expansion for the same early universe, the wrong sign and at most 3e-6 against the needed 7e-2. Traces of conserved energy use therefore answer neither 0.1, 0.15 nor 0.3.",
       "level": "L1_CONSISTENT",

@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 913. Counts describe records, not accomplishments.
+Indexed entries: 914. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-03 | [Wave CE1: the author's horizon as a ceiling (topic 0.26)](2026/2026-12-03.md#wave-ce1-the-authors-horizon-as-a-ceiling-topic-026) (L163) | research-core | explicit_stream_and_area |
 | 2026-12-03 | [Reading: holographic equipartition at the author's horizon (topic 0.26)](2026/2026-12-03.md#reading-holographic-equipartition-at-the-authors-horizon-topic-026) (L153) | research-core | explicit_stream_and_area |
 | 2026-12-03 | [Wave SY1: symmetron screening from UET's own potential (topic 0.3)](2026/2026-12-03.md#wave-sy1-symmetron-screening-from-uets-own-potential-topic-03) (L143) | research-core | explicit_stream_and_area |
 | 2026-12-03 | [Wave SC1: curvature screening of psi in the Sun (topic 0.3)](2026/2026-12-03.md#wave-sc1-curvature-screening-of-psi-in-the-sun-topic-03) (L133) | research-core | explicit_stream_and_area |

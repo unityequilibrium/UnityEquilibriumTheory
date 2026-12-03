@@ -34,3 +34,10 @@
 - Derived: trace = store T D; ceiling = Carnot share / Tm = entropy the flow would produce (Rovelli 2022 eq. 6, identity); reached by a reversible engine; fades at 2g.
 - Joins the direction of time (page R11), burning (store law) and seeing the past: one ledger.
 - Field has the parts; no Test Card, no data.
+
+## 2026-12-03 - Wave CE1: the author's horizon as a ceiling (L1)
+
+- Topic 0.26, page R14. Code: `core/03_lanes/observation/uet_horizon_ceiling.py`, 48 physics tests. Claim `C_HORIZON_CEILING`.
+- Derived: Friedmann kept, R_E only bounds; LambdaCDM passes (fill 0.907); constant w != -1 for ever fails both ways; temporary phantom allowed.
+- The past verdict depends on the unseen future: a DESI-like past passes only if w returns to -1 soon (0.94 vs 1.05 by future choice).
+- Not UET-distinct; no Test Card, no data opened.
