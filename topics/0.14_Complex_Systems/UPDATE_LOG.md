@@ -54,3 +54,8 @@
 - Question: does the HS1 threshold (fixed draw on a refilling house that dies empty) carry to fisheries, insecure forest tenure and parasites? Note: `Doc/LITERATURE_MAP_HOUSE_THRESHOLD_2026-12-03.md`.
 - Finding: none of the three meets the four conditions. Fisheries and forests have adaptive managers (Clark 1973; Bohn and Deacon 2000: ownership risk acts as a higher discount rate), which HS1 itself says never eat the house. Obligate killers and phage lysis follow a marginal-value rule on a host that does not refill (Ebert and Weisser 1997; Wang 2006).
 - The direction (higher day-one risk, faster use) matches all three fields. The mapping of gamma to a real system is still an AI guess; no card.
+
+## 2026-12-03 - Gamma line closed by the author
+
+- One more search (schistosomes in snails, Civitello et al. 2020): the host refills its reserve, but intake saturates with reserve density and the host dies through damage, so the fixed-draw conditions fail again.
+- Author closed the line in chat ("Close it"). `C_L3_HOUSE_STORE` stays L1 with the field-map result in its note.

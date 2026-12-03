@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 96,
-    "entries": 1152,
+    "entries": 1153,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 901,
+      "research": 902,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -495,8 +495,8 @@
     },
     {
       "path": "2026/2026-12-03.md",
-      "sha256": "0ad36e81a90e87a8da3f6bbb0e503337df5bdbc95932ab6fdcb428a25ab39448",
-      "entries": 4
+      "sha256": "f892719d8924c435b580b9ec78afbc37d34f7431b874afb96e59d4f585eda4e1",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -23496,9 +23496,29 @@
       "source": "2026/2026-12-03.md",
       "anchor": "field-map-addendum-one-more-search-for-the-gamma-threshold-topic-014",
       "start_line": 33,
-      "end_line": 41,
+      "end_line": 42,
       "title": "Field map addendum: one more search for the gamma threshold (topic 0.14)",
-      "entry_sha256": "969a899553db5bed23bb952603f36488e5ce0eaa81dca7488cb0a32039de9c89",
+      "entry_sha256": "0f52d429872e460836b010b264a204a300afe659fd512e27cca2491481cab3ad",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#gamma-line-closed-topic-014-problem-5",
+      "source": "2026/2026-12-03.md",
+      "anchor": "gamma-line-closed-topic-014-problem-5",
+      "start_line": 43,
+      "end_line": 51,
+      "title": "Gamma line closed (topic 0.14, problem 5)",
+      "entry_sha256": "ca65b382be947ef5c4830eb4b225a7ac19cb246aa94f208f91d4d0ed09e87f9d",
       "stream": "research",
       "areas": [
         "research-core"
