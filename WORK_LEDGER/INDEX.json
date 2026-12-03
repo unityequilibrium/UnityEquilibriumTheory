@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 96,
-    "entries": 1163,
+    "entries": 1164,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 912,
+      "research": 913,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -495,8 +495,8 @@
     },
     {
       "path": "2026/2026-12-03.md",
-      "sha256": "4519bdaecd50cb84de3beb198ee87d8a369e5ccac89f71e46700e16cbb3cef51",
-      "entries": 15
+      "sha256": "cde81ab4aa93dc5063a71775a2db3f4132a812324e8e58636252b8ff4dca22af",
+      "entries": 16
     },
     {
       "path": "2026-08-14.md",
@@ -23716,9 +23716,29 @@
       "source": "2026/2026-12-03.md",
       "anchor": "wave-sy1-symmetron-screening-from-uets-own-potential-topic-03",
       "start_line": 143,
-      "end_line": 151,
+      "end_line": 152,
       "title": "Wave SY1: symmetron screening from UET's own potential (topic 0.3)",
-      "entry_sha256": "1fdb02e2d4f4f366a86e1f943bd1f3a4a080b7063ea4e43ca4646c3f274439e1",
+      "entry_sha256": "364b977cba2b4da514a9e2de2c2f10e84edd9e5941d97189815e74821b6863c7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#reading-holographic-equipartition-at-the-authors-horizon-topic-026",
+      "source": "2026/2026-12-03.md",
+      "anchor": "reading-holographic-equipartition-at-the-authors-horizon-topic-026",
+      "start_line": 153,
+      "end_line": 161,
+      "title": "Reading: holographic equipartition at the author's horizon (topic 0.26)",
+      "entry_sha256": "e02b6168a3ffad6ba6c1f52ffe74f83a38bee8de6caa6187f074e33a93c4580b",
       "stream": "research",
       "areas": [
         "research-core"
