@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 96,
-    "entries": 1153,
+    "entries": 1154,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 902,
+      "research": 903,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -495,8 +495,8 @@
     },
     {
       "path": "2026/2026-12-03.md",
-      "sha256": "f892719d8924c435b580b9ec78afbc37d34f7431b874afb96e59d4f585eda4e1",
-      "entries": 5
+      "sha256": "cb10c9a9bd32aa23784d1d5136835ee2547f22372498ef6e79af2365288deca8",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -23516,9 +23516,29 @@
       "source": "2026/2026-12-03.md",
       "anchor": "gamma-line-closed-topic-014-problem-5",
       "start_line": 43,
-      "end_line": 51,
+      "end_line": 52,
       "title": "Gamma line closed (topic 0.14, problem 5)",
-      "entry_sha256": "ca65b382be947ef5c4830eb4b225a7ac19cb246aa94f208f91d4d0ed09e87f9d",
+      "entry_sha256": "4e5d743e9c25415d07b51a159d8c37440a980e580d469268a9913b42088521d6",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#problem-5-parked",
+      "source": "2026/2026-12-03.md",
+      "anchor": "problem-5-parked",
+      "start_line": 53,
+      "end_line": 61,
+      "title": "Problem 5 parked",
+      "entry_sha256": "e469ea0687cf91f8ec6139c9845d5d093b43aff4a96772afcc4be874c57c184b",
       "stream": "research",
       "areas": [
         "research-core"

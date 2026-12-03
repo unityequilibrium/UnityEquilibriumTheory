@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 902. Counts describe records, not accomplishments.
+Indexed entries: 903. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-03 | [Problem 5 parked](2026/2026-12-03.md#problem-5-parked) (L53) | research-core | explicit_stream_and_area |
 | 2026-12-03 | [Gamma line closed (topic 0.14, problem 5)](2026/2026-12-03.md#gamma-line-closed-topic-014-problem-5) (L43) | research-core | explicit_stream_and_area |
 | 2026-12-03 | [Field map addendum: one more search for the gamma threshold (topic 0.14)](2026/2026-12-03.md#field-map-addendum-one-more-search-for-the-gamma-threshold-topic-014) (L33) | research-core | explicit_stream_and_area |
 | 2026-12-03 | [Field map: house threshold gamma = 1/2 across scales (topic 0.14, problem 5)](2026/2026-12-03.md#field-map-house-threshold-gamma--12-across-scales-topic-014-problem-5) (L23) | research-core | explicit_stream_and_area |
