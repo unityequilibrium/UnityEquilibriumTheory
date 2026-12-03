@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 95,
-    "entries": 1148,
+    "sources": 96,
+    "entries": 1149,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 897,
+      "research": 898,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -492,6 +492,11 @@
       "path": "2026/2026-12-02.md",
       "sha256": "f023fa7f1981bd197ca9cb25abd33a8ce8d6997d62fc250ff1b41015678587cb",
       "entries": 26
+    },
+    {
+      "path": "2026/2026-12-03.md",
+      "sha256": "6a4a5aaccedfabce9c9174c0972bc804f5593f5ef69345b74bf49b9ca42e194f",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -23424,6 +23429,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#r15-field-map-of-the-cosmic-dipole-topic-026",
+      "source": "2026/2026-12-03.md",
+      "anchor": "r15-field-map-of-the-cosmic-dipole-topic-026",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "R15: field map of the cosmic dipole (topic 0.26)",
+      "entry_sha256": "deb1c8fbda4be046f057fb5a5d2f7621ed312def1194a7ea15fb46350e27d4ce",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
       "legacy_root_path": false
     },
     {
