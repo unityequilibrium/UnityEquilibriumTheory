@@ -2,6 +2,7 @@
 
 > **สถานะ:** โฟลเดอร์โจทย์ คืนมา 2026-11-29 ตามคำสั่งผู้เขียน งานตาม Standard v2 เริ่ม 2026-11-30
 > Waves 2026-11-30: AG1 (`C_SCALE_FREE_BURN`, L1) ดู [`core/SYNTHESIS_AUDIT.md`](../../core/SYNTHESIS_AUDIT.md) 7.13 และ [`docs/meta/FIELD_MAPS_2026-11-30.md`](../../docs/meta/FIELD_MAPS_2026-11-30.md)
+> 2026-12-03: แผนที่สาขาข้อพิพาท MaxEP ดู `Doc/LITERATURE_MAP_MAXEP_2026-12-03.md` ไม่มีการ์ด
 > โจทย์และสรุปในหน้านี้ AI เขียนจากชื่อหัวข้อและงานเดิม ผู้เขียนแก้ได้ทุกข้อ
 
 ## โจทย์

@@ -6,3 +6,10 @@
 - Derived: If the burn is a power of the store, P = k F^m, the store decays as t^(-n) with n = 1/(m-1) for m > 1, the life left F/P tends to t/n, and an ensemble with steady births has number per unit ln F ~ F^(1-m): decay in time and abundance share one exponent.
 - Limits: Topics 0.10, 0.11, 0.24. See the claim note for the rest.
 - Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-12-03 - Field map: the maximum entropy production dispute
+
+- Question: where does MaxEP hold for fluids and climate, and who disputes it? Note: `Doc/LITERATURE_MAP_MAXEP_2026-12-03.md`.
+- Finding: theory leans to no general extremum (Paquette 2010, Polettini 2013, Ray and Boyd 2026); climate leans to near-maximum work for a statistical reason (R. Lorenz 2025, read in passages: many transport modes, most steady states near the work peak). Which entropy is counted changes the answer (Gibbins and Haigh 2020).
+- UET's ledger (flow through = kept + burned) is the field's work-dissipation balance. A UET-specific number could come only from reading transport modes as competitors (R*), which is the closed question Q1 and an AI-guessed mapping.
+- Reading only; no claim, no card.

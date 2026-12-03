@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 96,
-    "entries": 1154,
+    "entries": 1155,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 903,
+      "research": 904,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -495,8 +495,8 @@
     },
     {
       "path": "2026/2026-12-03.md",
-      "sha256": "cb10c9a9bd32aa23784d1d5136835ee2547f22372498ef6e79af2365288deca8",
-      "entries": 6
+      "sha256": "00e9120096082f24f548eec28ce1e4712ab7983b5227e5cd52f9ef123667d824",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -23536,9 +23536,29 @@
       "source": "2026/2026-12-03.md",
       "anchor": "problem-5-parked",
       "start_line": 53,
-      "end_line": 61,
+      "end_line": 62,
       "title": "Problem 5 parked",
-      "entry_sha256": "e469ea0687cf91f8ec6139c9845d5d093b43aff4a96772afcc4be874c57c184b",
+      "entry_sha256": "68978673e5f54d38ccbf7154e00aa337d1428fb5ab72f49229b34b9ab81b2459",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#field-map-maxep-dispute-topic-010",
+      "source": "2026/2026-12-03.md",
+      "anchor": "field-map-maxep-dispute-topic-010",
+      "start_line": 63,
+      "end_line": 71,
+      "title": "Field map: MaxEP dispute (topic 0.10)",
+      "entry_sha256": "d446b78f6255756f7d79e90dcde0f7d7a194290e2c075e45d420d0b5ce525d83",
       "stream": "research",
       "areas": [
         "research-core"
