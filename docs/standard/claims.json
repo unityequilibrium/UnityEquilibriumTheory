@@ -66,6 +66,15 @@
       "note": "Background forecast, no data (author chose the negative-xi branch, 2026-12-03, chat). Ye's 5 percent stronger early gravity sits at the BBN 2-sigma edge. Same direction as Ballardini et al. 2020: tension reduced, not removed. Not UET-distinct."
     },
     {
+      "claim_id": "C_SC1_CURVATURE_SCREENING",
+      "statement": "The parent action cannot screen psi in the solar system with its own terms. Inside matter the xi_c psi^2 R term with xi_c < 0 pulls psi toward zero with mass^2 = |xi_c| kappa rho / (F + 6 xi_c^2 psi^2), but for every xi_c < 0 a body of surface potential GM/(Rc^2) gets x^2 <= sqrt(6/F) (GM/Rc^2)/(2 psi). At Ye's point (psi today 5.48) the Sun's charge is reduced by 8.5e-9, gamma - 1 stays at -3.2e-4 (14 times the Cassini bound), and screening the Sun would need psi today below 7.6e-8.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SC1_CURVATURE_SCREENING"
+      ],
+      "note": "Author asked for this wave (2026-12-03, chat) before any card on xi_c < 0 vs CMB + BAO (T046 brief). Closes Ye's Thawing Gravity region to UET without an added term; adding one (e.g. Ye's X^2) is the author's decision. Not UET-distinct."
+    },
+    {
       "claim_id": "C_C2_FRW_CMB_ANGLE",
       "statement": "With radiation added and psi released in the radiation era, the parent action's minimal-coupling w(a) is unchanged from C1, while xi_c != 0 shifts w0 by up to 0.05 through the matter-era F' R drive; at fixed physical densities the thawing family moves the CMB acoustic angle theta* from LambdaCDM by +0.57% at the T040 best point and up to +1.6% on the points computed.",
       "level": "L2_CONFRONTED",

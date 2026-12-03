@@ -1,5 +1,12 @@
 # Topic 0.3 update log
 
+## 2026-12-03 - Wave SC1: can the parent action screen psi in the Sun?
+
+- Question: Ye's xi_c < 0 fit needs screening; can UET's own xi_c psi^2 R term provide it? Code `core/03_lanes/scalar_tensor/uet_curvature_screening.py`, claim `C_SC1_CURVATURE_SCREENING` (L1).
+- In matter psi gets mass^2 = |xi_c| kappa rho / (F + 6 xi^2 psi^2); for any xi_c, x^2 <= sqrt(6/F) (GM/Rc^2)/(2 psi).
+- At Ye's point the Sun's charge drops by 8.5e-9; gamma - 1 stays 14 times the Cassini bound. Screening needs psi today < 7.6e-8.
+- Ye's region stays closed to UET without an added term (author's decision). No T046 difference card.
+
 ## 2026-12-03 - Wave QH3: negative xi_c, stronger early gravity
 
 - Question: can psi with xi_c < 0 make early gravity stronger and fade by itself within Cassini, LLR and BBN? Code `core/03_lanes/scalar_tensor/uet_negative_xi_early_gravity.py`, claim `C_QH3_NEGATIVE_XI_EARLY_GRAVITY` (L1).

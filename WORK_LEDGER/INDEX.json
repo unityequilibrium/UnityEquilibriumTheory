@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 96,
-    "entries": 1161,
+    "entries": 1162,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 910,
+      "research": 911,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -495,8 +495,8 @@
     },
     {
       "path": "2026/2026-12-03.md",
-      "sha256": "e4ee09a997fb06ababc92206d14c92f357535ca2be6cbb7e9904e3f440b5db71",
-      "entries": 13
+      "sha256": "a5fdf47c12faa400397e563278d970569652998176f4d7dbe5677fa29c5ecb85",
+      "entries": 14
     },
     {
       "path": "2026-08-14.md",
@@ -23676,12 +23676,32 @@
       "source": "2026/2026-12-03.md",
       "anchor": "t046-question-brief-negative-xi_c-vs-cmb--bao-stops-at-b1b3-topic-03",
       "start_line": 123,
-      "end_line": 131,
+      "end_line": 132,
       "title": "T046 question brief: negative xi_c vs CMB + BAO stops at B1/B3 (topic 0.3)",
-      "entry_sha256": "d688405df447c30907ca9cbfd1a38cd9314427baffb6349bc76859b5a2c5f331",
+      "entry_sha256": "a526ed54873b7cc83a16b10daad14880c4e019f742a06f37ceff07d19f8bd2b1",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#wave-sc1-curvature-screening-of-psi-in-the-sun-topic-03",
+      "source": "2026/2026-12-03.md",
+      "anchor": "wave-sc1-curvature-screening-of-psi-in-the-sun-topic-03",
+      "start_line": 133,
+      "end_line": 141,
+      "title": "Wave SC1: curvature screening of psi in the Sun (topic 0.3)",
+      "entry_sha256": "c16c6fe49bae7818df62a00d802ec6949f6d61ebbfd78af238d225cb558492e1",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"
