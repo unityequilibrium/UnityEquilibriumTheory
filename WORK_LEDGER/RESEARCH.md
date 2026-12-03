@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 899. Counts describe records, not accomplishments.
+Indexed entries: 900. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-03 | [Field map: house threshold gamma = 1/2 across scales (topic 0.14, problem 5)](2026/2026-12-03.md#field-map-house-threshold-gamma--12-across-scales-topic-014-problem-5) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-03 | [Stress 18: meeting limits like HC1 (topic 0.23, problem 5)](2026/2026-12-03.md#stress-18-meeting-limits-like-hc1-topic-023-problem-5) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-03 | [R15: field map of the cosmic dipole (topic 0.26)](2026/2026-12-03.md#r15-field-map-of-the-cosmic-dipole-topic-026) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-02 | [Wave MC1: Padmanabhan's mode count at the author's horizon (L1)](2026/2026-12-02.md#wave-mc1-padmanabhans-mode-count-at-the-authors-horizon-l1) (L253) | research-core | explicit_stream_and_area |

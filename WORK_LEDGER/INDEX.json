@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 96,
-    "entries": 1150,
+    "entries": 1151,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 899,
+      "research": 900,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -495,8 +495,8 @@
     },
     {
       "path": "2026/2026-12-03.md",
-      "sha256": "ebacb4b9792b15fa1b5ec4e3d9ee954c438d3bd58d367122c6dcd3bac9ab1915",
-      "entries": 2
+      "sha256": "23250ccfde3e476039f9b7ca64636db6d634d22d056922473c7fe6fb6ea8da9f",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -23456,9 +23456,29 @@
       "source": "2026/2026-12-03.md",
       "anchor": "stress-18-meeting-limits-like-hc1-topic-023-problem-5",
       "start_line": 13,
-      "end_line": 21,
+      "end_line": 22,
       "title": "Stress 18: meeting limits like HC1 (topic 0.23, problem 5)",
-      "entry_sha256": "b75e96612baa0813fa711489d5b169336b894a4fed860d1064680c4973867ab7",
+      "entry_sha256": "7bf0f68104822bed8ace7193655537818956eb063439506e802ab678688719ab",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#field-map-house-threshold-gamma--12-across-scales-topic-014-problem-5",
+      "source": "2026/2026-12-03.md",
+      "anchor": "field-map-house-threshold-gamma--12-across-scales-topic-014-problem-5",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "Field map: house threshold gamma = 1/2 across scales (topic 0.14, problem 5)",
+      "entry_sha256": "30da0bb0c2ffcbdba604b4040fbfe5361141aef9b59b979988a0349367fe1869",
       "stream": "research",
       "areas": [
         "research-core"

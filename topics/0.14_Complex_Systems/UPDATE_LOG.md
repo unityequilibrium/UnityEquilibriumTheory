@@ -48,3 +48,9 @@
 - Derived: The registered layer 3 has an exact distance to balance, V = h(R, R1*) + F_1 h(n_1, n_1*) + sum F_j n_j, whose rate is -(delta + a_1 F_1 n_1*)(R - R1*)^2/R - sum a_j F_j n_j (R_j* - R1*).
 - Limits: Topic 0.14. See the claim note for the rest.
 - Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-12-03 - Field map: the house threshold gamma = 1/2 across three systems
+
+- Question: does the HS1 threshold (fixed draw on a refilling house that dies empty) carry to fisheries, insecure forest tenure and parasites? Note: `Doc/LITERATURE_MAP_HOUSE_THRESHOLD_2026-12-03.md`.
+- Finding: none of the three meets the four conditions. Fisheries and forests have adaptive managers (Clark 1973; Bohn and Deacon 2000: ownership risk acts as a higher discount rate), which HS1 itself says never eat the house. Obligate killers and phage lysis follow a marginal-value rule on a host that does not refill (Ebert and Weisser 1997; Wang 2006).
+- The direction (higher day-one risk, faster use) matches all three fields. The mapping of gamma to a real system is still an AI guess; no card.
