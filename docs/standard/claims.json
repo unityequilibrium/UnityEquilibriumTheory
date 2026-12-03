@@ -703,6 +703,15 @@
       "note": "Endoreversible thermodynamics (Novikov 1957; Curzon and Ahlborn 1975) and the maximum power principle; not UET-distinct. Puts the author's 2026-11-23 statement in one equation (AUTHOR_PROPOSITION §4): openness is a ceiling, the order needs the system's engine, the environment (T_h, T_c) is a limit, not a choice. The model (Newtonian contacts, reversible core) is an AI choice. Confronted in T033 (2026-11-25): 13 real power plants scatter around eta_CA with a median gap of 19 percent (INCONCLUSIVE); L2 approved by the author."
     },
     {
+      "claim_id": "C_L3_TWO_BOX_WORK_PEAK",
+      "statement": "In the two-box climate model with linear radiation, UET's openness ceiling K (sqrt T_h - sqrt T_c)^2 with T_h, T_c the no-transport box temperatures and K = B/2 is exactly the work peak when the work leaves the system; when the work is dissipated inside and reaches the cold box (the field's model) the peak is lower by about d/4 and lies at larger transport than the maximum entropy production point by about d/8, d = 1 - T1*/T0*, because W = T1 S at every transport.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_WP1_TWO_BOX_WORK_PEAK"
+      ],
+      "note": "Reproduces the field (Gordon and Zarmi 1989; Lorenz et al. 2001); not UET-distinct. Mapping AI_FROM_FIELD. Answers which bookkeeping the ceiling assumes and how close the work peak and MaxEP are; it does not say where the real atmosphere sits (the field dispute, topics/0.10_Fluid_Dynamics_Chaos/Doc/LITERATURE_MAP_MAXEP_2026-12-03.md)."
+    },
+    {
       "claim_id": "C_L3_OPENNESS_LAYER3",
       "statement": "The openness ceiling of D13 composes with the layer-3 pool equation of L3-2: with the drawn work filling the pool, S = eta K (sqrt T_h - sqrt T_c)^2 / e, the steady pool is linear in openness, the two persistence thresholds are one condition (T_c sigma_d = e delta R*_min / eta), a structure survives ln(R_ss/R*_i)/delta after the system closes and appears -ln(1 - R*_i/R_ss)/delta after it opens.",
       "level": "FAILED",

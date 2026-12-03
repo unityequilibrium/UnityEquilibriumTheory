@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 96,
-    "entries": 1155,
+    "entries": 1156,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 904,
+      "research": 905,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -495,8 +495,8 @@
     },
     {
       "path": "2026/2026-12-03.md",
-      "sha256": "00e9120096082f24f548eec28ce1e4712ab7983b5227e5cd52f9ef123667d824",
-      "entries": 7
+      "sha256": "cc4c154591e6adfbd70c655b458ef20140505edbc2e3b0a258660e403fb51ce6",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -23556,9 +23556,29 @@
       "source": "2026/2026-12-03.md",
       "anchor": "field-map-maxep-dispute-topic-010",
       "start_line": 63,
-      "end_line": 71,
+      "end_line": 72,
       "title": "Field map: MaxEP dispute (topic 0.10)",
-      "entry_sha256": "d446b78f6255756f7d79e90dcde0f7d7a194290e2c075e45d420d0b5ce525d83",
+      "entry_sha256": "cdfde2422390fa3c8a0f6a794a5da9fdefb316da68d9170b4923bb026250b058",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#wave-wp1-openness-ceiling-vs-two-box-work-peak-topic-010",
+      "source": "2026/2026-12-03.md",
+      "anchor": "wave-wp1-openness-ceiling-vs-two-box-work-peak-topic-010",
+      "start_line": 73,
+      "end_line": 81,
+      "title": "Wave WP1: openness ceiling vs two-box work peak (topic 0.10)",
+      "entry_sha256": "83e0171cff9748a8901b67a15d5dcc1b0568fc333fcd39aca5c166b6f3160754",
       "stream": "research",
       "areas": [
         "research-core"
