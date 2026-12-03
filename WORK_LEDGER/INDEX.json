@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 96,
-    "entries": 1160,
+    "entries": 1161,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 909,
+      "research": 910,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -495,8 +495,8 @@
     },
     {
       "path": "2026/2026-12-03.md",
-      "sha256": "0b5e1f217a703fe45b5362f779a5fbc9e23fd55cf76928bab5c5c2031bb6adce",
-      "entries": 12
+      "sha256": "e4ee09a997fb06ababc92206d14c92f357535ca2be6cbb7e9904e3f440b5db71",
+      "entries": 13
     },
     {
       "path": "2026-08-14.md",
@@ -23656,12 +23656,32 @@
       "source": "2026/2026-12-03.md",
       "anchor": "wave-qh3-negative-xi_c-early-gravity-vs-bbn-and-the-cmb-angle-topic-03",
       "start_line": 113,
-      "end_line": 121,
+      "end_line": 122,
       "title": "Wave QH3: negative xi_c, early gravity vs BBN and the CMB angle (topic 0.3)",
-      "entry_sha256": "c4e84c2a1db87e03ea004c66a3deb5a116b7cdb0ffd6f0e1939ba1836c7d8f9a",
+      "entry_sha256": "79bbd0a3d76e51e5c5c94bd3d9375e7872171f5feaadb517c1b2637b01abf0e9",
       "stream": "research",
       "areas": [
         "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#t046-question-brief-negative-xi_c-vs-cmb--bao-stops-at-b1b3-topic-03",
+      "source": "2026/2026-12-03.md",
+      "anchor": "t046-question-brief-negative-xi_c-vs-cmb--bao-stops-at-b1b3-topic-03",
+      "start_line": 123,
+      "end_line": 131,
+      "title": "T046 question brief: negative xi_c vs CMB + BAO stops at B1/B3 (topic 0.3)",
+      "entry_sha256": "d688405df447c30907ca9cbfd1a38cd9314427baffb6349bc76859b5a2c5f331",
+      "stream": "research",
+      "areas": [
+        "research-standards"
       ],
       "related_streams": [
         "research"

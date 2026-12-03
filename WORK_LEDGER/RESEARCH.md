@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 909. Counts describe records, not accomplishments.
+Indexed entries: 910. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-03 | [T046 question brief: negative xi_c vs CMB + BAO stops at B1/B3 (topic 0.3)](2026/2026-12-03.md#t046-question-brief-negative-xi_c-vs-cmb--bao-stops-at-b1b3-topic-03) (L123) | research-standards | explicit_stream_and_area |
 | 2026-12-03 | [Wave QH3: negative xi_c, early gravity vs BBN and the CMB angle (topic 0.3)](2026/2026-12-03.md#wave-qh3-negative-xi_c-early-gravity-vs-bbn-and-the-cmb-angle-topic-03) (L113) | research-core | explicit_stream_and_area |
 | 2026-12-03 | [Wave QH2: one-psi window vs CMB angle (topic 0.3)](2026/2026-12-03.md#wave-qh2-one-psi-window-vs-cmb-angle-topic-03) (L103) | research-core | explicit_stream_and_area |
 | 2026-12-03 | [Wave QH1: one psi for two roles (topic 0.3)](2026/2026-12-03.md#wave-qh1-one-psi-for-two-roles-topic-03) (L93) | research-core | explicit_stream_and_area |
