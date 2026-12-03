@@ -1,5 +1,12 @@
 # Topic 0.3 update log
 
+## 2026-12-03 - Wave QH2: the QH1 window against the CMB angle
+
+- Question: can the one-psi window of QH1 keep the CMB angle? Code `core/03_lanes/scalar_tensor/uet_one_psi_cmb_forecast.py`, claim `C_QH2_ONE_PSI_CMB_ANGLE` (L1); hi_class patch for the cross-check.
+- The quartic swing holds 30-39 percent of the energy at z = 5-7; theta* is 7-10 percent above LambdaCDM at fixed densities.
+- h >= 0.45 restores theta* at only 2 of 7 points (h = 0.46-0.47), with BAO distances 12-29 percent off. The window needs lower H0, not higher.
+- Background forecast, no data; author chose it over Test Card T045. The T045 pipeline (hi_class + cobaya, CMB + BAO) works but is not in the repo.
+
 ## 2026-12-03 - Wave QH1: one psi for early modified gravity and late dark energy
 
 - Question (author chose Q-H1): can one psi be both EMG and late thawing dark energy? Code `core/03_lanes/scalar_tensor/uet_one_psi_two_roles.py`, claim `C_QH1_ONE_PSI_TWO_ROLES` (L1).

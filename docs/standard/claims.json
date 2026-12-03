@@ -48,6 +48,15 @@
       "note": "Background only; EMG strength from Franco Abellan et al. 2023; scan grid and thresholds are AI choices. Not checked against the CMB or structure growth. Topic 0.3, Q-H1 of topics/0.3_Cosmology_Hubble_Tension/Doc/LITERATURE_MAP_HUBBLE_TENSION_2026-12-03.md."
     },
     {
+      "claim_id": "C_QH2_ONE_PSI_CMB_ANGLE",
+      "statement": "In the QH1 window, where one psi of the parent action changes F by an EMG-sized amount at recombination and gives 1 + w0 >= 0.02 today within Cassini and lunar laser ranging, the slowly swinging quartic field holds 30-39 percent of the energy at z = 5-7; at fixed omega_b and omega_m the CMB angle theta* is 7-10 percent above LambdaCDM, and lowering h to 0.45 restores it at only 2 of 7 window points (h = 0.46-0.47), where BAO distances D_M/r_s are 12-29 percent off.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_QH2_ONE_PSI_CMB_ANGLE"
+      ],
+      "note": "Background forecast, no data (author chose this over Test Card T045, 2026-12-03). Closes the one-psi-two-roles band of C_QH1_ONE_PSI_TWO_ROLES as a Hubble-tension route: it needs lower, not higher, H0. Cross-checked with a patched hi_class. Not UET-distinct."
+    },
+    {
       "claim_id": "C_C2_FRW_CMB_ANGLE",
       "statement": "With radiation added and psi released in the radiation era, the parent action's minimal-coupling w(a) is unchanged from C1, while xi_c != 0 shifts w0 by up to 0.05 through the matter-era F' R drive; at fixed physical densities the thawing family moves the CMB acoustic angle theta* from LambdaCDM by +0.57% at the T040 best point and up to +1.6% on the points computed.",
       "level": "L2_CONFRONTED",
