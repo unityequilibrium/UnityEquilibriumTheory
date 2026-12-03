@@ -255,3 +255,9 @@
 - With the radial mode as the 125 GeV Higgs and lambda_chi about 0.13, Gamma(r -> Goldstones) = m_r^3/(32 pi rho0^2) = 0.32 GeV, so BR_inv = 0.987 against the ATLAS limit 0.107; survival needs lambda_chi < 2.0e-4, and a chiral Yukawa would also need rho0 > 3.9e9 GeV (red giants, g_ae < 1.3e-13).
 - Options for the author: gauge O(2) (the difference disappears), global with tiny lambda_chi (Higgs invisible width and Delta N_eff 0.027 to 0.39 become UET-specific predictions), explicit breaking, or chi is not the 125 GeV Higgs.
 - AI arithmetic at tree level; no physics test, no claim, no download.
+
+## 2026-12-03 — Stress 18: are there other meeting limits like HC1?
+- Question: besides HC1 (c <= 1 and c >= 1 meet at c = 1), does any pair of author limits pin one of the open values of STRESS_17? Note: `Doc/STRESS_18_MEETING_LIMITS_2026-12-03.md`.
+- Finding: none. g_c is pinned from one side at 0 (GR); burn rate, trace strength and readable fraction have only windows; the species reserve is a trade-off whose Nash point (item 10) is the field's optimal-reserve result.
+- Every value the author's principles pin equals the field's pin, because each principle comes from the field. Left: one law across scales.
+- Reading only; no claim, no card.

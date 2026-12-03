@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 96,
-    "entries": 1149,
+    "entries": 1150,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 898,
+      "research": 899,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -495,8 +495,8 @@
     },
     {
       "path": "2026/2026-12-03.md",
-      "sha256": "6a4a5aaccedfabce9c9174c0972bc804f5593f5ef69345b74bf49b9ca42e194f",
-      "entries": 1
+      "sha256": "ebacb4b9792b15fa1b5ec4e3d9ee954c438d3bd58d367122c6dcd3bac9ab1915",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -23436,9 +23436,29 @@
       "source": "2026/2026-12-03.md",
       "anchor": "r15-field-map-of-the-cosmic-dipole-topic-026",
       "start_line": 3,
-      "end_line": 11,
+      "end_line": 12,
       "title": "R15: field map of the cosmic dipole (topic 0.26)",
-      "entry_sha256": "deb1c8fbda4be046f057fb5a5d2f7621ed312def1194a7ea15fb46350e27d4ce",
+      "entry_sha256": "76de98ac421e24c430f9075285032292d025213971f7157696dea6edd217fc07",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#stress-18-meeting-limits-like-hc1-topic-023-problem-5",
+      "source": "2026/2026-12-03.md",
+      "anchor": "stress-18-meeting-limits-like-hc1-topic-023-problem-5",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "Stress 18: meeting limits like HC1 (topic 0.23, problem 5)",
+      "entry_sha256": "b75e96612baa0813fa711489d5b169336b894a4fed860d1064680c4973867ab7",
       "stream": "research",
       "areas": [
         "research-core"
