@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 96,
-    "entries": 1156,
+    "entries": 1157,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 905,
+      "research": 906,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -495,8 +495,8 @@
     },
     {
       "path": "2026/2026-12-03.md",
-      "sha256": "cc4c154591e6adfbd70c655b458ef20140505edbc2e3b0a258660e403fb51ce6",
-      "entries": 8
+      "sha256": "f23ed53cc633bf89265dd04ffb39a263b22819a9b382fec9a9f8b63f93154b9f",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -23576,9 +23576,29 @@
       "source": "2026/2026-12-03.md",
       "anchor": "wave-wp1-openness-ceiling-vs-two-box-work-peak-topic-010",
       "start_line": 73,
-      "end_line": 81,
+      "end_line": 82,
       "title": "Wave WP1: openness ceiling vs two-box work peak (topic 0.10)",
-      "entry_sha256": "83e0171cff9748a8901b67a15d5dcc1b0568fc333fcd39aca5c166b6f3160754",
+      "entry_sha256": "955061b6c6388ba1f05f873c17876bda7872fc3095a3f3ef7376242460f26168",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#field-map-hubble-tension-topic-03",
+      "source": "2026/2026-12-03.md",
+      "anchor": "field-map-hubble-tension-topic-03",
+      "start_line": 83,
+      "end_line": 91,
+      "title": "Field map: Hubble tension (topic 0.3)",
+      "entry_sha256": "95d1e8a9c2cece3a6d24ec4a45ad6de4a0e4b2ccb3b5b615c30c63bb6c97d942",
       "stream": "research",
       "areas": [
         "research-core"

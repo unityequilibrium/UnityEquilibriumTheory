@@ -1,5 +1,12 @@
 # Topic 0.3 update log
 
+## 2026-12-03 - Field map: the Hubble tension
+
+- Question: where does the field stand on the Hubble tension, and where does UET sit in it? Note: `Doc/LITERATURE_MAP_HUBBLE_TENSION_2026-12-03.md`.
+- Field: local H0 = 73.50 +- 0.81 (H0DN 2026), 7.1 sigma from CMB + LCDM and 5.0 sigma from BBN + DESI BAO; ACT DR6 finds no extended model that lifts H0 above about 71; late-time dark energy cannot close the gap; nonminimal coupling (Ye 2026, ln B = +12.1) and EDE still narrow it.
+- UET: the parent action contains Early Modified Gravity (2026-11-17); T040/T041 used a late thawing psi that does not touch H0. Open: can one psi do both (Q-H1), and does UET's allowed xi_c fix how much stronger early gravity was (Q-H2)?
+- Reading only; no claim, no card.
+
 ## 2026-12-02 - Test Card T044: holographic dark energy with c = 1 is FAILED
 
 - Brief `Doc/PROPOSAL_T044_HDE_C1_2026-12-02.md`; card approved 3ec71784f; run `Result/T044_run_2026-12-02.json`.

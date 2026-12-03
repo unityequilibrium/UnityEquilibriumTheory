@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 905. Counts describe records, not accomplishments.
+Indexed entries: 906. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-03 | [Field map: Hubble tension (topic 0.3)](2026/2026-12-03.md#field-map-hubble-tension-topic-03) (L83) | research-core | explicit_stream_and_area |
 | 2026-12-03 | [Wave WP1: openness ceiling vs two-box work peak (topic 0.10)](2026/2026-12-03.md#wave-wp1-openness-ceiling-vs-two-box-work-peak-topic-010) (L73) | research-core | explicit_stream_and_area |
 | 2026-12-03 | [Field map: MaxEP dispute (topic 0.10)](2026/2026-12-03.md#field-map-maxep-dispute-topic-010) (L63) | research-core | explicit_stream_and_area |
 | 2026-12-03 | [Problem 5 parked](2026/2026-12-03.md#problem-5-parked) (L53) | research-core | explicit_stream_and_area |
