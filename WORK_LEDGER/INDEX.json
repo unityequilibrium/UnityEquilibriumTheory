@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 97,
-    "entries": 1170,
+    "entries": 1171,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 919,
+      "research": 920,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -500,8 +500,8 @@
     },
     {
       "path": "2026/2026-12-04.md",
-      "sha256": "2fd92076c2eb7203bbe8451ce423b89ec9d517b75f364f884ac93f291b2a8316",
-      "entries": 4
+      "sha256": "f680f6e1a9e572fa2c6bd9037169dddbb255a7bc49a9f4b1ac92cba47d2bf650",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -23861,9 +23861,29 @@
       "source": "2026/2026-12-04.md",
       "anchor": "author-answer-space-starts-as-one-planck-sphere-topic-026",
       "start_line": 33,
-      "end_line": 41,
+      "end_line": 42,
       "title": "Author answer: space starts as one Planck sphere (topic 0.26)",
-      "entry_sha256": "400356ee1cec0efc38c9a68188fb8cbaaf0b538b027b07fb7a4024262c8515f6",
+      "entry_sha256": "6179a4ecd39b36fc907831dcf0216c231f39f7c5cb88eb4873125af603954d16",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#author-answer-4-pi-seed-at-the-hubble-radius-topic-026",
+      "source": "2026/2026-12-04.md",
+      "anchor": "author-answer-4-pi-seed-at-the-hubble-radius-topic-026",
+      "start_line": 43,
+      "end_line": 51,
+      "title": "Author answer: 4 pi seed at the Hubble radius (topic 0.26)",
+      "entry_sha256": "50548e5ac0b2238a225afb4c50afc8a70295bbe0c12698e5d1d98167253614f9",
       "stream": "research",
       "areas": [
         "research-core"

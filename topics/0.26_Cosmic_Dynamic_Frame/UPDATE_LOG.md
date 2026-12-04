@@ -71,3 +71,7 @@
 - Author chose 'one Planck sphere' (other option: full capacity from the start). Recorded in core/AUTHOR_PROPOSITION.md section 4 and page R14.
 - Consequence: the seed count is Padmanabhan's I_c = 4 pi (mu = 1), not free; Lambda is then tied to the inflation scale (about 1.2e15 GeV).
 - Open: 4 pi is counted at the Hubble radius, not at the author's horizon (MC1).
+
+## 2026-12-04 Author answer: seed at the Hubble radius, horizon as ceiling
+- Author chose 'separate roles': the 4 pi seed is counted at the Hubble radius, and the author's horizon stays the capacity ceiling (as in CE1).
+- Recorded in core/AUTHOR_PROPOSITION.md section 4 and page R14. The MC1 obstacle no longer blocks the 4 pi route.
