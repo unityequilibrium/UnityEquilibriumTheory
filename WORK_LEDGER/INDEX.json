@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 97,
-    "entries": 1177,
+    "entries": 1178,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 926,
+      "research": 927,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -500,8 +500,8 @@
     },
     {
       "path": "2026/2026-12-04.md",
-      "sha256": "6a849e5d854cea42792c8b1ce40ab75815f47e09a62102b3d0b6f77d7183ec3c",
-      "entries": 11
+      "sha256": "63d9217fb2bb27dc46bf674a94dc2579a6900af8d81f152b6e693bc420c9109b",
+      "entries": 12
     },
     {
       "path": "2026-08-14.md",
@@ -24001,9 +24001,29 @@
       "source": "2026/2026-12-04.md",
       "anchor": "wave-wc1-where-the-holes-wind-is-burned-topic-02",
       "start_line": 103,
-      "end_line": 111,
+      "end_line": 112,
       "title": "Wave WC1: where the hole's wind is burned (topic 0.2)",
-      "entry_sha256": "25dda750e84332b63b351848616de565b496ce4467e2d574c8783dbd9fa4fa46",
+      "entry_sha256": "411db9ea4a659cb5c8c1d192fd9a2c804f44bec1257b9d2da1040ef1a3501082",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#electron-heating-field-map-topic-02",
+      "source": "2026/2026-12-04.md",
+      "anchor": "electron-heating-field-map-topic-02",
+      "start_line": 113,
+      "end_line": 121,
+      "title": "Electron heating field map (topic 0.2)",
+      "entry_sha256": "f387e30ea42af2508be3558d6d047992b2dbef28d84447439ab7027b28e7cef2",
       "stream": "research",
       "areas": [
         "research-core"

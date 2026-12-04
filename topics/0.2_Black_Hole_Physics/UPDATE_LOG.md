@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-04 - Field map: electron heating behind fast shocks (reading only)
+
+- Topic 0.2, chosen by the author after WC1. File: `Doc/LITERATURE_MAP_ELECTRON_HEATING_2026-12-04.md`. No code, data or card.
+- At the shock: SNR Balmer data give T_e/T_p ~ (400 km/s / V)^2 (Ghavamian 2013), while PIC at 0.075c gives 0.3-0.5 (Vanthieghem 2024). Neither covers a fully ionized 0.1c shock.
+- WC1 code check: more heat at the shock makes protons cool more slowly (6.8e8 to 1.1e9 yr), so only downstream coupling decides R_C. No downstream rate was found (King & Pounds 2015: "considerable physical uncertainty").
+- Data lean to FGQ (no 1T Compton X-ray bump, Bourne & Nayakshin 2013) but do not decide.
+
 ## 2026-12-04 - Wave WC1: where the hole's wind is burned or kept (L1)
 
 - Question (author 2026-12-04): what sets the cooling switch MS1 borrowed? Code: `core/03_lanes/persistence/uet_hole_wind_cooling.py`, 77 physics tests. Claim `C_HOLE_WIND_COOLING`.
