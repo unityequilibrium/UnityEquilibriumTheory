@@ -75,3 +75,9 @@
 ## 2026-12-04 Author answer: seed at the Hubble radius, horizon as ceiling
 - Author chose 'separate roles': the 4 pi seed is counted at the Hubble radius, and the author's horizon stays the capacity ceiling (as in CE1).
 - Recorded in core/AUTHOR_PROPOSITION.md section 4 and page R14. The MC1 obstacle no longer blocks the 4 pi route.
+
+## 2026-12-04 Wave SC1: the one-Planck-sphere seed sets the inflation scale
+- Code: core/03_lanes/observation/uet_seed_count_inflation.py, 91 physics tests. Claim C_SEED_COUNT_INFLATION.
+- Padmanabhan's count I_c = 4 pi at the Hubble radius with measured Lambda: V^1/4 = 1.15e15 GeV (1.46e15 with SM g), r = 1.6e-6 to 4.2e-6.
+- Matter-like reheating raises V as x^(-1/12); r reaches the bound 0.036 only for x < 1.5e-12. UET's psi: r at most 7.3e-6 (T040 best +8%).
+- Reproduces Padmanabhan (5% check, his rho_L formula in the limit). Not UET-distinct; no data opened.

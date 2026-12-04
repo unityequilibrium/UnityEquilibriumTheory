@@ -989,6 +989,15 @@
       "note": "Background only; Omega_m = 0.30 and the grid are AI choices; radiation neglected. Which counting applies depends on whether a rolling psi is space (kind 1) or stuff (kind 2), an author question. Not UET-distinct."
     },
     {
+      "claim_id": "C_SEED_COUNT_INFLATION",
+      "statement": "With the author's seed of one Planck sphere (Padmanabhan's cosmic-information count I_c = 4 pi, counted at the Hubble radius) and the measured Lambda, the inflation energy scale is fixed at V^1/4 = 1.15e15 GeV for instant reheating (1.46e15 GeV with the Standard-Model degrees of freedom), so the tensor-to-scalar ratio is r = 1.6e-6 to 4.2e-6; it scales as x^(1/(3(1+w)) - 1/4) with the reheating ratio x, reaching today's bound 0.036 only for matter-like reheating with x below 1.5e-12, and UET's thawing psi (200 T040-grid runs) raises it to at most 7.3e-6.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SC1_SEED_COUNT_INFLATION"
+      ],
+      "note": "The law is Padmanabhan's (1302.3226, 1603.08658); the author's choices select it. Planck 2018 inputs, g = 106.75 and r bound are AI choices from memory; single-field slow roll assumed. A measured r above about 1e-3 would need extreme reheating; with standard reheating it would rule this route out. Not UET-distinct."
+    },
+    {
       "claim_id": "C_BURN_GRAVITY",
       "statement": "In general relativity with conserved energy-momentum, energy use moves gravity and adds none: trapped light and its walls have no net stress, escaping light lowers the mass. Streaming light gives a flat rotation curve (v^2 = M/r + 2L) but its share is twice the light-crossing time over the rest-mass burn time, 1.3e-8 for solar mass-to-light at 30 kpc, and no slower carrier helps. Burning lowers the late expansion for the same early universe, the wrong sign and at most 3e-6 against the needed 7e-2. Traces of conserved energy use therefore answer neither 0.1, 0.15 nor 0.3.",
       "level": "L1_CONSISTENT",

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 97,
-    "entries": 1171,
+    "entries": 1172,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 920,
+      "research": 921,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -500,8 +500,8 @@
     },
     {
       "path": "2026/2026-12-04.md",
-      "sha256": "f680f6e1a9e572fa2c6bd9037169dddbb255a7bc49a9f4b1ac92cba47d2bf650",
-      "entries": 5
+      "sha256": "6397489b5a704b5a8f21ed4384d6249ef7031dfede6e0dcd90c9f3fbdb9ac686",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -23881,9 +23881,29 @@
       "source": "2026/2026-12-04.md",
       "anchor": "author-answer-4-pi-seed-at-the-hubble-radius-topic-026",
       "start_line": 43,
-      "end_line": 51,
+      "end_line": 52,
       "title": "Author answer: 4 pi seed at the Hubble radius (topic 0.26)",
-      "entry_sha256": "50548e5ac0b2238a225afb4c50afc8a70295bbe0c12698e5d1d98167253614f9",
+      "entry_sha256": "55ac181d4138a02d9e54ba76fb95e82a9a4a168b99de14baf5c9f68956ca9dc9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#wave-sc1-the-one-planck-sphere-seed-sets-the-inflation-scale-topic-026",
+      "source": "2026/2026-12-04.md",
+      "anchor": "wave-sc1-the-one-planck-sphere-seed-sets-the-inflation-scale-topic-026",
+      "start_line": 53,
+      "end_line": 61,
+      "title": "Wave SC1: the one-Planck-sphere seed sets the inflation scale (topic 0.26)",
+      "entry_sha256": "bbda1ce650edfa779f71ad37a4c8ae1f9898d3ac31593b2a5aabe7b3bc0fa3bc",
       "stream": "research",
       "areas": [
         "research-core"

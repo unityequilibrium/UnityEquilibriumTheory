@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 920. Counts describe records, not accomplishments.
+Indexed entries: 921. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-04 | [Wave SC1: the one-Planck-sphere seed sets the inflation scale (topic 0.26)](2026/2026-12-04.md#wave-sc1-the-one-planck-sphere-seed-sets-the-inflation-scale-topic-026) (L53) | research-core | explicit_stream_and_area |
 | 2026-12-04 | [Author answer: 4 pi seed at the Hubble radius (topic 0.26)](2026/2026-12-04.md#author-answer-4-pi-seed-at-the-hubble-radius-topic-026) (L43) | research-core | explicit_stream_and_area |
 | 2026-12-04 | [Author answer: space starts as one Planck sphere (topic 0.26)](2026/2026-12-04.md#author-answer-space-starts-as-one-planck-sphere-topic-026) (L33) | research-core | explicit_stream_and_area |
 | 2026-12-04 | [Reading: laws that give Lambda from empty space (topic 0.26)](2026/2026-12-04.md#reading-laws-that-give-lambda-from-empty-space-topic-026) (L23) | research-core | explicit_stream_and_area |
