@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 97,
-    "entries": 1173,
+    "entries": 1174,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 922,
+      "research": 923,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -500,8 +500,8 @@
     },
     {
       "path": "2026/2026-12-04.md",
-      "sha256": "cb230ed5cc25e131894a9e8623c6b69d13316d1b68b2ccdd3e7d0dfb5b19639e",
-      "entries": 7
+      "sha256": "773e7303282b63186170438f0feb54eedd1441d5a71cfc7618d8d0e074dde4f3",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -23921,9 +23921,29 @@
       "source": "2026/2026-12-04.md",
       "anchor": "big-picture-after-the-lambda-line-core",
       "start_line": 63,
-      "end_line": 71,
+      "end_line": 72,
       "title": "Big picture after the Lambda line (core)",
-      "entry_sha256": "970cd404d302c753c1df41e94273fcbc7e9627b3376ce9d9528266d05e84e856",
+      "entry_sha256": "ebc06e0e660adebf4a04931617183baf25436a18ae110eaaf0bd77e45cadd400",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#lambda-line-closed-topic-026",
+      "source": "2026/2026-12-04.md",
+      "anchor": "lambda-line-closed-topic-026",
+      "start_line": 73,
+      "end_line": 81,
+      "title": "Lambda line closed (topic 0.26)",
+      "entry_sha256": "ce1b5a96fe3ec6fe86280df5e5a4190c7c0ecc9fa4bd3639f42f3621499b33ef",
       "stream": "research",
       "areas": [
         "research-core"

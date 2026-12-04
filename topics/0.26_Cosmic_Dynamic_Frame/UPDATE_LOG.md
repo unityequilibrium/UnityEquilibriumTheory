@@ -81,3 +81,6 @@
 - Padmanabhan's count I_c = 4 pi at the Hubble radius with measured Lambda: V^1/4 = 1.15e15 GeV (1.46e15 with SM g), r = 1.6e-6 to 4.2e-6.
 - Matter-like reheating raises V as x^(-1/12); r reaches the bound 0.036 only for x < 1.5e-12. UET's psi: r at most 7.3e-6 (T040 best +8%).
 - Reproduces Padmanabhan (5% check, his rho_L formula in the limit). Not UET-distinct; no data opened.
+
+## 2026-12-04 Lambda line closed by the author
+- Author chose 'close Lambda, next topic' after the big-picture review. Open root left as a research question: why the seed is exactly 4 pi at the Hubble radius (Planck-scale physics).
