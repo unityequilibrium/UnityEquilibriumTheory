@@ -60,3 +60,9 @@
 - Recorded in core/AUTHOR_PROPOSITION.md section 4 and page R14.
 - Consequence: Lambda must come from empty space itself; routes that tie it to the amount of matter are dropped.
 - Open: no law yet; Padmanabhan's pure-geometry N = 4 pi gives about 1e-103 at mu = 1 and its reason fails at the author's horizon (MC1).
+
+## 2026-12-04 Reading: laws that give Lambda from empty space
+- Author chose 'read field first'. Read 9 routes (Padmanabhan 2013/2016 and Addazi-Meluccio 2026 in passages; the rest abstracts); table in page R14.
+- None meets all three author constraints (no matter, one universe, constant): each uses a put-in large number, the age or volume, matter, or selection.
+- Closest: a pure count of space (Padmanabhan I_c = 4 pi; integer k ~ S_dS). Padmanabhan's full formula contains matter; read the other way it constrains the inflation scale (about 1e15 GeV, r about 1e-6 to 6e-4, AI recall).
+- MC1 still holds: 4 pi needs counting at the Hubble radius, not at the author's horizon.
