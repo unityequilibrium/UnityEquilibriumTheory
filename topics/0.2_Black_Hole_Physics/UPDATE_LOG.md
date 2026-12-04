@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-04 - Wave MS1: a cooled hole wind stalls bulge gas below M_sigma (L1)
+
+- Question (author 2026-12-04): does the energy flowing through a black hole stop its growth at M ~ sigma^4? Code: `core/03_lanes/persistence/uet_hole_feedback_msigma.py`, 109 physics tests. Claim `C_HOLE_FEEDBACK_MSIGMA`.
+- Derived: d(R Rdot)/dt = 2 sigma^2 (M/M_sigma - 1) exactly; M_sigma = 3.1e8 M_sun at 200 km/s; the cooled wind passes about 2% of its power and burns the rest.
+- An uncooled wind passes 2/3 as P dV, keeps 1/3 as heat and has no mass threshold, so sigma^4 needs the cooled regime. King's 3e8 and 1230 km/s are reproduced.
+- Not derived: the cooling switch, dark matter in sigma. Not UET-distinct; no data compared.
+
 ## 2026-12-04 - Field map: where the M-sigma relation comes from (reading only)
 
 - Topic 0.2, chosen by the author. File: `Doc/LITERATURE_MAP_M_SIGMA_2026-12-04.md`. No code, no data, no card.
