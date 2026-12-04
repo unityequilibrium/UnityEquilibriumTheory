@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-04 - Field map: where the M-sigma relation comes from (reading only)
+
+- Topic 0.2, chosen by the author. File: `Doc/LITERATURE_MAP_M_SIGMA_2026-12-04.md`. No code, no data, no card.
+- Rival explanations: feedback (King 2003, M = f_g kappa sigma^4/(pi G^2)) or the averaging of uncorrelated masses through mergers (Jahnke & Maccio 2011).
+- Against averaging: dwarf galaxies stay on sigma^4, while averaging predicts sigma^2 (King & Nealon 2020). JWST holes at z = 4-7 sit above M-M_star but not above M-sigma (Pacucci 2023).
+- Link: the author's "shares energy" image matches feedback (an AI mapping). Next: the author chooses whether to derive M_sigma from UET energy flow.
+
 ## 2026-11-30 - Wave BH2: a spinning hole as store, burn and trace (L1)
 
 - Topic 0.2. Code: `core/03_lanes/persistence/uet_hole_engine.py`, 65 physics tests, 12 mutations caught. Claim `C_HOLE_ENGINE`.
