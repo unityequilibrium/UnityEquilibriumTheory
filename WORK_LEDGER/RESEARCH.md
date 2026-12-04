@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 927. Counts describe records, not accomplishments.
+Indexed entries: 928. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-04 | [Wave WC2: proton-electron coupling of the hole's wind (topic 0.2)](2026/2026-12-04.md#wave-wc2-proton-electron-coupling-of-the-holes-wind-topic-02) (L123) | research-core | explicit_stream_and_area |
 | 2026-12-04 | [Electron heating field map (topic 0.2)](2026/2026-12-04.md#electron-heating-field-map-topic-02) (L113) | research-core | explicit_stream_and_area |
 | 2026-12-04 | [Wave WC1: where the hole's wind is burned (topic 0.2)](2026/2026-12-04.md#wave-wc1-where-the-holes-wind-is-burned-topic-02) (L103) | research-core | explicit_stream_and_area |
 | 2026-12-04 | [Wave MS1: hole wind and M_sigma (topic 0.2)](2026/2026-12-04.md#wave-ms1-hole-wind-and-m_sigma-topic-02) (L93) | research-core | explicit_stream_and_area |

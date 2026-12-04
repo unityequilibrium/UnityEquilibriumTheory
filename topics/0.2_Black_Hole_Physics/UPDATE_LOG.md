@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-04 - Wave WC2: how fast must heat reach the electrons? (L1)
+
+- Question (author 2026-12-04): what coupling rate and plasma beta would let the hole's wind be burned far out? Code: `core/03_lanes/persistence/uet_hole_wind_coupling.py`, 63 physics tests. Claim `C_HOLE_WIND_COUPLING`.
+- Derived (sigma = 200 km/s): burned zone 73 pc with Coulomb coupling, at most 365 pc with full coupling; half way needs coupling 19 times Coulomb. R_C grows as A^(2/5) on the electron plateau.
+- Turbulence burns more than half its power only below beta_i = 1.2 (Kawazura 2019), i.e. B ~ 0.015-0.075 G in the shocked wind. Correction: WC1's "about r_h" holds only to a factor ~2 (time definition).
+- Not derived: the coupling mechanism and the field. Not UET-distinct; no data.
+
 ## 2026-12-04 - Field map: electron heating behind fast shocks (reading only)
 
 - Topic 0.2, chosen by the author after WC1. File: `Doc/LITERATURE_MAP_ELECTRON_HEATING_2026-12-04.md`. No code, data or card.

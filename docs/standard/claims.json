@@ -952,6 +952,15 @@
       "note": "Topic 0.2, author 2026-12-04 (calculate the cooling switch after MS1). Nearest theory: King 2003; Faucher-Giguere & Quataert 2012 (reproduced). Mapping burned/kept = radiated/retained heat is AI, from BH2 words. v_s = sigma is an AI choice; mixing, free-free and synchrotron left out. Not UET-distinct; no data."
     },
     {
+      "claim_id": "C_HOLE_WIND_COUPLING",
+      "statement": "In FGQ's two-temperature equations with the proton-electron coupling raised A times above Coulomb, a black hole's shocked wind at M = M_sigma (sigma = 200 km/s, shell speed sigma) is burned out to 73 pc at A = 1 and at most 365 pc at full coupling; reaching half way needs A = 19 and 90% needs A = 224, and on the electron plateau R_C grows as A^(2/5). Turbulent heating (Kawazura et al. 2019) gives Compton-cooled electrons, and so burns, more than half of its power only below beta_i = 1.2, which in the shocked wind needs fields of 0.015-0.075 G.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_WC2_HOLE_WIND_COUPLING"
+      ],
+      "note": "Topic 0.2, author 2026-12-04 (derive the downstream coupling after the electron-heating field map). Nearest theory: Faucher-Giguere & Quataert 2012; Kawazura, Barnes & Schekochihin 2019 (reproduced, not extended). No coupling rate or field value is assumed: both are left as the next research questions. Not UET-distinct; no data."
+    },
+    {
       "claim_id": "C_L3_STORE_CLOSURE",
       "statement": "If every structure lives on its own store (de/dt = c R - P, gone at zero, dividing at E), the steady threshold is R* = P / c for every store size, store-conserving division and uptake noise, the same as the registered 1/(a tau); a larger store gives no advantage under steady supply and is a cost (P + mu e_bar)/c when structures are lost from outside. Without supply nobody dies for half of the full life and all die in the other half, unlike the registered exponential. With gaps in supply the best store is one to two and a half times the burn over the gap.",
       "level": "L1_CONSISTENT",

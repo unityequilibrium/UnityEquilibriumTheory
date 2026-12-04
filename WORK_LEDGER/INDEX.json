@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 97,
-    "entries": 1178,
+    "entries": 1179,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 927,
+      "research": 928,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -500,8 +500,8 @@
     },
     {
       "path": "2026/2026-12-04.md",
-      "sha256": "63d9217fb2bb27dc46bf674a94dc2579a6900af8d81f152b6e693bc420c9109b",
-      "entries": 12
+      "sha256": "48623aac6d79a9ce412a92e29fb01a9235fa9ea2698a7adb547accd85661bbfe",
+      "entries": 13
     },
     {
       "path": "2026-08-14.md",
@@ -24021,9 +24021,29 @@
       "source": "2026/2026-12-04.md",
       "anchor": "electron-heating-field-map-topic-02",
       "start_line": 113,
-      "end_line": 121,
+      "end_line": 122,
       "title": "Electron heating field map (topic 0.2)",
-      "entry_sha256": "f387e30ea42af2508be3558d6d047992b2dbef28d84447439ab7027b28e7cef2",
+      "entry_sha256": "646c5bf41bdd9077de19334d2dd8fcec4f83d15aacc4132886eb9a490bdaeb88",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#wave-wc2-proton-electron-coupling-of-the-holes-wind-topic-02",
+      "source": "2026/2026-12-04.md",
+      "anchor": "wave-wc2-proton-electron-coupling-of-the-holes-wind-topic-02",
+      "start_line": 123,
+      "end_line": 131,
+      "title": "Wave WC2: proton-electron coupling of the hole's wind (topic 0.2)",
+      "entry_sha256": "adbee400c7b5f41b19d76aeacf3bc436df1232707c5f0f1c17cdd5863110b9fa",
       "stream": "research",
       "areas": [
         "research-core"
