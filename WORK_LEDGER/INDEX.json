@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 97,
-    "entries": 1169,
+    "entries": 1170,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 918,
+      "research": 919,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -500,8 +500,8 @@
     },
     {
       "path": "2026/2026-12-04.md",
-      "sha256": "422314b33d5a7a1cffa8c91f5f0e599d51c5b01446afb77671f23efdb66d5751",
-      "entries": 3
+      "sha256": "2fd92076c2eb7203bbe8451ce423b89ec9d517b75f364f884ac93f291b2a8316",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -23841,9 +23841,29 @@
       "source": "2026/2026-12-04.md",
       "anchor": "reading-laws-that-give-lambda-from-empty-space-topic-026",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "Reading: laws that give Lambda from empty space (topic 0.26)",
-      "entry_sha256": "5288eeacdc6ce579e851c84afd236b19eb2094279f86d88c4d839863a061d76a",
+      "entry_sha256": "501de9a1acaccbc31edd9a4390c3d5eb9421bacd6e4d4b30d54ecec24fb5a4ee",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#author-answer-space-starts-as-one-planck-sphere-topic-026",
+      "source": "2026/2026-12-04.md",
+      "anchor": "author-answer-space-starts-as-one-planck-sphere-topic-026",
+      "start_line": 33,
+      "end_line": 41,
+      "title": "Author answer: space starts as one Planck sphere (topic 0.26)",
+      "entry_sha256": "400356ee1cec0efc38c9a68188fb8cbaaf0b538b027b07fb7a4024262c8515f6",
       "stream": "research",
       "areas": [
         "research-core"

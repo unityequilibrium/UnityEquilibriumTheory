@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 918. Counts describe records, not accomplishments.
+Indexed entries: 919. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-04 | [Author answer: space starts as one Planck sphere (topic 0.26)](2026/2026-12-04.md#author-answer-space-starts-as-one-planck-sphere-topic-026) (L33) | research-core | explicit_stream_and_area |
 | 2026-12-04 | [Reading: laws that give Lambda from empty space (topic 0.26)](2026/2026-12-04.md#reading-laws-that-give-lambda-from-empty-space-topic-026) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-04 | [Author answer: horizon capacity fixed before mass (topic 0.26)](2026/2026-12-04.md#author-answer-horizon-capacity-fixed-before-mass-topic-026) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-04 | [Author answer: rolling psi is kind 2 (topic 0.26)](2026/2026-12-04.md#author-answer-rolling-psi-is-kind-2-topic-026) (L3) | research-core | explicit_stream_and_area |
