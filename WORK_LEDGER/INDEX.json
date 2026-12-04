@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 97,
-    "entries": 1179,
+    "entries": 1180,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 928,
+      "research": 929,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -500,8 +500,8 @@
     },
     {
       "path": "2026/2026-12-04.md",
-      "sha256": "48623aac6d79a9ce412a92e29fb01a9235fa9ea2698a7adb547accd85661bbfe",
-      "entries": 13
+      "sha256": "1ddb1247debde38b80a89cb2955bfa5187cc2bee912b8eb59f7f9dd2aeaef22c",
+      "entries": 14
     },
     {
       "path": "2026-08-14.md",
@@ -24041,9 +24041,29 @@
       "source": "2026/2026-12-04.md",
       "anchor": "wave-wc2-proton-electron-coupling-of-the-holes-wind-topic-02",
       "start_line": 123,
-      "end_line": 131,
+      "end_line": 132,
       "title": "Wave WC2: proton-electron coupling of the hole's wind (topic 0.2)",
-      "entry_sha256": "adbee400c7b5f41b19d76aeacf3bc436df1232707c5f0f1c17cdd5863110b9fa",
+      "entry_sha256": "2f72c981046915b355668d97b697cd2fd58815349c1f5a880a3efc79bcecdf09",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#wind-magnetic-field-map-topic-02",
+      "source": "2026/2026-12-04.md",
+      "anchor": "wind-magnetic-field-map-topic-02",
+      "start_line": 133,
+      "end_line": 141,
+      "title": "Wind magnetic field map (topic 0.2)",
+      "entry_sha256": "0a88661df476138cafa860d41b7cf3f0876163ff3802928c53a4aa3f6a0acd93",
       "stream": "research",
       "areas": [
         "research-core"

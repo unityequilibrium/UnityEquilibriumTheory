@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-04 - Field map: magnetic field in the hole's shocked wind (reading only)
+
+- Topic 0.2, chosen by the author after WC2. File: `Doc/LITERATURE_MAP_WIND_MAGNETIC_FIELD_2026-12-04.md`. No code, data or card.
+- Most observed fields belong to the shocked galaxy gas, not the shocked wind (Nims et al. 2015). No measurement of the field in the shocked wind was found.
+- Rough jump-condition estimate (AI): post-shock beta = 3/(32 sigma_w), so beta_i = 1.2 needs a wind magnetization sigma_w ~ 0.08 at the reverse shock.
+- Radiation-driven winds and shock amplification (Caprioli & Spitkovsky 2014, abstract) point to beta of tens; the turbulence route probably burns little unless the wind is magnetically launched and stays magnetized.
+
 ## 2026-12-04 - Wave WC2: how fast must heat reach the electrons? (L1)
 
 - Question (author 2026-12-04): what coupling rate and plasma beta would let the hole's wind be burned far out? Code: `core/03_lanes/persistence/uet_hole_wind_coupling.py`, 63 physics tests. Claim `C_HOLE_WIND_COUPLING`.
