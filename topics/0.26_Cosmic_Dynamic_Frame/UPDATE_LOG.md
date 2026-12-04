@@ -54,3 +54,9 @@
 - Recorded in core/AUTHOR_PROPOSITION.md section 4 and page R14.
 - Consequence (from CF1, no new run): the ceiling passes all 200 T040-grid runs and cuts nothing in that family.
 - Left open: what law fixes the leftover Lambda (Padmanabhan mode-count route).
+
+## 2026-12-04 Author answer: the capacity of space is fixed before mass
+- Author chose 'find the law for Lambda', then 'fixed before mass' (other option: set by the mass that comes in).
+- Recorded in core/AUTHOR_PROPOSITION.md section 4 and page R14.
+- Consequence: Lambda must come from empty space itself; routes that tie it to the amount of matter are dropped.
+- Open: no law yet; Padmanabhan's pure-geometry N = 4 pi gives about 1e-103 at mu = 1 and its reason fails at the author's horizon (MC1).

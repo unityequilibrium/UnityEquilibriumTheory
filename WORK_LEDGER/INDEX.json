@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 97,
-    "entries": 1167,
+    "entries": 1168,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 916,
+      "research": 917,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -500,8 +500,8 @@
     },
     {
       "path": "2026/2026-12-04.md",
-      "sha256": "32e7a271f5cfcc29da842bab5a343321fd98054efe5a0e32c3700ad26d50b12d",
-      "entries": 1
+      "sha256": "d63c792c6f0cd7505e613d37e401b50c2bf5db5e29206776d8fffa563fb3d9f1",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -23801,9 +23801,29 @@
       "source": "2026/2026-12-04.md",
       "anchor": "author-answer-rolling-psi-is-kind-2-topic-026",
       "start_line": 3,
-      "end_line": 11,
+      "end_line": 12,
       "title": "Author answer: rolling psi is kind 2 (topic 0.26)",
-      "entry_sha256": "d03db584cd71baf48e9bb53f13f32fa5c56a387da8a3b579c8dcd31d65fd2202",
+      "entry_sha256": "896650d104d9669c97a9b13523bf20089c67c8a1b41bf81026696544a60e463b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#author-answer-horizon-capacity-fixed-before-mass-topic-026",
+      "source": "2026/2026-12-04.md",
+      "anchor": "author-answer-horizon-capacity-fixed-before-mass-topic-026",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "Author answer: horizon capacity fixed before mass (topic 0.26)",
+      "entry_sha256": "59e38ca635d5c9c3e7d8da2e1e9896792724accb84127b20147f580f8c0b15b5",
       "stream": "research",
       "areas": [
         "research-core"
