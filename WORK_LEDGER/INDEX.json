@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 97,
-    "entries": 1172,
+    "entries": 1173,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 921,
+      "research": 922,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -500,8 +500,8 @@
     },
     {
       "path": "2026/2026-12-04.md",
-      "sha256": "6397489b5a704b5a8f21ed4384d6249ef7031dfede6e0dcd90c9f3fbdb9ac686",
-      "entries": 6
+      "sha256": "cb230ed5cc25e131894a9e8623c6b69d13316d1b68b2ccdd3e7d0dfb5b19639e",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -23901,9 +23901,29 @@
       "source": "2026/2026-12-04.md",
       "anchor": "wave-sc1-the-one-planck-sphere-seed-sets-the-inflation-scale-topic-026",
       "start_line": 53,
-      "end_line": 61,
+      "end_line": 62,
       "title": "Wave SC1: the one-Planck-sphere seed sets the inflation scale (topic 0.26)",
-      "entry_sha256": "bbda1ce650edfa779f71ad37a4c8ae1f9898d3ac31593b2a5aabe7b3bc0fa3bc",
+      "entry_sha256": "d01ea86e3ebc3c14bc4eea8e2073dccbf1babf9cffbf9a38dc6e9935c1024522",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#big-picture-after-the-lambda-line-core",
+      "source": "2026/2026-12-04.md",
+      "anchor": "big-picture-after-the-lambda-line-core",
+      "start_line": 63,
+      "end_line": 71,
+      "title": "Big picture after the Lambda line (core)",
+      "entry_sha256": "970cd404d302c753c1df41e94273fcbc7e9627b3376ce9d9528266d05e84e856",
       "stream": "research",
       "areas": [
         "research-core"
