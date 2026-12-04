@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_WC1_HOLE_WIND_COOLING",
+  "claim_id": "C_HOLE_WIND_COOLING",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "burned_zone_one_temperature_sigma_200",
+      "value": 885.0,
+      "uncertainty": null,
+      "unit": "pc"
+    },
+    {
+      "name": "burned_zone_two_temperature_sigma_200",
+      "value": 33.0,
+      "uncertainty": null,
+      "unit": "pc"
+    },
+    {
+      "name": "hole_sphere_of_influence_at_m_sigma_200",
+      "value": 33.6,
+      "uncertainty": null,
+      "unit": "pc"
+    },
+    {
+      "name": "burned_zone_two_temperature_over_influence_sigma_200",
+      "value": 0.98,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "burned_zone_one_temperature_vs_1000",
+      "value": 177.0,
+      "uncertainty": null,
+      "unit": "pc"
+    },
+    {
+      "name": "burned_zone_two_temperature_vs_1000",
+      "value": 3.5,
+      "uncertainty": null,
+      "unit": "pc"
+    },
+    {
+      "name": "burned_zone_over_influence_scaling_exponent",
+      "value": 0.6,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "fgq_eq17_reproduced_at_1kpc",
+      "value": 1300000000.0,
+      "uncertainty": null,
+      "unit": "yr"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_hole_wind_cooling.py",
+    "commit": "9661eda4338b14825d964de6be8436ce4b1e6d27"
+  },
+  "artifacts": [],
+  "date": "2026-12-04",
+  "note": "Compton cooling of the shocked black-hole wind at M = M_sigma (L = L_Edd, v_in = 0.1c, tau = 1), with the flow time R/v_s. One temperature (King 2003, FGQ 2012 eq. 15) and two temperatures with Coulomb coupling (Faucher-Giguere & Quataert 2012, arXiv 1204.2547 sec. 2.2, passages read, eqs. 7, 14, 16, 17; their quoted numbers reproduced within 10%, eq. 15 within its one-figure rounding). Both cooling times go as R^2/L, so the wind is burned inside R_C = L/(K v_s) and kept outside. Compared with the hole's sphere of influence r_h = GM/sigma^2 (no choice): King's zone is ~26 r_h, FGQ's ~1 r_h at sigma = 200 km/s, growing as sigma^0.6. AI choice: shell speed v_s = sigma (also 1000 km/s reported). Left out: free-free, synchrotron, mixing with cold gas (shortens cooling), non-Coulomb electron heating. Reading (AI inference): the cooled shell MS1 needs for sigma^4 has room in the galaxy only under King's one-temperature assumption. No data compared. Not UET-distinct."
+}

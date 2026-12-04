@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-04 - Wave WC1: where the hole's wind is burned or kept (L1)
+
+- Question (author 2026-12-04): what sets the cooling switch MS1 borrowed? Code: `core/03_lanes/persistence/uet_hole_wind_cooling.py`, 77 physics tests. Claim `C_HOLE_WIND_COOLING`.
+- Derived: Compton cooling time ~ R^2/L, flow time R/v_s, so the wind is burned inside R_C = L/(K v_s). At sigma = 200 km/s, v_s = sigma: King (one temperature) 885 pc, about 26 r_h; FGQ (Coulomb-coupled electrons) 33 pc, about r_h = 34 pc.
+- Reading (AI): MS1's cooled shell has room in the galaxy only under King's assumption; with FGQ the burned zone ends near the hole's own sphere.
+- Not derived: electron heating beyond Coulomb, mixing; v_s is an AI choice. Not UET-distinct; no data.
+
 ## 2026-12-04 - Wave MS1: a cooled hole wind stalls bulge gas below M_sigma (L1)
 
 - Question (author 2026-12-04): does the energy flowing through a black hole stop its growth at M ~ sigma^4? Code: `core/03_lanes/persistence/uet_hole_feedback_msigma.py`, 109 physics tests. Claim `C_HOLE_FEEDBACK_MSIGMA`.

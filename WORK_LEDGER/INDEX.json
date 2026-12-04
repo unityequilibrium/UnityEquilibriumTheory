@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 97,
-    "entries": 1176,
+    "entries": 1177,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 925,
+      "research": 926,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -500,8 +500,8 @@
     },
     {
       "path": "2026/2026-12-04.md",
-      "sha256": "60703f4cbaa290d54c6b7347c410403bc19075752716ae060b5c82a4100690d6",
-      "entries": 10
+      "sha256": "6a849e5d854cea42792c8b1ce40ab75815f47e09a62102b3d0b6f77d7183ec3c",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -23981,9 +23981,29 @@
       "source": "2026/2026-12-04.md",
       "anchor": "wave-ms1-hole-wind-and-m_sigma-topic-02",
       "start_line": 93,
-      "end_line": 101,
+      "end_line": 102,
       "title": "Wave MS1: hole wind and M_sigma (topic 0.2)",
-      "entry_sha256": "0dd12e8107953327745ab1709fc4843566eacc4ddcc832df2c22a0c9eccb4316",
+      "entry_sha256": "d36da3e1ccd9654d1b883c355d1de177ba131e38e1cdfa8ce6e7034994f57d87",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#wave-wc1-where-the-holes-wind-is-burned-topic-02",
+      "source": "2026/2026-12-04.md",
+      "anchor": "wave-wc1-where-the-holes-wind-is-burned-topic-02",
+      "start_line": 103,
+      "end_line": 111,
+      "title": "Wave WC1: where the hole's wind is burned (topic 0.2)",
+      "entry_sha256": "25dda750e84332b63b351848616de565b496ce4467e2d574c8783dbd9fa4fa46",
       "stream": "research",
       "areas": [
         "research-core"

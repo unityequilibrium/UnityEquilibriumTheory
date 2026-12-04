@@ -943,6 +943,15 @@
       "note": "Topic 0.2, author 2026-12-04 (0.2 black holes) and 2026-12-02 (behaviour = energy flowing through); field map LITERATURE_MAP_M_SIGMA_2026-12-04. Nearest theory: King 2003, King 2005, Zubovas & King 2012 (reproduced). The regime switch (Compton cooling) is taken from the field, not derived; f_g, kappa, eta borrowed. The rival, merger averaging, is not addressed here. Not UET-distinct."
     },
     {
+      "claim_id": "C_HOLE_WIND_COOLING",
+      "statement": "A black hole's shocked wind at M = M_sigma loses its heat to the hole's light (inverse Compton) inside a radius R_C = L/(K v_s), because the cooling time grows as R^2/L and the flow time as R. If electrons stay as hot as protons (King 2003) R_C is about 885 pc at sigma = 200 km/s, about 26 times the hole's sphere of influence r_h = GM/sigma^2; if heat reaches the electrons only by Coulomb collisions (Faucher-Giguere & Quataert 2012) R_C is about 33 pc, about r_h, with R_C/r_h growing as sigma^0.6 (shell speed v_s = sigma).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_WC1_HOLE_WIND_COOLING"
+      ],
+      "note": "Topic 0.2, author 2026-12-04 (calculate the cooling switch after MS1). Nearest theory: King 2003; Faucher-Giguere & Quataert 2012 (reproduced). Mapping burned/kept = radiated/retained heat is AI, from BH2 words. v_s = sigma is an AI choice; mixing, free-free and synchrotron left out. Not UET-distinct; no data."
+    },
+    {
       "claim_id": "C_L3_STORE_CLOSURE",
       "statement": "If every structure lives on its own store (de/dt = c R - P, gone at zero, dividing at E), the steady threshold is R* = P / c for every store size, store-conserving division and uptake noise, the same as the registered 1/(a tau); a larger store gives no advantage under steady supply and is a cost (P + mu e_bar)/c when structures are lost from outside. Without supply nobody dies for half of the full life and all die in the other half, unlike the registered exponential. With gaps in supply the best store is one to two and a half times the burn over the gap.",
       "level": "L1_CONSISTENT",
