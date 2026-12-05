@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 940. Counts describe records, not accomplishments.
+Indexed entries: 941. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-05 | [Field map: outflow opening angles for LK1 (topic 0.2)](2026/2026-12-05.md#field-map-outflow-opening-angles-for-lk1-topic-02) (L113) | research-core | explicit_stream_and_area |
 | 2026-12-05 | [Wave LK1: leaking hot bubble and the hole-mass threshold (topic 0.2)](2026/2026-12-05.md#wave-lk1-leaking-hot-bubble-and-the-hole-mass-threshold-topic-02) (L103) | research-core | explicit_stream_and_area |
 | 2026-12-05 | [Wave TH1: hole-mass threshold with the chain's own burned share (topic 0.2)](2026/2026-12-05.md#wave-th1-hole-mass-threshold-with-the-chains-own-burned-share-topic-02) (L93) | research-core | explicit_stream_and_area |
 | 2026-12-05 | [Field note: M-sigma threshold for an uncooled wind (topic 0.2)](2026/2026-12-05.md#field-note-m-sigma-threshold-for-an-uncooled-wind-topic-02) (L83) | research-core | explicit_stream_and_area |

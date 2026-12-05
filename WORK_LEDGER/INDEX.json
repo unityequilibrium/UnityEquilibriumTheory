@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 98,
-    "entries": 1191,
+    "entries": 1192,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 940,
+      "research": 941,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -505,8 +505,8 @@
     },
     {
       "path": "2026/2026-12-05.md",
-      "sha256": "4facda63e58d66b884742918310b6b596b1272eb55e5b6928debbc6afa3db328",
-      "entries": 11
+      "sha256": "eabf3eef674496e666a0a7e2e63c6d9d311422058dd955a50c3901569d77ba08",
+      "entries": 12
     },
     {
       "path": "2026-08-14.md",
@@ -24286,9 +24286,29 @@
       "source": "2026/2026-12-05.md",
       "anchor": "wave-lk1-leaking-hot-bubble-and-the-hole-mass-threshold-topic-02",
       "start_line": 103,
-      "end_line": 111,
+      "end_line": 112,
       "title": "Wave LK1: leaking hot bubble and the hole-mass threshold (topic 0.2)",
-      "entry_sha256": "14cd169b317922a907ef442e44dd034800ef587a2882bff12420dec8fba47244",
+      "entry_sha256": "d9eb6d2aff15fcc12079e6e6d7bf9da5e3268d70733986fbd7f725ea181c1c03",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#field-map-outflow-opening-angles-for-lk1-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "field-map-outflow-opening-angles-for-lk1-topic-02",
+      "start_line": 113,
+      "end_line": 121,
+      "title": "Field map: outflow opening angles for LK1 (topic 0.2)",
+      "entry_sha256": "1dbbfc49070c6686691ae3301747c5f6a5cd3b0bb73ece596475d5428e6f79c3",
       "stream": "research",
       "areas": [
         "research-core"

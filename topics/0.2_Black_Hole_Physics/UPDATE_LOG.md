@@ -1,5 +1,11 @@
 # Topic 0.2 update log
 
+## 2026-12-05 - Field map: how open is the sky around AGN outflows (reading only)
+
+- Author chose "Map opening-angle data" after LK1. File: `Doc/LITERATURE_MAP_OUTFLOW_OPENING_ANGLES_2026-12-05.md`. No code, data or card.
+- Proxies: NLR bicones (17 Seyferts, half-angles 25-62 deg, f = 0.09-0.53; Fischer 2013), UFO covering 0.4-0.7 (Tombesi 2010; launch scale), simulations (escape along polar channels; UFO angle forgotten after the first clouds).
+- None measures LK1's escape fraction of the hot bubble in the Eddington phase; bicone -> escape fraction is an AI_GUESS mapping, so no card yet. Numbers now seen (not blind).
+
 ## 2026-12-05 - Wave LK1: a leaking bubble and the threshold (L1)
 
 - Author: "Model energy leakage", "คำนวณเลย". Code: `core/03_lanes/persistence/uet_hole_leak.py`, 32 physics tests. Claim `C_HOLE_LEAK_RESTORES_THRESHOLD`.
