@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-05 - Wave LK1: a leaking bubble and the threshold (L1)
+
+- Author: "Model energy leakage", "คำนวณเลย". Code: `core/03_lanes/persistence/uet_hole_leak.py`, 32 physics tests. Claim `C_HOLE_LEAK_RESTORES_THRESHOLD`.
+- TH1 plus Zubovas & Nayakshin's escape time lambda R/c_b (c_b = 0.085c from the shock). With >= 20% of the sky open the threshold is 0.8-1.9 M_sigma (start 1-30 pc); fully open 1.8-2.2.
+- Why: a hole near M_sigma burns its wind within ~10 pc, where only L/c pushes (King's gate). With a few % open it depends on the start radius (0.99 vs 0.065).
+- Open fraction is gas geometry, not fixed by UET. Reproduces the field's fix; not UET-distinct.
+
 ## 2026-12-05 - Wave TH1: the hole-mass threshold with the chain's own burned share (L1)
 
 - Author: "Derive own threshold", "คำนวณเลย". Code: `core/03_lanes/persistence/uet_hole_threshold.py`, 51 physics tests. Claim `C_HOLE_THRESHOLD_PARTLY_BURNED`.

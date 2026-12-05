@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 98,
-    "entries": 1190,
+    "entries": 1191,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 939,
+      "research": 940,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -505,8 +505,8 @@
     },
     {
       "path": "2026/2026-12-05.md",
-      "sha256": "42b892ee1674873a2874144dd168694ef3e4ddc119a818fdfd01d92836f8657f",
-      "entries": 10
+      "sha256": "4facda63e58d66b884742918310b6b596b1272eb55e5b6928debbc6afa3db328",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -24266,9 +24266,29 @@
       "source": "2026/2026-12-05.md",
       "anchor": "wave-th1-hole-mass-threshold-with-the-chains-own-burned-share-topic-02",
       "start_line": 93,
-      "end_line": 101,
+      "end_line": 102,
       "title": "Wave TH1: hole-mass threshold with the chain's own burned share (topic 0.2)",
-      "entry_sha256": "2f0990ffc446e10db9fab078ae0c433acf63c03515ff745305e244e86c4f88b7",
+      "entry_sha256": "385870ee7aa1b6e8e3642757fd16b6245fd13e50d266687218c17a04a977688c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#wave-lk1-leaking-hot-bubble-and-the-hole-mass-threshold-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "wave-lk1-leaking-hot-bubble-and-the-hole-mass-threshold-topic-02",
+      "start_line": 103,
+      "end_line": 111,
+      "title": "Wave LK1: leaking hot bubble and the hole-mass threshold (topic 0.2)",
+      "entry_sha256": "14cd169b317922a907ef442e44dd034800ef587a2882bff12420dec8fba47244",
       "stream": "research",
       "areas": [
         "research-core"

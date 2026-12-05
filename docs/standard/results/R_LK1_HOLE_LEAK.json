@@ -1,0 +1,88 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_LK1_HOLE_LEAK",
+  "claim_id": "C_HOLE_LEAK_RESTORES_THRESHOLD",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "bubble_sound_speed",
+      "value": 0.085,
+      "uncertainty": null,
+      "unit": "c"
+    },
+    {
+      "name": "threshold_q_0p17_open_1.0",
+      "value": 1.84,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_q_0p17_open_0.5",
+      "value": 1.21,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_q_0p17_open_0.2",
+      "value": 1.0,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_q_0p17_open_0.05",
+      "value": 1.0,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_q_0p17_open_0.01",
+      "value": 0.97,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_q_0_open_1.0",
+      "value": 2.18,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "open_fraction_for_half_M_sigma_q_0p17",
+      "value": 0.0008,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "open_fraction_where_threshold_equals_M_sigma_q_0p17",
+      "value": 0.067,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "threshold_open_0.2_start_30_pc",
+      "value": 0.81,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_open_0.02_start_1_pc",
+      "value": 0.99,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_open_0.02_start_30_pc",
+      "value": 0.065,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_hole_leak.py",
+    "commit": "b8f0b6bd99cd5454a70a08c0b9c5e1ea592d52d7"
+  },
+  "artifacts": [],
+  "date": "2026-12-05",
+  "note": "TH1's shell with Zubovas & Nayakshin 2014's escape law (eq. 6, t_esc = lambda R/c_b, lambda = 4 pi/(3 Omega)); c_b = sqrt(5/16) v_in from the strong shock; burned share from ZR1 at each hole's luminosity. Limits checked: no leak gives TH1, instant leak gives the burned-push-only closed form. With 20% or more of the sky open the threshold is 0.8-1.9 M_sigma for start radii 1-30 pc; a fully open sky gives 1.8-2.2. Reading (AI inference): a hole near M_sigma burns its wind within ~10 pc, where only L/c pushes, giving King's gate. With a few % open the result depends on the start radius (0.99 at 1 pc, 0.065 at 30 pc). Open fraction is geometry, not fixed by UET; leaked heat does no work; one open fraction at all radii (AI choices). Reproduces the field's resolution; not UET-distinct; no data."
+}

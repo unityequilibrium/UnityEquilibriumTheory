@@ -1006,6 +1006,15 @@
       "note": "Topic 0.2, author 2026-12-05 (derive own threshold). Nearest theory: King 2010 (eqs. 26-27, 30), Faucher-Giguere & Quataert 2012; the field's fix is leaky or clumpy gas (Zubovas & Nayakshin 2014, Tartenas et al. 2025), not modelled. Interpolation, clearing criterion and resting shell are AI choices. Not UET-distinct; no data."
     },
     {
+      "claim_id": "C_HOLE_LEAK_RESTORES_THRESHOLD",
+      "statement": "If the hot bubble of TH1 leaks heat through an open fraction of the sky (Zubovas & Nayakshin's escape time lambda R/c_b), the hole-mass threshold returns near King's M_sigma: with 20% or more of the sky open it is 0.8-1.9 M_sigma for start radii 1-30 pc (fully open 1.8-2.2), because a hole near M_sigma burns its wind within ~10 pc where only L/c pushes. With a few % open the threshold depends on the start radius (0.99 at 1 pc, 0.065 at 30 pc), and 0.5 M_sigma needs the open fraction below ~1e-3.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_LK1_HOLE_LEAK"
+      ],
+      "note": "Topic 0.2, author 2026-12-05 (model energy leakage). Nearest theory: Zubovas & Nayakshin 2014, Tartenas et al. 2025, King 2010. Open fraction is gas geometry, not fixed by UET; leaked heat does no work; start radius matters at small open fractions (AI choices). Not UET-distinct; no data."
+    },
+    {
       "claim_id": "C_L3_STORE_CLOSURE",
       "statement": "If every structure lives on its own store (de/dt = c R - P, gone at zero, dividing at E), the steady threshold is R* = P / c for every store size, store-conserving division and uptake noise, the same as the registered 1/(a tau); a larger store gives no advantage under steady supply and is a cost (P + mu e_bar)/c when structures are lost from outside. Without supply nobody dies for half of the full life and all die in the other half, unlike the registered exponential. With gaps in supply the best store is one to two and a half times the burn over the gap.",
       "level": "L1_CONSISTENT",
