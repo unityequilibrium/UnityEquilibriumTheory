@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-05 - Field map: measured e-p coupling behind collisionless shocks (reading only)
+
+- Topic 0.2, chosen by the author after WH1. File: `Doc/LITERATURE_MAP_EP_COUPLING_DATA_2026-12-05.md`. No code, data or card.
+- Cluster shocks: A2146 rules out instant equilibration at 6 sigma (Russell 2022); A665 and A1240 favour Coulomb; Bullet and A520 favoured fast at ~2 sigma (Bullet weakened by SZ).
+- Kinetic: Zhang 2025 finds faster-than-Coulomb exchange in magnetized shocks (Alfven Mach ~6), needing the field; Zhdankin 2021 finds no efficient coupling in radiative turbulence.
+- The hole's shocked wind (Alfven Mach ~12, sonic ~40, T_p ~1e10-1e11 K) lies outside every measured or simulated case.
+
 ## 2026-12-05 - Wave WH1: where does the magnetic wind's proton heat go? (L1)
 
 - Question (author 2026-12-05): after the field dissipates (WD1), is the proton heat kept, burned, or turned into motion? Code: `core/03_lanes/persistence/uet_hole_wind_heated.py`, 87 physics tests. Claim `C_HOLE_WIND_HEATED`.

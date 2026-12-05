@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 98,
-    "entries": 1183,
+    "entries": 1184,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 932,
+      "research": 933,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -505,8 +505,8 @@
     },
     {
       "path": "2026/2026-12-05.md",
-      "sha256": "4837c5fdb537afb273eb88a0a90deb6075a88956bc3a8df398cf2e6c5ca688f6",
-      "entries": 3
+      "sha256": "069409fed965be95577cdc207917ae2e9ea78f829d74170cf256a2063f867933",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -24126,9 +24126,29 @@
       "source": "2026/2026-12-05.md",
       "anchor": "wave-wh1-proton-heat-of-the-dissipated-magnetic-wind-topic-02",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "Wave WH1: proton heat of the dissipated magnetic wind (topic 0.2)",
-      "entry_sha256": "985387b2808d3fe687f39bac6ee969566b461195564df6bef96c1d975dadcdce",
+      "entry_sha256": "0b2bfb3cbcf8c169c631fd300df755599f62882934a2e1e52a83fb47e54457b8",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#field-map-measured-e-p-coupling-behind-collisionless-shocks-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "field-map-measured-e-p-coupling-behind-collisionless-shocks-topic-02",
+      "start_line": 33,
+      "end_line": 41,
+      "title": "Field map: measured e-p coupling behind collisionless shocks (topic 0.2)",
+      "entry_sha256": "707374ec4cb62ae8a55b50812bd6c48926df94bc3fd245a72d034a46d4dbab94",
       "stream": "research",
       "areas": [
         "research-core"
