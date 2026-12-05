@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 98,
-    "entries": 1182,
+    "entries": 1183,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 931,
+      "research": 932,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -505,8 +505,8 @@
     },
     {
       "path": "2026/2026-12-05.md",
-      "sha256": "52e8c8da0a1bdb5df8f7fff8433f6ee78e91f2263d647f8fb3fd9ad132d9293b",
-      "entries": 2
+      "sha256": "4837c5fdb537afb273eb88a0a90deb6075a88956bc3a8df398cf2e6c5ca688f6",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -24106,9 +24106,29 @@
       "source": "2026/2026-12-05.md",
       "anchor": "wave-wd1-field-dissipation-in-the-holes-magnetic-wind-topic-02",
       "start_line": 13,
-      "end_line": 21,
+      "end_line": 22,
       "title": "Wave WD1: field dissipation in the hole's magnetic wind (topic 0.2)",
-      "entry_sha256": "9576812afbb721fc38583669c32958d4e9ac9f1160f5f8ec8907bd4e8151cf8d",
+      "entry_sha256": "50869da63e4fb6ff0380911ee1ac3e6eccb4931cf22e7d5fd95e2c612cea2e73",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#wave-wh1-proton-heat-of-the-dissipated-magnetic-wind-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "wave-wh1-proton-heat-of-the-dissipated-magnetic-wind-topic-02",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "Wave WH1: proton heat of the dissipated magnetic wind (topic 0.2)",
+      "entry_sha256": "985387b2808d3fe687f39bac6ee969566b461195564df6bef96c1d975dadcdce",
       "stream": "research",
       "areas": [
         "research-core"

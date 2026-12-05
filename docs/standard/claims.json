@@ -976,7 +976,16 @@
       "evidence": [
         "R_WD1_HOLE_WIND_DISSIPATION"
       ],
-      "note": "Topic 0.2, author 2026-12-05 (field dissipation after WM1). Nearest theory: Giannios & Spruit 2006 kink dissipation, Coroniti 1990 / Lyubarsky & Kirk 2001 striped winds (recall), Rowan et al. 2017 heating split. Jet kink rate applied to a wide wind and constant v are AI assumptions; disc polarity flips not known. Not UET-distinct; no data."
+      "note": "Topic 0.2, author 2026-12-05 (field dissipation after WM1). Nearest theory: Giannios & Spruit 2006 kink dissipation, Coroniti 1990 / Lyubarsky & Kirk 2001 striped winds (recall), Rowan et al. 2017 heating split. Jet kink rate applied to a wide wind and constant v are AI assumptions; disc polarity flips not known. Not UET-distinct; no data. Correction (WH1, 2026-12-05): only half the lost field becomes heat, so electrons burn about 4% directly; the ~21% burned comes mostly from Coulomb coupling near launch (C_HOLE_WIND_HEATED)."
+    },
+    {
+      "claim_id": "C_HOLE_WIND_HEATED",
+      "statement": "In a steady two-temperature model of the dissipating magnetic wind (sigma_w = 1 at launch, 0.1c, sigma = 200 km/s), the proton heat never exceeds about 1% of the energy: adiabatic expansion and magnetic work turn it into speed, so the wind reaches 0.153c with 78% of its energy as motion, 1% as field and 0.1% as heat at r_h. About 21% is radiated, mostly by Coulomb coupling inside 0.01 pc (4% without coupling). The wind meets the bubble with sigma_w = 0.0065, is shock-heated (88%, beta = 14), and WC2's burned zone shrinks from 73 pc to 45-55 pc.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_WH1_HOLE_WIND_HEATED"
+      ],
+      "note": "Topic 0.2, author 2026-12-05 (proton heat in the bubble after WD1). Nearest theory: Drenkhahn & Spruit 2002 / Giannios & Spruit 2006 dissipative acceleration, FGQ 2012 two-temperature cooling. Launch mass flux, radius, temperature and cone angle are AI choices; the burned fifth scales with the inner density. Not UET-distinct; no data."
     },
     {
       "claim_id": "C_L3_STORE_CLOSURE",

@@ -1,0 +1,112 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_WH1_HOLE_WIND_HEATED",
+  "claim_id": "C_HOLE_WIND_HEATED",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "wind_speed_at_r_h_over_c",
+      "value": 0.153,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "kinetic_share_at_r_h",
+      "value": 0.78,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "proton_heat_share_peak_near_launch",
+      "value": 0.011,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "proton_heat_share_at_r_h",
+      "value": 0.001,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "poynting_share_at_r_h",
+      "value": 0.01,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "radiated_share_by_r_h",
+      "value": 0.21,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "radiated_share_inside_0p01_pc",
+      "value": 0.19,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "radiated_share_without_coulomb_coupling",
+      "value": 0.042,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "sigma_w_at_r_h",
+      "value": 0.0065,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "mach_at_r_h",
+      "value": 43,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "reverse_shock_heated_share",
+      "value": 0.88,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "post_shock_beta",
+      "value": 14,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "turbulence_burned_share_after_shock",
+      "value": 0.056,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "wc2_burn_radius_at_0p1c",
+      "value": 73,
+      "uncertainty": null,
+      "unit": "pc"
+    },
+    {
+      "name": "wc2_burn_radius_at_arrival_speed_launch_mass_flux",
+      "value": 55,
+      "uncertainty": null,
+      "unit": "pc"
+    },
+    {
+      "name": "wc2_burn_radius_at_arrival_speed_fgq_density",
+      "value": 45,
+      "uncertainty": null,
+      "unit": "pc"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_hole_wind_heated.py",
+    "commit": "18c2e1820c212eb2e34eef03989b0973e048c90d"
+  },
+  "artifacts": [],
+  "date": "2026-12-05",
+  "note": "Steady radial two-temperature MHD wind (non-relativistic form of Giannios & Spruit 2006 eqs. 14-16, passages read) with the kink sink, Joule heating Q = B^2/(4 pi t_k) (half the Poynting loss; the other half is magnetic work), Rowan et al. 2017 electron split, FGQ eq. 10 Compton exchange and Spitzer coupling. Launch at 100 r_g, 0.1c, Mdot = L/(v0 c), 1e4 K, theta = 1 rad, sigma0 = 0.999 on the super-fast side (converged as sigma0 -> 1). Bernoulli constant conserved to 1e-6. Corrects WD1: the share burned directly by electrons is about 4%, not about a fifth; the fifth that is burned comes mostly from Coulomb coupling in the dense inner wind, so it depends on the AI-chosen launch mass flux and radius. Jet kink rate in a wide wind, reconnection split for kink heating and first-order relativistic Compton are assumptions. Not UET-distinct; no data."
+}

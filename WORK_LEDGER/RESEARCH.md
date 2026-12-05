@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 931. Counts describe records, not accomplishments.
+Indexed entries: 932. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-05 | [Wave WH1: proton heat of the dissipated magnetic wind (topic 0.2)](2026/2026-12-05.md#wave-wh1-proton-heat-of-the-dissipated-magnetic-wind-topic-02) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-05 | [Wave WD1: field dissipation in the hole's magnetic wind (topic 0.2)](2026/2026-12-05.md#wave-wd1-field-dissipation-in-the-holes-magnetic-wind-topic-02) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-05 | [Wave WM1: magnetization of the hole's wind (topic 0.2)](2026/2026-12-05.md#wave-wm1-magnetization-of-the-holes-wind-topic-02) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-04 | [Wind magnetic field map (topic 0.2)](2026/2026-12-04.md#wind-magnetic-field-map-topic-02) (L133) | research-core | explicit_stream_and_area |

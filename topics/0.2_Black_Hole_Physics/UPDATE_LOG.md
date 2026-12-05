@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-05 - Wave WH1: where does the magnetic wind's proton heat go? (L1)
+
+- Question (author 2026-12-05): after the field dissipates (WD1), is the proton heat kept, burned, or turned into motion? Code: `core/03_lanes/persistence/uet_hole_wind_heated.py`, 87 physics tests. Claim `C_HOLE_WIND_HEATED`.
+- Derived: proton heat peaks at ~1% near launch and is turned into speed (0.10c to 0.153c); at r_h 78% motion, 1% field, 0.1% heat, 21% radiated (mostly Coulomb coupling inside 0.01 pc; 4% without).
+- At the bubble: sigma_w = 0.0065, shock heats 88% (beta = 14), so the magnetic wind becomes WC1/WC2's problem at higher speed; burned zone 73 -> 45-55 pc. Corrects WD1's "a fifth burned directly" (direct electron share ~4%).
+- AI choices: launch mass flux, radius, temperature, cone angle. Not UET-distinct; no data.
+
 ## 2026-12-05 - Wave WD1: does the magnetic wind's field dissipate, and is it burned? (L1)
 
 - Question (author 2026-12-05): does a sigma_w = 1 wind lose its field before r_h, and how much is burned? Code: `core/03_lanes/persistence/uet_hole_wind_dissipation.py`, 81 physics tests. Claim `C_HOLE_WIND_DISSIPATION`.
