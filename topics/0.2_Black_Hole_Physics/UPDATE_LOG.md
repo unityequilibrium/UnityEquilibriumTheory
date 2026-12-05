@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-05 - Wave WD1: does the magnetic wind's field dissipate, and is it burned? (L1)
+
+- Question (author 2026-12-05): does a sigma_w = 1 wind lose its field before r_h, and how much is burned? Code: `core/03_lanes/persistence/uet_hole_wind_dissipation.py`, 81 physics tests. Claim `C_HOLE_WIND_DISSIPATION`.
+- Derived: fast kink (Giannios & Spruit 2006) leaves 1-2% of the field by r_h, decaying as 1/(1 + ln(r/r0)/theta)^2; a striped wind needs disc polarity flips within 220 yr.
+- Electrons take 0.19 of reconnection heat (Rowan 2017) but outpace the 0.1c wind only inside 0.86 pc (my rough guess that they burn everywhere was wrong): at most ~1/5 burned directly.
+- Not derived: kink rate in a wide wind, flow acceleration, disc flips. Not UET-distinct; no data.
+
 ## 2026-12-05 - Wave WM1: how magnetized is the hole's wind when it hits the gas? (L1)
 
 - Question (author 2026-12-05): what sigma_w does a magnetically launched wind carry out, and what does it do at the reverse shock? Code: `core/03_lanes/persistence/uet_hole_wind_magnetization.py`, 94 physics tests. Claim `C_HOLE_WIND_MAGNETIZATION`.

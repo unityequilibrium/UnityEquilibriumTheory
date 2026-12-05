@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 98,
-    "entries": 1181,
+    "entries": 1182,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 930,
+      "research": 931,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -505,8 +505,8 @@
     },
     {
       "path": "2026/2026-12-05.md",
-      "sha256": "5d0bc4ccd47bd4c40b44fccaa1ebf23e94e37022c566c0651b225e3916c22101",
-      "entries": 1
+      "sha256": "52e8c8da0a1bdb5df8f7fff8433f6ee78e91f2263d647f8fb3fd9ad132d9293b",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -24086,9 +24086,29 @@
       "source": "2026/2026-12-05.md",
       "anchor": "wave-wm1-magnetization-of-the-holes-wind-topic-02",
       "start_line": 3,
-      "end_line": 11,
+      "end_line": 12,
       "title": "Wave WM1: magnetization of the hole's wind (topic 0.2)",
-      "entry_sha256": "81f088454eb04133349654ac2a52b5cd38f3a70d1ae36513ceb558271cc29c7a",
+      "entry_sha256": "8b31681209e55ae11c72c351653fd2d7a234be823693ed11b7844bc5dfbd9604",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#wave-wd1-field-dissipation-in-the-holes-magnetic-wind-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "wave-wd1-field-dissipation-in-the-holes-magnetic-wind-topic-02",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "Wave WD1: field dissipation in the hole's magnetic wind (topic 0.2)",
+      "entry_sha256": "9576812afbb721fc38583669c32958d4e9ac9f1160f5f8ec8907bd4e8151cf8d",
       "stream": "research",
       "areas": [
         "research-core"

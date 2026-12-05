@@ -970,6 +970,15 @@
       "note": "Topic 0.2, author 2026-12-05 (derive wind magnetization after the wind magnetic-field map). Nearest theory: Michel 1969, Weber & Davis 1967 (reproduced, recall plus Beskin 2011 passage), textbook MHD shock jumps. Radial geometry is an AI choice; collimation and field dissipation not modelled; a radiation-driven wind's seed field not fixed. Not UET-distinct; no data."
     },
     {
+      "claim_id": "C_HOLE_WIND_DISSIPATION",
+      "statement": "For a magnetically launched black-hole wind (sigma_w = 1, v = 0.1c, sigma = 200 km/s), the fast-kink rate of Giannios & Spruit 2006 leaves about 1-2% of the Poynting flux by r_h (decay is logarithmic in radius), while a striped wind dissipates inside r_h only if the disc flips polarity within about 220 yr. Electrons radiate on the quasar light faster than the free wind flows only inside 0.86 pc, and take about 0.19 of reconnection heating, so at most about a fifth of the wind's energy is burned directly; the rest heats protons.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_WD1_HOLE_WIND_DISSIPATION"
+      ],
+      "note": "Topic 0.2, author 2026-12-05 (field dissipation after WM1). Nearest theory: Giannios & Spruit 2006 kink dissipation, Coroniti 1990 / Lyubarsky & Kirk 2001 striped winds (recall), Rowan et al. 2017 heating split. Jet kink rate applied to a wide wind and constant v are AI assumptions; disc polarity flips not known. Not UET-distinct; no data."
+    },
+    {
       "claim_id": "C_L3_STORE_CLOSURE",
       "statement": "If every structure lives on its own store (de/dt = c R - P, gone at zero, dividing at E), the steady threshold is R* = P / c for every store size, store-conserving division and uptake noise, the same as the registered 1/(a tau); a larger store gives no advantage under steady supply and is a cost (P + mu e_bar)/c when structures are lost from outside. Without supply nobody dies for half of the full life and all die in the other half, unlike the registered exponential. With gaps in supply the best store is one to two and a half times the burn over the gap.",
       "level": "L1_CONSISTENT",

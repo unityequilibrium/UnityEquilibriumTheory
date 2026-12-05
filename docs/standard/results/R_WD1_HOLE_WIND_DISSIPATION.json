@@ -1,0 +1,76 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_WD1_HOLE_WIND_DISSIPATION",
+  "claim_id": "C_HOLE_WIND_DISSIPATION",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "electron_burn_radius_free_wind",
+      "value": 0.86,
+      "uncertainty": null,
+      "unit": "pc"
+    },
+    {
+      "name": "t_e_over_flow_time_at_r_h",
+      "value": 39,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "t_flip_max_dissipate_inside_r_h",
+      "value": 220,
+      "uncertainty": null,
+      "unit": "yr"
+    },
+    {
+      "name": "t_flip_max_dissipate_inside_R_e",
+      "value": 5.6,
+      "uncertainty": null,
+      "unit": "yr"
+    },
+    {
+      "name": "t_flip_max_inside_R_e_in_orbits_at_100_r_g",
+      "value": 18,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "kink_remaining_poynting_share_theta_1_at_r_h",
+      "value": 0.0082,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "kink_remaining_poynting_share_theta_1_at_R_e",
+      "value": 0.019,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "kink_remaining_poynting_share_theta_half_pi_at_r_h",
+      "value": 0.018,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "rowan_electron_share_s_w_0p01",
+      "value": 0.19,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "share_burned_directly_by_electrons_fast_kink",
+      "value": 0.19,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_hole_wind_dissipation.py",
+    "commit": "eb1f7ebf1066b809fbb922e6e28face4e6ec270f"
+  },
+  "artifacts": [],
+  "date": "2026-12-05",
+  "note": "sigma = 200 km/s, M = M_sigma, L = L_Edd, v = 0.1c, sigma_w = 1 (WM1), r0 = 100 r_g. Striped wind: stripe width v t_flip eroded at eps v_A = 0.1 v sqrt(sigma_w) from both sides gives R_diss = v t_flip/(2 eps sqrt(sigma_w)); only the alternating field share 1-(2D-1)^2 can go. Kink: Giannios & Spruit 2006 eqs. 1 and 14 (passages read) with gamma = 1 and constant v give remaining Poynting share 1/(1 + sqrt(sigma0) ln(r/r0)/theta)^2, checked against direct integration. Electron share: Rowan, Sironi & Narayan 2017 eq. 34 (passages read), s_w = sigma_w v^2/c^2 = 0.01, q_e = 0.19. Electrons radiate in t_e = 3 m_e c/(8 sigma_T U_ph); in the free 0.1c wind t_e/(r/v) = 39 at r_h, so electrons burn only inside R_e = 0.86 pc. The AI's rough guess before the calculation (electrons burn everywhere inside r_h) was wrong. Assumptions: jet kink rate applied to a wide wind; v held constant (dissipation also accelerates the flow); reconnection rate 0.1 from Liu et al. 2017 (abstract only); Rowan's runs are antiparallel without guide field. Whether the disc flips polarity is not known. Not UET-distinct; no data."
+}
