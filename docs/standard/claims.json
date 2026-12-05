@@ -997,6 +997,15 @@
       "note": "Topic 0.2, author 2026-12-05 (Zhang resonance check after the e-p coupling map). Nearest theory: Zhang et al. 2025, cold whistler dispersion, FGQ two-temperature cooling. Alfven radius, drift and fluctuation model are AI choices; quasi-perpendicular electron heating not modelled. Not UET-distinct; no data."
     },
     {
+      "claim_id": "C_HOLE_THRESHOLD_PARTLY_BURNED",
+      "statement": "A thin shell in a smooth isothermal bulge, pushed by the burned part of the hole's wind as momentum L/c and by the kept part as bubble heat, with the burned share b(R) from ZR1: burned everywhere gives King's M_sigma, but with the chain's own b(R) a hole 60-400 times lighter clears the bulge (M/M_sigma = 0.0023-0.0046 for electron shares q = 0-0.5 at 200 km/s; up to 0.04 with other clearing criteria), because lighter holes have thinner winds that cool even less. Keeping the threshold at half of M_sigma needs all but 0.23% of the shocked heat lost or leaked.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TH1_HOLE_THRESHOLD"
+      ],
+      "note": "Topic 0.2, author 2026-12-05 (derive own threshold). Nearest theory: King 2010 (eqs. 26-27, 30), Faucher-Giguere & Quataert 2012; the field's fix is leaky or clumpy gas (Zubovas & Nayakshin 2014, Tartenas et al. 2025), not modelled. Interpolation, clearing criterion and resting shell are AI choices. Not UET-distinct; no data."
+    },
+    {
       "claim_id": "C_L3_STORE_CLOSURE",
       "statement": "If every structure lives on its own store (de/dt = c R - P, gone at zero, dividing at E), the steady threshold is R* = P / c for every store size, store-conserving division and uptake noise, the same as the registered 1/(a tau); a larger store gives no advantage under steady supply and is a cost (P + mu e_bar)/c when structures are lost from outside. Without supply nobody dies for half of the full life and all die in the other half, unlike the registered exponential. With gaps in supply the best store is one to two and a half times the burn over the gap.",
       "level": "L1_CONSISTENT",

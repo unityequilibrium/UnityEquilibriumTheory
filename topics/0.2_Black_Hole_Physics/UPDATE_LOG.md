@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-05 - Wave TH1: the hole-mass threshold with the chain's own burned share (L1)
+
+- Author: "Derive own threshold", "คำนวณเลย". Code: `core/03_lanes/persistence/uet_hole_threshold.py`, 51 physics tests. Claim `C_HOLE_THRESHOLD_PARTLY_BURNED`.
+- Smooth isothermal bulge, burned part pushes as L/c, kept heat as pressure, b(R) from ZR1 at each hole's own luminosity. Burned everywhere gives King (1.0065 M_sigma).
+- With ZR1's b(R): M/M_sigma = 0.0023-0.0046 (q = 0-0.5), up to 0.04 with other criteria: 60-400x too light. Lighter holes have thinner winds that cool even less. Half of M_sigma needs 99.8% of the heat lost or leaked.
+- Reproduces the field's problem (King 2010 eq. 30, FGQ 2012); the field's fix (leaky or clumpy gas) is not in the chain. AI choices: interpolation, criterion, resting shell. Not UET-distinct.
+
 ## 2026-12-05 - Field note: the M-sigma threshold when the wind is not cooled (reading only)
 
 - Author chose "Derive own threshold". File: `Doc/LITERATURE_MAP_UNCOOLED_THRESHOLD_2026-12-05.md`. No code or data.

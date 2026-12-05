@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 98,
-    "entries": 1189,
+    "entries": 1190,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 938,
+      "research": 939,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -505,8 +505,8 @@
     },
     {
       "path": "2026/2026-12-05.md",
-      "sha256": "a00d37a3b9eff246d454cc922a621c560574e66be0b27b4e8a02e46d6fa0edb4",
-      "entries": 9
+      "sha256": "42b892ee1674873a2874144dd168694ef3e4ddc119a818fdfd01d92836f8657f",
+      "entries": 10
     },
     {
       "path": "2026-08-14.md",
@@ -24246,9 +24246,29 @@
       "source": "2026/2026-12-05.md",
       "anchor": "field-note-m-sigma-threshold-for-an-uncooled-wind-topic-02",
       "start_line": 83,
-      "end_line": 91,
+      "end_line": 92,
       "title": "Field note: M-sigma threshold for an uncooled wind (topic 0.2)",
-      "entry_sha256": "755f5ff59f864fab9739a25240f2046d9361c6678b6e46aa936c46809f54ede0",
+      "entry_sha256": "d8cc59e78b3ae98f217d3c7d662c918be5354de7606aa22a06e486fc3b88717d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#wave-th1-hole-mass-threshold-with-the-chains-own-burned-share-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "wave-th1-hole-mass-threshold-with-the-chains-own-burned-share-topic-02",
+      "start_line": 93,
+      "end_line": 101,
+      "title": "Wave TH1: hole-mass threshold with the chain's own burned share (topic 0.2)",
+      "entry_sha256": "2f0990ffc446e10db9fab078ae0c433acf63c03515ff745305e244e86c4f88b7",
       "stream": "research",
       "areas": [
         "research-core"

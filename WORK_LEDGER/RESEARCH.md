@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 938. Counts describe records, not accomplishments.
+Indexed entries: 939. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-05 | [Wave TH1: hole-mass threshold with the chain's own burned share (topic 0.2)](2026/2026-12-05.md#wave-th1-hole-mass-threshold-with-the-chains-own-burned-share-topic-02) (L93) | research-core | explicit_stream_and_area |
 | 2026-12-05 | [Field note: M-sigma threshold for an uncooled wind (topic 0.2)](2026/2026-12-05.md#field-note-m-sigma-threshold-for-an-uncooled-wind-topic-02) (L83) | research-core | explicit_stream_and_area |
 | 2026-12-05 | [Question brief: M-sigma to data, verdict no card (topic 0.2)](2026/2026-12-05.md#question-brief-m-sigma-to-data-verdict-no-card-topic-02) (L73) | research-core | explicit_stream_and_area |
 | 2026-12-05 | [ZR1 burned share at the PIC electron share (topic 0.2)](2026/2026-12-05.md#zr1-burned-share-at-the-pic-electron-share-topic-02) (L63) | research-core | explicit_stream_and_area |
