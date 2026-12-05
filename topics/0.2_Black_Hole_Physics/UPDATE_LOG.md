@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-06 - Check: ZR1's burned zone against FGQ 2012 (numbers, no new code)
+
+- Author: "No, check FGQ gap", "คำนวณเลย". File: `Doc/FGQ_GAP_CHECK_2026-12-06.md`. Existing ZR1/WC1 functions only.
+- At FGQ's settings (L = 1e46, v_s = 1000 km/s, v_in = 30,000 km/s) ZR1's code burns 90% inside 0.65-0.73 pc; FGQ eq. 17 gives 0.75 pc.
+- At ZR1's settings (L = 4.6e46 for M_sigma, v_s = sigma = 200 km/s) the same code gives 27-30 pc; ratio 43.8 = L ratio x 5^1.4.
+- So the gap is set-up (luminosity, shell speed), not physics. The "< 1 pc" holds for fast outflows only. Not UET-distinct.
+
 ## 2026-12-05 - Field map: how open is the sky around AGN outflows (reading only)
 
 - Author chose "Map opening-angle data" after LK1. File: `Doc/LITERATURE_MAP_OUTFLOW_OPENING_ANGLES_2026-12-05.md`. No code, data or card.

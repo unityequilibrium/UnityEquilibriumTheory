@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 98,
-    "entries": 1192,
+    "sources": 99,
+    "entries": 1193,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 941,
+      "research": 942,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -507,6 +507,11 @@
       "path": "2026/2026-12-05.md",
       "sha256": "eabf3eef674496e666a0a7e2e63c6d9d311422058dd955a50c3901569d77ba08",
       "entries": 12
+    },
+    {
+      "path": "2026/2026-12-06.md",
+      "sha256": "6b435e2985a54e8e39a382ee4a024e4f0ad90c0a7724b9864f46ce3c14f392ad",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -24319,6 +24324,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-06.md#check-zr1-burned-zone-against-fgq-2012-topic-02",
+      "source": "2026/2026-12-06.md",
+      "anchor": "check-zr1-burned-zone-against-fgq-2012-topic-02",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "Check: ZR1 burned zone against FGQ 2012 (topic 0.2)",
+      "entry_sha256": "12b952331d8dffd6af147f41903f672a3f4c52fd4b982ac55329421207a6be3e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-06",
       "legacy_root_path": false
     },
     {
