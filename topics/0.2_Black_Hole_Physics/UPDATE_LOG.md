@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-05 - Field map: electron heating at fast perpendicular shocks (reading only)
+
+- Topic 0.2, chosen by the author after ZR1. File: `Doc/LITERATURE_MAP_PERPENDICULAR_SHOCK_HEATING_2026-12-05.md`. No code, data or card.
+- Perpendicular PIC at 0.26c and Alfven Mach 23-69 gives T_e/T_i 0.11-0.19 just behind the shock (Bohdan 2020); lower-Mach runs give ~0.1 at Mach 10 (Tran & Sironi 2020); solar-wind shocks scatter, ~0.4 near Mach 40.
+- Read for the hole's shock (Alfven Mach ~12, sonic ~43): T_e/T_i ~ 0.1-0.2, electron share q ~ 0.09-0.17, between ZR1's Coulomb and equal cases. Not computed.
+- Corrects the coupling map: the shock layer is covered by simulations; the downstream proton-to-electron rate is still not.
+
 ## 2026-12-05 - Wave ZR1: does Zhang's whistler resonance work at the hole's reverse shock? (L1)
 
 - Question (author 2026-12-05): can the faster-than-Coulomb mechanism of Zhang et al. 2025 couple the shocked wind? Code: `core/03_lanes/persistence/uet_hole_wind_resonance.py`, 35 physics tests. Claim `C_HOLE_WIND_RESONANCE`.

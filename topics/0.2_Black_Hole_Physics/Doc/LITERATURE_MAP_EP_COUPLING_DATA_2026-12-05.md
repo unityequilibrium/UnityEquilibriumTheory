@@ -66,7 +66,7 @@ Mach 12 vs ~6) and more magnetized than cluster shocks. If the Zhang mechanism w
 ion gyro-times, which is seconds to hours for any field above ~1e-6 G. That is effectively instant on the 1e5-1e8 yr
 flow times here, i.e. King's burned picture. [Corrected by ZR1, same day: the mechanism acts at the shock and gives
 electrons at most about half the heat; the proton half still needs Coulomb, so it is not King's full picture.] If cluster shocks are the better guide, the rate is Coulomb, i.e. FGQ.
-Nothing found measures or simulates a shock at Alfven Mach ~10-15, sonic Mach ~40 and T_p ~ 1e10-1e11 K.
+Nothing found measures or simulates a shock at Alfven Mach ~10-15, sonic Mach ~40 and T_p ~ 1e10-1e11 K. [Corrected the same day by LITERATURE_MAP_PERPENDICULAR_SHOCK_HEATING_2026-12-05.md: for the shock layer itself, Bohdan et al. 2020 simulate perpendicular shocks at 0.26c and Alfven Mach 23-69 (T_e/T_i 0.11-0.19); the downstream rate is still unmeasured.]
 
 ## 5. Data shape for any later card
 

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 98,
-    "entries": 1185,
+    "entries": 1186,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 934,
+      "research": 935,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -505,8 +505,8 @@
     },
     {
       "path": "2026/2026-12-05.md",
-      "sha256": "326392fbe0f6ef7c6a82b4f73ce6937a54f6c589ab3508dbd20b50367e57adb1",
-      "entries": 5
+      "sha256": "ae20540e73a1c7ef5e4d599aa5abe393385e1bccdca2a6e5163d8580cb7c69ad",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -24166,9 +24166,29 @@
       "source": "2026/2026-12-05.md",
       "anchor": "wave-zr1-zhang-resonance-check-at-the-holes-reverse-shock-topic-02",
       "start_line": 43,
-      "end_line": 51,
+      "end_line": 52,
       "title": "Wave ZR1: Zhang resonance check at the hole's reverse shock (topic 0.2)",
-      "entry_sha256": "cc4ff7e4cf3adffd41c71360044a1ea641551da846c1f35f3031d2afa19db1e0",
+      "entry_sha256": "e2f924548a3828fee6809a9db277241e0a4604c397a76adabeb8f9ad0a7592d3",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#field-map-electron-heating-at-fast-perpendicular-shocks-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "field-map-electron-heating-at-fast-perpendicular-shocks-topic-02",
+      "start_line": 53,
+      "end_line": 61,
+      "title": "Field map: electron heating at fast perpendicular shocks (topic 0.2)",
+      "entry_sha256": "594f7576cc7b35aa4854646995683d2a3edc68e7e95bf69c2353ac762a8ec4d6",
       "stream": "research",
       "areas": [
         "research-core"
