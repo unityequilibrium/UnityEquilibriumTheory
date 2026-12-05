@@ -988,6 +988,15 @@
       "note": "Topic 0.2, author 2026-12-05 (proton heat in the bubble after WD1). Nearest theory: Drenkhahn & Spruit 2002 / Giannios & Spruit 2006 dissipative acceleration, FGQ 2012 two-temperature cooling. Launch mass flux, radius, temperature and cone angle are AI choices; the burned fifth scales with the inner density. Not UET-distinct; no data."
     },
     {
+      "claim_id": "C_HOLE_WIND_RESONANCE",
+      "statement": "For the hole's wind arriving at r_h (WH1), the reverse shock is perpendicular (B_r/B_phi = 4.5e-4), so the counter-streaming ions that drive Zhang et al.'s whistler resonance in quasi-parallel shocks are absent unless fluctuating fields of order B_phi make patches quasi-parallel (4.6% of the area at rms 0.5 B_phi, 32% at 1), and the reflected-ion drift (~25 v_A) sits at the edge of the whistler window (21 v_A). Even if electrons took half the shock heat, that half is burned at once but the proton half still follows Coulomb: burned share at r_h rises from 0.71 to 0.91 and at 1 kpc from 0.02 to 0.51.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_ZR1_HOLE_WIND_RESONANCE"
+      ],
+      "note": "Topic 0.2, author 2026-12-05 (Zhang resonance check after the e-p coupling map). Nearest theory: Zhang et al. 2025, cold whistler dispersion, FGQ two-temperature cooling. Alfven radius, drift and fluctuation model are AI choices; quasi-perpendicular electron heating not modelled. Not UET-distinct; no data."
+    },
+    {
       "claim_id": "C_L3_STORE_CLOSURE",
       "statement": "If every structure lives on its own store (de/dt = c R - P, gone at zero, dividing at E), the steady threshold is R* = P / c for every store size, store-conserving division and uptake noise, the same as the registered 1/(a tau); a larger store gives no advantage under steady supply and is a cost (P + mu e_bar)/c when structures are lost from outside. Without supply nobody dies for half of the full life and all die in the other half, unlike the registered exponential. With gaps in supply the best store is one to two and a half times the burn over the gap.",
       "level": "L1_CONSISTENT",

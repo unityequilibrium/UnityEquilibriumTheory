@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 933. Counts describe records, not accomplishments.
+Indexed entries: 934. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-05 | [Wave ZR1: Zhang resonance check at the hole's reverse shock (topic 0.2)](2026/2026-12-05.md#wave-zr1-zhang-resonance-check-at-the-holes-reverse-shock-topic-02) (L43) | research-core | explicit_stream_and_area |
 | 2026-12-05 | [Field map: measured e-p coupling behind collisionless shocks (topic 0.2)](2026/2026-12-05.md#field-map-measured-e-p-coupling-behind-collisionless-shocks-topic-02) (L33) | research-core | explicit_stream_and_area |
 | 2026-12-05 | [Wave WH1: proton heat of the dissipated magnetic wind (topic 0.2)](2026/2026-12-05.md#wave-wh1-proton-heat-of-the-dissipated-magnetic-wind-topic-02) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-05 | [Wave WD1: field dissipation in the hole's magnetic wind (topic 0.2)](2026/2026-12-05.md#wave-wd1-field-dissipation-in-the-holes-magnetic-wind-topic-02) (L13) | research-core | explicit_stream_and_area |

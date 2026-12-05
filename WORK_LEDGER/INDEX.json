@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 98,
-    "entries": 1184,
+    "entries": 1185,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 933,
+      "research": 934,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -505,8 +505,8 @@
     },
     {
       "path": "2026/2026-12-05.md",
-      "sha256": "069409fed965be95577cdc207917ae2e9ea78f829d74170cf256a2063f867933",
-      "entries": 4
+      "sha256": "326392fbe0f6ef7c6a82b4f73ce6937a54f6c589ab3508dbd20b50367e57adb1",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -24146,9 +24146,29 @@
       "source": "2026/2026-12-05.md",
       "anchor": "field-map-measured-e-p-coupling-behind-collisionless-shocks-topic-02",
       "start_line": 33,
-      "end_line": 41,
+      "end_line": 42,
       "title": "Field map: measured e-p coupling behind collisionless shocks (topic 0.2)",
-      "entry_sha256": "707374ec4cb62ae8a55b50812bd6c48926df94bc3fd245a72d034a46d4dbab94",
+      "entry_sha256": "8ec21a947ae77296cc7191267da9f5837699a109a91584388db49037f9b639c6",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#wave-zr1-zhang-resonance-check-at-the-holes-reverse-shock-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "wave-zr1-zhang-resonance-check-at-the-holes-reverse-shock-topic-02",
+      "start_line": 43,
+      "end_line": 51,
+      "title": "Wave ZR1: Zhang resonance check at the hole's reverse shock (topic 0.2)",
+      "entry_sha256": "cc4ff7e4cf3adffd41c71360044a1ea641551da846c1f35f3031d2afa19db1e0",
       "stream": "research",
       "areas": [
         "research-core"

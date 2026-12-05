@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-05 - Wave ZR1: does Zhang's whistler resonance work at the hole's reverse shock? (L1)
+
+- Question (author 2026-12-05): can the faster-than-Coulomb mechanism of Zhang et al. 2025 couple the shocked wind? Code: `core/03_lanes/persistence/uet_hole_wind_resonance.py`, 35 physics tests. Claim `C_HOLE_WIND_RESONANCE`.
+- Derived: the reverse shock is perpendicular (B_r/B_phi = 4.5e-4 at r_h), while Zhang's drive needs quasi-parallel counter-streaming ions; patches need fluctuations ~B_phi (4.6% area at 0.5, 32% at 1). Reflected-ion drift ~25 v_A is at the edge of the whistler window (21 v_A).
+- Even at full strength it only gives electrons ~half at the shock: burned share at r_h 0.71 -> 0.91, at 1 kpc 0.02 -> 0.51; 90%-burned radius 22 -> 35 pc. Corrects the map's "King's picture" reading.
+- AI choices: Alfven radius, drift estimate, fluctuation model. Not UET-distinct; no data.
+
 ## 2026-12-05 - Field map: measured e-p coupling behind collisionless shocks (reading only)
 
 - Topic 0.2, chosen by the author after WH1. File: `Doc/LITERATURE_MAP_EP_COUPLING_DATA_2026-12-05.md`. No code, data or card.

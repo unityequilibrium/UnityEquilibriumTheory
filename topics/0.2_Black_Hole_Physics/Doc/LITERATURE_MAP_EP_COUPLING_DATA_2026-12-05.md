@@ -64,7 +64,8 @@ still control ion temperature ratios where collisions are rare.
 AI inference: the hole's wind is between the two regimes. It is less magnetized than Zhang et al.'s runs (Alfven
 Mach 12 vs ~6) and more magnetized than cluster shocks. If the Zhang mechanism works there, the exchange takes a few
 ion gyro-times, which is seconds to hours for any field above ~1e-6 G. That is effectively instant on the 1e5-1e8 yr
-flow times here, i.e. King's burned picture. If cluster shocks are the better guide, the rate is Coulomb, i.e. FGQ.
+flow times here, i.e. King's burned picture. [Corrected by ZR1, same day: the mechanism acts at the shock and gives
+electrons at most about half the heat; the proton half still needs Coulomb, so it is not King's full picture.] If cluster shocks are the better guide, the rate is Coulomb, i.e. FGQ.
 Nothing found measures or simulates a shock at Alfven Mach ~10-15, sonic Mach ~40 and T_p ~ 1e10-1e11 K.
 
 ## 5. Data shape for any later card
