@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 97,
-    "entries": 1180,
+    "sources": 98,
+    "entries": 1181,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 929,
+      "research": 930,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -502,6 +502,11 @@
       "path": "2026/2026-12-04.md",
       "sha256": "1ddb1247debde38b80a89cb2955bfa5187cc2bee912b8eb59f7f9dd2aeaef22c",
       "entries": 14
+    },
+    {
+      "path": "2026/2026-12-05.md",
+      "sha256": "5d0bc4ccd47bd4c40b44fccaa1ebf23e94e37022c566c0651b225e3916c22101",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -24074,6 +24079,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#wave-wm1-magnetization-of-the-holes-wind-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "wave-wm1-magnetization-of-the-holes-wind-topic-02",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "Wave WM1: magnetization of the hole's wind (topic 0.2)",
+      "entry_sha256": "81f088454eb04133349654ac2a52b5cd38f3a70d1ae36513ceb558271cc29c7a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
       "legacy_root_path": false
     },
     {

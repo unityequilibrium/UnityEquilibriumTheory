@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-05 - Wave WM1: how magnetized is the hole's wind when it hits the gas? (L1)
+
+- Question (author 2026-12-05): what sigma_w does a magnetically launched wind carry out, and what does it do at the reverse shock? Code: `core/03_lanes/persistence/uet_hole_wind_magnetization.py`, 94 physics tests. Claim `C_HOLE_WIND_MAGNETIZATION`.
+- Derived: a coasting radial wind keeps sigma_w; Michel's smooth solution has 1/3 kinetic, sigma_w = 1, and arrives at the fast speed, so no shock heat. Exact MHD shock: heated share 86% (sigma_w = 0.01), 2.3% (0.5), 0 (1); beta = 1.2 at sigma_w = 0.065.
+- Reading (AI): weakly magnetized winds are heated and keep it (WC1/WC2); magnetic winds keep energy in the field, burned only if the field dissipates.
+- Not derived: collimation, field dissipation, seed field of radiation-driven winds. Not UET-distinct; no data.
+
 ## 2026-12-04 - Field map: magnetic field in the hole's shocked wind (reading only)
 
 - Topic 0.2, chosen by the author after WC2. File: `Doc/LITERATURE_MAP_WIND_MAGNETIC_FIELD_2026-12-04.md`. No code, data or card.
