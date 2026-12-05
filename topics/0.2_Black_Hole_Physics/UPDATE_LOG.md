@@ -1,5 +1,11 @@
 # Topic 0.2 update log
 
+## 2026-12-05 - Question brief: M-sigma to data (no card)
+
+- Author chose "M-sigma Test Card". File: `Doc/PROPOSAL_MSIGMA_CARD_2026-12-05.md`. No data opened, no card drafted.
+- B1: King & Nealon 2020 already set the same formula against KH13; MS1 reproduces it (4 %). B3: UET minus King = 0, so no difference card (§16.2); a consistency check would have an outcome known in outline (AI recall of KH13).
+- Route to a card: derive the threshold with ZR1's burned share (burned inside ~25 pc, kept beyond ~100 pc) instead of one-temperature cooling, after reading Zubovas & King 2012 and FGQ 2012.
+
 ## 2026-12-05 - ZR1 burned share at the PIC electron share (number, no new code)
 
 - Author chose "Compute burned share". File: `Doc/ZR1_BURNED_SHARE_PIC_Q_2026-12-05.md`; ZR1 code unchanged.

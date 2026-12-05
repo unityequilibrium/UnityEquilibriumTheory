@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 98,
-    "entries": 1187,
+    "entries": 1188,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 936,
+      "research": 937,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -505,8 +505,8 @@
     },
     {
       "path": "2026/2026-12-05.md",
-      "sha256": "5affb492286e7abf9282369fcf34a896a2f97e2ec5ab975693ecfa0aea7c140f",
-      "entries": 7
+      "sha256": "3e216831c7c94e355fff71a3019490947bbdb6bc86db0564d4f1d2787348db30",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -24206,9 +24206,29 @@
       "source": "2026/2026-12-05.md",
       "anchor": "zr1-burned-share-at-the-pic-electron-share-topic-02",
       "start_line": 63,
-      "end_line": 71,
+      "end_line": 72,
       "title": "ZR1 burned share at the PIC electron share (topic 0.2)",
-      "entry_sha256": "881de6aeb3a9ca72fbe02fd95513a817b7219448c44cab71efd044aad6e13c8b",
+      "entry_sha256": "89e40dbe65b96f918cc1464ab10933d8fc8b524caefa514c6b0727c587ddc579",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#question-brief-m-sigma-to-data-verdict-no-card-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "question-brief-m-sigma-to-data-verdict-no-card-topic-02",
+      "start_line": 73,
+      "end_line": 81,
+      "title": "Question brief: M-sigma to data, verdict no card (topic 0.2)",
+      "entry_sha256": "df9f349198d8e75e671160668abc180a9cac235c2ffc3db532f6bc08d3b6c0ea",
       "stream": "research",
       "areas": [
         "research-core"
