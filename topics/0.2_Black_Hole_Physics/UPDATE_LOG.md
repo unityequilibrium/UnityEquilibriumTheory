@@ -1,5 +1,11 @@
 # Topic 0.2 update log
 
+## 2026-12-05 - Field note: the M-sigma threshold when the wind is not cooled (reading only)
+
+- Author chose "Derive own threshold". File: `Doc/LITERATURE_MAP_UNCOOLED_THRESHOLD_2026-12-05.md`. No code or data.
+- The field met this already: FGQ 2012 makes the two-temperature wind energy-driven; King 2010 eq. 30 then gives ~3e6 sigma_200^5, far below the data; Zubovas & Nayakshin 2014 and Tartenas et al. 2025 restore ~M_sigma through energy leaking from non-spherical or clumpy gas.
+- ZR1's burned zone (~25 pc) is larger than FGQ's (< 1 pc); cause not yet checked. Next derivation: threshold from b(r), and the leakage needed to return to M_sigma.
+
 ## 2026-12-05 - Question brief: M-sigma to data (no card)
 
 - Author chose "M-sigma Test Card". File: `Doc/PROPOSAL_MSIGMA_CARD_2026-12-05.md`. No data opened, no card drafted.

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 98,
-    "entries": 1188,
+    "entries": 1189,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 937,
+      "research": 938,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -505,8 +505,8 @@
     },
     {
       "path": "2026/2026-12-05.md",
-      "sha256": "3e216831c7c94e355fff71a3019490947bbdb6bc86db0564d4f1d2787348db30",
-      "entries": 8
+      "sha256": "a00d37a3b9eff246d454cc922a621c560574e66be0b27b4e8a02e46d6fa0edb4",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -24226,9 +24226,29 @@
       "source": "2026/2026-12-05.md",
       "anchor": "question-brief-m-sigma-to-data-verdict-no-card-topic-02",
       "start_line": 73,
-      "end_line": 81,
+      "end_line": 82,
       "title": "Question brief: M-sigma to data, verdict no card (topic 0.2)",
-      "entry_sha256": "df9f349198d8e75e671160668abc180a9cac235c2ffc3db532f6bc08d3b6c0ea",
+      "entry_sha256": "ecf1253f9b7d1c909bbfc13448186a7e8728c044b2d88e09ec9769dd22490113",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#field-note-m-sigma-threshold-for-an-uncooled-wind-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "field-note-m-sigma-threshold-for-an-uncooled-wind-topic-02",
+      "start_line": 83,
+      "end_line": 91,
+      "title": "Field note: M-sigma threshold for an uncooled wind (topic 0.2)",
+      "entry_sha256": "755f5ff59f864fab9739a25240f2046d9361c6678b6e46aa936c46809f54ede0",
       "stream": "research",
       "areas": [
         "research-core"
