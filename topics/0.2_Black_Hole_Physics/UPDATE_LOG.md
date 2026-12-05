@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-05 - ZR1 burned share at the PIC electron share (number, no new code)
+
+- Author chose "Compute burned share". File: `Doc/ZR1_BURNED_SHARE_PIC_Q_2026-12-05.md`; ZR1 code unchanged.
+- q = 0.09-0.17: burned at r_h 0.76-0.79 (was 0.72-0.91), at 1 kpc 0.11-0.19 (was 0.02-0.51); 90%-burned radius 23-24.5 pc, 50% radius 64-76 pc.
+- Mostly burned inside ~25 pc, mostly kept as proton heat beyond ~100 pc, unless a faster-than-Coulomb downstream channel exists (unmeasured).
+- AI choices are ZR1's (wind set-up, beta ~14). Not UET-distinct.
+
 ## 2026-12-05 - Field map: electron heating at fast perpendicular shocks (reading only)
 
 - Topic 0.2, chosen by the author after ZR1. File: `Doc/LITERATURE_MAP_PERPENDICULAR_SHOCK_HEATING_2026-12-05.md`. No code, data or card.

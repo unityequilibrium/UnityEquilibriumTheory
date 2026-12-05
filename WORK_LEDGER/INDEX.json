@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 98,
-    "entries": 1186,
+    "entries": 1187,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 935,
+      "research": 936,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -505,8 +505,8 @@
     },
     {
       "path": "2026/2026-12-05.md",
-      "sha256": "ae20540e73a1c7ef5e4d599aa5abe393385e1bccdca2a6e5163d8580cb7c69ad",
-      "entries": 6
+      "sha256": "5affb492286e7abf9282369fcf34a896a2f97e2ec5ab975693ecfa0aea7c140f",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -24186,9 +24186,29 @@
       "source": "2026/2026-12-05.md",
       "anchor": "field-map-electron-heating-at-fast-perpendicular-shocks-topic-02",
       "start_line": 53,
-      "end_line": 61,
+      "end_line": 62,
       "title": "Field map: electron heating at fast perpendicular shocks (topic 0.2)",
-      "entry_sha256": "594f7576cc7b35aa4854646995683d2a3edc68e7e95bf69c2353ac762a8ec4d6",
+      "entry_sha256": "c184dacc28bfcd421e071c46fbd12fefd68fc3f6e20cfce8c5640411df6e53d4",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#zr1-burned-share-at-the-pic-electron-share-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "zr1-burned-share-at-the-pic-electron-share-topic-02",
+      "start_line": 63,
+      "end_line": 71,
+      "title": "ZR1 burned share at the PIC electron share (topic 0.2)",
+      "entry_sha256": "881de6aeb3a9ca72fbe02fd95513a817b7219448c44cab71efd044aad6e13c8b",
       "stream": "research",
       "areas": [
         "research-core"
