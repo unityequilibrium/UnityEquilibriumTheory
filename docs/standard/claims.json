@@ -1015,6 +1015,15 @@
       "note": "Topic 0.2, author 2026-12-05 (model energy leakage). Nearest theory: Zubovas & Nayakshin 2014, Tartenas et al. 2025, King 2010. Open fraction is gas geometry, not fixed by UET; leaked heat does no work; start radius matters at small open fractions (AI choices). Not UET-distinct; no data."
     },
     {
+      "claim_id": "C_HOLE_SHELL_SPEED_THRESHOLD",
+      "statement": "If the burned share of the hole's shocked wind follows the shell's own speed (FGQ flow time R/v_s) instead of R/sigma, the leaky-bubble threshold narrows to 0.98-1.22 M_sigma for 20% or more of the sky open (start 1-10 pc; was 0.8-1.9), because a shell near M_sigma moves below sigma and burns more; without leakage the threshold rises only to 0.005-0.010 M_sigma, still about 100 times below M_sigma; small open fractions stay start-dependent (0.99 at 1 pc, 0.098 at 10 pc).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SS1_HOLE_SHELL_SPEED"
+      ],
+      "note": "Topic 0.2, author 2026-12-06 (test shell speed). Nearest theory: Faucher-Giguere & Quataert 2012, King 2010, Zubovas & Nayakshin 2014. Speed fed to the burned share, age cap and FGQ steady density are AI choices; open fraction is gas geometry, not fixed by UET. Not UET-distinct; no data."
+    },
+    {
       "claim_id": "C_L3_STORE_CLOSURE",
       "statement": "If every structure lives on its own store (de/dt = c R - P, gone at zero, dividing at E), the steady threshold is R* = P / c for every store size, store-conserving division and uptake noise, the same as the registered 1/(a tau); a larger store gives no advantage under steady supply and is a cost (P + mu e_bar)/c when structures are lost from outside. Without supply nobody dies for half of the full life and all die in the other half, unlike the registered exponential. With gaps in supply the best store is one to two and a half times the burn over the gap.",
       "level": "L1_CONSISTENT",

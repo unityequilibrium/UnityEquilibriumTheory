@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-06 - Wave SS1: burned share at the shell's own speed (L1)
+
+- Author: "Test shell speed", "คำนวณเลย". Code: `core/03_lanes/persistence/uet_hole_shell_speed.py`, 89 physics tests. Claim `C_HOLE_SHELL_SPEED_THRESHOLD`.
+- ZR1's burned share with flow time R/v_s, v_s = max(|Rdot|, R/t) (FGQ); sigma mode reproduces TH1/LK1.
+- No leak: 0.0028 -> 0.010 M_sigma (still ~100x low). Leak >= 20% open: 0.98-1.22 M_sigma (was 0.8-1.9); slow shell near M_sigma burns more.
+- My pre-run estimate (threshold falls) was wrong for the leaky case. Not UET-distinct.
+
 ## 2026-12-06 - Check: ZR1's burned zone against FGQ 2012 (numbers, no new code)
 
 - Author: "No, check FGQ gap", "คำนวณเลย". File: `Doc/FGQ_GAP_CHECK_2026-12-06.md`. Existing ZR1/WC1 functions only.

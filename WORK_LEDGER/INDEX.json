@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 99,
-    "entries": 1193,
+    "entries": 1194,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 942,
+      "research": 943,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -510,8 +510,8 @@
     },
     {
       "path": "2026/2026-12-06.md",
-      "sha256": "6b435e2985a54e8e39a382ee4a024e4f0ad90c0a7724b9864f46ce3c14f392ad",
-      "entries": 1
+      "sha256": "907d28ac83978695886d268de63cc8f2dd0b4c15f9c780520e2bb05cb3e4dc73",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -24331,9 +24331,29 @@
       "source": "2026/2026-12-06.md",
       "anchor": "check-zr1-burned-zone-against-fgq-2012-topic-02",
       "start_line": 3,
-      "end_line": 11,
+      "end_line": 12,
       "title": "Check: ZR1 burned zone against FGQ 2012 (topic 0.2)",
-      "entry_sha256": "12b952331d8dffd6af147f41903f672a3f4c52fd4b982ac55329421207a6be3e",
+      "entry_sha256": "5bb83ef014b02b23498b48d202b9681cec088247726c276939fe23c161054329",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-06",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-06.md#wave-ss1-hole-threshold-with-the-shells-own-speed-topic-02",
+      "source": "2026/2026-12-06.md",
+      "anchor": "wave-ss1-hole-threshold-with-the-shells-own-speed-topic-02",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "Wave SS1: hole threshold with the shell's own speed (topic 0.2)",
+      "entry_sha256": "b21ef580ca2d595282d78c312e0b29a854e86ac813b7be3611fc0b237ff91d24",
       "stream": "research",
       "areas": [
         "research-core"
