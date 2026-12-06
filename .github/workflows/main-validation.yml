@@ -144,3 +144,4 @@ jobs:
           name: main-research-report
           path: .uet-run-reports/**
           if-no-files-found: ignore
+          include-hidden-files: true
