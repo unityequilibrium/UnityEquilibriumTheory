@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 99,
-    "entries": 1194,
+    "entries": 1195,
     "by_stream": {
       "book-history": 94,
       "operations": 156,
-      "research": 943,
+      "research": 944,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -510,8 +510,8 @@
     },
     {
       "path": "2026/2026-12-06.md",
-      "sha256": "907d28ac83978695886d268de63cc8f2dd0b4c15f9c780520e2bb05cb3e4dc73",
-      "entries": 2
+      "sha256": "1115c6b4733cae5ca31123397b95f70022bf738974344cedfd7e81fd47ec08eb",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -24351,9 +24351,29 @@
       "source": "2026/2026-12-06.md",
       "anchor": "wave-ss1-hole-threshold-with-the-shells-own-speed-topic-02",
       "start_line": 13,
-      "end_line": 21,
+      "end_line": 22,
       "title": "Wave SS1: hole threshold with the shell's own speed (topic 0.2)",
-      "entry_sha256": "b21ef580ca2d595282d78c312e0b29a854e86ac813b7be3611fc0b237ff91d24",
+      "entry_sha256": "bffa4c8d1c41dd7362aafe98cbdbaab7c7a93039e86490af6bc44b2aa4225650",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-06",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-06.md#close-topic-02-m-sigma-line-author-decision",
+      "source": "2026/2026-12-06.md",
+      "anchor": "close-topic-02-m-sigma-line-author-decision",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "Close topic 0.2 M-sigma line (author decision)",
+      "entry_sha256": "cd9311a902e9352577421bce700e108f8f5e24e3e21e5a6b818ef4b38788193e",
       "stream": "research",
       "areas": [
         "research-core"

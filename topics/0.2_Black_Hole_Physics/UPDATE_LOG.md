@@ -1,5 +1,11 @@
 # Topic 0.2 update log
 
+## 2026-12-06 - M-sigma line closed (author decision, no new numbers)
+
+- Author: "Close M-sigma line". File: `Doc/MSIGMA_LINE_CLOSED_2026-12-06.md` (chain MS1 -> SS1, 10 claims at L1, none removed).
+- Stands: the chain reproduces King's gate, FGQ's kept wind and the leakage fix; ~M_sigma needs >= ~20% of the sky open, which UET does not fix.
+- Reopen on an author mapping for the open fraction, a UET derivation of it or of the e-p coupling, or a measurement.
+
 ## 2026-12-06 - Wave SS1: burned share at the shell's own speed (L1)
 
 - Author: "Test shell speed", "คำนวณเลย". Code: `core/03_lanes/persistence/uet_hole_shell_speed.py`, 89 physics tests. Claim `C_HOLE_SHELL_SPEED_THRESHOLD`.

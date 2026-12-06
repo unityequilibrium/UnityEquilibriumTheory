@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 943. Counts describe records, not accomplishments.
+Indexed entries: 944. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-06 | [Close topic 0.2 M-sigma line (author decision)](2026/2026-12-06.md#close-topic-02-m-sigma-line-author-decision) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-06 | [Wave SS1: hole threshold with the shell's own speed (topic 0.2)](2026/2026-12-06.md#wave-ss1-hole-threshold-with-the-shells-own-speed-topic-02) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-06 | [Check: ZR1 burned zone against FGQ 2012 (topic 0.2)](2026/2026-12-06.md#check-zr1-burned-zone-against-fgq-2012-topic-02) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-05 | [Field map: outflow opening angles for LK1 (topic 0.2)](2026/2026-12-05.md#field-map-outflow-opening-angles-for-lk1-topic-02) (L113) | research-core | explicit_stream_and_area |
