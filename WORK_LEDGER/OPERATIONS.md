@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 156. Counts describe records, not accomplishments.
+Indexed entries: 157. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-06 | [CI fix: SS1 monotonic test tolerance](2026/2026-12-06.md#ci-fix-ss1-monotonic-test-tolerance) (L33) | repo-ops | explicit_stream_and_area |
 | 2026-11-30 | [Correct the labels of the data restored in PR #108](2026/2026-11-30.md#correct-the-labels-of-the-data-restored-in-pr-108) (L183) | repo-ops | explicit_stream_and_area |
 | 2026-11-30 | [Author's frame added to AGENTS.md](2026/2026-11-30.md#authors-frame-added-to-agentsmd) (L143) | repo-ops | explicit_stream_and_area |
 | 2026-11-30 | [Report: how the author wants UET researched and where AI agents kept going wrong](2026/2026-11-30.md#report-how-the-author-wants-uet-researched-and-where-ai-agents-kept-going-wrong) (L133) | repo-ops | explicit_stream_and_area |

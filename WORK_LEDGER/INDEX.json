@@ -5,10 +5,10 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 99,
-    "entries": 1195,
+    "entries": 1196,
     "by_stream": {
       "book-history": 94,
-      "operations": 156,
+      "operations": 157,
       "research": 944,
       "review": 1
     },
@@ -510,8 +510,8 @@
     },
     {
       "path": "2026/2026-12-06.md",
-      "sha256": "1115c6b4733cae5ca31123397b95f70022bf738974344cedfd7e81fd47ec08eb",
-      "entries": 3
+      "sha256": "c54850523a61fbecb030d905e042b2a374fc9f41ef905dcb8d9df4159167c771",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -24371,15 +24371,35 @@
       "source": "2026/2026-12-06.md",
       "anchor": "close-topic-02-m-sigma-line-author-decision",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "Close topic 0.2 M-sigma line (author decision)",
-      "entry_sha256": "cd9311a902e9352577421bce700e108f8f5e24e3e21e5a6b818ef4b38788193e",
+      "entry_sha256": "0ca18b85bc74082591a9d6baeae11a0d29e1a2c7c413e05f8683f0b672ed3519",
       "stream": "research",
       "areas": [
         "research-core"
       ],
       "related_streams": [
         "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-06",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-06.md#ci-fix-ss1-monotonic-test-tolerance",
+      "source": "2026/2026-12-06.md",
+      "anchor": "ci-fix-ss1-monotonic-test-tolerance",
+      "start_line": 33,
+      "end_line": 42,
+      "title": "CI fix: SS1 monotonic test tolerance",
+      "entry_sha256": "6562dfc7cbf37725892f6c19e73ca7926bc43642cfb1563577cc33dbc0f925ec",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],

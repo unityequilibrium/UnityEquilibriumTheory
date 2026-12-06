@@ -76,7 +76,7 @@ def test_faster_shell_burns_less(m):
     lr = np.array([log(x * wc.PC, 10) for x in (1.0, 10.0, 100.0)])
     lv = np.log10(np.array([1.0, 10.0, 100.0, 1000.0]) * wc.KM)
     tab = ss.burned_table(m, S200, 0.0, lr, lv)
-    assert np.all(np.diff(tab, axis=1) <= 1e-12)
+    assert np.all(np.diff(tab, axis=1) <= 1e-9)  # saturated share carries ~1e-12 integration noise on Linux (rtol 1e-8)
     assert np.any(np.diff(tab, axis=1) < -1e-3)
 
 
