@@ -540,6 +540,18 @@
       "license": "VizieR/CDS terms (https://cds.unistra.fr/vizier-org/licences_vizier.html); cite O'Brien et al. 2024 and the VizieR catalogue",
       "visibility": "PUBLIC",
       "note": "Downloaded with the author's permission (2026-11-30, chat) after the revised brief was committed; 179,135 bytes. Opened only by a script that printed the row count (1078), missing cells per column (27 without Teff, logg, Mass) and whether at least 100 stars fall in Mbol 6.0-13.5 (yes). No star value, bin count or slope was printed. The response embeds the query date, so a later download has another hash."
+    },
+    {
+      "data_id": "RAFFERTY2006_CAVITY_TABLES",
+      "description": "Cavity and cooling properties of 33 cluster/group central galaxies: Table 2 (pV_tot, P_cav,tot, L_X, net cooling rate, L_cool, r_cool per system), Table A1 (per cavity: semi-axes a, b, projected distance R, pV, sound/refill/buoyancy ages), Table A2 (central kT, n_e, region size, Bondi radius)",
+      "source": "Rafferty, McNamara, Nulsen & Wise 2006, ApJ 652, 216 (arXiv astro-ph/0605323v2); text extraction of the three tables from the arXiv PDF",
+      "doi_or_url": "https://arxiv.org/pdf/astro-ph/0605323",
+      "retrieved": "2026-12-07",
+      "path": "docs/data/external/clusters/rafferty2006/rafferty2006_tables_2_a1_a2.txt",
+      "sha256": "9f387545f70c5e9c40fb65e541dfdab5bace98a6dfad2ce760f9b98920e0f090",
+      "license": "Table values are factual data from a public paper; the PDF itself (arXiv non-exclusive licence) is not stored; cite Rafferty et al. 2006",
+      "visibility": "PUBLIC",
+      "note": "Downloaded with the author's permission (2026-12-07, chat: 'Accept and download'). PDF 460,116 bytes, sha256 2775d94cc2aaef8e... (full hash in the file header); same bytes as a copy fetched earlier the same day while reading captions. Kept: pdftotext 4.00 -layout lines of Tables 2, A1, A2 only (two-column layout, +/- signs garbled). Opened only with digits masked: column headings, footnotes and row counts (~33 systems, ~60 cavity rows). No value read. The ACCEPT profile site (Cavagnolo et al. 2009) refused automated access, so no pressure profiles were taken."
     }
   ]
 }

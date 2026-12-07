@@ -49,3 +49,15 @@ mapping and the data sets are AI choices for the author to accept or not.
 1. Author: accept this question, or not (B3 says the systematics are as large as the effect).
 2. Downloads (ask first): Rafferty 2006 tables (VizieR or journal), ACCEPT profiles. Then confirm columns and overlap.
 3. Then register `C_BUBBLE_ONLY_BALANCE` at L0 and draft the card with numeric pass/fail.
+
+## Intake (2026-12-07, after the author accepted the brief and the downloads)
+
+- Rafferty et al. 2006 tables kept as `docs/data/external/clusters/rafferty2006/rafferty2006_tables_2_a1_a2.txt`
+  (manifest `RAFFERTY2006_CAVITY_TABLES`). Columns confirmed with digits masked: Table 2 has P_cav,tot, L_cool and
+  r_cool per system; Table A1 has each cavity's a, b, projected R and pV, so the pressure at each cavity is pV / V;
+  Table A2 has the central kT and n_e. Footnotes say P_cav is a lower limit (shocks, buoyancy age).
+- ACCEPT refused automated access (bot protection); it was not bypassed. So p(r_cool) has no measured profile here.
+  Proposed route for the card: the gas at r_cool has t_cool = 7.7 Gyr by the paper's definition, which fixes its
+  pressure from its temperature and the cooling function: p ~ (kT)^2 / Lambda(T). T(r_cool) is taken as 1x and 2x the
+  central kT (cool-core range, AI choice) and both must agree for PASS or FAIL. Because f uses p^(1/4), a factor 2 in
+  p moves the result by ~19%. If the author can download ACCEPT profiles by hand, they would replace this route.

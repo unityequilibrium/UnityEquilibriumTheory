@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1200,
+    "entries": 1201,
     "by_stream": {
       "book-history": 94,
       "operations": 157,
-      "research": 948,
+      "research": 949,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "cc98ebb521d0013ef2facf30930336c13004abebc7f1e833bbc33276ef5177ad",
-      "entries": 4
+      "sha256": "a014da1d5fad0eb46f053989fdc85ee357f0fbc66671676e294b0ed9ac1c843c",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -24476,9 +24476,29 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-question-brief-bubble-only-balance-in-real-clusters",
       "start_line": 36,
-      "end_line": 45,
+      "end_line": 46,
       "title": "Topic 0.2 question brief: bubble-only balance in real clusters",
-      "entry_sha256": "faaf16d45d5d049f1a8949671466c7c3b6b3e8c0a451cb0020fc0a27bf1a78e9",
+      "entry_sha256": "ad27d034ca2b8148d9363ac4641a737b9190d359332a22189dedde252596aaf1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-data-intake-rafferty-2006-cavity-tables",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-data-intake-rafferty-2006-cavity-tables",
+      "start_line": 47,
+      "end_line": 56,
+      "title": "Topic 0.2 data intake: Rafferty 2006 cavity tables",
+      "entry_sha256": "2fd483f606e56c94fad15d6b640aef2be509d61967f07c2cef0aa9ff75a4575e",
       "stream": "research",
       "areas": [
         "research-core"
