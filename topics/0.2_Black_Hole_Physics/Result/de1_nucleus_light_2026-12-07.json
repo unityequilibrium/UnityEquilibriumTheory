@@ -1,0 +1,558 @@
+{
+ "summary": {
+  "n_systems": 20,
+  "n_disc_vs_mad_separable": 20,
+  "n_mad_vs_spin_separable": 18,
+  "median_gap_disc_mad_dex": 0.5768730645118207,
+  "median_gap_mad_spin_dex": 4.069389003430865,
+  "median_mdot_edd_disc": 0.0028174603174603175,
+  "median_mdot_edd_spin": 6.119397916143281e-08,
+  "spin_class": {
+   "MS 0735.6+7421": {
+    "L_mad": [
+     1.2306790981498315e+44,
+     4.9285714285714294e+44
+    ],
+    "L_spin": [
+     4.344785932980085e+35,
+     2.2066152983933275e+37
+    ],
+    "gap_dex": 6.746418199801004
+   },
+   "Zw 3146": {
+    "L_mad": [
+     3.1350848835344073e+43,
+     1.9472033511191543e+44
+    ],
+    "L_spin": [
+     8.459696986990787e+37,
+     3.739205426617838e+39
+    ],
+    "gap_dex": 3.9234699786733285
+   }
+  },
+  "median_disc_mass_100pc": 155386954.00424224
+ },
+ "systems": [
+  {
+   "name": "2A 0335+096",
+   "class": "cold gas through a disc",
+   "M_sun": 500000000.0,
+   "P_cav": 2.4e+43,
+   "mdot_edd_disc": 0.00038095238095238096,
+   "mdot_edd_mad": 2.72108843537415e-05,
+   "mdot_edd_spin": 6.330411637389602e-08,
+   "L_disc": [
+    1.0333571831931685e+42,
+    1.0297222662169902e+43
+   ],
+   "L_mad": [
+    1.6813721472776244e+40,
+    5.825363358426467e+41
+   ],
+   "L_spin": [
+    5.2808343230584514e+35,
+    2.6324513616848837e+37
+   ],
+   "disc_mass_100pc_cs10": 136384437.28103143,
+   "disc_vs_mad_separable": true,
+   "mad_vs_spin_separable": true,
+   "gap_disc_mad_dex": 0.24892744297220695,
+   "gap_mad_spin_dex": 2.805303493129761
+  },
+  {
+   "name": "A133",
+   "class": "needs a MAD jet",
+   "M_sun": 700000000.0,
+   "P_cav": 6.2e+44,
+   "mdot_edd_disc": 0.007029478458049887,
+   "mdot_edd_mad": 0.0005021056041464205,
+   "mdot_edd_spin": 5.9083841948969604e-08,
+   "L_disc": [
+    4.42153259057011e+44,
+    6.2e+44
+   ],
+   "L_mad": [
+    2.1710375337223304e+42,
+    1.940379905921202e+43
+   ],
+   "L_spin": [
+    6.570425058899282e+35,
+    3.288887913523463e+37
+   ],
+   "disc_mass_100pc_cs10": 161372242.42554554,
+   "disc_vs_mad_separable": true,
+   "mad_vs_spin_separable": true,
+   "gap_disc_mad_dex": 1.3576860619593227,
+   "gap_mad_spin_dex": 4.819618258943882
+  },
+  {
+   "name": "A1795",
+   "class": "cold gas through a disc",
+   "M_sun": 600000000.0,
+   "P_cav": 1.6e+44,
+   "mdot_edd_disc": 0.002116402116402116,
+   "mdot_edd_mad": 0.0001511715797430083,
+   "mdot_edd_spin": 4.712639774501146e-08,
+   "L_disc": [
+    1.5423435666015724e+43,
+    7.820385006024714e+43
+   ],
+   "L_mad": [
+    3.186932857563855e+41,
+    4.5708226204418964e+42
+   ],
+   "L_spin": [
+    3.825753726911693e+35,
+    1.9411758767747627e+37
+   ],
+   "disc_mass_100pc_cs10": 149401665.58293894,
+   "disc_vs_mad_separable": true,
+   "mad_vs_spin_separable": true,
+   "gap_disc_mad_dex": 0.5281867582984803,
+   "gap_mad_spin_dex": 4.2153080281884
+  },
+  {
+   "name": "A2052",
+   "class": "cold gas through a disc",
+   "M_sun": 400000000.0,
+   "P_cav": 1.5000000000000001e+44,
+   "mdot_edd_disc": 0.002976190476190476,
+   "mdot_edd_mad": 0.0002125850340136055,
+   "mdot_edd_spin": 3.0314647277640354e-08,
+   "L_disc": [
+    1.6972342779372119e+43,
+    7.524058498467395e+43
+   ],
+   "L_mad": [
+    3.506982364026707e+41,
+    4.397627067699149e+42
+   ],
+   "L_spin": [
+    1.1994156225893185e+35,
+    6.249054041545583e+36
+   ],
+   "disc_mass_100pc_cs10": 121985949.13337716,
+   "disc_vs_mad_separable": true,
+   "mad_vs_spin_separable": true,
+   "gap_disc_mad_dex": 0.5865233972679228,
+   "gap_mad_spin_dex": 4.749119301456124
+  },
+  {
+   "name": "A2597",
+   "class": "cold gas through a disc",
+   "M_sun": 200000000.0,
+   "P_cav": 6.700000000000001e+43,
+   "mdot_edd_disc": 0.002658730158730159,
+   "mdot_edd_mad": 0.00018990929705215424,
+   "mdot_edd_spin": 2.8882503095590062e-08,
+   "L_disc": [
+    7.189549885630259e+42,
+    3.332059409288442e+43
+   ],
+   "L_mad": [
+    1.4855712603707096e+41,
+    1.9475067415349373e+42
+   ],
+   "L_spin": [
+    5.520767455395681e+34,
+    2.8847294939673566e+36
+   ],
+   "disc_mass_100pc_cs10": 86257091.84168823,
+   "disc_vs_mad_separable": true,
+   "mad_vs_spin_separable": true,
+   "gap_disc_mad_dex": 0.5672227317557187,
+   "gap_mad_spin_dex": 4.711788394157311
+  },
+  {
+   "name": "A4059",
+   "class": "cold gas through a disc",
+   "M_sun": 700000000.0,
+   "P_cav": 9.6e+43,
+   "mdot_edd_disc": 0.0010884353741496598,
+   "mdot_edd_mad": 7.774538386783287e-05,
+   "mdot_edd_spin": 2.32115093370952e-08,
+   "L_disc": [
+    6.770152839730399e+42,
+    4.460986652115021e+43
+   ],
+   "L_mad": [
+    1.3442227836650904e+41,
+    2.607336938433114e+42
+   ],
+   "L_spin": [
+    1.3296419978221947e+35,
+    7.039409851555937e+36
+   ],
+   "disc_mass_100pc_cs10": 161372242.42554554,
+   "disc_vs_mad_separable": true,
+   "mad_vs_spin_separable": true,
+   "gap_disc_mad_dex": 0.41440131583517426,
+   "gap_mad_spin_dex": 4.280935000504276
+  },
+  {
+   "name": "A478",
+   "class": "cold gas through a disc",
+   "M_sun": 900000000.0,
+   "P_cav": 1e+44,
+   "mdot_edd_disc": 0.0008818342151675486,
+   "mdot_edd_mad": 6.298815822625348e-05,
+   "mdot_edd_spin": 2.110137212463201e-07,
+   "L_disc": [
+    6.387955175563888e+42,
+    4.573114732941168e+43
+   ],
+   "L_mad": [
+    1.2497856671211336e+41,
+    2.6728730428361647e+42
+   ],
+   "L_spin": [
+    7.44899533005242e+36,
+    3.454480858189574e+38
+   ],
+   "disc_mass_100pc_cs10": 182978923.70006573,
+   "disc_vs_mad_separable": true,
+   "mad_vs_spin_separable": true,
+   "gap_disc_mad_dex": 0.37838352906410766,
+   "gap_mad_spin_dex": 2.5584527492198075
+  },
+  {
+   "name": "A85",
+   "class": "cold gas through a disc",
+   "M_sun": 1100000000.0,
+   "P_cav": 3.7e+43,
+   "mdot_edd_disc": 0.00026695526695526696,
+   "mdot_edd_mad": 1.9068233353947644e-05,
+   "mdot_edd_spin": 1.774022499335134e-07,
+   "L_disc": [
+    1.3479004298566928e+42,
+    1.5451610039467518e+43
+   ],
+   "L_mad": [
+    2.0137588881960507e+40,
+    7.127423639101527e+41
+   ],
+   "L_spin": [
+    6.767007972996417e+36,
+    3.1710484023483053e+38
+   ],
+   "disc_mass_100pc_cs10": 202290811.48539576,
+   "disc_vs_mad_separable": true,
+   "mad_vs_spin_separable": true,
+   "gap_disc_mad_dex": 0.27672523869623394,
+   "gap_mad_spin_dex": 1.802804599216372
+  },
+  {
+   "name": "Centaurus",
+   "class": "hot gas pays",
+   "M_sun": 400000000.0,
+   "P_cav": 7.400000000000001e+42,
+   "mdot_edd_disc": 0.00014682539682539685,
+   "mdot_edd_mad": 1.0487528344671204e-05,
+   "mdot_edd_spin": 3.7818043548041777e-07,
+   "L_disc": [
+    2.035439843547676e+41,
+    2.953053391712702e+42
+   ],
+   "L_mad": [
+    2.6344804220732303e+39,
+    9.66492118800529e+40
+   ],
+   "L_spin": [
+    8.978613594941405e+36,
+    4.020601852763276e+38
+   ],
+   "disc_mass_100pc_cs10": 121985949.13337716,
+   "disc_vs_mad_separable": true,
+   "mad_vs_spin_separable": true,
+   "gap_disc_mad_dex": 0.3234599545872701,
+   "gap_mad_spin_dex": 0.8164039070466583
+  },
+  {
+   "name": "Cygnus A",
+   "class": "needs a MAD jet",
+   "M_sun": 2700000000.0,
+   "P_cav": 1.3e+45,
+   "mdot_edd_disc": 0.0038212815990593765,
+   "mdot_edd_mad": 0.00027294868564709836,
+   "mdot_edd_spin": 2.1693833726592823e-07,
+   "L_disc": [
+    1.6542898236523266e+44,
+    7.524305179914943e+44
+   ],
+   "L_mad": [
+    3.418246562630516e+42,
+    3.8843661664539425e+43
+   ],
+   "L_spin": [
+    2.3430564458010136e+37,
+    1.084791573622605e+39
+   ],
+   "disc_mass_100pc_cs10": 316928792.5627828,
+   "disc_vs_mad_separable": true,
+   "mad_vs_spin_separable": true,
+   "gap_disc_mad_dex": 0.6292914355134543,
+   "gap_mad_spin_dex": 3.49845708269797
+  },
+  {
+   "name": "Hydra A",
+   "class": "needs a MAD jet",
+   "M_sun": 900000000.0,
+   "P_cav": 4.3e+44,
+   "mdot_edd_disc": 0.0037918871252204584,
+   "mdot_edd_mad": 0.00027084908037288997,
+   "mdot_edd_spin": 1.643472252014608e-07,
+   "L_disc": [
+    5.452058281608877e+43,
+    2.4673765115355393e+44
+   ],
+   "L_mad": [
+    1.1265546830981118e+42,
+    1.2840749955692516e+43
+   ],
+   "L_spin": [
+    4.858252402243137e+36,
+    2.287062651836495e+38
+   ],
+   "disc_mass_100pc_cs10": 182978923.70006573,
+   "disc_vs_mad_separable": true,
+   "mad_vs_spin_separable": true,
+   "gap_disc_mad_dex": 0.6279701005624647,
+   "gap_mad_spin_dex": 3.692474215436468
+  },
+  {
+   "name": "M84",
+   "class": "hot gas pays",
+   "M_sun": 360000000.0,
+   "P_cav": 1e+42,
+   "mdot_edd_disc": 2.2045855379188714e-05,
+   "mdot_edd_mad": 1.5747039556563368e-06,
+   "mdot_edd_spin": 2.0990312271344462e-07,
+   "L_disc": [
+    8.44647486574868e+39,
+    2.9636001434317228e+41
+   ],
+   "L_mad": [
+    9.263957480110969e+37,
+    3.8081000342445657e+39
+   ],
+   "L_spin": [
+    2.952831878662714e+36,
+    1.3698131062212254e+38
+   ],
+   "disc_mass_100pc_cs10": 115726032.53967445,
+   "disc_vs_mad_separable": true,
+   "mad_vs_spin_separable": false,
+   "gap_disc_mad_dex": 0.34596714580443483,
+   "gap_mad_spin_dex": -0.16986476412079607
+  },
+  {
+   "name": "M87",
+   "class": "hot gas pays",
+   "M_sun": 3300000000.0,
+   "P_cav": 6e+42,
+   "mdot_edd_disc": 1.443001443001443e-05,
+   "mdot_edd_mad": 1.0307153164296024e-06,
+   "mdot_edd_spin": 2.122371518641843e-06,
+   "L_disc": [
+    3.7509736253079904e+40,
+    1.3499936784200222e+42
+   ],
+   "L_mad": [
+    4.114007408555858e+38,
+    1.734684412273067e+40
+   ],
+   "L_spin": [
+    1.41469380244972e+39,
+    5.712114399952732e+40
+   ],
+   "disc_mass_100pc_cs10": 350377963.39704317,
+   "disc_vs_mad_separable": true,
+   "mad_vs_spin_separable": false,
+   "gap_disc_mad_dex": 0.3349235344808174,
+   "gap_mad_spin_dex": -2.142531827289843
+  },
+  {
+   "name": "MKW 3S",
+   "class": "needs a MAD jet",
+   "M_sun": 300000000.0,
+   "P_cav": 4.1000000000000004e+44,
+   "mdot_edd_disc": 0.010846560846560847,
+   "mdot_edd_mad": 0.0007747543461829177,
+   "mdot_edd_spin": 9.495617456084399e-09,
+   "L_disc": [
+    4.1000000000000004e+44,
+    4.1000000000000004e+44
+   ],
+   "L_mad": [
+    1.760325202003053e+42,
+    1.3261571042242978e+43
+   ],
+   "L_spin": [
+    1.235861621483064e+34,
+    6.903386414532164e+35
+   ],
+   "disc_mass_100pc_cs10": 105642930.85426094,
+   "disc_vs_mad_separable": true,
+   "mad_vs_spin_separable": true,
+   "gap_disc_mad_dex": 1.4901888805724695,
+   "gap_mad_spin_dex": 6.406530723127858
+  },
+  {
+   "name": "MS 0735.6+7421",
+   "class": "needs the spin store",
+   "M_sun": 700000000.0,
+   "P_cav": 6.900000000000001e+45,
+   "mdot_edd_disc": 0.0782312925170068,
+   "mdot_edd_mad": 0.005587949465500487,
+   "mdot_edd_spin": 4.639004778024566e-08,
+   "L_disc": [
+    6.900000000000001e+45,
+    6.900000000000001e+45
+   ],
+   "L_mad": [
+    1.2306790981498315e+44,
+    4.9285714285714294e+44
+   ],
+   "L_spin": [
+    4.344785932980085e+35,
+    2.2066152983933275e+37
+   ],
+   "disc_mass_100pc_cs10": 161372242.42554554,
+   "disc_vs_mad_separable": true,
+   "mad_vs_spin_separable": true,
+   "gap_disc_mad_dex": 1.146128035678238,
+   "gap_mad_spin_dex": 6.746418199801004
+  },
+  {
+   "name": "PKS 0745-191",
+   "class": "needs a MAD jet",
+   "M_sun": 1100000000.0,
+   "P_cav": 1.7000000000000002e+45,
+   "mdot_edd_disc": 0.012265512265512266,
+   "mdot_edd_mad": 0.0008761080189651621,
+   "mdot_edd_spin": 1.874775754149998e-07,
+   "L_disc": [
+    1.7e+45,
+    1.7e+45
+   ],
+   "L_mad": [
+    7.733088482167105e+42,
+    5.550319159110711e+43
+   ],
+   "L_spin": [
+    7.437379430306024e+36,
+    3.473655210926713e+38
+   ],
+   "disc_mass_100pc_cs10": 202290811.48539576,
+   "disc_vs_mad_separable": true,
+   "mad_vs_spin_separable": true,
+   "gap_disc_mad_dex": 1.4861309643717513,
+   "gap_mad_spin_dex": 4.347566270490351
+  },
+  {
+   "name": "PKS 1404-267",
+   "class": "cold gas through a disc",
+   "M_sun": 400000000.0,
+   "P_cav": 2e+43,
+   "mdot_edd_disc": 0.0003968253968253968,
+   "mdot_edd_mad": 2.8344671201814064e-05,
+   "mdot_edd_spin": 4.479983620306487e-08,
+   "L_disc": [
+    8.778124520541438e+41,
+    8.607682592700813e+42
+   ],
+   "L_mad": [
+    1.4423479025970158e+40,
+    4.985003553636702e+41
+   ],
+   "L_spin": [
+    2.3389803958105594e+35,
+    1.1904022156108515e+37
+   ],
+   "disc_mass_100pc_cs10": 121985949.13337716,
+   "disc_vs_mad_separable": true,
+   "mad_vs_spin_separable": true,
+   "gap_disc_mad_dex": 0.24573626491932926,
+   "gap_mad_spin_dex": 3.0833763008182133
+  },
+  {
+   "name": "Perseus",
+   "class": "cold gas through a disc",
+   "M_sun": 300000000.0,
+   "P_cav": 1.5000000000000001e+44,
+   "mdot_edd_disc": 0.003968253968253968,
+   "mdot_edd_mad": 0.00028344671201814065,
+   "mdot_edd_spin": 3.237142314574226e-08,
+   "L_disc": [
+    1.9429561558386244e+43,
+    9.056733212473054e+43
+   ],
+   "L_mad": [
+    4.014715623634876e+41,
+    4.494834866780826e+42
+   ],
+   "L_spin": [
+    1.006425940279459e+35,
+    5.2229497172097033e+36
+   ],
+   "disc_mass_100pc_cs10": 105642930.85426094,
+   "disc_vs_mad_separable": true,
+   "mad_vs_spin_separable": true,
+   "gap_disc_mad_dex": 0.635749259491593,
+   "gap_mad_spin_dex": 4.885738943322034
+  },
+  {
+   "name": "Sersic 159/03",
+   "class": "needs a MAD jet",
+   "M_sun": 600000000.0,
+   "P_cav": 7.8e+44,
+   "mdot_edd_disc": 0.010317460317460317,
+   "mdot_edd_mad": 0.0007369614512471656,
+   "mdot_edd_spin": 5.9083841948969604e-08,
+   "L_disc": [
+    7.8e+44,
+    7.8e+44
+   ],
+   "L_mad": [
+    3.271113438957534e+42,
+    2.513362084077018e+43
+   ],
+   "L_spin": [
+    5.631792907627957e+35,
+    2.819046783020111e+37
+   ],
+   "disc_mass_100pc_cs10": 149401665.58293894,
+   "disc_vs_mad_separable": true,
+   "mad_vs_spin_separable": true,
+   "gap_disc_mad_dex": 1.4918395435491554,
+   "gap_mad_spin_dex": 5.064593322093456
+  },
+  {
+   "name": "Zw 3146",
+   "class": "needs the spin store",
+   "M_sun": 2600000000.0,
+   "P_cav": 5.800000000000001e+45,
+   "mdot_edd_disc": 0.017704517704517704,
+   "mdot_edd_mad": 0.0012646084074655506,
+   "mdot_edd_spin": 4.6987990895591835e-07,
+   "L_disc": [
+    5.800000000000001e+45,
+    5.800000000000001e+45
+   ],
+   "L_mad": [
+    3.1350848835344073e+43,
+    1.9472033511191543e+44
+   ],
+   "L_spin": [
+    8.459696986990787e+37,
+    3.739205426617838e+39
+   ],
+   "disc_mass_100pc_cs10": 311004367.5076135,
+   "disc_vs_mad_separable": true,
+   "mad_vs_spin_separable": true,
+   "gap_disc_mad_dex": 1.474016685259474,
+   "gap_mad_spin_dex": 3.9234699786733285
+  }
+ ]
+}
