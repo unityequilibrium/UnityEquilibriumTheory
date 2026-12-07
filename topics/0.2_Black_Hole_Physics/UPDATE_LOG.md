@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - LS1: can a disc carry the last 50 pc?
+
+- Author: "Last 50 pc step", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_last_step.py`, `ls1_last_step_rafferty.py`; claim C_DISC_FEEDING_CEILING (L1).
+- Toomre ceiling Mdot_max = 2q sqrt(2(2-q)) alpha c_s^3/(G Q_c), 3 alpha c_s^3/G for Kepler: 0.007 M_sun/yr at 10 km/s, alpha 0.01.
+- CF1 rates at 10 km/s, eta 0.1: median alpha 0.04; MS 0735.6+7421 and Zw 3146 need alpha > 1; none do with a MAD jet.
+- Sound speed range and Q_c are AI choices; no star formation losses; not UET-distinct.
+
 ## 2026-12-07 - CD1: how do cold clouds lose their spin on the way to the hole?
 
 - Author: "Cloud delivery", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_cloud_delivery.py`; claim C_CLOUD_DELIVERY_LAST_STEP (L1).
