@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1210,
+    "entries": 1211,
     "by_stream": {
       "book-history": 94,
       "operations": 157,
-      "research": 958,
+      "research": 959,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "a844955bede61daab944d73a6f88010c2caf2df719f6626dce9c6e4d6a12b297",
-      "entries": 14
+      "sha256": "29f99d15e34c5ede6a6d0aada196d4f58cc0c9e1183ea6588b74b4c9c11f7fb6",
+      "entries": 15
     },
     {
       "path": "2026-08-14.md",
@@ -24676,9 +24676,29 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-wave-pb1-per-system-jet-budget",
       "start_line": 146,
-      "end_line": 155,
+      "end_line": 156,
       "title": "Topic 0.2 wave PB1: per-system jet budget",
-      "entry_sha256": "6e918fc2b0b6226f97344e9c7a16e82149eb1685a69329c4a0c4c9621510b7b9",
+      "entry_sha256": "b1fb9d3504a363c361b158e1f09752ecc192a9d1f8b292366d411632528c48ff",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-de1-nuclear-light-per-feeding-scenario",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-de1-nuclear-light-per-feeding-scenario",
+      "start_line": 157,
+      "end_line": 166,
+      "title": "Topic 0.2 wave DE1: nuclear light per feeding scenario",
+      "entry_sha256": "cf983d71cbe355add1166f94cf1b057264136f21517ec9940f12f4f56b431618",
       "stream": "research",
       "areas": [
         "research-core"

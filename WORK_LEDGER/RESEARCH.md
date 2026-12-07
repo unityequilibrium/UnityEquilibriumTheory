@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 958. Counts describe records, not accomplishments.
+Indexed entries: 959. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-07 | [Topic 0.2 wave DE1: nuclear light per feeding scenario](2026/2026-12-07.md#topic-02-wave-de1-nuclear-light-per-feeding-scenario) (L157) | research-core | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 wave PB1: per-system jet budget](2026/2026-12-07.md#topic-02-wave-pb1-per-system-jet-budget) (L146) | research-core | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 wave LS1: disc ceiling for the last 50 pc](2026/2026-12-07.md#topic-02-wave-ls1-disc-ceiling-for-the-last-50-pc) (L135) | research-core | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 wave CD1: cloud delivery to the hole](2026/2026-12-07.md#topic-02-wave-cd1-cloud-delivery-to-the-hole) (L124) | research-core | explicit_stream_and_area |

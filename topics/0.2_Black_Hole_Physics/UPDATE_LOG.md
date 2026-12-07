@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - DE1: what would decide who pays?
+
+- Author: "What would decide it", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_nucleus_light.py`, `de1_nucleus_light_rafferty.py`; claim C_NUCLEUS_LIGHT_FORECAST (L1).
+- Nuclear light from Xie & Yuan 2012 efficiencies: MAD vs spin store ~4 dex apart (18 of 20); disc vs MAD only 0.58 dex.
+- MS 0735.6+7421: MAD 1e44+, spin store <= 2e37 erg/s; Zw 3146: 3e43+ vs <= 4e39. Measured nuclei can decide these two.
+- Bolometric, X-ray correction not modelled; mapping AI; forecast only; not UET-distinct.
+
 ## 2026-12-07 - PB1: who pays for each jet?
 
 - Author: "Per-system budget", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_jet_budget.py`, `pb1_jet_budget_rafferty.py`; claim C_JET_BUDGET_PER_SYSTEM (L1).
