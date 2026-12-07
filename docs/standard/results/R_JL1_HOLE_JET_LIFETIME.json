@@ -1,0 +1,76 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_JL1_HOLE_JET_LIFETIME",
+  "claim_id": "C_HOLE_JET_SPIN_LIFETIME",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "jet_share_of_mass_chi0_0p998_k_0p5",
+      "value": 0.0912,
+      "uncertainty": null,
+      "unit": "M0 c^2"
+    },
+    {
+      "name": "half_energy_time_chi0_0p998_k_0p5",
+      "value": 0.09,
+      "uncertainty": null,
+      "unit": "M0 c^2 / P0"
+    },
+    {
+      "name": "ninety_percent_energy_time_chi0_0p998_k_0p5",
+      "value": 0.343,
+      "uncertainty": null,
+      "unit": "M0 c^2 / P0"
+    },
+    {
+      "name": "power_half_time_chi0_0p998_k_0p5",
+      "value": 0.038,
+      "uncertainty": null,
+      "unit": "M0 c^2 / P0"
+    },
+    {
+      "name": "jet_energy_1e9_msun_chi0_0p998",
+      "value": 1.63e+62,
+      "uncertainty": null,
+      "unit": "erg"
+    },
+    {
+      "name": "power_half_time_1e9_msun_p0_1e45",
+      "value": 2.2,
+      "uncertainty": null,
+      "unit": "Gyr"
+    },
+    {
+      "name": "half_energy_time_1e9_msun_p0_1e45",
+      "value": 5.1,
+      "uncertainty": null,
+      "unit": "Gyr"
+    },
+    {
+      "name": "ninety_percent_energy_time_1e9_msun_p0_1e45",
+      "value": 19.5,
+      "uncertainty": null,
+      "unit": "Gyr"
+    },
+    {
+      "name": "half_energy_time_1e9_msun_p0_3e46",
+      "value": 0.17,
+      "uncertainty": null,
+      "unit": "Gyr"
+    },
+    {
+      "name": "accretion_rate_for_1e45_at_efficiency_1p4",
+      "value": 0.0126,
+      "uncertainty": null,
+      "unit": "M_sun/yr"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_hole_jet_lifetime.py",
+    "commit": "bb6d5bb6d1bea74fdb915b5c4956df32a6bb27f1"
+  },
+  "artifacts": [],
+  "date": "2026-12-07",
+  "note": "BH2 store emptied by a jet load at fixed k and fixed slip torque g (fixed horizon flux, AI assumption; no inflow). Times scale as M0 c^2/P0, so g drops out. Checks: time-domain route matches the J route at 20 random points; the J path reproduces BH2's closed-form store share; area written by the burn equals S(M, J) at the end (first law); small-spin limit tau_J ln2/2 through the general path. Half the jet energy arrives in about E_jet/P0; 90% takes 3.8x longer because power falls as Omega_H^2, and Omega_H drops fast near maximal spin (power halves in 0.038 M0 c^2/P0). M0 = 1e9 M_sun and P0 = 1e45 or 3e46 erg/s are AI round inputs, not data. BZ to order Omega_H^2; no accretion spin-up, duty cycle or heating channel. Nearest theory: Blandford-Znajek 1977; Tchekhovskoy, Narayan, McKinney 2011; Narayan et al. 2022 (MAD spin-down). Not UET-distinct; no data."
+}

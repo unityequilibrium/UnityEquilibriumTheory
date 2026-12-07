@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - JL1: how long the spin store alone can pay a jet
+
+- Author: "คำนวณเลย" on the field map's question. Code: `core/03_lanes/persistence/uet_hole_jet_lifetime.py`; claim C_HOLE_JET_SPIN_LIFETIME (L1).
+- From spin 0.998 at k = 1/2 the jet gets 0.091 M c^2; half arrives in ~E/P0, 90% takes 3.8x longer (power ~ Omega_H^2).
+- 1e9 M_sun (AI round): at 1e45 erg/s power halves in 2.2 Gyr, half the energy in 5.1 Gyr; at 3e46 erg/s half in 0.17 Gyr.
+- Fixed flux without inflow is an AI assumption; reproduces BZ + first law, not UET-distinct; no data.
+
 ## 2026-12-07 - Field map: black hole jets and cluster heating (reading only)
 
 - Author: "Black hole jets". File: `Doc/LITERATURE_MAP_BH_JETS_2026-12-07.md`. No code, no data, no card; abstracts read.

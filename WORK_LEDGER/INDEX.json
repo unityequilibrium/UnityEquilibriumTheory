@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1197,
+    "entries": 1198,
     "by_stream": {
       "book-history": 94,
       "operations": 157,
-      "research": 945,
+      "research": 946,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "a5a9175dc87c9aa60b777c073afa03e554ee9348789c4aad702bd9eea245ed59",
-      "entries": 1
+      "sha256": "0b2e128dcf527dcf54fb26e6dcf6a0f3755a788ef5ef856788e34260ef05a5d8",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -24416,9 +24416,29 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-field-map-black-hole-jets-and-cluster-heating",
       "start_line": 3,
-      "end_line": 12,
+      "end_line": 13,
       "title": "Topic 0.2 field map: black hole jets and cluster heating",
-      "entry_sha256": "d235f22acfa5e5abe77481ab4d4c5aa49a36b38bf1db5d5c218ff2cbe8929491",
+      "entry_sha256": "39879b7fb377bf57c229e4308b4b3050e043981a16ae0b8cc573279318fd0a78",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-jl1-spin-store-lifetime-of-a-jet",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-jl1-spin-store-lifetime-of-a-jet",
+      "start_line": 14,
+      "end_line": 23,
+      "title": "Topic 0.2 wave JL1: spin-store lifetime of a jet",
+      "entry_sha256": "e27acb7a8e825d956c027baffb93f8c1a6db8682932586f40106b0d6cbb43040",
       "stream": "research",
       "areas": [
         "research-core"

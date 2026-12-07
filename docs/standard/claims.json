@@ -934,6 +934,15 @@
       "note": "Topic 0.2, author 2026-11-17. Membrane torque assumed (its reading is disputed, Komissarov 2004); plasma, jets, interior and information not covered; does not lengthen a free orbit. Field results reproduced. Nearest theory: Blandford-Znajek, membrane paradigm, Bardeen 1970 (from memory, re-integrated). Not UET-distinct."
     },
     {
+      "claim_id": "C_HOLE_JET_SPIN_LIFETIME",
+      "statement": "If a jet takes half of a spinning hole's rotational work (k = 1/2) at fixed horizon flux and nothing falls in, the hole's spin store pays the jet 0.091 M c^2 from spin 0.998; half of it arrives in about E_jet/P0 and 90% takes 3.8 times longer because the power falls as Omega_H^2; for a 1e9 M_sun hole starting at 1e45 erg/s the power halves in 2.2 Gyr and half the energy arrives in 5.1 Gyr, at 3e46 erg/s in 0.17 Gyr, so only the most powerful outbursts need inflow within a Gyr.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_JL1_HOLE_JET_LIFETIME"
+      ],
+      "note": "Topic 0.2, author 2026-12-07 (Black hole jets; calculate the spin-store question). Nearest theory: Blandford-Znajek 1977; Tchekhovskoy, Narayan, McKinney 2011; Narayan et al. 2022. Jet = BH2 load is an AI mapping from the field; fixed flux without inflow, M and P0 are AI choices. Not UET-distinct; no data."
+    },
+    {
       "claim_id": "C_HOLE_FEEDBACK_MSIGMA",
       "statement": "In an isothermal bulge the gas weight is 4 f_g sigma^4 / G at every radius. A black-hole wind whose energy is radiated away (cooled) and whose push L/c alone reaches the gas gives d(R Rdot)/dt = 2 sigma^2 (M/M_sigma - 1) with M_sigma = f_g kappa sigma^4 / (pi G^2), about 3.1e8 M_sun at 200 km/s: below M_sigma the gas falls back, above it escapes. That wind passes 2 v/(eta c) of its power to the gas (about 2%) and burns the rest. An uncooled wind passes 2/3 as P dV, stores 1/3 as heat and drives gas out at every hole mass, so the sigma^4 threshold needs the cooled regime.",
       "level": "L1_CONSISTENT",
