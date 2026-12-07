@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1215,
+    "entries": 1216,
     "by_stream": {
       "book-history": 94,
       "operations": 157,
-      "research": 963,
+      "research": 964,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "59b5f82515c03dce8880e12997101c1ca030fa6c4d1e42a1d7e15e3efde54fc2",
-      "entries": 19
+      "sha256": "3c722b06df72465138be46d9d60c616abc84c331c1f8dee520f9e64797f992a5",
+      "entries": 20
     },
     {
       "path": "2026-08-14.md",
@@ -24776,9 +24776,29 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-search-for-deeper-nuclear-limits-after-t046",
       "start_line": 201,
-      "end_line": 210,
+      "end_line": 211,
       "title": "Topic 0.2 search for deeper nuclear limits (after T046)",
-      "entry_sha256": "b4cc1257c8164a4be8ce0dea77e8a2a781e8dd62bc6187b76548d7e05a678654",
+      "entry_sha256": "c519a5e928f5f4e87dd0688642fa8ba3f2bc36a35bb854fa36a0dbb9d4e8b46b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-chandra-source-catalog-search-for-the-spin-store-pair",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-chandra-source-catalog-search-for-the-spin-store-pair",
+      "start_line": 212,
+      "end_line": 221,
+      "title": "Topic 0.2 Chandra Source Catalog search for the spin-store pair",
+      "entry_sha256": "74e687f8566e9d703db36b151ae8bb3b177d990e0fb036bd11756ebbf25a0423",
       "stream": "research",
       "areas": [
         "research-core"

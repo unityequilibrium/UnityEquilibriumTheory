@@ -81,3 +81,25 @@ with all digits masked. Any deeper limit can only feed a new card on data T046 d
 - Remaining route: the Chandra Source Catalog 2.1 stacks all archival observations and gives source fluxes or limiting
   sensitivity at a position. Querying it is a data download (needs the author's permission) and must be done before
   any new card, with the AGN position for Zw 3146 taken from the radio source, not the galaxy centre.
+
+## Chandra Source Catalog search (2026-12-07, author: "อนุญาตให้ค้น CSC")
+
+The CXC TAP service timed out from this machine and the CDS resolver returned an "unavailable" page; neither was
+bypassed. HEASARC's copy of the catalogue (CSC v2.2, table `csc`) and its observation list (`chanmaster`) answered.
+Positions: MS 0735.6+7421 from the radio source 4C +74.13 (NED lookup, RA 115.43494, Dec 74.24457); Zw 3146 from the
+ALMA continuum source (Vantyghem et al. 2021, 10:23:39.5948 +04:11:11.03, about 0.7 arcsec from the galaxy centre, so
+the displacement is smaller than a Chandra point source and does not move the T046 limit). Fluxes were printed with
+digits masked; no values were read and nothing was saved to the repository.
+
+- MS 0735.6+7421: archive holds about 480 ks of ACIS-I imaging (9 observations). Within 5 arcsec the catalogue has one
+  source 1.3 arcsec from the radio core, flagged extended, with a measured flux, so it is mostly the cool-core gas peak,
+  not a nuclear point source, and a second extended source 4.7 arcsec away with no flux. No point-source detection.
+- Zw 3146: archive holds about 87 ks of ACIS-I imaging (2 observations) plus a 168 ks HETG grating observation. Within
+  5 arcsec the catalogue has only one extended source, 3.1 arcsec away, with no flux. No point-source detection.
+- The catalogue gives detections, not upper limits; limiting-sensitivity maps are served only by the CXC service that
+  timed out.
+- What this means for a new card (AI estimate, no values read): Zw 3146 would need a limit about 400 times deeper than
+  Russell et al. 2013's (T046 margin -2.6 dex). The archive has about twice the exposure Russell used, which can deepen
+  a limit by a factor of about 1.4-2, so no Chandra archive analysis can decide Zw 3146. MS 0735.6+7421 needed a factor
+  2 (margin -0.30 dex); a full stack of all 480 ks might reach it, but that needs raw-data reduction (CIAO, several GB),
+  which is outside this repository's tools and disk.
