@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - Question brief: can bubbles alone balance cooling in real clusters?
+
+- Author: "Test on real clusters". File: `Doc/PROPOSAL_EH1_CAVITY_BALANCE_2026-12-07.md`. No data opened, no card.
+- Bubble-only balance needs P_cav/L_cool = 1/f (f = 1 - (p(r_cool)/p(R))^(1/4)), rough 3-6; the field assumes 1.
+- P_cav systematics (age, shocks) are a factor 2-3, the size of the effect: CONSTRAINT card at most, INCONCLUSIVE likely.
+- Next: author accepts or not; downloads (Rafferty 2006 tables, ACCEPT profiles) need permission.
+
 ## 2026-12-07 - EH1: where a rising jet bubble releases its energy
 
 - Author: "Heating channel", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_bubble_heating.py`; claim C_BUBBLE_HEATING_PROFILE (L1).

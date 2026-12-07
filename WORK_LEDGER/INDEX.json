@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1199,
+    "entries": 1200,
     "by_stream": {
       "book-history": 94,
       "operations": 157,
-      "research": 947,
+      "research": 948,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "7103a1d695a4a66c6ee0aeab27b16e6d4df88a0cc98619b460bfce82c59d5c9b",
-      "entries": 3
+      "sha256": "cc98ebb521d0013ef2facf30930336c13004abebc7f1e833bbc33276ef5177ad",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -24456,9 +24456,29 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-wave-eh1-bubble-heating-profile",
       "start_line": 25,
-      "end_line": 34,
+      "end_line": 35,
       "title": "Topic 0.2 wave EH1: bubble heating profile",
-      "entry_sha256": "cdbe629ef70e1f7d6d5d97c55a876b3c015a4a61f0b1a07e559c745a47041bbb",
+      "entry_sha256": "5b62caae1558119333139c176c824fe188f70fcf4ea38784bc5c164494bad7d9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-question-brief-bubble-only-balance-in-real-clusters",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-question-brief-bubble-only-balance-in-real-clusters",
+      "start_line": 36,
+      "end_line": 45,
+      "title": "Topic 0.2 question brief: bubble-only balance in real clusters",
+      "entry_sha256": "faaf16d45d5d049f1a8949671466c7c3b6b3e8c0a451cb0020fc0a27bf1a78e9",
       "stream": "research",
       "areas": [
         "research-core"
