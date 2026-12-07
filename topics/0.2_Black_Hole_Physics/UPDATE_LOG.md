@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - FD1: drag on a filament falling along its axis
+
+- Author: "แรงต้านของเส้นใย", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_filament_drag.py`, `fd1_filament_drag_scan.py`; claim C_SLOW_FILAMENTS_NEED_STRONG_COUPLING (L1).
+- End-cap plus side friction is 8-110 times below sphere drag; the lift for 10 rises to 5.8-8.4 and infall to 1100-2100 km/s.
+- Full Spitzer viscosity glues the filament: lift ~1 is enough, peak speed ~200 km/s.
+- Observed ~100 km/s speeds (recalled) need strong coupling, which also makes small lifts enough. Not UET-distinct.
+
 ## 2026-12-07 - UP1: how far must gas be lifted to condense at 10?
 
 - Author: "เทียบเส้นใยแนวรัศมี", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_uplift.py`, `up1_uplift_scan.py`; claim C_UPLIFT_GIVES_THRESHOLD (L1).

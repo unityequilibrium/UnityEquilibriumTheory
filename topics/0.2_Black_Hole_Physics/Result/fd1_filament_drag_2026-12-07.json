@@ -1,0 +1,99 @@
+{
+ "kT_keV": 4.0,
+ "r0_kpc": 10.0,
+ "a0_r0": 0.005,
+ "nu_spitzer_code_units": 0.0006535453433566888,
+ "velocity_unit_kms": 725.8350706902755,
+ "cases": {
+  "sphere_UP1": {
+   "c_eq": 0.75,
+   "nu0": 0.0,
+   "lift_for_10": 2.245,
+   "peak_speed_kms_at_that_lift": 451.3,
+   "outcome": "reached_centre",
+   "rcrit_at_lift_2": 8.695333268686998,
+   "peak_speed_kms_lift_2_R0_10": 104.6,
+   "outcome_lift_2_R0_10": "lost_contrast"
+  },
+  "none": {
+   "c_eq": 0.0,
+   "nu0": 0.0,
+   "lift_for_10": 8.639,
+   "peak_speed_kms_at_that_lift": 2260.3,
+   "outcome": "condensed",
+   "rcrit_at_lift_2": 2.0472260995980105,
+   "peak_speed_kms_lift_2_R0_10": 594.8,
+   "outcome_lift_2_R0_10": "lost_contrast"
+  },
+  "end_cap_A200": {
+   "c_eq": 0.006666666666666667,
+   "nu0": 0.0,
+   "lift_for_10": 8.414,
+   "peak_speed_kms_at_that_lift": 2113.7,
+   "outcome": "condensed",
+   "rcrit_at_lift_2": 2.1587520670338183,
+   "peak_speed_kms_lift_2_R0_10": 521.1,
+   "outcome_lift_2_R0_10": "lost_contrast"
+  },
+  "end_cap_A20": {
+   "c_eq": 0.06666666666666667,
+   "nu0": 0.0,
+   "lift_for_10": 6.505,
+   "peak_speed_kms_at_that_lift": 1286.0,
+   "outcome": "condensed",
+   "rcrit_at_lift_2": 3.151747149438707,
+   "peak_speed_kms_lift_2_R0_10": 301.3,
+   "outcome_lift_2_R0_10": "lost_contrast"
+  },
+  "skin_0.005": {
+   "c_eq": 0.013333333333333334,
+   "nu0": 0.0,
+   "lift_for_10": 8.188,
+   "peak_speed_kms_at_that_lift": 1979.1,
+   "outcome": "condensed",
+   "rcrit_at_lift_2": 2.2733264061218748,
+   "peak_speed_kms_lift_2_R0_10": 470.2,
+   "outcome_lift_2_R0_10": "lost_contrast"
+  },
+  "skin_0.01_plus_end_A20": {
+   "c_eq": 0.09333333333333334,
+   "nu0": 0.0,
+   "lift_for_10": 5.835,
+   "peak_speed_kms_at_that_lift": 1115.3,
+   "outcome": "condensed",
+   "rcrit_at_lift_2": 3.531469932908709,
+   "peak_speed_kms_lift_2_R0_10": 265.4,
+   "outcome_lift_2_R0_10": "lost_contrast"
+  },
+  "viscous_spitzer_1e-2": {
+   "c_eq": 0.0,
+   "nu0": 6.535453433566889e-06,
+   "lift_for_10": 8.511,
+   "peak_speed_kms_at_that_lift": 2235.7,
+   "outcome": "condensed",
+   "rcrit_at_lift_2": 2.15647785518724,
+   "peak_speed_kms_lift_2_R0_10": 521.2,
+   "outcome_lift_2_R0_10": "lost_contrast"
+  },
+  "viscous_spitzer_1e-1": {
+   "c_eq": 0.0,
+   "nu0": 6.535453433566889e-05,
+   "lift_for_10": 7.28,
+   "peak_speed_kms_at_that_lift": 2019.3,
+   "outcome": "reached_centre",
+   "rcrit_at_lift_2": 3.4870835163295775,
+   "peak_speed_kms_lift_2_R0_10": 196.3,
+   "outcome_lift_2_R0_10": "lost_contrast"
+  },
+  "viscous_spitzer_full": {
+   "c_eq": 0.0,
+   "nu0": 0.0006535453433566888,
+   "lift_for_10": 1.02,
+   "peak_speed_kms_at_that_lift": 96.8,
+   "outcome": "timeout",
+   "rcrit_at_lift_2": 19.00895841578494,
+   "peak_speed_kms_lift_2_R0_10": 204.7,
+   "outcome_lift_2_R0_10": "condensed"
+  }
+ }
+}

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1221,
+    "entries": 1222,
     "by_stream": {
       "book-history": 94,
       "operations": 157,
-      "research": 969,
+      "research": 970,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "9a1bd0e6ab632d57dbd1df18c4e68676bb51f0c57f1f2bb4be041e30c7f2eca9",
-      "entries": 25
+      "sha256": "94c5269b16b4d3078e1f599591a101252a16285fcf1252a08aa4ed04299df247",
+      "entries": 26
     },
     {
       "path": "2026-08-14.md",
@@ -24896,9 +24896,29 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-wave-up1-lift-needed-for-condensation-at-t_coolt_ff--10",
       "start_line": 267,
-      "end_line": 276,
+      "end_line": 277,
       "title": "Topic 0.2 wave UP1: lift needed for condensation at t_cool/t_ff = 10",
-      "entry_sha256": "499c73d9702c86a310e01ef0fbab7cc642c617ccb3db66a7a62ba0c02f35b570",
+      "entry_sha256": "578ede4d74efde0d68e34651fcd2a363638ec2fdeb10a3d50874862af3417196",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-fd1-drag-on-a-radial-filament",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-fd1-drag-on-a-radial-filament",
+      "start_line": 278,
+      "end_line": 287,
+      "title": "Topic 0.2 wave FD1: drag on a radial filament",
+      "entry_sha256": "3d7d2ed1d991826de250b4a84934b803ee39239d4841fa9da031748bce601839",
       "stream": "research",
       "areas": [
         "research-core"

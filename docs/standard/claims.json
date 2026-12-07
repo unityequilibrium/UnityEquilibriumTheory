@@ -1024,6 +1024,15 @@
       "note": "Wave UP1, topic 0.2. Release at rest, sphere drag and filament widths are AI choices. Not UET-distinct."
     },
     {
+      "claim_id": "C_SLOW_FILAMENTS_NEED_STRONG_COUPLING",
+      "statement": "In the one-parcel uplift model (UP1), a filament falling along its axis feels 8-110 times less drag than a sphere, so condensing at t_cool/t_ff = 10 needs a lift of 5.8-8.4 in radius with infall above 1000 km/s; infall as slow as ~100 km/s requires coupling as strong as sphere drag or unsuppressed Spitzer viscosity, which also makes lifts of about 1-2 enough.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_FD1_FILAMENT_DRAG"
+      ],
+      "note": "Wave FD1, topic 0.2. Drag laws, aspect ratio and kT = 4 keV are AI choices; observed speeds are recalled, not compared. Not UET-distinct."
+    },
+    {
       "claim_id": "C_HOLE_COLD_FEEDING_FRACTION",
       "statement": "To pay its measured cavity power at jet efficiency 0.1, a hole must swallow f = (5kT/(2 mu m_p c^2 eta))(P/L_cool) of the gas that cools: a median 1.3e-3 of the classical cooling rate and at most 0.08 in 20 Rafferty et al. 2006 systems (at most 0.061 of their Table 2 rate, MS 0735.6+7421), so cold gas can pay every jet that hot gas cannot.",
       "level": "L1_CONSISTENT",
