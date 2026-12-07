@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - LD1: the switch steepness from the spread of lift
+
+- Author: "หาความชันจากระยะยก", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_lift_spread.py`, `ld1_lift_spread_scan.py`; claim C_LIFT_SPREAD_SETS_SWITCH (L1).
+- Steepness = hazard of the lift spread / (d ln R_crit / d ln u); the pinned t_cool/t_ff is set by the spread's tail, not its median.
+- Floor at 10, sphere drag 50 pc: log-normal width >= 0.14, 0.38, 1.3 in ln u for delays 0.1, 0.3, 1 t_cool, median lift <= 1.5, 0.79, 0.06.
+- Lifts of 1.2-3 pin 9-100; steady at delay 0.3 only with width >= 0.7 (x_s >= 30). A delay of ~1 t_cool means cycles. Not UET-distinct.
+
 ## 2026-12-07 - HL1: the loop as one store law
 
 - Author: "เขียนวงจรเป็นสมการคลัง", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_hole_loop.py` (uses `uet_one_store.flow`), `hl1_hole_loop_scan.py`; claim C_HOLE_LOOP_PINNING (L1).

@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 971. Counts describe records, not accomplishments.
+Indexed entries: 972. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-07 | [Topic 0.2 wave LD1: the condensation switch from the spread of lift](2026/2026-12-07.md#topic-02-wave-ld1-the-condensation-switch-from-the-spread-of-lift) (L311) | research-core | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 wave HL1: the hole-cluster loop in the one store law](2026/2026-12-07.md#topic-02-wave-hl1-the-hole-cluster-loop-in-the-one-store-law) (L300) | research-core | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 wave FD1: drag on a radial filament](2026/2026-12-07.md#topic-02-wave-fd1-drag-on-a-radial-filament) (L278) | research-core | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 wave UP1: lift needed for condensation at t_cool/t_ff = 10](2026/2026-12-07.md#topic-02-wave-up1-lift-needed-for-condensation-at-t_coolt_ff--10) (L267) | research-core | explicit_stream_and_area |

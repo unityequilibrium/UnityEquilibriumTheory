@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1224,
+    "entries": 1225,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 971,
+      "research": 972,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "94446c8cb831bc875dd32b364cae820b129bf1a69a788bf9f2a234af7224af6f",
-      "entries": 28
+      "sha256": "2a47ead49638c6d94704d6187a8fd028a32e031f08f6c26b68de0f0004b1216e",
+      "entries": 29
     },
     {
       "path": "2026-08-14.md",
@@ -24956,9 +24956,29 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-wave-hl1-the-hole-cluster-loop-in-the-one-store-law",
       "start_line": 300,
-      "end_line": 309,
+      "end_line": 310,
       "title": "Topic 0.2 wave HL1: the hole-cluster loop in the one store law",
-      "entry_sha256": "24dede808cb431cf94288abd60f5487c9892dc839fce99076d6995789d62252c",
+      "entry_sha256": "63ab9e6ba6b79ace4983977d5c0153378b31d27aa5d4fe992e98f3821ae86378",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-ld1-the-condensation-switch-from-the-spread-of-lift",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-ld1-the-condensation-switch-from-the-spread-of-lift",
+      "start_line": 311,
+      "end_line": 320,
+      "title": "Topic 0.2 wave LD1: the condensation switch from the spread of lift",
+      "entry_sha256": "9d326b436fc413046fadf1df22f9ec921d45388cf1a5c5ef45614d08543a0971",
       "stream": "research",
       "areas": [
         "research-core"
