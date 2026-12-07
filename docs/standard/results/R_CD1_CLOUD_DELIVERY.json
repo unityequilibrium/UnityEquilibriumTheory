@@ -1,0 +1,46 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_CD1_CLOUD_DELIVERY",
+  "claim_id": "C_CLOUD_DELIVERY_LAST_STEP",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "sphere_of_influence",
+      "value": 47.8,
+      "uncertainty": "M = 1e9 M_sun, v_c = 300 km/s (AI round values)",
+      "unit": "pc"
+    },
+    {
+      "name": "ballistic_share_from_10kpc",
+      "value": "5.9e-4 to 48 pc, 2.3e-6 to 1 pc, 1.9e-8 to 0.01 pc",
+      "uncertainty": "sigma = 150 km/s",
+      "unit": "fraction"
+    },
+    {
+      "name": "ballistic_share_from_1kpc",
+      "value": "0.037 to 48 pc, 2.2e-4 to 1 pc, 1.9e-6 to 0.01 pc",
+      "uncertainty": "sigma = 150 km/s",
+      "unit": "fraction"
+    },
+    {
+      "name": "merging_group_for_1e-3_from_1kpc",
+      "value": "1, 37, 4.2e3 clouds to 48 pc, 1 pc, 0.01 pc",
+      "uncertainty": "random-walk toy",
+      "unit": "clouds"
+    },
+    {
+      "name": "drag_stop_radius_condensed_PT1_blobs",
+      "value": "0.44, 1.5, 5.9 kpc for 3, 10, 40 pc blobs at chi = 3e3 (46, 154, 614 pc at chi = 100)",
+      "uncertainty": "C = 0.75",
+      "unit": "kpc"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_cloud_delivery.py",
+    "commit": "140fbdf2630e75f06dbf290eea75b9299f249cd9"
+  },
+  "artifacts": [],
+  "date": "2026-12-07",
+  "note": "Closed forms for three delivery routes of cold clouds, sized with AI round values (no data). (1) In Phi = v_c^2 ln r - GM/r the effective potential has one minimum, so a cloud reaches r_cap iff v_t^2 <= r_cap^2 (2 dPhi + v_r^2)/(r^2 - r_cap^2); averaging over an isotropic Gaussian velocity gives P = 1 - exp(-A)/sqrt(1 + 2 B sigma^2) (checked against orbit integration and quadrature). (2) Merging n clouds with isotropic random spin: Maxwell share with scale sigma_j/sqrt(n) (checked by sampling). (3) Drag: v0/(1 + t/t_d), t_d = 8 chi a/(3 C v0); a cloud moves with the hot gas outside r_stop = 4 chi a/(3 pi C), which grows as chi^(2/3) when a PT1 blob condenses at fixed mass. Reading: drag carries condensed clouds through the outer kpc, reaching the hole's sphere of influence is easy from 1 kpc (4%, above the ~1e-3 CF1 needs), and the hard step is from ~50 pc to sub-pc, which needs thousands of clouds to merge their spin; this matches the field's picture (chaotic cold accretion, Gaspari et al. 2013, 2017; collisional cascades, Faber & Dehnen 2018). Single release radius, isotropic Gaussian velocities, no cloud destruction, star formation or hot-gas rotation; the merging model is a random walk, not hydrodynamics; r_cap, chi, a, sigma are not known per system. Not UET-distinct."
+}

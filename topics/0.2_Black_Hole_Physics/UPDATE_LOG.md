@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - CD1: how do cold clouds lose their spin on the way to the hole?
+
+- Author: "Cloud delivery", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_cloud_delivery.py`; claim C_CLOUD_DELIVERY_LAST_STEP (L1).
+- Closed form for the ballistic share; drag holds condensed PT1 blobs to the hot gas outside 0.4-6 kpc (chi = 3e3).
+- From 1 kpc: 4% reach the 48 pc sphere of influence, 2e-6 reach 0.01 pc; thousands of clouds must merge their spin.
+- AI round values, no data; merging is a random-walk toy; matches the field's chaotic cold accretion; not UET-distinct.
+
 ## 2026-12-07 - CF1: how much of the cooling gas must the hole take?
 
 - Author: "Cold-feeding rate", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_cold_feeding.py`, `cf1_cold_feeding_rafferty.py`; claim C_HOLE_COLD_FEEDING_FRACTION (L1).

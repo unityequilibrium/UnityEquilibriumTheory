@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1207,
+    "entries": 1208,
     "by_stream": {
       "book-history": 94,
       "operations": 157,
-      "research": 955,
+      "research": 956,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "02b7a6a0949f725d3eb0a7ddd4de832f388f82c7dd95f84f8c6eb6619ff3d14e",
-      "entries": 11
+      "sha256": "650a1a92578303c544b04c869799f076fdf4bbaf560d196e6ed4e2290b66fa76",
+      "entries": 12
     },
     {
       "path": "2026-08-14.md",
@@ -24616,9 +24616,29 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-wave-cf1-cold-feeding-fraction-of-the-cooling-gas",
       "start_line": 113,
-      "end_line": 122,
+      "end_line": 123,
       "title": "Topic 0.2 wave CF1: cold-feeding fraction of the cooling gas",
-      "entry_sha256": "1ae956d824a93853d542a34dadf69a35b5993dbf4c6e708a87400b833bd1c738",
+      "entry_sha256": "ccb02547f4a77168eb102c3fdf37a12eda3e88dbe687a1c87f4ae998ce6a3d5c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-cd1-cloud-delivery-to-the-hole",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-cd1-cloud-delivery-to-the-hole",
+      "start_line": 124,
+      "end_line": 133,
+      "title": "Topic 0.2 wave CD1: cloud delivery to the hole",
+      "entry_sha256": "b2217e81c7aac4f05dd7103f4e4cb4a967468bb06c99c390427025074ea69dfb",
       "stream": "research",
       "areas": [
         "research-core"
