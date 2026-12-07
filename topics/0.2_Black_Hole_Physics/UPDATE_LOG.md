@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - SC2: how big must a seed be for the 10?
+
+- Author: "อะไรทำให้ก้อนไม่แตก", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_seed_size.py`, `sc2_seed_size_scan.py`; claim C_THRESHOLD_NEEDS_LARGE_SEEDS (L1).
+- Beta fixed at 1 (mixing after about one own mass); bigger seeds meet less gas per own mass and stay compressed longer.
+- Threshold 10 needs a seed 0.54-0.69 of the release radius (beta 0.3: 0.145; beta 3: never); small seeds give 1-2.
+- That is outside the small-blob model: points to large-scale perturbations (inference). Condensed cloud ~0.005-0.014 r0. Not UET-distinct.
+
 ## 2026-12-07 - SC1: does spherical compression give the 10?
 
 - Author: "Spherical compression", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_spherical_compression.py`, `sc1_spherical_compression_scan.py`; claim C_COMPRESSION_THRESHOLD_FROM_CUTOFF (L1).

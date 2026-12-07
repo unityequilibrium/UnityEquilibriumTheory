@@ -988,6 +988,15 @@
       "note": "Wave SC1, topic 0.2. Power-law atmosphere, free-free cooling and criteria are AI choices, varied one at a time. Not UET-distinct."
     },
     {
+      "claim_id": "C_THRESHOLD_NEEDS_LARGE_SEEDS",
+      "statement": "In the field's one-blob model of cluster gas condensation (Singh & Sharma 2015) with the compression cutoff at about one blob mass (beta = 1), the condensation threshold reaches t_cool/t_ff ~ 10 only for a seed of radius about 0.5-0.7 of the radius it falls from, outside the small-blob assumption; small seeds give about 1-2.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SC2_SEED_SIZE"
+      ],
+      "note": "Wave SC2, topic 0.2. Same AI choices as SC1; drag and q varied. Not UET-distinct."
+    },
+    {
       "claim_id": "C_HOLE_COLD_FEEDING_FRACTION",
       "statement": "To pay its measured cavity power at jet efficiency 0.1, a hole must swallow f = (5kT/(2 mu m_p c^2 eta))(P/L_cool) of the gas that cools: a median 1.3e-3 of the classical cooling rate and at most 0.08 in 20 Rafferty et al. 2006 systems (at most 0.061 of their Table 2 rate, MS 0735.6+7421), so cold gas can pay every jet that hot gas cannot.",
       "level": "L1_CONSISTENT",

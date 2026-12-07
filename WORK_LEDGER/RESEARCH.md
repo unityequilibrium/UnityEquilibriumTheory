@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 965. Counts describe records, not accomplishments.
+Indexed entries: 966. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-07 | [Topic 0.2 wave SC2: seed size for the threshold 10 at a physical cutoff](2026/2026-12-07.md#topic-02-wave-sc2-seed-size-for-the-threshold-10-at-a-physical-cutoff) (L234) | research-core | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 wave SC1: spherical compression and the threshold 10](2026/2026-12-07.md#topic-02-wave-sc1-spherical-compression-and-the-threshold-10) (L223) | research-core | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 Chandra Source Catalog search for the spin-store pair](2026/2026-12-07.md#topic-02-chandra-source-catalog-search-for-the-spin-store-pair) (L212) | research-core | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 search for deeper nuclear limits (after T046)](2026/2026-12-07.md#topic-02-search-for-deeper-nuclear-limits-after-t046) (L201) | research-core | explicit_stream_and_area |

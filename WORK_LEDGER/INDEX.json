@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1217,
+    "entries": 1218,
     "by_stream": {
       "book-history": 94,
       "operations": 157,
-      "research": 965,
+      "research": 966,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "b608e45c119bb8e33ce0a87b98ae6ed853aec5a9ab14e43b5270f5192eeac6f8",
-      "entries": 21
+      "sha256": "621aa3e44fe1e6ab9716639a179f9ee5039a7c43fb5fea500c6cabb45c54682b",
+      "entries": 22
     },
     {
       "path": "2026-08-14.md",
@@ -24816,9 +24816,29 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-wave-sc1-spherical-compression-and-the-threshold-10",
       "start_line": 223,
-      "end_line": 232,
+      "end_line": 233,
       "title": "Topic 0.2 wave SC1: spherical compression and the threshold 10",
-      "entry_sha256": "c09f149892133e811ad9af1dccf5d788a2725ed1052db4cad5cc51a5d9abece6",
+      "entry_sha256": "1d22cce521fbebe0489a7d7d7b93750faf72ea0b9af78b2679bbc59719c6244d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-sc2-seed-size-for-the-threshold-10-at-a-physical-cutoff",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-sc2-seed-size-for-the-threshold-10-at-a-physical-cutoff",
+      "start_line": 234,
+      "end_line": 243,
+      "title": "Topic 0.2 wave SC2: seed size for the threshold 10 at a physical cutoff",
+      "entry_sha256": "20298dd39621aa630c2db601df3209b0e4e16516558d603b868350f531e25966",
       "stream": "research",
       "areas": [
         "research-core"
