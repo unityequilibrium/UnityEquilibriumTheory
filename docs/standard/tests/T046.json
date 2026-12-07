@@ -1,7 +1,7 @@
 {
   "schema": "uet-test-card-v2",
   "test_id": "T046",
-  "status": "DRAFT",
+  "status": "APPROVED",
   "claim_id": "C_SPIN_PAIR_NUCLEI_FAINT",
   "theory_card": {
     "card_id": "UET_PARENT",
@@ -47,5 +47,10 @@
   "pass_criterion": "Per system PASS if L_test x 50 x 10 < L_floor, where L_test = L_X for a detection and 3 x L_X(limit) for an upper limit. Card PASS if both systems PASS.",
   "fail_criterion": "Per system FAIL if F is a detection and L_X x 5 / 10 >= L_floor. Card FAIL if either system FAILs. INCONCLUSIVE otherwise (including a missing row or an upper limit that is not deep enough).",
   "drafted_by": "claude",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-07",
+    "role": "AUTHOR"
+  },
   "note": "Brief: topics/0.2_Black_Hole_Physics/Doc/PROPOSAL_DE1_NUCLEUS_LIGHT_2026-12-07.md. Disclosure: not blind. While masking digits the drafter saw that both target rows carry '<' in F_P and F_S, so both are upper limits; under these criteria this card can only PASS or be INCONCLUSIVE, it cannot FAIL on this data. Also seen in prose (digits masked): Russell et al. note Zw 3146 among systems with point-source upper limits and call MS0735 anomalous; McNamara et al. 2009 [recall] read MS 0735's faint nucleus as a sign of spin power, so a PASS would reproduce the field's reading. Rival: the same field model (accretion-fed MAD jet); no separate UET prediction. A PASS supports PB1's spin-store assignment from a second, independent line; it does not prove spin power (lower true P_cav or another fuel route are not excluded). Not UET-distinct."
 }
