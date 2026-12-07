@@ -1,0 +1,54 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_UP1_UPLIFT",
+  "claim_id": "C_UPLIFT_GIVES_THRESHOLD",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "delta0_lift_2",
+      "value": 0.58,
+      "uncertainty": "exact, (2)^(3 alpha_K/5) - 1",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "lift_for_rcrit_10_no_drag",
+      "value": 8.6,
+      "uncertainty": "20: 17, 30: 26",
+      "unit": "radius ratio"
+    },
+    {
+      "name": "lift_for_rcrit_10_drag_50pc",
+      "value": 2.2,
+      "uncertainty": "20: 4.8, 30: 8.3",
+      "unit": "radius ratio"
+    },
+    {
+      "name": "lift_for_rcrit_10_drag_10pc",
+      "value": 1.37,
+      "uncertainty": "20: 2.1, 30: 3.1",
+      "unit": "radius ratio"
+    },
+    {
+      "name": "lift_for_rcrit_10_drag_200pc",
+      "value": 4.3,
+      "uncertainty": "20: 10, 30: 17",
+      "unit": "radius ratio"
+    },
+    {
+      "name": "rcrit_lift_2_drag_50pc",
+      "value": 8.7,
+      "uncertainty": "no drag 2.0",
+      "unit": "t_cool/t_ff"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_uplift.py",
+    "commit": "7ec2916791296ee24b9cbaed6ca9f7a45b077616"
+  },
+  "artifacts": [
+    "topics/0.2_Black_Hole_Physics/Result/up1_uplift_2026-12-07.json"
+  ],
+  "date": "2026-12-07",
+  "note": "Gas lifted adiabatically by a factor u in radius in the SC1 atmosphere starts with 1 + delta0 = u^(3 alpha_K/5) and is released at rest (AI choice) in the SH1 parcel with f = 1 (radial filament), no geometric compression, with or without SC1 sphere drag (sizes 10-200 pc at r0 = 10 kpc, AI values). The threshold 10 needs a lift of 8.6 without drag but only 1.4-2.2 for a 10-50 pc filament falling back against drag; the drag law (sphere drag versus axial flow along a filament) decides and is the weak point. Field: uplift picture of McNamara et al. 2016 and Voit et al. 2017 [recall]; large-amplitude condensation in Choudhury et al. 2019 [recall]. Comparison with observed uplift radii needs a Test Card. Not UET-distinct."
+}

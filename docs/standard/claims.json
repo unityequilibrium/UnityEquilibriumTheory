@@ -1015,6 +1015,15 @@
       "note": "Wave FC1, topic 0.2. Linear survival; cooling normalisation from a recalled fit; suppression scanned. Not UET-distinct."
     },
     {
+      "claim_id": "C_UPLIFT_GIVES_THRESHOLD",
+      "statement": "In the one-parcel model of a cluster atmosphere (SC1 profile, no geometric compression, full buoyancy), low-entropy gas lifted adiabatically and released at rest condenses where the ambient t_cool/t_ff is 10 after a lift of about 1.4-2.2 in radius if it is a 10-50 pc filament falling back against drag, and about 8.6 without drag.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_UP1_UPLIFT"
+      ],
+      "note": "Wave UP1, topic 0.2. Release at rest, sphere drag and filament widths are AI choices. Not UET-distinct."
+    },
+    {
       "claim_id": "C_HOLE_COLD_FEEDING_FRACTION",
       "statement": "To pay its measured cavity power at jet efficiency 0.1, a hole must swallow f = (5kT/(2 mu m_p c^2 eta))(P/L_cool) of the gas that cools: a median 1.3e-3 of the classical cooling rate and at most 0.08 in 20 Rafferty et al. 2006 systems (at most 0.061 of their Table 2 rate, MS 0735.6+7421), so cold gas can pay every jet that hot gas cannot.",
       "level": "L1_CONSISTENT",

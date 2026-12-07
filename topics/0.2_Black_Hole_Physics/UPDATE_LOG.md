@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - UP1: how far must gas be lifted to condense at 10?
+
+- Author: "เทียบเส้นใยแนวรัศมี", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_uplift.py`, `up1_uplift_scan.py`; claim C_UPLIFT_GIVES_THRESHOLD (L1).
+- Radial filaments have full buoyancy, so flat sheets (SH1-FC1) do not explain them; lifted gas starts with delta0 = u^0.66 - 1.
+- Threshold 10 needs a lift of 8.6 without drag, 1.4-2.2 for a 10-50 pc filament falling back against drag.
+- The drag law decides. Comparison with observed uplift radii needs a Test Card. Not UET-distinct.
+
 ## 2026-12-07 - FC1: do the flat sheets survive conduction?
 
 - Author: "แผ่นรอดการนำความร้อนไหม", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_sheet_conduction.py`, `fc1_sheet_conduction_scan.py`; claim C_SHEETS_NEED_SUPPRESSED_CONDUCTION (L1).
