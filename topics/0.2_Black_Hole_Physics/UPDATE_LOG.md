@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - Test Card T045 drafted: bubble-only balance on Rafferty 2006 (not run)
+
+- Author accepted the brief and the downloads. Data: Rafferty et al. 2006 Tables 2, A1, A2 (`RAFFERTY2006_CAVITY_TABLES`), counts only.
+- Card `docs/standard/tests/T045.json` (DRAFT, CONSTRAINT); claim C_BUBBLE_ONLY_BALANCE at L0; script refuses to run before approval.
+- x = log10(P_cav/L_cool) + log10 f over 20 systems; PASS median >= -0.30, FAIL 95% upper < -0.48, in all 4 variants.
+- ACCEPT refused automated access; p(r_cool) comes from t_cool = 7.7 Gyr with T and Lambda each varied by 2.
+
 ## 2026-12-07 - Question brief: can bubbles alone balance cooling in real clusters?
 
 - Author: "Test on real clusters". File: `Doc/PROPOSAL_EH1_CAVITY_BALANCE_2026-12-07.md`. No data opened, no card.

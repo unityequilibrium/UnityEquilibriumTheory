@@ -548,10 +548,10 @@
       "doi_or_url": "https://arxiv.org/pdf/astro-ph/0605323",
       "retrieved": "2026-12-07",
       "path": "docs/data/external/clusters/rafferty2006/rafferty2006_tables_2_a1_a2.txt",
-      "sha256": "9f387545f70c5e9c40fb65e541dfdab5bace98a6dfad2ce760f9b98920e0f090",
+      "sha256": "ceb93a70c989de58fcd4f436dabe955ccdc82973e8527f11b67f1fd15328a19e",
       "license": "Table values are factual data from a public paper; the PDF itself (arXiv non-exclusive licence) is not stored; cite Rafferty et al. 2006",
       "visibility": "PUBLIC",
-      "note": "Downloaded with the author's permission (2026-12-07, chat: 'Accept and download'). PDF 460,116 bytes, sha256 2775d94cc2aaef8e... (full hash in the file header); same bytes as a copy fetched earlier the same day while reading captions. Kept: pdftotext 4.00 -layout lines of Tables 2, A1, A2 only (two-column layout, +/- signs garbled). Opened only with digits masked: column headings, footnotes and row counts (~33 systems, ~60 cavity rows). No value read. The ACCEPT profile site (Cavagnolo et al. 2009) refused automated access, so no pressure profiles were taken."
+      "note": "Downloaded with the author's permission (2026-12-07, chat: 'Accept and download'). PDF 460,116 bytes, sha256 2775d94cc2aaef8e... (full hash in the file header); same bytes as a copy fetched earlier the same day while reading captions. Kept: pdftotext 4.00 -table lines of Tables 2, A1, A2 only (the -layout extraction split names from rows and was replaced the same day before any value was read; +/- signs garbled). Opened only with digits masked: column headings, footnotes and row counts (~33 systems, ~60 cavity rows). No value read. The ACCEPT profile site (Cavagnolo et al. 2009) refused automated access, so no pressure profiles were taken."
     }
   ]
 }
