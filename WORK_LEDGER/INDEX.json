@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1223,
+    "entries": 1224,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 970,
+      "research": 971,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "7b3fab4daa6f18d7600529acde9a1471c71ec7f17563aa184ffecb7fc196df06",
-      "entries": 27
+      "sha256": "94446c8cb831bc875dd32b364cae820b129bf1a69a788bf9f2a234af7224af6f",
+      "entries": 28
     },
     {
       "path": "2026-08-14.md",
@@ -24936,15 +24936,35 @@
       "source": "2026/2026-12-07.md",
       "anchor": "pr-107-ci-core-test-suite-hit-its-time-limit",
       "start_line": 289,
-      "end_line": 298,
+      "end_line": 299,
       "title": "PR #107 CI: core test suite hit its time limit",
-      "entry_sha256": "0e37301d73d86bb1ff80c05ad77497bd20e0fe8f07315876498d2cc829151c46",
+      "entry_sha256": "7caab2fd5f76af24a92a5d7c6fb5b41bf1d55884e2245892b5b6edff19d4e028",
       "stream": "operations",
       "areas": [
         "repo-ops"
       ],
       "related_streams": [
         "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-hl1-the-hole-cluster-loop-in-the-one-store-law",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-hl1-the-hole-cluster-loop-in-the-one-store-law",
+      "start_line": 300,
+      "end_line": 309,
+      "title": "Topic 0.2 wave HL1: the hole-cluster loop in the one store law",
+      "entry_sha256": "24dede808cb431cf94288abd60f5487c9892dc839fce99076d6995789d62252c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],

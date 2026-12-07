@@ -1,0 +1,48 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_HL1_HOLE_LOOP",
+  "claim_id": "C_HOLE_LOOP_PINNING",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "pinned_ratio_f_2.6e-3",
+      "value": "4.4, 1.8, 1.35",
+      "uncertainty": "switch steepness n = 4, 10, 20; MAD f = 1.9e-4: 8.5, 2.4, 1.5",
+      "unit": "x_s / x*"
+    },
+    {
+      "name": "loop_holds_if",
+      "value": "n (1 - f) > 1",
+      "uncertainty": "exact, linear, no delay",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "critical_delay_n_2_4_10_20",
+      "value": "1.04, 0.55, 0.21, 0.10",
+      "uncertainty": "t_c = 0.1 t_cool (0.3: 0.87, 0.44, 0.17, 0.08)",
+      "unit": "t_cool"
+    },
+    {
+      "name": "cycle_at_onset_n_2_4_10_20",
+      "value": "6.9, 3.1, 1.3, 0.76",
+      "uncertainty": "t_c = 0.1 t_cool",
+      "unit": "t_cool"
+    },
+    {
+      "name": "closest_steady_ratio_delay_0.1_0.3_1",
+      "value": "1.35, 2.3, 17",
+      "uncertainty": "f = 2.6e-3; MAD 1.5, 3.3, 62",
+      "unit": "x_s / x*"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_hole_loop.py",
+    "commit": "514a266a564a3d605f690221d2099a0653d6028d"
+  },
+  "artifacts": [
+    "topics/0.2_Black_Hole_Physics/Result/hl1_hole_loop_2026-12-07.json"
+  ],
+  "date": "2026-12-07",
+  "note": "The topic 0.2 loop written with the uet_one_store flow (inflow - burn - draw + transfers): hot core entropy at fixed pressure (burn = free-free cooling, inflow = jet heat), cold gas (inflow = condensation share s(x) = 1/(1+(x/x*)^n), draw = accretion), hole (spin store drained by a draw), delay as a chain of k stages. Steady state is the T045 balance P = L; the steady share equals CF1's f; the spin drain equals JL1. New: pinning x_s = x* ((1-f)/f)^(1/n), loop stability n (1-f) > 1, and a trade-off between closeness to the threshold and tolerated delay (closest steady x_s/x* = 2.3 at a delay of 0.3 t_cool). One zone, form of s(x) and its steepness, heating efficiency 1 and the delay chain are AI choices. Inference only: a steady floor of 10 implies a threshold near 4, a threshold of 10 implies cycles. Field: precipitation-regulated feedback (Gaspari 2012, Li & Bryan 2014, Prasad et al. 2015, Voit et al. 2015 [recall]). Not UET-distinct."
+}

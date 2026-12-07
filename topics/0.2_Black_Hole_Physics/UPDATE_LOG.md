@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - HL1: the loop as one store law
+
+- Author: "เขียนวงจรเป็นสมการคลัง", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_hole_loop.py` (uses `uet_one_store.flow`), `hl1_hole_loop_scan.py`; claim C_HOLE_LOOP_PINNING (L1).
+- Steady state is T045 (P = L); the steady share is CF1's f; the spin drain is JL1.
+- New: the loop pins t_cool/t_ff at x* ((1-f)/f)^(1/n) and holds only if n (1-f) > 1.
+- Closer to the threshold needs shorter delay: closest steady factor 2.3 at a 0.3 t_cool delay. Floor 10 steady => threshold ~4; threshold 10 => cycles. Not UET-distinct.
+
 ## 2026-12-07 - FD1: drag on a filament falling along its axis
 
 - Author: "แรงต้านของเส้นใย", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_filament_drag.py`, `fd1_filament_drag_scan.py`; claim C_SLOW_FILAMENTS_NEED_STRONG_COUPLING (L1).
