@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - Field map: black hole jets and cluster heating (reading only)
+
+- Author: "Black hole jets". File: `Doc/LITERATURE_MAP_BH_JETS_2026-12-07.md`. No code, no data, no card; abstracts read.
+- Field: jets from the hole's spin (BZ, MAD, 30-140% efficiency) carve cavities whose 4pV/t balances cooling on average (Rafferty 2006, Olivares 2023).
+- Open: the heating channel (XRISM disfavours turbulence), hot vs cold feeding, why t_cool/t_ff ~ 10, how long spin can pay.
+- Next (AI choice): can BH2's spin store alone pay for cluster heating over cosmic time? Physics first, then the author decides.
+
 ## 2026-12-06 - M-sigma line closed (author decision, no new numbers)
 
 - Author: "Close M-sigma line". File: `Doc/MSIGMA_LINE_CLOSED_2026-12-06.md` (chain MS1 -> SS1, 10 claims at L1, none removed).

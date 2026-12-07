@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 99,
-    "entries": 1196,
+    "sources": 100,
+    "entries": 1197,
     "by_stream": {
       "book-history": 94,
       "operations": 157,
-      "research": 944,
+      "research": 945,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -512,6 +512,11 @@
       "path": "2026/2026-12-06.md",
       "sha256": "c54850523a61fbecb030d905e042b2a374fc9f41ef905dcb8d9df4159167c771",
       "entries": 4
+    },
+    {
+      "path": "2026/2026-12-07.md",
+      "sha256": "a5a9175dc87c9aa60b777c073afa03e554ee9348789c4aad702bd9eea245ed59",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -24404,6 +24409,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-06",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-field-map-black-hole-jets-and-cluster-heating",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-field-map-black-hole-jets-and-cluster-heating",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Topic 0.2 field map: black hole jets and cluster heating",
+      "entry_sha256": "d235f22acfa5e5abe77481ab4d4c5aa49a36b38bf1db5d5c218ff2cbe8929491",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
       "legacy_root_path": false
     },
     {
