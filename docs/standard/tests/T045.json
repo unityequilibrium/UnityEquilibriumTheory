@@ -1,7 +1,7 @@
 {
   "schema": "uet-test-card-v2",
   "test_id": "T045",
-  "status": "DRAFT",
+  "status": "APPROVED",
   "claim_id": "C_BUBBLE_ONLY_BALANCE",
   "theory_card": {
     "card_id": "UET_PARENT",
@@ -37,5 +37,10 @@
   "pass_criterion": "PASS if the median x >= -0.30 in all four variants.",
   "fail_criterion": "FAIL if the bootstrap 95% upper bound of the median x is below -0.48 in all four variants. INCONCLUSIVE otherwise.",
   "drafted_by": "claude",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-07",
+    "role": "AUTHOR"
+  },
   "note": "Brief: topics/0.2_Black_Hole_Physics/Doc/PROPOSAL_EH1_CAVITY_BALANCE_2026-12-07.md. Disclosure: not blind. From abstracts the drafter knows that P_cav and L_cool agree on average with large scatter and that cavities in over half of the 33 systems could balance cooling (Rafferty et al. 2006); the paper's footnotes say P_cav is a lower limit (shocks, ages). Table values were opened only as row counts (34 rows in Table 2 including the header, 64 cavity rows, 29 systems with central kT). Rival (reported, not deciding): the field's balance assumption P_cav/L_cool = 1, i.e. median log10(P_cav/L_cool) near 0. Thresholds: -0.30 dex = factor 2, -0.48 dex = factor 3, the size of the P_cav systematics. A FAIL hits the added one-channel assumption, not the UET core or the mapping (brief item C)."
 }
