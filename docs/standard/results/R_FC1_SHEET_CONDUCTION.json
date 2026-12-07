@@ -1,0 +1,54 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_FC1_SHEET_CONDUCTION",
+  "claim_id": "C_SHEETS_NEED_SUPPRESSED_CONDUCTION",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "field_length_over_r0_spitzer_R0_10",
+      "value": "1.6-3.6",
+      "uncertainty": "kT 1-8 keV; independent of r0",
+      "unit": "release radius r0"
+    },
+    {
+      "name": "conduction_share_isotropic_l1",
+      "value": "78-390",
+      "uncertainty": "kT 1-8 keV, unsuppressed Spitzer",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "max_suppression_survive_l1",
+      "value": "2.6e-3 to 1.3e-2",
+      "uncertainty": "kT 8 to 1 keV",
+      "unit": "fraction of Spitzer"
+    },
+    {
+      "name": "max_suppression_survive_l10",
+      "value": "4.4e-5 to 2.2e-4",
+      "uncertainty": "kT 8 to 1 keV",
+      "unit": "fraction of Spitzer"
+    },
+    {
+      "name": "conduction_share_field_along_sheet_l1",
+      "value": "0.13-0.66",
+      "uncertainty": "unsuppressed; l = 2: 0.40-2.0, l = 10: 7-37",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "mean_free_path_over_half_thickness_l1",
+      "value": 0.034,
+      "uncertainty": "largest, kT = 8 keV",
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_sheet_conduction.py",
+    "commit": "bb752640df40fa1fa36505269854625c2e19e0f8"
+  },
+  "artifacts": [
+    "topics/0.2_Black_Hole_Physics/Result/fc1_sheet_conduction_2026-12-07.json"
+  ],
+  "date": "2026-12-07",
+  "note": "Linear isobaric thermal instability with Spitzer conduction (ln Lambda = 38) in the SH1 isothermal power-law atmosphere, made physical by kT, r0 and t_cool/t_ff = 10 at r0 (Tozzi & Norman 2001 cooling normalisation [recall]; mu = 0.6). Conduction damps at (2/5) kappa k_par^2/(n k_B); the Field length is 1.6-3.6 r0, so the SH1 sheets die unless conduction across them is suppressed to below ~1e-2 (l = 1) or ~1e-4 (l = 10) of Spitzer, or the magnetic field lies along them (then l = 1 survives unsuppressed, narrower sheets still need suppression). Linear survival only; the suppression factor is scanned, not chosen. Inference only: observed radial Halpha filaments versus radially thin sheets is a tension to check. Not UET-distinct."
+}

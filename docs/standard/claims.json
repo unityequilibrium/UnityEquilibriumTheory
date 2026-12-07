@@ -1006,6 +1006,15 @@
       "note": "Wave SH1, topic 0.2. Carrying the linear buoyancy factor into the nonlinear parcel is an AI choice; no conduction. Not UET-distinct."
     },
     {
+      "claim_id": "C_SHEETS_NEED_SUPPRESSED_CONDUCTION",
+      "statement": "In an isothermal hydrostatic cluster atmosphere with t_cool/t_ff = 10, the Spitzer Field length is 1.6-3.6 times the radius (kT 1-8 keV), so flat sheets thin enough to condense there survive conduction only if it is suppressed across them below about 1e-2 (l = 1) to 1e-4 (l = 10) of the Spitzer value, or if the magnetic field lies along them.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_FC1_SHEET_CONDUCTION"
+      ],
+      "note": "Wave FC1, topic 0.2. Linear survival; cooling normalisation from a recalled fit; suppression scanned. Not UET-distinct."
+    },
+    {
       "claim_id": "C_HOLE_COLD_FEEDING_FRACTION",
       "statement": "To pay its measured cavity power at jet efficiency 0.1, a hole must swallow f = (5kT/(2 mu m_p c^2 eta))(P/L_cool) of the gas that cools: a median 1.3e-3 of the classical cooling rate and at most 0.08 in 20 Rafferty et al. 2006 systems (at most 0.061 of their Table 2 rate, MS 0735.6+7421), so cold gas can pay every jet that hot gas cannot.",
       "level": "L1_CONSISTENT",

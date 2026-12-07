@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1219,
+    "entries": 1220,
     "by_stream": {
       "book-history": 94,
       "operations": 157,
-      "research": 967,
+      "research": 968,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "c1427f973498cbdbbc3815d785b05d021ddc6cdc9241590017126bccce9ab04b",
-      "entries": 23
+      "sha256": "1c0397d734d551b738e33423ddcc3145d5dc16a4cdaf0e2d4315f23048ecb9a6",
+      "entries": 24
     },
     {
       "path": "2026-08-14.md",
@@ -24856,9 +24856,29 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-wave-sh1-shell-and-sheet-perturbations",
       "start_line": 245,
-      "end_line": 254,
+      "end_line": 255,
       "title": "Topic 0.2 wave SH1: shell and sheet perturbations",
-      "entry_sha256": "dc0301bee5f50dd5706d72e4e31c38d555bfdea17a882d3d2001907855c2457b",
+      "entry_sha256": "d006a9a80a2dc5191ee17cb20f1de4b2af175691bfda30fddd0d041db0ba8f74",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-fc1-flat-sheets-against-thermal-conduction",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-fc1-flat-sheets-against-thermal-conduction",
+      "start_line": 256,
+      "end_line": 265,
+      "title": "Topic 0.2 wave FC1: flat sheets against thermal conduction",
+      "entry_sha256": "22239d0a10cc4222249e24db6c7f41999be319678a53e11beaebe9bdba38d8d2",
       "stream": "research",
       "areas": [
         "research-core"

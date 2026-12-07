@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - FC1: do the flat sheets survive conduction?
+
+- Author: "แผ่นรอดการนำความร้อนไหม", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_sheet_conduction.py`, `fc1_sheet_conduction_scan.py`; claim C_SHEETS_NEED_SUPPRESSED_CONDUCTION (L1).
+- At t_cool/t_ff = 10 the Spitzer Field length is 1.6-3.6 r0 (kT 1-8 keV), independent of r0.
+- Isotropic conduction wipes out the SH1 sheets unless suppressed below ~1e-2 (l = 1) to ~1e-4 (l = 10) of Spitzer.
+- With the field along the sheet, l = 1 survives unsuppressed; narrower sheets still need suppression. Not UET-distinct.
+
 ## 2026-12-07 - SH1: shells and sheets instead of blobs
 
 - Author: "แบบจำลองเปลือก", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_shell_modes.py`, `sh1_shell_modes_scan.py`; claim C_THRESHOLD_FROM_FLAT_SHEETS (L1).

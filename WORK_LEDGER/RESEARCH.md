@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 967. Counts describe records, not accomplishments.
+Indexed entries: 968. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-07 | [Topic 0.2 wave FC1: flat sheets against thermal conduction](2026/2026-12-07.md#topic-02-wave-fc1-flat-sheets-against-thermal-conduction) (L256) | research-core | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 wave SH1: shell and sheet perturbations](2026/2026-12-07.md#topic-02-wave-sh1-shell-and-sheet-perturbations) (L245) | research-core | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 wave SC2: seed size for the threshold 10 at a physical cutoff](2026/2026-12-07.md#topic-02-wave-sc2-seed-size-for-the-threshold-10-at-a-physical-cutoff) (L234) | research-core | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 wave SC1: spherical compression and the threshold 10](2026/2026-12-07.md#topic-02-wave-sc1-spherical-compression-and-the-threshold-10) (L223) | research-core | explicit_stream_and_area |
