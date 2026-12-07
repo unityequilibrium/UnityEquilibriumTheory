@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - JF1: can hot (Bondi) gas pay for the jets?
+
+- Author: "Hot vs cold feeding", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_hole_feeding.py`, `jf1_feeding_rafferty.py`; claim C_HOLE_HOT_FEEDING_SHORTFALL (L1).
+- Bondi rate from first principles matches Rafferty 2006 eqs. 6-7 (10%) and their Bondi ratios (-0.03 dex median, 25 systems).
+- 28 systems: hot gas pays 5, spin draw 2, eta > 1.4 in 21 (median eta 36); the spin store could carry 19 of the 21 for 2-106 Gyr.
+- Central density is measured far outside R_B; many masses from sigma or K-band; reproduction, not UET-distinct.
+
 ## 2026-12-07 - C_BUBBLE_ONLY_BALANCE at L2 (author approval)
 
 - Author: "Approve L2". Approval block on `R_T045_BUBBLE_ONLY_BALANCE`; claim moved from L0 to L2_CONFRONTED.

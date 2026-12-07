@@ -961,6 +961,15 @@
       "note": "Topic 0.2, author 2026-12-07 (heating channel; calculate). Nearest theory: effervescent heating, Begelman 2001, Ruszkowski & Begelman 2002 [recall]. Bubble enthalpy = store, released enthalpy = burn: AI mapping from the field. Isothermal beta model, x0 and beta are AI choices. Not UET-distinct; no data."
     },
     {
+      "claim_id": "C_HOLE_HOT_FEEDING_SHORTFALL",
+      "statement": "With the Bondi rate of hot gas at the measured central density (reproducing Rafferty et al. 2006 within 0.03 dex), hot gas pays the measured cavity power in 5 of 28 cluster and group centres, 2 more need a spin draw up to the MAD ceiling, and 21 would need an efficiency above 1.4; for 19 of those 21 the hole's spin store alone (JL1, fast spin) could carry today's power for half its jet share for 2-106 Gyr, but only about 0.5 Gyr for MS 0735.6+7421 and Zw 2701.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_JF1_HOLE_FEEDING"
+      ],
+      "note": "Topic 0.2, author 2026-12-07 (hot vs cold feeding; calculate). Nearest theory: Bondi 1952; Allen et al. 2006; Rafferty et al. 2006 (reproduced). Reproduction of published per-system numbers plus the JL1 store time; central density far outside R_B; thresholds and the income/store mapping are AI choices. Not UET-distinct."
+    },
+    {
       "claim_id": "C_HOLE_FEEDBACK_MSIGMA",
       "statement": "In an isothermal bulge the gas weight is 4 f_g sigma^4 / G at every radius. A black-hole wind whose energy is radiated away (cooled) and whose push L/c alone reaches the gas gives d(R Rdot)/dt = 2 sigma^2 (M/M_sigma - 1) with M_sigma = f_g kappa sigma^4 / (pi G^2), about 3.1e8 M_sun at 200 km/s: below M_sigma the gas falls back, above it escapes. That wind passes 2 v/(eta c) of its power to the gas (about 2%) and burns the rest. An uncooled wind passes 2/3 as P dV, stores 1/3 as heat and drives gas out at every hole mass, so the sigma^4 threshold needs the cooled regime.",
       "level": "L1_CONSISTENT",

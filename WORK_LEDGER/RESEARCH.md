@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 952. Counts describe records, not accomplishments.
+Indexed entries: 953. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-07 | [Topic 0.2 wave JF1: hot (Bondi) feeding vs measured jet power](2026/2026-12-07.md#topic-02-wave-jf1-hot-bondi-feeding-vs-measured-jet-power) (L91) | research-core | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 C_BUBBLE_ONLY_BALANCE approved at L2](2026/2026-12-07.md#topic-02-c_bubble_only_balance-approved-at-l2) (L80) | research-standards | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 Test Card T045 approved, run once: PASS](2026/2026-12-07.md#topic-02-test-card-t045-approved-run-once-pass) (L69) | research-core | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 Test Card T045 drafted (bubble-only balance)](2026/2026-12-07.md#topic-02-test-card-t045-drafted-bubble-only-balance) (L58) | research-core | explicit_stream_and_area |

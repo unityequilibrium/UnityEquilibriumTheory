@@ -1,0 +1,78 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_JF1_HOLE_FEEDING",
+  "claim_id": "C_HOLE_HOT_FEEDING_SHORTFALL",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "bondi_rate_coefficient",
+      "value": 0.0132,
+      "uncertainty": null,
+      "unit": "M_sun/yr at n_e = 1 cm^-3, kT = 1 keV, M = 1e9 M_sun"
+    },
+    {
+      "name": "bondi_radius_coefficient",
+      "value": 0.0334,
+      "uncertainty": null,
+      "unit": "kpc at kT = 1 keV, M = 1e9 M_sun"
+    },
+    {
+      "name": "n_systems",
+      "value": 28,
+      "uncertainty": null,
+      "unit": "systems"
+    },
+    {
+      "name": "hot_gas_pays",
+      "value": 5,
+      "uncertainty": null,
+      "unit": "systems (eta <= 1)"
+    },
+    {
+      "name": "needs_spin_draw",
+      "value": 2,
+      "uncertainty": null,
+      "unit": "systems (1 < eta <= 1.4)"
+    },
+    {
+      "name": "hot_gas_cannot_pay",
+      "value": 21,
+      "uncertainty": null,
+      "unit": "systems (eta > 1.4)"
+    },
+    {
+      "name": "median_eta",
+      "value": 35.9,
+      "uncertainty": "range 0.00353 to 5.59e+03",
+      "unit": "P_cav / (Mdot_B c^2)"
+    },
+    {
+      "name": "median_log10_eta_over_rafferty",
+      "value": -0.029,
+      "uncertainty": "25 systems",
+      "unit": "dex"
+    },
+    {
+      "name": "median_RB_over_rafferty",
+      "value": 1.057,
+      "uncertainty": null,
+      "unit": "ratio"
+    },
+    {
+      "name": "spin_half_time_range_for_cannot_pay",
+      "value": "0.51 to 106 Gyr; < 1 Gyr only MS 0735.6+7421 and Zw 2701",
+      "uncertainty": null,
+      "unit": "Gyr"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_hole_feeding.py",
+    "commit": "beb1c1ba60f16f67be394932c12e8821cc42fcf2"
+  },
+  "artifacts": [
+    "topics/0.2_Black_Hole_Physics/Result/jf1_feeding_2026-12-07.json"
+  ],
+  "date": "2026-12-07",
+  "note": "Reproduction, not a confrontation: Bondi rate derived from first principles (gamma 5/3, mu 0.62, rho 1.17 n_e m_p) matches Rafferty et al. 2006 eqs. 6-7 within 10% and their per-system Bondi ratios within -0.03 dex median (25 systems). With P_cav at the paper's buoyancy ages and hot gas at the measured central density (0.1-1 kpc, far outside R_B), 21 of 28 systems need more than the MAD ceiling 1.4 (Tchekhovskoy et al. 2011), so cold gas, denser gas inside the resolved region, or the spin store must pay; this is the field's known result (Rafferty et al. 2006; Allen et al. 2006 found Bondi enough for 9 nearby galaxies, here M87, M84, Centaurus, A2029, A262). New combination: with JL1 (chi0 0.998, k 1/2), the spin store alone would carry today's power for half its jet share in 2.3-106 Gyr for 19 of the 21, and only 0.5 Gyr for MS 0735.6+7421 and Zw 2701; this assumes fast spin and an earlier fill. Hole masses for many systems come from sigma or K-band (eta ~ M^-2, store time ~ M). Thresholds and the income/store mapping are AI choices. Not UET-distinct."
+}
