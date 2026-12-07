@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1225,
+    "entries": 1226,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 972,
+      "research": 973,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "2a47ead49638c6d94704d6187a8fd028a32e031f08f6c26b68de0f0004b1216e",
-      "entries": 29
+      "sha256": "49c3aacd6f03234801ac3c13326adce826ca37385aba59012b357e9c7f2f2f5a",
+      "entries": 30
     },
     {
       "path": "2026-08-14.md",
@@ -24976,9 +24976,29 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-wave-ld1-the-condensation-switch-from-the-spread-of-lift",
       "start_line": 311,
-      "end_line": 320,
+      "end_line": 321,
       "title": "Topic 0.2 wave LD1: the condensation switch from the spread of lift",
-      "entry_sha256": "9d326b436fc413046fadf1df22f9ec921d45388cf1a5c5ef45614d08543a0971",
+      "entry_sha256": "c2203dcd9d19ae0be09b709ccc31452db49dfafc1da9e3fdfbcc818dc135cb60",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-cv1-the-holes-cavities-as-a-store-in-the-loop",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-cv1-the-holes-cavities-as-a-store-in-the-loop",
+      "start_line": 322,
+      "end_line": 331,
+      "title": "Topic 0.2 wave CV1: the hole's cavities as a store in the loop",
+      "entry_sha256": "0f29096d712a3a84a5dd3df4cf93e84e3624a48165c6f07be8014a6b279be03b",
       "stream": "research",
       "areas": [
         "research-core"

@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - CV1: the hole scrapes space - cavities in the loop
+
+- Author chose "ขูด space" = carving cavities, then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_cavity_loop.py`, `cv1_cavity_loop_scan.py`; claim C_CAVITIES_CLOSE_THE_LOOP (L1).
+- The cavity is a store (jet power in, enthalpy out over the rise); it sets the delay (0.13-0.56 t_cool at 10) and the lifted share (5/8 eta).
+- Lifts of 1.2-3 with width >= 0.3 then pin a steady floor at 12-91 (sphere drag); the pinned tail needs cavities rising >= 2.2 times.
+- Axial or no drag: cavities cannot lift gas high enough (agrees with FD1). Survival of neighbours not addressed. Not UET-distinct.
+
 ## 2026-12-07 - LD1: the switch steepness from the spread of lift
 
 - Author: "หาความชันจากระยะยก", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_lift_spread.py`, `ld1_lift_spread_scan.py`; claim C_LIFT_SPREAD_SETS_SWITCH (L1).
