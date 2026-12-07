@@ -970,6 +970,15 @@
       "note": "Topic 0.2, author 2026-12-07 (hot vs cold feeding; calculate). Nearest theory: Bondi 1952; Allen et al. 2006; Rafferty et al. 2006 (reproduced). Reproduction of published per-system numbers plus the JL1 store time; central density far outside R_B; thresholds and the income/store mapping are AI choices. Not UET-distinct."
     },
     {
+      "claim_id": "C_BLOB_CONDENSATION_THRESHOLD",
+      "statement": "In the field's plane-parallel blob model of a thermally balanced cluster atmosphere, an over-dense blob condenses only below t_cool/t_ff ~ 1-2 without drag; with drag the threshold is R_crit = (3(2-alpha-h)/(5 alpha_K)) sqrt(5 C |sigma0| r / (16 a)), so the observed ~10 needs blobs of a few to tens of pc at 10 kpc (delta0 0.1-1).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_PT1_PRECIPITATION_THRESHOLD"
+      ],
+      "note": "Topic 0.2, author 2026-12-07 (why t_cool/t_ff ~ 10; calculate). Nearest theory: Pizzolato & Soker 2005; Singh & Sharma 2015 (reproduced); McCourt et al. 2012. New: the closed form in the terminal-drag limit. Local plane-parallel model; criteria and alpha_K are AI choices; spherical compression, magnetic tension, turbulence and conduction not modelled. Not UET-distinct."
+    },
+    {
       "claim_id": "C_HOLE_FEEDBACK_MSIGMA",
       "statement": "In an isothermal bulge the gas weight is 4 f_g sigma^4 / G at every radius. A black-hole wind whose energy is radiated away (cooled) and whose push L/c alone reaches the gas gives d(R Rdot)/dt = 2 sigma^2 (M/M_sigma - 1) with M_sigma = f_g kappa sigma^4 / (pi G^2), about 3.1e8 M_sun at 200 km/s: below M_sigma the gas falls back, above it escapes. That wind passes 2 v/(eta c) of its power to the gas (about 2%) and burns the rest. An uncooled wind passes 2/3 as P dV, stores 1/3 as heat and drives gas out at every hole mass, so the sigma^4 threshold needs the cooled regime.",
       "level": "L1_CONSISTENT",

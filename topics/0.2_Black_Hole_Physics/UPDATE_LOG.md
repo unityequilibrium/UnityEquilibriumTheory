@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - PT1: why does the gas regulate near t_cool/t_ff ~ 10?
+
+- Author: "Why t_cool/t_ff ~ 10", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_precipitation_threshold.py`; claim C_BLOB_CONDENSATION_THRESHOLD (L1).
+- Field's plane-parallel blob model (Singh & Sharma 2015) reproduced: linear growth is overstable, no threshold; without drag a blob condenses only below 0.7-2.3.
+- New closed form with drag: R_crit = (3(2-alpha-h)/(5 alpha_K)) sqrt(5 C |sigma0| r / 16 a); reaching 10 needs blobs of 3-40 pc at 10 kpc.
+- Spherical compression, magnetic tension, turbulence, conduction not modelled; criteria are AI choices; not UET-distinct.
+
 ## 2026-12-07 - JF1: can hot (Bondi) gas pay for the jets?
 
 - Author: "Hot vs cold feeding", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_hole_feeding.py`, `jf1_feeding_rafferty.py`; claim C_HOLE_HOT_FEEDING_SHORTFALL (L1).

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1205,
+    "entries": 1206,
     "by_stream": {
       "book-history": 94,
       "operations": 157,
-      "research": 953,
+      "research": 954,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "05a02251129983e55eab16ad6b04340248347ead8ac8be7f12bbc355f4cd290a",
-      "entries": 9
+      "sha256": "5060bd42e940fccac6ddb027b63caa0d492688f909f7d73ab7b0903acfb7064c",
+      "entries": 10
     },
     {
       "path": "2026-08-14.md",
@@ -24576,9 +24576,29 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-wave-jf1-hot-bondi-feeding-vs-measured-jet-power",
       "start_line": 91,
-      "end_line": 100,
+      "end_line": 101,
       "title": "Topic 0.2 wave JF1: hot (Bondi) feeding vs measured jet power",
-      "entry_sha256": "7e1e13d64bbeef16cf34f5919d737d792322af1655e5a201a0763a04c4e3d8e5",
+      "entry_sha256": "f1c8f8c74a2cf64501d70b1199fcc43faa05d3e9cb69bd0b1bb9fc189a2ab896",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-pt1-blob-condensation-threshold-t_coolt_ff",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-pt1-blob-condensation-threshold-t_coolt_ff",
+      "start_line": 102,
+      "end_line": 111,
+      "title": "Topic 0.2 wave PT1: blob condensation threshold t_cool/t_ff",
+      "entry_sha256": "5fa837ad22c9d9698d1492d3a47f4320ed77cedb59ccb36a9052bc3ae60f63c7",
       "stream": "research",
       "areas": [
         "research-core"

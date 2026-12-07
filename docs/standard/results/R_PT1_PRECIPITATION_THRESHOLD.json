@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_PT1_PRECIPITATION_THRESHOLD",
+  "claim_id": "C_BLOB_CONDENSATION_THRESHOLD",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "t_TI_over_t_cool_heating_per_volume",
+      "value": 1.1111,
+      "uncertainty": null,
+      "unit": "ratio (10/9, free-free)"
+    },
+    {
+      "name": "N_t_ff",
+      "value": 1.149,
+      "uncertainty": null,
+      "unit": "buoyancy frequency x t_ff at alpha_K = 1.1"
+    },
+    {
+      "name": "non_oscillating_growth_below",
+      "value": 0.39,
+      "uncertainty": null,
+      "unit": "t_cool/t_ff (h = 0)"
+    },
+    {
+      "name": "R_crit_no_drag",
+      "value": "0.72, 1.06, 2.26 for delta0 = 0.1, 0.3, 1 (h = 1: 0.27, 0.44, 1.13)",
+      "uncertainty": null,
+      "unit": "t_cool/t_ff"
+    },
+    {
+      "name": "R_crit_drag_a_1e-3",
+      "value": "5.3, 9.5, 19.8 (closed form 5.0, 8.3, 13.5)",
+      "uncertainty": null,
+      "unit": "t_cool/t_ff, C = 0.75, h = 0"
+    },
+    {
+      "name": "closed_form_limit_error",
+      "value": 0.0026,
+      "uncertainty": "delta0 = 1e-3",
+      "unit": "relative"
+    },
+    {
+      "name": "blob_radius_for_R_crit_10",
+      "value": "2.8e-4, 9.1e-4, 4.0e-3 r for delta0 = 0.1, 0.3, 1 (2.8, 9, 40 pc at r = 10 kpc); h = 1 about ten times smaller",
+      "uncertainty": null,
+      "unit": "r"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_precipitation_threshold.py",
+    "commit": "15475df77ed63bd1e15332a6b9daa10b6ac11c04"
+  },
+  "artifacts": [],
+  "date": "2026-12-07",
+  "note": "Reproduction of the field's plane-parallel blob model (Pizzolato & Soker 2005 as written by Singh & Sharma 2015, 1409.1220 eqs. 15-18, 21, full text) with one addition: in the terminal-drag limit the threshold has the closed form R_crit = (3(2-alpha-h)/(5 alpha_K)) sqrt(5 C |sigma0| r / (16 a)), checked against the full equations (0.3% at delta0 = 1e-3, slope -1/2 in a). Linear theory has no threshold (overstable growth at 1/(2 t_TI)); without drag the blob condenses only below t_cool/t_ff ~ 1-2, the field's plane-parallel value (McCourt et al. 2012). Drag alone reaches the observed ~10 only for pc to tens-of-pc blobs at 10 kpc; the field's routes to 10 are spherical compression (Singh & Sharma 2015), large perturbations (Choudhury et al. 2019), magnetic tension (Ji et al. 2018) and turbulence (Voit 2018), none modelled here. Singh & Sharma report a weaker dependence on blob size under a different criterion (cold gas outside 1 kpc within 5 Gyr in a global profile). Local fixed background, free-free cooling, no conduction or mixing; the condensed (D >= 10) and damped (first return to neutral buoyancy) criteria, alpha_K = 1.1 and the store/income mapping are AI choices. Whether pc blobs survive conduction is not computed. Not UET-distinct."
+}
