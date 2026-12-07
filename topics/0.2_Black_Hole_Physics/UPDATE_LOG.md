@@ -1,5 +1,10 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - C_BUBBLE_ONLY_BALANCE at L2 (author approval)
+
+- Author: "Approve L2". Approval block on `R_T045_BUBBLE_ONLY_BALANCE`; claim moved from L0 to L2_CONFRONTED.
+- Scope unchanged: CONSTRAINT on 20 Rafferty 2006 systems, not discriminating from the field's P_cav = L_cool; p(r_cool) inferred.
+
 ## 2026-12-07 - T045 run: PASS (bubble-only balance on Rafferty 2006)
 
 - Author approved T045 and it ran once. Result `R_T045_BUBBLE_ONLY_BALANCE`; claim C_BUBBLE_ONLY_BALANCE stays L0 until the author decides on L2.

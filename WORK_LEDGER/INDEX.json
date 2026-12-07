@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1203,
+    "entries": 1204,
     "by_stream": {
       "book-history": 94,
       "operations": 157,
-      "research": 951,
+      "research": 952,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "2b5ab921a1090a8c5122d3d6a76dc0b68f3d3002da0ea0b02cf3e669f64295ac",
-      "entries": 7
+      "sha256": "b2964ba740a19fd75f6fdf0614baca653f4ba01c3a9e87eb43f6cb6c904cfef0",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -24536,12 +24536,32 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-test-card-t045-approved-run-once-pass",
       "start_line": 69,
-      "end_line": 78,
+      "end_line": 79,
       "title": "Topic 0.2 Test Card T045 approved, run once: PASS",
-      "entry_sha256": "db553f48296ce3652a50ccf9bfab7a857b939c7aba29cf61468c8726c2565e15",
+      "entry_sha256": "48a0da948e4eef93b8bdf12b45f194d52e1904b05840ebacb48cb9bbfcb90c7b",
       "stream": "research",
       "areas": [
         "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-c_bubble_only_balance-approved-at-l2",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-c_bubble_only_balance-approved-at-l2",
+      "start_line": 80,
+      "end_line": 89,
+      "title": "Topic 0.2 C_BUBBLE_ONLY_BALANCE approved at L2",
+      "entry_sha256": "ed1ac2ef8b051fbce4591faa50f57425f6975906cc23444d3d00aeea8d14c7de",
+      "stream": "research",
+      "areas": [
+        "research-standards"
       ],
       "related_streams": [
         "research"
