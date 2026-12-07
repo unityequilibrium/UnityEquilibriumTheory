@@ -81,4 +81,3 @@ with all digits masked. Any deeper limit can only feed a new card on data T046 d
 - Remaining route: the Chandra Source Catalog 2.1 stacks all archival observations and gives source fluxes or limiting
   sensitivity at a position. Querying it is a data download (needs the author's permission) and must be done before
   any new card, with the AGN position for Zw 3146 taken from the radio source, not the galaxy centre.
-
