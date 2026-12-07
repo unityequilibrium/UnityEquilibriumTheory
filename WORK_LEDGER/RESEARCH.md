@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 962. Counts describe records, not accomplishments.
+Indexed entries: 963. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-07 | [Topic 0.2 search for deeper nuclear limits (after T046)](2026/2026-12-07.md#topic-02-search-for-deeper-nuclear-limits-after-t046) (L201) | research-core | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 Test Card T046 approved and run: INCONCLUSIVE](2026/2026-12-07.md#topic-02-test-card-t046-approved-and-run-inconclusive) (L190) | research-core | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 Test Card T046 drafted (spin-store pair nuclei)](2026/2026-12-07.md#topic-02-test-card-t046-drafted-spin-store-pair-nuclei) (L179) | research-core | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 DE1 question brief: nuclei of the spin-store pair](2026/2026-12-07.md#topic-02-de1-question-brief-nuclei-of-the-spin-store-pair) (L168) | research-core | explicit_stream_and_area |

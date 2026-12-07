@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1214,
+    "entries": 1215,
     "by_stream": {
       "book-history": 94,
       "operations": 157,
-      "research": 962,
+      "research": 963,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "d893a8320dae8df8b2ed4ff4e93de31cd231f7c9f8c907588b06be835e7e26ba",
-      "entries": 18
+      "sha256": "59b5f82515c03dce8880e12997101c1ca030fa6c4d1e42a1d7e15e3efde54fc2",
+      "entries": 19
     },
     {
       "path": "2026-08-14.md",
@@ -24756,9 +24756,29 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-test-card-t046-approved-and-run-inconclusive",
       "start_line": 190,
-      "end_line": 199,
+      "end_line": 200,
       "title": "Topic 0.2 Test Card T046 approved and run: INCONCLUSIVE",
-      "entry_sha256": "f0110770abde0eb88660af3f3bd70c5b3174f343dd555905adb264e3b4287784",
+      "entry_sha256": "2947a8792f97b22e2c7d2dfb50dadbbd1299f5d5822cca1a283e824b738c18dc",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-search-for-deeper-nuclear-limits-after-t046",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-search-for-deeper-nuclear-limits-after-t046",
+      "start_line": 201,
+      "end_line": 210,
+      "title": "Topic 0.2 search for deeper nuclear limits (after T046)",
+      "entry_sha256": "b4cc1257c8164a4be8ce0dea77e8a2a781e8dd62bc6187b76548d7e05a678654",
       "stream": "research",
       "areas": [
         "research-core"

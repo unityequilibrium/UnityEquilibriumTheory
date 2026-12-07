@@ -62,3 +62,23 @@ the mapping and the data set are AI choices for the author to accept or not. Sou
 2. Downloads (ask first): Russell et al. 2013 table (arXiv 1211.5604 PDF, about 1.2 MB, or its TeX source). Then confirm
    columns, band and overlap with digits masked, and reread Ho 2009 for kappa_X.
 3. Then register `C_SPIN_PAIR_NUCLEI_FAINT` at L0 and draft the card with these numbers.
+
+## Search for deeper limits after T046 (2026-12-07, INCONCLUSIVE)
+
+Author: "หาค่าขีดบนที่ลึกกว่า". No values read: the two papers below were fetched as HTML to a scratch folder and searched
+with all digits masked. Any deeper limit can only feed a new card on data T046 did not use; T046 itself stays as run.
+
+- MS 0735.6+7421: Vantyghem et al. 2014 (1405.6208, ~450 ks Chandra [search excerpt]) excludes point sources from its
+  maps and gives no nuclear X-ray limit in the text; it cites a far-UV non-detection of a nuclear source (McNamara et
+  al.). Russell et al. 2013 already used an exposure above 100 ks for this system (digits masked), probably the same
+  deep data, so a much deeper published limit is unlikely.
+- Zw 3146: Vantyghem et al. 2021 (2102.02300, ALMA CO and archival Chandra) gives no nuclear X-ray limit. Two facts from
+  it matter for T046 and PB1 [abstract + masked text]: (1) the title reports a displaced AGN, a radio continuum source
+  off the gas peak, so a limit taken at the galaxy centre may not sit on the hole; (2) the abstract gives a molecular
+  gas supply of 5e10 M_sun confined to the centre, so cold gas is plentiful; PB1's problem for this system was the disc
+  inflow ceiling, not the gas supply.
+- One more search for later BCG nuclear samples found nothing that names these two systems.
+- Remaining route: the Chandra Source Catalog 2.1 stacks all archival observations and gives source fluxes or limiting
+  sensitivity at a position. Querying it is a data download (needs the author's permission) and must be done before
+  any new card, with the AGN position for Zw 3146 taken from the radio source, not the galaxy centre.
+
