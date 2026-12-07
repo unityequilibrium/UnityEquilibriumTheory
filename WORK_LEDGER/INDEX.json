@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1211,
+    "entries": 1212,
     "by_stream": {
       "book-history": 94,
       "operations": 157,
-      "research": 959,
+      "research": 960,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "29f99d15e34c5ede6a6d0aada196d4f58cc0c9e1183ea6588b74b4c9c11f7fb6",
-      "entries": 15
+      "sha256": "c0b534d9c91684a6b78c342e8d4da7eae583afe4b1efd70ccd359f6cdffad95a",
+      "entries": 16
     },
     {
       "path": "2026-08-14.md",
@@ -24696,9 +24696,29 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-wave-de1-nuclear-light-per-feeding-scenario",
       "start_line": 157,
-      "end_line": 166,
+      "end_line": 167,
       "title": "Topic 0.2 wave DE1: nuclear light per feeding scenario",
-      "entry_sha256": "cf983d71cbe355add1166f94cf1b057264136f21517ec9940f12f4f56b431618",
+      "entry_sha256": "7ca6e5f4988569b942ed2c7969451d8ebe4c5d9d5a27ad8c9c0f0e8abfb95036",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-de1-question-brief-nuclei-of-the-spin-store-pair",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-de1-question-brief-nuclei-of-the-spin-store-pair",
+      "start_line": 168,
+      "end_line": 177,
+      "title": "Topic 0.2 DE1 question brief: nuclei of the spin-store pair",
+      "entry_sha256": "b344b3f1355ba54a8e19946e895daba7d73b5e2aff6be808feff3d9235f6b319",
       "stream": "research",
       "areas": [
         "research-core"
