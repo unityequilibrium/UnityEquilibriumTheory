@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1218,
+    "entries": 1219,
     "by_stream": {
       "book-history": 94,
       "operations": 157,
-      "research": 966,
+      "research": 967,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "621aa3e44fe1e6ab9716639a179f9ee5039a7c43fb5fea500c6cabb45c54682b",
-      "entries": 22
+      "sha256": "c1427f973498cbdbbc3815d785b05d021ddc6cdc9241590017126bccce9ab04b",
+      "entries": 23
     },
     {
       "path": "2026-08-14.md",
@@ -24836,9 +24836,29 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-wave-sc2-seed-size-for-the-threshold-10-at-a-physical-cutoff",
       "start_line": 234,
-      "end_line": 243,
+      "end_line": 244,
       "title": "Topic 0.2 wave SC2: seed size for the threshold 10 at a physical cutoff",
-      "entry_sha256": "20298dd39621aa630c2db601df3209b0e4e16516558d603b868350f531e25966",
+      "entry_sha256": "a92dcfc39631a56d881490dffab01c295de8a53dda80ace0d794bd6e5024e79e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-sh1-shell-and-sheet-perturbations",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-sh1-shell-and-sheet-perturbations",
+      "start_line": 245,
+      "end_line": 254,
+      "title": "Topic 0.2 wave SH1: shell and sheet perturbations",
+      "entry_sha256": "dc0301bee5f50dd5706d72e4e31c38d555bfdea17a882d3d2001907855c2457b",
       "stream": "research",
       "areas": [
         "research-core"

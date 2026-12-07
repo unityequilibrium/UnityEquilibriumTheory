@@ -997,6 +997,15 @@
       "note": "Wave SC2, topic 0.2. Same AI choices as SC1; drag and q varied. Not UET-distinct."
     },
     {
+      "claim_id": "C_THRESHOLD_FROM_FLAT_SHEETS",
+      "statement": "In the anelastic fluid equations of a cooling, stratified spherical atmosphere (SC1 profile) there is no geometric compression of contrast for any angular degree l, every l grows at least at 1/(2 t_TI), and in a parcel model with the linear buoyancy factor f = k_h^2/k^2 the condensation threshold is 0.41/sqrt(f), so t_cool/t_ff ~ 10 needs perturbations about 24 times wider than thick.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SH1_SHELL_MODES"
+      ],
+      "note": "Wave SH1, topic 0.2. Carrying the linear buoyancy factor into the nonlinear parcel is an AI choice; no conduction. Not UET-distinct."
+    },
+    {
       "claim_id": "C_HOLE_COLD_FEEDING_FRACTION",
       "statement": "To pay its measured cavity power at jet efficiency 0.1, a hole must swallow f = (5kT/(2 mu m_p c^2 eta))(P/L_cool) of the gas that cools: a median 1.3e-3 of the classical cooling rate and at most 0.08 in 20 Rafferty et al. 2006 systems (at most 0.061 of their Table 2 rate, MS 0735.6+7421), so cold gas can pay every jet that hot gas cannot.",
       "level": "L1_CONSISTENT",

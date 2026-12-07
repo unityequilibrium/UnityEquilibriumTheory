@@ -1,0 +1,60 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SH1_SHELL_MODES",
+  "claim_id": "C_THRESHOLD_FROM_FLAT_SHEETS",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "geometric_compression_term_any_l",
+      "value": 0,
+      "uncertainty": "anelastic continuity; exact",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "min_growth_rate_any_l",
+      "value": "1/(2 t_TI)",
+      "uncertainty": "local limit, exact",
+      "unit": "1/time"
+    },
+    {
+      "name": "fastest_rate_l4_R0_10_grid_800",
+      "value": 10.75,
+      "uncertainty": "grid 100-800: 3.3-10.7; limit 1/t_TI(r_in) = 12.6",
+      "unit": "1/t_ff"
+    },
+    {
+      "name": "sheet_rcrit_no_flattening",
+      "value": 0.414,
+      "uncertainty": "no drag, no compression",
+      "unit": "t_cool/t_ff"
+    },
+    {
+      "name": "buoyancy_factor_for_rcrit_10",
+      "value": 0.00172,
+      "uncertainty": "R_crit = 0.414/sqrt(f), exact by time rescaling; direct check 10.000",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "kr_over_kh_for_rcrit_10",
+      "value": 24.1,
+      "uncertainty": "same",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "half_thickness_l1",
+      "value": 0.092,
+      "uncertainty": "l = 2, 4, 10: 0.053, 0.029, 0.012",
+      "unit": "release radius r0"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_shell_modes.py",
+    "commit": "4120595a95da8e166510fa4828a09104ef203a62"
+  },
+  "artifacts": [
+    "topics/0.2_Black_Hole_Physics/Result/sh1_shell_modes_2026-12-07.json"
+  ],
+  "date": "2026-12-07",
+  "note": "Anelastic linear perturbations of degree l in the SC1 power-law atmosphere (heating fixed per volume, free-free cooling). The geometric compression Singh & Sharma add to a blob has no counterpart in the fluid equations for any l. Every l grows at Re s >= 1/(2 t_TI); l only sets the buoyancy factor f = k_h^2/k^2, consistent with Choudhury & Sharma 2016's finding that fastest modes are similar in spherical and Cartesian geometry. Without conduction the fastest mode is at the grid scale (thin sheets). Nonlinear sheet (AI choice: SC1 parcel without compression or drag, buoyancy scaled by f): R_crit = 0.414/sqrt(f), so 10 needs sheets 24 times wider than thick (half-thickness 0.09 r0 for l = 1, 0.012 r0 for l = 10). Whether such sheets survive conduction (Field length) is not computed. Not UET-distinct."
+}

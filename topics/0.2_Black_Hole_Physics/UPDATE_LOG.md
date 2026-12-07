@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - SH1: shells and sheets instead of blobs
+
+- Author: "แบบจำลองเปลือก", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_shell_modes.py`, `sh1_shell_modes_scan.py`; claim C_THRESHOLD_FROM_FLAT_SHEETS (L1).
+- In the fluid equations no l gets geometric compression; every l grows at >= 1/(2 t_TI) (as Choudhury & Sharma 2016 find).
+- Without conduction thin sheets grow fastest; a sheet's threshold is 0.41/sqrt(f), f = k_h^2/k^2.
+- 10 needs sheets 24 times wider than thick (half-thickness 0.09 r0 at l = 1). Size alone does not help; flatness does. Not UET-distinct.
+
 ## 2026-12-07 - SC2: how big must a seed be for the 10?
 
 - Author: "อะไรทำให้ก้อนไม่แตก", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_seed_size.py`, `sc2_seed_size_scan.py`; claim C_THRESHOLD_NEEDS_LARGE_SEEDS (L1).
