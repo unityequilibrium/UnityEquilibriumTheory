@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 946. Counts describe records, not accomplishments.
+Indexed entries: 947. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-07 | [Topic 0.2 wave EH1: bubble heating profile](2026/2026-12-07.md#topic-02-wave-eh1-bubble-heating-profile) (L25) | research-core | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 wave JL1: spin-store lifetime of a jet](2026/2026-12-07.md#topic-02-wave-jl1-spin-store-lifetime-of-a-jet) (L14) | research-core | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 field map: black hole jets and cluster heating](2026/2026-12-07.md#topic-02-field-map-black-hole-jets-and-cluster-heating) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-06 | [Close topic 0.2 M-sigma line (author decision)](2026/2026-12-06.md#close-topic-02-m-sigma-line-author-decision) (L23) | research-core | explicit_stream_and_area |

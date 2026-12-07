@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - EH1: where a rising jet bubble releases its energy
+
+- Author: "Heating channel", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_bubble_heating.py`; claim C_BUBBLE_HEATING_PROFILE (L1).
+- Adiabatic relativistic bubbles keep enthalpy ~ p^(1/4); beta = 2/3: 16% released inside r_c, 44% inside 3 r_c, 68% inside 10 r_c.
+- Under global balance the local heat/cool ratio is 2.6 (0.2 r_c), 0.81 (1.41 r_c), 1.6 (10 r_c); shape set by beta.
+- Isothermal gas, one channel only (no mixing, sound, shocks, conduction); reproduces effervescent heating; no data.
+
 ## 2026-12-07 - JL1: how long the spin store alone can pay a jet
 
 - Author: "คำนวณเลย" on the field map's question. Code: `core/03_lanes/persistence/uet_hole_jet_lifetime.py`; claim C_HOLE_JET_SPIN_LIFETIME (L1).
