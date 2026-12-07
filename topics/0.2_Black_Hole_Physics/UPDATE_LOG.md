@@ -1,5 +1,11 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - T046 drafted: nuclei of the spin-store pair
+
+- Author accepted the DE1 brief and the download. Data: Russell et al. 2013 Table 1 (RUSSELL2013_TABLE_1); card T046 DRAFT; claim C_SPIN_PAIR_NUCLEI_FAINT (L0).
+- PASS if 3 x the nuclear limit x 50 x 10 stays below the MAD floor in both systems; FAIL only for a bright detection.
+- Seen while masking: both are upper limits, so the card can only PASS or be INCONCLUSIVE. Not run; needs author approval.
+
 ## 2026-12-07 - DE1: what would decide who pays?
 
 - Author: "What would decide it", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_nucleus_light.py`, `de1_nucleus_light_rafferty.py`; claim C_NUCLEUS_LIGHT_FORECAST (L1).

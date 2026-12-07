@@ -564,6 +564,18 @@
       "license": "Table values are factual data from a public paper; the PDF itself is not stored; cite Rafferty et al. 2006",
       "visibility": "PUBLIC",
       "note": "Same PDF as RAFFERTY2006_CAVITY_TABLES (author's permission 2026-12-07). pdftotext 4.00 -table lines 635-720 (includes two lines of page prose at the end). Used by wave JF1, a reproduction, not a Test Card; one data row (A85) was seen while reading the unit header."
+    },
+    {
+      "data_id": "RUSSELL2013_TABLE_1",
+      "description": "Sample properties and nuclear point-source 2-10 keV fluxes (photometric F_P and spectroscopic F_S, 1e-14 erg cm^-2 s^-1, 1 sigma errors and upper limits) for 57 brightest cluster galaxies (Table 1)",
+      "source": "Russell, McNamara, Edge, Hogan, Main & Vantyghem 2013, MNRAS 432, 530 (arXiv 1211.5604v1); text extraction of Table 1 from the arXiv PDF",
+      "doi_or_url": "https://arxiv.org/pdf/1211.5604v1",
+      "retrieved": "2026-12-07",
+      "path": "docs/data/external/clusters/russell2013/russell2013_table_1.txt",
+      "sha256": "0376a048f82c8636af5e8e8afe1aadce5a0f623a16a0b08797f40bdfd21bdd37",
+      "license": "Table values are factual data from a public paper; the PDF itself is not stored; cite Russell et al. 2013",
+      "visibility": "PUBLIC",
+      "note": "Author's permission 2026-12-07 ('รับ และดาวน์โหลด'). pdftotext 4.00 -table -enc UTF-8, lines 2374-2508 (caption, both table pages, notes). For Test Card T046. Before approval the drafter saw, with digits masked: column headers, that both MS0735.6+7421 and Zw 3146 are present, and that both carry '<' (upper limits) in F_P and F_S."
     }
   ]
 }
