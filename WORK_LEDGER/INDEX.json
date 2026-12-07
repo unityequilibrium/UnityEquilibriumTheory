@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1213,
+    "entries": 1214,
     "by_stream": {
       "book-history": 94,
       "operations": 157,
-      "research": 961,
+      "research": 962,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "775c8e944ce71d8d91ee4330c99d6143bea94bf7fc1da3de85bb9676bbd0b8a7",
-      "entries": 17
+      "sha256": "d893a8320dae8df8b2ed4ff4e93de31cd231f7c9f8c907588b06be835e7e26ba",
+      "entries": 18
     },
     {
       "path": "2026-08-14.md",
@@ -24736,9 +24736,29 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-test-card-t046-drafted-spin-store-pair-nuclei",
       "start_line": 179,
-      "end_line": 188,
+      "end_line": 189,
       "title": "Topic 0.2 Test Card T046 drafted (spin-store pair nuclei)",
-      "entry_sha256": "436ab4df5bc557650f4e9aeb302813b66582efa5608463af81e1a6b721cc6a3f",
+      "entry_sha256": "5c1345b6db8ab79a827b424465943072b3ee2907133de50103878b04e349f8ce",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-test-card-t046-approved-and-run-inconclusive",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-test-card-t046-approved-and-run-inconclusive",
+      "start_line": 190,
+      "end_line": 199,
+      "title": "Topic 0.2 Test Card T046 approved and run: INCONCLUSIVE",
+      "entry_sha256": "f0110770abde0eb88660af3f3bd70c5b3174f343dd555905adb264e3b4287784",
       "stream": "research",
       "areas": [
         "research-core"

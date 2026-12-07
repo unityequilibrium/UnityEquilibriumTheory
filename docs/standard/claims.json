@@ -1027,8 +1027,10 @@
       "claim_id": "C_SPIN_PAIR_NUCLEI_FAINT",
       "statement": "Hypothesis: the nuclei of MS 0735.6+7421 and Zw 3146, the two systems PB1 sends to the spin store, are too faint for an accretion-fed jet even at the largest MAD efficiency (eta = 1.4) with the radiative efficiency of Xie & Yuan 2012.",
       "level": "L0_SPECULATIVE",
-      "evidence": [],
-      "note": "Test Card T046 (draft). Brief topics/0.2_Black_Hole_Physics/Doc/PROPOSAL_DE1_NUCLEUS_LIGHT_2026-12-07.md. Not UET-distinct."
+      "evidence": [
+        "R_T046_SPIN_PAIR_NUCLEI"
+      ],
+      "note": "Test Card T046 INCONCLUSIVE (2026-12-07): both nuclei are upper limits; MS 0735 misses the card's margin by 0.30 dex, Zw 3146 limit too shallow. Brief topics/0.2_Black_Hole_Physics/Doc/PROPOSAL_DE1_NUCLEUS_LIGHT_2026-12-07.md. Not UET-distinct."
     },
     {
       "claim_id": "C_HOLE_FEEDBACK_MSIGMA",

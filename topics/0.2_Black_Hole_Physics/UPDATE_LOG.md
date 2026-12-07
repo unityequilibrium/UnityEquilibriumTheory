@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - T046 run: INCONCLUSIVE
+
+- Author approved T046; one run. Both nuclei are upper limits (Russell et al. 2013).
+- MS 0735.6+7421: 3 x limit x 50 x 10 is 0.30 dex above the MAD floor (at Ho's 15.8 without variability it would be 1.2 dex below; not deciding).
+- Zw 3146: limit about as bright as the floor; data cannot tell. Cause: data depth and the allowances chosen before the run.
+- Claim C_SPIN_PAIR_NUCLEI_FAINT stays L0. No rescue.
+
 ## 2026-12-07 - T046 drafted: nuclei of the spin-store pair
 
 - Author accepted the DE1 brief and the download. Data: Russell et al. 2013 Table 1 (RUSSELL2013_TABLE_1); card T046 DRAFT; claim C_SPIN_PAIR_NUCLEI_FAINT (L0).
