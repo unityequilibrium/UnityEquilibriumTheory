@@ -1,0 +1,428 @@
+{
+ "summary": {
+  "n_systems": 20,
+  "n_with_spectral_rate": 20,
+  "median_f_classical_eta01": [
+   0.0013483471976526032,
+   0.0026966943953052065
+  ],
+  "range_f_classical_eta01": [
+   5.694524318774969e-05,
+   0.0790717381715471
+  ],
+  "median_mdot_hole_eta01": 0.026480745866797082,
+  "median_spectral_over_classical": 0.6559935645463079,
+  "median_f_spectral_eta01": 0.0026480745866797085,
+  "range_f_spectral_eta01": [
+   0.00014610066685129426,
+   0.06090571549363329
+  ],
+  "n_f_spectral_eta01_above_1": 0,
+  "names_f_spectral_eta01_above_0p1": [],
+  "n_f_spectral_eta14_above_1": 0,
+  "jf1_cannot_pay_with_spectral": 16,
+  "jf1_cannot_pay_median_f_spectral_eta01": 0.0036568649054148352
+ },
+ "systems": [
+  {
+   "name": "A85",
+   "kT_keV": 2.1,
+   "P_cav": 3.7e+43,
+   "L_cool": 3e+43,
+   "mdot_cool_classical": [
+    58.68639761167387,
+    29.343198805836934
+   ],
+   "mdot_spectral": 18.0,
+   "mdot_hole_eta01": 0.006531917313809947,
+   "f_classical_eta01": [
+    0.00011130206623060162,
+    0.00022260413246120325
+   ],
+   "jf1_class": "needs spin draw",
+   "f_spectral_eta01": 0.0003628842952116637,
+   "f_spectral_eta14": 2.5920306800833124e-05,
+   "spectral_over_classical": 0.306715026522934
+  },
+  {
+   "name": "A133",
+   "kT_keV": 1.8,
+   "P_cav": 6.2e+44,
+   "L_cool": 3e+42,
+   "mdot_cool_classical": [
+    6.846746388028618,
+    3.423373194014309
+   ],
+   "mdot_spectral": 5.0,
+   "mdot_hole_eta01": 0.10945374958276127,
+   "f_classical_eta01": [
+    0.015986242717291044,
+    0.03197248543458209
+   ],
+   "jf1_class": "hot gas cannot pay",
+   "f_spectral_eta01": 0.021890749916552255,
+   "f_spectral_eta14": 0.001563624994039447,
+   "spectral_over_classical": 0.7302738726736524
+  },
+  {
+   "name": "Perseus",
+   "kT_keV": 4.4,
+   "P_cav": 1.5000000000000001e+44,
+   "L_cool": 2.1e+43,
+   "mdot_cool_classical": [
+    19.60659192935468,
+    9.80329596467734
+   ],
+   "mdot_spectral": 20.0,
+   "mdot_hole_eta01": 0.026480745866797082,
+   "f_classical_eta01": [
+    0.001350604223427047,
+    0.002701208446854094
+   ],
+   "jf1_class": "hot gas cannot pay",
+   "f_spectral_eta01": 0.001324037293339854,
+   "f_spectral_eta14": 9.457409238141815e-05,
+   "spectral_over_classical": 1.0200650919885939
+  },
+  {
+   "name": "2A 0335+096",
+   "kT_keV": 1.4,
+   "P_cav": 2.4e+43,
+   "L_cool": 1.3e+43,
+   "mdot_cool_classical": [
+    38.146158447588014,
+    19.073079223794007
+   ],
+   "mdot_spectral": 29.0,
+   "mdot_hole_eta01": 0.004236919338687533,
+   "f_classical_eta01": [
+    0.00011107066900351099,
+    0.00022214133800702198
+   ],
+   "jf1_class": "hot gas cannot pay",
+   "f_spectral_eta01": 0.00014610066685129426,
+   "f_spectral_eta14": 1.0435761917949592e-05,
+   "spectral_over_classical": 0.7602338264243663
+  },
+  {
+   "name": "A478",
+   "kT_keV": 2.7,
+   "P_cav": 1e+44,
+   "L_cool": 4e+43,
+   "mdot_cool_classical": [
+    60.85996789358771,
+    30.429983946793854
+   ],
+   "mdot_spectral": 40.0,
+   "mdot_hole_eta01": 0.017653830577864724,
+   "f_classical_eta01": [
+    0.00029007295253149075,
+    0.0005801459050629815
+   ],
+   "jf1_class": "hot gas cannot pay",
+   "f_spectral_eta01": 0.0004413457644466181,
+   "f_spectral_eta14": 3.152469746047273e-05,
+   "spectral_over_classical": 0.6572464854062872
+  },
+  {
+   "name": "MS 0735.6+7421",
+   "kT_keV": 3.2,
+   "P_cav": 6.900000000000001e+45,
+   "L_cool": 1.2e+43,
+   "mdot_cool_classical": [
+    15.40517937306439,
+    7.702589686532195
+   ],
+   "mdot_spectral": 20.0,
+   "mdot_hole_eta01": 1.218114309872666,
+   "f_classical_eta01": [
+    0.0790717381715471,
+    0.1581434763430942
+   ],
+   "jf1_class": "hot gas cannot pay",
+   "f_spectral_eta01": 0.06090571549363329,
+   "f_spectral_eta14": 0.004350408249545235,
+   "spectral_over_classical": 1.2982646625309375
+  },
+  {
+   "name": "PKS 0745-191",
+   "kT_keV": 2.6,
+   "P_cav": 1.7000000000000002e+45,
+   "L_cool": 2.3e+44,
+   "mdot_cool_classical": [
+    363.4042313645959,
+    181.70211568229794
+   ],
+   "mdot_spectral": 170.0,
+   "mdot_hole_eta01": 0.3001151198237003,
+   "f_classical_eta01": [
+    0.000825843768237803,
+    0.001651687536475606
+   ],
+   "jf1_class": "hot gas cannot pay",
+   "f_spectral_eta01": 0.0017653830577864724,
+   "f_spectral_eta14": 0.00012609878984189092,
+   "spectral_over_classical": 0.4677986256837019
+  },
+  {
+   "name": "Hydra A",
+   "kT_keV": 2.6,
+   "P_cav": 4.3e+44,
+   "L_cool": 1.3e+43,
+   "mdot_cool_classical": [
+    20.540239164085857,
+    10.270119582042929
+   ],
+   "mdot_spectral": 16.0,
+   "mdot_hole_eta01": 0.07591147148481829,
+   "f_classical_eta01": [
+    0.0036957442841049183,
+    0.007391488568209837
+   ],
+   "jf1_class": "hot gas cannot pay",
+   "f_spectral_eta01": 0.004744466967801143,
+   "f_spectral_eta14": 0.0003388904977000817,
+   "spectral_over_classical": 0.7789587975185623
+  },
+  {
+   "name": "Zw 3146",
+   "kT_keV": 3.1,
+   "P_cav": 5.800000000000001e+45,
+   "L_cool": 6.8000000000000004e+44,
+   "mdot_cool_classical": [
+    901.1201697792503,
+    450.56008488962516
+   ],
+   "mdot_spectral": 590.0,
+   "mdot_hole_eta01": 1.023922173516154,
+   "f_classical_eta01": [
+    0.0011362770558858834,
+    0.0022725541117717667
+   ],
+   "jf1_class": "hot gas cannot pay",
+   "f_spectral_eta01": 0.001735461311044329,
+   "f_spectral_eta14": 0.00012396152221745208,
+   "spectral_over_classical": 0.6547406436863286
+  },
+  {
+   "name": "M84",
+   "kT_keV": 0.57,
+   "P_cav": 1e+42,
+   "L_cool": 1.2e+40,
+   "mdot_cool_classical": [
+    0.08648521753299308,
+    0.04324260876649654
+   ],
+   "mdot_spectral": 0.038,
+   "mdot_hole_eta01": 0.00017653830577864723,
+   "f_classical_eta01": [
+    0.0020412541104067863,
+    0.004082508220813573
+   ],
+   "jf1_class": "hot gas pays",
+   "f_spectral_eta01": 0.004645744888911769,
+   "f_spectral_eta14": 0.000331838920636555,
+   "spectral_over_classical": 0.4393814467253141
+  },
+  {
+   "name": "M87",
+   "kT_keV": 0.94,
+   "P_cav": 6e+42,
+   "L_cool": 1.1e+42,
+   "mdot_cool_classical": [
+    4.807290017126477,
+    2.4036450085632386
+   ],
+   "mdot_spectral": 1.2,
+   "mdot_hole_eta01": 0.0010592298346718833,
+   "f_classical_eta01": [
+    0.00022033824273099095,
+    0.0004406764854619819
+   ],
+   "jf1_class": "hot gas pays",
+   "f_spectral_eta01": 0.0008826915288932362,
+   "f_spectral_eta14": 6.304939492094546e-05,
+   "spectral_over_classical": 0.2496208873866302
+  },
+  {
+   "name": "Centaurus",
+   "kT_keV": 0.77,
+   "P_cav": 7.400000000000001e+42,
+   "L_cool": 4.3e+42,
+   "mdot_cool_classical": [
+    22.941046339108873,
+    11.470523169554436
+   ],
+   "mdot_spectral": 2.7,
+   "mdot_hole_eta01": 0.0013063834627619895,
+   "f_classical_eta01": [
+    5.694524318774969e-05,
+    0.00011389048637549937
+   ],
+   "jf1_class": "hot gas pays",
+   "f_spectral_eta01": 0.00048384572694888493,
+   "f_spectral_eta14": 3.45604090677775e-05,
+   "spectral_over_classical": 0.117692975293684
+  },
+  {
+   "name": "A1795",
+   "kT_keV": 2.7,
+   "P_cav": 1.6e+44,
+   "L_cool": 1e+43,
+   "mdot_cool_classical": [
+    15.214991973396927,
+    7.6074959866984635
+   ],
+   "mdot_spectral": 8.0,
+   "mdot_hole_eta01": 0.028246128924583558,
+   "f_classical_eta01": [
+    0.001856466896201541,
+    0.003712933792403082
+   ],
+   "jf1_class": "hot gas cannot pay",
+   "f_spectral_eta01": 0.0035307661155729447,
+   "f_spectral_eta14": 0.00025219757968378184,
+   "spectral_over_classical": 0.5257971883250298
+  },
+  {
+   "name": "PKS 1404-267",
+   "kT_keV": 1.3,
+   "P_cav": 2e+43,
+   "L_cool": 3e+42,
+   "mdot_cool_classical": [
+    9.480110383424242,
+    4.740055191712121
+   ],
+   "mdot_spectral": 5.0,
+   "mdot_hole_eta01": 0.0035307661155729447,
+   "f_classical_eta01": [
+    0.0003724393464601856,
+    0.0007448786929203712
+   ],
+   "jf1_class": "hot gas cannot pay",
+   "f_spectral_eta01": 0.0007061532231145889,
+   "f_spectral_eta14": 5.0439515936756354e-05,
+   "spectral_over_classical": 0.5274200191531933
+  },
+  {
+   "name": "A2052",
+   "kT_keV": 0.71,
+   "P_cav": 1.5000000000000001e+44,
+   "L_cool": 3.4000000000000004e+42,
+   "mdot_cool_classical": [
+    19.67234173461744,
+    9.83617086730872
+   ],
+   "mdot_spectral": 7.0,
+   "mdot_hole_eta01": 0.026480745866797082,
+   "f_classical_eta01": [
+    0.0013460901718781596,
+    0.002692180343756319
+   ],
+   "jf1_class": "hot gas cannot pay",
+   "f_spectral_eta01": 0.003782963695256726,
+   "f_spectral_eta14": 0.0002702116925183376,
+   "spectral_over_classical": 0.35582952423412273
+  },
+  {
+   "name": "MKW 3S",
+   "kT_keV": 2.8,
+   "P_cav": 4.1000000000000004e+44,
+   "L_cool": 5e+42,
+   "mdot_cool_classical": [
+    7.3357997014592335,
+    3.6678998507296168
+   ],
+   "mdot_spectral": 5.0,
+   "mdot_hole_eta01": 0.07238070536924536,
+   "f_classical_eta01": [
+    0.009866777763145226,
+    0.019733555526290452
+   ],
+   "jf1_class": "hot gas cannot pay",
+   "f_spectral_eta01": 0.014476141073849072,
+   "f_spectral_eta14": 0.0010340100767035052,
+   "spectral_over_classical": 0.6815889478287421
+  },
+  {
+   "name": "Cygnus A",
+   "kT_keV": 5.2,
+   "P_cav": 1.3e+45,
+   "L_cool": 5e+43,
+   "mdot_cool_classical": [
+    39.50045993093434,
+    19.75022996546717
+   ],
+   "mdot_spectral": 31.0,
+   "mdot_hole_eta01": 0.22949979751224137,
+   "f_classical_eta01": [
+    0.005810053804778895,
+    0.01162010760955779
+   ],
+   "jf1_class": "hot gas cannot pay",
+   "f_spectral_eta01": 0.007403219274588431,
+   "f_spectral_eta14": 0.0005288013767563165,
+   "spectral_over_classical": 0.7848009884999516
+  },
+  {
+   "name": "Sersic 159/03",
+   "kT_keV": 1.8,
+   "P_cav": 7.8e+44,
+   "L_cool": 9e+42,
+   "mdot_cool_classical": [
+    20.540239164085854,
+    10.270119582042927
+   ],
+   "mdot_spectral": 15.0,
+   "mdot_hole_eta01": 0.13769987850734483,
+   "f_classical_eta01": [
+    0.006703908236283342,
+    0.013407816472566683
+   ],
+   "jf1_class": "hot gas cannot pay",
+   "f_spectral_eta01": 0.009179991900489655,
+   "f_spectral_eta14": 0.0006557137071778326,
+   "spectral_over_classical": 0.7302738726736523
+  },
+  {
+   "name": "A2597",
+   "kT_keV": 1.6,
+   "P_cav": 6.700000000000001e+43,
+   "L_cool": 3e+43,
+   "mdot_cool_classical": [
+    77.02589686532195,
+    38.51294843266098
+   ],
+   "mdot_spectral": 30.0,
+   "mdot_hole_eta01": 0.011828066487169364,
+   "f_classical_eta01": [
+    0.00015355960746358423,
+    0.00030711921492716847
+   ],
+   "jf1_class": "hot gas cannot pay",
+   "f_spectral_eta01": 0.0003942688829056455,
+   "f_spectral_eta14": 2.8162063064688965e-05,
+   "spectral_over_classical": 0.3894793987592812
+  },
+  {
+   "name": "A4059",
+   "kT_keV": 2.1,
+   "P_cav": 9.6e+43,
+   "L_cool": 2e+42,
+   "mdot_cool_classical": [
+    3.9124265074449247,
+    1.9562132537224624
+   ],
+   "mdot_spectral": 3.0,
+   "mdot_hole_eta01": 0.016947677354750133,
+   "f_classical_eta01": [
+    0.004331756091136929,
+    0.008663512182273857
+   ],
+   "jf1_class": "hot gas cannot pay",
+   "f_spectral_eta01": 0.005649225784916711,
+   "f_spectral_eta14": 0.00040351612749405083,
+   "spectral_over_classical": 0.7667875663073349
+  }
+ ]
+}
