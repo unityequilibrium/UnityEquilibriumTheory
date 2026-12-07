@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - T045 run: PASS (bubble-only balance on Rafferty 2006)
+
+- Author approved T045 and it ran once. Result `R_T045_BUBBLE_ONLY_BALANCE`; claim C_BUBBLE_ONLY_BALANCE stays L0 until the author decides on L2.
+- 20 systems: median log10(P_cav/L_cool) + log10 f = +0.22 to +0.79 dex over four variants (PASS limit -0.30).
+- Bubbles release a median 27-52% inside r_cool, but P_cav is a median ~12x L_cool, so the power suffices; the field's P_cav = L_cool also holds.
+- Not discriminating; weakest variant has 3 systems with nothing released inside r_cool; p(r_cool) inferred, not measured.
+
 ## 2026-12-07 - Test Card T045 drafted: bubble-only balance on Rafferty 2006 (not run)
 
 - Author accepted the brief and the downloads. Data: Rafferty et al. 2006 Tables 2, A1, A2 (`RAFFERTY2006_CAVITY_TABLES`), counts only.

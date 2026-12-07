@@ -1,0 +1,103 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_T045_BUBBLE_ONLY_BALANCE",
+  "claim_id": "C_BUBBLE_ONLY_BALANCE",
+  "test_card_id": "T045",
+  "level": "L2_CONFRONTED",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "n_systems",
+      "value": 20,
+      "uncertainty": null,
+      "unit": "systems"
+    },
+    {
+      "name": "rival_median_log10_Pcav_over_Lcool",
+      "value": 1.068,
+      "uncertainty": null,
+      "unit": "dex"
+    },
+    {
+      "name": "median_x_cT1_cL1",
+      "value": 0.649,
+      "uncertainty": "bootstrap 95% 0.423 to 1.158",
+      "unit": "dex"
+    },
+    {
+      "name": "median_f_cT1_cL1",
+      "value": 0.435,
+      "uncertainty": null,
+      "unit": "fraction of enthalpy"
+    },
+    {
+      "name": "systems_with_f_zero_cT1_cL1",
+      "value": 0,
+      "uncertainty": null,
+      "unit": "systems"
+    },
+    {
+      "name": "median_x_cT2_cL1",
+      "value": 0.215,
+      "uncertainty": "bootstrap 95% -0.133 to 0.429",
+      "unit": "dex"
+    },
+    {
+      "name": "median_f_cT2_cL1",
+      "value": 0.267,
+      "uncertainty": null,
+      "unit": "fraction of enthalpy"
+    },
+    {
+      "name": "systems_with_f_zero_cT2_cL1",
+      "value": 3,
+      "uncertainty": null,
+      "unit": "systems"
+    },
+    {
+      "name": "median_x_cT1_cL2",
+      "value": 0.794,
+      "uncertainty": "bootstrap 95% 0.513 to 1.345",
+      "unit": "dex"
+    },
+    {
+      "name": "median_f_cT1_cL2",
+      "value": 0.525,
+      "uncertainty": null,
+      "unit": "fraction of enthalpy"
+    },
+    {
+      "name": "systems_with_f_zero_cT1_cL2",
+      "value": 0,
+      "uncertainty": null,
+      "unit": "systems"
+    },
+    {
+      "name": "median_x_cT2_cL2",
+      "value": 0.525,
+      "uncertainty": "bootstrap 95% 0.212 to 0.875",
+      "unit": "dex"
+    },
+    {
+      "name": "median_f_cT2_cL2",
+      "value": 0.384,
+      "uncertainty": null,
+      "unit": "fraction of enthalpy"
+    },
+    {
+      "name": "systems_with_f_zero_cT2_cL2",
+      "value": 0,
+      "uncertainty": null,
+      "unit": "systems"
+    }
+  ],
+  "producer": {
+    "script": "core/03_lanes/persistence/t045_bubble_only_balance.py",
+    "commit": "fc2d00c401a63abfa50553d013499e39a4224693"
+  },
+  "artifacts": [
+    "topics/0.2_Black_Hole_Physics/Result/t045_run_2026-12-07.json"
+  ],
+  "date": "2026-12-07",
+  "note": "PASS in all four variants (median x +0.22 to +0.79 dex against the PASS limit -0.30). The measured cavity power exceeds the power bubble-only balance needs: bubbles release a median 27-52% of their enthalpy before the gas pressure falls to its r_cool value, and P_cav,tot is a median ~12 times L_cool in these 20 systems (all 24 systems with both numbers have P_cav >= L_cool, the paper's 'over half of 33'). Not discriminating: the field's assumption (all enthalpy deposited inside r_cool, P_cav = L_cool) is also met, so the data do not choose between the two. Weakest variant (T(r_cool) = 2x central kT, free-free only): 3 systems release nothing inside r_cool (MS 0735.6+7421, MKW 3S, Cygnus A), lower 95% bound -0.13. Causes that could change it: P_cav uses buoyancy ages (the paper calls P_cav a lower limit), p(r_cool) is inferred from t_cool = 7.7 Gyr rather than measured profiles, systems with L_cool upper limits are left out. Claim level stays L0 until the author decides on L2; this result is not UET-distinct."
+}

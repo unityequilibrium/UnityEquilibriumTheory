@@ -946,8 +946,10 @@
       "claim_id": "C_BUBBLE_ONLY_BALANCE",
       "statement": "Hypothesis: in cool-core clusters with X-ray cavities, heating by cavities rising adiabatically (effervescent heating, wave EH1) alone balances cooling inside r_cool, so the measured cavity power reaches L_cool divided by the released fraction f.",
       "level": "L0_SPECULATIVE",
-      "evidence": [],
-      "note": "Topic 0.2, author 2026-12-07 (test on real clusters). Test Card T045 (CONSTRAINT, Rafferty et al. 2006 tables). Nearest theory: Begelman 2001 effervescent heating [recall]. One heating channel is an added assumption; mapping AI_FROM_FIELD. Not UET-distinct."
+      "evidence": [
+        "R_T045_BUBBLE_ONLY_BALANCE"
+      ],
+      "note": "Topic 0.2, author 2026-12-07 (test on real clusters). Test Card T045 (CONSTRAINT, Rafferty et al. 2006 tables). Nearest theory: Begelman 2001 effervescent heating [recall]. One heating channel is an added assumption; mapping AI_FROM_FIELD. Not UET-distinct. T045 PASS 2026-12-07 (all four variants; does not discriminate from the field's P_cav = L_cool); level stays L0 until the author decides on L2."
     },
     {
       "claim_id": "C_BUBBLE_HEATING_PROFILE",
