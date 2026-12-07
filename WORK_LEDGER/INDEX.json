@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1226,
+    "entries": 1227,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 973,
+      "research": 974,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "49c3aacd6f03234801ac3c13326adce826ca37385aba59012b357e9c7f2f2f5a",
-      "entries": 30
+      "sha256": "bb20193970fa4223f2fb40e99178725ea6b9baab5bc73688066e0d2ae9adb3b1",
+      "entries": 31
     },
     {
       "path": "2026-08-14.md",
@@ -24996,9 +24996,29 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-wave-cv1-the-holes-cavities-as-a-store-in-the-loop",
       "start_line": 322,
-      "end_line": 331,
+      "end_line": 332,
       "title": "Topic 0.2 wave CV1: the hole's cavities as a store in the loop",
-      "entry_sha256": "0f29096d712a3a84a5dd3df4cf93e84e3624a48165c6f07be8014a6b279be03b",
+      "entry_sha256": "25d8e60bb2edd4a2d3532cca6278512814a03804a91d62e6b4138969ebae2415",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-sl1-whole-system-ledger-of-hole-gas-and-stars",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-sl1-whole-system-ledger-of-hole-gas-and-stars",
+      "start_line": 333,
+      "end_line": 342,
+      "title": "Topic 0.2 wave SL1: whole-system ledger of hole, gas and stars",
+      "entry_sha256": "2fe285454f247bc7ed79172cb461c040fc89dae1e4144c881f12adc0f8c72c9b",
       "stream": "research",
       "areas": [
         "research-core"

@@ -1060,6 +1060,15 @@
       "note": "Wave CV1, topic 0.2; author chose the cavity reading. Rise speed, rise factor, lifted fraction and lift spread are AI choices, scanned. Not UET-distinct."
     },
     {
+      "claim_id": "C_HOLE_BUYS_TIME_NOT_ENERGY",
+      "statement": "Counting hole, hot gas and stars as one system of stores under the one store law, the hole's feedback is paid from the hole's own store (e_th (1 - s)/s of the gas rest energy) and makes the gas and stellar fuel last 1.8-25 times longer, but the whole system gains time and not energy: after the gas is used it holds 0.39-0.94 of the energy it would hold without feedback, and its lifetime U/P is 5-14 times longer early but 0.25-1.9 times at 10 Gyr.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SL1_SYSTEM_LEDGER"
+      ],
+      "note": "Wave SL1, topic 0.2; survival defined by the author as the whole system with per-member ledgers. One zone, steady loop, star yields and spin store are AI choices, scanned. Not UET-distinct."
+    },
+    {
       "claim_id": "C_HOLE_COLD_FEEDING_FRACTION",
       "statement": "To pay its measured cavity power at jet efficiency 0.1, a hole must swallow f = (5kT/(2 mu m_p c^2 eta))(P/L_cool) of the gas that cools: a median 1.3e-3 of the classical cooling rate and at most 0.08 in 20 Rafferty et al. 2006 systems (at most 0.061 of their Table 2 rate, MS 0735.6+7421), so cold gas can pay every jet that hot gas cannot.",
       "level": "L1_CONSISTENT",

@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - SL1: does the hole make the whole system last longer?
+
+- Author defined survival as the whole system with per-member ledgers, then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_system_ledger.py`, `sl1_system_ledger_scan.py`; claim C_HOLE_BUYS_TIME_NOT_ENERGY (L1).
+- The hole pays e_th (1 - s)/s of the gas rest energy from its spin; gas and stellar fuel last 1.8-25 times longer.
+- Whole lifetime U/P: 5-14 times longer early, 0.25-1.9 times at 10 Gyr; after the gas is used the system holds 0.39-0.94 of the energy.
+- The hole buys time, not energy. Star formation stays at 1-10 % (negative check). Not UET-distinct.
+
 ## 2026-12-07 - CV1: the hole scrapes space - cavities in the loop
 
 - Author chose "ขูด space" = carving cavities, then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_cavity_loop.py`, `cv1_cavity_loop_scan.py`; claim C_CAVITIES_CLOSE_THE_LOOP (L1).
