@@ -31,9 +31,9 @@ def test_global_solver_matches_exact_euler_modes(seed):
     l = int(rng.integers(1, 12))
     L, n2, tti = l * (l + 1), float(10 ** rng.uniform(-1, 1)), float(10 ** rng.uniform(-1, 2))
     r_in, r_out = float(rng.uniform(0.2, 0.6)), float(rng.uniform(1.5, 3.0))
-    got = _lowest_lambdas(L, n2, tti, r_in, r_out, 400)
+    got = _lowest_lambdas(L, n2, tti, r_in, r_out, 200)
     exact = [sh.euler_lambda(L, n2, k, r_in, r_out) for k in (1, 2, 3)]
-    assert got == pytest.approx(exact, rel=2e-3)
+    assert got == pytest.approx(exact, rel=8e-3)  # second-order grid error at 200 points
 
 
 def test_global_solver_converges_at_second_order():

@@ -5,10 +5,10 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1222,
+    "entries": 1223,
     "by_stream": {
       "book-history": 94,
-      "operations": 157,
+      "operations": 158,
       "research": 970,
       "review": 1
     },
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "94c5269b16b4d3078e1f599591a101252a16285fcf1252a08aa4ed04299df247",
-      "entries": 26
+      "sha256": "7b3fab4daa6f18d7600529acde9a1471c71ec7f17563aa184ffecb7fc196df06",
+      "entries": 27
     },
     {
       "path": "2026-08-14.md",
@@ -24916,15 +24916,35 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-wave-fd1-drag-on-a-radial-filament",
       "start_line": 278,
-      "end_line": 287,
+      "end_line": 288,
       "title": "Topic 0.2 wave FD1: drag on a radial filament",
-      "entry_sha256": "3d7d2ed1d991826de250b4a84934b803ee39239d4841fa9da031748bce601839",
+      "entry_sha256": "672b69b683dc67665f164f11d31035242fcce4c06b0c70bfc9d330ce2acaae57",
       "stream": "research",
       "areas": [
         "research-core"
       ],
       "related_streams": [
         "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#pr-107-ci-core-test-suite-hit-its-time-limit",
+      "source": "2026/2026-12-07.md",
+      "anchor": "pr-107-ci-core-test-suite-hit-its-time-limit",
+      "start_line": 289,
+      "end_line": 298,
+      "title": "PR #107 CI: core test suite hit its time limit",
+      "entry_sha256": "0e37301d73d86bb1ff80c05ad77497bd20e0fe8f07315876498d2cc829151c46",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],
