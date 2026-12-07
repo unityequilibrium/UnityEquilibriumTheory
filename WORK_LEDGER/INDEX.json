@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1209,
+    "entries": 1210,
     "by_stream": {
       "book-history": 94,
       "operations": 157,
-      "research": 957,
+      "research": 958,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "ac7962d91dde2c037b5468ce54eb9bd8dc691acac57c9a937fc7914ffb5bd79c",
-      "entries": 13
+      "sha256": "a844955bede61daab944d73a6f88010c2caf2df719f6626dce9c6e4d6a12b297",
+      "entries": 14
     },
     {
       "path": "2026-08-14.md",
@@ -24656,9 +24656,29 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-wave-ls1-disc-ceiling-for-the-last-50-pc",
       "start_line": 135,
-      "end_line": 144,
+      "end_line": 145,
       "title": "Topic 0.2 wave LS1: disc ceiling for the last 50 pc",
-      "entry_sha256": "70c46878e21d091392f9e9b96a9fcdab5e1f96dbd8a0c11b9205136350ca53d3",
+      "entry_sha256": "69fced6a6e1fb136379e264345b0cc0c3d9de5eac9fcff5bfcd94b3fbb4a189d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-pb1-per-system-jet-budget",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-pb1-per-system-jet-budget",
+      "start_line": 146,
+      "end_line": 155,
+      "title": "Topic 0.2 wave PB1: per-system jet budget",
+      "entry_sha256": "6e918fc2b0b6226f97344e9c7a16e82149eb1685a69329c4a0c4c9621510b7b9",
       "stream": "research",
       "areas": [
         "research-core"

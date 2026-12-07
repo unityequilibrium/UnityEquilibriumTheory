@@ -1,0 +1,60 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_PB1_JET_BUDGET",
+  "claim_id": "C_JET_BUDGET_PER_SYSTEM",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "n_systems",
+      "value": 20,
+      "uncertainty": null,
+      "unit": "systems with JF1, CF1 and LS1 values"
+    },
+    {
+      "name": "hot_gas_pays",
+      "value": 3,
+      "uncertainty": "Centaurus, M84, M87; same in all 5 variants",
+      "unit": "systems"
+    },
+    {
+      "name": "cold_gas_through_disc",
+      "value": 9,
+      "uncertainty": "3 to 15 across variants",
+      "unit": "systems"
+    },
+    {
+      "name": "needs_MAD_jet",
+      "value": 6,
+      "uncertainty": "2 to 9 across variants",
+      "unit": "systems"
+    },
+    {
+      "name": "needs_spin_store",
+      "value": 2,
+      "uncertainty": "0 to 5 across variants",
+      "unit": "systems"
+    },
+    {
+      "name": "spin_store_half_time",
+      "value": "MS 0735.6+7421 0.52 Gyr, Zw 3146 2.3 Gyr",
+      "uncertainty": null,
+      "unit": "Gyr"
+    },
+    {
+      "name": "systems_changing_class",
+      "value": "4 to 9 of 20",
+      "uncertainty": "c_s 5 or 20 km/s, alpha ceiling 1",
+      "unit": "systems"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_jet_budget.py",
+    "commit": "b19b4a9efbd9c50ac691be322a5f9899c06c407c"
+  },
+  "artifacts": [
+    "topics/0.2_Black_Hole_Physics/Result/pb1_jet_budget_2026-12-07.json"
+  ],
+  "date": "2026-12-07",
+  "note": "Bookkeeping of earlier waves per system, no new physics: JF1 hot-gas efficiency, CF1 cold fraction, LS1 disc alpha, JL1 spin-store time, with rules stated to the author before the table was computed (AI choices: eta 0.1 baseline, 1.4 MAD; f < 0.1; alpha <= 0.1 at c_s 10 km/s). Baseline: hot gas 3, cold gas through a disc 9, MAD jet 6, spin store 2 (MS 0735.6+7421, Zw 3146). Robust: the 3 hot-gas systems and the hardest 2 (MAD or spin store in every variant). Not robust: the disc/MAD/spin split moves 4-9 systems with the sound speed and alpha ceiling, so it reflects the AI's choices more than the data. Hole masses partly from sigma or K-band; P_cav is a lower limit; CD1 delivery assumed. What would decide it: measured hole spin and disc gas properties for MS 0735.6+7421, Zw 3146 and the MAD group. Not UET-distinct."
+}

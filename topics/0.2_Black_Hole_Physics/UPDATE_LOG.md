@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - PB1: who pays for each jet?
+
+- Author: "Per-system budget", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_jet_budget.py`, `pb1_jet_budget_rafferty.py`; claim C_JET_BUDGET_PER_SYSTEM (L1).
+- 20 systems: hot gas 3, cold gas through a disc 9, MAD jet 6, spin store 2 (MS 0735.6+7421 0.5 Gyr, Zw 3146 2.3 Gyr).
+- Robust: the hot three and the hardest two; 4-9 systems move between disc, MAD and spin store with c_s and the alpha ceiling.
+- Rules are AI choices stated before the table; bookkeeping only; not UET-distinct.
+
 ## 2026-12-07 - LS1: can a disc carry the last 50 pc?
 
 - Author: "Last 50 pc step", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_last_step.py`, `ls1_last_step_rafferty.py`; claim C_DISC_FEEDING_CEILING (L1).
