@@ -552,6 +552,18 @@
       "license": "Table values are factual data from a public paper; the PDF itself (arXiv non-exclusive licence) is not stored; cite Rafferty et al. 2006",
       "visibility": "PUBLIC",
       "note": "Downloaded with the author's permission (2026-12-07, chat: 'Accept and download'). PDF 460,116 bytes, sha256 2775d94cc2aaef8e... (full hash in the file header); same bytes as a copy fetched earlier the same day while reading captions. Kept: pdftotext 4.00 -table lines of Tables 2, A1, A2 only (the -layout extraction split names from rows and was replaced the same day before any value was read; +/- signs garbled). Opened only with digits masked: column headings, footnotes and row counts (~33 systems, ~60 cavity rows). No value read. The ACCEPT profile site (Cavagnolo et al. 2009) refused automated access, so no pressure profiles were taken."
+    },
+    {
+      "data_id": "RAFFERTY2006_TABLE_3",
+      "description": "Black hole masses (measured, from sigma, from K-band), mass change, growth rate, Bondi ratio and Eddington ratio for 33 central galaxies (Table 3)",
+      "source": "Rafferty, McNamara, Nulsen & Wise 2006, ApJ 652, 216 (arXiv astro-ph/0605323v2); text extraction of Table 3 from the arXiv PDF",
+      "doi_or_url": "https://arxiv.org/pdf/astro-ph/0605323",
+      "retrieved": "2026-12-07",
+      "path": "docs/data/external/clusters/rafferty2006/rafferty2006_table_3.txt",
+      "sha256": "e6a1c2e3983a97468e3c973ea76c71a37126a5999fe4ec5e946d7e2cb097f03d",
+      "license": "Table values are factual data from a public paper; the PDF itself is not stored; cite Rafferty et al. 2006",
+      "visibility": "PUBLIC",
+      "note": "Same PDF as RAFFERTY2006_CAVITY_TABLES (author's permission 2026-12-07). pdftotext 4.00 -table lines 635-720 (includes two lines of page prose at the end). Used by wave JF1, a reproduction, not a Test Card; one data row (A85) was seen while reading the unit header."
     }
   ]
 }
