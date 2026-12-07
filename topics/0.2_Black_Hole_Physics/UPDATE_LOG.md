@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - CF1: how much of the cooling gas must the hole take?
+
+- Author: "Cold-feeding rate", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_cold_feeding.py`, `cf1_cold_feeding_rafferty.py`; claim C_HOLE_COLD_FEEDING_FRACTION (L1).
+- f = (5kT/(2 mu m_p c^2 eta))(P/L_cool), independent of system size; 1.3e-4 at 3 keV, eta 0.1, P = L_cool.
+- 20 Rafferty systems: median 1.3e-3 of the classical rate, at most 0.08; MS 0735.6+7421 highest (0.061 of the Table 2 rate).
+- Cold gas can pay every jet hot gas cannot; delivery (angular momentum) not modelled; not UET-distinct.
+
 ## 2026-12-07 - PT1: why does the gas regulate near t_cool/t_ff ~ 10?
 
 - Author: "Why t_cool/t_ff ~ 10", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_precipitation_threshold.py`; claim C_BLOB_CONDENSATION_THRESHOLD (L1).

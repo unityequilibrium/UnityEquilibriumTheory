@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1206,
+    "entries": 1207,
     "by_stream": {
       "book-history": 94,
       "operations": 157,
-      "research": 954,
+      "research": 955,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "5060bd42e940fccac6ddb027b63caa0d492688f909f7d73ab7b0903acfb7064c",
-      "entries": 10
+      "sha256": "02b7a6a0949f725d3eb0a7ddd4de832f388f82c7dd95f84f8c6eb6619ff3d14e",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -24596,9 +24596,29 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-wave-pt1-blob-condensation-threshold-t_coolt_ff",
       "start_line": 102,
-      "end_line": 111,
+      "end_line": 112,
       "title": "Topic 0.2 wave PT1: blob condensation threshold t_cool/t_ff",
-      "entry_sha256": "5fa837ad22c9d9698d1492d3a47f4320ed77cedb59ccb36a9052bc3ae60f63c7",
+      "entry_sha256": "64d7cd38b2f12d913edeac62c62600f0deed8d6d8384739ec7d5b951f9006e27",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-cf1-cold-feeding-fraction-of-the-cooling-gas",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-cf1-cold-feeding-fraction-of-the-cooling-gas",
+      "start_line": 113,
+      "end_line": 122,
+      "title": "Topic 0.2 wave CF1: cold-feeding fraction of the cooling gas",
+      "entry_sha256": "1ae956d824a93853d542a34dadf69a35b5993dbf4c6e708a87400b833bd1c738",
       "stream": "research",
       "areas": [
         "research-core"

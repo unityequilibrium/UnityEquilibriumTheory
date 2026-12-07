@@ -979,6 +979,15 @@
       "note": "Topic 0.2, author 2026-12-07 (why t_cool/t_ff ~ 10; calculate). Nearest theory: Pizzolato & Soker 2005; Singh & Sharma 2015 (reproduced); McCourt et al. 2012. New: the closed form in the terminal-drag limit. Local plane-parallel model; criteria and alpha_K are AI choices; spherical compression, magnetic tension, turbulence and conduction not modelled. Not UET-distinct."
     },
     {
+      "claim_id": "C_HOLE_COLD_FEEDING_FRACTION",
+      "statement": "To pay its measured cavity power at jet efficiency 0.1, a hole must swallow f = (5kT/(2 mu m_p c^2 eta))(P/L_cool) of the gas that cools: a median 1.3e-3 of the classical cooling rate and at most 0.08 in 20 Rafferty et al. 2006 systems (at most 0.061 of their Table 2 rate, MS 0735.6+7421), so cold gas can pay every jet that hot gas cannot.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_CF1_COLD_FEEDING"
+      ],
+      "note": "Topic 0.2, author 2026-12-07 (cold-feeding rate; calculate). Nearest theory: classical cooling flow; precipitation simulations (Sharma et al. 2012; Prasad et al. 2015) use 1e-3 to 5e-5. Reproduction of the field's budget applied per system; delivery (angular momentum) not modelled; temperature bracket and eta are AI or field choices. Not UET-distinct."
+    },
+    {
       "claim_id": "C_HOLE_FEEDBACK_MSIGMA",
       "statement": "In an isothermal bulge the gas weight is 4 f_g sigma^4 / G at every radius. A black-hole wind whose energy is radiated away (cooled) and whose push L/c alone reaches the gas gives d(R Rdot)/dt = 2 sigma^2 (M/M_sigma - 1) with M_sigma = f_g kappa sigma^4 / (pi G^2), about 3.1e8 M_sun at 200 km/s: below M_sigma the gas falls back, above it escapes. That wind passes 2 v/(eta c) of its power to the gas (about 2%) and burns the rest. An uncooled wind passes 2/3 as P dV, stores 1/3 as heat and drives gas out at every hole mass, so the sigma^4 threshold needs the cooled regime.",
       "level": "L1_CONSISTENT",
