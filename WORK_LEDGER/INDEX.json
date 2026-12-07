@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1227,
+    "entries": 1228,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 974,
+      "research": 975,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "bb20193970fa4223f2fb40e99178725ea6b9baab5bc73688066e0d2ae9adb3b1",
-      "entries": 31
+      "sha256": "c550ec0fb964da72844b0598c53dc429a5f68cff53cb96d8d79d2155c40ba9ce",
+      "entries": 32
     },
     {
       "path": "2026-08-14.md",
@@ -25016,12 +25016,32 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-wave-sl1-whole-system-ledger-of-hole-gas-and-stars",
       "start_line": 333,
-      "end_line": 342,
+      "end_line": 343,
       "title": "Topic 0.2 wave SL1: whole-system ledger of hole, gas and stars",
-      "entry_sha256": "2fe285454f247bc7ed79172cb461c040fc89dae1e4144c881f12adc0f8c72c9b",
+      "entry_sha256": "f92e3ffe6a07893489147cec13062ffd0cb2927780ca7925f8b60234b7bc67d8",
       "stream": "research",
       "areas": [
         "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-authors-choices-on-scraping-space-and-survival-recorded",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-authors-choices-on-scraping-space-and-survival-recorded",
+      "start_line": 344,
+      "end_line": 353,
+      "title": "Topic 0.2: author's choices on \"scraping space\" and survival recorded",
+      "entry_sha256": "7bc7c5ab2303c25c0e5925dcaef61d1dc8963862fc357f410d320f7da5fd5cc9",
+      "stream": "research",
+      "areas": [
+        "research-standards"
       ],
       "related_streams": [
         "research"
