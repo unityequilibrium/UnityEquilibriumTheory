@@ -1,0 +1,47 @@
+{
+ "n_systems": 20,
+ "rival_median_log_ratio": 1.0675195317563129,
+ "variants": [
+  {
+   "c_T": 1.0,
+   "c_Lambda": 1.0,
+   "median_x": 0.649458341767873,
+   "boot95_low": 0.4229644075592398,
+   "boot95_high": 1.1583799844183087,
+   "median_f": 0.4349021983212292,
+   "n_f_zero": 0,
+   "verdict": "PASS"
+  },
+  {
+   "c_T": 2.0,
+   "c_Lambda": 1.0,
+   "median_x": 0.21546701094059506,
+   "boot95_low": -0.13286731848543437,
+   "boot95_high": 0.42904649481349677,
+   "median_f": 0.2671588185366384,
+   "n_f_zero": 3,
+   "verdict": "PASS"
+  },
+  {
+   "c_T": 1.0,
+   "c_Lambda": 2.0,
+   "median_x": 0.7936570684651687,
+   "boot95_low": 0.5128036919349966,
+   "boot95_high": 1.3447424847013423,
+   "median_f": 0.5248112843005672,
+   "n_f_zero": 0,
+   "verdict": "PASS"
+  },
+  {
+   "c_T": 2.0,
+   "c_Lambda": 2.0,
+   "median_x": 0.5246613356860779,
+   "boot95_low": 0.2122752018415464,
+   "boot95_high": 0.874586214499893,
+   "median_f": 0.3837564775571623,
+   "n_f_zero": 0,
+   "verdict": "PASS"
+  }
+ ],
+ "outcome": "PASS"
+}

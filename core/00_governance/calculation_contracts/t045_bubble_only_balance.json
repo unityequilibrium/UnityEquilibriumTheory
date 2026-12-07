@@ -1,0 +1,253 @@
+{
+  "schema_version": "uet-calculation-contract-v1",
+  "contract_id": "CORE_T045_BUBBLE_ONLY_BALANCE_V1",
+  "profile": "PHYSICAL_COMPARISON",
+  "review": {
+    "status": "INCOMPLETE",
+    "reviewer": "agent:claude-t045",
+    "rationale": "Methodological contract for Test Card T045. The evidence decision lives in docs/standard. Cavity and cooling measurements are inherited from Rafferty et al. 2006.",
+    "coverage_evidence": [
+      "core/03_lanes/persistence/uet_bubble_heating.py"
+    ]
+  },
+  "question": "Does the measured cavity power reach the power that bubble-only (effervescent) heating needs to balance cooling inside r_cool?",
+  "output": {
+    "quantity": "median over systems of log10(P_cav,tot / L_cool) + log10(f)",
+    "unit": "dex",
+    "domain": "20 cool-core central galaxies with X-ray cavities (Rafferty et al. 2006)",
+    "accuracy": "Bootstrap 95% interval of the median; table errors not propagated.",
+    "claim_intent": "DIAGNOSTIC"
+  },
+  "model": {
+    "formula_ids": [
+      "UET_EH1_BUBBLE_HEATING"
+    ],
+    "assumptions": "Adiabatic relativistic cavities release 1 - (p_end/p_start)^(1/4) of their enthalpy; gas pressure at r_cool from t_cool = 7.7 Gyr.",
+    "approximation": "Prolate cavity volume; free-free cooling (x1 or x2); T(r_cool) = 1x or 2x central kT.",
+    "initial_boundary": "Cavities at their observed positions; steady balance.",
+    "drive_environment": "None.",
+    "parameters": "No fitting."
+  },
+  "data_policy": {
+    "uses_observations": true,
+    "calibration_ids": [],
+    "comparison_ids": [
+      "RAFFERTY2006_CAVITY_TABLES"
+    ],
+    "independent_validation": false,
+    "holdout_policy": "No holdout. Exposure SEEN_SUMMARY under Test Card T045 (CONSTRAINT); values read only after approval."
+  },
+  "observation": {
+    "system_partition": {
+      "role_mode": "RELATIONAL",
+      "accounting_component_id": "system_state",
+      "boundary": "Published cavity and cooling tables; no raw X-ray data.",
+      "systems": [
+        {
+          "id": "populations",
+          "state": "Hot gas and cavities in cluster cores",
+          "state_accounting": {
+            "kind": "INDEPENDENT",
+            "state_ids": [
+              "populations.state"
+            ],
+            "owner_ids": [],
+            "rule": "Each system with complete table entries is counted once; cavities summed by pV."
+          }
+        },
+        {
+          "id": "counts",
+          "state": "Chandra imaging and spectroscopy as reduced by Rafferty et al. 2006",
+          "state_accounting": {
+            "kind": "INDEPENDENT",
+            "state_ids": [
+              "counts.record"
+            ],
+            "owner_ids": [],
+            "rule": "Observer record only."
+          }
+        }
+      ],
+      "couplings": [
+        {
+          "id": "population_signal",
+          "source": "populations",
+          "target": "counts",
+          "kind": "SIGNAL",
+          "component_id": "propagation",
+          "map": "Measurement chain handled upstream"
+        },
+        {
+          "id": "population_detection",
+          "source": "populations",
+          "target": "counts",
+          "kind": "DETECTION",
+          "component_id": "detector",
+          "map": "Published values"
+        },
+        {
+          "id": "counts_backaction",
+          "source": "counts",
+          "target": "populations",
+          "kind": "BACKACTION",
+          "component_id": "detector",
+          "map": "No admitted backaction"
+        }
+      ],
+      "observables": [
+        {
+          "id": "outcome",
+          "detector_id": "counts",
+          "target_systems": [
+            "populations"
+          ],
+          "backaction_targets": [
+            "populations"
+          ],
+          "backaction_scope_reason": "The populations are the only assessed owner.",
+          "quantity": "median over systems of log10(P_cav,tot / L_cool) + log10(f)",
+          "readout_map": "P_cav,tot, L_cool from Table 2; a, b, pV from Table A1; central kT from Table A2",
+          "component_id": "detector"
+        }
+      ]
+    },
+    "source_state": "As described by Rafferty et al. 2006.",
+    "generated_trace": "X-ray photons; not a UET trace variable.",
+    "carrier": "Photons.",
+    "observer_state": "Published catalogue",
+    "readout": "Median over systems with bootstrap interval.",
+    "backaction": "None admitted.",
+    "frame": "Cluster rest frames (published)",
+    "time_convention": "Buoyancy ages as published",
+    "product_level": "published derived per-system and per-cavity quantities (not raw data)",
+    "corrections": [
+      {
+        "id": "selection_upstream",
+        "state": "APPLIED_UPSTREAM",
+        "evidence": "docs/data/external/clusters/rafferty2006/rafferty2006_tables_2_a1_a2.txt"
+      },
+      {
+        "id": "measurement_upstream",
+        "state": "APPLIED_UPSTREAM",
+        "evidence": "docs/data/external/clusters/rafferty2006/rafferty2006_tables_2_a1_a2.txt"
+      }
+    ]
+  },
+  "components": [
+    {
+      "id": "system_state",
+      "group": "system_state",
+      "disposition": "MODELED",
+      "reason": "Effervescent release fraction per cavity (EH1).",
+      "evidence": [
+        "docs/data/external/clusters/rafferty2006/rafferty2006_tables_2_a1_a2.txt",
+        "core/03_lanes/persistence/uet_bubble_heating.py"
+      ]
+    },
+    {
+      "id": "drive_environment",
+      "group": "drive_environment",
+      "disposition": "NOT_APPLICABLE",
+      "reason": "No external drive.",
+      "evidence": []
+    },
+    {
+      "id": "propagation",
+      "group": "propagation",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Applied upstream in the published tables (Rafferty et al. 2006); not recomputed here.",
+      "evidence": [
+        "docs/data/external/clusters/rafferty2006/rafferty2006_tables_2_a1_a2.txt"
+      ]
+    },
+    {
+      "id": "frame_time",
+      "group": "frame_time",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Applied upstream in the published tables (Rafferty et al. 2006); not recomputed here.",
+      "evidence": [
+        "docs/data/external/clusters/rafferty2006/rafferty2006_tables_2_a1_a2.txt"
+      ]
+    },
+    {
+      "id": "detector",
+      "group": "detector",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Applied upstream in the published tables (Rafferty et al. 2006); not recomputed here.",
+      "evidence": [
+        "docs/data/external/clusters/rafferty2006/rafferty2006_tables_2_a1_a2.txt"
+      ]
+    },
+    {
+      "id": "processing",
+      "group": "processing",
+      "disposition": "MODELED",
+      "reason": "Release fraction and median statistic as defined in the Test Card.",
+      "evidence": [
+        "core/03_lanes/persistence/t045_bubble_only_balance.py",
+        "core/03_lanes/persistence/uet_bubble_heating.py"
+      ]
+    },
+    {
+      "id": "numerics",
+      "group": "numerics",
+      "disposition": "MODELED",
+      "reason": "Closed forms; checked by physics tests (cooling-time identity, EH1 closed form).",
+      "evidence": [
+        "core/03_lanes/persistence/t045_bubble_only_balance.py"
+      ]
+    }
+  ],
+  "error_budget": {
+    "unit": "dex",
+    "numerical": "Closed forms; bootstrap 10,000 samples, seed 45.",
+    "approximation": "See the Test Card.",
+    "measurement": "Table errors not propagated.",
+    "systematic": "P_cav lower limit (shocks, ages); T(r_cool) and Lambda varied by 2; prolate volume.",
+    "omissions": "No measured pressure profiles (ACCEPT refused automated access).",
+    "dependence": "One sample, one analysis.",
+    "acceptance": "Outcome categories fixed in Test Card T045.",
+    "omission_limit": null
+  },
+  "identities": [
+    {
+      "path": "docs/data/external/clusters/rafferty2006/rafferty2006_tables_2_a1_a2.txt",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "ceb93a70c989de58fcd4f436dabe955ccdc82973e8527f11b67f1fd15328a19e",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/persistence/uet_bubble_heating.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "6da395b2f18d4ad71a7c3770a2035e7aa32a55b12f422b1fc39ec79b4f135114",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/persistence/t045_bubble_only_balance.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "172506bfae500580c21f2b39dc3ce521e2475d223317728b40c75fb2d452ded1",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/05_tests/physics/test_t045_bubble_balance.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "3a8d1c8acb05beabdb00e52cac7a12d00bffa31e40474df42bd185abe41031ec",
+      "availability": "REQUIRED"
+    }
+  ],
+  "entrypoints": [
+    "core/03_lanes/persistence/t045_bubble_only_balance.py",
+    "core/03_lanes/persistence/uet_bubble_heating.py"
+  ],
+  "evidence": [
+    "core/03_lanes/persistence/t045_bubble_only_balance.py",
+    "core/03_lanes/persistence/uet_bubble_heating.py",
+    "docs/data/external/clusters/rafferty2006/rafferty2006_tables_2_a1_a2.txt"
+  ],
+  "claim_boundary": "Methodological coverage of the T045 comparison only. The evidence level is set in docs/standard.",
+  "next_action": "Author decision on the claim level after the T045 run."
+}
