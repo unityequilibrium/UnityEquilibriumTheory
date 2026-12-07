@@ -1,0 +1,60 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SC1_SPHERICAL_COMPRESSION",
+  "claim_id": "C_COMPRESSION_THRESHOLD_FROM_CUTOFF",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "linear_efold_time_full_compression",
+      "value": 0.61,
+      "uncertainty": "r = 1, g = 2, alpha_K = 1.1, no cooling needed",
+      "unit": "t_ff"
+    },
+    {
+      "name": "plane_parallel_rcrit",
+      "value": 0.44,
+      "uncertainty": "same criterion, no compression",
+      "unit": "t_cool/t_ff"
+    },
+    {
+      "name": "rcrit_beta_0.0244_SS15",
+      "value": 10.9,
+      "uncertainty": "variants 5.7-50 (blob size dominates)",
+      "unit": "t_cool/t_ff"
+    },
+    {
+      "name": "rcrit_beta_1",
+      "value": 0.99,
+      "uncertainty": "variants 0.97-1.08",
+      "unit": "t_cool/t_ff"
+    },
+    {
+      "name": "rcrit_beta_3",
+      "value": 0.73,
+      "uncertainty": "variants 0.73-0.79",
+      "unit": "t_cool/t_ff"
+    },
+    {
+      "name": "beta_for_rcrit_10",
+      "value": 0.026,
+      "uncertainty": "variants 0.012-0.064",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "own_masses_swept_while_compressing_for_10",
+      "value": "16-86",
+      "uncertainty": "1/beta over the variants",
+      "unit": "blob masses"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_spherical_compression.py",
+    "commit": "414e7c4f78ea612f4407b60d441993945a8e8802"
+  },
+  "artifacts": [
+    "topics/0.2_Black_Hole_Physics/Result/sc1_spherical_compression_2026-12-07.json"
+  ],
+  "date": "2026-12-07",
+  "note": "Singh & Sharma 2015 compression term -2(1+delta)(v/r) exp(-beta M_encr/M) added to the PT1 blob in a power-law hydrostatic atmosphere (AI choices: g ~ r^-q with q = 1 or 0.5, free-free cooling, condensed = delta >= 1e4 before r = 0.05 r0, a0 = 50 pc at 10 kpc). Linear: compression alone is unstable for alpha_K < 10/3 at any t_cool/t_ff (their eq. 24), so the threshold is set by the cutoff. With their fitted beta = 0.0244 the model gives 10.9 (reproduces the field); with beta ~ 1, the value their own motivation gives, about 1, the plane-parallel order. So in this model the number 10 is put in through beta, not derived from compression. Inference only: the simulations' 10 needs over-densities coherent over tens of their own masses (shells, or magnetic suppression of mixing). Not UET-distinct."
+}

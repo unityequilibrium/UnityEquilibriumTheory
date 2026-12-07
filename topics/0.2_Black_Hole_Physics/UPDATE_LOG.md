@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-07 - SC1: does spherical compression give the 10?
+
+- Author: "Spherical compression", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_spherical_compression.py`, `sc1_spherical_compression_scan.py`; claim C_COMPRESSION_THRESHOLD_FROM_CUTOFF (L1).
+- Compression alone is unstable at any t_cool/t_ff; the threshold is set by the cutoff beta.
+- Fitted beta 0.0244 gives 10.9 (reproduces the field); beta ~ 1 (the source's own reason) gives ~1; 10 needs compression through 16-86 blob masses.
+- So the 10 is put in, not derived, in the one-blob model. Not UET-distinct.
+
 ## 2026-12-07 - T046 run: INCONCLUSIVE
 
 - Author approved T046; one run. Both nuclei are upper limits (Russell et al. 2013).

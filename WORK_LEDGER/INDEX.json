@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 100,
-    "entries": 1216,
+    "entries": 1217,
     "by_stream": {
       "book-history": 94,
       "operations": 157,
-      "research": 964,
+      "research": 965,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -515,8 +515,8 @@
     },
     {
       "path": "2026/2026-12-07.md",
-      "sha256": "3c722b06df72465138be46d9d60c616abc84c331c1f8dee520f9e64797f992a5",
-      "entries": 20
+      "sha256": "b608e45c119bb8e33ce0a87b98ae6ed853aec5a9ab14e43b5270f5192eeac6f8",
+      "entries": 21
     },
     {
       "path": "2026-08-14.md",
@@ -24796,9 +24796,29 @@
       "source": "2026/2026-12-07.md",
       "anchor": "topic-02-chandra-source-catalog-search-for-the-spin-store-pair",
       "start_line": 212,
-      "end_line": 221,
+      "end_line": 222,
       "title": "Topic 0.2 Chandra Source Catalog search for the spin-store pair",
-      "entry_sha256": "74e687f8566e9d703db36b151ae8bb3b177d990e0fb036bd11756ebbf25a0423",
+      "entry_sha256": "4668f1165e4c28767a40117da56427a1dbf49b881e87ac25959de42baf627407",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-sc1-spherical-compression-and-the-threshold-10",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-sc1-spherical-compression-and-the-threshold-10",
+      "start_line": 223,
+      "end_line": 232,
+      "title": "Topic 0.2 wave SC1: spherical compression and the threshold 10",
+      "entry_sha256": "c09f149892133e811ad9af1dccf5d788a2725ed1052db4cad5cc51a5d9abece6",
       "stream": "research",
       "areas": [
         "research-core"
