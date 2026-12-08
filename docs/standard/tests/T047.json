@@ -1,7 +1,7 @@
 {
   "schema": "uet-test-card-v2",
   "test_id": "T047",
-  "status": "DRAFT",
+  "status": "APPROVED",
   "claim_id": "C_STAR_SHARE_BELOW_LIFTED_SHARE",
   "theory_card": {
     "card_id": "UET_PARENT",
@@ -41,5 +41,10 @@
   "pass_criterion": "N_over = 0 among at least 6 parsed clusters.",
   "fail_criterion": "N_over >= 2 among at least 6 parsed clusters. INCONCLUSIVE if N_over = 1 or fewer than 6 clusters parse. Reported but not judged: largest d_i, and the number of clusters with Mdot_out,i / Mdot_cool,i > 0.625 (eta_lift > 1 in CV1).",
   "drafted_by": "claude",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-09",
+    "role": "AUTHOR"
+  },
   "note": "Brief: topics/0.2_Black_Hole_Physics/Doc/PROPOSAL_SF1_STAR_CEILING_PER_SYSTEM_2026-12-08.md. CONSTRAINT card, labelled a consistency check: the rival (precipitation in place without uplift, Voit et al. 2015; Gaspari et al. 2013) allows any SFR and cannot fail, and the field's uplift picture implies the same bound, so the card is not UET-distinct. Disclosure, not blind: (1) Kirkpatrick & McNamara state at sample level that their hot outflow rates 'are comparable to or exceed' BCG star formation rates, so PASS is the expected outcome and a PASS adds a per-cluster check with errors, little more; (2) the McDonald abstract gives s median 1.4 % with 0.52 dex scatter; (3) a git whitespace check printed four McDonald rows unmasked (MS 1455.0+2232, H1821+643, IRAS 09104+4109, RXJ1532.9+3021), none in the card sample. Values of the 13 card clusters not read. Known weak points: the outflow rate depends on the assumed travel speed (a faster launch would raise it); SFR (1e7-1e8 yr) and outflow (about 1e8 yr) average over different times; Perseus is in McDonald's bright-central-AGN table. A FAIL hits the mapping 'only lifted gas forms stars' (stars could form from gas that condenses without uplift, or from old galaxy gas), or the outflow-rate model; not the core equation."
 }
