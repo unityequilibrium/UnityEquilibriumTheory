@@ -1069,6 +1069,15 @@
       "note": "Wave SL1, topic 0.2; survival defined by the author as the whole system with per-member ledgers. One zone, steady loop, star yields and spin store are AI choices, scanned. Not UET-distinct."
     },
     {
+      "claim_id": "C_STARS_LOWER_THE_FLOOR",
+      "statement": "When the condensate of the hole-feedback loop feeds stars (share s of the cooling rate) as well as the hole (f), the condensing share becomes s + f and the steady floor t_cool/t_ff falls (median factor 0.73 for s = 1 %, from ~15 to ~10 for UP1-sized lifts); at an observed floor the loop bounds the star share by s < 5/8 eta - f but allows it over two decades (0.4-42 % at a floor of 10).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SF1_STAR_SPLIT"
+      ],
+      "note": "Wave SF1, topic 0.2; follows the brief PROPOSAL_SF1 (no card on s as an input). Split ratio, lift spreads and drag cases are AI choices, scanned. No star data used. Not UET-distinct."
+    },
+    {
       "claim_id": "C_HOLE_COLD_FEEDING_FRACTION",
       "statement": "To pay its measured cavity power at jet efficiency 0.1, a hole must swallow f = (5kT/(2 mu m_p c^2 eta))(P/L_cool) of the gas that cools: a median 1.3e-3 of the classical cooling rate and at most 0.08 in 20 Rafferty et al. 2006 systems (at most 0.061 of their Table 2 rate, MS 0735.6+7421), so cold gas can pay every jet that hot gas cannot.",
       "level": "L1_CONSISTENT",

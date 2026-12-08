@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-08 - SF1: the loop with stars
+
+- Brief PROPOSAL_SF1 found no card on s (an SL1 input from the field); author: "อธิบาย SF1 ก่อน", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_star_split.py`, `sf1_star_split_scan.py`; claim C_STARS_LOWER_THE_FLOOR (L1).
+- Condensing share becomes s + f; at s = 1 % the floor falls by a median 0.73 (15 -> 10), at 3 % by 0.55; stability carries over.
+- Ceiling s < 5/8 eta - f (6 % at eta = 0.1). At a floor of 10 the allowed s spans 0.4-42 % (median 3.9 %; base case 1.7 %).
+- The loop bounds s but does not fix it. Not UET-distinct.
+
 ## 2026-12-07 - SL1: does the hole make the whole system last longer?
 
 - Author defined survival as the whole system with per-member ledgers, then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_system_ledger.py`, `sl1_system_ledger_scan.py`; claim C_HOLE_BUYS_TIME_NOT_ENERGY (L1).

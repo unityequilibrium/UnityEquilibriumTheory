@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 101,
-    "entries": 1231,
+    "entries": 1232,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 978,
+      "research": 979,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -520,8 +520,8 @@
     },
     {
       "path": "2026/2026-12-08.md",
-      "sha256": "28c9f7a28b547b9e0562d76a2fda6ef95ae56665eb053166b6623da908958b69",
-      "entries": 3
+      "sha256": "7a20d38ae37b349bd5a5ac460447b093ffd0f27fd6e705a766b76d3ed3c6f08c",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -25101,9 +25101,29 @@
       "source": "2026/2026-12-08.md",
       "anchor": "topic-02-question-brief-for-residual-star-formation-s-no-card",
       "start_line": 25,
-      "end_line": 34,
+      "end_line": 35,
       "title": "Topic 0.2: question brief for residual star formation s (no card)",
-      "entry_sha256": "7d4d23ceeacf4a748a7237f3d0fa9aa0871fde2ee3a91c5840b5092398794c55",
+      "entry_sha256": "04230ba6ccf1019d4e671094eba0b8b1da3e1f1757dff5c03ccf602ae4bbb3cb",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-08",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-08.md#topic-02-wave-sf1-the-loop-with-stars",
+      "source": "2026/2026-12-08.md",
+      "anchor": "topic-02-wave-sf1-the-loop-with-stars",
+      "start_line": 36,
+      "end_line": 45,
+      "title": "Topic 0.2: wave SF1, the loop with stars",
+      "entry_sha256": "ba765d255295e1987eaee0c01d791a07a177583d59e0c11bc6aaec2ac93b14c1",
       "stream": "research",
       "areas": [
         "research-core"
