@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 101,
-    "entries": 1232,
+    "entries": 1233,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 979,
+      "research": 980,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -520,8 +520,8 @@
     },
     {
       "path": "2026/2026-12-08.md",
-      "sha256": "7a20d38ae37b349bd5a5ac460447b093ffd0f27fd6e705a766b76d3ed3c6f08c",
-      "entries": 4
+      "sha256": "ddca2dbc3666fd8df19b848ac62d6db336c61d4358b9d7211421d02059eb8ab7",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -25121,9 +25121,29 @@
       "source": "2026/2026-12-08.md",
       "anchor": "topic-02-wave-sf1-the-loop-with-stars",
       "start_line": 36,
-      "end_line": 45,
+      "end_line": 46,
       "title": "Topic 0.2: wave SF1, the loop with stars",
-      "entry_sha256": "ba765d255295e1987eaee0c01d791a07a177583d59e0c11bc6aaec2ac93b14c1",
+      "entry_sha256": "15d9ae4ae9825d87692e5d504af0e60e005785e731493c67f54da4f9cd9cf48f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-08",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-08.md#topic-02-question-brief-for-the-star-share-ceiling-card",
+      "source": "2026/2026-12-08.md",
+      "anchor": "topic-02-question-brief-for-the-star-share-ceiling-card",
+      "start_line": 47,
+      "end_line": 56,
+      "title": "Topic 0.2: question brief for the star-share ceiling card",
+      "entry_sha256": "61d00ceb3c565024e8b3564832ae76d63a12413f6d1cc2319204acadb6730fce",
       "stream": "research",
       "areas": [
         "research-core"
