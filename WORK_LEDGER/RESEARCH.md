@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 975. Counts describe records, not accomplishments.
+Indexed entries: 976. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-08 | [Topic 0.2: physics term for the author's "scraping space"](2026/2026-12-08.md#topic-02-physics-term-for-the-authors-scraping-space) (L3) | research-standards | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2: author's choices on "scraping space" and survival recorded](2026/2026-12-07.md#topic-02-authors-choices-on-scraping-space-and-survival-recorded) (L344) | research-standards | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 wave SL1: whole-system ledger of hole, gas and stars](2026/2026-12-07.md#topic-02-wave-sl1-whole-system-ledger-of-hole-gas-and-stars) (L333) | research-core | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2 wave CV1: the hole's cavities as a store in the loop](2026/2026-12-07.md#topic-02-wave-cv1-the-holes-cavities-as-a-store-in-the-loop) (L322) | research-core | explicit_stream_and_area |

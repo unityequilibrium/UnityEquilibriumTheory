@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 100,
-    "entries": 1228,
+    "sources": 101,
+    "entries": 1229,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 975,
+      "research": 976,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -517,6 +517,11 @@
       "path": "2026/2026-12-07.md",
       "sha256": "c550ec0fb964da72844b0598c53dc429a5f68cff53cb96d8d79d2155c40ba9ce",
       "entries": 32
+    },
+    {
+      "path": "2026/2026-12-08.md",
+      "sha256": "8df523a0aff5de9d3fd019a7cb34ccf6f2fe058787cfff41aa438c854ae0bc32",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -25049,6 +25054,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-08.md#topic-02-physics-term-for-the-authors-scraping-space",
+      "source": "2026/2026-12-08.md",
+      "anchor": "topic-02-physics-term-for-the-authors-scraping-space",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Topic 0.2: physics term for the author's \"scraping space\"",
+      "entry_sha256": "fbeb0a889117b58340fc0aeda505318386b69a636f8dbbbe330da98976a2a044",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-08",
       "legacy_root_path": false
     },
     {

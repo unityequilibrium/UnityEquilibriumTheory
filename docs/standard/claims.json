@@ -1052,7 +1052,7 @@
     },
     {
       "claim_id": "C_CAVITIES_CLOSE_THE_LOOP",
-      "statement": "Written as a store in the hole-cluster loop, the cavities a black hole carves in hot gas (the author's 'scraping space') set both the loop's delay (rise plus fall, 0.13-0.56 cooling time at t_cool/t_ff = 10) and the share of cooling gas lifted (5/8 of it displaced for relativistic cavities), so one act heats the gas and sets which part condenses; with UP1's drag model the loop then holds a steady floor near t_cool/t_ff = 10-20 if lifted gas is strongly coupled and cavities rise at least 2.2 times their launch radius.",
+      "statement": "Written as a store in the hole-cluster loop, the cavities a black hole's jets inflate by displacing the hot gas (pV work; the author's metaphor 'scraping space') set both the loop's delay (rise plus fall, 0.13-0.56 cooling time at t_cool/t_ff = 10) and the share of cooling gas lifted (5/8 of it displaced for relativistic cavities), so one act heats the gas and sets which part condenses; with UP1's drag model the loop then holds a steady floor near t_cool/t_ff = 10-20 if lifted gas is strongly coupled and cavities rise at least 2.2 times their launch radius.",
       "level": "L1_CONSISTENT",
       "evidence": [
         "R_CV1_CAVITY_LOOP"
