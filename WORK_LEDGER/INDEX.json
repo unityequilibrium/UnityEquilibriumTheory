@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1238,
+    "entries": 1239,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 985,
+      "research": 986,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "f8b295248cf8482ac02a7fbb894c7a504f2225e892f150a83d9184c125da6ade",
-      "entries": 2
+      "sha256": "034d30889dab254b8a6f0dc6e07c7a581612229e46b3cddf8c5576ceecfb6796",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -25246,9 +25246,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-02-t047-approved-and-run-pass",
       "start_line": 14,
-      "end_line": 23,
+      "end_line": 24,
       "title": "Topic 0.2: T047 approved and run (PASS)",
-      "entry_sha256": "ce684ef732ecc62219c19615f40d8ae123622054ca766ede893a8772cce82722",
+      "entry_sha256": "bb0adcc26e6f5ffef20fc86c7754058670f24d43216ef65ba0a21c60f1ad93a7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-02-c_star_share_below_lifted_share-raised-to-l2",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-02-c_star_share_below_lifted_share-raised-to-l2",
+      "start_line": 25,
+      "end_line": 34,
+      "title": "Topic 0.2: C_STAR_SHARE_BELOW_LIFTED_SHARE raised to L2",
+      "entry_sha256": "1b48d345701e3402ffbdd74d7b49919f6e17195cd82017df266fa7936959f751",
       "stream": "research",
       "areas": [
         "research-core"

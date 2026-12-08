@@ -1,5 +1,9 @@
 # Topic 0.2 update log
 
+## 2026-12-09 - C_STAR_SHARE_BELOW_LIFTED_SHARE raised to L2
+
+- Author: "ยกเป็น L2" (chat). Approval recorded on R_T047_STAR_SHARE_CEILING with the limits: Perseus close (1.4 sigma, AGN-table SFR), A133 above CV1's bound, expected outcome, not UET-distinct.
+
 ## 2026-12-09 - T047 run: PASS
 
 - Author: "อนุมัติ T047"; one run. Result R_T047_STAR_SHARE_CEILING; claim stays L0 until the author decides on L2.

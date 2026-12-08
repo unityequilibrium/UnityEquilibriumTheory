@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 985. Counts describe records, not accomplishments.
+Indexed entries: 986. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-09 | [Topic 0.2: C_STAR_SHARE_BELOW_LIFTED_SHARE raised to L2](2026/2026-12-09.md#topic-02-c_star_share_below_lifted_share-raised-to-l2) (L25) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.2: T047 approved and run (PASS)](2026/2026-12-09.md#topic-02-t047-approved-and-run-pass) (L14) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.2: Test Card T047 drafted (star share below lifted share, per cluster)](2026/2026-12-09.md#topic-02-test-card-t047-drafted-star-share-below-lifted-share-per-cluster) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-08 | [Topic 0.2: data intake for the per-cluster star-share card](2026/2026-12-08.md#topic-02-data-intake-for-the-per-cluster-star-share-card) (L80) | research-core | explicit_stream_and_area |

@@ -1080,11 +1080,11 @@
     {
       "claim_id": "C_STAR_SHARE_BELOW_LIFTED_SHARE",
       "statement": "Hypothesis: in each cooling-fed cool-core cluster the central star formation rate stays below the rate at which cavities lift hot gas, less the black hole's take (SFR_i < Mdot_out,i - f Mdot_cool,i, f = 2.648e-3), because in the SF1 loop stars form only from lifted gas that condenses.",
-      "level": "L0_SPECULATIVE",
+      "level": "L2_CONFRONTED",
       "evidence": [
         "R_T047_STAR_SHARE_CEILING"
       ],
-      "note": "Test Card T047 PASS (2026-12-09): 0 of 13 clusters above the line by more than 2 sigma; Perseus +0.51 dex (1.4 sigma), A1835 -0.15 dex. A133 lifted share 0.80 > 0.625 (reported). Expected outcome, disclosed. Brief topics/0.2_Black_Hole_Physics/Doc/PROPOSAL_SF1_STAR_CEILING_PER_SYSTEM_2026-12-08.md. Mapping AI_FROM_FIELD. Not UET-distinct. Stays L0 until the author decides on L2."
+      "note": "Test Card T047 PASS (2026-12-09): 0 of 13 clusters above the line by more than 2 sigma; Perseus +0.51 dex (1.4 sigma), A1835 -0.15 dex. A133 lifted share 0.80 > 0.625 (reported). Expected outcome, disclosed. Brief topics/0.2_Black_Hole_Physics/Doc/PROPOSAL_SF1_STAR_CEILING_PER_SYSTEM_2026-12-08.md. Mapping AI_FROM_FIELD. Not UET-distinct. L2 approved by the author in chat on 2026-12-09."
     },
     {
       "claim_id": "C_HOLE_COLD_FEEDING_FRACTION",
