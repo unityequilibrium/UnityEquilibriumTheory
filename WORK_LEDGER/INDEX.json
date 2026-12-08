@@ -5,10 +5,10 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 93,
-    "entries": 1091,
+    "entries": 1092,
     "by_stream": {
       "book-history": 94,
-      "operations": 155,
+      "operations": 156,
       "research": 841,
       "review": 1
     },
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "292a85220d4240bc55fbaa358511f001496e9056cd8a3ba53ee4bf7bf2e6d52a",
-      "entries": 19
+      "sha256": "c0035ca6e0369fc37f2397979139d1638b03028cff34f1e9ddf50d05409fcd6d",
+      "entries": 20
     },
     {
       "path": "2026-08-14.md",
@@ -22261,15 +22261,35 @@
       "source": "2026/2026-11-30.md",
       "anchor": "wave-en1-topic-01-entropy-assumptions-that-add-a-pull-l1-claim",
       "start_line": 183,
-      "end_line": 191,
+      "end_line": 192,
       "title": "Wave EN1 (topic 0.1): entropy assumptions that add a pull (L1 claim)",
-      "entry_sha256": "0989eae1974ed3db47e216e714122de09e8514d21578230e8a641a2eb3f351e2",
+      "entry_sha256": "52c494d4f6194dd46c0ac0236dfe6b92627bd981c0dd9fb359a289a2db6c923f",
       "stream": "research",
       "areas": [
         "research-core"
       ],
       "related_streams": [
         "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#correct-the-labels-of-the-data-restored-in-pr-108",
+      "source": "2026/2026-11-30.md",
+      "anchor": "correct-the-labels-of-the-data-restored-in-pr-108",
+      "start_line": 193,
+      "end_line": 201,
+      "title": "Correct the labels of the data restored in PR #108",
+      "entry_sha256": "25a8c3d91efd2980528f790795f3d59854f4d1d32d1b090856a80e4acb20bbab",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],
