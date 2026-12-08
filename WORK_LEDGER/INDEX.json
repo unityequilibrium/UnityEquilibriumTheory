@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 101,
-    "entries": 1233,
+    "entries": 1234,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 980,
+      "research": 981,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -520,8 +520,8 @@
     },
     {
       "path": "2026/2026-12-08.md",
-      "sha256": "ddca2dbc3666fd8df19b848ac62d6db336c61d4358b9d7211421d02059eb8ab7",
-      "entries": 5
+      "sha256": "12731acf227c6bea3a5b69f1a6caea181214a22f69e51ed47ae0a03608d20310",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -25141,9 +25141,29 @@
       "source": "2026/2026-12-08.md",
       "anchor": "topic-02-question-brief-for-the-star-share-ceiling-card",
       "start_line": 47,
-      "end_line": 56,
+      "end_line": 57,
       "title": "Topic 0.2: question brief for the star-share ceiling card",
-      "entry_sha256": "61d00ceb3c565024e8b3564832ae76d63a12413f6d1cc2319204acadb6730fce",
+      "entry_sha256": "32d1907c6c2866fb63fa763f1c9327b5faed076e767b1d8858e5205ba47fd870",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-08",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-08.md#topic-02-field-map-of-how-much-gas-cavities-lift-eta_lift",
+      "source": "2026/2026-12-08.md",
+      "anchor": "topic-02-field-map-of-how-much-gas-cavities-lift-eta_lift",
+      "start_line": 58,
+      "end_line": 67,
+      "title": "Topic 0.2: field map of how much gas cavities lift (eta_lift)",
+      "entry_sha256": "529a85bb57a2553cfd270de48b244425a6320772b4d334fd62c6d35c2c60b1c4",
       "stream": "research",
       "areas": [
         "research-core"
