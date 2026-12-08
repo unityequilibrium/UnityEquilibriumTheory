@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 981. Counts describe records, not accomplishments.
+Indexed entries: 982. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-08 | [Topic 0.2: per-cluster brief for the star-share ceiling card](2026/2026-12-08.md#topic-02-per-cluster-brief-for-the-star-share-ceiling-card) (L69) | research-core | explicit_stream_and_area |
 | 2026-12-08 | [Topic 0.2: field map of how much gas cavities lift (eta_lift)](2026/2026-12-08.md#topic-02-field-map-of-how-much-gas-cavities-lift-eta_lift) (L58) | research-core | explicit_stream_and_area |
 | 2026-12-08 | [Topic 0.2: question brief for the star-share ceiling card](2026/2026-12-08.md#topic-02-question-brief-for-the-star-share-ceiling-card) (L47) | research-core | explicit_stream_and_area |
 | 2026-12-08 | [Topic 0.2: wave SF1, the loop with stars](2026/2026-12-08.md#topic-02-wave-sf1-the-loop-with-stars) (L36) | research-core | explicit_stream_and_area |

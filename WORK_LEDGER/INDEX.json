@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 101,
-    "entries": 1234,
+    "entries": 1235,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 981,
+      "research": 982,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -520,8 +520,8 @@
     },
     {
       "path": "2026/2026-12-08.md",
-      "sha256": "12731acf227c6bea3a5b69f1a6caea181214a22f69e51ed47ae0a03608d20310",
-      "entries": 6
+      "sha256": "7eb84c9e5db6ed8b95e702b4dc369ac911e434dc27097404ec9b1cf84f629430",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -25161,9 +25161,29 @@
       "source": "2026/2026-12-08.md",
       "anchor": "topic-02-field-map-of-how-much-gas-cavities-lift-eta_lift",
       "start_line": 58,
-      "end_line": 67,
+      "end_line": 68,
       "title": "Topic 0.2: field map of how much gas cavities lift (eta_lift)",
-      "entry_sha256": "529a85bb57a2553cfd270de48b244425a6320772b4d334fd62c6d35c2c60b1c4",
+      "entry_sha256": "45a405ba6a531e95fcf8952339b565b4a0af201581497126cce18ceed8de33b1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-08",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-08.md#topic-02-per-cluster-brief-for-the-star-share-ceiling-card",
+      "source": "2026/2026-12-08.md",
+      "anchor": "topic-02-per-cluster-brief-for-the-star-share-ceiling-card",
+      "start_line": 69,
+      "end_line": 78,
+      "title": "Topic 0.2: per-cluster brief for the star-share ceiling card",
+      "entry_sha256": "8ac363d4c54c180737c0db5ea2c697890fce07d9c3e4ce00881f8cdaab50d2f9",
       "stream": "research",
       "areas": [
         "research-core"
