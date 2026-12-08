@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1237,
+    "entries": 1238,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 984,
+      "research": 985,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "cfe2d2937df3bd63f2aa4be7dda183c7d5dd8effb41b8ead8068627723c2174b",
-      "entries": 1
+      "sha256": "f8b295248cf8482ac02a7fbb894c7a504f2225e892f150a83d9184c125da6ade",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -25226,9 +25226,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-02-test-card-t047-drafted-star-share-below-lifted-share-per-cluster",
       "start_line": 3,
-      "end_line": 12,
+      "end_line": 13,
       "title": "Topic 0.2: Test Card T047 drafted (star share below lifted share, per cluster)",
-      "entry_sha256": "16c6a107af3b69e418a2eafa19b45fcdff1714868d779bfb7114326594d99ebd",
+      "entry_sha256": "ae2baec9d20468a7a593c8b137dc09b523daa9e790081de338b54a17a62a1520",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-02-t047-approved-and-run-pass",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-02-t047-approved-and-run-pass",
+      "start_line": 14,
+      "end_line": 23,
+      "title": "Topic 0.2: T047 approved and run (PASS)",
+      "entry_sha256": "ce684ef732ecc62219c19615f40d8ae123622054ca766ede893a8772cce82722",
       "stream": "research",
       "areas": [
         "research-core"

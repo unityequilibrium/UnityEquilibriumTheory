@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-09 - T047 run: PASS
+
+- Author: "อนุมัติ T047"; one run. Result R_T047_STAR_SHARE_CEILING; claim stays L0 until the author decides on L2.
+- 0 of 13 clusters above SFR < Mdot_out - f Mdot_cool by 2 sigma. Perseus +0.51 dex (1.4 sigma, AGN-table SFR), A1835 -0.15; others 0.56-2.32 dex below.
+- Reported: A133's lifted share 0.80 tops CV1's 0.625 (cooling rates differ between papers).
+- Expected (source says outflows match or exceed BCG star formation). Not UET-distinct.
+
 ## 2026-12-09 - T047 drafted: per cluster, stars below the lifted gas?
 
 - Author: "ร่างการ์ดเลย". Card `docs/standard/tests/T047.json` (DRAFT, CONSTRAINT), claim C_STAR_SHARE_BELOW_LIFTED_SHARE (L0), script `core/03_lanes/persistence/t047_star_share_ceiling.py`.
