@@ -12,7 +12,7 @@
 
 มีสามสำนักหลัก: halo ของสสารมืดใน ΛCDM (เช่น NFW), MOND ที่มีค่าความเร่ง a₀ และความสัมพันธ์ radial acceleration relation (McGaugh et al. 2016) ที่ข้อมูลตามได้แน่นมาก และสสารมืดแบบคลื่น (fuzzy dark matter) ข้อมูลหลักคือ SPARC 175 ดาราจักร
 
-(AI สรุปจากความรู้ทั่วไป ยังไม่ได้ทำ field map ตาม §16.1 ต้องตรวจแหล่งอ้างอิงก่อนใช้)
+แผนที่สาขา (2026-11-30): [LITERATURE_MAP_GALAXY_ROTATION](Doc/LITERATURE_MAP_GALAXY_ROTATION_2026-11-30.md)
 
 ## คำอธิบายของผู้เขียน
 

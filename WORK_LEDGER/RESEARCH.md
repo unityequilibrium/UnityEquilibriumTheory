@@ -6,7 +6,7 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 986. Counts describe records, not accomplishments.
+Indexed entries: 989. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
@@ -150,12 +150,15 @@ Indexed entries: 986. Counts describe records, not accomplishments.
 | 2026-12-01 | [R2B (topic 0.14): how fast should an occupant eat its house](2026/2026-12-01.md#r2b-topic-014-how-fast-should-an-occupant-eat-its-house) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R2 (topic 0.14): nested systems, what the field has already written](2026/2026-12-01.md#r2-topic-014-nested-systems-what-the-field-has-already-written) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-01 | [R3 second part (topic 0.26): mass step sets the size of the age correction](2026/2026-12-01.md#r3-second-part-topic-026-mass-step-sets-the-size-of-the-age-correction) (L3) | research-core | explicit_stream_and_area |
-| 2026-11-30 | [R3 first part (topic 0.26): supernova age correction and the delay law](2026/2026-11-30.md#r3-first-part-topic-026-supernova-age-correction-and-the-delay-law) (L243) | research-core | explicit_stream_and_area |
-| 2026-11-30 | [R1 (topic 0.26): which "now" is the universe averaged over](2026/2026-11-30.md#r1-topic-026-which-now-is-the-universe-averaged-over) (L233) | research-core | explicit_stream_and_area |
-| 2026-11-30 | [Research direction page, draft 2 (draft 1 was wrong)](2026/2026-11-30.md#research-direction-page-draft-2-draft-1-was-wrong) (L223) | research-standards | explicit_stream_and_area |
-| 2026-11-30 | [Topic 0.1: which premises create the galaxy rotation problem](2026/2026-11-30.md#topic-01-which-premises-create-the-galaxy-rotation-problem) (L213) | research-core | explicit_stream_and_area |
-| 2026-11-30 | [One-page draft of the main logic](2026/2026-11-30.md#one-page-draft-of-the-main-logic) (L203) | research-standards | explicit_stream_and_area |
-| 2026-11-30 | [AGENTS.md: physics before mathematics; commit often, PRs rarely](2026/2026-11-30.md#agentsmd-physics-before-mathematics-commit-often-prs-rarely) (L193) | research-standards | explicit_stream_and_area |
+| 2026-11-30 | [R3 first part (topic 0.26): supernova age correction and the delay law](2026/2026-11-30.md#r3-first-part-topic-026-supernova-age-correction-and-the-delay-law) (L273) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [R1 (topic 0.26): which "now" is the universe averaged over](2026/2026-11-30.md#r1-topic-026-which-now-is-the-universe-averaged-over) (L263) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Research direction page, draft 2 (draft 1 was wrong)](2026/2026-11-30.md#research-direction-page-draft-2-draft-1-was-wrong) (L253) | research-standards | explicit_stream_and_area |
+| 2026-11-30 | [Topic 0.1: which premises create the galaxy rotation problem](2026/2026-11-30.md#topic-01-which-premises-create-the-galaxy-rotation-problem) (L243) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [One-page draft of the main logic](2026/2026-11-30.md#one-page-draft-of-the-main-logic) (L233) | research-standards | explicit_stream_and_area |
+| 2026-11-30 | [AGENTS.md: physics before mathematics; commit often, PRs rarely](2026/2026-11-30.md#agentsmd-physics-before-mathematics-commit-often-prs-rarely) (L223) | research-standards | explicit_stream_and_area |
+| 2026-11-30 | [Wave EN1 (topic 0.1): entropy assumptions that add a pull (L1 claim)](2026/2026-11-30.md#wave-en1-topic-01-entropy-assumptions-that-add-a-pull-l1-claim) (L203) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Wave GT1 (topic 0.1): energy budget of the trace a galaxy writes (L1 claim)](2026/2026-11-30.md#wave-gt1-topic-01-energy-budget-of-the-trace-a-galaxy-writes-l1-claim) (L193) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Topic 0.1 field map, and correction of the data restored in PR #108](2026/2026-11-30.md#topic-01-field-map-and-correction-of-the-data-restored-in-pr-108) (L183) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Nine waves registered at L1 (BH2, SC1, KV1, NM1, NL1, RP1, EQ1, GF1, AG1)](2026/2026-11-30.md#nine-waves-registered-at-l1-bh2-sc1-kv1-nm1-nl1-rp1-eq1-gf1-ag1) (L173) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Waves BH2, SC1, KV1, NM1, NL1: code and tests only, not registered](2026/2026-11-30.md#waves-bh2-sc1-kv1-nm1-nl1-code-and-tests-only-not-registered) (L163) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Topic 0.2: field map and wave BH1 (an orbit and its black hole)](2026/2026-11-30.md#topic-02-field-map-and-wave-bh1-an-orbit-and-its-black-hole) (L153) | research-core | explicit_stream_and_area |

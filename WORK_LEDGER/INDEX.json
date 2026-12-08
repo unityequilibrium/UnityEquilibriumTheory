@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1239,
+    "entries": 1242,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 986,
+      "research": 989,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,8 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "23492d4df941ac853a64be1317d8b82d9cd47d76659ee330de256a254a6cb3ac",
-      "entries": 25
+      "sha256": "80b5edf2d1830f2db3ce347d87c11abb428ca9df81da7fc8f765caf94a6e19b7",
+      "entries": 28
     },
     {
       "path": "2026/2026-12-01.md",
@@ -22302,11 +22302,71 @@
       "legacy_root_path": false
     },
     {
+      "id": "2026/2026-11-30.md#topic-01-field-map-and-correction-of-the-data-restored-in-pr-108",
+      "source": "2026/2026-11-30.md",
+      "anchor": "topic-01-field-map-and-correction-of-the-data-restored-in-pr-108",
+      "start_line": 183,
+      "end_line": 192,
+      "title": "Topic 0.1 field map, and correction of the data restored in PR #108",
+      "entry_sha256": "371ddaa1541ee40125accc0f322d591fe456fd9a6140d346a6c93d51a4c5f44d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#wave-gt1-topic-01-energy-budget-of-the-trace-a-galaxy-writes-l1-claim",
+      "source": "2026/2026-11-30.md",
+      "anchor": "wave-gt1-topic-01-energy-budget-of-the-trace-a-galaxy-writes-l1-claim",
+      "start_line": 193,
+      "end_line": 202,
+      "title": "Wave GT1 (topic 0.1): energy budget of the trace a galaxy writes (L1 claim)",
+      "entry_sha256": "4bdcb4d7ab9c9b2180b6097b76875990cf444b528d9c106eb769b7b0698162d9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#wave-en1-topic-01-entropy-assumptions-that-add-a-pull-l1-claim",
+      "source": "2026/2026-11-30.md",
+      "anchor": "wave-en1-topic-01-entropy-assumptions-that-add-a-pull-l1-claim",
+      "start_line": 203,
+      "end_line": 212,
+      "title": "Wave EN1 (topic 0.1): entropy assumptions that add a pull (L1 claim)",
+      "entry_sha256": "52c494d4f6194dd46c0ac0236dfe6b92627bd981c0dd9fb359a289a2db6c923f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
       "id": "2026/2026-11-30.md#correct-the-labels-of-the-data-restored-in-pr-108",
       "source": "2026/2026-11-30.md",
       "anchor": "correct-the-labels-of-the-data-restored-in-pr-108",
-      "start_line": 183,
-      "end_line": 192,
+      "start_line": 213,
+      "end_line": 222,
       "title": "Correct the labels of the data restored in PR #108",
       "entry_sha256": "749835ea48caf9397b4d7d634e1020dfdd566889b66970a26532866681a2dd30",
       "stream": "operations",
@@ -22325,8 +22385,8 @@
       "id": "2026/2026-11-30.md#agentsmd-physics-before-mathematics-commit-often-prs-rarely",
       "source": "2026/2026-11-30.md",
       "anchor": "agentsmd-physics-before-mathematics-commit-often-prs-rarely",
-      "start_line": 193,
-      "end_line": 202,
+      "start_line": 223,
+      "end_line": 232,
       "title": "AGENTS.md: physics before mathematics; commit often, PRs rarely",
       "entry_sha256": "2d08b2fe53ca2be1b9c78e51254d533167acf4098446138102f384669df79ab0",
       "stream": "research",
@@ -22345,8 +22405,8 @@
       "id": "2026/2026-11-30.md#one-page-draft-of-the-main-logic",
       "source": "2026/2026-11-30.md",
       "anchor": "one-page-draft-of-the-main-logic",
-      "start_line": 203,
-      "end_line": 212,
+      "start_line": 233,
+      "end_line": 242,
       "title": "One-page draft of the main logic",
       "entry_sha256": "751db203d9f3d7b087c4ac3502192f76a23fb4c3e5832f23249cafb372329d6c",
       "stream": "research",
@@ -22365,8 +22425,8 @@
       "id": "2026/2026-11-30.md#topic-01-which-premises-create-the-galaxy-rotation-problem",
       "source": "2026/2026-11-30.md",
       "anchor": "topic-01-which-premises-create-the-galaxy-rotation-problem",
-      "start_line": 213,
-      "end_line": 222,
+      "start_line": 243,
+      "end_line": 252,
       "title": "Topic 0.1: which premises create the galaxy rotation problem",
       "entry_sha256": "d25720816594112c65f42cc36c91634a710279fa9d79ea0733842f5480f362e7",
       "stream": "research",
@@ -22385,8 +22445,8 @@
       "id": "2026/2026-11-30.md#research-direction-page-draft-2-draft-1-was-wrong",
       "source": "2026/2026-11-30.md",
       "anchor": "research-direction-page-draft-2-draft-1-was-wrong",
-      "start_line": 223,
-      "end_line": 232,
+      "start_line": 253,
+      "end_line": 262,
       "title": "Research direction page, draft 2 (draft 1 was wrong)",
       "entry_sha256": "8fcd3908cfe6dd4e9db6811f035bd8febbea666926f9a4c68a82c31a9c279038",
       "stream": "research",
@@ -22405,8 +22465,8 @@
       "id": "2026/2026-11-30.md#r1-topic-026-which-now-is-the-universe-averaged-over",
       "source": "2026/2026-11-30.md",
       "anchor": "r1-topic-026-which-now-is-the-universe-averaged-over",
-      "start_line": 233,
-      "end_line": 242,
+      "start_line": 263,
+      "end_line": 272,
       "title": "R1 (topic 0.26): which \"now\" is the universe averaged over",
       "entry_sha256": "8213bf4a9e1628f41d599a8d8b627459de7c0fbe2536c93642b8c09aa576a46c",
       "stream": "research",
@@ -22425,8 +22485,8 @@
       "id": "2026/2026-11-30.md#r3-first-part-topic-026-supernova-age-correction-and-the-delay-law",
       "source": "2026/2026-11-30.md",
       "anchor": "r3-first-part-topic-026-supernova-age-correction-and-the-delay-law",
-      "start_line": 243,
-      "end_line": 251,
+      "start_line": 273,
+      "end_line": 281,
       "title": "R3 first part (topic 0.26): supernova age correction and the delay law",
       "entry_sha256": "401fed83b6b7179799bd9366dfbd76f8b983d7d4268271a54b865135b0ceb6b6",
       "stream": "research",
