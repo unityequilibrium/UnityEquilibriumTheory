@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 101,
-    "entries": 1229,
+    "entries": 1230,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 976,
+      "research": 977,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -520,8 +520,8 @@
     },
     {
       "path": "2026/2026-12-08.md",
-      "sha256": "8df523a0aff5de9d3fd019a7cb34ccf6f2fe058787cfff41aa438c854ae0bc32",
-      "entries": 1
+      "sha256": "01779e0b0efb7f6035607d2e46563d9013d9f9b941a761ecd8655f0adcb02188",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -25061,9 +25061,29 @@
       "source": "2026/2026-12-08.md",
       "anchor": "topic-02-physics-term-for-the-authors-scraping-space",
       "start_line": 3,
-      "end_line": 12,
+      "end_line": 13,
       "title": "Topic 0.2: physics term for the author's \"scraping space\"",
-      "entry_sha256": "fbeb0a889117b58340fc0aeda505318386b69a636f8dbbbe330da98976a2a044",
+      "entry_sha256": "5a6409bfed1d5fdd80a6b5532ae2895f1080e1c0214b7f001a6b2683e4158efb",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-08",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-08.md#core-physics-term-for-the-authors-becoming",
+      "source": "2026/2026-12-08.md",
+      "anchor": "core-physics-term-for-the-authors-becoming",
+      "start_line": 14,
+      "end_line": 23,
+      "title": "Core: physics term for the author's \"becoming\"",
+      "entry_sha256": "0be478ac68735e0747bf260360f12aea96620f1d2b7d09b92a854db5ad21fb45",
       "stream": "research",
       "areas": [
         "research-standards"
