@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 101,
-    "entries": 1230,
+    "entries": 1231,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 977,
+      "research": 978,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -520,8 +520,8 @@
     },
     {
       "path": "2026/2026-12-08.md",
-      "sha256": "01779e0b0efb7f6035607d2e46563d9013d9f9b941a761ecd8655f0adcb02188",
-      "entries": 2
+      "sha256": "28c9f7a28b547b9e0562d76a2fda6ef95ae56665eb053166b6623da908958b69",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -25081,12 +25081,32 @@
       "source": "2026/2026-12-08.md",
       "anchor": "core-physics-term-for-the-authors-becoming",
       "start_line": 14,
-      "end_line": 23,
+      "end_line": 24,
       "title": "Core: physics term for the author's \"becoming\"",
-      "entry_sha256": "0be478ac68735e0747bf260360f12aea96620f1d2b7d09b92a854db5ad21fb45",
+      "entry_sha256": "84721351f6195ffd06e012c5421d9dd193478061d04aa1b254533315fc34fcfc",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-08",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-08.md#topic-02-question-brief-for-residual-star-formation-s-no-card",
+      "source": "2026/2026-12-08.md",
+      "anchor": "topic-02-question-brief-for-residual-star-formation-s-no-card",
+      "start_line": 25,
+      "end_line": 34,
+      "title": "Topic 0.2: question brief for residual star formation s (no card)",
+      "entry_sha256": "7d4d23ceeacf4a748a7237f3d0fa9aa0871fde2ee3a91c5840b5092398794c55",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"

@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 977. Counts describe records, not accomplishments.
+Indexed entries: 978. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-08 | [Topic 0.2: question brief for residual star formation s (no card)](2026/2026-12-08.md#topic-02-question-brief-for-residual-star-formation-s-no-card) (L25) | research-core | explicit_stream_and_area |
 | 2026-12-08 | [Core: physics term for the author's "becoming"](2026/2026-12-08.md#core-physics-term-for-the-authors-becoming) (L14) | research-standards | explicit_stream_and_area |
 | 2026-12-08 | [Topic 0.2: physics term for the author's "scraping space"](2026/2026-12-08.md#topic-02-physics-term-for-the-authors-scraping-space) (L3) | research-standards | explicit_stream_and_area |
 | 2026-12-07 | [Topic 0.2: author's choices on "scraping space" and survival recorded](2026/2026-12-07.md#topic-02-authors-choices-on-scraping-space-and-survival-recorded) (L344) | research-standards | explicit_stream_and_area |
