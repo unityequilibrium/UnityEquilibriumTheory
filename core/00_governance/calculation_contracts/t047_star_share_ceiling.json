@@ -1,0 +1,266 @@
+{
+  "schema_version": "uet-calculation-contract-v1",
+  "contract_id": "CORE_T047_STAR_SHARE_CEILING_V1",
+  "profile": "PHYSICAL_COMPARISON",
+  "review": {
+    "status": "INCOMPLETE",
+    "reviewer": "agent:claude-t047",
+    "rationale": "Methodological contract for Test Card T047. The evidence decision lives in docs/standard. Outflow rates are inherited from Kirkpatrick & McNamara 2015; star formation and cooling rates from McDonald et al. 2018.",
+    "coverage_evidence": [
+      "core/03_lanes/persistence/uet_star_split.py"
+    ]
+  },
+  "question": "Per cool-core cluster, is the central star formation rate below the hot-gas lifting rate less the black hole's take?",
+  "output": {
+    "quantity": "per cluster: d_i = log10 SFR_i - log10(Mdot_out,i - f Mdot_cool,i) against 2 sigma_i",
+    "unit": "dex",
+    "domain": "13 cooling-fed clusters in both Kirkpatrick & McNamara 2015 Table 2 and McDonald et al. 2018",
+    "accuracy": "Table errors as published, combined in quadrature in log; f-term error ignored.",
+    "claim_intent": "DIAGNOSTIC"
+  },
+  "model": {
+    "formula_ids": [
+      "sf1_star_split"
+    ],
+    "assumptions": "Stars form only from lifted gas that condenses; the hole takes f = 2.648e-3 of the cooling rate (SF1, CF1).",
+    "approximation": "First-order log error propagation; outflow rate as computed by the source (buoyancy speed capped at sound speed).",
+    "initial_boundary": "Rates averaged over the uplift time (about 1e8 yr) and the SFR indicator time (1e7-1e8 yr).",
+    "drive_environment": "None.",
+    "parameters": "No fitting."
+  },
+  "data_policy": {
+    "uses_observations": true,
+    "calibration_ids": [],
+    "comparison_ids": [
+      "KIRKPATRICK2015_OUTFLOW_TABLES",
+      "MCDONALD2018_SFR_COOLING_TABLES"
+    ],
+    "independent_validation": false,
+    "holdout_policy": "No holdout. Exposure SEEN_SUMMARY under Test Card T047 (CONSTRAINT); values read only after approval."
+  },
+  "observation": {
+    "system_partition": {
+      "role_mode": "RELATIONAL",
+      "accounting_component_id": "system_state",
+      "boundary": "Published outflow, cooling and star formation tables; no raw data.",
+      "systems": [
+        {
+          "id": "populations",
+          "state": "Hot and cooling gas and young stars in brightest cluster galaxies",
+          "state_accounting": {
+            "kind": "INDEPENDENT",
+            "state_ids": [
+              "populations.state"
+            ],
+            "owner_ids": [],
+            "rule": "Each of the 13 clusters is judged once."
+          }
+        },
+        {
+          "id": "counts",
+          "state": "Chandra and star formation tables as reduced by Kirkpatrick & McNamara 2015 and McDonald et al. 2018",
+          "state_accounting": {
+            "kind": "INDEPENDENT",
+            "state_ids": [
+              "counts.record"
+            ],
+            "owner_ids": [],
+            "rule": "Observer record only."
+          }
+        }
+      ],
+      "couplings": [
+        {
+          "id": "population_signal",
+          "source": "populations",
+          "target": "counts",
+          "kind": "SIGNAL",
+          "component_id": "propagation",
+          "map": "Measurement chain handled upstream"
+        },
+        {
+          "id": "population_detection",
+          "source": "populations",
+          "target": "counts",
+          "kind": "DETECTION",
+          "component_id": "detector",
+          "map": "Published values"
+        },
+        {
+          "id": "counts_backaction",
+          "source": "counts",
+          "target": "populations",
+          "kind": "BACKACTION",
+          "component_id": "detector",
+          "map": "No admitted backaction"
+        }
+      ],
+      "observables": [
+        {
+          "id": "outcome",
+          "detector_id": "counts",
+          "target_systems": [
+            "populations"
+          ],
+          "backaction_targets": [
+            "populations"
+          ],
+          "backaction_scope_reason": "The populations are the only assessed owner.",
+          "quantity": "per cluster: d_i = log10 SFR_i - log10(Mdot_out,i - f Mdot_cool,i) against 2 sigma_i",
+          "readout_map": "Mdot_outflow +- err (Kirkpatrick Table 2); log Mdot_cool and log SFR +- err (McDonald Tables 1-5)",
+          "component_id": "detector"
+        }
+      ]
+    },
+    "source_state": "As described by the two source papers.",
+    "generated_trace": "X-ray and star formation tracers; not a UET trace variable.",
+    "carrier": "Photons.",
+    "observer_state": "Published catalogue",
+    "readout": "Per-system verdict and card outcome.",
+    "backaction": "None admitted.",
+    "frame": "Cluster rest frames (published)",
+    "time_convention": "Rates as published; averaging times differ (noted in the card)",
+    "product_level": "published derived rates (not raw data)",
+    "corrections": [
+      {
+        "id": "selection_upstream",
+        "state": "APPLIED_UPSTREAM",
+        "evidence": "docs/data/external/clusters/kirkpatrick2015/kirkpatrick2015_tables_1_2.tex"
+      },
+      {
+        "id": "measurement_upstream",
+        "state": "APPLIED_UPSTREAM",
+        "evidence": "docs/data/external/clusters/kirkpatrick2015/kirkpatrick2015_tables_1_2.tex"
+      }
+    ]
+  },
+  "components": [
+    {
+      "id": "system_state",
+      "group": "system_state",
+      "disposition": "MODELED",
+      "reason": "Per-cluster SF1 ceiling.",
+      "evidence": [
+        "docs/data/external/clusters/kirkpatrick2015/kirkpatrick2015_tables_1_2.tex",
+        "docs/data/external/clusters/mcdonald2018/mcdonald2018_tables_1_5.tex",
+        "core/03_lanes/persistence/uet_star_split.py"
+      ]
+    },
+    {
+      "id": "drive_environment",
+      "group": "drive_environment",
+      "disposition": "NOT_APPLICABLE",
+      "reason": "No external drive.",
+      "evidence": []
+    },
+    {
+      "id": "propagation",
+      "group": "propagation",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Applied upstream in the published tables (Kirkpatrick & McNamara 2015; McDonald et al. 2018); not recomputed here.",
+      "evidence": [
+        "docs/data/external/clusters/kirkpatrick2015/kirkpatrick2015_tables_1_2.tex",
+        "docs/data/external/clusters/mcdonald2018/mcdonald2018_tables_1_5.tex"
+      ]
+    },
+    {
+      "id": "frame_time",
+      "group": "frame_time",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Applied upstream in the published tables (Kirkpatrick & McNamara 2015; McDonald et al. 2018); not recomputed here.",
+      "evidence": [
+        "docs/data/external/clusters/kirkpatrick2015/kirkpatrick2015_tables_1_2.tex",
+        "docs/data/external/clusters/mcdonald2018/mcdonald2018_tables_1_5.tex"
+      ]
+    },
+    {
+      "id": "detector",
+      "group": "detector",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Applied upstream in the published tables (Kirkpatrick & McNamara 2015; McDonald et al. 2018); not recomputed here.",
+      "evidence": [
+        "docs/data/external/clusters/kirkpatrick2015/kirkpatrick2015_tables_1_2.tex",
+        "docs/data/external/clusters/mcdonald2018/mcdonald2018_tables_1_5.tex"
+      ]
+    },
+    {
+      "id": "processing",
+      "group": "processing",
+      "disposition": "MODELED",
+      "reason": "Per-cluster margin and card criteria as defined in Test Card T047.",
+      "evidence": [
+        "core/03_lanes/persistence/t047_star_share_ceiling.py",
+        "core/03_lanes/persistence/uet_star_split.py"
+      ]
+    },
+    {
+      "id": "numerics",
+      "group": "numerics",
+      "disposition": "MODELED",
+      "reason": "Closed-form log margins; checked by physics tests (SF1 route, numerical derivative, scale invariance).",
+      "evidence": [
+        "core/03_lanes/persistence/t047_star_share_ceiling.py"
+      ]
+    }
+  ],
+  "error_budget": {
+    "unit": "dex",
+    "numerical": "Closed form (rel < 1e-10).",
+    "approximation": "See the Test Card.",
+    "measurement": "Table errors in quadrature (log).",
+    "systematic": "Outflow travel speed; averaging-time mismatch; cooling-rate definitions differ between papers.",
+    "omissions": "Error of f ignored; SFR from AGN-contaminated tracers not removed (Perseus).",
+    "dependence": "Two tables, 13 clusters.",
+    "acceptance": "Outcome categories fixed in Test Card T047.",
+    "omission_limit": null
+  },
+  "identities": [
+    {
+      "path": "docs/data/external/clusters/kirkpatrick2015/kirkpatrick2015_tables_1_2.tex",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "071651f1304778d7d1738e55602980aca0c0b66f2792a9d34333b4fef78a8e7a",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/clusters/mcdonald2018/mcdonald2018_tables_1_5.tex",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "c2914e2ae83e9c291dad26e467647ca26180b30a2026ad071c7bab2d0d6b85b4",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/persistence/uet_star_split.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "d1a78ca501e2645a2c6df2af2b2e95d14ea36e83a05b27b6c0ec48e909bce15c",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/persistence/t047_star_share_ceiling.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "d035b62e7c47d6ef5cba111a5eea7fe51ad512dffdd50d66863785e1990e6ac3",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/05_tests/physics/test_t047_star_share_ceiling.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "185dddf3122bbbb477bb447f17fb51b637dd102ba2713ec8c4196a5fbc954ca9",
+      "availability": "REQUIRED"
+    }
+  ],
+  "entrypoints": [
+    "core/03_lanes/persistence/t047_star_share_ceiling.py",
+    "core/03_lanes/persistence/uet_star_split.py"
+  ],
+  "evidence": [
+    "core/03_lanes/persistence/t047_star_share_ceiling.py",
+    "core/03_lanes/persistence/uet_star_split.py",
+    "docs/data/external/clusters/kirkpatrick2015/kirkpatrick2015_tables_1_2.tex",
+    "docs/data/external/clusters/mcdonald2018/mcdonald2018_tables_1_5.tex"
+  ],
+  "claim_boundary": "Methodological coverage of the T047 comparison only. The evidence level is set in docs/standard.",
+  "next_action": "Author decision after the T047 run."
+}
