@@ -6,10 +6,38 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 813. Counts describe records, not accomplishments.
+Indexed entries: 841. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-11-30 | [Wave EN1 (topic 0.1): entropy assumptions that add a pull (L1 claim)](2026/2026-11-30.md#wave-en1-topic-01-entropy-assumptions-that-add-a-pull-l1-claim) (L183) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Wave GT1 (topic 0.1): energy budget of the trace a galaxy writes (L1 claim)](2026/2026-11-30.md#wave-gt1-topic-01-energy-budget-of-the-trace-a-galaxy-writes-l1-claim) (L173) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Topic 0.1 field map, and correction of the data restored in PR #108](2026/2026-11-30.md#topic-01-field-map-and-correction-of-the-data-restored-in-pr-108) (L163) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Topic 0.2: field map and wave BH1 (an orbit and its black hole)](2026/2026-11-30.md#topic-02-field-map-and-wave-bh1-an-orbit-and-its-black-hole) (L153) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Topic 0.22: mixture test stopped before a Test Card](2026/2026-11-30.md#topic-022-mixture-test-stopped-before-a-test-card) (L123) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Topic 0.22: wave LT1, persistence on shared ash, predictions frozen before data](2026/2026-11-30.md#topic-022-wave-lt1-persistence-on-shared-ash-predictions-frozen-before-data) (L113) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Wave MT1: the trace in matter (ash, light and lifetime)](2026/2026-11-30.md#wave-mt1-the-trace-in-matter-ash-light-and-lifetime) (L103) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Topic 0.12: field map and wave VT1 (where the accumulated trace is)](2026/2026-11-30.md#topic-012-field-map-and-wave-vt1-where-the-accumulated-trace-is) (L93) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Wave TB1: one entropy ledger for layer-2 burn and horizon area](2026/2026-11-30.md#wave-tb1-one-entropy-ledger-for-layer-2-burn-and-horizon-area) (L83) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Synthesis trunk and the 26 topic questions](2026/2026-11-30.md#synthesis-trunk-and-the-26-topic-questions) (L73) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [STANDARD section 16.6: no guessing (author approval)](2026/2026-11-30.md#standard-section-166-no-guessing-author-approval) (L63) | research-standards | explicit_stream_and_area |
+| 2026-11-30 | [Correction to stress test 17 after the author's objection](2026/2026-11-30.md#correction-to-stress-test-17-after-the-authors-objection) (L53) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Stress test 17: screen of the author's ideas for a distinct, decidable number](2026/2026-11-30.md#stress-test-17-screen-of-the-authors-ideas-for-a-distinct-decidable-number) (L43) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [T043 result recorded at L2 (author approval)](2026/2026-11-30.md#t043-result-recorded-at-l2-author-approval) (L33) | research-standards | explicit_stream_and_area |
+| 2026-11-30 | [T043 approved and run: PASS, close to the limit (recorded at L1)](2026/2026-11-30.md#t043-approved-and-run-pass-close-to-the-limit-recorded-at-l1) (L23) | research-standards | explicit_stream_and_area |
+| 2026-11-30 | [T043 drafted: white dwarf slope test on the Gaia 40 pc per-star catalogue (not run)](2026/2026-11-30.md#t043-drafted-white-dwarf-slope-test-on-the-gaia-40-pc-per-star-catalogue-not-run) (L13) | research-standards | explicit_stream_and_area |
+| 2026-11-30 | [Blind abundance-law test: stopped at the data-shape check (INCONCLUSIVE, no data opened)](2026/2026-11-30.md#blind-abundance-law-test-stopped-at-the-data-shape-check-inconclusive-no-data-opened) (L3) | research-standards | explicit_stream_and_area |
+| 2026-11-29 | [Blind abundance-law test brief: T008 slope against the Gaia 40 pc sample (no data opened)](2026/2026-11-29.md#blind-abundance-law-test-brief-t008-slope-against-the-gaia-40-pc-sample-no-data-opened) (L233) | research-standards | explicit_stream_and_area |
+| 2026-11-29 | [Burn-game screen: layer 2-3 game reduces to the rate-yield trade-off (no wave)](2026/2026-11-29.md#burn-game-screen-layer-2-3-game-reduces-to-the-rate-yield-trade-off-no-wave) (L223) | research-standards | explicit_stream_and_area |
+| 2026-11-29 | [Ant trail data count: 0 species with both values, no Test Card (INCONCLUSIVE before test)](2026/2026-11-29.md#ant-trail-data-count-0-species-with-both-values-no-test-card-inconclusive-before-test) (L213) | research-standards | explicit_stream_and_area |
+| 2026-11-29 | [Ant trail pheromone question brief for TR3 (no card, no data)](2026/2026-11-29.md#ant-trail-pheromone-question-brief-for-tr3-no-card-no-data) (L203) | research-standards | explicit_stream_and_area |
+| 2026-11-29 | [Wave TR3: relevance rho of a fading trace in closed form (L1 claim)](2026/2026-11-29.md#wave-tr3-relevance-rho-of-a-fading-trace-in-closed-form-l1-claim) (L193) | research-core | explicit_stream_and_area |
+| 2026-11-29 | [Trace test screen: no Test Card can fail for TR1/TR2 (no claim)](2026/2026-11-29.md#trace-test-screen-no-test-card-can-fail-for-tr1tr2-no-claim) (L183) | research-standards | explicit_stream_and_area |
+| 2026-11-29 | [Wave TR2: reading the trace fixes the bound on beta (L1 claim)](2026/2026-11-29.md#wave-tr2-reading-the-trace-fixes-the-bound-on-beta-l1-claim) (L173) | research-core | explicit_stream_and_area |
+| 2026-11-29 | [Wave TR1: the author's trace written into one closed action (L1 claim)](2026/2026-11-29.md#wave-tr1-the-authors-trace-written-into-one-closed-action-l1-claim) (L163) | research-core | explicit_stream_and_area |
+| 2026-11-29 | [Stress 16: author's ideas against the Card v1 and v2 equations (no claim)](2026/2026-11-29.md#stress-16-authors-ideas-against-the-card-v1-and-v2-equations-no-claim) (L153) | research-core | explicit_stream_and_area |
+| 2026-11-29 | [Wave V2-L2R: Card v2 radial mode burns in a bath under KMS (author lane choice, L1 claim)](2026/2026-11-29.md#wave-v2-l2r-card-v2-radial-mode-burns-in-a-bath-under-kms-author-lane-choice-l1-claim) (L143) | research-core | explicit_stream_and_area |
+| 2026-11-29 | [Wave V2-L2: Card v2 dilaton has no friction from a matter bath (L1 claim)](2026/2026-11-29.md#wave-v2-l2-card-v2-dilaton-has-no-friction-from-a-matter-bath-l1-claim) (L133) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [Wave V2-SC: Card v2 dark-energy slope equals the fixed-mass dilaton charge (L1 claim)](2026/2026-11-29.md#wave-v2-sc-card-v2-dark-energy-slope-equals-the-fixed-mass-dilaton-charge-l1-claim) (L123) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [Literature map: Card v2 Goldstone through Higgs mixing (author choice, no claim)](2026/2026-11-29.md#literature-map-card-v2-goldstone-through-higgs-mixing-author-choice-no-claim) (L113) | research-core | explicit_stream_and_area |
 | 2026-11-29 | [Wave V2-GB: Card v2 global O(2) Goldstone width versus visible couplings (no claim)](2026/2026-11-29.md#wave-v2-gb-card-v2-global-o2-goldstone-width-versus-visible-couplings-no-claim) (L103) | research-core | explicit_stream_and_area |

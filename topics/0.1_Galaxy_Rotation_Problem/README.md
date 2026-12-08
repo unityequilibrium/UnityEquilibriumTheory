@@ -11,11 +11,11 @@
 
 มีสามสำนักหลัก: halo ของสสารมืดใน ΛCDM (เช่น NFW), MOND ที่มีค่าความเร่ง a₀ และความสัมพันธ์ radial acceleration relation (McGaugh et al. 2016) ที่ข้อมูลตามได้แน่นมาก และสสารมืดแบบคลื่น (fuzzy dark matter) ข้อมูลหลักคือ SPARC 175 ดาราจักร
 
-(AI สรุปจากความรู้ทั่วไป ยังไม่ได้ทำ field map ตาม §16.1 ต้องตรวจแหล่งอ้างอิงก่อนใช้)
+แผนที่สาขา (2026-11-30): [LITERATURE_MAP_GALAXY_ROTATION](Doc/LITERATURE_MAP_GALAXY_ROTATION_2026-11-30.md)
 
 ## คำอธิบายของผู้เขียน
 
-ยังว่าง ผู้เขียนเติมได้: ถ้าโจทย์เป็นแบบนี้ ผู้เขียนอธิบายว่าอย่างไร
+ภาพเดิมของหัวข้อ (มกราคม 2026): ไม่สมมติอนุภาคสสารมืด ใช้ "Information Recoil Field" แทน ดู `git show 341fc2650:research_uet/topics/0.1_Galaxy_Rotation_Problem/README.md` ถ้อยคำในหน้านั้น AI ช่วยเขียน ใช้เป็นเจตนาของโจทย์ได้ ส่วนตัวเลขและคำอ้างเป็น `LEGACY_UNREVIEWED`
 
 ## งานเดิม (`LEGACY_UNREVIEWED` ใช้เป็นหลักฐานไม่ได้)
 

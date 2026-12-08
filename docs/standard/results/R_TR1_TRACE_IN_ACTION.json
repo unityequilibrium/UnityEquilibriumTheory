@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_TR1_TRACE_IN_ACTION",
+  "claim_id": "C_TRACE_IN_CLOSED_ACTION",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "total energy constant to 1e-12 (exact normal modes), random systems",
+      "value": "5/5",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "writer energy decay rate times M1 / Z at M1 = 400",
+      "value": 1.0012,
+      "uncertainty": null,
+      "unit": "ratio"
+    },
+    {
+      "name": "decay-rate error order in 1 / M1 (three grids)",
+      "value": "1 (ratios 3.2 and 3.7)",
+      "uncertainty": null,
+      "unit": "order"
+    },
+    {
+      "name": "energy lost by the writer equals energy in the medium, within 1e-10",
+      "value": "5/5",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "later system's energy before 0.8 d / c over its later energy",
+      "value": "< 1e-8 (observed about 1e-28)",
+      "uncertainty": null,
+      "unit": "ratio"
+    },
+    {
+      "name": "change of the writer's motion from attaching a reader, before 1.8 d / c",
+      "value": "< 1e-8",
+      "uncertainty": null,
+      "unit": "relative"
+    },
+    {
+      "name": "readable fraction of a trace with energy x k_B T",
+      "value": "ln(1 + x) / x",
+      "uncertainty": null,
+      "unit": "fraction"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_trace_in_action.py",
+    "commit": "bc9c77c47"
+  },
+  "artifacts": [],
+  "date": "2026-11-29",
+  "note": "Author items 7-9 with the 2026-11-17, 2026-11-19 and 2026-11-22 rows of AUTHOR_PROPOSITION, written into one closed classical harmonic action (writer, shared medium, later system); the medium is an AI choice and stands for any linear medium that mass makes. Readability uses the Shannon capacity of one Gaussian mode against a thermal background. The write rate w of C_L3_TRACE_FEEDBACK becomes r(x) / (k_B T ln 2) bits per joule; the per-bit effect beta stays free for a catalytic trace and is bounded (k_B T ln 2 per readable bit, Sagawa-Ueda) only for a trace used as fuel. Nonlinear scrambling and a reading model are not included. Nearest known theory: Rubin chain and Caldeira-Leggett, lattice causality, Shannon capacity, information thermodynamics. Not UET-distinct; the composition is the result."
+}

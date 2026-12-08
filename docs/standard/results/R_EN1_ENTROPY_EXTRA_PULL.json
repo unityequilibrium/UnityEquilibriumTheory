@@ -1,0 +1,46 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_EN1_ENTROPY_EXTRA_PULL",
+  "claim_id": "C_ENTROPY_EXTRA_PULL",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "condition",
+      "value": "extra pull K g_N^p r^q is flat only for q = 2p - 1 and gives M ~ V^(2/p); slope 3.72 +- 0.16 (abstract) means p = 0.538 +- 0.023",
+      "uncertainty": null,
+      "unit": "SI"
+    },
+    {
+      "name": "route_A_geometry_only",
+      "value": "S(A) gives g linear in M (p = 1); volume term equal to the area term at c/H_L gives V^2 = 3GM/(2L): 35, 110, 347 m/s at 1e9, 1e10, 1e11 solar masses",
+      "uncertainty": null,
+      "unit": "SI"
+    },
+    {
+      "name": "route_B_de_sitter_unruh",
+      "value": "g = sqrt(g_N^2 + 2 b g_N), b = c H_L: a0 = 1.08e-9 m/s^2, 9.1 times 1.19e-10 and 7.2 times 1.50e-10; constant extra pull at high g; with b fitted to 1.19e-10/2 it is 5.4e4 times the Saturn bound 1.1e-15 m/s^2 (scaled from an abstract)",
+      "uncertainty": null,
+      "unit": "SI"
+    },
+    {
+      "name": "route_C_verlinde",
+      "value": "g_D^2 = a_M (1/r^2) d(GMr)/dr, a_M = cH/6 = 1.09e-10 (H0) or 0.90e-10 (H_L); 1.0 sigma from the SPARC value and 8 sigma from the MIGHTEE value, which disagree with each other; factor 2 inside a uniform sphere",
+      "uncertainty": null,
+      "unit": "SI"
+    },
+    {
+      "name": "route_D_who_pays",
+      "value": "apparent mass exceeds the local Lambda mass inside 1.5, 2.7, 4.7 Mpc for 1e9, 1e10, 1e11 solar masses; by 2.5e3 to 2.5e4 at 30 kpc",
+      "uncertainty": null,
+      "unit": "SI"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_entropy_extra_pull.py",
+    "commit": "36ab91a95ffdccf86a46de33f44a012346cc3f11"
+  },
+  "artifacts": [],
+  "date": "2026-11-30",
+  "note": "Static, spherical, weak field, isolated mass. Routes chosen by AI from the literature (Milgrom 1999 and Verlinde 2016 read through queries of the PDF; others abstracts). The published values are quoted to size the routes; no Test Card, no L2. That Jacobson's equilibrium route returns GR + Lambda is taken from SYNTHESIS_AUDIT P13, not derived here. Other entropy assumptions are not excluded. Not UET-distinct."
+}

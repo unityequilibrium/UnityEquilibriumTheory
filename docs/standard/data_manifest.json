@@ -528,6 +528,18 @@
       "license": "CC BY 4.0 (Scientific Reports, open access); attribution: Benevides et al. 2017",
       "visibility": "PUBLIC",
       "note": "Downloaded with the author's permission (2026-11-27, chat: 'Download both') for Test Card T042 while it is a DRAFT; 163,315 bytes, JPEG 675 x 348 (the whole figure, so panel (a) is small). Not opened before approval: only the caption was read, with every digit masked."
+    },
+    {
+      "data_id": "OBRIEN2024_WD_40PC_TABLEA1",
+      "description": "All confirmed white dwarfs within 40 pc (per-star catalogue, 16 of the columns): name, Gaia DR3 id, parallax, absolute G, spectral type, composition, Teff, logg, mass, corrected Teff and mass, cooling age",
+      "source": "O'Brien et al. 2024, MNRAS 527, 8687 (arXiv 2312.02735); VizieR J/MNRAS/527/8687/tablea1, CfA mirror (VizieR title says 'updated version')",
+      "doi_or_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/MNRAS/527/8687/tablea1&-out.max=unlimited&-out=Name,GaiaDR3,Plx,e_Plx,GMAG,SpType,Comp,Teff,e_Teff,logg,e_logg,Mass,e_Mass,Teffc,Massc,Agec",
+      "retrieved": "2026-11-30",
+      "path": "docs/data/external/astronomy/white_dwarf_lf/obrien2024_40pc_tablea1.tsv",
+      "sha256": "4fba55b9bf77f1f9a583f7ec182fc62bbef09a0c718a5f10238b2a713524cdcd",
+      "license": "VizieR/CDS terms (https://cds.unistra.fr/vizier-org/licences_vizier.html); cite O'Brien et al. 2024 and the VizieR catalogue",
+      "visibility": "PUBLIC",
+      "note": "Downloaded with the author's permission (2026-11-30, chat) after the revised brief was committed; 179,135 bytes. Opened only by a script that printed the row count (1078), missing cells per column (27 without Teff, logg, Mass) and whether at least 100 stars fall in Mbol 6.0-13.5 (yes). No star value, bin count or slope was printed. The response embeds the query date, so a later download has another hash."
     }
   ]
 }

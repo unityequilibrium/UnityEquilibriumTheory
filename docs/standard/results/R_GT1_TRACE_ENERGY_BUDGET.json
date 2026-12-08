@@ -1,0 +1,46 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_GT1_TRACE_ENERGY_BUDGET",
+  "claim_id": "C_TRACE_ENERGY_BUDGET",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "shape",
+      "value": "steady energy outflow of power L at speed v gives a flat curve V^2 = G L (1 + v^2/c^2)/(c^2 v), V^2 = 2 G L/c^3 for light; equal to the exact Vaidya static-observer acceleration m/r^2 + 2 L/r at first order",
+      "uncertainty": null,
+      "unit": "SI"
+    },
+    {
+      "name": "exhaustion_time",
+      "value": "power needed for V spends V^2 R c^2/G in (R/v)(1 + v^2/c^2), 2 R/c for light; less than one orbit for any carrier faster than V",
+      "uncertainty": null,
+      "unit": "SI"
+    },
+    {
+      "name": "kept_trace_bound",
+      "value": "active mass / remaining matter <= 1 + k eps/(1 - eps), k = 2 radiation, 4 dominant energy condition; hydrogen to helium eps = 0.00712 gives 1.014 and 1.029",
+      "uncertainty": null,
+      "unit": "SI"
+    },
+    {
+      "name": "scale_illustration",
+      "value": "NGC2841, NGC3198, UGC00128, NGC6503, DDO154 (SPARC Table 1 values read on the web, chosen by AI): if the power were L[3.6] in solar luminosities the light trace gives 18.9, 8.5, 4.8, 4.9, 0.3 m/s; needed power is 2.3e8 to 2.2e10 times larger; exhaustion 32 to 294 kyr; M_dyn/M_b at least 2.9 to 5.5 over M/L 0.2 to 1 and M_gas/M_HI 1 to 1.5",
+      "uncertainty": null,
+      "unit": "SI"
+    },
+    {
+      "name": "scaling",
+      "value": "V^2 proportional to L, slope 2, against a measured baryonic Tully-Fisher forward slope 3.72 +- 0.16 (arXiv:2608.03576, abstract), if power follows baryonic mass",
+      "uncertainty": null,
+      "unit": "SI"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_trace_energy_budget.py",
+    "commit": "bcfcec429af9b4dc144aff9a2da314cf277a7cfd"
+  },
+  "artifacts": [],
+  "date": "2026-11-30",
+  "note": "GR, spherical, weak field, energy taken from the galaxy's own matter. Reading the author's information shadow as energy is an AI choice; a shadow of entropy without energy, or energy taken from Lambda or outside, is not covered. The galaxy values show scale only; no Test Card and no L2. V_flat is taken to hold at R_HI. Vaidya null dust; the 1/r acceleration is in Kutschera and Jalocha 2004 (abstract). Not UET-distinct."
+}

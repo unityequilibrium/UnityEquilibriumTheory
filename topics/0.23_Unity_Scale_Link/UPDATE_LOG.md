@@ -1,5 +1,103 @@
 # Topic 0.23 update log
 
+## 2026-11-30 - Correction: stress test 17 asked the wrong question
+
+- "Differs from the field" does not judge a synthesis theory; the drag row used the author's analogy as a model; four values were AI guesses. Section 0 added; section 5 options withdrawn.
+- Still true: no UET-only numerical prediction yet; earlier FAILED results stand. No claim or card affected.
+
+## 2026-11-30 - Stress test 17: no author idea passes the distinct-number screen
+
+- Question: which idea in AUTHOR_PROPOSITION fixes a number itself, differs from the field, and has deciding data? Note: `Doc/STRESS_17_IDEAS_WITH_A_DISTINCT_NUMBER.md`.
+- Result: none of 19 rows. Most give the field's number; the rest need a value the author did not set, and the values the AI filled in conflict with published data.
+- New derivation: a linear drag against space at rate Gamma shrinks any orbit at 2 Gamma whatever the rest frame; MESSENGER gives Gamma < 4.1e-14 per year (not an ephemeris refit), 1,400 times below sqrt(Omega_L) H0.
+- State: synthesis framework, no UET-distinct prediction. No claim, no card. Next: author chooses one of section 5.
+
+## 2026-11-30 - T043 result approved at L2 by the author
+
+- `R_T043_WHITE_DWARF_40PC` is L2 with its limits (3.9 sigma below 2/7; DA only INCONCLUSIVE); linked to `C_T008_WHITE_DWARF_COOLING_ABUNDANCE`, whose level and statement are unchanged. Not L3.
+
+## 2026-11-30 - T043 run: PASS, close to the limit
+
+- Result: slope 0.2300 +/- 0.0143 (372 stars) against 2/7 = 0.2857; |log10| = 0.0942, PASS limit 0.1. `R_T043_WHITE_DWARF_40PC`, recorded at L1.
+- Limit: 3.9 sampling sigma below 2/7; the ratio rule is looser than the data. DA only (not deciding) 0.2114 +/- 0.0154 would be INCONCLUSIVE.
+- Cause of the offset: not determined; a rise in recent star formation has the right sign and was not tested. Not UET-distinct.
+- Next: author decides the level of the result.
+
+## 2026-11-30 - T043 drafted: blind slope test on the 40 pc per-star catalogue (DRAFT, not run)
+
+- Question: does the T008 slope 2/7 hold in the Gaia 40 pc sample? Brief: `Doc/PROPOSAL_BLIND_WD_40PC_CATALOGUE_2026-11-30.md`, committed before the download.
+- Data: 1078 rows, 27 without Teff, logg or Mass; at least 100 stars in range (yes). No star value or slope seen.
+- Expected power: at N = 100 a true slope of 0.286 passes with probability 0.96, a true 0.20 with 0.20. Not UET-distinct.
+- Next: author approval of T043, then one run.
+
+## 2026-11-30 - Blind abundance-law test: stopped at B4, INCONCLUSIVE, no data opened
+
+- Question: does O'Brien et al. 2024 publish a 40 pc luminosity-function table with at least 8 bins in Mbol 6.0-13.5?
+- Finding: no. Its captions and VizieR tables list no luminosity function; it has a per-star catalogue and a binary table. The committed stop rule applies; no T043, no data file downloaded, exposure still UNSEEN.
+- Cause: AI question error (table assumed from the abstract). Correction: T008 used a published slope, so brief section D's "same method as T008" was wrong.
+- New number (no data): slope sigma for an unbinned fit is 0.058, 0.032, 0.022, 0.016 at N = 30, 100, 200, 400 stars (brief section F).
+- Next: author decides whether to download the per-star catalogue under a revised brief.
+
+## 2026-11-29 - Blind abundance-law test: question brief (Gaia 40 pc white dwarfs)
+
+- Question: does the T008 slope 2/7 (abundance law plus Mestel burn law) hold in an independent, unseen sample? Note: `Doc/PROPOSAL_BLIND_WD_LF_40PC_2026-11-29.md`.
+- Holdout: O'Brien et al. 2024 Gaia 40 pc white dwarf luminosity function, not opened; criteria fixed as in T008 (PASS |log10 ratio| <= 0.1, FAIL > 0.3).
+- Can fail: an observed slope outside 0.143-0.571. Not UET-distinct (Mestel); value is a blind replication of an L2 claim.
+- Next: author permission to download the table; masked shape check; draft T043.
+
+## 2026-11-29 - Burn-fast vs burn-slow game: screen fails B1 (no wave)
+
+- Question: does the layer-2/3 burn game (author items 4 and 10) give a number the field lacks? Note: `Doc/PROPOSAL_BURN_GAME_SCREEN_2026-11-29.md`.
+- Field: rate-yield trade-off game (Pfeiffer 2001; MacLean and Gudelj 2006; Gore 2009); our C_L3_TRACE_YEAST already FAILED on the same yeast system.
+- Screen: layer 3 gives lowest R* = P/(a F) wins in mixed systems and yield sets only abundance: the Tilman/Monod and rate-yield result. B1 fails; no wave.
+
+## 2026-11-29 - Ant trail fade: data count is 0 species, INCONCLUSIVE before any test
+
+- Question: how many species have both a pheromone lifetime and a field food-source lifetime (B4)? Table in `Doc/PROPOSAL_ANT_TRAIL_FADE_2026-11-29.md` section F.
+- Count: 6 species with a trail or pheromone lifetime, 1 with a field trail-site lifetime, 0 with both; the stop rule (8 species) was committed before collection.
+- Cause: field studies do not measure food lifetimes, and field trail persistence comes from reinforcement, not slow fading (AI mapping problem). No Test Card.
+- Testable route: a lab colony with food switched at set rates k; TR3 fixes the shape of the gain against k / kappa for L. niger.
+
+## 2026-11-29 - Ant trail fade: question brief for TR3 (section 16, no card yet)
+
+- Question: does the selected fade of ant recruitment pheromone follow C_TRACE_RELEVANCE_FADING? Note: `Doc/PROPOSAL_ANT_TRAIL_FADE_2026-11-29.md`.
+- Number that can fail: trail half-life about 5 to 300 times shorter than food-source lifetime (log10 ratio 0.5 to 2.7); rival "equal lifetimes" gives 0.
+- Screen: B1-B3 pass; B4 fails for now: no study pairs field food lifetime with pheromone half-life, and lifetimes are thresholds, not half-lives.
+- Next: author permission to collect a species table (review of ant trail pheromones plus field food lifetimes); stop if fewer than 8 species.
+
+## 2026-11-29 - Wave TR3: rho of a fading trace (L1)
+
+- Question: can the layer-3 dynamics fix rho? Code: `core/03_lanes/persistence/uet_trace_relevance.py`, 81 physics tests.
+- Derived: in a two-state environment switching at k, a trace fading at kappa carries exactly I = ln 2 - psi(2 theta + 1) + psi(theta + 1) nats, theta = k / kappa.
+- Numbers: rho = 0.279 at k = kappa, about 1/(4 theta ln 2) for slow fading; with noisy reading the best fade is q theta* ~ sqrt(2 ln q).
+- A value set by one measurable ratio, so a Test Card can now fail. Claim C_TRACE_RELEVANCE_FADING at L1. Not UET-distinct.
+
+## 2026-11-29 - Trace test screen: no card can fail (section 16)
+
+- Question: which real system can test TR1 and TR2? Note: `Doc/PROPOSAL_TRACE_READING_SCREEN_2026-11-29.md`.
+- Best match to the author's channel: the honeybee waggle dance (a trace written by an earlier forager); measured gains run from a few percent to negative.
+- Screen: B1 the bound Delta G <= I is Kelly's theorem; B3 the UET part (energy cost) is 10-11 orders from binding, so a card cannot fail. No card drafted.
+- Next: a value, not a bound: derive rho (relevant fraction of the trace) from layer-3 selection, or test where energy per bit is near k_B T.
+
+## 2026-11-29 - Wave TR2: what one bit of trace is worth (L1)
+
+- Question: which reading model fixes beta, the per-bit effect of the trace on a later system? Code: `core/03_lanes/persistence/uet_trace_reading.py`, 83 physics tests.
+- Derived (Kelly cue model): a cue adds exactly I(E;C) to growth per generation, so beta <= ln 2 per relevant readable bit; with TR1, w beta <= r rho / (k_B T).
+- Number: a full ln 2 gain costs the writer 2.9e-21 J at 300 K, 10-11 orders below a cell's division energy: relevance and fading, not the reversed-Landauer cost, limit trace feedback. Claim C_TRACE_READING_BETA at L1. Not UET-distinct.
+
+## 2026-11-29 - Wave TR1: the author's trace in one closed action (L1)
+
+- Question: can one closed action write, delay and pass on the trace of AUTHOR_PROPOSITION items 7-9? Code: `core/03_lanes/persistence/uet_trace_in_action.py`, 22 physics tests.
+- Derived: energy used is written into the shared medium at Z/M1 (energy conserved), seen only after d/c, reading does not push the writer, readable fraction ln(1+x)/x of the Landauer count.
+- Fixes the write rate w of C_L3_TRACE_FEEDBACK; the per-bit effect beta stays free for a catalytic trace, so S_c is not predicted yet. Claim C_TRACE_IN_CLOSED_ACTION at L1. Not UET-distinct.
+
+## 2026-11-29 - Stress 16: where the author's ideas went in Card v2 (no claim)
+
+- Question: which author ideas (AUTHOR_PROPOSITION) are in the v1 and v2 core equations? Note: `Doc/STRESS_16_AUTHOR_IDEAS_IN_CARD_V2.md`.
+- Finding: items 1, 4, 5, 7-10 were never in either action (v1 card section 4 already said so); item 3 is kept; item 2 (matter exchanging with a light space field) was in v1 and is removed by v2's degree-1 mass condition (AI proposal, author accepted).
+- The v2 steps toward Higgs-dilaton (S1, A2, mass condition) were AI choices made on technical criteria, not from the author's ideas.
+- Next: author chooses: move work to layers 2-3 and the trace, write the trace into the action, or keep v1 for item 2.
+
 ## 2026-11-15 — Test-admission review, no scientific rerun
 - Reviewed all 13 test-named candidate modules in this Topic; source-bound roles, evidence symbols, reasons and reopening prerequisites are in `topics/test_suite_config.json`.
 - Findings include numerical candidates whose outcomes are not enforced, document/report producers, simulated submission/peer review, synthetic laboratory labels and literal proof-status dictionaries. None are accepted as an independent physical result or automatic regression by these labels.

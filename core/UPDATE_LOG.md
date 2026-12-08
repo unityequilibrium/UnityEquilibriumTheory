@@ -2,6 +2,48 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-11-30 - Wave BH1: an orbiting body and its black hole share energy through the horizon's shear (L1)
+
+- Question (topic 0.2, author 2026-11-17): does what orbits a hole use energy together with it? Code: `core/03_lanes/persistence/uet_orbit_hole_exchange.py`, 57 physics tests.
+- Derived: P = (16/45) M^6 F with the F of C_L3_TIDAL_SETTLING; it is the shear term of C_HORIZON_LEDGER; k2 Dt = R/60c.
+- Result: a non-spinning hole takes v^8 of the wave power (shortens the orbit); a fast spinning one gives. Too small to be why orbits last.
+- Field: Poisson 2004 and Alvi 2001 reproduced; no Test Card. Open: discs, magnetic extraction, interior, information.
+
+## 2026-11-30 - Wave LT1: persistence on shared ash; two-type predictions frozen before the data (L1)
+
+- Question (topic 0.22): what does layer 3 give for survival on the ash of the dead, alone and in a mixture? Code: `core/03_lanes/persistence/uet_shared_ash.py`, 103 physics tests.
+- Derived: gamma = P/F for a recycling population (a step without sharing); loser of a mixture dies at gamma (1 + (c1/c2) N1/N2), winner stops dying.
+- Scope limit: the published lag (Schink 2019, seen) fits the store closure; the registered layer-3 birth closure would give growth instead.
+- Frozen: predictions A (linear), B (saturating), null. Preprint with data: abstract seen only. Claim C_SHARED_ASH at L1. Next: author permission for a masked data-shape check.
+
+## 2026-11-30 - Wave MT1: ash, light and lifetime of one burn are one ledger (L1)
+
+- Question: does the ledger that gives the light also give the ash and the lifetime? Code: `core/03_lanes/persistence/uet_ash_and_light.py`, 78 physics tests.
+- Derived: light = ash (1 - f_nu) <1/(1+z)>; free energy moves into the light; mean ash per member from the layer 3 burn law. Claim C_ASH_AND_LIGHT at L1.
+- Field: Fukugita and Peebles 2004 already compared cosmic ash and light (5.3 +- 1.1 against 4.8 +- 1.4), so no Test Card. Not UET-distinct.
+- Open: chemical and biological ash; what a reader gets from the ash.
+
+## 2026-11-30 - Wave VT1: the accumulated trace is in radiation and matter, not in the vacuum (L1)
+
+- Question (topic 0.12, author item 9): does the accumulated trace make the vacuum depend on history, or where is it? Code: `core/03_lanes/open_system/uet_trace_in_radiation.py`, 68 physics tests.
+- Derived: a conserving burn changes Lambda by exactly zero; the photon record D is conserved under expansion and erased only by thermalisation (visibility squared).
+- Numbers: readable fraction at most 0.1945 eps (mu) and 0.550 eps (y); half the record is lost above 0.655 z_th. Claim C_TRACE_IN_RADIATION at L1. Not UET-distinct.
+- Open: the value of Lambda; records in neutrinos, gravitational waves and matter. No Test Card (screen B1, B3).
+
+## 2026-11-30 - Wave TB1: layer-2 burn and horizon area are one ledger, for horizons only (L1)
+
+- Question: do P = T sigma (layer 2) and the area of space share one entropy account, without psi? Code: `core/03_lanes/open_system/uet_horizon_ledger.py`, 136 physics tests.
+- Derived: sigma = d/dt(S_sys + A/4G); the accelerated vacuum is the ohmic bath layer 2 assumed (T = a/2pi). Claim C_HORIZON_LEDGER at L1.
+- Limits: area counts heat, not burn; only at the horizon temperature (l_T = 1.2 um at 300 K); finite holes 1 + Q/2M; shear separate. Not UET-distinct.
+- Synthesis audit 7.8. Next: where an ordinary structure's trace is counted (topics 0.12 and 0.2).
+
+## 2026-11-30 - Synthesis audit part 7: the thermodynamics-of-spacetime trunk and the 26 topics
+
+- Question: what source joins the author's thermodynamics to space, and how does each topic's problem attach to it? `SYNTHESIS_AUDIT.md` part 7.
+- Finding: Jacobson (1995), a pillar of topic 0.13 in January 2026, was dropped from the core; verdict C2 ("no theory for space receiving heat") was incomplete. Sources P13-P17 with conditions; conflicts K1-K4.
+- Number: matter-side over space-side bit count u = hbar c/(2 pi R k T) = 9.1e-17 for the Sun, 1 for a Schwarzschild hole (arithmetic, not a test).
+- Topics (27, 0.0-0.26): 9 in the direct group (some only as open questions), 6 through layers 2-3, 9 have no route yet, 3 integrate or check. No claim or card. Next: wave TB1 (layer 2 to 1 without psi).
+
 ## 2026-11-29 — Literature map: global O(2) Goldstone through Higgs mixing (author choice)
 ทำ: ผู้เขียนเลือก "Separate scalar + mixing"; แผนที่ (core/03_lanes/scalar_tensor/GOLDSTONE_HIGGS_PORTAL_MAP_2026-11-29.md) จาก Weinberg 2013 และงานที่ทดสอบต่อ (LHC, SN 1987A, ดาวนิวตรอน) กับ N_eff ล่าสุด
 ผล: v2 ระดับ tree = Higgs-dilaton + Higgs portal ของ Weinberg ไม่มีข้อจำกัดเพิ่ม; ΔN_eff < 0.107 (Goldstein & Hill 2026) ตัด 0.39 ของ Weinberg; Goldstone ต้องหลุดสมดุลก่อน QCD (g* > 37.8), ΔN_eff ≥ 0.027 ถ้าเคยอยู่ในสมดุล
@@ -13,6 +55,18 @@ Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/up
 ผล: K_θθ = X/F; BR_inv = 1/(1 + R²c), c = 0.0128, R → n สำหรับมวล φ^(1−n)X^(n/2); ไม่ขึ้นกับ λ_χ, ρ₀; n = 1 ได้ 0.987, ขอบ ATLAS 0.107 ต้อง n ≥ 26
 ระดับ: ไม่มี claim (การ์ดเป็นร่างคู่ขนาน); แก้ข้อ 2.2 ของ STRESS_15 ที่ถือว่า coupling ของสสารคงที่เมื่อ ρ₀ โต
 ถัดไป: ผู้เขียนเลือก n ≥ 26, r เป็น scalar ที่ผสมกับ Higgs (Weinberg 2013) หรือ gauge O(2); ΔN_eff รอการเลือกนี้
+
+## 2026-11-29 — Card v2 lane ชั้น 2–3 บน radial mode หนัก: อัตราเผาในอ่าง (V2-L2R)
+ทำ: ผู้เขียนเลือก radial mode หนักเป็น lane ชั้น 2–3 (§11 ข้อ 8); โค้ด `03_lanes/scalar_tensor/uet_card_v2_radial_bath.py`, physics test 46 ตัว
+ผล: r ในอ่าง Goldstone และ fermion ได้ KMS (Π>/Π< = e^(E/T)) และกลับสู่ Bose–Einstein; Γ = Γ₀(m/E)⟨1 + s n₁ + s n₂⟩ ตรงกับ Weldon; หยุดนิ่งได้ coth(m/4T) และ tanh(m/4T); ที่ความถี่ต่ำ Γ ∝ ω² (ไม่ใช่ ohmic แบบ v1); อ่างร้อนดันไปทาง Goldstone (16T²/m² เท่าเมื่อ T ≫ m)
+ระดับ: `C_V2_L2_RADIAL_BURN` L1; ไม่เฉพาะกับ UET (thermal width ใน plasma)
+ถัดไป: Landau damping ที่ momentum แบบ spacelike และชั้น 3 (capture จาก stream) ด้วย r
+
+## 2026-11-29 — Card v2 layer 2: อ่างสสารทำให้ dilaton มีแรงเสียดทานไหม (V2-L2)
+ทำ: ผู้เขียนเลือก derive ชั้น 2–3 ใหม่ด้วย mode ของ v2; โค้ด `03_lanes/scalar_tensor/uet_card_v2_dilaton_bath.py`, physics test 49 ตัว
+ผล: อ่างที่ต่อผ่านมวลจาก field ทำให้ Q = qᵀKq̇ คงที่ทุกประวัติของอ่าง แรงเสียดทานของ dilaton แบบ homogeneous เป็นศูนย์ พลังงาน Q²F/2J แลกไปกลับ; มวลคงที่เปลี่ยน Q ที่ 2ξ(t); คลื่นแลกแบบไม่ย้อนกลับได้เฉพาะ k = m_r/2 (อัตรา εk/2)
+ระดับ: `C_V2_L2_DILATON_NO_FRICTION` L1; ไม่เฉพาะกับ UET (scalar ที่มี shift symmetry, Mathieu)
+ถัดไป: burn law ของ v1 ใช้กับ dilaton ไม่ได้; ผู้เขียนเลือก mode ของ lane ชั้น 2–3 (radial mode หนักหรือ Goldstone)
 
 ## 2026-11-29 — Literature map: does the v2 dilaton stay decoupled from matter at loop level?
 ทำ: แผนที่งานวิจัย (core/03_lanes/scalar_tensor/DILATON_LOOP_DECOUPLING_MAP_2026-11-29.md) จาก Shaposhnikov & Zenhäusern 2009, Blas et al. 2011, Brax & Davis 2014, Ferreira, Hill & Ross 2016, Ghilencea 2015–2017, Cao et al. 2026

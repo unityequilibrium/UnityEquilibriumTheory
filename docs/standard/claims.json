@@ -271,9 +271,10 @@
       "statement": "The burn-law lifetime of a passive burner (P ~ F^(7/2), Mestel cooling) plus the abundance law reproduces the slope of the SDSS white dwarf luminosity function: predicted 2/7 = 0.286 against observed 0.320 per magnitude (|log10| = 0.049).",
       "level": "L2_CONFRONTED",
       "evidence": [
-        "R_T008_WHITE_DWARF_LF"
+        "R_T008_WHITE_DWARF_LF",
+        "R_T043_WHITE_DWARF_40PC"
       ],
-      "note": "Path-A test in astronomy. L2 approved by the author on 2026-11-10."
+      "note": "Path-A test in astronomy. L2 approved by the author on 2026-11-10. Blind repeat T043 (Gaia 40 pc, 2026-11-30): slope 0.230 +/- 0.014, PASS close to the limit (|log10| 0.094 of 0.1), 3.9 sampling sigma below 2/7; DA stars only would be INCONCLUSIVE; cause of the offset not determined. Not L3."
     },
     {
       "claim_id": "C_T009_DECAY_CHAIN_ABUNDANCE",
@@ -547,6 +548,24 @@
       "note": "Layer 2 second law and burn chain for the portal channel follow from the action. Nearest known theory: Kubo linear response, detailed balance, Landauer. Not UET-distinct."
     },
     {
+      "claim_id": "C_V2_L2_DILATON_NO_FRICTION",
+      "statement": "In Card v2 a bath that acts on matter through field-made (degree-1) masses cannot put friction on the homogeneous dilaton: the dilatation charge Q = q^T K qdot is conserved for any bath history and the dilaton energy Q^2 F / (2 J) depends on the ratio fields only, so exchange is reversible; a fixed mass changes Q at 2 xi(t), and dilaton waves exchange energy irreversibly only by parametric resonance at k = m_r / 2 (rate eps k / 2).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_V2_L2_DILATON_BATH"
+      ],
+      "note": "Card v2 counterpart of C_L2_FROM_ACTION: v1's layer-2 friction of the response field has no counterpart for the v2 dilaton. AI interpretation: a layer-2/3 mode that burns against matter in v2 would have to be the heavy ratio mode or the O(2) Goldstone (author's choice of lane). Classical, no expansion, bath modelled as an external drive. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_V2_L2_RADIAL_BURN",
+      "statement": "In Card v2 the heavy radial mode r in a bath of Goldstones and fermions (vertices from the action) has Wightman functions with Pi>/Pi< = exp(E/T), relaxes to the Bose-Einstein occupation and burns a coherent excitation at Gamma(E,p,T) = Gamma0 (m/E) <1 + s n(E1) + s n(E - E1)> (Weldon's closed form; coth(m/4T) for Goldstones, tanh(m/4T) for fermions at rest); at q = 0 and low frequency Gamma grows as omega^2, so r has no zero-frequency friction, and a hot bath shifts its burn further into Goldstones.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_V2_L2R_RADIAL_BURN"
+      ],
+      "note": "Card v2 radial-mode counterpart of C_L2_FROM_ACTION and C_L2_SECOND_LAW, after the author chose r for the layer 2-3 lane (section 11 item 8). KMS, detailed balance and P = Gamma E carry over; the friction is resonant (near m_r), not ohmic. Spacelike Landau damping is not computed. Not UET-distinct."
+    },
+    {
       "claim_id": "C_L3_FROM_ACTION",
       "statement": "With the one-loop spectral function of the parent action, a phi mode in a chi medium grows at a_i R - 1/tau_i, where the death rate 1/tau_i is the layer 2 damping rate rho_sink/(2w) and the capture a_i = -rho_stream/(2w) is exact and linear in the stream strength R; isotropic pools of any distribution only damp phi, a chi stream moving at v feeds exactly the modes with w < v q, and with these rates layer 3 selection keeps only the lowest R* = 1/(a_i tau_i).",
       "level": "L1_CONSISTENT",
@@ -805,6 +824,96 @@
         "R_L3_TRACE_FEEDBACK"
       ],
       "note": "Derivation and numerical check; the functional form is an AI choice, the channel is the author's. Nearest known theory: niche construction, facilitation in succession, plant-soil feedback and alternative stable states. UET-specific only if w is tied to energy use (bits per joule), which is not yet tested."
+    },
+    {
+      "claim_id": "C_HORIZON_LEDGER",
+      "statement": "When the environment of layer 2 is a causal horizon, the layer-2 burn and the horizon area share one entropy ledger without the response scalar psi: on a uniformly accelerated trajectory the vacuum is the ohmic bath that layer 2 assumed (T = a/2pi, gamma = lam^2/4pi for every a), the burn is P = T sigma = -dF/dt with sigma = d/dt (S_sys + A/4G), and over a process the relative entropy lost equals Delta S_sys + Delta A/4G to first order in G. The area records heat, not burn (Delta A/4G = Q/T = int sigma dt - Delta S_sys), so the reversed-Landauer count P/(T ln 2) equals the area count only if the system's entropy does not change, and only at the horizon's temperature: heat left in an ordinary bath at T_b a distance l from a horizon gives an area count l/l_T times the bath count, l_T = hbar c/(2 pi k T_b).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TB1_HORIZON_LEDGER"
+      ],
+      "note": "Joins layer 1 (GR limit) and layer 2 for author points 2 and 7; restricts point 8. Uses the Einstein equation, does not derive it or Lambda. Does not cover ordinary dissipative structures (stars, cells) or layer 3. Seven-mutation check passed. Not UET-distinct. Mapping is an AI choice from the cited sources."
+    },
+    {
+      "claim_id": "C_TRACE_ENERGY_BUDGET",
+      "statement": "If the trace a galaxy writes gravitates through its own energy (GR, spherical, weak field), a steady outflow gives a flat curve V^2 = G L (1 + v^2/c^2)/(c^2 v), but keeping V spends the galaxy's dynamical mass-energy in (R/v)(1 + v^2/c^2), less than one orbit for any carrier faster than V; a trace kept inside raises active mass over remaining matter by at most k eps/(1 - eps) (k = 2 radiation, 4 dominant energy condition), 1.4 to 2.9 % for hydrogen burning. The missing gravity is therefore not the energy of the trace.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_GT1_TRACE_ENERGY_BUDGET"
+      ],
+      "note": "Covers energy traces from the galaxy's own matter only, not an entropy effect. Nearest known theory: Vaidya null dust; Kutschera and Jalocha 2004. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_ENTROPY_EXTRA_PULL",
+      "statement": "For a static isolated spherical mass, an entropy that depends on geometry only gives an extra pull linear in mass (Tully-Fisher slope 2); taking the excess of the de Sitter-Unruh temperature as inertia gives g = sqrt(g_N^2 + 2 c H_L g_N), the right square root with a0 = 2 c H_L and a constant pull left at high acceleration; Verlinde's elastic response gives g_D^2 = a_M (1/r^2) d(GMr)/dr with a_M = cH/6 but only by taking an inequality as an equality; and the local Lambda energy is smaller than that apparent mass inside a radius of megaparsecs.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_EN1_ENTROPY_EXTRA_PULL"
+      ],
+      "note": "None of the three literature routes fits conservation, the solar system and the author's unforced free fall together. Other entropy assumptions are not excluded. Nearest known theory: Verlinde, Milgrom, Jacobson. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_TRACE_IN_RADIATION",
+      "statement": "For energy use that conserves energy, the accumulated trace is in matter and radiation and not in the vacuum: in the unimodular route only energy that goes missing (J = div T) is recorded in Lambda, so a conserving burn changes Lambda by exactly zero. In the photon field the trace D (relative entropy from the equal-energy blackbody, the entropy still to be made) is conserved per comoving volume under expansion, although its energy falls as 1/a, and is erased only by thermalisation, as the visibility squared. For a small relative release eps into an early blackbody the record is second order while the reversed-Landauer count Q/T is first order, so the readable fraction is at most r = 0.1945 eps for a mu distortion and 0.550 eps for a y distortion; a dilute late trace such as starlight is nearly all record.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_VT1_TRACE_IN_RADIATION"
+      ],
+      "note": "Topic 0.12, author point 9 with the 2026-11-22 statement that the trace is not space. Gives a law for r of stress test 11 in one channel. Records in neutrinos, gravitational waves, nuclear abundances and matter are not covered; the value of Lambda is not explained. Not UET-distinct; the relative-entropy reading is an AI composition, not claimed new."
+    },
+    {
+      "claim_id": "C_ASH_AND_LIGHT",
+      "statement": "Ash, light and lifetime of one energy-conserving burn form one ledger: with comoving emissivity e, the ash is int e dt and does not fade, the light is (1 - f_nu) ash <1/(1+z)>, so light over ash bounds the burn-weighted mean of 1 + z from below and dates the burn without a star model; the spent fuel E/T_0 splits into entropy made at emission and free energy that stays in the light as its relative entropy against the bath; and in a steady layer 3 population with burn P ~ F^n the mean ash fraction per member is fixed by the burn law, (1 - x)/2 for constant burn down to x F_0.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_MT1_ASH_AND_LIGHT"
+      ],
+      "note": "Joins layer 2 (VT1, R3) and layer 3 (N = b tau) through the spent store. Reproduces the factors of Fukugita and Peebles 2004, who already compared cosmic ash and light; no Test Card. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SHARED_ASH",
+      "statement": "After the supply stops, living structures that recycle the ash of their dead lose stock only by burning, so one type decays exponentially at gamma = P/F with F the recycled store per structure, where structures without sharing would each last exactly F/P. Two types on one ash pool in the store closure obey: the type with the lower R = P/c stops dying and the other dies at gamma_2 (1 + (c_1/c_2) N_1/N_2) up to a ceiling, so lowest R* wins in a closed system and the loser is its resource; the birth closure of the registered layer 3 gives a saturating rate instead, and no sharing gives a constant one.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_LT1_SHARED_ASH"
+      ],
+      "note": "Single-type law is Schink et al. 2019. The added-nutrient lag they published has the form of the store closure, not of the registered layer-3 birth closure: a scope limit on C_L3_SELECTION_FORMAL for starving cells. Predictions A, B and null were frozen before the data of doi 10.64898/2026.05.19.726047 were opened, but its abstract, seen first, reports several-fold changes over four decades of ratio, which excludes unlimited growth of A; the ceiling is not predicted, so no Test Card (brief section E, 2026-11-30). Not UET-distinct."
+    },
+    {
+      "claim_id": "C_ORBIT_HOLE_EXCHANGE",
+      "statement": "A body orbiting a black hole exchanges energy with it through the shear burn of the horizon, the term left open by the horizon ledger: the resistance F = <Edot^2> of the tidal settling law times (16/45) M^6, which is area growth at T_H. For a non-spinning hole the share is v^8 of the gravitational-wave loss and shortens the orbit; a hole spinning faster than the orbit gives energy to it (leading order), so the sharing exists in both directions and its sign is set by spin. In the common lag notation a hole of radius R has k2 Dt = R/(60 c), the same law as for planets and stars with one number changed.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_BH1_ORBIT_HOLE_EXCHANGE"
+      ],
+      "note": "Topic 0.2, author 2026-11-17 (what orbits a hole uses energy together with it). The channel is an AI choice from the field; discs, jets, interior and information are not covered, and nothing is said about holes organising galaxies. Field results reproduced; no Test Card (STANDARD 16 B1, B3)."
+    },
+    {
+      "claim_id": "C_TRACE_IN_CLOSED_ACTION",
+      "statement": "In one closed action (a writer, a shared medium made by mass, a later system) the author's trace has all five properties he asked for: the energy a system uses is written into the medium at the impedance rate Gamma = Z / M1 with total energy conserved, it reaches a later system only after d / c, reading it does not push the writer before the round trip 2 d / c, and against a thermal background only r(x) = ln(1 + x) / x of the Landauer count x / ln 2 of written bits is readable (x = E / k_B T).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TR1_TRACE_IN_ACTION"
+      ],
+      "note": "Answers STRESS_16 option 1 (author 2026-11-29). Fixes the write rate w of C_L3_TRACE_FEEDBACK as r(x) / (k_B T ln 2) readable bits per joule; the per-bit effect beta is not fixed for a catalytic trace, so the switch supply S_c is still not predicted. Classical, linear medium. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_TRACE_READING_BETA",
+      "statement": "If a later system reads the trace as a cue about its varying environment (Kelly model), the most the cue can add to its growth per generation is the mutual information I(E;C), so in the layer-3 trace feedback beta <= ln 2 per relevant readable bit at the resident state; with the write rate of C_TRACE_IN_CLOSED_ACTION the feedback per joule used is at most r rho / (k_B T), and the energy needed for a full ln 2 gain (k_B T ln 2 / r, 2.9e-21 J at 300 K) is 10 to 11 orders below a cell's division energy, so relevance rho and fading kappa, not the reversed-Landauer cost, limit trace feedback.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TR2_TRACE_READING"
+      ],
+      "note": "Fixes the upper bound of beta that C_TRACE_IN_CLOSED_ACTION left open (author request 2026-11-29). Bound, not value: the actual beta of a system needs its I(E;C). AI interpretation: author item 8 is right as a count but not the binding limit. Not UET-distinct (fitness value of information)."
+    },
+    {
+      "claim_id": "C_TRACE_RELEVANCE_FADING",
+      "statement": "In a two-state environment that switches at rate k, the layer-3 trace (written in proportion to the resource used, fading at kappa) is itself the posterior of the current state, u = (1 + y)/2 ~ Beta(theta, theta) with theta = k / kappa, and carries exactly I = ln 2 - psi(2 theta + 1) + psi(theta + 1) nats about it, so the relevance is rho = I / ln 2 (1 for fast fading, 0.279 at k = kappa, about 1/(4 theta ln 2) for slow fading) and the trace help of C_TRACE_READING_BETA is at most ln 2 rho(theta) per generation; with Gaussian readout noise the fade rate that maximises the reader's gain satisfies q theta* -> sqrt(2 ln q) to leading order (q: readout signal-to-noise at kappa = k).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TR3_TRACE_RELEVANCE"
+      ],
+      "note": "Fixes rho, left free by C_TRACE_READING_BETA, as a function of one measurable ratio k / kappa (author request 2026-11-29). A value, not only a bound, for an optimal reader; k, kappa and q of a real system are measured, not derived. Two-state environment and shared-fate selection of kappa are AI choices. Not UET-distinct."
     },
     {
       "claim_id": "C_L3_TRACE_YEAST",

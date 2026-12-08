@@ -4,7 +4,7 @@
 >
 > The Thai and English files have the same content. Edit both together.
 
-![Evidence](https://img.shields.io/badge/claims-60_L1_·_25_L2_·_6_FAILED-blue)
+![Evidence](https://img.shields.io/badge/claims-72_L1_·_25_L2_·_6_FAILED-blue)
 ![Topics](https://img.shields.io/badge/topics-6_research_·_13_future_concepts-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
@@ -146,7 +146,7 @@ What UET can add is a tested map of where one set of rules holds across fields, 
 ## 4. Evidence so far
 
 Levels follow [`docs/STANDARD.md`](docs/STANDARD.md): `L1` internally consistent, `L2` confronted with external data, `L3` externally replicated.
-The registry is [`docs/standard/claims.json`](docs/standard/claims.json) (91 claims: 60 at L1, 25 at L2, 6 FAILED; none at L3).
+The registry is [`docs/standard/claims.json`](docs/standard/claims.json) (103 claims: 72 at L1, 25 at L2, 6 FAILED; none at L3).
 Test criteria were committed and approved before each comparison. None of these comparisons was blind.
 
 **Failed** (kept as results, not hidden):
@@ -167,6 +167,7 @@ Test criteria were committed and approved before each comparison. None of these 
 | T006 | The Sun's mass loss (gravity) | L2 PASS: −8.76×10⁻¹⁴/yr calculated vs −6.13×10⁻¹⁴/yr MESSENGER, z = 1.48 |
 | T007 | Diatom chemostats (ecology) | L2 PASS: Si/P boundaries 86.9 and 6.2 vs about 80 and 6 observed |
 | T008 | White dwarf luminosity function (astronomy) | L2 PASS: slope 0.286 calculated vs 0.320 observed |
+| T043 | Same slope, blind, in the Gaia 40 pc white dwarfs (astronomy) | L2 PASS, close to the limit: 0.286 calculated vs 0.230 ± 0.014 observed, 3.9σ apart; DA stars only would be INCONCLUSIVE |
 | T009 | ²³⁸U–²³⁴U decay chain (nuclear) | L2 PASS: half-life 245,670 ± 260 yr from abundances vs 244,900 ± 1,340 yr measured |
 | T010 | GW170817: gravitational waves and light from one event (gravity) | L2 PASS: same speed within the bound −3×10⁻¹⁵ to +7×10⁻¹⁶ |
 | T011 | Pulsating stars in binaries (astronomy) | L2 PASS: timing delay equals light-travel age from the orbit, ratio 1.006 and 1.021 |

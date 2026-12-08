@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_V2_L2R_RADIAL_BURN",
+  "claim_id": "C_V2_L2_RADIAL_BURN",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "Pi> / Pi< = exp(E/T) and Pi> - Pi< = thermal factor, random points (both statistics) within 1e-10",
+      "value": "20/20",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "quadrature against Weldon's closed form within 1e-10",
+      "value": "20/20",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "occupation fixed point equals Bose-Einstein within 1e-10 (both baths, from above and below)",
+      "value": "4/4",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "rest-frame limit error order in p",
+      "value": "2 (ratios 3.8 to 4.2 on 3 grids)",
+      "uncertainty": null,
+      "unit": "order"
+    },
+    {
+      "name": "low-frequency exponent of Gamma(omega)",
+      "value": "2 (Gamma / omega^2 converges as (omega/T)^2 on 3 grids)",
+      "uncertainty": null,
+      "unit": "power"
+    },
+    {
+      "name": "Goldstone / fermion branching at T >> m over its T = 0 value",
+      "value": "16 T^2 / m^2 (error 1e-3 at T = 20 m)",
+      "uncertainty": null,
+      "unit": "ratio"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_card_v2_radial_bath.py",
+    "commit": "a10e4d436"
+  },
+  "artifacts": [],
+  "date": "2026-11-29",
+  "note": "Card v2 radial-mode lane (author choice 2026-11-29, Card v2 section 11 item 8). Tree-level vertices from the action in the decoupling limit (V2-GB): r (d theta)^2 / rho0 and a fermion Yukawa g_f = R g m_f; under section 11 item 7 (r mixing with the Higgs) R = sin(theta) rho0 / v_h. Bath: free Goldstones and fermions in equilibrium, no chemical potential (AI model). Spacelike Landau damping, Higgs mixing dynamics, back-reaction and loops are not included. v1's ohmic friction (C_L2_FROM_ACTION) came from Landau damping off a massive chi bath; at q = 0 the v2 radial mode is super-ohmic. Nearest known theory: thermal widths in a plasma (Weldon 1983), Higgs-portal dark radiation. Not UET-distinct."
+}
