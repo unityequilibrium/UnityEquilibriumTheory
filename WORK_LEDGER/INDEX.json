@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 101,
-    "entries": 1236,
+    "sources": 102,
+    "entries": 1237,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 983,
+      "research": 984,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -522,6 +522,11 @@
       "path": "2026/2026-12-08.md",
       "sha256": "ab3780aadd747a5946b97b00981cfc5395874c908af163753e8230f8b5128d2c",
       "entries": 8
+    },
+    {
+      "path": "2026/2026-12-09.md",
+      "sha256": "cfe2d2937df3bd63f2aa4be7dda183c7d5dd8effb41b8ead8068627723c2174b",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -25214,6 +25219,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-08",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-02-test-card-t047-drafted-star-share-below-lifted-share-per-cluster",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-02-test-card-t047-drafted-star-share-below-lifted-share-per-cluster",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Topic 0.2: Test Card T047 drafted (star share below lifted share, per cluster)",
+      "entry_sha256": "16c6a107af3b69e418a2eafa19b45fcdff1714868d779bfb7114326594d99ebd",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
       "legacy_root_path": false
     },
     {

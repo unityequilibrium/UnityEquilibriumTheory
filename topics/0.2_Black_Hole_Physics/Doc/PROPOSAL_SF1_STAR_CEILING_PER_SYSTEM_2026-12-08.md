@@ -75,6 +75,9 @@ After download: confirm columns and the overlap count with digits masked, before
   to or exceed" the star formation rates of BCGs (citing a Rafferty et al. paper; year masked when read), at sample level, without per-system errors.
   So B1 is partly answered by the field, and PASS is now the expected outcome. The per-system 2 sigma check is still
   new; the author decides whether it is worth a card or should be recorded as "UET reproduces" at L1.
-- Still to read before any card: how Kirkpatrick & McNamara turn M_gas into a rate (the uplift time), from the text.
+- Uplift time (read 2026-12-09, text only): the source divides the uplifted gas mass by the travel time to the iron
+  radius at the bubble buoyancy speed, capped at the sound speed. A faster launch would raise the rate; the rate
+  averages over about 1e8 yr, the SFR over 1e7-1e8 yr. Card drafted: `docs/standard/tests/T047.json` (author:
+  "ร่างการ์ดเลย", chat 2026-12-09); not approved, not run.
 - Exposure slip: a git whitespace check printed four McDonald rows unmasked (MS 1455.0+2232, H1821+643,
   IRAS 09104+4109, RXJ1532.9+3021). None is among the 13 card clusters; recorded in the manifest note.

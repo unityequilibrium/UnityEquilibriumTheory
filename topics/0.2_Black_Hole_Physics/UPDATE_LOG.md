@@ -1,5 +1,12 @@
 # Topic 0.2 update log
 
+## 2026-12-09 - T047 drafted: per cluster, stars below the lifted gas?
+
+- Author: "ร่างการ์ดเลย". Card `docs/standard/tests/T047.json` (DRAFT, CONSTRAINT), claim C_STAR_SHARE_BELOW_LIFTED_SHARE (L0), script `core/03_lanes/persistence/t047_star_share_ceiling.py`.
+- Test: SFR_i < Mdot_out,i - f Mdot_cool,i in 13 clusters; PASS if none exceeds by 2 sigma, FAIL if two or more.
+- Source outflow rate = lifted mass over travel time at buoyancy speed (capped at sound speed). All 13 rows parse; values not read.
+- PASS expected (the source says outflows match or exceed BCG star formation). Not UET-distinct. Awaits author approval.
+
 ## 2026-12-08 - SF1: the loop with stars
 
 - Brief PROPOSAL_SF1 found no card on s (an SL1 input from the field); author: "อธิบาย SF1 ก่อน", then "คำนวณเลย". Code: `core/03_lanes/persistence/uet_star_split.py`, `sf1_star_split_scan.py`; claim C_STARS_LOWER_THE_FLOOR (L1).

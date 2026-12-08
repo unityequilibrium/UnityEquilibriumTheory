@@ -1078,6 +1078,13 @@
       "note": "Wave SF1, topic 0.2; follows the brief PROPOSAL_SF1 (no card on s as an input). Split ratio, lift spreads and drag cases are AI choices, scanned. No star data used. Not UET-distinct."
     },
     {
+      "claim_id": "C_STAR_SHARE_BELOW_LIFTED_SHARE",
+      "statement": "Hypothesis: in each cooling-fed cool-core cluster the central star formation rate stays below the rate at which cavities lift hot gas, less the black hole's take (SFR_i < Mdot_out,i - f Mdot_cool,i, f = 2.648e-3), because in the SF1 loop stars form only from lifted gas that condenses.",
+      "level": "L0_SPECULATIVE",
+      "evidence": [],
+      "note": "From C_STARS_LOWER_THE_FLOOR (SF1). Test Card T047 drafted (CONSTRAINT, consistency check), not approved, not run. Brief topics/0.2_Black_Hole_Physics/Doc/PROPOSAL_SF1_STAR_CEILING_PER_SYSTEM_2026-12-08.md. Mapping AI_FROM_FIELD; the field's uplift picture implies the same bound. Not UET-distinct."
+    },
+    {
       "claim_id": "C_HOLE_COLD_FEEDING_FRACTION",
       "statement": "To pay its measured cavity power at jet efficiency 0.1, a hole must swallow f = (5kT/(2 mu m_p c^2 eta))(P/L_cool) of the gas that cools: a median 1.3e-3 of the classical cooling rate and at most 0.08 in 20 Rafferty et al. 2006 systems (at most 0.061 of their Table 2 rate, MS 0735.6+7421), so cold gas can pay every jet that hot gas cannot.",
       "level": "L1_CONSISTENT",
