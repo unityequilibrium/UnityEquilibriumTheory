@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 101,
-    "entries": 1235,
+    "entries": 1236,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 982,
+      "research": 983,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -520,8 +520,8 @@
     },
     {
       "path": "2026/2026-12-08.md",
-      "sha256": "7eb84c9e5db6ed8b95e702b4dc369ac911e434dc27097404ec9b1cf84f629430",
-      "entries": 7
+      "sha256": "ab3780aadd747a5946b97b00981cfc5395874c908af163753e8230f8b5128d2c",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -25181,9 +25181,29 @@
       "source": "2026/2026-12-08.md",
       "anchor": "topic-02-per-cluster-brief-for-the-star-share-ceiling-card",
       "start_line": 69,
-      "end_line": 78,
+      "end_line": 79,
       "title": "Topic 0.2: per-cluster brief for the star-share ceiling card",
-      "entry_sha256": "8ac363d4c54c180737c0db5ea2c697890fce07d9c3e4ce00881f8cdaab50d2f9",
+      "entry_sha256": "f5a6c613dbe908d45a89fd4cbda017c373dfb0a2ed1ed711f5a4ff314d14cfba",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-08",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-08.md#topic-02-data-intake-for-the-per-cluster-star-share-card",
+      "source": "2026/2026-12-08.md",
+      "anchor": "topic-02-data-intake-for-the-per-cluster-star-share-card",
+      "start_line": 80,
+      "end_line": 89,
+      "title": "Topic 0.2: data intake for the per-cluster star-share card",
+      "entry_sha256": "9a4b83930bf8de734ed93f6858e1301d966dd12dba1e9bd20368a24e59a752cb",
       "stream": "research",
       "areas": [
         "research-core"

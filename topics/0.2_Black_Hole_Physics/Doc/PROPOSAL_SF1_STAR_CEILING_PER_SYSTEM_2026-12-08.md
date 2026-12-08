@@ -58,3 +58,23 @@ Sources: [abstract] = abstract read 2026-12-08; [recall] = memory, to be reread.
 2. McDonald et al. 2018 table: arXiv 1803.04972 TeX source (133 KB) -> `docs/data/external/clusters/mcdonald2018/`.
 Raw files keep only the tables; sha256 in `docs/standard/data_manifest.json`; exposure SEEN_SUMMARY for both.
 After download: confirm columns and the overlap count with digits masked, before the card is drafted.
+
+## After intake (2026-12-08, author: "ดาวน์โหลดได้"; values not read)
+
+- Files: `docs/data/external/clusters/kirkpatrick2015/kirkpatrick2015_tables_1_2.tex` (Table 2: M_Fe, M_gas,
+  Mdot_outflow with +/- errors, 16 systems) and `docs/data/external/clusters/mcdonald2018/mcdonald2018_tables_1_5.tex`
+  (log Mdot_cool and log SFR with +/- errors, 104 rows). Seen with digits masked: headers, footnotes, names.
+- Overlap (names only, computed by script): all 16 Kirkpatrick systems are in McDonald; 13 have Mdot_cool > 30
+  Msun/yr (2A0335, A133, A1795, A1835, A2029, A2052, A2199, A2597, A478, Hydra A, MS0735, Perseus, Sersic 159);
+  none of the 13 has an SFR upper limit; all 13 outflow rates carry errors (the 0.3 dex default is not needed).
+- Change before approval: Kirkpatrick & McNamara do not tabulate their cooling rates (they compute them in the text
+  from Rafferty et al. 2006 L_cool, a histogram only). So the test is written without eps's own denominator:
+  SFR_i < Mdot_out,i - f Mdot_cool,i, with Mdot_cool,i from McDonald (it enters only through the small f term).
+  d_i = log10(SFR_i) - log10(Mdot_out,i - f Mdot_cool,i); sigma_i from the two tables' errors in quadrature.
+- Disclosure (lowers the information of a PASS): the source's own text says its hot outflow rates "are comparable
+  to or exceed" the star formation rates of BCGs (citing a Rafferty et al. paper; year masked when read), at sample level, without per-system errors.
+  So B1 is partly answered by the field, and PASS is now the expected outcome. The per-system 2 sigma check is still
+  new; the author decides whether it is worth a card or should be recorded as "UET reproduces" at L1.
+- Still to read before any card: how Kirkpatrick & McNamara turn M_gas into a rate (the uplift time), from the text.
+- Exposure slip: a git whitespace check printed four McDonald rows unmasked (MS 1455.0+2232, H1821+643,
+  IRAS 09104+4109, RXJ1532.9+3021). None is among the 13 card clusters; recorded in the manifest note.

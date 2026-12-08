@@ -576,6 +576,30 @@
       "license": "Table values are factual data from a public paper; the PDF itself is not stored; cite Russell et al. 2013",
       "visibility": "PUBLIC",
       "note": "Author's permission 2026-12-07 ('รับ และดาวน์โหลด'). pdftotext 4.00 -table -enc UTF-8, lines 2374-2508 (caption, both table pages, notes). For Test Card T046. Before approval the drafter saw, with digits masked: column headers, that both MS0735.6+7421 and Zw 3146 are present, and that both carry '<' (upper limits) in F_P and F_S."
+    },
+    {
+      "data_id": "KIRKPATRICK2015_OUTFLOW_TABLES",
+      "description": "Hot metal-rich outflows lifted by cavities: Table 1 (sample of 29 clusters, jet power, redshift) and Table 2 (16 systems: uplifted iron mass, uplifted gas mass, outflow rate with errors, uplift energy)",
+      "source": "Kirkpatrick & McNamara 2015, MNRAS (arXiv 1507.05973v1); table environments kept verbatim from the arXiv TeX source",
+      "doi_or_url": "https://arxiv.org/src/1507.05973",
+      "retrieved": "2026-12-08",
+      "path": "docs/data/external/clusters/kirkpatrick2015/kirkpatrick2015_tables_1_2.tex",
+      "sha256": "071651f1304778d7d1738e55602980aca0c0b66f2792a9d34333b4fef78a8e7a",
+      "license": "Table values are factual data from a public paper; the source archive (arXiv non-exclusive licence) is not stored; cite Kirkpatrick & McNamara 2015 (doi 10.1093/mnras/stv1574)",
+      "visibility": "PUBLIC",
+      "note": "Author's permission 2026-12-08 ('ดาวน์โหลดได้'). Source archive 801,255 bytes, sha256 78e2f2c718020a7f0bf3c5ea32df796eec74ce13291fbe0fa32fa515e781e52c. Opened only with digits masked: captions, headers, footnotes, system names. No value read. For the SF1 per-system star-share card (brief PROPOSAL_SF1_STAR_CEILING_PER_SYSTEM). Trailing spaces stripped from each line (git whitespace check)."
+    },
+    {
+      "data_id": "MCDONALD2018_SFR_COOLING_TABLES",
+      "description": "Classical cooling rate and central-galaxy star formation rate (log10, Msun/yr, with errors or upper limits) for 107 galaxies, groups and clusters (Tables 1-5)",
+      "source": "McDonald, Gaspari, McNamara & Tremblay 2018, ApJ 858, 45 (arXiv 1803.04972v1); table environments kept verbatim from the arXiv TeX source",
+      "doi_or_url": "https://arxiv.org/src/1803.04972",
+      "retrieved": "2026-12-08",
+      "path": "docs/data/external/clusters/mcdonald2018/mcdonald2018_tables_1_5.tex",
+      "sha256": "c2914e2ae83e9c291dad26e467647ca26180b30a2026ad071c7bab2d0d6b85b4",
+      "license": "Table values are factual data from a public paper; the source archive is not stored; cite McDonald et al. 2018 (doi 10.3847/1538-4357/aabace)",
+      "visibility": "PUBLIC",
+      "note": "Author's permission 2026-12-08 ('ดาวน์โหลดได้'). Source archive 136,456 bytes, sha256 d1c8047083a3551843552be42d10ce02ebc54bf649e17c31faa898e6ede4bf5d. Opened only with digits masked: captions, headers, names; a script counted names in both tables and which have Mdot_cool > 30 Msun/yr and SFR upper limits, printing names only. Median and scatter known from the abstract (SEEN_SUMMARY). Trailing spaces stripped from each line (git whitespace check). Exposure slip, 2026-12-08: a git whitespace check printed four unmasked rows (MS 1455.0+2232, H1821+643, IRAS 09104+4109, RXJ1532.9+3021: their log Mdot_cool and log SFR). None of them is among the 13 clusters the card would use."
     }
   ]
 }
