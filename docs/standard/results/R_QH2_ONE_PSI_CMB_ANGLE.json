@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_QH2_ONE_PSI_CMB_ANGLE",
+  "claim_id": "C_QH2_ONE_PSI_CMB_ANGLE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "window_points",
+      "value": "7 (QH1 fine scan: EMG-sized change of F, 1 + w0 >= 0.02, Cassini and LLR today)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "peak_field_energy_share",
+      "value": "0.30-0.39 at z = 5-7",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "H_over_H_LCDM_minus_1_at_z5",
+      "value": "0.23-0.31",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "theta_star_shift_fixed_densities",
+      "value": "+0.070 to +0.097 at omega_b = 0.02237, omega_m = 0.14237, Omega_m = 0.30",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "theta_star_shift_at_h_0.45_xi_0.02_lambda_1e3_m_H0",
+      "value": 0.0064,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "points_restored_within_h_0.45",
+      "value": "2 of 7 (xi = 0.05), at h = 0.461 and 0.473",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "bao_DM_over_rs_shift_at_matched_points",
+      "value": "+0.27 to +0.29 (z = 0.51), +0.17 (z = 1.32), +0.12 (z = 2.33)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "hiclass_crosscheck",
+      "value": "hi_class v3.4.0.1 + hiclass_uet_psi.patch: H(z) agrees with this code to 1e-4 over z = 0-1e5, F(1090)/F0 - 1 = 0.03614 vs 0.03612, 100 theta_s 1.1366 vs LambdaCDM 1.0449 (+8.8 percent; this code +8.7 percent); with one 0.06 eV neutrino no H0 in 45-95 restores theta_s at s = 0.033",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_one_psi_cmb_forecast.py",
+    "commit": "23ac084d1"
+  },
+  "artifacts": [],
+  "date": "2026-12-03",
+  "note": "Background-only forecast, no data opened: theta* uses the Hu-Sugiyama z* fit and the GR sound speed (as C2); r_s(z*) stands in for r_drag in the BAO ratio (AI approximation); omega_b, omega_m are AI reference values held fixed while h is lowered; lambda (units of rho_m0) and m/H0 held fixed. A full fit could also move omega_c and omega_b; the size of the miss (7-10 percent in theta*, 12-29 percent in BAO distances at the only matched points) makes recovery unlikely but this is not a data confrontation. Cause: the quartic swing that makes the QH1 window stores energy comparable to matter at z of a few. The author chose to record this forecast instead of running Test Card T045 (2026-12-03, chat). Field: EMG (Braglia et al. 2021) drains the quartic field early; the QH1 band is UET's single-field choice. Not UET-distinct."
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "uet-test-card-v2",
+  "test_id": "T045",
+  "status": "APPROVED",
+  "claim_id": "C_BUBBLE_ONLY_BALANCE",
+  "theory_card": {
+    "card_id": "UET_PARENT",
+    "version": 1
+  },
+  "hypothesis": "If cluster gas inside the cooling radius is heated only by cavities rising adiabatically (wave EH1, effervescent heating), the measured cavity power reaches the power that balance then needs, P_cav,tot = L_cool / f, where f is the pV-weighted fraction of cavity enthalpy released before the gas pressure falls to its value at r_cool.",
+  "observable": {
+    "quantity": "median over systems of x = log10(P_cav,tot / L_cool) + log10(f)",
+    "unit": "dex",
+    "domain": "central galaxies of cool-core clusters and groups with X-ray cavities (Rafferty et al. 2006); systems with numeric P_cav,tot, L_cool, r_cool, central kT and at least one cavity with a, b, pV (20 systems, 38 cavities by row count)"
+  },
+  "test_kind": "CONSTRAINT",
+  "data_sources": [
+    {
+      "data_id": "RAFFERTY2006_CAVITY_TABLES",
+      "role": "COMPARISON",
+      "exposure": "SEEN_SUMMARY"
+    }
+  ],
+  "prediction_method": {
+    "script": "core/03_lanes/persistence/t045_bubble_only_balance.py",
+    "description": "Per cavity V = (4 pi/3) a b^2, p_i = pV/V. Gas pressure at r_cool from t_cool = 7.7 Gyr: n_e = 3.456 kT / (Lambda t), p = 1.92 n_e kT, Lambda = c_L x free-free (Rybicki & Lightman 5.15b, Gaunt 1.2, sum n_i Z^2 = 1.33 n_H), T(r_cool) = c_T x central kT. f_i = 1 - min(1, p_cool/p_i)^(1/4); f = sum pV_i f_i / sum pV_i. x per system; median and 10,000-sample bootstrap (seed 45). Variants c_T in {1, 2}, c_L in {1, 2}."
+  },
+  "free_parameters": [],
+  "fixed_parameters": [
+    "enthalpy release exponent 1/4 (relativistic gas, gamma = 4/3; EH1)",
+    "4pV per cavity and buoyancy age as in Rafferty et al. 2006 (their P_cav,tot)",
+    "prolate cavity volume (4 pi/3) a b^2 (AI reading of the Birzan et al. 2004 convention)",
+    "T(r_cool) = 1x or 2x the central kT (AI choice, cool-core range)",
+    "cooling function: free-free x 1 or x 2 for lines (AI choice)",
+    "systems with an upper limit or no value for L_cool, or no central kT, are left out (fixed before any value was read)"
+  ],
+  "pass_criterion": "PASS if the median x >= -0.30 in all four variants.",
+  "fail_criterion": "FAIL if the bootstrap 95% upper bound of the median x is below -0.48 in all four variants. INCONCLUSIVE otherwise.",
+  "drafted_by": "claude",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-07",
+    "role": "AUTHOR"
+  },
+  "note": "Brief: topics/0.2_Black_Hole_Physics/Doc/PROPOSAL_EH1_CAVITY_BALANCE_2026-12-07.md. Disclosure: not blind. From abstracts the drafter knows that P_cav and L_cool agree on average with large scatter and that cavities in over half of the 33 systems could balance cooling (Rafferty et al. 2006); the paper's footnotes say P_cav is a lower limit (shocks, ages). Table values were opened only as row counts (34 rows in Table 2 including the header, 64 cavity rows, 29 systems with central kT). Rival (reported, not deciding): the field's balance assumption P_cav/L_cool = 1, i.e. median log10(P_cav/L_cool) near 0. Thresholds: -0.30 dex = factor 2, -0.48 dex = factor 3, the size of the P_cav systematics. A FAIL hits the added one-channel assumption, not the UET core or the mapping (brief item C)."
+}

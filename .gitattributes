@@ -71,3 +71,4 @@ pytest.ini text eol=lf
 
 # Frozen verifier source archives retain their committed bytes, not checkout EOLs.
 /topics/**/Result/previews/*.py.txt -text
+/core/03_lanes/scalar_tensor/hiclass_uet_psi.patch -whitespace

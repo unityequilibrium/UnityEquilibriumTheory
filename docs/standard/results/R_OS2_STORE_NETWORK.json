@@ -1,0 +1,34 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_OS2_STORE_NETWORK",
+  "claim_id": "C_L3_STORE_NETWORK",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "order of convergence of the balance with hits",
+      "value": 2,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics tests",
+      "value": 66,
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "code mutations caught",
+      "value": "29 of 29 (one after adding an assertion)",
+      "uncertainty": null,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_store_network.py",
+    "commit": "73cdb510c8dfcd38ea9612b4780ca5ffd2b2d247"
+  },
+  "artifacts": [],
+  "date": "2026-12-01",
+  "note": "Topic 0.14, step R5 of core/MAIN_LOGIC_DRAFT.md; the need came from an exploration (not a test) on published sockeye salmon means in which a constant hit rate is wrong in all six creeks. h, phi, X, y are inputs; well-mixed encounters, mean-zero noise, no learning or defence; the one-type result needs all heat eaten to be dumped in one sink. Field: condition-dependent predation and healthy herds (Packer et al. 2003 through Richards et al. 2023; no such effect in a laboratory test, Gutierrez et al. 2025), Lotka-Volterra, competitive exclusion. Stores of pairs, agreements and quantum parts are outside. Mapping to real systems is AI and untested. Agreement with the field is not evidence for UET over it."
+}

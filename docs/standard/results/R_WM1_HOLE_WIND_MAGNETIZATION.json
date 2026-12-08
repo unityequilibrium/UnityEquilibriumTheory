@@ -1,0 +1,76 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_WM1_HOLE_WIND_MAGNETIZATION",
+  "claim_id": "C_HOLE_WIND_MAGNETIZATION",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "michel_kinetic_share",
+      "value": "1/3",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "michel_far_zone_sigma_w",
+      "value": 1.0,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "sigma_w_for_post_shock_beta_1p2",
+      "value": 0.065,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "rough_weak_field_sigma_w_for_beta_1p2",
+      "value": 0.078,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "post_shock_beta_sigma_0p01",
+      "value": 9.1,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "post_shock_beta_sigma_0p1",
+      "value": 0.7,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "shock_heated_share_sigma_0p01",
+      "value": 0.86,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "shock_heated_share_sigma_0p1",
+      "value": 0.42,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "shock_heated_share_sigma_0p5",
+      "value": 0.023,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "shock_heated_share_sigma_1",
+      "value": "0 (no shock)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_hole_wind_magnetization.py",
+    "commit": "15d3a0fc398217eaa85e9e209824d42c02fe8a77"
+  },
+  "artifacts": [],
+  "date": "2026-12-05",
+  "note": "Cold radial magnetized wind far zone (flux freezing B_phi r v = const, mass conservation): E(v) = v^2/2 + v_M^3/v has no explicit r, so a coasting wind keeps sigma_w; its minimum (Michel 1969 smooth fast-point solution) gives kinetic share 1/3, matching the bound quoted in Beskin 2011 (arXiv 1103.3375, passage read), and sigma_w = 1, i.e. v = v_A: no reverse shock. Cold-upstream perpendicular MHD shock solved exactly (gamma = 5/3); fluxes rebuilt in physical units on both sides as a second route; downstream sub-fast. Post-shock beta = 1.2 (WC2's half-burn point via Kawazura et al. 2019) needs sigma_w = 0.065. Radial geometry is an AI choice; collimation, field dissipation and the seed field of radiation-driven winds are not modelled. Not UET-distinct; no data."
+}

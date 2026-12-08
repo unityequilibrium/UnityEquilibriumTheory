@@ -1,0 +1,66 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SC2_SEED_SIZE",
+  "claim_id": "C_THRESHOLD_NEEDS_LARGE_SEEDS",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "rcrit_beta1_a0_0.01",
+      "value": 1.02,
+      "uncertainty": "no drag 0.60, q = 0.5 0.99",
+      "unit": "t_cool/t_ff"
+    },
+    {
+      "name": "rcrit_beta1_a0_0.1",
+      "value": 1.61,
+      "uncertainty": "no drag 1.23, q = 0.5 1.37",
+      "unit": "t_cool/t_ff"
+    },
+    {
+      "name": "rcrit_beta1_a0_0.3",
+      "value": 3.98,
+      "uncertainty": "no drag 3.38, q = 0.5 2.95",
+      "unit": "t_cool/t_ff"
+    },
+    {
+      "name": "rcrit_beta1_a0_0.5",
+      "value": 8.68,
+      "uncertainty": "no drag 7.80, q = 0.5 5.90",
+      "unit": "t_cool/t_ff"
+    },
+    {
+      "name": "seed_radius_for_rcrit_10_beta1",
+      "value": 0.54,
+      "uncertainty": "variants 0.54-0.69 (no drag 0.57, q = 0.5 0.69)",
+      "unit": "release radius r0"
+    },
+    {
+      "name": "seed_radius_for_rcrit_10_beta0.3",
+      "value": 0.145,
+      "uncertainty": "base case only",
+      "unit": "release radius r0"
+    },
+    {
+      "name": "rcrit_beta3_a0_1",
+      "value": 4.15,
+      "uncertainty": "10 not reached for a0 <= r0",
+      "unit": "t_cool/t_ff"
+    },
+    {
+      "name": "condensed_cloud_radius_beta1",
+      "value": 0.0055,
+      "uncertainty": "variants 0.0055-0.014, at r ~ 0.06 r0",
+      "unit": "release radius r0"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_seed_size.py",
+    "commit": "b677c5f2b9f2e030122c25a7b946bc19738a5342"
+  },
+  "artifacts": [
+    "topics/0.2_Black_Hole_Physics/Result/sc2_seed_size_2026-12-07.json"
+  ],
+  "date": "2026-12-07",
+  "note": "SC1 blob model unchanged (Singh & Sharma 2015 compression with cutoff exp(-beta M_encr/M)); beta fixed at 1, the value the source's own motivation gives, and the seed radius a0 varied. Without drag only beta/a0 matters (bigger blobs meet less gas per own mass). The threshold reaches t_cool/t_ff = 10 only for a0 ~ 0.54-0.69 r0, i.e. a seed about half the radius it falls from; this breaks the model's a << r assumption, so read it as: small blobs with a physical cutoff cannot give 10, a large-scale (shell-like, low-l) perturbation would be needed. Inference only, not computed: points to uplift or sloshing rather than small blobs. Same trend with blob size as the source's Table 1. Not UET-distinct."
+}

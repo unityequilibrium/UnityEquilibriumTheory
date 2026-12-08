@@ -133,7 +133,7 @@ $$\tau = \int \frac{dF}{P(F)} \qquad N = b\,\tau \qquad \frac{dx_i}{dt} = x_i\,(
 ## 4. หลักฐานตอนนี้
 
 ระดับหลักฐานตาม [`docs/STANDARD.md`](docs/STANDARD.md): `L1` สอดคล้องภายใน, `L2` เทียบกับข้อมูลภายนอกแล้ว, `L3` มีผู้อื่นทำซ้ำได้
-ทะเบียนอยู่ที่ [`docs/standard/claims.json`](docs/standard/claims.json) (103 ข้ออ้าง: L1 72 ข้อ, L2 25 ข้อ, FAILED 6 ข้อ, ยังไม่มี L3)
+ทะเบียนอยู่ที่ [`docs/standard/claims.json`](docs/standard/claims.json) (166 ข้ออ้าง: L0 1 ข้อ, L1 131 ข้อ, L2 27 ข้อ, FAILED 7 ข้อ, ยังไม่มี L3)
 เกณฑ์ผ่าน/ไม่ผ่านถูก commit และผู้เขียนอนุมัติก่อนเทียบข้อมูลทุกครั้ง ไม่มีการเทียบครั้งไหนเป็นแบบ blind
 
 **ไม่ผ่าน** (บันทึกเป็นผล ไม่ซ่อน):
@@ -143,6 +143,7 @@ $$\tau = \int \frac{dF}{P(F)} \qquad N = b\,\tau \qquad \frac{dx_i}{dt} = x_i\,(
 | T015 | ฮีเลียมเหลวยิ่งยวด He II เป็นสถานะควบแน่นของสนามสสารใน action แม่ ที่ระดับ tree (สายที่ Topic 13 สมมติไว้) | FAILED: ความเร็วเสียงคำนวณได้ 848 m/s วัดได้ 233.1 m/s สูงเกิน 3.6 เท่า |
 | T018 | อายุสัตว์ = ทุนต่อกรัมเท่ากันทุกสปีชีส์ ÷ อัตราเมแทบอลิซึม (ขอบเขตที่ผู้เขียนกำหนด 2026-11-17) | FAILED: นกใช้พลังงานต่อกรัมตลอดชีวิตมากกว่าสัตว์เลี้ยงลูกด้วยนมขนาดเท่ากันราว 2.5 เท่า |
 | T024 | ช่วงห่างระหว่างนวัตกรรมแสงสว่างสั้นลงตามประชากรโลกแบบ N^-0.27 (urban scaling, Bettencourt et al. 2007) | FAILED: ความชัน -1.43 (95%: -2.14 ถึง -0.72) เข้ากับ -1 ของ Kremer (1993); UET จึงยืมหลักการของ Kremer สำหรับนวัตกรรมเทียบกับประชากรโลก |
+| T044 | พลังงานมืดแบบโฮโลกราฟิกที่ c = 1 ซึ่งขอบฟ้ากำหนด (wave HC1) ไม่มีตัวเลขเสรีเพิ่มจาก ΛCDM เทียบ DESI DR2 BAO + Pantheon+ + CMB แบบย่อของ Planck 2018 (จักรวาลวิทยา) | FAILED: Δχ² = +112 เทียบ ΛCDM (เกณฑ์ 9) มาจาก CMB 53; ปล่อย c เสรี (0.69) ยังแย่กว่า 35 จึงพังที่รูปแบบของแบบจำลองโฮโลกราฟิก ไม่ใช่แค่ c = 1; ข้อมูลยุคหลังอย่างเดียวชอบ c = 1 กว่า 3.4 |
 
 **เทียบกับข้อมูลแล้ว (L2):**
 
@@ -195,7 +196,7 @@ topic วิจัยหลักเดิม 0.0–0.26 ใช้ engine ขอ
 
 | ID | หัวข้อ | เหตุที่เก็บ |
 |---|---|---|
-| 0.3 | [Cosmology](topics/0.3_Cosmology_Hubble_Tension/) | proposal ของ Test Card T040 และ T041 (w(a) ของพลังงานมืด) |
+| 0.3 | [Cosmology](topics/0.3_Cosmology_Hubble_Tension/) | proposal ของ Test Card T040 และ T041 (w(a) ของพลังงานมืด) และ T044 (พลังงานมืดโฮโลกราฟิก c = 1, FAILED) |
 | 0.11 | [Phase Transitions](topics/0.11_Phase_Transitions/) | เฉพาะ 8 ไฟล์ที่ calculation contract lock ไว้ |
 | 0.13 | [Thermodynamic Bridge](topics/0.13_Thermodynamic_Bridge/) | topic เดียวที่ใช้ parent action; T015 และ contract ของมัน |
 | 0.18 | [Mathnicry](topics/0.18_Mathnicry/) | มีงาน Lean ทำอยู่ |

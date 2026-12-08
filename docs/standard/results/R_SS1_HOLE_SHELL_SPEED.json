@@ -1,0 +1,94 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SS1_HOLE_SHELL_SPEED",
+  "claim_id": "C_HOLE_SHELL_SPEED_THRESHOLD",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "threshold_no_leak_sigma_mode_q_0p17",
+      "value": 0.0028,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_no_leak_own_speed_q_0",
+      "value": 0.0047,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_no_leak_own_speed_q_0p17",
+      "value": 0.0104,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_open_1.0_sigma_mode_q_0p17",
+      "value": 1.84,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_open_0.02_sigma_mode_q_0p17",
+      "value": 0.99,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_open_1.0_own_speed_q_0p17",
+      "value": 1.22,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_open_0.5_own_speed_q_0p17",
+      "value": 1.08,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_open_0.2_own_speed_q_0p17",
+      "value": 1.0,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_open_0.05_own_speed_q_0p17",
+      "value": 1.0,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_open_0.02_own_speed_q_0p17",
+      "value": 0.99,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_open_1.0_own_speed_start_10_pc",
+      "value": 1.22,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_open_0.2_own_speed_start_10_pc",
+      "value": 0.98,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_open_0.02_own_speed_start_10_pc",
+      "value": 0.098,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_hole_shell_speed.py",
+    "commit": "f5c5e9f600199f54d30c849d926551b185fe02f8"
+  },
+  "artifacts": [],
+  "date": "2026-12-06",
+  "note": "TH1/LK1 shell with ZR1's burned share evaluated at the shell's own speed v_s = max(|Rdot|, R/t) (FGQ 2012 sec. 2.2 flow time R/v_s, shocked-wind density at v_s) instead of sigma. Limits checked: sigma mode reproduces TH1 (0.0028) and LK1 (1.84, 0.99) through the same code; burned everywhere gives King; constant share with leak gives LK1; the burned radius moves as v_s^-1.4 (FGQ eq. 17). No leak: threshold rises 3.7x to 0.010 M_sigma (q = 0.17), still ~100x below M_sigma. With leak: 20% or more open gives 0.98-1.22 M_sigma (was 0.8-1.9); fully open falls from 1.84 to 1.22 because a shell near M_sigma moves below sigma in the momentum-driven phase and burns more. Small open fractions stay start-dependent (0.99 at 1 pc, 0.098 at 10 pc). The pre-run hand estimate (threshold falls because the shell is fast) was wrong for the leaky case. Speed fed to b, age cap and steady density are AI choices. Not UET-distinct; no data."
+}

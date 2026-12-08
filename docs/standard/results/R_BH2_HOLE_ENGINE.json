@@ -1,0 +1,46 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_BH2_HOLE_ENGINE",
+  "claim_id": "C_HOLE_ENGINE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "store at full spin over M",
+      "value": "0.2929",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "energy to a matched load from full spin, over M",
+      "value": "0.09206 (Ruffini and Sonnino 2026 reproduced)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "same over the store",
+      "value": "0.3143",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "rest mass from spin 0 to 1: radiated, stored, locked",
+      "value": "0.139, 0.252, 0.609",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics tests",
+      "value": 65,
+      "uncertainty": null,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_hole_engine.py",
+    "commit": "6c169d865aaf1fc845785de13a1b639b00077e5e"
+  },
+  "artifacts": [],
+  "date": "2026-11-30",
+  "note": "12 deliberate code mutations all failed the tests. Topic 0.2, author 2026-11-17. Membrane torque assumed (its reading is disputed, Komissarov 2004); plasma, jets, interior and information not covered; does not lengthen a free orbit. Field results reproduced. Nearest theory: Blandford-Znajek, membrane paradigm, Bardeen 1970 (from memory, re-integrated). Agreement with the field is not evidence for UET over it."
+}

@@ -1,0 +1,5816 @@
+{
+ "lifts": [
+  1.05,
+  1.2,
+  1.5,
+  2.0,
+  3.0,
+  5.0,
+  10.0
+ ],
+ "R_crit": {
+  "sphere_drag_a0_5e-3": [
+   1.5423,
+   3.1412,
+   5.5239,
+   8.6953,
+   13.4084,
+   20.5305,
+   34.253
+  ],
+  "sphere_drag_a0_1e-3": [
+   3.1462,
+   6.7887,
+   12.0982,
+   19.0506,
+   29.2267,
+   44.4175,
+   73.1266
+  ],
+  "sphere_drag_a0_2e-2": [
+   0.9715,
+   1.754,
+   2.9679,
+   4.64,
+   7.2188,
+   11.254,
+   19.4499
+  ],
+  "no_drag": [
+   0.6441,
+   0.9244,
+   1.3724,
+   2.0472,
+   3.3113,
+   5.7282,
+   11.5781
+  ],
+  "axial_skin_end_A20": [
+   0.8311,
+   1.3938,
+   2.2811,
+   3.5315,
+   5.5273,
+   8.7704,
+   15.7017
+  ]
+ },
+ "target_x": 10.0,
+ "critical_gain": {
+  "0.1": 17.8279,
+  "0.3": 6.5231,
+  "1.0": 1.8723
+ },
+ "max_steepness": {
+  "0.1": 19.8087,
+  "0.3": 7.2479,
+  "1.0": 2.0804
+ },
+ "per_curve": {
+  "sphere_drag_a0_5e-3": {
+   "lift_for_10": 2.2458,
+   "gamma_at_10": 1.1319,
+   "gamma_vs_lift": {
+    "1.05": 6.374,
+    "1.2": 3.5357,
+    "1.5": 1.9621,
+    "2.0": 1.2877,
+    "3.0": 0.9411,
+    "5.0": 0.7857,
+    "10.0": 0.6834
+   },
+   "cases": {
+    "cf1_median_eta0.1_eps1.0": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.1377,
+      "max_median_lift": 1.5298
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.3763,
+      "max_median_lift": 0.7864
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.311,
+      "max_median_lift": 0.058
+     },
+     "pareto": {
+      "scale_ln_u": 0.1363,
+      "index": 7.3344,
+      "steepness": 6.4795,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 9.221,
+       "steepness": 12.66,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 12.429,
+       "steepness": 10.659,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 20.007,
+       "steepness": 7.864,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.7": {
+       "x_s": 30.454,
+       "steepness": 6.189,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 54.079,
+       "steepness": 4.517,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 11.769,
+       "steepness": 15.512,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 15.254,
+       "steepness": 11.94,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 23.789,
+       "steepness": 8.1,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.7": {
+       "x_s": 35.56,
+       "steepness": 6.453,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 62.989,
+       "steepness": 4.517,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 15.37,
+       "steepness": 17.993,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 19.284,
+       "steepness": 13.08,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 29.449,
+       "steepness": 8.574,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.7": {
+       "x_s": 43.287,
+       "steepness": 6.453,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 76.675,
+       "steepness": 4.517,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 21.298,
+       "steepness": 19.783,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 26.344,
+       "steepness": 13.842,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 39.009,
+       "steepness": 9.034,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.7": {
+       "x_s": 57.109,
+       "steepness": 6.453,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 101.158,
+       "steepness": 4.517,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta0.1_eps0.3": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.1207,
+      "max_median_lift": 1.6864
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.33,
+      "max_median_lift": 1.0264
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.1496,
+      "max_median_lift": 0.1468
+     },
+     "pareto": {
+      "scale_ln_u": 0.171,
+      "index": 5.8462,
+      "steepness": 5.1648,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 8.291,
+       "steepness": 10.093,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 10.969,
+       "steepness": 8.623,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 16.96,
+       "steepness": 6.644,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 24.59,
+       "steepness": 5.113,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 40.706,
+       "steepness": 3.961,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 10.807,
+       "steepness": 12.782,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 13.645,
+       "steepness": 9.712,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 20.249,
+       "steepness": 6.895,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 29.007,
+       "steepness": 5.345,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 47.412,
+       "steepness": 3.961,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 14.288,
+       "steepness": 15.049,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 17.465,
+       "steepness": 11.202,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 25.271,
+       "steepness": 7.206,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 35.481,
+       "steepness": 5.659,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 57.714,
+       "steepness": 3.961,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 19.954,
+       "steepness": 17.241,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 23.985,
+       "steepness": 11.861,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 33.843,
+       "steepness": 7.886,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.7": {
+       "x_s": 46.81,
+       "steepness": 5.659,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 76.143,
+       "steepness": 3.961,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta0.1_eps0.1": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.1033,
+      "max_median_lift": 1.8389
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.2823,
+      "max_median_lift": 1.3005
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 0.9835,
+      "max_median_lift": 0.3348
+     },
+     "pareto": {
+      "scale_ln_u": 0.2228,
+      "index": 4.4884,
+      "steepness": 3.9652,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 7.322,
+       "steepness": 7.681,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 9.479,
+       "steepness": 6.495,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.5": {
+       "x_s": 14.06,
+       "steepness": 5.093,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 19.395,
+       "steepness": 4.208,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 30.094,
+       "steepness": 3.238,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 9.813,
+       "steepness": 10.057,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 12.038,
+       "steepness": 7.864,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 17.02,
+       "steepness": 5.692,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 23.08,
+       "steepness": 4.311,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 35.157,
+       "steepness": 3.389,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 13.178,
+       "steepness": 12.256,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 15.673,
+       "steepness": 9.103,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 21.372,
+       "steepness": 5.94,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 28.618,
+       "steepness": 4.555,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 42.796,
+       "steepness": 3.389,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 18.626,
+       "steepness": 14.64,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 21.681,
+       "steepness": 9.929,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 29.003,
+       "steepness": 6.402,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 37.969,
+       "steepness": 4.841,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 56.462,
+       "steepness": 3.389,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta1.4_eps1.0": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.1696,
+      "max_median_lift": 1.2289
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.4636,
+      "max_median_lift": 0.4322
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.615,
+      "max_median_lift": 0.0072
+     },
+     "pareto": {
+      "scale_ln_u": 0.0944,
+      "index": 10.5965,
+      "steepness": 9.3614,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": false,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 10.959,
+       "steepness": 18.158,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 15.343,
+       "steepness": 14.761,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 26.829,
+       "steepness": 10.281,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.7": {
+       "x_s": 44.052,
+       "steepness": 7.949,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w1.0": {
+       "x_s": 91.308,
+       "steepness": 5.565,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 13.634,
+       "steepness": 20.453,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 18.424,
+       "steepness": 15.989,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 31.522,
+       "steepness": 10.798,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.7": {
+       "x_s": 51.31,
+       "steepness": 7.949,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w1.0": {
+       "x_s": 106.351,
+       "steepness": 5.565,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 17.453,
+       "steepness": 23.6,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 23.071,
+       "steepness": 16.517,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 38.42,
+       "steepness": 11.129,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.7": {
+       "x_s": 62.458,
+       "steepness": 7.949,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w1.0": {
+       "x_s": 129.459,
+       "steepness": 5.565,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 23.969,
+       "steepness": 24.989,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 31.128,
+       "steepness": 17.92,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 50.688,
+       "steepness": 11.129,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.7": {
+       "x_s": 82.402,
+       "steepness": 7.949,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w1.0": {
+       "x_s": 170.797,
+       "steepness": 5.565,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta1.4_eps0.3": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.1558,
+      "max_median_lift": 1.359
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.4257,
+      "max_median_lift": 0.569
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.4832,
+      "max_median_lift": 0.0188
+     },
+     "pareto": {
+      "scale_ln_u": 0.1098,
+      "index": 9.1084,
+      "steepness": 8.0467,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": false,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 10.206,
+       "steepness": 15.711,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 14.058,
+       "steepness": 12.799,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 23.699,
+       "steepness": 9.156,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.7": {
+       "x_s": 37.617,
+       "steepness": 7.301,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w1.0": {
+       "x_s": 72.869,
+       "steepness": 5.111,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 12.811,
+       "steepness": 18.321,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 17.017,
+       "steepness": 14.306,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 28.0,
+       "steepness": 9.555,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.7": {
+       "x_s": 43.815,
+       "steepness": 7.301,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w1.0": {
+       "x_s": 84.874,
+       "steepness": 5.111,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 16.539,
+       "steepness": 21.186,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 21.369,
+       "steepness": 14.931,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 34.322,
+       "steepness": 10.221,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.7": {
+       "x_s": 53.335,
+       "steepness": 7.301,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w1.0": {
+       "x_s": 103.315,
+       "steepness": 5.111,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 22.788,
+       "steepness": 22.693,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 28.999,
+       "steepness": 16.091,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 45.282,
+       "steepness": 10.221,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.7": {
+       "x_s": 70.366,
+       "steepness": 7.301,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w1.0": {
+       "x_s": 136.305,
+       "steepness": 5.111,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta1.4_eps0.1": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.1421,
+      "max_median_lift": 1.4882
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.3884,
+      "max_median_lift": 0.7293
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.3531,
+      "max_median_lift": 0.0446
+     },
+     "pareto": {
+      "scale_ln_u": 0.129,
+      "index": 7.7505,
+      "steepness": 6.8471,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 9.463,
+       "steepness": 13.384,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 12.818,
+       "steepness": 11.145,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 20.868,
+       "steepness": 8.135,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.7": {
+       "x_s": 32.114,
+       "steepness": 6.504,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 58.196,
+       "steepness": 4.662,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 12.021,
+       "steepness": 16.217,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 15.679,
+       "steepness": 12.527,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 24.778,
+       "steepness": 8.44,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.7": {
+       "x_s": 37.434,
+       "steepness": 6.66,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 67.783,
+       "steepness": 4.662,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 15.654,
+       "steepness": 18.773,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 19.778,
+       "steepness": 13.525,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 30.602,
+       "steepness": 8.958,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.7": {
+       "x_s": 45.568,
+       "steepness": 6.66,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 82.511,
+       "steepness": 4.662,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 21.657,
+       "steepness": 20.486,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 26.98,
+       "steepness": 14.378,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 40.467,
+       "steepness": 9.325,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.7": {
+       "x_s": 60.118,
+       "steepness": 6.66,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 108.858,
+       "steepness": 4.662,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_max_eta0.1_eps1.0": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.0883,
+      "max_median_lift": 1.9591
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.2412,
+      "max_median_lift": 1.5463
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 0.8404,
+      "max_median_lift": 0.6119
+     },
+     "pareto": {
+      "scale_ln_u": 0.2891,
+      "index": 3.459,
+      "steepness": 3.0558,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 6.467,
+       "steepness": 5.822,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.3": {
+       "x_s": 8.175,
+       "steepness": 4.857,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.5": {
+       "x_s": 11.684,
+       "steepness": 3.959,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 15.562,
+       "steepness": 3.32,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 22.544,
+       "steepness": 2.566,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 8.939,
+       "steepness": 7.884,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 10.689,
+       "steepness": 6.173,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.5": {
+       "x_s": 14.435,
+       "steepness": 4.431,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 18.668,
+       "steepness": 3.576,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 26.69,
+       "steepness": 2.671,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 12.234,
+       "steepness": 10.169,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 14.155,
+       "steepness": 7.287,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 18.349,
+       "steepness": 4.987,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 23.367,
+       "steepness": 3.694,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 32.817,
+       "steepness": 2.849,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 17.508,
+       "steepness": 12.294,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 19.792,
+       "steepness": 8.4,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 25.133,
+       "steepness": 5.26,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 31.496,
+       "steepness": 4.012,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 43.311,
+       "steepness": 2.896,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_max_eta0.1_eps0.3": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.0621,
+      "max_median_lift": 2.1329
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.1696,
+      "max_median_lift": 1.9506
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 0.5909,
+      "max_median_lift": 1.3744
+     },
+     "pareto": {
+      "scale_ln_u": 0.5074,
+      "index": 1.9709,
+      "steepness": 1.7411,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": true
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 4.923,
+       "steepness": 3.292,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.3": {
+       "x_s": 5.808,
+       "steepness": 2.471,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.5": {
+       "x_s": 7.636,
+       "steepness": 1.922,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 9.491,
+       "steepness": 1.675,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 12.362,
+       "steepness": 1.438,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 7.347,
+       "steepness": 4.63,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.3": {
+       "x_s": 8.267,
+       "steepness": 3.45,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.5": {
+       "x_s": 10.135,
+       "steepness": 2.488,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 12.051,
+       "steepness": 2.026,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 15.18,
+       "steepness": 1.61,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 10.571,
+       "steepness": 6.451,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.3": {
+       "x_s": 11.527,
+       "steepness": 4.598,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.5": {
+       "x_s": 13.535,
+       "steepness": 2.977,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 15.687,
+       "steepness": 2.345,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 19.199,
+       "steepness": 1.768,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 15.554,
+       "steepness": 8.168,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 16.673,
+       "steepness": 5.648,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.5": {
+       "x_s": 19.048,
+       "steepness": 3.532,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 21.699,
+       "steepness": 2.557,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 26.234,
+       "steepness": 1.87,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_max_eta0.1_eps0.1": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.0281,
+      "max_median_lift": 2.2633
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.0768,
+      "max_median_lift": 2.2941
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 0.2677,
+      "max_median_lift": 2.4185
+     },
+     "pareto": {
+      "scale_ln_u": 1.6314,
+      "index": 0.613,
+      "steepness": 0.5415,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": true
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 2.454,
+       "steepness": 0.6,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.3": {
+       "x_s": 2.105,
+       "steepness": 0.361,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.5": {
+       "x_s": 1.496,
+       "steepness": 0.198,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 1.051,
+       "steepness": 0.141,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 0.619,
+       "steepness": 0.099,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 4.939,
+       "steepness": 1.496,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.3": {
+       "x_s": 4.651,
+       "steepness": 0.938,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.5": {
+       "x_s": 4.068,
+       "steepness": 0.48,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 3.467,
+       "steepness": 0.283,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 2.477,
+       "steepness": 0.121,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 8.079,
+       "steepness": 2.296,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.3": {
+       "x_s": 7.772,
+       "steepness": 1.476,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.5": {
+       "x_s": 7.161,
+       "steepness": 0.819,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 6.551,
+       "steepness": 0.537,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 5.643,
+       "steepness": 0.327,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 12.723,
+       "steepness": 3.299,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.3": {
+       "x_s": 12.389,
+       "steepness": 2.174,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.5": {
+       "x_s": 11.735,
+       "steepness": 1.265,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 11.093,
+       "steepness": 0.868,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 10.145,
+       "steepness": 0.564,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    }
+   }
+  },
+  "sphere_drag_a0_1e-3": {
+   "lift_for_10": 1.3705,
+   "gamma_at_10": 2.3169,
+   "gamma_vs_lift": {
+    "1.05": 6.9463,
+    "1.2": 3.6899,
+    "1.5": 1.9814,
+    "2.0": 1.2794,
+    "3.0": 0.9271,
+    "5.0": 0.7686,
+    "10.0": 0.6616
+   },
+   "cases": {
+    "cf1_median_eta0.1_eps1.0": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.0673,
+      "max_median_lift": 1.1361
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.1838,
+      "max_median_lift": 0.8208
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 0.6405,
+      "max_median_lift": 0.2297
+     },
+     "pareto": {
+      "scale_ln_u": 0.0531,
+      "index": 18.8294,
+      "steepness": 8.1269,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": false,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 20.194,
+       "steepness": 12.763,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 27.122,
+       "steepness": 10.819,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 43.309,
+       "steepness": 8.034,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.7": {
+       "x_s": 65.248,
+       "steepness": 6.371,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 113.783,
+       "steepness": 4.666,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 25.702,
+       "steepness": 15.733,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 33.183,
+       "steepness": 12.134,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 51.295,
+       "steepness": 8.297,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.7": {
+       "x_s": 75.827,
+       "steepness": 6.666,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 131.886,
+       "steepness": 4.666,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 33.432,
+       "steepness": 18.287,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 41.775,
+       "steepness": 13.35,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 63.153,
+       "steepness": 8.818,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.7": {
+       "x_s": 91.725,
+       "steepness": 6.666,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 159.538,
+       "steepness": 4.666,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 46.041,
+       "steepness": 20.233,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 56.662,
+       "steepness": 14.203,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 82.936,
+       "steepness": 9.332,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.7": {
+       "x_s": 119.949,
+       "steepness": 6.666,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 208.628,
+       "steepness": 4.666,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta0.1_eps0.3": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.059,
+      "max_median_lift": 1.1915
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.1612,
+      "max_median_lift": 0.9348
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 0.5617,
+      "max_median_lift": 0.3615
+     },
+     "pareto": {
+      "scale_ln_u": 0.0666,
+      "index": 15.009,
+      "steepness": 6.478,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 18.17,
+       "steepness": 10.151,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 23.979,
+       "steepness": 8.734,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 36.829,
+       "steepness": 6.762,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 52.98,
+       "steepness": 5.24,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 86.426,
+       "steepness": 4.092,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 23.629,
+       "steepness": 12.942,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 29.734,
+       "steepness": 9.86,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 43.822,
+       "steepness": 7.047,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 62.232,
+       "steepness": 5.496,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 100.176,
+       "steepness": 4.092,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 31.114,
+       "steepness": 15.284,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 37.907,
+       "steepness": 11.408,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 54.412,
+       "steepness": 7.388,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.7": {
+       "x_s": 75.663,
+       "steepness": 5.845,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 121.179,
+       "steepness": 4.092,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 43.197,
+       "steepness": 17.612,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 51.707,
+       "steepness": 12.15,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 72.279,
+       "steepness": 8.142,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.7": {
+       "x_s": 98.945,
+       "steepness": 5.845,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 158.467,
+       "steepness": 4.092,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta0.1_eps0.1": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.0505,
+      "max_median_lift": 1.2429
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.1379,
+      "max_median_lift": 1.0494
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 0.4805,
+      "max_median_lift": 0.5408
+     },
+     "pareto": {
+      "scale_ln_u": 0.0868,
+      "index": 11.5229,
+      "steepness": 4.9734,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 16.054,
+       "steepness": 7.696,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 20.753,
+       "steepness": 6.553,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.5": {
+       "x_s": 30.626,
+       "steepness": 5.171,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 42.011,
+       "steepness": 4.295,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 64.498,
+       "steepness": 3.332,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 21.478,
+       "steepness": 10.157,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 26.281,
+       "steepness": 7.979,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 36.958,
+       "steepness": 5.794,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 49.802,
+       "steepness": 4.414,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 74.995,
+       "steepness": 3.5,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 28.731,
+       "steepness": 12.443,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 34.08,
+       "steepness": 9.254,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 46.198,
+       "steepness": 6.076,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 61.42,
+       "steepness": 4.681,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 90.719,
+       "steepness": 3.5,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 40.377,
+       "steepness": 14.93,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 46.85,
+       "steepness": 10.157,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 62.223,
+       "steepness": 6.582,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 80.794,
+       "steepness": 5.001,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 118.633,
+       "steepness": 3.5,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta1.4_eps1.0": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.0829,
+      "max_median_lift": 1.0208
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.2265,
+      "max_median_lift": 0.6127
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 0.789,
+      "max_median_lift": 0.0829
+     },
+     "pareto": {
+      "scale_ln_u": 0.0368,
+      "index": 27.2043,
+      "steepness": 11.7416,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": false,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 23.957,
+       "steepness": 18.391,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 33.374,
+       "steepness": 15.002,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 57.678,
+       "steepness": 10.553,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.7": {
+       "x_s": 93.295,
+       "steepness": 8.211,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w1.0": {
+       "x_s": 188.929,
+       "steepness": 5.748,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 29.711,
+       "steepness": 20.765,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 39.949,
+       "steepness": 16.302,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 67.469,
+       "steepness": 11.126,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.7": {
+       "x_s": 108.138,
+       "steepness": 8.211,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w1.0": {
+       "x_s": 218.988,
+       "steepness": 5.748,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 37.881,
+       "steepness": 24.033,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 49.782,
+       "steepness": 16.911,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 81.723,
+       "steepness": 11.496,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.7": {
+       "x_s": 130.81,
+       "steepness": 8.211,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w1.0": {
+       "x_s": 264.901,
+       "steepness": 5.748,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 51.674,
+       "steepness": 25.599,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 66.65,
+       "steepness": 18.458,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 106.87,
+       "steepness": 11.496,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.7": {
+       "x_s": 171.061,
+       "steepness": 8.211,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w1.0": {
+       "x_s": 346.413,
+       "steepness": 5.748,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta1.4_eps0.3": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.0761,
+      "max_median_lift": 1.0722
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.208,
+      "max_median_lift": 0.7008
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 0.7246,
+      "max_median_lift": 0.1324
+     },
+     "pareto": {
+      "scale_ln_u": 0.0428,
+      "index": 23.3839,
+      "steepness": 10.0927,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": false,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 22.33,
+       "steepness": 15.883,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 30.621,
+       "steepness": 12.997,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 51.106,
+       "steepness": 9.378,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.7": {
+       "x_s": 80.07,
+       "steepness": 7.541,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w1.0": {
+       "x_s": 151.865,
+       "steepness": 5.279,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 27.943,
+       "steepness": 18.599,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 36.952,
+       "steepness": 14.562,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 60.129,
+       "steepness": 9.817,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.7": {
+       "x_s": 92.808,
+       "steepness": 7.541,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w1.0": {
+       "x_s": 176.026,
+       "steepness": 5.279,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 35.932,
+       "steepness": 21.554,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 46.191,
+       "steepness": 15.271,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 73.27,
+       "steepness": 10.558,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.7": {
+       "x_s": 112.267,
+       "steepness": 7.541,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w1.0": {
+       "x_s": 212.933,
+       "steepness": 5.279,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 49.186,
+       "steepness": 23.23,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 62.215,
+       "steepness": 16.544,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 95.815,
+       "steepness": 10.558,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.7": {
+       "x_s": 146.812,
+       "steepness": 7.541,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w1.0": {
+       "x_s": 278.453,
+       "steepness": 5.279,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta1.4_eps0.1": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.0694,
+      "max_median_lift": 1.1209
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.1897,
+      "max_median_lift": 0.7911
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 0.6611,
+      "max_median_lift": 0.2021
+     },
+     "pareto": {
+      "scale_ln_u": 0.0503,
+      "index": 19.8978,
+      "steepness": 8.5881,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": false,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 20.719,
+       "steepness": 13.503,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 27.959,
+       "steepness": 11.314,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 45.131,
+       "steepness": 8.319,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.7": {
+       "x_s": 68.697,
+       "steepness": 6.705,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 122.158,
+       "steepness": 4.816,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 26.245,
+       "steepness": 16.454,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 34.094,
+       "steepness": 12.734,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 53.375,
+       "steepness": 8.651,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.7": {
+       "x_s": 79.692,
+       "steepness": 6.88,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 141.593,
+       "steepness": 4.816,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 34.04,
+       "steepness": 19.084,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 42.824,
+       "steepness": 13.813,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 65.556,
+       "steepness": 9.222,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.7": {
+       "x_s": 96.4,
+       "steepness": 6.88,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 171.28,
+       "steepness": 4.816,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 46.799,
+       "steepness": 20.956,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 57.995,
+       "steepness": 14.76,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 85.934,
+       "steepness": 9.632,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.7": {
+       "x_s": 126.063,
+       "steepness": 6.88,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 223.984,
+       "steepness": 4.816,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_max_eta0.1_eps1.0": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.0431,
+      "max_median_lift": 1.282
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.1178,
+      "max_median_lift": 1.142
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 0.4106,
+      "max_median_lift": 0.7261
+     },
+     "pareto": {
+      "scale_ln_u": 0.1126,
+      "index": 8.8802,
+      "steepness": 3.8328,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 14.179,
+       "steepness": 5.803,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.3": {
+       "x_s": 17.918,
+       "steepness": 4.884,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.5": {
+       "x_s": 25.521,
+       "steepness": 4.015,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 33.844,
+       "steepness": 3.375,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 48.671,
+       "steepness": 2.626,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 19.581,
+       "steepness": 7.942,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 23.373,
+       "steepness": 6.249,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.5": {
+       "x_s": 31.429,
+       "steepness": 4.501,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 40.468,
+       "steepness": 3.647,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 57.386,
+       "steepness": 2.742,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 26.704,
+       "steepness": 10.32,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 30.829,
+       "steepness": 7.4,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 39.789,
+       "steepness": 5.084,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 50.406,
+       "steepness": 3.783,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 70.154,
+       "steepness": 2.939,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 37.999,
+       "steepness": 12.521,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 42.853,
+       "steepness": 8.579,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 54.121,
+       "steepness": 5.393,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 67.414,
+       "steepness": 4.134,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 91.774,
+       "steepness": 2.991,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_max_eta0.1_eps0.3": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.0303,
+      "max_median_lift": 1.3364
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.0829,
+      "max_median_lift": 1.2793
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 0.2887,
+      "max_median_lift": 1.0782
+     },
+     "pareto": {
+      "scale_ln_u": 0.1976,
+      "index": 5.0598,
+      "steepness": 2.1838,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 10.769,
+       "steepness": 3.256,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.3": {
+       "x_s": 12.726,
+       "steepness": 2.452,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.5": {
+       "x_s": 16.741,
+       "steepness": 1.929,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 20.78,
+       "steepness": 1.689,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 26.978,
+       "steepness": 1.459,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 16.11,
+       "steepness": 4.64,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.3": {
+       "x_s": 18.118,
+       "steepness": 3.469,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.5": {
+       "x_s": 22.175,
+       "steepness": 2.515,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 26.309,
+       "steepness": 2.056,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 33.026,
+       "steepness": 1.636,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 23.119,
+       "steepness": 6.528,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.3": {
+       "x_s": 25.181,
+       "steepness": 4.662,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.5": {
+       "x_s": 29.498,
+       "steepness": 3.023,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 34.111,
+       "steepness": 2.384,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 41.596,
+       "steepness": 1.804,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 33.827,
+       "steepness": 8.302,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 36.217,
+       "steepness": 5.747,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.5": {
+       "x_s": 41.276,
+       "steepness": 3.604,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 46.889,
+       "steepness": 2.616,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 56.433,
+       "steepness": 1.918,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_max_eta0.1_eps0.1": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.0137,
+      "max_median_lift": 1.3757
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.0375,
+      "max_median_lift": 1.3848
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 0.1308,
+      "max_median_lift": 1.421
+     },
+     "pareto": {
+      "scale_ln_u": 0.6354,
+      "index": 1.5737,
+      "steepness": 0.6792,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": true
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 5.216,
+       "steepness": 0.555,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.3": {
+       "x_s": 4.415,
+       "steepness": 0.332,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.5": {
+       "x_s": 3.042,
+       "steepness": 0.182,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 2.071,
+       "steepness": 0.13,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 1.164,
+       "steepness": 0.091,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 10.806,
+       "steepness": 1.48,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.3": {
+       "x_s": 10.169,
+       "steepness": 0.925,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.5": {
+       "x_s": 8.871,
+       "steepness": 0.468,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 7.523,
+       "steepness": 0.273,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 5.269,
+       "steepness": 0.112,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 17.708,
+       "steepness": 2.308,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.3": {
+       "x_s": 17.039,
+       "steepness": 1.482,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.5": {
+       "x_s": 15.702,
+       "steepness": 0.819,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 14.364,
+       "steepness": 0.535,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 12.361,
+       "steepness": 0.324,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 27.755,
+       "steepness": 3.349,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.3": {
+       "x_s": 27.038,
+       "steepness": 2.206,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.5": {
+       "x_s": 25.629,
+       "steepness": 1.283,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 24.246,
+       "steepness": 0.88,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 22.198,
+       "steepness": 0.57,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    }
+   }
+  },
+  "sphere_drag_a0_2e-2": {
+   "lift_for_10": 4.3351,
+   "gamma_at_10": 0.8314,
+   "gamma_vs_lift": {
+    "1.05": 5.1986,
+    "1.2": 3.1562,
+    "1.5": 1.8889,
+    "2.0": 1.2939,
+    "3.0": 0.9714,
+    "5.0": 0.8294,
+    "10.0": 0.7433
+   },
+   "cases": {
+    "cf1_median_eta0.1_eps1.0": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.1874,
+      "max_median_lift": 2.5704
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.5123,
+      "max_median_lift": 1.039
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.7848,
+      "max_median_lift": 0.0299
+     },
+     "pareto": {
+      "scale_ln_u": 0.2472,
+      "index": 4.0456,
+      "steepness": 4.8658,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 4.923,
+       "steepness": 12.544,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 6.675,
+       "steepness": 10.348,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 10.952,
+       "steepness": 7.464,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.7": {
+       "x_s": 17.127,
+       "steepness": 5.746,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 31.961,
+       "steepness": 4.153,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 6.311,
+       "steepness": 15.1,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 8.249,
+       "steepness": 11.513,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 13.153,
+       "steepness": 7.629,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.7": {
+       "x_s": 20.259,
+       "steepness": 5.933,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 37.727,
+       "steepness": 4.153,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 8.314,
+       "steepness": 17.344,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 10.535,
+       "steepness": 12.444,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 16.519,
+       "steepness": 7.979,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.7": {
+       "x_s": 25.089,
+       "steepness": 5.933,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 46.722,
+       "steepness": 4.153,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 11.699,
+       "steepness": 18.718,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 14.661,
+       "steepness": 12.971,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 22.404,
+       "steepness": 8.307,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.7": {
+       "x_s": 33.913,
+       "steepness": 5.933,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 63.156,
+       "steepness": 4.153,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta0.1_eps0.3": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.1644,
+      "max_median_lift": 2.935
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.4492,
+      "max_median_lift": 1.493
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.5651,
+      "max_median_lift": 0.1057
+     },
+     "pareto": {
+      "scale_ln_u": 0.3101,
+      "index": 3.2248,
+      "steepness": 3.8786,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 4.423,
+       "steepness": 10.073,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 5.872,
+       "steepness": 8.433,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 9.21,
+       "steepness": 6.372,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 13.624,
+       "steepness": 4.808,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 23.466,
+       "steepness": 3.642,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 5.783,
+       "steepness": 12.513,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 7.35,
+       "steepness": 9.404,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 11.091,
+       "steepness": 6.539,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 16.253,
+       "steepness": 4.98,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 27.7,
+       "steepness": 3.642,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 7.709,
+       "steepness": 14.55,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 9.497,
+       "steepness": 10.726,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 14.026,
+       "steepness": 6.767,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 20.209,
+       "steepness": 5.203,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 34.304,
+       "steepness": 3.642,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 10.921,
+       "steepness": 16.365,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 13.268,
+       "steepness": 11.167,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 19.197,
+       "steepness": 7.259,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.7": {
+       "x_s": 27.318,
+       "steepness": 5.203,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 46.37,
+       "steepness": 3.642,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta0.1_eps0.1": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.1406,
+      "max_median_lift": 3.3023
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.3843,
+      "max_median_lift": 2.0606
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.339,
+      "max_median_lift": 0.3248
+     },
+     "pareto": {
+      "scale_ln_u": 0.4039,
+      "index": 2.4758,
+      "steepness": 2.9777,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 3.908,
+       "steepness": 7.752,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 5.062,
+       "steepness": 6.422,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.5": {
+       "x_s": 7.582,
+       "steepness": 4.926,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 10.599,
+       "steepness": 4.002,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 16.909,
+       "steepness": 3.009,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 5.242,
+       "steepness": 9.918,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 6.459,
+       "steepness": 7.646,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 9.244,
+       "steepness": 5.458,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 12.738,
+       "steepness": 4.066,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 20.009,
+       "steepness": 3.116,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 7.091,
+       "steepness": 11.877,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 8.484,
+       "steepness": 8.766,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 11.742,
+       "steepness": 5.62,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 16.02,
+       "steepness": 4.247,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 24.78,
+       "steepness": 3.116,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 10.158,
+       "steepness": 13.96,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 11.921,
+       "steepness": 9.388,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 16.251,
+       "steepness": 5.964,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 21.755,
+       "steepness": 4.451,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 33.495,
+       "steepness": 3.116,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta1.4_eps1.0": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.2309,
+      "max_median_lift": 1.9077
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.6311,
+      "max_median_lift": 0.4599
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 2.1987,
+      "max_median_lift": 0.0017
+     },
+     "pareto": {
+      "scale_ln_u": 0.1711,
+      "index": 5.845,
+      "steepness": 7.0301,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 5.867,
+       "steepness": 17.758,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 8.299,
+       "steepness": 14.23,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 14.95,
+       "steepness": 9.624,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.7": {
+       "x_s": 25.571,
+       "steepness": 7.309,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w1.0": {
+       "x_s": 56.497,
+       "steepness": 5.116,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 7.344,
+       "steepness": 19.805,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 10.043,
+       "steepness": 15.258,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 17.775,
+       "steepness": 9.999,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.7": {
+       "x_s": 30.185,
+       "steepness": 7.309,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w1.0": {
+       "x_s": 66.69,
+       "steepness": 5.116,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 9.49,
+       "steepness": 22.596,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 12.732,
+       "steepness": 15.578,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 22.037,
+       "steepness": 10.233,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.7": {
+       "x_s": 37.382,
+       "steepness": 7.309,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w1.0": {
+       "x_s": 82.59,
+       "steepness": 5.116,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 13.259,
+       "steepness": 23.529,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 17.536,
+       "steepness": 16.61,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 29.788,
+       "steepness": 10.233,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.7": {
+       "x_s": 50.53,
+       "steepness": 7.309,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w1.0": {
+       "x_s": 111.639,
+       "steepness": 5.116,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta1.4_eps0.3": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.2121,
+      "max_median_lift": 2.1877
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.5796,
+      "max_median_lift": 0.6688
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 2.0193,
+      "max_median_lift": 0.0064
+     },
+     "pareto": {
+      "scale_ln_u": 0.199,
+      "index": 5.0242,
+      "steepness": 6.0428,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 5.456,
+       "steepness": 15.446,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 7.58,
+       "steepness": 12.381,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 13.1,
+       "steepness": 8.625,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.7": {
+       "x_s": 21.536,
+       "steepness": 6.713,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 44.205,
+       "steepness": 4.699,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 6.887,
+       "steepness": 17.767,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 9.243,
+       "steepness": 13.718,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 15.649,
+       "steepness": 8.922,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.7": {
+       "x_s": 25.422,
+       "steepness": 6.713,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 52.181,
+       "steepness": 4.699,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 8.972,
+       "steepness": 20.347,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 11.74,
+       "steepness": 14.125,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 19.493,
+       "steepness": 9.398,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.7": {
+       "x_s": 31.483,
+       "steepness": 6.713,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 64.622,
+       "steepness": 4.699,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 12.567,
+       "steepness": 21.415,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 16.248,
+       "steepness": 14.99,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 26.349,
+       "steepness": 9.398,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.7": {
+       "x_s": 42.556,
+       "steepness": 6.713,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 87.351,
+       "steepness": 4.699,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta1.4_eps0.1": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.1935,
+      "max_median_lift": 2.4756
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.5288,
+      "max_median_lift": 0.9376
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.8422,
+      "max_median_lift": 0.0209
+     },
+     "pareto": {
+      "scale_ln_u": 0.2339,
+      "index": 4.2752,
+      "steepness": 5.1419,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 5.053,
+       "steepness": 13.235,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 6.891,
+       "steepness": 10.808,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 11.449,
+       "steepness": 7.703,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.7": {
+       "x_s": 18.136,
+       "steepness": 6.014,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 34.616,
+       "steepness": 4.287,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 6.45,
+       "steepness": 15.768,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 8.488,
+       "steepness": 12.064,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 13.735,
+       "steepness": 7.935,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.7": {
+       "x_s": 21.422,
+       "steepness": 6.124,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 40.861,
+       "steepness": 4.287,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 8.474,
+       "steepness": 18.08,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 10.82,
+       "steepness": 12.846,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 17.216,
+       "steepness": 8.314,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.7": {
+       "x_s": 26.53,
+       "steepness": 6.124,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 50.603,
+       "steepness": 4.287,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 11.907,
+       "steepness": 19.371,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 15.04,
+       "steepness": 13.455,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 23.316,
+       "steepness": 8.574,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.7": {
+       "x_s": 35.861,
+       "steepness": 6.124,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 68.401,
+       "steepness": 4.287,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_max_eta0.1_eps1.0": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.1202,
+      "max_median_lift": 3.5997
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.3284,
+      "max_median_lift": 2.6081
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.1441,
+      "max_median_lift": 0.7382
+     },
+     "pareto": {
+      "scale_ln_u": 0.5241,
+      "index": 1.908,
+      "steepness": 2.2948,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 3.458,
+       "steepness": 5.952,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.3": {
+       "x_s": 4.362,
+       "steepness": 4.853,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.5": {
+       "x_s": 6.265,
+       "steepness": 3.855,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 8.422,
+       "steepness": 3.198,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 12.424,
+       "steepness": 2.422,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 4.771,
+       "steepness": 7.831,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 5.719,
+       "steepness": 6.048,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.5": {
+       "x_s": 7.791,
+       "steepness": 4.282,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 10.183,
+       "steepness": 3.409,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 14.867,
+       "steepness": 2.501,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 6.568,
+       "steepness": 9.879,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 7.634,
+       "steepness": 7.047,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.5": {
+       "x_s": 10.0,
+       "steepness": 4.76,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 12.905,
+       "steepness": 3.482,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 18.566,
+       "steepness": 2.63,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 9.521,
+       "steepness": 11.769,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 10.828,
+       "steepness": 7.978,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 13.944,
+       "steepness": 4.942,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 17.759,
+       "steepness": 3.715,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 25.104,
+       "steepness": 2.662,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_max_eta0.1_eps0.3": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.0845,
+      "max_median_lift": 4.0412
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.2309,
+      "max_median_lift": 3.5783
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 0.8045,
+      "max_median_lift": 2.2217
+     },
+     "pareto": {
+      "scale_ln_u": 0.9199,
+      "index": 1.0871,
+      "steepness": 1.3075,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": true
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 2.657,
+       "steepness": 3.438,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.3": {
+       "x_s": 3.115,
+       "steepness": 2.554,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.5": {
+       "x_s": 4.075,
+       "steepness": 1.932,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 5.068,
+       "steepness": 1.656,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 6.638,
+       "steepness": 1.396,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 3.921,
+       "steepness": 4.671,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.3": {
+       "x_s": 4.411,
+       "steepness": 3.444,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.5": {
+       "x_s": 5.417,
+       "steepness": 2.447,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 6.467,
+       "steepness": 1.97,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 8.208,
+       "steepness": 1.553,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 5.654,
+       "steepness": 6.326,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.3": {
+       "x_s": 6.178,
+       "steepness": 4.481,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.5": {
+       "x_s": 7.289,
+       "steepness": 2.884,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 8.492,
+       "steepness": 2.258,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 10.487,
+       "steepness": 1.682,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 8.418,
+       "steepness": 7.869,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 9.048,
+       "steepness": 5.422,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.5": {
+       "x_s": 10.4,
+       "steepness": 3.363,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 11.932,
+       "steepness": 2.418,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 14.597,
+       "steepness": 1.752,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_max_eta0.1_eps0.1": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.0383,
+      "max_median_lift": 4.3813
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.1046,
+      "max_median_lift": 4.4625
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 0.3645,
+      "max_median_lift": 4.7952
+     },
+     "pareto": {
+      "scale_ln_u": 2.9575,
+      "index": 0.3381,
+      "steepness": 0.4067,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": true
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 1.421,
+       "steepness": 0.723,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.3": {
+       "x_s": 1.252,
+       "steepness": 0.44,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.5": {
+       "x_s": 0.947,
+       "steepness": 0.243,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 0.711,
+       "steepness": 0.173,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 0.462,
+       "steepness": 0.121,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 2.665,
+       "steepness": 1.562,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.3": {
+       "x_s": 2.517,
+       "steepness": 0.987,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.5": {
+       "x_s": 2.219,
+       "steepness": 0.517,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 1.917,
+       "steepness": 0.313,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 1.432,
+       "steepness": 0.146,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 4.31,
+       "steepness": 2.296,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.3": {
+       "x_s": 4.147,
+       "steepness": 1.481,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.5": {
+       "x_s": 3.823,
+       "steepness": 0.828,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 3.503,
+       "steepness": 0.548,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 3.03,
+       "steepness": 0.339,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 6.839,
+       "steepness": 3.199,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.3": {
+       "x_s": 6.654,
+       "steepness": 2.11,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.5": {
+       "x_s": 6.292,
+       "steepness": 1.231,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 5.94,
+       "steepness": 0.848,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 5.423,
+       "steepness": 0.555,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    }
+   }
+  },
+  "no_drag": {
+   "lift_for_10": 8.6239,
+   "gamma_at_10": 0.9973,
+   "gamma_vs_lift": {
+    "1.05": 3.0567,
+    "1.2": 2.179,
+    "1.5": 1.5655,
+    "2.0": 1.2857,
+    "3.0": 1.1287,
+    "5.0": 1.0447,
+    "10.0": 0.9821
+   },
+   "cases": {
+    "cf1_median_eta0.1_eps1.0": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.1563,
+      "max_median_lift": 5.5778
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.4271,
+      "max_median_lift": 2.6212
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.488,
+      "max_median_lift": 0.1361
+     },
+     "pareto": {
+      "scale_ln_u": 0.3631,
+      "index": 2.7542,
+      "steepness": 2.7616,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 2.173,
+       "steepness": 12.305,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 3.025,
+       "steepness": 9.032,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 5.535,
+       "steepness": 5.908,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 9.799,
+       "steepness": 4.413,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 22.317,
+       "steepness": 3.144,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 2.838,
+       "steepness": 13.391,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 3.881,
+       "steepness": 9.455,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 6.978,
+       "steepness": 5.996,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 12.218,
+       "steepness": 4.491,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 27.784,
+       "steepness": 3.144,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 3.919,
+       "steepness": 14.209,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 5.27,
+       "steepness": 9.83,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 9.35,
+       "steepness": 6.15,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 16.207,
+       "steepness": 4.491,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 36.855,
+       "steepness": 3.144,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 6.015,
+       "steepness": 14.825,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 8.016,
+       "steepness": 10.108,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 13.957,
+       "steepness": 6.287,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 24.135,
+       "steepness": 4.491,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 54.882,
+       "steepness": 3.144,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta0.1_eps0.3": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.137,
+      "max_median_lift": 6.23
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.3745,
+      "max_median_lift": 3.5462
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.3048,
+      "max_median_lift": 0.39
+     },
+     "pareto": {
+      "scale_ln_u": 0.4555,
+      "index": 2.1954,
+      "steepness": 2.2013,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 1.954,
+       "steepness": 10.432,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 2.619,
+       "steepness": 7.674,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 4.448,
+       "steepness": 5.091,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 7.298,
+       "steepness": 3.769,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 14.837,
+       "steepness": 2.757,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 2.576,
+       "steepness": 11.456,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 3.382,
+       "steepness": 8.038,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 5.624,
+       "steepness": 5.182,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 9.155,
+       "steepness": 3.845,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 18.472,
+       "steepness": 2.757,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 3.577,
+       "steepness": 12.22,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 4.622,
+       "steepness": 8.526,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 7.574,
+       "steepness": 5.293,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 12.179,
+       "steepness": 3.938,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 24.503,
+       "steepness": 2.757,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 5.515,
+       "steepness": 12.95,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 7.056,
+       "steepness": 8.771,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 11.38,
+       "steepness": 5.503,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 18.136,
+       "steepness": 3.938,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 36.489,
+       "steepness": 2.757,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta0.1_eps0.1": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.1172,
+      "max_median_lift": 6.8735
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.3204,
+      "max_median_lift": 4.639
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.1162,
+      "max_median_lift": 0.9943
+     },
+     "pareto": {
+      "scale_ln_u": 0.5933,
+      "index": 1.6854,
+      "steepness": 1.69,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": true
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 1.74,
+       "steepness": 8.552,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 2.236,
+       "steepness": 6.223,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.5": {
+       "x_s": 3.507,
+       "steepness": 4.162,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 5.31,
+       "steepness": 3.161,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 9.637,
+       "steepness": 2.314,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 2.319,
+       "steepness": 9.464,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 2.914,
+       "steepness": 6.733,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.5": {
+       "x_s": 4.468,
+       "steepness": 4.358,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 6.699,
+       "steepness": 3.203,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 12.02,
+       "steepness": 2.358,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 3.243,
+       "steepness": 10.245,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 4.017,
+       "steepness": 7.14,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.5": {
+       "x_s": 6.043,
+       "steepness": 4.45,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 8.985,
+       "steepness": 3.283,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 15.944,
+       "steepness": 2.358,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 5.032,
+       "steepness": 11.03,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 6.16,
+       "steepness": 7.427,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 9.153,
+       "steepness": 4.605,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 13.425,
+       "steepness": 3.369,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 23.743,
+       "steepness": 2.358,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta1.4_eps1.0": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.1925,
+      "max_median_lift": 4.3501
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.5261,
+      "max_median_lift": 1.3287
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.833,
+      "max_median_lift": 0.0128
+     },
+     "pareto": {
+      "scale_ln_u": 0.2513,
+      "index": 3.9792,
+      "steepness": 3.9898,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 2.616,
+       "steepness": 16.166,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 3.91,
+       "steepness": 11.665,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 8.219,
+       "steepness": 7.488,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.7": {
+       "x_s": 16.621,
+       "steepness": 5.532,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 47.37,
+       "steepness": 3.873,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 3.378,
+       "steepness": 16.933,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 4.96,
+       "steepness": 12.062,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 10.286,
+       "steepness": 7.649,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.7": {
+       "x_s": 20.693,
+       "steepness": 5.532,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 58.975,
+       "steepness": 3.873,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 4.618,
+       "steepness": 17.964,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 6.695,
+       "steepness": 12.272,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 13.655,
+       "steepness": 7.745,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.7": {
+       "x_s": 27.449,
+       "steepness": 5.532,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 78.229,
+       "steepness": 3.873,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 7.049,
+       "steepness": 18.481,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 10.105,
+       "steepness": 12.725,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 20.334,
+       "steepness": 7.745,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.7": {
+       "x_s": 40.875,
+       "steepness": 5.532,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 116.494,
+       "steepness": 3.873,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta1.4_eps0.3": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.1768,
+      "max_median_lift": 4.8764
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.4832,
+      "max_median_lift": 1.8154
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.6834,
+      "max_median_lift": 0.0378
+     },
+     "pareto": {
+      "scale_ln_u": 0.2924,
+      "index": 3.4203,
+      "steepness": 3.4295,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 2.419,
+       "steepness": 14.487,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 3.507,
+       "steepness": 10.462,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 6.942,
+       "steepness": 6.781,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 13.247,
+       "steepness": 5.081,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 34.255,
+       "steepness": 3.557,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 3.136,
+       "steepness": 15.4,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 4.467,
+       "steepness": 10.953,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 8.718,
+       "steepness": 6.913,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 16.492,
+       "steepness": 5.081,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 42.648,
+       "steepness": 3.557,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 4.305,
+       "steepness": 16.342,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 6.042,
+       "steepness": 11.185,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 11.612,
+       "steepness": 7.113,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 21.877,
+       "steepness": 5.081,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 56.571,
+       "steepness": 3.557,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 6.585,
+       "steepness": 16.884,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 9.152,
+       "steepness": 11.574,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 17.292,
+       "steepness": 7.113,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 32.577,
+       "steepness": 5.081,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 84.242,
+       "steepness": 3.557,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta1.4_eps0.1": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.1613,
+      "max_median_lift": 5.4058
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.4408,
+      "max_median_lift": 2.4062
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.5358,
+      "max_median_lift": 0.101
+     },
+     "pareto": {
+      "scale_ln_u": 0.3436,
+      "index": 2.9104,
+      "steepness": 2.9183,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 2.232,
+       "steepness": 12.835,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 3.138,
+       "steepness": 9.367,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 5.854,
+       "steepness": 6.109,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 10.561,
+       "steepness": 4.59,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 24.798,
+       "steepness": 3.245,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 2.909,
+       "steepness": 13.89,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 4.019,
+       "steepness": 9.824,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 7.374,
+       "steepness": 6.216,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 13.154,
+       "steepness": 4.635,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 30.873,
+       "steepness": 3.245,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 4.011,
+       "steepness": 14.731,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 5.45,
+       "steepness": 10.159,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 9.866,
+       "steepness": 6.381,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 17.448,
+       "steepness": 4.635,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 40.952,
+       "steepness": 3.245,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 6.151,
+       "steepness": 15.326,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 8.283,
+       "steepness": 10.463,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 14.712,
+       "steepness": 6.489,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 25.983,
+       "steepness": 4.635,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 60.984,
+       "steepness": 3.245,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_max_eta0.1_eps1.0": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.1002,
+      "max_median_lift": 7.3857
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.2738,
+      "max_median_lift": 5.646
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 0.9538,
+      "max_median_lift": 1.9714
+     },
+     "pareto": {
+      "scale_ln_u": 0.7699,
+      "index": 1.2989,
+      "steepness": 1.3024,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": true
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 1.562,
+       "steepness": 6.886,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.3": {
+       "x_s": 1.927,
+       "steepness": 5.066,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.5": {
+       "x_s": 2.815,
+       "steepness": 3.427,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 3.981,
+       "steepness": 2.61,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 6.491,
+       "steepness": 1.911,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 2.105,
+       "steepness": 7.786,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 2.544,
+       "steepness": 5.562,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.5": {
+       "x_s": 3.623,
+       "steepness": 3.584,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 5.048,
+       "steepness": 2.693,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 8.161,
+       "steepness": 1.947,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 2.97,
+       "steepness": 8.658,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 3.536,
+       "steepness": 5.939,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.5": {
+       "x_s": 4.933,
+       "steepness": 3.764,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 6.811,
+       "steepness": 2.74,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 10.89,
+       "steepness": 2.002,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 4.637,
+       "steepness": 9.352,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 5.456,
+       "steepness": 6.309,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.5": {
+       "x_s": 7.518,
+       "steepness": 3.867,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 10.274,
+       "steepness": 2.842,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 16.22,
+       "steepness": 2.015,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_max_eta0.1_eps0.3": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.0704,
+      "max_median_lift": 8.1337
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.1925,
+      "max_median_lift": 7.3491
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 0.6707,
+      "max_median_lift": 4.9395
+     },
+     "pareto": {
+      "scale_ln_u": 1.3512,
+      "index": 0.7401,
+      "steepness": 0.7421,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": true
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 1.254,
+       "steepness": 4.331,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.3": {
+       "x_s": 1.429,
+       "steepness": 3.046,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.5": {
+       "x_s": 1.808,
+       "steepness": 2.09,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 2.239,
+       "steepness": 1.603,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 3.006,
+       "steepness": 1.22,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 1.745,
+       "steepness": 5.146,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.3": {
+       "x_s": 1.948,
+       "steepness": 3.572,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.5": {
+       "x_s": 2.4,
+       "steepness": 2.303,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 2.917,
+       "steepness": 1.734,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 3.858,
+       "steepness": 1.277,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 2.513,
+       "steepness": 5.844,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.3": {
+       "x_s": 2.771,
+       "steepness": 4.002,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.5": {
+       "x_s": 3.349,
+       "steepness": 2.473,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 4.022,
+       "steepness": 1.839,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 5.239,
+       "steepness": 1.329,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 3.978,
+       "steepness": 6.423,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.3": {
+       "x_s": 4.35,
+       "steepness": 4.347,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.5": {
+       "x_s": 5.185,
+       "steepness": 2.656,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 6.167,
+       "steepness": 1.913,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 7.971,
+       "steepness": 1.366,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_max_eta0.1_eps0.1": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.0319,
+      "max_median_lift": 8.7004
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.0872,
+      "max_median_lift": 8.8346
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 0.3039,
+      "max_median_lift": 9.3804
+     },
+     "pareto": {
+      "scale_ln_u": 4.3444,
+      "index": 0.2302,
+      "steepness": 0.2308,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": true
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 0.808,
+       "steepness": 1.18,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.3": {
+       "x_s": 0.748,
+       "steepness": 0.737,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.5": {
+       "x_s": 0.635,
+       "steepness": 0.413,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 0.536,
+       "steepness": 0.295,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 0.416,
+       "steepness": 0.206,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 1.258,
+       "steepness": 1.965,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.3": {
+       "x_s": 1.202,
+       "steepness": 1.273,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.5": {
+       "x_s": 1.093,
+       "steepness": 0.7,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 0.983,
+       "steepness": 0.444,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 0.811,
+       "steepness": 0.237,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 1.906,
+       "steepness": 2.413,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.3": {
+       "x_s": 1.838,
+       "steepness": 1.589,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.5": {
+       "x_s": 1.706,
+       "steepness": 0.922,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 1.579,
+       "steepness": 0.631,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 1.396,
+       "steepness": 0.408,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 3.11,
+       "steepness": 2.777,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.3": {
+       "x_s": 3.014,
+       "steepness": 1.843,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.5": {
+       "x_s": 2.829,
+       "steepness": 1.093,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 2.652,
+       "steepness": 0.769,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 2.403,
+       "steepness": 0.522,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    }
+   }
+  },
+  "axial_skin_end_A20": {
+   "lift_for_10": 5.8177,
+   "gamma_at_10": 0.8596,
+   "gamma_vs_lift": {
+    "1.05": 4.4954,
+    "1.2": 2.878,
+    "1.5": 1.8139,
+    "2.0": 1.2909,
+    "3.0": 0.9981,
+    "5.0": 0.8724,
+    "10.0": 0.8036
+   },
+   "cases": {
+    "cf1_median_eta0.1_eps1.0": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.1813,
+      "max_median_lift": 3.5091
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.4955,
+      "max_median_lift": 1.4612
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.7263,
+      "max_median_lift": 0.0472
+     },
+     "pareto": {
+      "scale_ln_u": 0.2968,
+      "index": 3.3698,
+      "steepness": 3.9201,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 3.747,
+       "steepness": 12.522,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 5.101,
+       "steepness": 10.108,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 8.523,
+       "steepness": 7.104,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 13.693,
+       "steepness": 5.361,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 26.862,
+       "steepness": 3.842,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 4.817,
+       "steepness": 14.799,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 6.342,
+       "steepness": 11.129,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 10.338,
+       "steepness": 7.212,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 16.409,
+       "steepness": 5.488,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 32.138,
+       "steepness": 3.842,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 6.394,
+       "steepness": 16.757,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 8.183,
+       "steepness": 11.867,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 13.173,
+       "steepness": 7.459,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.7": {
+       "x_s": 20.676,
+       "steepness": 5.488,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 40.496,
+       "steepness": 3.842,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 9.136,
+       "steepness": 17.771,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 11.6,
+       "steepness": 12.202,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 18.295,
+       "steepness": 7.684,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.7": {
+       "x_s": 28.64,
+       "steepness": 5.488,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 56.094,
+       "steepness": 3.842,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta0.1_eps0.3": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.159,
+      "max_median_lift": 3.9895
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.4345,
+      "max_median_lift": 2.0749
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.5138,
+      "max_median_lift": 0.1602
+     },
+     "pareto": {
+      "scale_ln_u": 0.3723,
+      "index": 2.6861,
+      "steepness": 3.1247,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 3.367,
+       "steepness": 10.14,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 4.476,
+       "steepness": 8.307,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 7.111,
+       "steepness": 6.121,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 10.731,
+       "steepness": 4.539,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 19.235,
+       "steepness": 3.369,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 4.407,
+       "steepness": 12.341,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 5.631,
+       "steepness": 9.144,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 8.637,
+       "steepness": 6.22,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 12.946,
+       "steepness": 4.66,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 23.012,
+       "steepness": 3.369,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 5.914,
+       "steepness": 14.115,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 7.341,
+       "steepness": 10.285,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 11.067,
+       "steepness": 6.379,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 16.366,
+       "steepness": 4.813,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 28.997,
+       "steepness": 3.369,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 8.498,
+       "steepness": 15.578,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 10.434,
+       "steepness": 10.552,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 15.481,
+       "steepness": 6.721,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 22.669,
+       "steepness": 4.813,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 40.166,
+       "steepness": 3.369,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta0.1_eps0.1": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.136,
+      "max_median_lift": 4.4714
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.3717,
+      "max_median_lift": 2.8336
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.295,
+      "max_median_lift": 0.4746
+     },
+     "pareto": {
+      "scale_ln_u": 0.4849,
+      "index": 2.0622,
+      "steepness": 2.3989,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 2.98,
+       "steepness": 7.893,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 3.853,
+       "steepness": 6.398,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.5": {
+       "x_s": 5.813,
+       "steepness": 4.783,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 8.235,
+       "steepness": 3.815,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 13.506,
+       "steepness": 2.809,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 3.991,
+       "steepness": 9.854,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 4.932,
+       "steepness": 7.483,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 7.138,
+       "steepness": 5.242,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 9.993,
+       "steepness": 3.848,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 16.19,
+       "steepness": 2.882,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 5.427,
+       "steepness": 11.567,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 6.53,
+       "steepness": 8.46,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 9.171,
+       "steepness": 5.335,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 12.748,
+       "steepness": 3.977,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 20.401,
+       "steepness": 2.882,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 7.877,
+       "steepness": 13.337,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 9.319,
+       "steepness": 8.907,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 12.944,
+       "steepness": 5.581,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 17.723,
+       "steepness": 4.117,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 28.259,
+       "steepness": 2.882,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta1.4_eps1.0": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.2233,
+      "max_median_lift": 2.6299
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.6104,
+      "max_median_lift": 0.6643
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 2.1266,
+      "max_median_lift": 0.003
+     },
+     "pareto": {
+      "scale_ln_u": 0.2054,
+      "index": 4.8686,
+      "steepness": 5.6636,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 4.472,
+       "steepness": 17.495,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 6.382,
+       "steepness": 13.75,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 11.842,
+       "steepness": 9.045,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.7": {
+       "x_s": 21.107,
+       "steepness": 6.761,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 49.728,
+       "steepness": 4.733,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 5.626,
+       "steepness": 19.259,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 7.783,
+       "steepness": 14.586,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 14.25,
+       "steepness": 9.306,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.7": {
+       "x_s": 25.252,
+       "steepness": 6.761,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 59.494,
+       "steepness": 4.733,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 7.336,
+       "steepness": 21.669,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 9.989,
+       "steepness": 14.745,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 17.971,
+       "steepness": 9.466,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.7": {
+       "x_s": 31.819,
+       "steepness": 6.761,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 74.968,
+       "steepness": 4.733,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 10.426,
+       "steepness": 22.234,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 14.044,
+       "steepness": 15.473,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 24.893,
+       "steepness": 9.466,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.7": {
+       "x_s": 44.075,
+       "steepness": 6.761,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 103.843,
+       "steepness": 4.733,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta1.4_eps0.3": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.2051,
+      "max_median_lift": 3.0025
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.5606,
+      "max_median_lift": 0.9542
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.9531,
+      "max_median_lift": 0.0107
+     },
+     "pareto": {
+      "scale_ln_u": 0.239,
+      "index": 4.1849,
+      "steepness": 4.8682,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 4.155,
+       "steepness": 15.3,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 5.812,
+       "steepness": 12.021,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 10.294,
+       "steepness": 8.155,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.7": {
+       "x_s": 17.53,
+       "steepness": 6.209,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 38.143,
+       "steepness": 4.347,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 5.267,
+       "steepness": 17.325,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 7.137,
+       "steepness": 13.175,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 12.433,
+       "steepness": 8.366,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.7": {
+       "x_s": 20.973,
+       "steepness": 6.209,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 45.634,
+       "steepness": 4.347,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 6.92,
+       "steepness": 19.575,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 9.17,
+       "steepness": 13.409,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 15.739,
+       "steepness": 8.693,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.7": {
+       "x_s": 26.428,
+       "steepness": 6.209,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 57.503,
+       "steepness": 4.347,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 9.852,
+       "steepness": 20.279,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 12.942,
+       "steepness": 14.027,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 21.801,
+       "steepness": 8.693,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.7": {
+       "x_s": 36.607,
+       "steepness": 6.209,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 79.651,
+       "steepness": 4.347,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_median_eta1.4_eps0.1": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.1871,
+      "max_median_lift": 3.3839
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.5114,
+      "max_median_lift": 1.3231
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.7817,
+      "max_median_lift": 0.0334
+     },
+     "pareto": {
+      "scale_ln_u": 0.2808,
+      "index": 3.561,
+      "steepness": 4.1425,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": false
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 3.846,
+       "steepness": 13.186,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.3": {
+       "x_s": 5.27,
+       "steepness": 10.539,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.5": {
+       "x_s": 8.931,
+       "steepness": 7.319,
+       "steady_tau_0.3": "no"
+      },
+      "m1.2_w0.7": {
+       "x_s": 14.561,
+       "steepness": 5.59,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 29.282,
+       "steepness": 3.965,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 4.925,
+       "steepness": 15.433,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 6.532,
+       "steepness": 11.642,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.5": {
+       "x_s": 10.823,
+       "steepness": 7.487,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.7": {
+       "x_s": 17.43,
+       "steepness": 5.665,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 35.033,
+       "steepness": 3.965,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 6.521,
+       "steepness": 17.45,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 8.415,
+       "steepness": 12.234,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.5": {
+       "x_s": 13.769,
+       "steepness": 7.753,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.7": {
+       "x_s": 21.963,
+       "steepness": 5.665,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 44.144,
+       "steepness": 3.965,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 9.307,
+       "steepness": 18.38,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 11.918,
+       "steepness": 12.642,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 19.102,
+       "steepness": 7.931,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.7": {
+       "x_s": 30.422,
+       "steepness": 5.665,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 61.147,
+       "steepness": 3.965,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_max_eta0.1_eps1.0": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.1162,
+      "max_median_lift": 4.8603
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.3176,
+      "max_median_lift": 3.559
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 1.1066,
+      "max_median_lift": 1.05
+     },
+     "pareto": {
+      "scale_ln_u": 0.6292,
+      "index": 1.5892,
+      "steepness": 1.8487,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": true
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 2.644,
+       "steepness": 6.126,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.3": {
+       "x_s": 3.321,
+       "steepness": 4.891,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.5": {
+       "x_s": 4.78,
+       "steepness": 3.781,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 6.48,
+       "steepness": 3.088,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 9.734,
+       "steepness": 2.295,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 3.631,
+       "steepness": 7.834,
+       "steady_tau_0.3": "no"
+      },
+      "m1.5_w0.3": {
+       "x_s": 4.357,
+       "steepness": 5.97,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.5": {
+       "x_s": 5.978,
+       "steepness": 4.152,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 7.896,
+       "steepness": 3.257,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 11.773,
+       "steepness": 2.351,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 5.017,
+       "steepness": 9.659,
+       "steady_tau_0.3": "no"
+      },
+      "m2.0_w0.3": {
+       "x_s": 5.855,
+       "steepness": 6.84,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.5": {
+       "x_s": 7.748,
+       "steepness": 4.552,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 10.132,
+       "steepness": 3.294,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 14.933,
+       "steepness": 2.441,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 7.361,
+       "steepness": 11.284,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 8.422,
+       "steepness": 7.597,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.5": {
+       "x_s": 10.998,
+       "steepness": 4.66,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 14.236,
+       "steepness": 3.458,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 20.69,
+       "steepness": 2.463,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_max_eta0.1_eps0.3": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.0817,
+      "max_median_lift": 5.4358
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.2233,
+      "max_median_lift": 4.8324
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 0.7781,
+      "max_median_lift": 3.0476
+     },
+     "pareto": {
+      "scale_ln_u": 1.1043,
+      "index": 0.9055,
+      "steepness": 1.0534,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": true
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 2.052,
+       "steepness": 3.609,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.3": {
+       "x_s": 2.39,
+       "steepness": 2.651,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.5": {
+       "x_s": 3.104,
+       "steepness": 1.96,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 3.858,
+       "steepness": 1.649,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 5.072,
+       "steepness": 1.364,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 2.99,
+       "steepness": 4.755,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.3": {
+       "x_s": 3.358,
+       "steepness": 3.467,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.5": {
+       "x_s": 4.125,
+       "steepness": 2.426,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 4.938,
+       "steepness": 1.928,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 6.309,
+       "steepness": 1.501,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 4.308,
+       "steepness": 6.249,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.3": {
+       "x_s": 4.713,
+       "steepness": 4.398,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.5": {
+       "x_s": 5.583,
+       "steepness": 2.805,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 6.536,
+       "steepness": 2.179,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 8.144,
+       "steepness": 1.605,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 6.477,
+       "steepness": 7.597,
+       "steady_tau_0.3": "no"
+      },
+      "m3.0_w0.3": {
+       "x_s": 6.981,
+       "steepness": 5.214,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.5": {
+       "x_s": 8.073,
+       "steepness": 3.209,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 9.328,
+       "steepness": 2.294,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 11.545,
+       "steepness": 1.649,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    },
+    "cf1_max_eta0.1_eps0.1": {
+     "lognormal_tau_0.1": {
+      "min_width_ln_u": 0.037,
+      "max_median_lift": 5.8776
+     },
+     "lognormal_tau_0.3": {
+      "min_width_ln_u": 0.1012,
+      "max_median_lift": 5.9829
+     },
+     "lognormal_tau_1.0": {
+      "min_width_ln_u": 0.3525,
+      "max_median_lift": 6.4139
+     },
+     "pareto": {
+      "scale_ln_u": 3.5507,
+      "index": 0.2816,
+      "steepness": 0.3276,
+      "steady_at_tau": {
+       "0.1": true,
+       "0.3": true,
+       "1.0": true
+      }
+     },
+     "lognormal_grid": {
+      "m1.2_w0.2": {
+       "x_s": 1.156,
+       "steepness": 0.826,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.3": {
+       "x_s": 1.035,
+       "steepness": 0.507,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.5": {
+       "x_s": 0.813,
+       "steepness": 0.28,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w0.7": {
+       "x_s": 0.634,
+       "steepness": 0.2,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.2_w1.0": {
+       "x_s": 0.437,
+       "steepness": 0.14,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.2": {
+       "x_s": 2.058,
+       "steepness": 1.639,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.3": {
+       "x_s": 1.949,
+       "steepness": 1.043,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.5": {
+       "x_s": 1.731,
+       "steepness": 0.554,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w0.7": {
+       "x_s": 1.512,
+       "steepness": 0.341,
+       "steady_tau_0.3": "yes"
+      },
+      "m1.5_w1.0": {
+       "x_s": 1.164,
+       "steepness": 0.166,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.2": {
+       "x_s": 3.282,
+       "steepness": 2.317,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.3": {
+       "x_s": 3.159,
+       "steepness": 1.5,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.5": {
+       "x_s": 2.916,
+       "steepness": 0.845,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w0.7": {
+       "x_s": 2.677,
+       "steepness": 0.563,
+       "steady_tau_0.3": "yes"
+      },
+      "m2.0_w1.0": {
+       "x_s": 2.327,
+       "steepness": 0.353,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.2": {
+       "x_s": 5.229,
+       "steepness": 3.121,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.3": {
+       "x_s": 5.084,
+       "steepness": 2.062,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.5": {
+       "x_s": 4.802,
+       "steepness": 1.207,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w0.7": {
+       "x_s": 4.528,
+       "steepness": 0.835,
+       "steady_tau_0.3": "yes"
+      },
+      "m3.0_w1.0": {
+       "x_s": 4.129,
+       "steepness": 0.55,
+       "steady_tau_0.3": "yes"
+      }
+     }
+    }
+   }
+  }
+ }
+}

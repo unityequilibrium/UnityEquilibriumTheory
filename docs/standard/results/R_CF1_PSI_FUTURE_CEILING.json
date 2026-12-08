@@ -1,0 +1,76 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_CF1_PSI_FUTURE_CEILING",
+  "claim_id": "C_PSI_FUTURE_CEILING",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "allowed_T040_grid_runs",
+      "value": 200,
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "area_never_falls",
+      "value": "200 of 200 (min H R_E = 1 within 1e-11)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "pass_vacuum_only_count",
+      "value": "200 of 200; fill today 0.68 to 0.91; tends to 1 from below",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "pass_all_psi_count",
+      "value": "93 of 200",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "pass_apparent_count",
+      "value": "91 of 200",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "critical_mass_all_psi_count",
+      "value": 1.255,
+      "uncertainty": null,
+      "unit": "H0"
+    },
+    {
+      "name": "overfill_overdamped_psi_i_0p1_m_1",
+      "value": 4.1e-05,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "t040_best_fill_today_vacuum_only",
+      "value": 0.8736,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "t040_best_fill_today_all_psi",
+      "value": 1.0132,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "largest_1_plus_w0_passing_all_psi",
+      "value": 0.19,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_psi_future_ceiling.py",
+    "commit": "ff8f8f921ca01302edad985b10a80bf347a54072"
+  },
+  "artifacts": [],
+  "date": "2026-12-03",
+  "note": "C1 field equations (uet_frw_background.py) integrated from z = 99 to ln a = 60 with the same RK4 step; event horizon by Simpson plus a constant-H tail; Omega_m = 0.30 (T040 best), T040 grid reused (AI grid), radiation neglected. Three countings of the energy inside the horizon because which kind a rolling psi is (space, kind 1, or stuff, kind 2) is the author's to say. Cause of the cut under the all-psi count: an overdamped psi (m < 1.5 H_inf) decays slower than matter, so the fill exceeds 1 for ever after; a large displacement overfills today. Field: thawing quintessence (Scherrer and Sen 2008), extended quintessence (Perrotta et al. 1999); bound as in CE1. Not UET-distinct."
+}

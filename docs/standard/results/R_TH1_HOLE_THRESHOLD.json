@@ -1,0 +1,88 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_TH1_HOLE_THRESHOLD",
+  "claim_id": "C_HOLE_THRESHOLD_PARTLY_BURNED",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "threshold_burned_everywhere",
+      "value": 1.011,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_burned_everywhere_closed_form",
+      "value": 1.0065,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_kept_everywhere",
+      "value": 0.0023,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_zr1_q_0",
+      "value": 0.0023,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_zr1_q_0p09",
+      "value": 0.0025,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_zr1_q_0p17",
+      "value": 0.0028,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_zr1_q_0p5",
+      "value": 0.0046,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "uniform_kept_share_for_half_M_sigma",
+      "value": 0.0023,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "threshold_q_0p17_R_out_5_kpc",
+      "value": 0.016,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "threshold_kept_t_S_over_10",
+      "value": 0.038,
+      "uncertainty": null,
+      "unit": "M/M_sigma"
+    },
+    {
+      "name": "salpeter_time",
+      "value": 42800000.0,
+      "uncertainty": null,
+      "unit": "yr"
+    },
+    {
+      "name": "M_sigma_at_200_km_s",
+      "value": 313000000.0,
+      "uncertainty": null,
+      "unit": "M_sun"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_hole_threshold.py",
+    "commit": "73c4407aa0b7478b4171889b5e6777779b85d050"
+  },
+  "artifacts": [],
+  "date": "2026-12-05",
+  "note": "Thin shell in a smooth singular isothermal bulge (King 2010 eqs. 16, 26-27, 30), driven by the burned part of the wind as momentum L/c and the kept heat as bubble pressure (gamma 5/3); burned share b(R) from ZR1 at the trial hole's own luminosity. Clearing criterion (AI choice): from rest at 1 pc to 1 kpc within the Salpeter time; the shell rests on the inner gas when the push is below its weight (AI choice). Burned everywhere reproduces King (closed form 1.0065); with the chain's own b(R) the threshold is 60-400 times below M_sigma under all criteria tried, because lighter holes have thinner winds that cool even less. Holding m = 0.5 needs a kept share of 2.3e-3. Reproduces the field's problem (King 2010 eq. 30, FGQ 2012); the field's fix (leaky or clumpy gas: Zubovas & Nayakshin 2014, Tartenas et al. 2025) is not modelled. No hole gravity. Not UET-distinct; no data."
+}

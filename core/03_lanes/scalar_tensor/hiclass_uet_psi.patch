@@ -1,0 +1,93 @@
+diff --git a/gravity_smg/gravity_models_smg.c b/gravity_smg/gravity_models_smg.c
+index 08dc877..7f5771b 100644
+--- a/gravity_smg/gravity_models_smg.c
++++ b/gravity_smg/gravity_models_smg.c
+@@ -773,6 +773,24 @@ int gravity_models_gravity_properties_smg(
+    }
+   //end of nKGB
+ 
++  if (strcmp(string1,"uet_psi") == 0) {
++    /* UET parent-action scalar: G4 = (1 + xi phi^2)/2, G2 = X - V,
++     * V = 3 V0 H0^2 + (m/H0)^2 H0^2 phi^2/2 + lam_hat H0^2 phi^4/4, phi in reduced Planck units.
++     * parameters_smg = V0 (shooting), xi, m_over_H0, lam_hat, phi_ini; phi starts at rest. */
++    pba->gravity_model_smg = uet_psi;
++    pba->field_evolution_smg = _TRUE_;
++    flag2=_TRUE_;
++    pba->parameters_size_smg = 5;
++    class_read_list_of_doubles("parameters_smg",pba->parameters_smg,pba->parameters_size_smg);
++    if (has_tuning_index_smg == _FALSE_)
++      pba->tuning_index_smg = 0;
++    if (has_dxdy_guess_smg == _FALSE_) {
++      pba->parameters_smg[0] = pba->Omega0_smg;
++      pba->tuning_dxdy_guess_smg = 1.;
++    }
++  }
++  //end of uet_psi
++
+   class_test(flag2==_FALSE_,
+              errmsg,
+              "could not identify gravity_theory value, check that it is one of 'propto_omega', 'propto_omega_bh', 'propto_scale', 'constant_alphas', 'eft_alphas_power_law', 'eft_gammas_power_law', 'eft_gammas_exponential', 'brans_dicke', 'galileon', 'glpv_galileon', 'cccg_exp', 'nKGB', 'quintessence_monomial', 'quintessence_tracker', 'alpha_attractor_canonical' ...");
+@@ -880,6 +898,23 @@ int gravity_models_get_Gs_smg(
+     pgf->G2_phiphi = -N*(N-1)*V0*pow(pba->H0/pba->h,2.)*pow(phi,N-2.);
+   }
+ 
++  else if (pba->gravity_model_smg == uet_psi) {
++    double H02 = pow(pba->H0,2);
++    double V0 = pba->parameters_smg[0];
++    double xi = pba->parameters_smg[1];
++    double m2 = pow(pba->parameters_smg[2],2)*H02;
++    double lam = pba->parameters_smg[3]*H02;
++
++    pgf->G2 = X - (3.*V0*H02 + 0.5*m2*phi*phi + 0.25*lam*pow(phi,4));
++    pgf->G2_X = 1.;
++    pgf->G2_phi = -(m2*phi + lam*pow(phi,3));
++    pgf->G2_phiphi = -(m2 + 3.*lam*phi*phi);
++    pgf->G4 = 0.5*(1. + xi*phi*phi);
++    pgf->DG4 = 0.5*xi*phi*phi;
++    pgf->G4_phi = xi*phi;
++    pgf->G4_phiphi = xi;
++  }
++
+   else if (pba->gravity_model_smg == quintessence_tracker) {
+       // V written as in arXiv:1406.2301 in CLASS units
+ 
+@@ -1517,6 +1552,11 @@ int gravity_models_initial_conditions_smg(
+     /* BD IC: note that the field value is basically the planck mass,
+      * so its initial value should be around 1
+      */
++    case uet_psi:
++      pvecback_integration[pba->index_bi_phi_smg] = pba->parameters_smg[4];
++      pvecback_integration[pba->index_bi_phi_prime_smg] = 0.;
++      break;
++
+     case brans_dicke:
+ 			pvecback_integration[pba->index_bi_phi_smg] = pba->parameters_smg[2];
+ 			if (pba->parameters_smg[3] == 0.) {
+@@ -1720,6 +1760,13 @@ int gravity_models_print_stdout_smg(
+ 	    pba->parameters_smg[6],pba->parameters_smg[7],pba->parameters_smg[0], pba->xi_0_smg);
+     break;
+ 
++    case uet_psi:
++      printf("Modified gravity: UET psi (F = 1 + xi phi^2) with parameters: \n");
++      printf(" -> V0 = %g, xi = %g, m/H0 = %g, lam/H0^2 = %g, phi_ini = %g (phi_0 = %g)\n",
++        pba->parameters_smg[0],pba->parameters_smg[1],pba->parameters_smg[2],pba->parameters_smg[3],
++        pba->parameters_smg[4],pba->phi_0_smg);
++    break;
++
+     case brans_dicke:
+       printf("Modified gravity: Brans Dicke with parameters: \n");
+       printf(" -> Lambda = %g, omega_BD = %g, \n    phi_ini = %g (phi_0 = %g), phi_prime_ini = %g \n",
+diff --git a/include/background.h b/include/background.h
+index 32a25fa..07ba0bb 100644
+--- a/include/background.h
++++ b/include/background.h
+@@ -24,7 +24,8 @@ enum gravity_model {propto_omega, propto_omega_bh, propto_scale,
+     brans_dicke,
+     quintessence_monomial, quintessence_tracker,
+     alpha_attractor_canonical,
+-    cccg_exp
++    cccg_exp,
++    uet_psi
+ };
+ 
+ /** model subclasses (_smg), e.g. branches of the conformally coupled cubic galileon */

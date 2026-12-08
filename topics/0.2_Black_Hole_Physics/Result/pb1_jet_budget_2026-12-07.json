@@ -1,0 +1,434 @@
+{
+ "summary": {
+  "n_systems": 20,
+  "baseline": "cs10_amax0.1",
+  "counts": {
+   "cs10_amax0.1": {
+    "hot gas pays": 3,
+    "cold gas through a disc": 9,
+    "needs a MAD jet": 6,
+    "needs the spin store": 2
+   },
+   "cs5_amax0.1": {
+    "hot gas pays": 3,
+    "cold gas through a disc": 3,
+    "needs a MAD jet": 9,
+    "needs the spin store": 5
+   },
+   "cs20_amax0.1": {
+    "hot gas pays": 3,
+    "cold gas through a disc": 15,
+    "needs a MAD jet": 2,
+    "needs the spin store": 0
+   },
+   "cs10_amax1.0": {
+    "hot gas pays": 3,
+    "cold gas through a disc": 15,
+    "needs a MAD jet": 2,
+    "needs the spin store": 0
+   },
+   "cs5_amax1.0": {
+    "hot gas pays": 3,
+    "cold gas through a disc": 11,
+    "needs a MAD jet": 6,
+    "needs the spin store": 0
+   }
+  },
+  "moved_from_baseline": {
+   "cs10_amax0.1": [],
+   "cs5_amax0.1": [
+    "A1795",
+    "A2052",
+    "A2597",
+    "A4059",
+    "A478",
+    "Cygnus A",
+    "PKS 0745-191",
+    "Perseus",
+    "Sersic 159/03"
+   ],
+   "cs20_amax0.1": [
+    "A133",
+    "Cygnus A",
+    "Hydra A",
+    "MKW 3S",
+    "MS 0735.6+7421",
+    "PKS 0745-191",
+    "Sersic 159/03",
+    "Zw 3146"
+   ],
+   "cs10_amax1.0": [
+    "A133",
+    "Cygnus A",
+    "Hydra A",
+    "MKW 3S",
+    "MS 0735.6+7421",
+    "PKS 0745-191",
+    "Sersic 159/03",
+    "Zw 3146"
+   ],
+   "cs5_amax1.0": [
+    "Hydra A",
+    "MKW 3S",
+    "MS 0735.6+7421",
+    "Zw 3146"
+   ]
+  },
+  "baseline_members": {
+   "hot gas pays": [
+    "Centaurus",
+    "M84",
+    "M87"
+   ],
+   "cold gas through a disc": [
+    "2A 0335+096",
+    "A1795",
+    "A2052",
+    "A2597",
+    "A4059",
+    "A478",
+    "A85",
+    "PKS 1404-267",
+    "Perseus"
+   ],
+   "needs a MAD jet": [
+    "A133",
+    "Cygnus A",
+    "Hydra A",
+    "MKW 3S",
+    "PKS 0745-191",
+    "Sersic 159/03"
+   ],
+   "needs the spin store": [
+    "MS 0735.6+7421",
+    "Zw 3146"
+   ]
+  },
+  "spin_store_half_gyr_for_spin_class": {
+   "MS 0735.6+7421": 0.517,
+   "Zw 3146": 2.285
+  }
+ },
+ "systems": [
+  {
+   "name": "2A 0335+096",
+   "eta_hot": 3.8107055778267447,
+   "f_eta01": 0.00014610066685129426,
+   "alpha_eta01_cs10": 0.005940362287333205,
+   "spin_half_gyr": 106.20924403517111,
+   "M_sun": 500000000.0,
+   "P_cav": 2.4e+43,
+   "class": {
+    "cs10_amax0.1": "cold gas through a disc",
+    "cs5_amax0.1": "cold gas through a disc",
+    "cs20_amax0.1": "cold gas through a disc",
+    "cs10_amax1.0": "cold gas through a disc",
+    "cs5_amax1.0": "cold gas through a disc"
+   }
+  },
+  {
+   "name": "A133",
+   "eta_hot": 85.4266283629111,
+   "f_eta01": 0.021890749916552255,
+   "alpha_eta01_cs10": 0.15345935908944114,
+   "spin_half_gyr": 5.755855805777015,
+   "M_sun": 700000000.0,
+   "P_cav": 6.2e+44,
+   "class": {
+    "cs10_amax0.1": "needs a MAD jet",
+    "cs5_amax0.1": "needs a MAD jet",
+    "cs20_amax0.1": "cold gas through a disc",
+    "cs10_amax1.0": "cold gas through a disc",
+    "cs5_amax1.0": "needs a MAD jet"
+   }
+  },
+  {
+   "name": "A1795",
+   "eta_hot": 39.49284871194825,
+   "f_eta01": 0.0035307661155729447,
+   "alpha_eta01_cs10": 0.03960241524888804,
+   "spin_half_gyr": 19.1176639263308,
+   "M_sun": 600000000.0,
+   "P_cav": 1.6e+44,
+   "class": {
+    "cs10_amax0.1": "cold gas through a disc",
+    "cs5_amax0.1": "needs a MAD jet",
+    "cs20_amax0.1": "cold gas through a disc",
+    "cs10_amax1.0": "cold gas through a disc",
+    "cs5_amax1.0": "cold gas through a disc"
+   }
+  },
+  {
+   "name": "A2052",
+   "eta_hot": 44.27310834934241,
+   "f_eta01": 0.003782963695256726,
+   "alpha_eta01_cs10": 0.03712726429583253,
+   "spin_half_gyr": 13.5947832365019,
+   "M_sun": 400000000.0,
+   "P_cav": 1.5000000000000001e+44,
+   "class": {
+    "cs10_amax0.1": "cold gas through a disc",
+    "cs5_amax0.1": "needs a MAD jet",
+    "cs20_amax0.1": "cold gas through a disc",
+    "cs10_amax1.0": "cold gas through a disc",
+    "cs5_amax1.0": "cold gas through a disc"
+   }
+  },
+  {
+   "name": "A2597",
+   "eta_hot": 62.31635767543631,
+   "f_eta01": 0.0003942688829056455,
+   "alpha_eta01_cs10": 0.016583511385471865,
+   "spin_half_gyr": 15.218040936382724,
+   "M_sun": 200000000.0,
+   "P_cav": 6.700000000000001e+43,
+   "class": {
+    "cs10_amax0.1": "cold gas through a disc",
+    "cs5_amax0.1": "needs a MAD jet",
+    "cs20_amax0.1": "cold gas through a disc",
+    "cs10_amax1.0": "cold gas through a disc",
+    "cs5_amax1.0": "cold gas through a disc"
+   }
+  },
+  {
+   "name": "A4059",
+   "eta_hot": 36.3673411389088,
+   "f_eta01": 0.005649225784916711,
+   "alpha_eta01_cs10": 0.02376144914933282,
+   "spin_half_gyr": 37.173235412309886,
+   "M_sun": 700000000.0,
+   "P_cav": 9.6e+43,
+   "class": {
+    "cs10_amax0.1": "cold gas through a disc",
+    "cs5_amax0.1": "needs a MAD jet",
+    "cs20_amax0.1": "cold gas through a disc",
+    "cs10_amax1.0": "cold gas through a disc",
+    "cs5_amax1.0": "cold gas through a disc"
+   }
+  },
+  {
+   "name": "A478",
+   "eta_hot": 3.675028977361849,
+   "f_eta01": 0.0004413457644466181,
+   "alpha_eta01_cs10": 0.02475150953055502,
+   "spin_half_gyr": 45.88239342319392,
+   "M_sun": 900000000.0,
+   "P_cav": 1e+44,
+   "class": {
+    "cs10_amax0.1": "cold gas through a disc",
+    "cs5_amax0.1": "needs a MAD jet",
+    "cs20_amax0.1": "cold gas through a disc",
+    "cs10_amax1.0": "cold gas through a disc",
+    "cs5_amax1.0": "cold gas through a disc"
+   }
+  },
+  {
+   "name": "A85",
+   "eta_hot": 1.1670558886441804,
+   "f_eta01": 0.0003628842952116637,
+   "alpha_eta01_cs10": 0.009158058526305357,
+   "spin_half_gyr": 151.56346175829825,
+   "M_sun": 1100000000.0,
+   "P_cav": 3.7e+43,
+   "class": {
+    "cs10_amax0.1": "cold gas through a disc",
+    "cs5_amax0.1": "cold gas through a disc",
+    "cs20_amax0.1": "cold gas through a disc",
+    "cs10_amax1.0": "cold gas through a disc",
+    "cs5_amax1.0": "cold gas through a disc"
+   }
+  },
+  {
+   "name": "Centaurus",
+   "eta_hot": 0.18232663843532435,
+   "f_eta01": 0.00048384572694888493,
+   "alpha_eta01_cs10": 0.001831611705261072,
+   "spin_half_gyr": 275.56993046963316,
+   "M_sun": 400000000.0,
+   "P_cav": 7.400000000000001e+42,
+   "class": {
+    "cs10_amax0.1": "hot gas pays",
+    "cs5_amax0.1": "hot gas pays",
+    "cs20_amax0.1": "hot gas pays",
+    "cs10_amax1.0": "hot gas pays",
+    "cs5_amax1.0": "hot gas pays"
+   }
+  },
+  {
+   "name": "Cygnus A",
+   "eta_hot": 21.49695980212587,
+   "f_eta01": 0.007403219274588431,
+   "alpha_eta01_cs10": 0.32176962389721525,
+   "spin_half_gyr": 10.588244636121672,
+   "M_sun": 2700000000.0,
+   "P_cav": 1.3e+45,
+   "class": {
+    "cs10_amax0.1": "needs a MAD jet",
+    "cs5_amax0.1": "needs the spin store",
+    "cs20_amax0.1": "cold gas through a disc",
+    "cs10_amax1.0": "cold gas through a disc",
+    "cs5_amax1.0": "needs a MAD jet"
+   }
+  },
+  {
+   "name": "Hydra A",
+   "eta_hot": 19.910507765850028,
+   "f_eta01": 0.004744466967801143,
+   "alpha_eta01_cs10": 0.10643149098138657,
+   "spin_half_gyr": 10.670324051905563,
+   "M_sun": 900000000.0,
+   "P_cav": 4.3e+44,
+   "class": {
+    "cs10_amax0.1": "needs a MAD jet",
+    "cs5_amax0.1": "needs a MAD jet",
+    "cs20_amax0.1": "cold gas through a disc",
+    "cs10_amax1.0": "cold gas through a disc",
+    "cs5_amax1.0": "cold gas through a disc"
+   }
+  },
+  {
+   "name": "M84",
+   "eta_hot": 0.04243733656070107,
+   "f_eta01": 0.004645744888911769,
+   "alpha_eta01_cs10": 0.00024751509530555025,
+   "spin_half_gyr": 1835.2957369277565,
+   "M_sun": 360000000.0,
+   "P_cav": 1e+42,
+   "class": {
+    "cs10_amax0.1": "hot gas pays",
+    "cs5_amax0.1": "hot gas pays",
+    "cs20_amax0.1": "hot gas pays",
+    "cs10_amax1.0": "hot gas pays",
+    "cs5_amax1.0": "hot gas pays"
+   }
+  },
+  {
+   "name": "M87",
+   "eta_hot": 0.0035278646927027852,
+   "f_eta01": 0.0008826915288932362,
+   "alpha_eta01_cs10": 0.0014850905718333013,
+   "spin_half_gyr": 2803.9240425285175,
+   "M_sun": 3300000000.0,
+   "P_cav": 6e+42,
+   "class": {
+    "cs10_amax0.1": "hot gas pays",
+    "cs5_amax0.1": "hot gas pays",
+    "cs20_amax0.1": "hot gas pays",
+    "cs10_amax1.0": "hot gas pays",
+    "cs5_amax1.0": "hot gas pays"
+   }
+  },
+  {
+   "name": "MKW 3S",
+   "eta_hot": 1022.9407959505038,
+   "f_eta01": 0.014476141073849072,
+   "alpha_eta01_cs10": 0.10148118907527559,
+   "spin_half_gyr": 3.730275888064546,
+   "M_sun": 300000000.0,
+   "P_cav": 4.1000000000000004e+44,
+   "class": {
+    "cs10_amax0.1": "needs a MAD jet",
+    "cs5_amax0.1": "needs a MAD jet",
+    "cs20_amax0.1": "cold gas through a disc",
+    "cs10_amax1.0": "cold gas through a disc",
+    "cs5_amax1.0": "cold gas through a disc"
+   }
+  },
+  {
+   "name": "MS 0735.6+7421",
+   "eta_hot": 1614.482387420384,
+   "f_eta01": 0.06090571549363329,
+   "alpha_eta01_cs10": 1.7078541576082966,
+   "spin_half_gyr": 0.5171928405190941,
+   "M_sun": 700000000.0,
+   "P_cav": 6.900000000000001e+45,
+   "class": {
+    "cs10_amax0.1": "needs the spin store",
+    "cs5_amax0.1": "needs the spin store",
+    "cs20_amax0.1": "needs a MAD jet",
+    "cs10_amax1.0": "needs a MAD jet",
+    "cs5_amax1.0": "needs a MAD jet"
+   }
+  },
+  {
+   "name": "PKS 0745-191",
+   "eta_hot": 56.45802392900145,
+   "f_eta01": 0.0017653830577864724,
+   "alpha_eta01_cs10": 0.4207756620194354,
+   "spin_half_gyr": 3.2987341676806086,
+   "M_sun": 1100000000.0,
+   "P_cav": 1.7000000000000002e+45,
+   "class": {
+    "cs10_amax0.1": "needs a MAD jet",
+    "cs5_amax0.1": "needs the spin store",
+    "cs20_amax0.1": "cold gas through a disc",
+    "cs10_amax1.0": "cold gas through a disc",
+    "cs5_amax1.0": "needs a MAD jet"
+   }
+  },
+  {
+   "name": "PKS 1404-267",
+   "eta_hot": 5.405020505432086,
+   "f_eta01": 0.0007061532231145889,
+   "alpha_eta01_cs10": 0.004950301906111005,
+   "spin_half_gyr": 101.96087427376428,
+   "M_sun": 400000000.0,
+   "P_cav": 2e+43,
+   "class": {
+    "cs10_amax0.1": "cold gas through a disc",
+    "cs5_amax0.1": "cold gas through a disc",
+    "cs20_amax0.1": "cold gas through a disc",
+    "cs10_amax1.0": "cold gas through a disc",
+    "cs5_amax1.0": "cold gas through a disc"
+   }
+  },
+  {
+   "name": "Perseus",
+   "eta_hot": 137.6152747089038,
+   "f_eta01": 0.001324037293339854,
+   "alpha_eta01_cs10": 0.03712726429583253,
+   "spin_half_gyr": 10.196087427376426,
+   "M_sun": 300000000.0,
+   "P_cav": 1.5000000000000001e+44,
+   "class": {
+    "cs10_amax0.1": "cold gas through a disc",
+    "cs5_amax0.1": "needs a MAD jet",
+    "cs20_amax0.1": "cold gas through a disc",
+    "cs10_amax1.0": "cold gas through a disc",
+    "cs5_amax1.0": "cold gas through a disc"
+   }
+  },
+  {
+   "name": "Sersic 159/03",
+   "eta_hot": 125.38424485524051,
+   "f_eta01": 0.009179991900489655,
+   "alpha_eta01_cs10": 0.1930617743383292,
+   "spin_half_gyr": 3.9215720874524713,
+   "M_sun": 600000000.0,
+   "P_cav": 7.8e+44,
+   "class": {
+    "cs10_amax0.1": "needs a MAD jet",
+    "cs5_amax0.1": "needs the spin store",
+    "cs20_amax0.1": "cold gas through a disc",
+    "cs10_amax1.0": "cold gas through a disc",
+    "cs5_amax1.0": "needs a MAD jet"
+   }
+  },
+  {
+   "name": "Zw 3146",
+   "eta_hot": 35.50427985468067,
+   "f_eta01": 0.001735461311044329,
+   "alpha_eta01_cs10": 1.4355875527721917,
+   "spin_half_gyr": 2.285329940618854,
+   "M_sun": 2600000000.0,
+   "P_cav": 5.800000000000001e+45,
+   "class": {
+    "cs10_amax0.1": "needs the spin store",
+    "cs5_amax0.1": "needs the spin store",
+    "cs20_amax0.1": "needs a MAD jet",
+    "cs10_amax1.0": "needs a MAD jet",
+    "cs5_amax1.0": "needs a MAD jet"
+   }
+  }
+ ]
+}

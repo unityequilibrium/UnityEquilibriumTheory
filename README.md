@@ -4,7 +4,7 @@
 >
 > The Thai and English files have the same content. Edit both together.
 
-![Evidence](https://img.shields.io/badge/claims-72_L1_·_25_L2_·_6_FAILED-blue)
+![Evidence](https://img.shields.io/badge/claims-131_L1_·_27_L2_·_7_FAILED-blue)
 ![Topics](https://img.shields.io/badge/topics-6_research_·_13_future_concepts-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
@@ -146,7 +146,7 @@ What UET can add is a tested map of where one set of rules holds across fields, 
 ## 4. Evidence so far
 
 Levels follow [`docs/STANDARD.md`](docs/STANDARD.md): `L1` internally consistent, `L2` confronted with external data, `L3` externally replicated.
-The registry is [`docs/standard/claims.json`](docs/standard/claims.json) (103 claims: 72 at L1, 25 at L2, 6 FAILED; none at L3).
+The registry is [`docs/standard/claims.json`](docs/standard/claims.json) (166 claims: 1 at L0, 131 at L1, 27 at L2, 7 FAILED; none at L3).
 Test criteria were committed and approved before each comparison. None of these comparisons was blind.
 
 **Failed** (kept as results, not hidden):
@@ -156,6 +156,7 @@ Test criteria were committed and approved before each comparison. None of these 
 | T015 | Superfluid He II as the condensed phase of the parent action's matter field, at tree level (the lane Topic 13 assumed) | FAILED: sound speed 848 m/s calculated vs 233.1 m/s measured, 3.6 times too high |
 | T018 | Animal lifespan = one reserve per gram ÷ metabolic rate, the same in every species (author's scope, 2026-11-17) | FAILED: birds use about 2.5 times more energy per gram over their lifespan than mammals of the same mass |
 | T024 | Intervals between lighting innovations shrink with world population as N^-0.27 (urban scaling, Bettencourt et al. 2007) | FAILED: slope -1.43 (95%: -2.14 to -0.72), consistent with Kremer's (1993) -1; the synthesis borrows Kremer for innovation against world population |
+| T044 | Holographic dark energy with c = 1 fixed by the horizon (wave HC1), no free parameter beyond ΛCDM, against DESI DR2 BAO + Pantheon+ + Planck 2018 distance priors (cosmology) | FAILED: Δχ² = +112 against ΛCDM (limit 9), 53 of it from the CMB; free c (0.69) is still 35 worse, so the holographic model form fails, not only c = 1; late-time data alone prefer c = 1 by 3.4 |
 
 **Confronted with data (L2):**
 
@@ -208,7 +209,7 @@ Only the topics that current records cite or that active work uses remain:
 
 | ID | Topic | Why it is kept |
 |---|---|---|
-| 0.3 | [Cosmology](topics/0.3_Cosmology_Hubble_Tension/) | Proposals of Test Cards T040 and T041 (dark-energy w(a)) |
+| 0.3 | [Cosmology](topics/0.3_Cosmology_Hubble_Tension/) | Proposals of Test Cards T040 and T041 (dark-energy w(a)) and T044 (holographic dark energy with c = 1, FAILED) |
 | 0.11 | [Phase Transitions](topics/0.11_Phase_Transitions/) | Only the 8 files a calculation contract locks |
 | 0.13 | [Thermodynamic Bridge](topics/0.13_Thermodynamic_Bridge/) | The only topic that uses the parent action; T015 and its contracts |
 | 0.18 | [Mathnicry](topics/0.18_Mathnicry/) | Active Lean work |

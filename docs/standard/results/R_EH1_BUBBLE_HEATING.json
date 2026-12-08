@@ -1,0 +1,88 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_EH1_BUBBLE_HEATING",
+  "claim_id": "C_BUBBLE_HEATING_PROFILE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "released_inside_1_rc_beta_2_3",
+      "value": 0.157,
+      "uncertainty": null,
+      "unit": "fraction of bubble enthalpy"
+    },
+    {
+      "name": "released_inside_3_rc_beta_2_3",
+      "value": 0.436,
+      "uncertainty": null,
+      "unit": "fraction of bubble enthalpy"
+    },
+    {
+      "name": "released_inside_10_rc_beta_2_3",
+      "value": 0.684,
+      "uncertainty": null,
+      "unit": "fraction of bubble enthalpy"
+    },
+    {
+      "name": "heat_over_cool_at_0p2_rc_beta_2_3",
+      "value": 2.59,
+      "uncertainty": null,
+      "unit": "ratio"
+    },
+    {
+      "name": "heat_over_cool_min_beta_2_3",
+      "value": 0.81,
+      "uncertainty": null,
+      "unit": "ratio"
+    },
+    {
+      "name": "radius_of_min_beta_2_3",
+      "value": 1.414,
+      "uncertainty": null,
+      "unit": "r_c"
+    },
+    {
+      "name": "heat_over_cool_at_10_rc_beta_2_3",
+      "value": 1.6,
+      "uncertainty": null,
+      "unit": "ratio"
+    },
+    {
+      "name": "heat_over_cool_at_0p2_rc_beta_0p5",
+      "value": 6.59,
+      "uncertainty": null,
+      "unit": "ratio"
+    },
+    {
+      "name": "heat_over_cool_at_10_rc_beta_0p5",
+      "value": 0.55,
+      "uncertainty": null,
+      "unit": "ratio"
+    },
+    {
+      "name": "heat_over_cool_min_beta_0p8",
+      "value": 0.64,
+      "uncertainty": null,
+      "unit": "ratio"
+    },
+    {
+      "name": "heat_over_cool_at_10_rc_beta_0p8",
+      "value": 4.79,
+      "uncertainty": null,
+      "unit": "ratio"
+    },
+    {
+      "name": "outer_slope_beta_2_3",
+      "value": 0.5,
+      "uncertainty": null,
+      "unit": "d ln ratio / d ln x"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_bubble_heating.py",
+    "commit": "17f44830fab562e464ef086c3204e3e5fd124d3e"
+  },
+  "artifacts": [],
+  "date": "2026-12-07",
+  "note": "Effervescent (buoyant bubble) heating in an isothermal beta-model cluster: adiabatic relativistic bubbles keep enthalpy ~ p^(1/4), so the gas inside x receives 1 - (p/p0)^(1/4) of the jet's enthalpy; bubbles start at 0.1 r_c. Jet power set so heating equals free-free cooling inside 10 r_c (global balance). Checks: closed form vs integral of per-shell heating at 20 random points; adiabatic identity for three gammas; outer slope x^(6 beta - 3 a beta - 3) and inner 1/x through the general path; normalisation. Local balance holds within a factor ~3 at beta = 2/3 over 0.2-10 r_c, overheating centre and outskirts; the shape depends on beta. Isothermal gas, free-free only, steady spherical average, no mixing, sound, shocks or conduction; beta and x0 are AI choices. Nearest theory: Begelman 2001, Ruszkowski & Begelman 2002 [recall]. Not UET-distinct; no data."
+}

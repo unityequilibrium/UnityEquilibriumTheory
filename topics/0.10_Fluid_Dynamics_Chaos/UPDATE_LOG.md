@@ -1,0 +1,22 @@
+# Topic 0.10 update log
+
+## 2026-11-30 - Wave AG1: one exponent for burns without a scale (L1)
+
+- Topic 0.10. Code: `core/03_lanes/persistence/uet_scale_free_burn.py`, 36 physics tests, 11 mutations caught. Claim `C_SCALE_FREE_BURN`.
+- Derived: If the burn is a power of the store, P = k F^m, the store decays as t^(-n) with n = 1/(m-1) for m > 1, the life left F/P tends to t/n, and an ensemble with steady births has number per unit ln F ~ F^(1-m): decay in time and abundance share one exponent.
+- Limits: Topics 0.10, 0.11, 0.24. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-12-03 - Field map: the maximum entropy production dispute
+
+- Question: where does MaxEP hold for fluids and climate, and who disputes it? Note: `Doc/LITERATURE_MAP_MAXEP_2026-12-03.md`.
+- Finding: theory leans to no general extremum (Paquette 2010, Polettini 2013, Ray and Boyd 2026); climate leans to near-maximum work for a statistical reason (R. Lorenz 2025, read in passages: many transport modes, most steady states near the work peak). Which entropy is counted changes the answer (Gibbins and Haigh 2020).
+- UET's ledger (flow through = kept + burned) is the field's work-dissipation balance. A UET-specific number could come only from reading transport modes as competitors (R*), which is the closed question Q1 and an AI-guessed mapping.
+- Reading only; no claim, no card.
+
+## 2026-12-03 - Wave WP1: the openness ceiling against the two-box work peak
+
+- Question: does UET's openness ceiling give the two-box climate model's work peak, and how far is it from MaxEP? Code `core/03_lanes/persistence/uet_two_box_work_peak.py`, claim `C_L3_TWO_BOX_WORK_PEAK` (L1).
+- The ceiling is exactly the work peak when the work leaves the system. The field's model dissipates the work into the cold box: its peak is lower by about d/4 (0.84 of the ceiling at T1*/T0* = 0.5) and sits right of the MaxEP point by about d/8, since W = T1 S.
+- The MaxEP point gives up only 1 percent of the peak work at T1*/T0* = 0.5; sigma T^4 radiation changes the peak by under 2 percent against the linearised ceiling.
+- Reproduces Gordon and Zarmi 1989 and Lorenz et al. 2001; not UET-distinct. No data used.

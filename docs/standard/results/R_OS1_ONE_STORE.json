@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_OS1_ONE_STORE",
+  "claim_id": "C_L3_ONE_STORE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "order of convergence of the store balance",
+      "value": 2,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "own-use over exported ceiling, cold end, 600 to 300 K, equal contacts",
+      "value": 0.837,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "same, hot end",
+      "value": 1.178,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "own use of 5 structures in a row over heat, 5800 to 250 K, no drops",
+      "value": 2.334,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "same with contact drops of 100 K",
+      "value": 1.811,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "limit ln(T0/TN)",
+      "value": 3.144,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics tests",
+      "value": 106,
+      "uncertainty": null,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_one_store.py",
+    "commit": "18dffeab09b8aecf2112580cd8a3d305af4eb9ee"
+  },
+  "artifacts": [],
+  "date": "2026-12-01",
+  "note": "30 deliberate code mutations all failed the tests (one only after a test was added). Topic 0.14, steps R3F and R3G of core/MAIN_LOGIC_DRAFT.md. c, P, h, E and exchange rates are inputs; linear exchange, one heat source temperature, linear sink contact, positive heat capacity. Sharing lowers the threshold for burn F^2 and raises it for F^(1/2) in one set of values only. Radiation, black holes, waste that is not heat, stores of pairs (C_SHARED_STORE), agreements, and the distance of C_ONE_MEASURE (sandbox: it does not extend to individual stores in step) are outside. The law is a simple case of structured-population and energy-budget models (abstracts and search passages read); heat-limited endotherms: Speakman and Krol 2010 (abstract); internal dissipation in engines is disputed for storms (Makarieva et al. 2010). Mapping to real systems is AI and untested. Agreement with the field is not evidence for UET over it."
+}

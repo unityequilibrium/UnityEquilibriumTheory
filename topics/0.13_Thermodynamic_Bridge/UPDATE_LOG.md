@@ -29,6 +29,20 @@
   declared historical gaps. Only then seek publication approval; no push/PR/merge
   performed during this preparation. Original worktree and463old statuses preserved.
 
+## 2026-11-30 - Wave GF1: the horizon ledger for gauge and fermion matter (L1)
+
+- Topic 0.13. Code: `core/03_lanes/open_system/uet_ledger_any_matter.py`, 86 physics tests, 10 mutations caught. Claim `C_LEDGER_ANY_MATTER`.
+- Derived: The horizon ledger does not depend on what the matter is: an operator of scaling dimension D in the vacuum seen at acceleration a is a bath at a / 2 pi for every D (scalar 1, Dirac field 3/2, electric field 2, Dirac density 3), P = T sigma >= 0 holds for each, and heat counts through T_kk alone.
+- Limits: Audit 7.5 group C: the missing gauge and fermion fields are not the only block; a principle that fixes parameters is missing. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
+## 2026-11-30 - Wave KV1: the horizon ledger in Card v1 and Card v2 (L1)
+
+- Topic 0.13. Code: `core/03_lanes/open_system/uet_horizon_ledger_scalar.py`, 43 physics tests, 9 mutations caught. Claim `C_HORIZON_LEDGER_SCALAR`.
+- Derived: With F(psi) R the horizon ledger keeps its form with A replaced by F A: d(F A)/4G = 2 pi int lam (T_kk + K_ab q'^a q'^b), every source being non-negative when T_kk is, while A alone can fall.
+- Limits: Audit item K2. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
 ## 2026-11-30 - Wave TB1: layer-2 burn and horizon area are one ledger, for horizons only (L1)
 
 - Question: do P = T sigma (layer 2) and the area of space share one entropy account, without psi? Code: `core/03_lanes/open_system/uet_horizon_ledger.py`, 136 physics tests.

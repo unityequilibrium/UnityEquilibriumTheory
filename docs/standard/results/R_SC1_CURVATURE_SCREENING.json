@@ -1,0 +1,70 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SC1_CURVATURE_SCREENING",
+  "claim_id": "C_SC1_CURVATURE_SCREENING",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "ye_point",
+      "value": "xi_c = -10^-2.8, xi_c psi_i^2 = -0.05 (Ye 2026 posterior centre, without Ye's exponential potential: AI choice)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "psi_today_at_ye_point",
+      "value": 5.48,
+      "uncertainty": null,
+      "unit": "reduced Planck units"
+    },
+    {
+      "name": "gamma_minus_1_unscreened",
+      "value": -0.00032,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "x_sun_at_ye_point",
+      "value": 0.00015,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "one_minus_S_sun",
+      "value": "8.5e-9 (uniform-sphere formula); 9.3e-9 (full nonlinear solution)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "S_needed_for_cassini",
+      "value": 0.073,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "x_needed_for_cassini",
+      "value": 5.8,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "x_max_any_xi_at_psi_5.48",
+      "value": "7.0e-4 (Sun), 3.5e-4 (Milky Way, Phi = (220 km/s)^2), 1.3e-5 (Earth)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "psi_today_needed_for_sun_screening",
+      "value": 7.6e-08,
+      "uncertainty": null,
+      "unit": "reduced Planck units"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_curvature_screening.py",
+    "commit": "237c9f58e37d258c343b1333de3a71ad79307f6f"
+  },
+  "artifacts": [],
+  "date": "2026-12-03",
+  "note": "Static weak-field analysis with m_psi = lambda_psi = 0; the Sun as a uniform sphere (any profile to first order in xi_c); field gradient energy neglected in the trace. Cause: the xi_c psi^2 R term gives psi a density-dependent mass |xi_c| kappa rho / (F + 6 xi_c^2 psi^2), and the same coupling enlarges the scalar-graviton mixing, so x^2 <= sqrt(6/F) (GM/Rc^2) / (2 psi) for every xi_c < 0. Field: chameleon/symmetron thin-shell condition (Khoury and Weltman 2004 [memory]); Ye 2026 (arXiv:2411.11743v3, appendix [read]) adds X^2 to screen the same model. The portal h delta |chi|^2 is linear in psi and bounded far below this (C_T005_PORTAL_G_C); not modelled. Not UET-distinct."
+}

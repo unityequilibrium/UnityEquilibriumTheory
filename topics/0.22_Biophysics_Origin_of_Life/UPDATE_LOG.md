@@ -1,5 +1,12 @@
 # Topic 0.22 update log
 
+## 2026-11-30 - Wave SC1: layer 3 with a store in each structure (L1)
+
+- Topic 0.22. Code: `core/03_lanes/persistence/uet_store_closure.py`, 63 physics tests, 11 mutations caught. Claim `C_L3_STORE_CLOSURE`.
+- Derived: If every structure lives on its own store (de/dt = c R - P, gone at zero, dividing at E), the steady threshold is R* = P / c for every store size, store-conserving division and uptake noise, the same as the registered 1/(a tau); a larger store gives no advantage under steady supply and is a cost (P + mu e_bar)/c when structures are lost from outside.
+- Limits: Topics 0.22 and 0.25; replaces the birth closure where LT1 found it fails. See the claim note for the rest.
+- Field results reproduced where they exist; no Test Card, no data.
+
 ## 2026-11-30 - Mixture test stopped before a card (INCONCLUSIVE): AI question design
 
 - Masked look at preprint v2 (author permission): figures only, no data repository, no table of death rates; a caption showed two-sided limits, so the shape is no longer blind.

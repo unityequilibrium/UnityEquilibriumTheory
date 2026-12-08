@@ -1,0 +1,70 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_MC1_HORIZON_MODE_COUNT",
+  "claim_id": "C_HORIZON_MODE_COUNT",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "modes crossing a horizon of comoving radius r1 -> r2 (any horizon)",
+      "value": "(2/3pi) |ln(r1/r2)|",
+      "uncertainty": null,
+      "unit": "none"
+    },
+    {
+      "name": "rate of the comoving event horizon in conformal time",
+      "value": "d chi_h/d eta = -1 (exact)",
+      "uncertainty": null,
+      "unit": "none"
+    },
+    {
+      "name": "closed-form event horizon against quadrature of its definition (25 random points)",
+      "value": "agree",
+      "uncertainty": 1e-10,
+      "unit": "relative"
+    },
+    {
+      "name": "ln Q for the observed Lambda L_P^2 = 3.4e-122 (Lambda L_P^2 = 3 Q^-4)",
+      "value": 70.2,
+      "uncertainty": null,
+      "unit": "none"
+    },
+    {
+      "name": "modes per phase at the Hubble radius (inflation, radiation, Lambda)",
+      "value": "14.90, 14.90, 14.90 (mu = 1.185)",
+      "uncertainty": null,
+      "unit": "none"
+    },
+    {
+      "name": "modes per phase at the event horizon (inflation, radiation, Lambda)",
+      "value": "0.086, 0.147, 14.90",
+      "uncertainty": null,
+      "unit": "none"
+    },
+    {
+      "name": "large-Q limits of the two early event-horizon counts",
+      "value": "(2/3pi) ln(3/2), (2/3pi) ln 2",
+      "uncertainty": null,
+      "unit": "none"
+    },
+    {
+      "name": "LambdaCDM (AI inputs Omega_m = 0.31, Omega_r = 9.1e-5): comoving event horizon end of inflation / today",
+      "value": "4.347 / 1.147 c/H0 (shrink 3.79, N = 0.28)",
+      "uncertainty": null,
+      "unit": "none"
+    },
+    {
+      "name": "mutations of the module caught by the tests",
+      "value": "7 of 8 (a 1e-4 change of the LambdaCDM closure survives)",
+      "uncertainty": null,
+      "unit": "none"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_horizon_mode_count.py",
+    "commit": "dac63dc0c"
+  },
+  "artifacts": [],
+  "date": "2026-12-02",
+  "note": "Wave MC1, theory problem 4, topic 0.26 page R14. Counting Padmanabhan's modes (1210.4174, 1302.3226) at the author's horizon (the future event horizon, author's choice 2026-12-02) instead of the Hubble radius: the late Lambda-phase count is the same, so Lambda L_P^2 = 3 exp(-6 pi N) and its free number mu are unchanged. Because the comoving event horizon is the conformal time still to come, it shrinks at exactly one unit per unit conformal time, so a mode crosses it once and never re-enters; in Padmanabhan's three-phase toy universe inflation and the radiation era add only (2/3pi) ln(3/2) and (2/3pi) ln 2 instead of (2/3pi) ln Q each. The equality of the three counts, which Padmanabhan uses to fix N = 4 pi at the end of Planck-scale inflation, does not hold at the author's horizon: no mode crosses it there. Toy universe is Padmanabhan's (sharp transitions, radiation only); LambdaCDM numbers are illustrative AI inputs. Nearest theory: Padmanabhan's CosMIn. Not UET-distinct; a negative result for the hope that the author's horizon removes mu."
+}

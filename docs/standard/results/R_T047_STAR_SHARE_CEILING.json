@@ -1,0 +1,60 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_T047_STAR_SHARE_CEILING",
+  "claim_id": "C_STAR_SHARE_BELOW_LIFTED_SHARE",
+  "test_card_id": "T047",
+  "level": "L2_CONFRONTED",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "n_clusters",
+      "value": 13,
+      "uncertainty": "all parsed",
+      "unit": "count"
+    },
+    {
+      "name": "n_over_2sigma",
+      "value": 0,
+      "uncertainty": "PASS needs 0",
+      "unit": "count"
+    },
+    {
+      "name": "largest_d_Perseus",
+      "value": 0.51,
+      "uncertainty": "sigma 0.36",
+      "unit": "dex"
+    },
+    {
+      "name": "second_d_A1835",
+      "value": -0.15,
+      "uncertainty": "sigma 0.30",
+      "unit": "dex"
+    },
+    {
+      "name": "median_d",
+      "value": -1.39,
+      "uncertainty": "13 clusters",
+      "unit": "dex"
+    },
+    {
+      "name": "n_eps_above_cv1_0.625",
+      "value": 1,
+      "uncertainty": "A133, eps 0.80; reported, not judged",
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/03_lanes/persistence/t047_star_share_ceiling.py",
+    "commit": "8549bfb97"
+  },
+  "artifacts": [
+    "topics/0.2_Black_Hole_Physics/Result/t047_star_share_ceiling.json"
+  ],
+  "date": "2026-12-09",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-09",
+    "role": "AUTHOR"
+  },
+  "note": "PASS under Test Card T047 (approved before any value was read; one run). In all 13 cooling-fed clusters SFR_i stays below Mdot_out,i - f Mdot_cool,i or within 2 sigma of it. Eleven sit below by 0.56-2.32 dex. Two are close: Perseus lies above the line by 0.51 dex (1.4 sigma; its SFR is in McDonald's bright-central-AGN table) and A1835 below by 0.15 dex (0.5 sigma). Reported, not judged: A133's outflow over McDonald's cooling rate is 0.80, above CV1's 0.625 (eta_lift <= 1); the two papers define cooling rates differently. Expected outcome, disclosed in the card: the source already says its outflows match or exceed BCG star formation at sample level; this adds the per-cluster check with errors. Rival (precipitation in place) allows any SFR and cannot fail, and the field's uplift picture implies the same bound: not UET-distinct. L2 approved by the author in chat on 2026-12-09 ('ยกเป็น L2') with these limits stated (Perseus close at 1.4 sigma with an AGN-table SFR; A133 above the CV1 bound; expected outcome; not UET-distinct)."
+}

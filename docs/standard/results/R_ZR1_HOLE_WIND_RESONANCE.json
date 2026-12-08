@@ -1,0 +1,112 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_ZR1_HOLE_WIND_RESONANCE",
+  "claim_id": "C_HOLE_WIND_RESONANCE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "field_tilt_B_r_over_B_phi_at_r_h",
+      "value": 0.00045,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "field_tilt_ideal_at_r_h",
+      "value": 4.5e-05,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "quasi_parallel_area_share_eps_0p5",
+      "value": 0.046,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "quasi_parallel_area_share_eps_1",
+      "value": 0.32,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "reflected_ion_drift",
+      "value": 24.8,
+      "uncertainty": null,
+      "unit": "v_A"
+    },
+    {
+      "name": "whistler_max_phase_speed",
+      "value": 21.4,
+      "uncertainty": null,
+      "unit": "v_A"
+    },
+    {
+      "name": "zhang_relative_drift",
+      "value": 12.5,
+      "uncertainty": null,
+      "unit": "v_A"
+    },
+    {
+      "name": "theta_e_if_equal_at_shock",
+      "value": 4.0,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "electron_compton_time_over_flow_time_at_r_h",
+      "value": 0.03,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "burned_at_r_h_coulomb",
+      "value": 0.71,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "burned_at_r_h_equal",
+      "value": 0.91,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "burned_at_1kpc_coulomb",
+      "value": 0.018,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "burned_at_1kpc_equal",
+      "value": 0.51,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "radius_90pct_burned_coulomb",
+      "value": 22,
+      "uncertainty": null,
+      "unit": "pc"
+    },
+    {
+      "name": "radius_90pct_burned_equal",
+      "value": 35,
+      "uncertainty": null,
+      "unit": "pc"
+    },
+    {
+      "name": "radius_50pct_burned_coulomb",
+      "value": 55,
+      "uncertainty": null,
+      "unit": "pc"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_hole_wind_resonance.py",
+    "commit": "c2fd2c625d5cf245ff1a592c1fb689ba58321bba"
+  },
+  "artifacts": [],
+  "date": "2026-12-05",
+  "note": "Checks Zhang et al. 2025 (arXiv 2504.17774, passages read: quasi-parallel shocks, 10-20% reflected ions counter-streaming, relative drift 12.5 v_A, exchange within ~10 ion gyro-times, magnetization necessary) against the WH1 wind at r_h. Field tilt from B_r = B_phi at r0 (AI choice for the Alfven radius; GS06 sec. 2.1 read): the reverse shock is perpendicular. Quasi-parallel area share uses an AI Gaussian model for fluctuating normal field. Drift 2 M_A is an AI estimate; cold whistler maximum sqrt(m_p/m_e)/2 v_A (textbook, recall). If electrons took half the shock heat (theta_e = 4, relativistic Compton time 0.03 of the flow time) that half is burned at once; protons follow WC2's Coulomb + Compton equations. Corrects the e-p coupling map's reading that the Zhang mechanism would give King's picture: it would add at most the electron half. Not UET-distinct; no data."
+}

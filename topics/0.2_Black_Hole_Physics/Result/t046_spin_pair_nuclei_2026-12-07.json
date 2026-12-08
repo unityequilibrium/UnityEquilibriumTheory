@@ -1,0 +1,25 @@
+{
+ "systems": [
+  {
+   "name": "MS 0735.6+7421",
+   "z": 0.216,
+   "flux_1e-14": 0.12,
+   "upper_limit": "yes",
+   "L_X": 1.6387362292956239e+41,
+   "L_floor_bol": 1.2306790981498315e+44,
+   "margin_dex": -0.30045548968177255,
+   "verdict": "INCONCLUSIVE"
+  },
+  {
+   "name": "Zw 3146",
+   "z": 0.2906,
+   "flux_1e-14": 3.3,
+   "upper_limit": "yes",
+   "L_X": 8.846733428549221e+42,
+   "L_floor_bol": 3.1350848835344073e+43,
+   "margin_dex": -2.626624896277588,
+   "verdict": "INCONCLUSIVE"
+  }
+ ],
+ "outcome": "INCONCLUSIVE"
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_LS1_DISC_LAST_STEP",
+  "claim_id": "C_DISC_FEEDING_CEILING",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "ceiling_kepler_alpha001_cs10",
+      "value": 0.0071,
+      "uncertainty": null,
+      "unit": "M_sun/yr"
+    },
+    {
+      "name": "viscous_time_10pc_1e9_cs10_alpha001",
+      "value": 6.4,
+      "uncertainty": "AI round values",
+      "unit": "Gyr"
+    },
+    {
+      "name": "alpha_need_eta01_cs10",
+      "value": "median 0.037, max 1.7; 8 of 20 above 0.1; above 1: MS 0735.6+7421, Zw 3146",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "alpha_need_eta01_cs5",
+      "value": "median 0.30; above 1: A133, Cygnus A, MS 0735.6+7421, PKS 0745-191, Sersic 159/03, Zw 3146",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "alpha_need_eta14_cs10",
+      "value": "median 0.0027, max 0.12, none above 1",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_last_step.py",
+    "commit": "77ac62446a0e959a3c9c3bf9dd031d047e65ff88"
+  },
+  "artifacts": [
+    "topics/0.2_Black_Hole_Physics/Result/ls1_last_step_2026-12-07.json"
+  ],
+  "date": "2026-12-07",
+  "note": "Textbook ceiling derived for any rotation law Omega ~ r^-q: a steady disc carries 2 pi q nu Sigma, and the Toomre limit caps it at Mdot_max = 2q sqrt(2(2-q)) alpha c_s^3/(G Q_c), 3 alpha c_s^3/G for Kepler, independent of radius and hole mass (checked against the angular momentum flux by a numerical second route). Applied to the CF1 hole rates (20 Rafferty et al. 2006 systems, P_cav/(eta c^2)): at an effective sound speed of 10 km/s and eta = 0.1 a stable disc needs a median alpha of 0.04, and only MS 0735.6+7421 and Zw 3146 need alpha above 1; at 5 km/s six do; with a MAD jet (eta = 1.4) none does. Reading: a disc can feed most holes; the strongest jets need MAD efficiency, global gravitational torques (Hopkins & Quataert 2010) or the spin store (JL1). Thin steady local-viscosity disc, one effective sound speed (AI range 5-20 km/s), Q_c = 1, no star formation losses or disc mass budget. Not UET-distinct."
+}

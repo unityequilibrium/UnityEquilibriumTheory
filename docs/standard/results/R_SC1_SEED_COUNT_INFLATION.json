@@ -1,0 +1,76 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SC1_SEED_COUNT_INFLATION",
+  "claim_id": "C_SEED_COUNT_INFLATION",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "inflation_scale_instant_no_g",
+      "value": 1153000000000000.0,
+      "uncertainty": null,
+      "unit": "GeV"
+    },
+    {
+      "name": "r_instant_no_g",
+      "value": 1.62e-06,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "inflation_scale_instant_SM_g",
+      "value": 1460000000000000.0,
+      "uncertainty": null,
+      "unit": "GeV"
+    },
+    {
+      "name": "r_instant_SM_g",
+      "value": 4.15e-06,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "reheating_slope_dlnV14_dlnx",
+      "value": "1/4 - 1/(3(1+w)): -1/12 for w = 0, +1/12 for w = 1, 0 for w = 1/3",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "x_at_r_bound_0p036_w0",
+      "value": 1.54e-12,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "psi_runs",
+      "value": 200,
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "psi_Rmax_ratio_range",
+      "value": "0.867 to 1.000 (largest shift at w0 = -0.25)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "psi_t040_best_Rmax_ratio",
+      "value": 0.9806,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "r_largest_over_psi_runs_SM_g",
+      "value": 7.3e-06,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_seed_count_inflation.py",
+    "commit": "d747cbdfbc86dd4382647955aad87299981ced45"
+  },
+  "artifacts": [],
+  "date": "2026-12-04",
+  "note": "Padmanabhan's CosMIn count (1302.3226; 1603.08658 eqs. 57-62) with the author's choices: one Planck sphere (I_c = 4 pi, mu = 1) counted at the Hubble radius, the author's horizon kept as the ceiling (separate roles). Reproduces his 1.16e15 GeV (5% check) and his rho_L formula in the Omega_r -> 0 limit; adds the Standard-Model g correction (g = 106.75, AI choice), constant-w reheating and UET's thawing psi (R_max ratio only; F0 != 1 not propagated into M_P). Planck 2018 inputs from AI memory; r assumes single-field slow roll with V = rho_inf at CMB exit; r bound 0.036 from AI memory. Matter-like reheating with rho_rh/rho_inf below 1.5e-12 would put r at today's bound. The code commit message says reheating raises r 'by at most a few times': that holds only for x above about 1e-6; this note is the correct statement. Not UET-distinct: the law is Padmanabhan's."
+}

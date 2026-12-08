@@ -1,0 +1,66 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_CF1_COLD_FEEDING",
+  "claim_id": "C_HOLE_COLD_FEEDING_FRACTION",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "fraction_at_3keV_eta01_P_eq_L",
+      "value": 0.000129,
+      "uncertainty": null,
+      "unit": "Mdot_hole / Mdot_cool"
+    },
+    {
+      "name": "n_systems",
+      "value": 20,
+      "uncertainty": null,
+      "unit": "systems with P_cav, L_cool, central kT and Table 2 cooling rate"
+    },
+    {
+      "name": "median_f_classical_eta01",
+      "value": 0.00135,
+      "uncertainty": "2.7e-3 at twice the central kT; range 5.7e-5 to 0.079",
+      "unit": "fraction"
+    },
+    {
+      "name": "median_f_table2_rate_eta01",
+      "value": 0.00265,
+      "uncertainty": "range 1.5e-4 to 0.061",
+      "unit": "fraction"
+    },
+    {
+      "name": "highest_f_table2_rate",
+      "value": "MS 0735.6+7421, 0.061",
+      "uncertainty": null,
+      "unit": "fraction"
+    },
+    {
+      "name": "jf1_cannot_pay_median_f",
+      "value": 0.00366,
+      "uncertainty": "16 systems",
+      "unit": "fraction against Table 2 rate"
+    },
+    {
+      "name": "median_table2_over_classical",
+      "value": 0.66,
+      "uncertainty": null,
+      "unit": "ratio at central kT"
+    },
+    {
+      "name": "cold_store_time_example",
+      "value": 567,
+      "uncertainty": "1e10 M_sun, eta 0.1, 1e44 erg/s (AI round inputs)",
+      "unit": "Gyr"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_cold_feeding.py",
+    "commit": "981511edef3eeab61e1bbde7fc823872c040714e"
+  },
+  "artifacts": [
+    "topics/0.2_Black_Hole_Physics/Result/cf1_cold_feeding_2026-12-07.json"
+  ],
+  "date": "2026-12-07",
+  "note": "Reproduction of the field's feeding budget, not a confrontation. Gas cooling isobarically releases c_p T, so Mdot_cool = 2 mu m_p L_cool/(5kT) (checked against the first law by a second route); a jet of power P at efficiency eta needs P/(eta c^2), so the hole must take f = (5kT/(2 mu m_p c^2 eta))(P/L_cool) of the cooling gas, independent of system size. In 20 Rafferty et al. 2006 systems at eta = 0.1: median 1.3e-3 of the classical rate, at most 0.08, and at most 0.061 (MS 0735.6+7421) of the Table 2 cooling rate; this matches the 1e-3 to 5e-5 efficiencies of precipitation simulations (Sharma et al. 2012; Prasad et al. 2015). So the cold supply is not short even for the 16 systems where JF1 found hot gas cannot pay; the open question is delivery (angular momentum), not modelled. The Table 2 rate is a median 0.66 of the classical one here and does not show the spectral cooling deficit reported elsewhere [recall]. Temperature bracket, eta and the income mapping are AI or field choices; 8 of the 28 JF1 systems lack L_cool, kT or a cooling rate. Not UET-distinct."
+}

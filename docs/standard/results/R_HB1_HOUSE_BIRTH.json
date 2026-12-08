@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_HB1_HOUSE_BIRTH",
+  "claim_id": "C_HOUSE_BIRTH",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "birth point found by root of the rest state's growth rate",
+      "value": 1.0,
+      "uncertainty": 1e-10,
+      "unit": "Ra/Ra_c"
+    },
+    {
+      "name": "free-free critical Rayleigh number from minimising over roll shape",
+      "value": 657.51,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "heat through on steady rolls",
+      "value": "Nu = 1 + 2(r-1)/r",
+      "uncertainty": null,
+      "unit": "conduction units"
+    },
+    {
+      "name": "heat through at r = 15 (time-averaged run against formula)",
+      "value": 2.867,
+      "uncertainty": null,
+      "unit": "conduction units"
+    },
+    {
+      "name": "exponents just above birth: roll strength, extra heat",
+      "value": "0.5 and 1.0",
+      "uncertainty": null,
+      "unit": "none"
+    },
+    {
+      "name": "end of steady rolls (Lorenz eq. 34) found numerically",
+      "value": 24.7368,
+      "uncertainty": null,
+      "unit": "r"
+    },
+    {
+      "name": "physics tests",
+      "value": 7,
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "code mutations caught",
+      "value": "8 of 8",
+      "uncertainty": null,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_house_birth.py",
+    "commit": "eb1c466474568c739039a6f88b42dfc995720b2e"
+  },
+  "artifacts": [],
+  "date": "2026-12-02",
+  "note": "Topic 0.14 with 0.26, page R13; theory problem 3 of core/MAIN_LOGIC_DRAFT.md. Lorenz 1963 three-mode free-free truncation (read through a text tool), valid only slightly above onset; Ra_c values 1707.76 / 1100.65 / 657.51 from web summaries and Hebert et al. 2010 abstract. Nu = 1 + 2Z/r derived by AI from Lorenz's temperature expansion. Mapping 'house = roll, birth = onset, behaviour = heat through' is AI. The dispute over whether the most-burning state is chosen (Endres 2017 yes; Meysman and Bruers 2010 no in food webs; Volk and Pauluis 2010) is read, not settled. All results are known; not a prediction. Not UET-distinct."
+}

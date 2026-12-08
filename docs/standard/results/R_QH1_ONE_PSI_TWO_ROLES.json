@@ -1,0 +1,88 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_QH1_ONE_PSI_TWO_ROLES",
+  "claim_id": "C_QH1_ONE_PSI_TWO_ROLES",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "matter_era_growth_exponent",
+      "value": "s = (-3/2 + sqrt(9/4 + 12 xi))/2; code agrees < 1e-7 relative at 20 random xi",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "quartic_envelope_slope_lambda_1e10",
+      "value": "-1 within 2e-3, deviation shrinking over lambda = 1e6, 1e8, 1e10",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "runs",
+      "value": "110 (56 coarse, 54 fine; 1 numerically failed and dropped)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "no_quartic",
+      "value": "psi grows past the Cassini bound at every xi scanned (0.02-0.2)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "large_quartic_w0",
+      "value": "-1.00 +- 0.01 for lambda >= 1e5 (code units, rho_m0 = 1): psi drained",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "window_lambda",
+      "value": "about 500-1000 at xi = 0.02, about 700-1000 at xi = 0.05 (code units)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "window_dF_rec",
+      "value": "0.036-0.041 (EMG fit 0.033 +- 0.014)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "window_w0",
+      "value": "-0.89 to -0.97",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "window_max_negative_wa",
+      "value": -0.003,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "window_wa_range",
+      "value": "-0.003 to +0.44",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "T040_T041_CPL_wa_for_comparison",
+      "value": "-0.12 (T040), -0.05 (T041 UET), -0.49 (T041 free CPL)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "xi_0.1_and_0.2",
+      "value": "no point passes all three: early change of F above 0.047 or Cassini broken",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_one_psi_two_roles.py",
+    "commit": "e3c0a79f0"
+  },
+  "artifacts": [],
+  "date": "2026-12-03",
+  "note": "Wave QH1, topic 0.3. Question chosen by the author in chat (Q-H1). Background only (C2 equations with radiation, psi released at rest at z = 1e6); the EMG strength xi psi_i^2 = 0.033 is the published fit of Franco Abellan et al. 2023, not a UET value; the scan grid, the 1 + w0 >= 0.02 threshold and the CPL window are AI choices. The words-only estimate given to the author before the run (one psi cannot do both) held for large lambda but missed the small-lambda window; recorded here. In the window psi changes G through the matter era, unlike published EMG, so the CMB and growth of structure are not checked; that needs a Boltzmann code and a Test Card. Nearest theory: EMG (Braglia et al. 2021) and extended quintessence. Not UET-distinct in its parts; the conflict concerns UET's single-field choice."
+}

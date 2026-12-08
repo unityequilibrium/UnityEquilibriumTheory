@@ -1,0 +1,86 @@
+# 0.26 update log
+
+## 2026-12-02 - Wave HC1: the horizon fixes the holographic constant c = 1 (L1)
+
+- Topic 0.26, page R14; theory problem 4. Code: `core/03_lanes/observation/uet_horizon_capacity.py`, 9 physics tests, 8 mutations caught. Claim `C_HORIZON_CAPACITY_C`.
+- Derived: no collapse in the horizon sphere gives c <= 1; dR_h/dt = c/sqrt(Omega_de) - 1, so the area never falls only for c >= 1 (same as w >= -1); hence c = 1, w0 = -0.891 at 0.70.
+- Joins the author's choice (horizon of what can be seen) to the registered horizon ledger; the CMB-preferred 0.725 shrinks the horizon today.
+- Field has the model (Li 2004 prefers c = 1); AI choice: the bound counts only vacuum energy; no card.
+
+## 2026-12-02 - Wave MB1: when motion turns into burning (L1)
+
+- Topic 0.26, page R12; theory problem 1. Code: `core/03_lanes/observation/uet_motion_store.py`, 10 physics tests, 10 mutations caught. Claim `C_MOTION_STORE`.
+- Derived: W - dF = T D + T Sigma; Gamma * duration >> 1 spends ~1/duration (Sivak-Crooks), ~1 burns at once, << 1 keeps a store; freeze-out keeps neutrons.
+- Joins 'nothing stands still' to 'must burn': motion faster than relaxation leaves the fuel (R11 loop).
+- Field has it (Sivak and Crooks 2012; Grohs and Fuller 2023); model n/p 0.219 overshoots the source's 1/6 (smooth freeze, no decay); no card.
+
+## 2026-12-02 - Wave HR1: knowledge two things share can run heat backwards, and how far (L1)
+
+- Topic 0.26, page R11 section 12. Code: `core/03_lanes/observation/uet_heat_reversal.py`, 9 physics tests, 8 mutations caught. Claim `C_HEAT_REVERSAL`.
+- Derived: beta_A Q_A + beta_B Q_B = dI + D_A + D_B; heat cold to hot only by using up I, at most -dI/(beta_cold - beta_hot); bound reachable; classical knowledge works too.
+- Joins the author's conflicting frames to the direction of time: a local backward arrow is paid from the frame store of FR1.
+- Field has it (Micadei 2019 eq. 5; Partovi 2008); Schulman dispute on large opposite-arrow regions untouched; no card.
+
+## 2026-12-02 - Wave FR1: the store a frame can count, and the price of widening it (L1)
+
+- Topic 0.26, page R11 sections 10-11. Code: `core/03_lanes/observation/uet_frame_store.py`, 13 physics tests, 16 mutations caught. Claim `C_FRAME_STORE`.
+- Derived: a frame counts T D of its cells; finer frames count more; Gibbs mixing gives Jaynes' T dS to one frame and 0 to the other; a reading adds T I; read-and-reset falls short by T H(M|X).
+- Joins the author's frame (limits, bias, opportunity cost) to the store ledger with traces and burning.
+- Field has it all (Jaynes 1992; Sagawa and Ueda 2008, 2009); no Test Card, no data.
+
+## 2026-12-02 - Wave TR1: how much a trace of the past can hold (L1)
+
+- Topic 0.26, page R11. Code: `core/03_lanes/observation/uet_trace_store.py`, 14 physics tests, 16 mutations caught. Claim `C_TRACE_STORE`.
+- Derived: trace = store T D; ceiling = Carnot share / Tm = entropy the flow would produce (Rovelli 2022 eq. 6, identity); reached by a reversible engine; fades at 2g.
+- Joins the direction of time (page R11), burning (store law) and seeing the past: one ledger.
+- Field has the parts; no Test Card, no data.
+
+## 2026-12-03 - Wave CE1: the author's horizon as a ceiling (L1)
+
+- Topic 0.26, page R14. Code: `core/03_lanes/observation/uet_horizon_ceiling.py`, 48 physics tests. Claim `C_HORIZON_CEILING`.
+- Derived: Friedmann kept, R_E only bounds; LambdaCDM passes (fill 0.907); constant w != -1 for ever fails both ways; temporary phantom allowed.
+- The past verdict depends on the unseen future: a DESI-like past passes only if w returns to -1 soon (0.94 vs 1.05 by future choice).
+- Not UET-distinct; no Test Card, no data opened.
+
+## 2026-12-03 - Wave CF1: UET's own psi run into the future under the ceiling (L1)
+
+- Topic 0.26, page R14. Code: `core/03_lanes/observation/uet_psi_future_ceiling.py`, 26 physics tests. Claim `C_PSI_FUTURE_CEILING`.
+- Derived: psi rolls to the bottom of U and rho* remains, so the future is Lambda with no chosen rate; the area never falls on the 200 allowed T040-grid runs.
+- psi not counted with the vacuum: all pass. psi counted: 93 pass; overdamped psi (m < 1.255 H0) or a large displacement overfills (T040 best 1.013 today).
+- Also corrected CE1's today values (exact N = 0). Not UET-distinct; no data opened.
+
+## 2026-12-04 Author answer: a rolling psi is stuff (kind 2)
+- Author chose kind 2 in chat: the rolling psi of C1 is not counted in the horizon capacity; only the leftover Lambda (rho*) is.
+- Recorded in core/AUTHOR_PROPOSITION.md section 4 and page R14.
+- Consequence (from CF1, no new run): the ceiling passes all 200 T040-grid runs and cuts nothing in that family.
+- Left open: what law fixes the leftover Lambda (Padmanabhan mode-count route).
+
+## 2026-12-04 Author answer: the capacity of space is fixed before mass
+- Author chose 'find the law for Lambda', then 'fixed before mass' (other option: set by the mass that comes in).
+- Recorded in core/AUTHOR_PROPOSITION.md section 4 and page R14.
+- Consequence: Lambda must come from empty space itself; routes that tie it to the amount of matter are dropped.
+- Open: no law yet; Padmanabhan's pure-geometry N = 4 pi gives about 1e-103 at mu = 1 and its reason fails at the author's horizon (MC1).
+
+## 2026-12-04 Reading: laws that give Lambda from empty space
+- Author chose 'read field first'. Read 9 routes (Padmanabhan 2013/2016 and Addazi-Meluccio 2026 in passages; the rest abstracts); table in page R14.
+- None meets all three author constraints (no matter, one universe, constant): each uses a put-in large number, the age or volume, matter, or selection.
+- Closest: a pure count of space (Padmanabhan I_c = 4 pi; integer k ~ S_dS). Padmanabhan's full formula contains matter; read the other way it constrains the inflation scale (about 1e15 GeV, r about 1e-6 to 6e-4, AI recall).
+- MC1 still holds: 4 pi needs counting at the Hubble radius, not at the author's horizon.
+
+## 2026-12-04 Author answer: space starts as one Planck sphere
+- Author chose 'one Planck sphere' (other option: full capacity from the start). Recorded in core/AUTHOR_PROPOSITION.md section 4 and page R14.
+- Consequence: the seed count is Padmanabhan's I_c = 4 pi (mu = 1), not free; Lambda is then tied to the inflation scale (about 1.2e15 GeV).
+- Open: 4 pi is counted at the Hubble radius, not at the author's horizon (MC1).
+
+## 2026-12-04 Author answer: seed at the Hubble radius, horizon as ceiling
+- Author chose 'separate roles': the 4 pi seed is counted at the Hubble radius, and the author's horizon stays the capacity ceiling (as in CE1).
+- Recorded in core/AUTHOR_PROPOSITION.md section 4 and page R14. The MC1 obstacle no longer blocks the 4 pi route.
+
+## 2026-12-04 Wave SC1: the one-Planck-sphere seed sets the inflation scale
+- Code: core/03_lanes/observation/uet_seed_count_inflation.py, 91 physics tests. Claim C_SEED_COUNT_INFLATION.
+- Padmanabhan's count I_c = 4 pi at the Hubble radius with measured Lambda: V^1/4 = 1.15e15 GeV (1.46e15 with SM g), r = 1.6e-6 to 4.2e-6.
+- Matter-like reheating raises V as x^(-1/12); r reaches the bound 0.036 only for x < 1.5e-12. UET's psi: r at most 7.3e-6 (T040 best +8%).
+- Reproduces Padmanabhan (5% check, his rho_L formula in the limit). Not UET-distinct; no data opened.
+
+## 2026-12-04 Lambda line closed by the author
+- Author chose 'close Lambda, next topic' after the big-picture review. Open root left as a research question: why the seed is exactly 4 pi at the Hubble radius (Planck-scale physics).

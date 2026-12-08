@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_HR1_HEAT_REVERSAL",
+  "claim_id": "C_HEAT_REVERSAL",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "largest gap in beta_A Q_A + beta_B Q_B = dI + D_A + D_B over random global unitaries",
+      "value": "below 1e-10 (test tolerance)",
+      "uncertainty": null,
+      "unit": "nat"
+    },
+    {
+      "name": "most heat into the hot side per nat of mutual information used",
+      "value": "1/(beta_cold - beta_hot)",
+      "uncertainty": null,
+      "unit": "energy per nat"
+    },
+    {
+      "name": "same, at Micadei's correlated-case temperatures 4.30 and 3.66 peV",
+      "value": 24.59,
+      "uncertainty": null,
+      "unit": "peV per nat"
+    },
+    {
+      "name": "best fraction of the bound reached in the two-qubit exchange model",
+      "value": "above 0.999",
+      "uncertainty": null,
+      "unit": "ratio"
+    },
+    {
+      "name": "classical (diagonal) knowledge reverses heat in qutrit pairs",
+      "value": "yes",
+      "uncertainty": null,
+      "unit": "none"
+    },
+    {
+      "name": "physics tests",
+      "value": 9,
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "code mutations caught",
+      "value": "8 of 8",
+      "uncertainty": null,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_heat_reversal.py",
+    "commit": "780c15c31cb788d470f7ff286c2756ecb5a6b746"
+  },
+  "artifacts": [],
+  "date": "2026-12-02",
+  "note": "Topic 0.26, page R11 section 12. Mapping 'two things that know each other' = mutual information and 'opposite arrow' = heat into the hot side is AI. Closed pairs under one global unitary, both parts starting in their own Gibbs states; no bath, no time scale (how long a reversal lasts is not derived); says nothing on whether large opposite-arrow regions survive (Schulman 1999 cond-mat/9911101 read in full: weak coupling keeps both arrows; Kupervasser, Nikolic and Zlatic 1011.4173 abstract: decay to one arrow). Field: Micadei et al. 2019 Nat. Commun. 10:2456 eqs. 2 and 5 (read from the text), Partovi 2008 and Jennings and Rudolph 2010 (abstracts). All results are known; this is the store ledger of FR1 reproducing them, not a prediction. Not UET-distinct."
+}

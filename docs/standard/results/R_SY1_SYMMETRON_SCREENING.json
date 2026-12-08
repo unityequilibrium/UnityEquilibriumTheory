@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SY1_SYMMETRON_SCREENING",
+  "claim_id": "C_SY1_SYMMETRON_SCREENING",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "einstein_frame_coupling_ceiling",
+      "value": "|beta| = |F'|/(2 sqrt(F + 1.5 F'^2)) <= 1/sqrt(6)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "bound_on_G_change_if_screened",
+      "value": "|ln(F_v/F_in)| <= 2 eps Phi_N, eps = thin-shell parameter",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "bound_for_cassini_screened_sun",
+      "value": 1e-07,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "grid",
+      "value": "114 points, xi_c from -1e-3 to -1e9, psi_v from 1e-10 to 10, F_v > 0.05 (AI choice)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "cassini_ok_by_screening",
+      "value": "6 points, all |ln F_v| <= 1e-11",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "cassini_ok_unscreened",
+      "value": "63 points, |ln F_v| up to 1e-3 (QH3 light-field branch)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "xi_min_to_screen_sun",
+      "value": 2700000.0,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "z_psi_heavy_at_xi_min",
+      "value": 27000000000.0,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_symmetron_screening.py",
+    "commit": "735dac6a99b529452b921b6ed618c5331b43b7c0"
+  },
+  "artifacts": [],
+  "date": "2026-12-03",
+  "note": "Static thin-shell analysis with UET's potential (mu2 < 0, lambda) and xi_c < 0, uniform Sun, exterior mass of psi neglected inside the AU; gradient energy dropped in the trace. The early-universe step (heavy before BBN, a^-3/4 envelope) is an analytic estimate, not integrated. Cause: the bound uses only sqrt(D) >= sqrt(3/2)|F'| and |beta| <= 1/sqrt(6), so it holds for any potential that screens to psi = 0 inside the body. Field: symmetron (Hinterbichler and Khoury 2010 [memory]); no-go for screened fields driving cosmology (Wang, Hui and Khoury 2012 [memory]). Not UET-distinct."
+}

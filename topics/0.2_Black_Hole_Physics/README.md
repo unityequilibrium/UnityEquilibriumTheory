@@ -1,6 +1,7 @@
 # 0.2 หลุมดำ (Black Hole Physics)
 
 > **สถานะ:** โฟลเดอร์โจทย์ คืนมา 2026-11-29 ตามคำสั่งผู้เขียน งานแรกตาม Standard v2: wave BH1 2026-11-30 (`C_ORBIT_HOLE_EXCHANGE`, L1) ดู [`Doc/LITERATURE_MAP_ORBIT_AND_HOLE_2026-11-30.md`](Doc/LITERATURE_MAP_ORBIT_AND_HOLE_2026-11-30.md)
+> Waves 2026-11-30: BH2 (`C_HOLE_ENGINE`, L1) ดู [`core/SYNTHESIS_AUDIT.md`](../../core/SYNTHESIS_AUDIT.md) 7.13 และ [`docs/meta/FIELD_MAPS_2026-11-30.md`](../../docs/meta/FIELD_MAPS_2026-11-30.md)
 > โจทย์และสรุปในหน้านี้ AI เขียนจากชื่อหัวข้อและงานเดิม ผู้เขียนแก้ได้ทุกข้อ
 
 ## โจทย์

@@ -1,0 +1,56 @@
+{
+  "schema": "uet-test-card-v2",
+  "test_id": "T046",
+  "status": "APPROVED",
+  "claim_id": "C_SPIN_PAIR_NUCLEI_FAINT",
+  "theory_card": {
+    "card_id": "UET_PARENT",
+    "version": 1
+  },
+  "hypothesis": "An accretion-fed jet cannot pay the cavity power of MS 0735.6+7421 and Zw 3146: even at the largest MAD jet efficiency (eta = 1.4), the gas it needs would make the nucleus brighter than measured, given the radiative efficiency of hot accretion flows (Xie & Yuan 2012).",
+  "observable": {
+    "quantity": "per system: 2-10 keV nuclear luminosity (or 3 x its 1 sigma upper limit) times bolometric correction and variability, compared with the DE1 MAD floor L_floor",
+    "unit": "erg/s",
+    "domain": "MS 0735.6+7421 and Zw 3146 (Rafferty et al. 2006 P_cav and hole mass; Russell et al. 2013 nuclear flux)"
+  },
+  "test_kind": "CONSTRAINT",
+  "data_sources": [
+    {
+      "data_id": "RUSSELL2013_TABLE_1",
+      "role": "COMPARISON",
+      "exposure": "SEEN_SUMMARY"
+    },
+    {
+      "data_id": "RAFFERTY2006_TABLE_3",
+      "role": "CALIBRATION",
+      "exposure": "SEEN_FULL"
+    },
+    {
+      "data_id": "RAFFERTY2006_CAVITY_TABLES",
+      "role": "CALIBRATION",
+      "exposure": "SEEN_FULL"
+    }
+  ],
+  "prediction_method": {
+    "script": "core/03_lanes/persistence/t046_spin_pair_nuclei.py",
+    "description": "L_floor = min over delta in {1e-3, 1e-2, 0.1, 0.5} of eps(mdot, delta) P_cav / 1.4 with mdot = P_cav / (1.4 c^2 Mdot_Edd) (uet_nucleus_light.py, Xie & Yuan 2012 Table 1); P_cav and M from the JF1 output. L_X = 4 pi D_L^2 F_S (F_P if F_S blank), D_L from the table redshift, H0 = 70, Omega_m = 0.3, flat. Upper limits taken as 3 x the 1 sigma limit."
+  },
+  "free_parameters": [],
+  "fixed_parameters": [
+    "MAD jet efficiency 1.4 (largest in Tchekhovskoy et al. 2011)",
+    "radiative efficiency: Xie & Yuan 2012 piecewise fit, alpha = 0.1, the lowest of the four delta values; thin-disc 0.1 above their table (AI choice)",
+    "bolometric correction L_bol / L_2-10keV from 5 to 50 (Ho 2009 uses 15.8; range AI choice)",
+    "variability factor 10 (Russell et al. 2013 report 2-10)",
+    "3 x the 1 sigma upper limit (AI choice)",
+    "P_cav and hole mass as in Rafferty et al. 2006 (via JF1); cosmology as in Russell et al. 2013"
+  ],
+  "pass_criterion": "Per system PASS if L_test x 50 x 10 < L_floor, where L_test = L_X for a detection and 3 x L_X(limit) for an upper limit. Card PASS if both systems PASS.",
+  "fail_criterion": "Per system FAIL if F is a detection and L_X x 5 / 10 >= L_floor. Card FAIL if either system FAILs. INCONCLUSIVE otherwise (including a missing row or an upper limit that is not deep enough).",
+  "drafted_by": "claude",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-07",
+    "role": "AUTHOR"
+  },
+  "note": "Brief: topics/0.2_Black_Hole_Physics/Doc/PROPOSAL_DE1_NUCLEUS_LIGHT_2026-12-07.md. Disclosure: not blind. While masking digits the drafter saw that both target rows carry '<' in F_P and F_S, so both are upper limits; under these criteria this card can only PASS or be INCONCLUSIVE, it cannot FAIL on this data. Also seen in prose (digits masked): Russell et al. note Zw 3146 among systems with point-source upper limits and call MS0735 anomalous; McNamara et al. 2009 [recall] read MS 0735's faint nucleus as a sign of spin power, so a PASS would reproduce the field's reading. Rival: the same field model (accretion-fed MAD jet); no separate UET prediction. A PASS supports PB1's spin-store assignment from a second, independent line; it does not prove spin power (lower true P_cav or another fuel route are not excluded). Not UET-distinct."
+}

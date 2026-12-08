@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_MS1_HOLE_FEEDBACK_MSIGMA",
+  "claim_id": "C_HOLE_FEEDBACK_MSIGMA",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "m_sigma_at_200_km_s",
+      "value": 313000000.0,
+      "uncertainty": null,
+      "unit": "M_sun"
+    },
+    {
+      "name": "kept_wind_contact_speed_at_m_sigma_no_gravity",
+      "value": 928.0,
+      "uncertainty": null,
+      "unit": "km/s"
+    },
+    {
+      "name": "kept_wind_forward_shock_at_m_sigma",
+      "value": 1237.0,
+      "uncertainty": null,
+      "unit": "km/s"
+    },
+    {
+      "name": "kept_wind_contact_speed_with_gravity",
+      "value": 899.0,
+      "uncertainty": null,
+      "unit": "km/s"
+    },
+    {
+      "name": "cooled_wind_power_passed_at_mu_2",
+      "value": 0.0189,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "kept_wind_power_passed_as_PdV",
+      "value": "2/3",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_hole_feedback_msigma.py",
+    "commit": "d1c25299800869b6dbdfcccfd6f8139c6bb3b246"
+  },
+  "artifacts": [],
+  "date": "2026-12-04",
+  "note": "King 2003 momentum-driven shell in a singular isothermal sphere, read with BH2's store/burn/pass words. Reproduces King & Nealon 2020 (2012.06258, passages read) eq. 2 (~3e8 sigma_200^4, here 3.13e8, 4%) and eq. 11 (1230 km/s, here 1237 with the 4/3 forward-shock factor). f_g = 0.16, kappa = 0.34, eta = 0.1 borrowed from the field (kappa and eta from AI memory). Derived: the cooled wind gives d(R Rdot)/dt = 2 sigma^2 (M/M_sigma - 1) exactly; an uncooled wind has a self-similar outflow for every hole mass, so the sigma^4 threshold needs the cooled regime. Not derived: the switch between regimes (Compton cooling), dark matter in sigma, the hole's gravity on the shell. Mapping of wind to 'energy flowing through' is an AI choice. No data compared. Not UET-distinct."
+}

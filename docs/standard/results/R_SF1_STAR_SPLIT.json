@@ -1,0 +1,48 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SF1_STAR_SPLIT",
+  "claim_id": "C_STARS_LOWER_THE_FLOOR",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "floor_ratio_at_1pc_stars",
+      "value": 0.73,
+      "uncertainty": "median of 200 cases (5 drag curves, eta 0.1 and 1, log-normal lift spreads median 1.2-3, width 0.2-1); range 0.39-0.91; median floor 15 -> 10",
+      "unit": "x_s with / without stars"
+    },
+    {
+      "name": "floor_ratio_at_3pc_stars",
+      "value": 0.55,
+      "uncertainty": "same grid; range 0.09-0.86; median floor 6.9",
+      "unit": "x_s with / without stars"
+    },
+    {
+      "name": "star_share_ceiling",
+      "value": "5/8 eta - f",
+      "uncertainty": "exact given CV1's lifted share; 6.0 % at eta = 0.1, f = 2.648e-3",
+      "unit": "share of cooling rate"
+    },
+    {
+      "name": "allowed_star_share_at_floor_10",
+      "value": "0.4-42 %",
+      "uncertainty": "10-90 % range of the 65 % of cases with s >= 0; median 3.9 %; base case (sphere drag 50 pc, eta 0.1) median 1.7 %, max 5.5 %",
+      "unit": "share of cooling rate"
+    },
+    {
+      "name": "steady_in_floor_band_10_30",
+      "value": "37 / 34 / 27 / 16 %",
+      "uncertainty": "share of cases steady (CV1 delay, lam 2, beta 0.5) with x_s in 10-30 for s = 0, 1, 3, 10 %",
+      "unit": "share of cases"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_star_split.py",
+    "commit": "04614e48e778fa62ae69886f2a90bbc8d7a97bb1"
+  },
+  "artifacts": [
+    "topics/0.2_Black_Hole_Physics/Result/sf1_star_split_2026-12-08.json"
+  ],
+  "date": "2026-12-08",
+  "note": "The HL1/LD1/CV1 loop with the condensate split between the hole (f, CF1) and stars (s) at a fixed ratio: the condensing share becomes s + f, the steady floor t_cool/t_ff falls, and loop stability carries over. Inverse: at an observed floor the lift spread allows s = eps Q(U(x)) - f, bounded by s < 5/8 eta - f but spread over two decades, so the loop bounds s rather than fixing it. No star data used; McDonald et al. 2018 (~1 % [abstract]) is quoted only as the field's value. Split ratio not derived; one-zone loop; R_crit from UP1's single parcel; spread families are forms; cold gas removed from the hot phase not fed back. Field: precipitation and chaotic cold accretion (Voit et al. 2015, 2017; Gaspari et al. 2013 [recall]). Not UET-distinct."
+}

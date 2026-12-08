@@ -41,6 +41,7 @@ Its old status vocabularies and workflow ladders are replaced.
    **Stay inside the author's frame** (author, 2026-11-30; background: `docs/meta/AUTHOR_METHOD_REPORT_2026-11-30.md`):
    - UET is a synthesis physics theory built from cited principles, and it is judged as physics. Never reduce it to "just a tool" or "just mathematics", and never offer "tool or new physics" as a choice. The goal is the author's: do not change it when stuck.
    - Do not use "already exists" or "not different from the field" as the verdict. Check that each principle fits its source's conditions, that they fit together, and where the result holds or fails. Still report honestly that agreement with the field is not evidence for UET over it.
+   - **Physics before mathematics** (author, 2026-11-30): before any calculation or code, say in plain words what acts on what and where the energy goes, the expected sign and rough size (marked as a guess, never used as a result), what happens in extreme cases, a real situation to check the understanding against (not a model), and where you are unsure. Show the author and wait for an answer. If the words already settle it, do not calculate. Passing tests show that the mathematics is right, not that the physics means something. One question at a time.
    - Before work: which of the author's questions is this, and what is gained if the result only matches the field (faster, simpler, wider use, common language)? No answer, no work. A claimed gain must be measured.
    - Analogies only explain; never model them. Unknown values are research questions: do not guess them (STANDARD §16.6) and do not ask the author for them. Newer author words correct older ones.
    - If a proposal drops one of the author's ideas, say so before asking for approval.
@@ -85,6 +86,7 @@ Its old status vocabularies and workflow ladders are replaced.
 - Keep at most about 5 branches open at once. Clean up merged or gone branches only after confirming they hold no unique commits.
   Never delete a checkout or folder that holds uncommitted work.
 - Leave the working tree clean at the end of each day. Do not carry unrelated dirty files across waves.
+- **Commit often, open PRs rarely** (owner, 2026-11-30): commits are cheap and make work reversible. Open a PR only when one subject is closed: it answers a question or really connects something, and the owner can read what it is good for. Passing checks or a pile of waves is not enough. Do not ask about pushing or a PR after every step.
 - Push, open PRs or merge only when the owner asks. `main` changes only through a PR with its checks.
   Direct pushes are an emergency exception and must be recorded in `WORK_LEDGER/`.
 - GitHub Actions validate and deploy Pages. They must never commit or push source changes.

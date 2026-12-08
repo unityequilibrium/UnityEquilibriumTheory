@@ -1,0 +1,48 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SL1_SYSTEM_LEDGER",
+  "claim_id": "C_HOLE_BUYS_TIME_NOT_ENERGY",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "hole_spend_per_gas_rest_energy",
+      "value": "e_th (1 - s) / s",
+      "uncertainty": "exact, spin-paid, steady loop; 1.6e-4 to 1.8e-3 for s = 0.1-0.01 at 4 keV",
+      "unit": "M_gas c^2"
+    },
+    {
+      "name": "fuel_half_life_ratio",
+      "value": "1.8-25",
+      "uncertainty": "t_dep = 0.1-1 Gyr, s = 0.01-0.1; 6.4 at the base case (1.9 to 12.5 Gyr)",
+      "unit": "with / without feedback"
+    },
+    {
+      "name": "whole_lifetime_ratio_0.05_gyr",
+      "value": "5.2-14",
+      "uncertainty": "U/P, same grid",
+      "unit": "with / without feedback"
+    },
+    {
+      "name": "whole_lifetime_ratio_10_gyr",
+      "value": "0.25-1.9",
+      "uncertainty": "U/P, same grid; 0.48 at the base case",
+      "unit": "with / without feedback"
+    },
+    {
+      "name": "energy_left_after_gas_used",
+      "value": "0.39-0.94",
+      "uncertainty": "spin store 2.9e-3 M_gas c^2; 0.34 with 8.7e-4",
+      "unit": "with / without feedback"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_system_ledger.py",
+    "commit": "113db3a4531e1c09e95fe68a080649eff60aa243"
+  },
+  "artifacts": [
+    "topics/0.2_Black_Hole_Physics/Result/sl1_system_ledger_2026-12-07.json"
+  ],
+  "date": "2026-12-07",
+  "note": "Survival as the author defined it (2026-12-07, definition d): lifetime of the whole system with a ledger per member. Hot gas (enthalpy, nuclear fuel), young and long-lived stars, and the hole's spin store each move by the OS1 flow; with feedback the steady HL1/CV1 loop keeps star formation at s = 1-10 % of the classical cooling rate and the hole replaces the radiated heat from spin, then by accretion. Energy ledger exact. The hole pays, the gas and stellar fuel last longer; the whole system gains time but not energy: it ends with less, and after a few Gyr it burns faster than a system whose starburst is over. One zone, no infall or ejection, steady loop, two-class stars; star yields after Kennicutt 1998 [recall] and the hole's spin store are AI choices, scanned. Field: feedback prevents overcooling (Croton et al. 2006; Bower et al. 2006 [recall]). Not UET-distinct."
+}

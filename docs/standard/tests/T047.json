@@ -1,0 +1,50 @@
+{
+  "schema": "uet-test-card-v2",
+  "test_id": "T047",
+  "status": "APPROVED",
+  "claim_id": "C_STAR_SHARE_BELOW_LIFTED_SHARE",
+  "theory_card": {
+    "card_id": "UET_PARENT",
+    "version": 1
+  },
+  "hypothesis": "In each cooling-fed cool-core cluster with measured uplift, the central star formation rate stays below the hot-gas lifting rate less the black hole's take: SFR_i < Mdot_out,i - f Mdot_cool,i with f = 2.648e-3, because in the SF1 loop stars form only from lifted gas that condenses.",
+  "observable": {
+    "quantity": "per cluster: d_i = log10(SFR_i) - log10(Mdot_out,i - f Mdot_cool,i) against 2 sigma_i",
+    "unit": "dex",
+    "domain": "13 clusters in both Kirkpatrick & McNamara 2015 Table 2 and McDonald et al. 2018 Tables 1-5 with Mdot_cool > 30 Msun/yr: 2A 0335, A133, A1795, A1835, A2029, A2052, A2199, A2597, A478, Hydra A, MS 0735, Perseus, Sersic 159"
+  },
+  "test_kind": "CONSTRAINT",
+  "data_sources": [
+    {
+      "data_id": "KIRKPATRICK2015_OUTFLOW_TABLES",
+      "role": "COMPARISON",
+      "exposure": "SEEN_SUMMARY"
+    },
+    {
+      "data_id": "MCDONALD2018_SFR_COOLING_TABLES",
+      "role": "COMPARISON",
+      "exposure": "SEEN_SUMMARY"
+    }
+  ],
+  "prediction_method": {
+    "script": "core/03_lanes/persistence/t047_star_share_ceiling.py",
+    "description": "Mdot_out,i +- err from Kirkpatrick & McNamara 2015 Table 2 (uplifted gas mass over travel time at the bubble buoyancy speed, capped at the sound speed, as computed by the source). log10 SFR_i and log10 Mdot_cool,i +- err from McDonald et al. 2018 (each card cluster is in exactly one of their tables). d_i = log10 SFR_i - log10(Mdot_out,i - f Mdot_cool,i); sigma_i = sqrt(sigma_logSFR^2 + (err/(Mdot_out ln 10))^2); d_i = +inf if Mdot_out,i <= f Mdot_cool,i. N_over = number of clusters with d_i > 2 sigma_i."
+  },
+  "free_parameters": [],
+  "fixed_parameters": [
+    "f = 2.648e-3, the hole's share of the cooling rate (CF1 median from Rafferty et al. 2006; not refitted)",
+    "sample cut Mdot_cool > 30 Msun/yr (McDonald et al. 2018 say SFR below that comes from recycled galaxy gas; cut chosen by the AI before values were read)",
+    "2 sigma threshold per cluster and N_over thresholds 0 / 1 / >= 2 (AI choice)",
+    "minimum 6 clusters for a verdict (AI choice)",
+    "each paper's own errors, combined in quadrature in log; the error of the f term is ignored (f Mdot_cool is expected below 3 % of Mdot_out)"
+  ],
+  "pass_criterion": "N_over = 0 among at least 6 parsed clusters.",
+  "fail_criterion": "N_over >= 2 among at least 6 parsed clusters. INCONCLUSIVE if N_over = 1 or fewer than 6 clusters parse. Reported but not judged: largest d_i, and the number of clusters with Mdot_out,i / Mdot_cool,i > 0.625 (eta_lift > 1 in CV1).",
+  "drafted_by": "claude",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-09",
+    "role": "AUTHOR"
+  },
+  "note": "Brief: topics/0.2_Black_Hole_Physics/Doc/PROPOSAL_SF1_STAR_CEILING_PER_SYSTEM_2026-12-08.md. CONSTRAINT card, labelled a consistency check: the rival (precipitation in place without uplift, Voit et al. 2015; Gaspari et al. 2013) allows any SFR and cannot fail, and the field's uplift picture implies the same bound, so the card is not UET-distinct. Disclosure, not blind: (1) Kirkpatrick & McNamara state at sample level that their hot outflow rates 'are comparable to or exceed' BCG star formation rates, so PASS is the expected outcome and a PASS adds a per-cluster check with errors, little more; (2) the McDonald abstract gives s median 1.4 % with 0.52 dex scatter; (3) a git whitespace check printed four McDonald rows unmasked (MS 1455.0+2232, H1821+643, IRAS 09104+4109, RXJ1532.9+3021), none in the card sample. Values of the 13 card clusters not read. Known weak points: the outflow rate depends on the assumed travel speed (a faster launch would raise it); SFR (1e7-1e8 yr) and outflow (about 1e8 yr) average over different times; Perseus is in McDonald's bright-central-AGN table. A FAIL hits the mapping 'only lifted gas forms stars' (stars could form from gas that condenses without uplift, or from old galaxy gas), or the outflow-rate model; not the core equation."
+}

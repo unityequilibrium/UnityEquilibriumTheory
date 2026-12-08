@@ -6,13 +6,161 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 841. Counts describe records, not accomplishments.
+Indexed entries: 989. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
-| 2026-11-30 | [Wave EN1 (topic 0.1): entropy assumptions that add a pull (L1 claim)](2026/2026-11-30.md#wave-en1-topic-01-entropy-assumptions-that-add-a-pull-l1-claim) (L183) | research-core | explicit_stream_and_area |
-| 2026-11-30 | [Wave GT1 (topic 0.1): energy budget of the trace a galaxy writes (L1 claim)](2026/2026-11-30.md#wave-gt1-topic-01-energy-budget-of-the-trace-a-galaxy-writes-l1-claim) (L173) | research-core | explicit_stream_and_area |
-| 2026-11-30 | [Topic 0.1 field map, and correction of the data restored in PR #108](2026/2026-11-30.md#topic-01-field-map-and-correction-of-the-data-restored-in-pr-108) (L163) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.2: C_STAR_SHARE_BELOW_LIFTED_SHARE raised to L2](2026/2026-12-09.md#topic-02-c_star_share_below_lifted_share-raised-to-l2) (L25) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.2: T047 approved and run (PASS)](2026/2026-12-09.md#topic-02-t047-approved-and-run-pass) (L14) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.2: Test Card T047 drafted (star share below lifted share, per cluster)](2026/2026-12-09.md#topic-02-test-card-t047-drafted-star-share-below-lifted-share-per-cluster) (L3) | research-core | explicit_stream_and_area |
+| 2026-12-08 | [Topic 0.2: data intake for the per-cluster star-share card](2026/2026-12-08.md#topic-02-data-intake-for-the-per-cluster-star-share-card) (L80) | research-core | explicit_stream_and_area |
+| 2026-12-08 | [Topic 0.2: per-cluster brief for the star-share ceiling card](2026/2026-12-08.md#topic-02-per-cluster-brief-for-the-star-share-ceiling-card) (L69) | research-core | explicit_stream_and_area |
+| 2026-12-08 | [Topic 0.2: field map of how much gas cavities lift (eta_lift)](2026/2026-12-08.md#topic-02-field-map-of-how-much-gas-cavities-lift-eta_lift) (L58) | research-core | explicit_stream_and_area |
+| 2026-12-08 | [Topic 0.2: question brief for the star-share ceiling card](2026/2026-12-08.md#topic-02-question-brief-for-the-star-share-ceiling-card) (L47) | research-core | explicit_stream_and_area |
+| 2026-12-08 | [Topic 0.2: wave SF1, the loop with stars](2026/2026-12-08.md#topic-02-wave-sf1-the-loop-with-stars) (L36) | research-core | explicit_stream_and_area |
+| 2026-12-08 | [Topic 0.2: question brief for residual star formation s (no card)](2026/2026-12-08.md#topic-02-question-brief-for-residual-star-formation-s-no-card) (L25) | research-core | explicit_stream_and_area |
+| 2026-12-08 | [Core: physics term for the author's "becoming"](2026/2026-12-08.md#core-physics-term-for-the-authors-becoming) (L14) | research-standards | explicit_stream_and_area |
+| 2026-12-08 | [Topic 0.2: physics term for the author's "scraping space"](2026/2026-12-08.md#topic-02-physics-term-for-the-authors-scraping-space) (L3) | research-standards | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2: author's choices on "scraping space" and survival recorded](2026/2026-12-07.md#topic-02-authors-choices-on-scraping-space-and-survival-recorded) (L344) | research-standards | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 wave SL1: whole-system ledger of hole, gas and stars](2026/2026-12-07.md#topic-02-wave-sl1-whole-system-ledger-of-hole-gas-and-stars) (L333) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 wave CV1: the hole's cavities as a store in the loop](2026/2026-12-07.md#topic-02-wave-cv1-the-holes-cavities-as-a-store-in-the-loop) (L322) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 wave LD1: the condensation switch from the spread of lift](2026/2026-12-07.md#topic-02-wave-ld1-the-condensation-switch-from-the-spread-of-lift) (L311) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 wave HL1: the hole-cluster loop in the one store law](2026/2026-12-07.md#topic-02-wave-hl1-the-hole-cluster-loop-in-the-one-store-law) (L300) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 wave FD1: drag on a radial filament](2026/2026-12-07.md#topic-02-wave-fd1-drag-on-a-radial-filament) (L278) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 wave UP1: lift needed for condensation at t_cool/t_ff = 10](2026/2026-12-07.md#topic-02-wave-up1-lift-needed-for-condensation-at-t_coolt_ff--10) (L267) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 wave FC1: flat sheets against thermal conduction](2026/2026-12-07.md#topic-02-wave-fc1-flat-sheets-against-thermal-conduction) (L256) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 wave SH1: shell and sheet perturbations](2026/2026-12-07.md#topic-02-wave-sh1-shell-and-sheet-perturbations) (L245) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 wave SC2: seed size for the threshold 10 at a physical cutoff](2026/2026-12-07.md#topic-02-wave-sc2-seed-size-for-the-threshold-10-at-a-physical-cutoff) (L234) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 wave SC1: spherical compression and the threshold 10](2026/2026-12-07.md#topic-02-wave-sc1-spherical-compression-and-the-threshold-10) (L223) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 Chandra Source Catalog search for the spin-store pair](2026/2026-12-07.md#topic-02-chandra-source-catalog-search-for-the-spin-store-pair) (L212) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 search for deeper nuclear limits (after T046)](2026/2026-12-07.md#topic-02-search-for-deeper-nuclear-limits-after-t046) (L201) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 Test Card T046 approved and run: INCONCLUSIVE](2026/2026-12-07.md#topic-02-test-card-t046-approved-and-run-inconclusive) (L190) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 Test Card T046 drafted (spin-store pair nuclei)](2026/2026-12-07.md#topic-02-test-card-t046-drafted-spin-store-pair-nuclei) (L179) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 DE1 question brief: nuclei of the spin-store pair](2026/2026-12-07.md#topic-02-de1-question-brief-nuclei-of-the-spin-store-pair) (L168) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 wave DE1: nuclear light per feeding scenario](2026/2026-12-07.md#topic-02-wave-de1-nuclear-light-per-feeding-scenario) (L157) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 wave PB1: per-system jet budget](2026/2026-12-07.md#topic-02-wave-pb1-per-system-jet-budget) (L146) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 wave LS1: disc ceiling for the last 50 pc](2026/2026-12-07.md#topic-02-wave-ls1-disc-ceiling-for-the-last-50-pc) (L135) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 wave CD1: cloud delivery to the hole](2026/2026-12-07.md#topic-02-wave-cd1-cloud-delivery-to-the-hole) (L124) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 wave CF1: cold-feeding fraction of the cooling gas](2026/2026-12-07.md#topic-02-wave-cf1-cold-feeding-fraction-of-the-cooling-gas) (L113) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 wave PT1: blob condensation threshold t_cool/t_ff](2026/2026-12-07.md#topic-02-wave-pt1-blob-condensation-threshold-t_coolt_ff) (L102) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 wave JF1: hot (Bondi) feeding vs measured jet power](2026/2026-12-07.md#topic-02-wave-jf1-hot-bondi-feeding-vs-measured-jet-power) (L91) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 C_BUBBLE_ONLY_BALANCE approved at L2](2026/2026-12-07.md#topic-02-c_bubble_only_balance-approved-at-l2) (L80) | research-standards | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 Test Card T045 approved, run once: PASS](2026/2026-12-07.md#topic-02-test-card-t045-approved-run-once-pass) (L69) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 Test Card T045 drafted (bubble-only balance)](2026/2026-12-07.md#topic-02-test-card-t045-drafted-bubble-only-balance) (L58) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 data intake: Rafferty 2006 cavity tables](2026/2026-12-07.md#topic-02-data-intake-rafferty-2006-cavity-tables) (L47) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 question brief: bubble-only balance in real clusters](2026/2026-12-07.md#topic-02-question-brief-bubble-only-balance-in-real-clusters) (L36) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 wave EH1: bubble heating profile](2026/2026-12-07.md#topic-02-wave-eh1-bubble-heating-profile) (L25) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 wave JL1: spin-store lifetime of a jet](2026/2026-12-07.md#topic-02-wave-jl1-spin-store-lifetime-of-a-jet) (L14) | research-core | explicit_stream_and_area |
+| 2026-12-07 | [Topic 0.2 field map: black hole jets and cluster heating](2026/2026-12-07.md#topic-02-field-map-black-hole-jets-and-cluster-heating) (L3) | research-core | explicit_stream_and_area |
+| 2026-12-06 | [Close topic 0.2 M-sigma line (author decision)](2026/2026-12-06.md#close-topic-02-m-sigma-line-author-decision) (L23) | research-core | explicit_stream_and_area |
+| 2026-12-06 | [Wave SS1: hole threshold with the shell's own speed (topic 0.2)](2026/2026-12-06.md#wave-ss1-hole-threshold-with-the-shells-own-speed-topic-02) (L13) | research-core | explicit_stream_and_area |
+| 2026-12-06 | [Check: ZR1 burned zone against FGQ 2012 (topic 0.2)](2026/2026-12-06.md#check-zr1-burned-zone-against-fgq-2012-topic-02) (L3) | research-core | explicit_stream_and_area |
+| 2026-12-05 | [Field map: outflow opening angles for LK1 (topic 0.2)](2026/2026-12-05.md#field-map-outflow-opening-angles-for-lk1-topic-02) (L113) | research-core | explicit_stream_and_area |
+| 2026-12-05 | [Wave LK1: leaking hot bubble and the hole-mass threshold (topic 0.2)](2026/2026-12-05.md#wave-lk1-leaking-hot-bubble-and-the-hole-mass-threshold-topic-02) (L103) | research-core | explicit_stream_and_area |
+| 2026-12-05 | [Wave TH1: hole-mass threshold with the chain's own burned share (topic 0.2)](2026/2026-12-05.md#wave-th1-hole-mass-threshold-with-the-chains-own-burned-share-topic-02) (L93) | research-core | explicit_stream_and_area |
+| 2026-12-05 | [Field note: M-sigma threshold for an uncooled wind (topic 0.2)](2026/2026-12-05.md#field-note-m-sigma-threshold-for-an-uncooled-wind-topic-02) (L83) | research-core | explicit_stream_and_area |
+| 2026-12-05 | [Question brief: M-sigma to data, verdict no card (topic 0.2)](2026/2026-12-05.md#question-brief-m-sigma-to-data-verdict-no-card-topic-02) (L73) | research-core | explicit_stream_and_area |
+| 2026-12-05 | [ZR1 burned share at the PIC electron share (topic 0.2)](2026/2026-12-05.md#zr1-burned-share-at-the-pic-electron-share-topic-02) (L63) | research-core | explicit_stream_and_area |
+| 2026-12-05 | [Field map: electron heating at fast perpendicular shocks (topic 0.2)](2026/2026-12-05.md#field-map-electron-heating-at-fast-perpendicular-shocks-topic-02) (L53) | research-core | explicit_stream_and_area |
+| 2026-12-05 | [Wave ZR1: Zhang resonance check at the hole's reverse shock (topic 0.2)](2026/2026-12-05.md#wave-zr1-zhang-resonance-check-at-the-holes-reverse-shock-topic-02) (L43) | research-core | explicit_stream_and_area |
+| 2026-12-05 | [Field map: measured e-p coupling behind collisionless shocks (topic 0.2)](2026/2026-12-05.md#field-map-measured-e-p-coupling-behind-collisionless-shocks-topic-02) (L33) | research-core | explicit_stream_and_area |
+| 2026-12-05 | [Wave WH1: proton heat of the dissipated magnetic wind (topic 0.2)](2026/2026-12-05.md#wave-wh1-proton-heat-of-the-dissipated-magnetic-wind-topic-02) (L23) | research-core | explicit_stream_and_area |
+| 2026-12-05 | [Wave WD1: field dissipation in the hole's magnetic wind (topic 0.2)](2026/2026-12-05.md#wave-wd1-field-dissipation-in-the-holes-magnetic-wind-topic-02) (L13) | research-core | explicit_stream_and_area |
+| 2026-12-05 | [Wave WM1: magnetization of the hole's wind (topic 0.2)](2026/2026-12-05.md#wave-wm1-magnetization-of-the-holes-wind-topic-02) (L3) | research-core | explicit_stream_and_area |
+| 2026-12-04 | [Wind magnetic field map (topic 0.2)](2026/2026-12-04.md#wind-magnetic-field-map-topic-02) (L133) | research-core | explicit_stream_and_area |
+| 2026-12-04 | [Wave WC2: proton-electron coupling of the hole's wind (topic 0.2)](2026/2026-12-04.md#wave-wc2-proton-electron-coupling-of-the-holes-wind-topic-02) (L123) | research-core | explicit_stream_and_area |
+| 2026-12-04 | [Electron heating field map (topic 0.2)](2026/2026-12-04.md#electron-heating-field-map-topic-02) (L113) | research-core | explicit_stream_and_area |
+| 2026-12-04 | [Wave WC1: where the hole's wind is burned (topic 0.2)](2026/2026-12-04.md#wave-wc1-where-the-holes-wind-is-burned-topic-02) (L103) | research-core | explicit_stream_and_area |
+| 2026-12-04 | [Wave MS1: hole wind and M_sigma (topic 0.2)](2026/2026-12-04.md#wave-ms1-hole-wind-and-m_sigma-topic-02) (L93) | research-core | explicit_stream_and_area |
+| 2026-12-04 | [M-sigma field map (topic 0.2)](2026/2026-12-04.md#m-sigma-field-map-topic-02) (L83) | research-core | explicit_stream_and_area |
+| 2026-12-04 | [Lambda line closed (topic 0.26)](2026/2026-12-04.md#lambda-line-closed-topic-026) (L73) | research-core | explicit_stream_and_area |
+| 2026-12-04 | [Big picture after the Lambda line (core)](2026/2026-12-04.md#big-picture-after-the-lambda-line-core) (L63) | research-core | explicit_stream_and_area |
+| 2026-12-04 | [Wave SC1: the one-Planck-sphere seed sets the inflation scale (topic 0.26)](2026/2026-12-04.md#wave-sc1-the-one-planck-sphere-seed-sets-the-inflation-scale-topic-026) (L53) | research-core | explicit_stream_and_area |
+| 2026-12-04 | [Author answer: 4 pi seed at the Hubble radius (topic 0.26)](2026/2026-12-04.md#author-answer-4-pi-seed-at-the-hubble-radius-topic-026) (L43) | research-core | explicit_stream_and_area |
+| 2026-12-04 | [Author answer: space starts as one Planck sphere (topic 0.26)](2026/2026-12-04.md#author-answer-space-starts-as-one-planck-sphere-topic-026) (L33) | research-core | explicit_stream_and_area |
+| 2026-12-04 | [Reading: laws that give Lambda from empty space (topic 0.26)](2026/2026-12-04.md#reading-laws-that-give-lambda-from-empty-space-topic-026) (L23) | research-core | explicit_stream_and_area |
+| 2026-12-04 | [Author answer: horizon capacity fixed before mass (topic 0.26)](2026/2026-12-04.md#author-answer-horizon-capacity-fixed-before-mass-topic-026) (L13) | research-core | explicit_stream_and_area |
+| 2026-12-04 | [Author answer: rolling psi is kind 2 (topic 0.26)](2026/2026-12-04.md#author-answer-rolling-psi-is-kind-2-topic-026) (L3) | research-core | explicit_stream_and_area |
+| 2026-12-03 | [Wave CF1: UET's own thawing psi under the horizon ceiling (topic 0.26)](2026/2026-12-03.md#wave-cf1-uets-own-thawing-psi-under-the-horizon-ceiling-topic-026) (L173) | research-core | explicit_stream_and_area |
+| 2026-12-03 | [Wave CE1: the author's horizon as a ceiling (topic 0.26)](2026/2026-12-03.md#wave-ce1-the-authors-horizon-as-a-ceiling-topic-026) (L163) | research-core | explicit_stream_and_area |
+| 2026-12-03 | [Reading: holographic equipartition at the author's horizon (topic 0.26)](2026/2026-12-03.md#reading-holographic-equipartition-at-the-authors-horizon-topic-026) (L153) | research-core | explicit_stream_and_area |
+| 2026-12-03 | [Wave SY1: symmetron screening from UET's own potential (topic 0.3)](2026/2026-12-03.md#wave-sy1-symmetron-screening-from-uets-own-potential-topic-03) (L143) | research-core | explicit_stream_and_area |
+| 2026-12-03 | [Wave SC1: curvature screening of psi in the Sun (topic 0.3)](2026/2026-12-03.md#wave-sc1-curvature-screening-of-psi-in-the-sun-topic-03) (L133) | research-core | explicit_stream_and_area |
+| 2026-12-03 | [T046 question brief: negative xi_c vs CMB + BAO stops at B1/B3 (topic 0.3)](2026/2026-12-03.md#t046-question-brief-negative-xi_c-vs-cmb--bao-stops-at-b1b3-topic-03) (L123) | research-standards | explicit_stream_and_area |
+| 2026-12-03 | [Wave QH3: negative xi_c, early gravity vs BBN and the CMB angle (topic 0.3)](2026/2026-12-03.md#wave-qh3-negative-xi_c-early-gravity-vs-bbn-and-the-cmb-angle-topic-03) (L113) | research-core | explicit_stream_and_area |
+| 2026-12-03 | [Wave QH2: one-psi window vs CMB angle (topic 0.3)](2026/2026-12-03.md#wave-qh2-one-psi-window-vs-cmb-angle-topic-03) (L103) | research-core | explicit_stream_and_area |
+| 2026-12-03 | [Wave QH1: one psi for two roles (topic 0.3)](2026/2026-12-03.md#wave-qh1-one-psi-for-two-roles-topic-03) (L93) | research-core | explicit_stream_and_area |
+| 2026-12-03 | [Field map: Hubble tension (topic 0.3)](2026/2026-12-03.md#field-map-hubble-tension-topic-03) (L83) | research-core | explicit_stream_and_area |
+| 2026-12-03 | [Wave WP1: openness ceiling vs two-box work peak (topic 0.10)](2026/2026-12-03.md#wave-wp1-openness-ceiling-vs-two-box-work-peak-topic-010) (L73) | research-core | explicit_stream_and_area |
+| 2026-12-03 | [Field map: MaxEP dispute (topic 0.10)](2026/2026-12-03.md#field-map-maxep-dispute-topic-010) (L63) | research-core | explicit_stream_and_area |
+| 2026-12-03 | [Problem 5 parked](2026/2026-12-03.md#problem-5-parked) (L53) | research-core | explicit_stream_and_area |
+| 2026-12-03 | [Gamma line closed (topic 0.14, problem 5)](2026/2026-12-03.md#gamma-line-closed-topic-014-problem-5) (L43) | research-core | explicit_stream_and_area |
+| 2026-12-03 | [Field map addendum: one more search for the gamma threshold (topic 0.14)](2026/2026-12-03.md#field-map-addendum-one-more-search-for-the-gamma-threshold-topic-014) (L33) | research-core | explicit_stream_and_area |
+| 2026-12-03 | [Field map: house threshold gamma = 1/2 across scales (topic 0.14, problem 5)](2026/2026-12-03.md#field-map-house-threshold-gamma--12-across-scales-topic-014-problem-5) (L23) | research-core | explicit_stream_and_area |
+| 2026-12-03 | [Stress 18: meeting limits like HC1 (topic 0.23, problem 5)](2026/2026-12-03.md#stress-18-meeting-limits-like-hc1-topic-023-problem-5) (L13) | research-core | explicit_stream_and_area |
+| 2026-12-03 | [R15: field map of the cosmic dipole (topic 0.26)](2026/2026-12-03.md#r15-field-map-of-the-cosmic-dipole-topic-026) (L3) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [Wave MC1: Padmanabhan's mode count at the author's horizon (L1)](2026/2026-12-02.md#wave-mc1-padmanabhans-mode-count-at-the-authors-horizon-l1) (L253) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [Reading: Padmanabhan's mode count and holographic equipartition](2026/2026-12-02.md#reading-padmanabhans-mode-count-and-holographic-equipartition) (L243) | research-standards | explicit_stream_and_area |
+| 2026-12-02 | [Author choice: one universe only](2026/2026-12-02.md#author-choice-one-universe-only) (L233) | research-standards | explicit_stream_and_area |
+| 2026-12-02 | [Reading: capacity fills up, and the field's answers to "why now"](2026/2026-12-02.md#reading-capacity-fills-up-and-the-fields-answers-to-why-now) (L223) | research-standards | explicit_stream_and_area |
+| 2026-12-02 | [Split of the T044 dchi2 = 112 (sandbox diagnostic)](2026/2026-12-02.md#split-of-the-t044-dchi2--112-sandbox-diagnostic) (L213) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [Reading: why holographic dark energy fails the CMB](2026/2026-12-02.md#reading-why-holographic-dark-energy-fails-the-cmb) (L203) | research-standards | explicit_stream_and_area |
+| 2026-12-02 | [Test Card T044 run and recorded: holographic dark energy at c = 1 is FAILED](2026/2026-12-02.md#test-card-t044-run-and-recorded-holographic-dark-energy-at-c--1-is-failed) (L193) | research-standards | explicit_stream_and_area |
+| 2026-12-02 | [Test Card T044 drafted: holographic dark energy at c = 1 against BAO, SN and CMB priors](2026/2026-12-02.md#test-card-t044-drafted-holographic-dark-energy-at-c--1-against-bao-sn-and-cmb-priors) (L183) | research-standards | explicit_stream_and_area |
+| 2026-12-02 | [Field map: the c = 1 prediction against published data (theory problem 5)](2026/2026-12-02.md#field-map-the-c--1-prediction-against-published-data-theory-problem-5) (L173) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [Author confirmed: horizon capacity belongs to space of kind 1, matter is kind 2](2026/2026-12-02.md#author-confirmed-horizon-capacity-belongs-to-space-of-kind-1-matter-is-kind-2) (L163) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [Reading: which energy the no-collapse bound counts (HC1 weak point)](2026/2026-12-02.md#reading-which-energy-the-no-collapse-bound-counts-hc1-weak-point) (L153) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [Wave HC1: the horizon fixes the holographic constant c = 1, registered at L1](2026/2026-12-02.md#wave-hc1-the-horizon-fixes-the-holographic-constant-c--1-registered-at-l1) (L143) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [Author choice: the capacity horizon is the edge of what can be seen](2026/2026-12-02.md#author-choice-the-capacity-horizon-is-the-edge-of-what-can-be-seen) (L133) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [Reading R14: horizon capacity and the size of the vacuum energy (theory problem 4)](2026/2026-12-02.md#reading-r14-horizon-capacity-and-the-size-of-the-vacuum-energy-theory-problem-4) (L123) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [Wave HB1: when a new house is born, registered at L1](2026/2026-12-02.md#wave-hb1-when-a-new-house-is-born-registered-at-l1) (L113) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [Theory problem 2: what behaviour, resource and balance measure](2026/2026-12-02.md#theory-problem-2-what-behaviour-resource-and-balance-measure) (L103) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [Wave MB1: when motion turns into burning, registered at L1](2026/2026-12-02.md#wave-mb1-when-motion-turns-into-burning-registered-at-l1) (L93) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [Wave HR1: knowledge two things share can run heat backwards, registered at L1](2026/2026-12-02.md#wave-hr1-knowledge-two-things-share-can-run-heat-backwards-registered-at-l1) (L83) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [Wave FR1: the store a frame counts, registered at L1](2026/2026-12-02.md#wave-fr1-the-store-a-frame-counts-registered-at-l1) (L73) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [R11: frame and store, field reading](2026/2026-12-02.md#r11-frame-and-store-field-reading) (L63) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [R11: the author's 'frame' means constraints](2026/2026-12-02.md#r11-the-authors-frame-means-constraints) (L53) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [Wave TR1: trace store registered at L1](2026/2026-12-02.md#wave-tr1-trace-store-registered-at-l1) (L43) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [R11: the trace ceiling from the store law](2026/2026-12-02.md#r11-the-trace-ceiling-from-the-store-law) (L33) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [R11 loop checked step by step](2026/2026-12-02.md#r11-loop-checked-step-by-step) (L23) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [R11: field map, where the direction of time comes from](2026/2026-12-02.md#r11-field-map-where-the-direction-of-time-comes-from) (L13) | research-core | explicit_stream_and_area |
+| 2026-12-02 | [Stop the starvation card line, review direction](2026/2026-12-02.md#stop-the-starvation-card-line-review-direction) (L3) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R10: field map, starving together against alone](2026/2026-12-01.md#r10-field-map-starving-together-against-alone) (L243) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R9 stopped before a Test Card](2026/2026-12-01.md#r9-stopped-before-a-test-card) (L233) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R9: question brief, a mixture of two starving types (prediction frozen before data)](2026/2026-12-01.md#r9-question-brief-a-mixture-of-two-starving-types-prediction-frozen-before-data) (L223) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R8: data check for the expiry of news](2026/2026-12-01.md#r8-data-check-for-the-expiry-of-news) (L213) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [Wave NV1 (topics 0.14 and 0.24): what news is worth to a store, L1](2026/2026-12-01.md#wave-nv1-topics-014-and-024-what-news-is-worth-to-a-store-l1) (L203) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [Wave PS1 (topics 0.9 and 0.14): the store a boundary holds, L1](2026/2026-12-01.md#wave-ps1-topics-09-and-014-the-store-a-boundary-holds-l1) (L193) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [Wave OS2 (topic 0.14, step R5): hits that depend on the store, L1](2026/2026-12-01.md#wave-os2-topic-014-step-r5-hits-that-depend-on-the-store-l1) (L183) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R5: store left at death, data search and exploration](2026/2026-12-01.md#r5-store-left-at-death-data-search-and-exploration) (L173) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R1 to R4 as one story](2026/2026-12-01.md#r1-to-r4-as-one-story) (L163) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R4: looking back at topics 0.1 and 0.3](2026/2026-12-01.md#r4-looking-back-at-topics-01-and-03) (L153) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [Wave OS1 (topic 0.14, steps R3F and R3G): one store law, L1](2026/2026-12-01.md#wave-os1-topic-014-steps-r3f-and-r3g-one-store-law-l1) (L143) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R3G: the place waste goes, in the store equation](2026/2026-12-01.md#r3g-the-place-waste-goes-in-the-store-equation) (L133) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R3F: one store equation](2026/2026-12-01.md#r3f-one-store-equation) (L123) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R3E: sharing a store against fighting over it](2026/2026-12-01.md#r3e-sharing-a-store-against-fighting-over-it) (L113) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R3D: what picks the edge of a system](2026/2026-12-01.md#r3d-what-picks-the-edge-of-a-system) (L103) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R3 original: burning by own clock, and two ways to die](2026/2026-12-01.md#r3-original-burning-by-own-clock-and-two-ways-to-die) (L93) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [Wave HS1 (topic 0.14, step R2): a house that is itself a store, L1](2026/2026-12-01.md#wave-hs1-topic-014-step-r2-a-house-that-is-itself-a-store-l1) (L83) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [Topic 0.25: age of reported capital at bank failure, exploration](2026/2026-12-01.md#topic-025-age-of-reported-capital-at-bank-failure-exploration) (L73) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [Topic 0.25: field map of firms and banks as stores that can run out](2026/2026-12-01.md#topic-025-field-map-of-firms-and-banks-as-stores-that-can-run-out) (L63) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R2 closed; status of R1 to R4 written on the direction page](2026/2026-12-01.md#r2-closed-status-of-r1-to-r4-written-on-the-direction-page) (L53) | research-standards | explicit_stream_and_area |
+| 2026-12-01 | [R2D (topic 0.14): stale information about the house](2026/2026-12-01.md#r2d-topic-014-stale-information-about-the-house) (L43) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R2C (topic 0.14): a house as a depletable store, calculated](2026/2026-12-01.md#r2c-topic-014-a-house-as-a-depletable-store-calculated) (L33) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R2B (topic 0.14): how fast should an occupant eat its house](2026/2026-12-01.md#r2b-topic-014-how-fast-should-an-occupant-eat-its-house) (L23) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R2 (topic 0.14): nested systems, what the field has already written](2026/2026-12-01.md#r2-topic-014-nested-systems-what-the-field-has-already-written) (L13) | research-core | explicit_stream_and_area |
+| 2026-12-01 | [R3 second part (topic 0.26): mass step sets the size of the age correction](2026/2026-12-01.md#r3-second-part-topic-026-mass-step-sets-the-size-of-the-age-correction) (L3) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [R3 first part (topic 0.26): supernova age correction and the delay law](2026/2026-11-30.md#r3-first-part-topic-026-supernova-age-correction-and-the-delay-law) (L273) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [R1 (topic 0.26): which "now" is the universe averaged over](2026/2026-11-30.md#r1-topic-026-which-now-is-the-universe-averaged-over) (L263) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Research direction page, draft 2 (draft 1 was wrong)](2026/2026-11-30.md#research-direction-page-draft-2-draft-1-was-wrong) (L253) | research-standards | explicit_stream_and_area |
+| 2026-11-30 | [Topic 0.1: which premises create the galaxy rotation problem](2026/2026-11-30.md#topic-01-which-premises-create-the-galaxy-rotation-problem) (L243) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [One-page draft of the main logic](2026/2026-11-30.md#one-page-draft-of-the-main-logic) (L233) | research-standards | explicit_stream_and_area |
+| 2026-11-30 | [AGENTS.md: physics before mathematics; commit often, PRs rarely](2026/2026-11-30.md#agentsmd-physics-before-mathematics-commit-often-prs-rarely) (L223) | research-standards | explicit_stream_and_area |
+| 2026-11-30 | [Wave EN1 (topic 0.1): entropy assumptions that add a pull (L1 claim)](2026/2026-11-30.md#wave-en1-topic-01-entropy-assumptions-that-add-a-pull-l1-claim) (L203) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Wave GT1 (topic 0.1): energy budget of the trace a galaxy writes (L1 claim)](2026/2026-11-30.md#wave-gt1-topic-01-energy-budget-of-the-trace-a-galaxy-writes-l1-claim) (L193) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Topic 0.1 field map, and correction of the data restored in PR #108](2026/2026-11-30.md#topic-01-field-map-and-correction-of-the-data-restored-in-pr-108) (L183) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Nine waves registered at L1 (BH2, SC1, KV1, NM1, NL1, RP1, EQ1, GF1, AG1)](2026/2026-11-30.md#nine-waves-registered-at-l1-bh2-sc1-kv1-nm1-nl1-rp1-eq1-gf1-ag1) (L173) | research-core | explicit_stream_and_area |
+| 2026-11-30 | [Waves BH2, SC1, KV1, NM1, NL1: code and tests only, not registered](2026/2026-11-30.md#waves-bh2-sc1-kv1-nm1-nl1-code-and-tests-only-not-registered) (L163) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Topic 0.2: field map and wave BH1 (an orbit and its black hole)](2026/2026-11-30.md#topic-02-field-map-and-wave-bh1-an-orbit-and-its-black-hole) (L153) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Topic 0.22: mixture test stopped before a Test Card](2026/2026-11-30.md#topic-022-mixture-test-stopped-before-a-test-card) (L123) | research-core | explicit_stream_and_area |
 | 2026-11-30 | [Topic 0.22: wave LT1, persistence on shared ash, predictions frozen before data](2026/2026-11-30.md#topic-022-wave-lt1-persistence-on-shared-ash-predictions-frozen-before-data) (L113) | research-core | explicit_stream_and_area |

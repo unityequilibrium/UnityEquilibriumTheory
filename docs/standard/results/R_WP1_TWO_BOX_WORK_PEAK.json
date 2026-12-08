@@ -1,0 +1,88 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_WP1_TWO_BOX_WORK_PEAK",
+  "claim_id": "C_L3_TWO_BOX_WORK_PEAK",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "work_peak_closed_form",
+      "value": "F_W = B (a - sqrt(a (a + c)/2)), a = T0*, c = T1*; numeric maximum agrees < 1e-10 relative, 20/20",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "work_taken_out_equals_d13",
+      "value": "numeric work peak with the work leaving the system equals K (sqrt T0* - sqrt T1*)^2 with K = B/2, < 1e-10 relative, 20/20, through D13's code",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "maxep_closed_form",
+      "value": "F_S = B sqrt(a c)(sqrt a - sqrt c)/(sqrt a + sqrt c); numeric maximum agrees < 1e-10 relative, 20/20",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "field_peak_deficit_coefficient",
+      "value": 0.25,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "work_peak_right_of_maxep_coefficient",
+      "value": 0.125,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "field_peak_over_d13_at_c_over_a_0.9",
+      "value": 0.974,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "field_peak_over_d13_at_c_over_a_0.5",
+      "value": 0.837,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "work_at_maxep_over_work_peak_at_c_over_a_0.5",
+      "value": 0.99,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "F_work_peak_over_F_maxep_at_c_over_a_0.5",
+      "value": 1.104,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "radiative_peak_over_linearised_d13_at_I1_over_I0_0.5",
+      "value": 0.982,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "radiative_F_work_peak_over_F_maxep_at_I1_over_I0_0.5",
+      "value": 1.026,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "identity_W_equals_T1_S",
+      "value": "holds at every transport (20 systems x 7 transports, < 1e-12), so the work peak always lies at larger transport than the MaxEP point",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_two_box_work_peak.py",
+    "commit": "f6088574a"
+  },
+  "artifacts": [],
+  "date": "2026-12-03",
+  "note": "Field model: two-box climate model (Paltridge 1975; Lorenz et al. 2001; Gordon and Zarmi 1989, the atmosphere as an endoreversible heat engine). The field already has this answer (STANDARD §16 B1); the wave shows UET's openness ceiling (C_L3_OPENNESS_ORDER) reproduces it. Mapping AI_FROM_FIELD: reservoirs are the no-transport box temperatures T0*, T1*, both conductances the radiative B. D13 is exactly the two-box circuit with the work leaving the system; the field's model dissipates the work inside and passes all of F to the cold box, which lowers the peak by about d/4 and puts it right of the MaxEP point by about d/8 (d = 1 - T1*/T0*). The MaxEP point gives up little work: 1 percent at c/a = 0.5. sigma T^4 radiation is compared against D13 with conductances 4 sigma T*^3 at the reservoirs (AI choice, the small-flux limit). Input ratios are AI illustrations; no Earth data used. Not UET-distinct."
+}

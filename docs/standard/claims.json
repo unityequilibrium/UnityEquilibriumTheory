@@ -39,6 +39,51 @@
       "note": "Derived background equations and an AI parameter scan; nearest theory thawing and extended quintessence; not UET-distinct. Confronted with DESI DR2 BAO and Pantheon+ under T040: PASS (dchi2 vs CPL 0.03; better than LCDM by 5.1). L2 approved by the author on 2026-11-25."
     },
     {
+      "claim_id": "C_QH1_ONE_PSI_TWO_ROLES",
+      "statement": "In the background expansion, one psi of the parent action can give both an early-modified-gravity-sized change of F at recombination (3.6-4.1 percent) and late dark energy with w0 between -0.89 and -0.97 within the Cassini bound, but only in a narrow band of the quartic coupling where psi's slow swing has the right phase today, and there wa >= -0.003, not the thawing shape (wa < 0) of T040 and T041; without the quartic term psi breaks Cassini, and with a large one it is drained to w0 = -1.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_QH1_ONE_PSI_TWO_ROLES"
+      ],
+      "note": "Background only; EMG strength from Franco Abellan et al. 2023; scan grid and thresholds are AI choices. Not checked against the CMB or structure growth. Topic 0.3, Q-H1 of topics/0.3_Cosmology_Hubble_Tension/Doc/LITERATURE_MAP_HUBBLE_TENSION_2026-12-03.md."
+    },
+    {
+      "claim_id": "C_QH2_ONE_PSI_CMB_ANGLE",
+      "statement": "In the QH1 window, where one psi of the parent action changes F by an EMG-sized amount at recombination and gives 1 + w0 >= 0.02 today within Cassini and lunar laser ranging, the slowly swinging quartic field holds 30-39 percent of the energy at z = 5-7; at fixed omega_b and omega_m the CMB angle theta* is 7-10 percent above LambdaCDM, and lowering h to 0.45 restores it at only 2 of 7 window points (h = 0.46-0.47), where BAO distances D_M/r_s are 12-29 percent off.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_QH2_ONE_PSI_CMB_ANGLE"
+      ],
+      "note": "Background forecast, no data (author chose this over Test Card T045, 2026-12-03). Closes the one-psi-two-roles band of C_QH1_ONE_PSI_TWO_ROLES as a Hubble-tension route: it needs lower, not higher, H0. Cross-checked with a patched hi_class. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_QH3_NEGATIVE_XI_EARLY_GRAVITY",
+      "statement": "With a negative curvature coupling xi_c and no potential, a displaced psi makes gravity at BBN 1/(1 + xi_c psi_i^2) times today's and fades in the matter era by itself; holding the CMB angle fixed then needs a higher H0. Psi that fades slowly enough to keep gravity stronger at recombination (xi_c = -0.05) breaks Cassini and lunar laser ranging; psi that fades fast enough to pass them (xi_c <= -0.5) is gone by recombination. Among 15 runs, those allowed today and inside the BBN 2-sigma band reach at most h = 0.707 (reference 0.689).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_QH3_NEGATIVE_XI_EARLY_GRAVITY"
+      ],
+      "note": "Background forecast, no data (author chose the negative-xi branch, 2026-12-03, chat). Ye's 5 percent stronger early gravity sits at the BBN 2-sigma edge. Same direction as Ballardini et al. 2020: tension reduced, not removed. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SC1_CURVATURE_SCREENING",
+      "statement": "The parent action cannot screen psi in the solar system with its own terms. Inside matter the xi_c psi^2 R term with xi_c < 0 pulls psi toward zero with mass^2 = |xi_c| kappa rho / (F + 6 xi_c^2 psi^2), but for every xi_c < 0 a body of surface potential GM/(Rc^2) gets x^2 <= sqrt(6/F) (GM/Rc^2)/(2 psi). At Ye's point (psi today 5.48) the Sun's charge is reduced by 8.5e-9, gamma - 1 stays at -3.2e-4 (14 times the Cassini bound), and screening the Sun would need psi today below 7.6e-8.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SC1_CURVATURE_SCREENING"
+      ],
+      "note": "Author asked for this wave (2026-12-03, chat) before any card on xi_c < 0 vs CMB + BAO (T046 brief). Closes Ye's Thawing Gravity region to UET without an added term; adding one (e.g. Ye's X^2) is the author's decision. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SY1_SYMMETRON_SCREENING",
+      "statement": "With mu2 < 0 and xi_c < 0 the parent action's psi is a symmetron that can screen the Sun, but a body screened to psi = 0 limits the gap between its gravity and the vacuum's to |ln(F_v/F_in)| <= 2 eps GM/(Rc^2), about 1e-7 for a Cassini-screened Sun, for any potential. Screening the Sun needs |xi_c| >= 2.7e6, which makes psi heavy before BBN, so G at BBN, at recombination and today equals the laboratory value; the 5 percent stronger early gravity of Ye 2026 is out of reach.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SY1_SYMMETRON_SCREENING"
+      ],
+      "note": "Author asked for this wave after SC1 (2026-12-03, chat). With C_SC1_CURVATURE_SCREENING: the parent action cannot screen psi and still change cosmological G. Not UET-distinct."
+    },
+    {
       "claim_id": "C_C2_FRW_CMB_ANGLE",
       "statement": "With radiation added and psi released in the radiation era, the parent action's minimal-coupling w(a) is unchanged from C1, while xi_c != 0 shifts w0 by up to 0.05 through the matter-era F' R drive; at fixed physical densities the thawing family moves the CMB acoustic angle theta* from LambdaCDM by +0.57% at the T040 best point and up to +1.6% on the points computed.",
       "level": "L2_CONFRONTED",
@@ -590,7 +635,7 @@
       "evidence": [
         "R_D1_ENTROPY_DIVIDER"
       ],
-      "note": "Exergy and endoreversible (Novikov) thermodynamics; not UET-distinct. Adds the divider temperature to the layer-3 resource and persistence language. Linear heat transfer, fixed divider temperature, no chains. Holds for stores with positive heat capacity only; systems held together by gravity behave oppositely (C_L3_GRAVITATING_DIVIDER)."
+      "note": "Exergy and endoreversible (Novikov) thermodynamics; not UET-distinct. Adds the divider temperature to the layer-3 resource and persistence language. Linear heat transfer, fixed divider temperature, no chains. Holds for stores with positive heat capacity only; systems held together by gravity behave oppositely (C_L3_GRAVITATING_DIVIDER). Scope (OS1, 2026-12-01): work that is exported; work burnt for own upkeep has another ceiling, see C_L3_ONE_STORE."
     },
     {
       "claim_id": "C_L3_ENTROPY_CHAIN",
@@ -599,7 +644,7 @@
       "evidence": [
         "R_D2_ENTROPY_CHAIN"
       ],
-      "note": "Extends C_L3_ENTROPY_DIVIDER to chains. Endoreversible series engines with linear contacts; not UET-distinct. Radiative contacts and warming dividers are open."
+      "note": "Extends C_L3_ENTROPY_DIVIDER to chains. Endoreversible series engines with linear contacts; not UET-distinct. Radiative contacts and warming dividers are open. Scope (OS1, 2026-12-01): work that is exported; work burnt for own upkeep has another ceiling, see C_L3_ONE_STORE."
     },
     {
       "claim_id": "C_L3_ENTROPY_CHAIN_RADIATIVE",
@@ -701,6 +746,15 @@
         "R_T033_POWER_PLANTS_MAX_POWER"
       ],
       "note": "Endoreversible thermodynamics (Novikov 1957; Curzon and Ahlborn 1975) and the maximum power principle; not UET-distinct. Puts the author's 2026-11-23 statement in one equation (AUTHOR_PROPOSITION §4): openness is a ceiling, the order needs the system's engine, the environment (T_h, T_c) is a limit, not a choice. The model (Newtonian contacts, reversible core) is an AI choice. Confronted in T033 (2026-11-25): 13 real power plants scatter around eta_CA with a median gap of 19 percent (INCONCLUSIVE); L2 approved by the author."
+    },
+    {
+      "claim_id": "C_L3_TWO_BOX_WORK_PEAK",
+      "statement": "In the two-box climate model with linear radiation, UET's openness ceiling K (sqrt T_h - sqrt T_c)^2 with T_h, T_c the no-transport box temperatures and K = B/2 is exactly the work peak when the work leaves the system; when the work is dissipated inside and reaches the cold box (the field's model) the peak is lower by about d/4 and lies at larger transport than the maximum entropy production point by about d/8, d = 1 - T1*/T0*, because W = T1 S at every transport.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_WP1_TWO_BOX_WORK_PEAK"
+      ],
+      "note": "Reproduces the field (Gordon and Zarmi 1989; Lorenz et al. 2001); not UET-distinct. Mapping AI_FROM_FIELD. Answers which bookkeeping the ceiling assumes and how close the work peak and MaxEP are; it does not say where the real atmosphere sits (the field dispute, topics/0.10_Fluid_Dynamics_Chaos/Doc/LITERATURE_MAP_MAXEP_2026-12-03.md)."
     },
     {
       "claim_id": "C_L3_OPENNESS_LAYER3",
@@ -877,7 +931,7 @@
       "evidence": [
         "R_LT1_SHARED_ASH"
       ],
-      "note": "Single-type law is Schink et al. 2019. The added-nutrient lag they published has the form of the store closure, not of the registered layer-3 birth closure: a scope limit on C_L3_SELECTION_FORMAL for starving cells. Predictions A, B and null were frozen before the data of doi 10.64898/2026.05.19.726047 were opened, but its abstract, seen first, reports several-fold changes over four decades of ratio, which excludes unlimited growth of A; the ceiling is not predicted, so no Test Card (brief section E, 2026-11-30). Not UET-distinct."
+      "note": "Single-type law is Schink et al. 2019. The added-nutrient lag they published has the form of the store closure, not of the registered layer-3 birth closure: a scope limit on C_L3_SELECTION_FORMAL for starving cells. Predictions A, B and null were frozen before the data of doi 10.64898/2026.05.19.726047 were opened, but its abstract, seen first, reports several-fold changes over four decades of ratio, which excludes unlimited growth of A; the ceiling is not predicted, so no Test Card (brief section E, 2026-11-30). Not UET-distinct. Scope added 2026-12-01: the constant rate P/F needs constant P and F and a small pool; most populations of soil bacteria in Shoemaker et al. 2021 (passages read) die at a falling rate, so it does not describe them."
     },
     {
       "claim_id": "C_ORBIT_HOLE_EXCHANGE",
@@ -887,6 +941,520 @@
         "R_BH1_ORBIT_HOLE_EXCHANGE"
       ],
       "note": "Topic 0.2, author 2026-11-17 (what orbits a hole uses energy together with it). The channel is an AI choice from the field; discs, jets, interior and information are not covered, and nothing is said about holes organising galaxies. Field results reproduced; no Test Card (STANDARD 16 B1, B3)."
+    },
+    {
+      "claim_id": "C_HOLE_ENGINE",
+      "statement": "A spinning black hole has a store M - M_irr and its area is the trace that cannot be used again. A load turning at k times the hole's rate with torque linear in the slip takes the fraction k of the rotational work while the hole burns T_H dS = g (Omega_H - Omega_F)^2, so P = T sigma with a burn quadratic in the slip and the load's power is largest when the hole burns as much as it gives. From full spin the matched load receives 1 - e^(1/4)/sqrt 2 = 9.2% of the mass, 31% of the store. Matter from the last stable orbit splits into radiated, stored and locked parts.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_BH2_HOLE_ENGINE"
+      ],
+      "note": "Topic 0.2, author 2026-11-17. Membrane torque assumed (its reading is disputed, Komissarov 2004); plasma, jets, interior and information not covered; does not lengthen a free orbit. Field results reproduced. Nearest theory: Blandford-Znajek, membrane paradigm, Bardeen 1970 (from memory, re-integrated). Not UET-distinct."
+    },
+    {
+      "claim_id": "C_HOLE_JET_SPIN_LIFETIME",
+      "statement": "If a jet takes half of a spinning hole's rotational work (k = 1/2) at fixed horizon flux and nothing falls in, the hole's spin store pays the jet 0.091 M c^2 from spin 0.998; half of it arrives in about E_jet/P0 and 90% takes 3.8 times longer because the power falls as Omega_H^2; for a 1e9 M_sun hole starting at 1e45 erg/s the power halves in 2.2 Gyr and half the energy arrives in 5.1 Gyr, at 3e46 erg/s in 0.17 Gyr, so only the most powerful outbursts need inflow within a Gyr.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_JL1_HOLE_JET_LIFETIME"
+      ],
+      "note": "Topic 0.2, author 2026-12-07 (Black hole jets; calculate the spin-store question). Nearest theory: Blandford-Znajek 1977; Tchekhovskoy, Narayan, McKinney 2011; Narayan et al. 2022. Jet = BH2 load is an AI mapping from the field; fixed flux without inflow, M and P0 are AI choices. Not UET-distinct; no data."
+    },
+    {
+      "claim_id": "C_BUBBLE_ONLY_BALANCE",
+      "statement": "Hypothesis: in cool-core clusters with X-ray cavities, heating by cavities rising adiabatically (effervescent heating, wave EH1) alone balances cooling inside r_cool, so the measured cavity power reaches L_cool divided by the released fraction f.",
+      "level": "L2_CONFRONTED",
+      "evidence": [
+        "R_T045_BUBBLE_ONLY_BALANCE"
+      ],
+      "note": "Topic 0.2, author 2026-12-07 (test on real clusters). Test Card T045 (CONSTRAINT, Rafferty et al. 2006 tables). Nearest theory: Begelman 2001 effervescent heating [recall]. One heating channel is an added assumption; mapping AI_FROM_FIELD. Not UET-distinct. T045 PASS 2026-12-07 (all four variants; does not discriminate from the field's P_cav = L_cool); L2 approved by the author 2026-12-07."
+    },
+    {
+      "claim_id": "C_BUBBLE_HEATING_PROFILE",
+      "statement": "If jet bubbles of relativistic gas rise adiabatically through an isothermal beta = 2/3 cluster from 0.1 core radii, they give the gas 16% of their enthalpy inside one core radius, 44% inside 3 and 68% inside 10, and with the jet power set for global balance inside 10 core radii the local heating/cooling ratio runs 2.6 at 0.2 r_c, 0.81 at 1.41 r_c and 1.6 at 10 r_c; the profile shape depends on beta (0.5: 6.6 to 0.55; 0.8: lowest 0.64, 4.8 at 10 r_c).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_EH1_BUBBLE_HEATING"
+      ],
+      "note": "Topic 0.2, author 2026-12-07 (heating channel; calculate). Nearest theory: effervescent heating, Begelman 2001, Ruszkowski & Begelman 2002 [recall]. Bubble enthalpy = store, released enthalpy = burn: AI mapping from the field. Isothermal beta model, x0 and beta are AI choices. Not UET-distinct; no data."
+    },
+    {
+      "claim_id": "C_HOLE_HOT_FEEDING_SHORTFALL",
+      "statement": "With the Bondi rate of hot gas at the measured central density (reproducing Rafferty et al. 2006 within 0.03 dex), hot gas pays the measured cavity power in 5 of 28 cluster and group centres, 2 more need a spin draw up to the MAD ceiling, and 21 would need an efficiency above 1.4; for 19 of those 21 the hole's spin store alone (JL1, fast spin) could carry today's power for half its jet share for 2-106 Gyr, but only about 0.5 Gyr for MS 0735.6+7421 and Zw 2701.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_JF1_HOLE_FEEDING"
+      ],
+      "note": "Topic 0.2, author 2026-12-07 (hot vs cold feeding; calculate). Nearest theory: Bondi 1952; Allen et al. 2006; Rafferty et al. 2006 (reproduced). Reproduction of published per-system numbers plus the JL1 store time; central density far outside R_B; thresholds and the income/store mapping are AI choices. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_BLOB_CONDENSATION_THRESHOLD",
+      "statement": "In the field's plane-parallel blob model of a thermally balanced cluster atmosphere, an over-dense blob condenses only below t_cool/t_ff ~ 1-2 without drag; with drag the threshold is R_crit = (3(2-alpha-h)/(5 alpha_K)) sqrt(5 C |sigma0| r / (16 a)), so the observed ~10 needs blobs of a few to tens of pc at 10 kpc (delta0 0.1-1).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_PT1_PRECIPITATION_THRESHOLD"
+      ],
+      "note": "Topic 0.2, author 2026-12-07 (why t_cool/t_ff ~ 10; calculate). Nearest theory: Pizzolato & Soker 2005; Singh & Sharma 2015 (reproduced); McCourt et al. 2012. New: the closed form in the terminal-drag limit. Local plane-parallel model; criteria and alpha_K are AI choices; spherical compression, magnetic tension, turbulence and conduction not modelled. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_COMPRESSION_THRESHOLD_FROM_CUTOFF",
+      "statement": "In the field's one-blob model of cluster gas condensation (Singh & Sharma 2015), spherical compression alone is unstable at any t_cool/t_ff, and the observed threshold t_cool/t_ff ~ 10 is reproduced only when compression is kept until the blob has met about 16-86 times its own mass (fitted beta 0.012-0.064); with compression cut off after about one blob mass, as the source motivates, the threshold is about 1, the plane-parallel value.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SC1_SPHERICAL_COMPRESSION"
+      ],
+      "note": "Wave SC1, topic 0.2. Power-law atmosphere, free-free cooling and criteria are AI choices, varied one at a time. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_THRESHOLD_NEEDS_LARGE_SEEDS",
+      "statement": "In the field's one-blob model of cluster gas condensation (Singh & Sharma 2015) with the compression cutoff at about one blob mass (beta = 1), the condensation threshold reaches t_cool/t_ff ~ 10 only for a seed of radius about 0.5-0.7 of the radius it falls from, outside the small-blob assumption; small seeds give about 1-2.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SC2_SEED_SIZE"
+      ],
+      "note": "Wave SC2, topic 0.2. Same AI choices as SC1; drag and q varied. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_THRESHOLD_FROM_FLAT_SHEETS",
+      "statement": "In the anelastic fluid equations of a cooling, stratified spherical atmosphere (SC1 profile) there is no geometric compression of contrast for any angular degree l, every l grows at least at 1/(2 t_TI), and in a parcel model with the linear buoyancy factor f = k_h^2/k^2 the condensation threshold is 0.41/sqrt(f), so t_cool/t_ff ~ 10 needs perturbations about 24 times wider than thick.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SH1_SHELL_MODES"
+      ],
+      "note": "Wave SH1, topic 0.2. Carrying the linear buoyancy factor into the nonlinear parcel is an AI choice; no conduction. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SHEETS_NEED_SUPPRESSED_CONDUCTION",
+      "statement": "In an isothermal hydrostatic cluster atmosphere with t_cool/t_ff = 10, the Spitzer Field length is 1.6-3.6 times the radius (kT 1-8 keV), so flat sheets thin enough to condense there survive conduction only if it is suppressed across them below about 1e-2 (l = 1) to 1e-4 (l = 10) of the Spitzer value, or if the magnetic field lies along them.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_FC1_SHEET_CONDUCTION"
+      ],
+      "note": "Wave FC1, topic 0.2. Linear survival; cooling normalisation from a recalled fit; suppression scanned. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_UPLIFT_GIVES_THRESHOLD",
+      "statement": "In the one-parcel model of a cluster atmosphere (SC1 profile, no geometric compression, full buoyancy), low-entropy gas lifted adiabatically and released at rest condenses where the ambient t_cool/t_ff is 10 after a lift of about 1.4-2.2 in radius if it is a 10-50 pc filament falling back against drag, and about 8.6 without drag.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_UP1_UPLIFT"
+      ],
+      "note": "Wave UP1, topic 0.2. Release at rest, sphere drag and filament widths are AI choices. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SLOW_FILAMENTS_NEED_STRONG_COUPLING",
+      "statement": "In the one-parcel uplift model (UP1), a filament falling along its axis feels 8-110 times less drag than a sphere, so condensing at t_cool/t_ff = 10 needs a lift of 5.8-8.4 in radius with infall above 1000 km/s; infall as slow as ~100 km/s requires coupling as strong as sphere drag or unsuppressed Spitzer viscosity, which also makes lifts of about 1-2 enough.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_FD1_FILAMENT_DRAG"
+      ],
+      "note": "Wave FD1, topic 0.2. Drag laws, aspect ratio and kT = 4 keV are AI choices; observed speeds are recalled, not compared. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_HOLE_LOOP_PINNING",
+      "statement": "Written in the one store law (C_L3_ONE_STORE), the hole-cluster feedback loop has the bubble-cooling balance as its steady state, holds the core's t_cool/t_ff above the condensation threshold x* by the factor ((1 - f)/f)^(1/n) (f the share of cooling gas the hole must take, n the steepness of the condensation switch), holds at all only if n (1 - f) > 1, and can sit closer to the threshold only by tolerating a shorter feedback delay (closest steady factor 1.35, 2.3, 17 for delays of 0.1, 0.3, 1 cooling time at f = 2.6e-3).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_HL1_HOLE_LOOP"
+      ],
+      "note": "Wave HL1, topic 0.2 feeding the core store law. One zone at fixed pressure; switch form and delay chain are AI choices. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_LIFT_SPREAD_SETS_SWITCH",
+      "statement": "If cold gas condenses from uplifted gas, the steepness of the condensation switch in the hole-cluster loop equals the hazard of the lift spread divided by d ln R_crit / d ln u, and the pinned t_cool/t_ff is set by the tail of the lift spread; in the UP1 drag model a steady floor at t_cool/t_ff = 10 needs a log-normal lift spread at least 0.14, 0.38, 1.3 wide in ln u for delays of 0.1, 0.3, 1 cooling time (f = 2.6e-3), with median lift at most 1.5, 0.79, 0.06.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_LD1_LIFT_SPREAD"
+      ],
+      "note": "Wave LD1, topic 0.2, following HL1. Single-parcel R_crit(u) from UP1/FD1; spread families and lifted share are AI choices, scanned. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_CAVITIES_CLOSE_THE_LOOP",
+      "statement": "Written as a store in the hole-cluster loop, the cavities a black hole's jets inflate by displacing the hot gas (pV work; the author's metaphor 'scraping space') set both the loop's delay (rise plus fall, 0.13-0.56 cooling time at t_cool/t_ff = 10) and the share of cooling gas lifted (5/8 of it displaced for relativistic cavities), so one act heats the gas and sets which part condenses; with UP1's drag model the loop then holds a steady floor near t_cool/t_ff = 10-20 if lifted gas is strongly coupled and cavities rise at least 2.2 times their launch radius.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_CV1_CAVITY_LOOP"
+      ],
+      "note": "Wave CV1, topic 0.2; author chose the cavity reading. Rise speed, rise factor, lifted fraction and lift spread are AI choices, scanned. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_HOLE_BUYS_TIME_NOT_ENERGY",
+      "statement": "Counting hole, hot gas and stars as one system of stores under the one store law, the hole's feedback is paid from the hole's own store (e_th (1 - s)/s of the gas rest energy) and makes the gas and stellar fuel last 1.8-25 times longer, but the whole system gains time and not energy: after the gas is used it holds 0.39-0.94 of the energy it would hold without feedback, and its lifetime U/P is 5-14 times longer early but 0.25-1.9 times at 10 Gyr.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SL1_SYSTEM_LEDGER"
+      ],
+      "note": "Wave SL1, topic 0.2; survival defined by the author as the whole system with per-member ledgers. One zone, steady loop, star yields and spin store are AI choices, scanned. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_STARS_LOWER_THE_FLOOR",
+      "statement": "When the condensate of the hole-feedback loop feeds stars (share s of the cooling rate) as well as the hole (f), the condensing share becomes s + f and the steady floor t_cool/t_ff falls (median factor 0.73 for s = 1 %, from ~15 to ~10 for UP1-sized lifts); at an observed floor the loop bounds the star share by s < 5/8 eta - f but allows it over two decades (0.4-42 % at a floor of 10).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SF1_STAR_SPLIT"
+      ],
+      "note": "Wave SF1, topic 0.2; follows the brief PROPOSAL_SF1 (no card on s as an input). Split ratio, lift spreads and drag cases are AI choices, scanned. No star data used. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_STAR_SHARE_BELOW_LIFTED_SHARE",
+      "statement": "Hypothesis: in each cooling-fed cool-core cluster the central star formation rate stays below the rate at which cavities lift hot gas, less the black hole's take (SFR_i < Mdot_out,i - f Mdot_cool,i, f = 2.648e-3), because in the SF1 loop stars form only from lifted gas that condenses.",
+      "level": "L2_CONFRONTED",
+      "evidence": [
+        "R_T047_STAR_SHARE_CEILING"
+      ],
+      "note": "Test Card T047 PASS (2026-12-09): 0 of 13 clusters above the line by more than 2 sigma; Perseus +0.51 dex (1.4 sigma), A1835 -0.15 dex. A133 lifted share 0.80 > 0.625 (reported). Expected outcome, disclosed. Brief topics/0.2_Black_Hole_Physics/Doc/PROPOSAL_SF1_STAR_CEILING_PER_SYSTEM_2026-12-08.md. Mapping AI_FROM_FIELD. Not UET-distinct. L2 approved by the author in chat on 2026-12-09."
+    },
+    {
+      "claim_id": "C_HOLE_COLD_FEEDING_FRACTION",
+      "statement": "To pay its measured cavity power at jet efficiency 0.1, a hole must swallow f = (5kT/(2 mu m_p c^2 eta))(P/L_cool) of the gas that cools: a median 1.3e-3 of the classical cooling rate and at most 0.08 in 20 Rafferty et al. 2006 systems (at most 0.061 of their Table 2 rate, MS 0735.6+7421), so cold gas can pay every jet that hot gas cannot.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_CF1_COLD_FEEDING"
+      ],
+      "note": "Topic 0.2, author 2026-12-07 (cold-feeding rate; calculate). Nearest theory: classical cooling flow; precipitation simulations (Sharma et al. 2012; Prasad et al. 2015) use 1e-3 to 5e-5. Reproduction of the field's budget applied per system; delivery (angular momentum) not modelled; temperature bracket and eta are AI or field choices. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_CLOUD_DELIVERY_LAST_STEP",
+      "statement": "For cold clouds with inherited random velocities (sigma 150 km/s around a 1e9 M_sun hole, v_c 300 km/s), drag keeps condensed clouds moving with the hot gas through the outer kpc, a ballistic 4% of clouds from 1 kpc reach the hole's ~50 pc sphere of influence, but only ~2e-6 reach 0.01 pc unless thousands of clouds merge their spin: the last step, not the supply, limits cold feeding.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_CD1_CLOUD_DELIVERY"
+      ],
+      "note": "Topic 0.2, author 2026-12-07 (cloud delivery; calculate). Nearest theory: chaotic cold accretion (Gaspari et al. 2013, 2017); collisional cascades (Faber & Dehnen 2018); cloud drag (Pizzolato & Soker 2005). Closed forms with AI round values, no data; merging is a random-walk toy. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_DISC_FEEDING_CEILING",
+      "statement": "A Toomre-stable gas disc around a hole carries at most 3 alpha c_s^3/G (Kepler; 2q sqrt(2(2-q)) alpha c_s^3/(G Q_c) in general); for the CF1 feeding rates of 20 Rafferty et al. 2006 systems at c_s = 10 km/s and jet efficiency 0.1 this needs a median alpha of 0.04, and alpha above 1 only for MS 0735.6+7421 and Zw 3146, none with a MAD efficiency of 1.4.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_LS1_DISC_LAST_STEP"
+      ],
+      "note": "Topic 0.2, author 2026-12-07 (last 50 pc step; calculate). Nearest theory: alpha discs with a self-gravity ceiling (Shlosman & Begelman 1989; Goodman 2003 [recall]); global torques (Hopkins & Quataert 2010). Sound speed range, Q_c and the mapping are AI choices. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_JET_BUDGET_PER_SYSTEM",
+      "statement": "Joining JF1, CF1, LS1 and JL1 for 20 Rafferty et al. 2006 systems with AI-chosen rules: hot gas pays 3 jets (Centaurus, M84, M87), cold gas through a disc 9, a MAD jet is needed for 6, and the spin store for 2 (MS 0735.6+7421, Zw 3146); the hot-gas three and the hardest two are robust to the sound speed and alpha ceiling, the middle split is not.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_PB1_JET_BUDGET"
+      ],
+      "note": "Topic 0.2, author 2026-12-07 (per-system budget; calculate). Bookkeeping of L1 waves with AI thresholds; 4-9 systems change class across variants. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_NUCLEUS_LIGHT_FORECAST",
+      "statement": "Using the field's radiative efficiency of hot accretion flows (Xie & Yuan 2012), a cluster jet paid by a disc, a MAD jet or the spin store predicts nuclear luminosities whose MAD and spin-store bands are about 4 dex apart (18 of 20 Rafferty et al. 2006 systems), while disc and MAD differ by only about 0.6 dex; so measured nuclei could decide MAD versus spin store for MS 0735.6+7421 and Zw 3146 but not disc versus MAD.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_DE1_NUCLEUS_LIGHT"
+      ],
+      "note": "Wave DE1, topic 0.2. Forecast only, no data comparison. Mapping and the thin-disc efficiency above the hot-flow range are AI choices. Bolometric; X-ray correction not modelled. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SPIN_PAIR_NUCLEI_FAINT",
+      "statement": "Hypothesis: the nuclei of MS 0735.6+7421 and Zw 3146, the two systems PB1 sends to the spin store, are too faint for an accretion-fed jet even at the largest MAD efficiency (eta = 1.4) with the radiative efficiency of Xie & Yuan 2012.",
+      "level": "L0_SPECULATIVE",
+      "evidence": [
+        "R_T046_SPIN_PAIR_NUCLEI"
+      ],
+      "note": "Test Card T046 INCONCLUSIVE (2026-12-07): both nuclei are upper limits; MS 0735 misses the card's margin by 0.30 dex, Zw 3146 limit too shallow. Brief topics/0.2_Black_Hole_Physics/Doc/PROPOSAL_DE1_NUCLEUS_LIGHT_2026-12-07.md. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_HOLE_FEEDBACK_MSIGMA",
+      "statement": "In an isothermal bulge the gas weight is 4 f_g sigma^4 / G at every radius. A black-hole wind whose energy is radiated away (cooled) and whose push L/c alone reaches the gas gives d(R Rdot)/dt = 2 sigma^2 (M/M_sigma - 1) with M_sigma = f_g kappa sigma^4 / (pi G^2), about 3.1e8 M_sun at 200 km/s: below M_sigma the gas falls back, above it escapes. That wind passes 2 v/(eta c) of its power to the gas (about 2%) and burns the rest. An uncooled wind passes 2/3 as P dV, stores 1/3 as heat and drives gas out at every hole mass, so the sigma^4 threshold needs the cooled regime.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_MS1_HOLE_FEEDBACK_MSIGMA"
+      ],
+      "note": "Topic 0.2, author 2026-12-04 (0.2 black holes) and 2026-12-02 (behaviour = energy flowing through); field map LITERATURE_MAP_M_SIGMA_2026-12-04. Nearest theory: King 2003, King 2005, Zubovas & King 2012 (reproduced). The regime switch (Compton cooling) is taken from the field, not derived; f_g, kappa, eta borrowed. The rival, merger averaging, is not addressed here. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_HOLE_WIND_COOLING",
+      "statement": "A black hole's shocked wind at M = M_sigma loses its heat to the hole's light (inverse Compton) inside a radius R_C = L/(K v_s), because the cooling time grows as R^2/L and the flow time as R. If electrons stay as hot as protons (King 2003) R_C is about 885 pc at sigma = 200 km/s, about 26 times the hole's sphere of influence r_h = GM/sigma^2; if heat reaches the electrons only by Coulomb collisions (Faucher-Giguere & Quataert 2012) R_C is about 33 pc, about r_h, with R_C/r_h growing as sigma^0.6 (shell speed v_s = sigma).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_WC1_HOLE_WIND_COOLING"
+      ],
+      "note": "Topic 0.2, author 2026-12-04 (calculate the cooling switch after MS1). Nearest theory: King 2003; Faucher-Giguere & Quataert 2012 (reproduced). Mapping burned/kept = radiated/retained heat is AI, from BH2 words. v_s = sigma is an AI choice; mixing, free-free and synchrotron left out. Not UET-distinct; no data."
+    },
+    {
+      "claim_id": "C_HOLE_WIND_COUPLING",
+      "statement": "In FGQ's two-temperature equations with the proton-electron coupling raised A times above Coulomb, a black hole's shocked wind at M = M_sigma (sigma = 200 km/s, shell speed sigma) is burned out to 73 pc at A = 1 and at most 365 pc at full coupling; reaching half way needs A = 19 and 90% needs A = 224, and on the electron plateau R_C grows as A^(2/5). Turbulent heating (Kawazura et al. 2019) gives Compton-cooled electrons, and so burns, more than half of its power only below beta_i = 1.2, which in the shocked wind needs fields of 0.015-0.075 G.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_WC2_HOLE_WIND_COUPLING"
+      ],
+      "note": "Topic 0.2, author 2026-12-04 (derive the downstream coupling after the electron-heating field map). Nearest theory: Faucher-Giguere & Quataert 2012; Kawazura, Barnes & Schekochihin 2019 (reproduced, not extended). No coupling rate or field value is assumed: both are left as the next research questions. Not UET-distinct; no data."
+    },
+    {
+      "claim_id": "C_HOLE_WIND_MAGNETIZATION",
+      "statement": "Far from the hole a cold radial magnetized wind coasts with fixed magnetization sigma_w, and the smooth (Michel) solution carries 1/3 of its energy as motion and 2/3 as field (sigma_w = 1), arriving exactly at the fast speed, so it is not shock-heated. For a perpendicular reverse shock with cold upstream, the heated share of the wind's energy falls from 86% at sigma_w = 0.01 to 2.3% at 0.5 and zero at 1, and the post-shock beta reaches WC2's half-burn value 1.2 at sigma_w = 0.065.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_WM1_HOLE_WIND_MAGNETIZATION"
+      ],
+      "note": "Topic 0.2, author 2026-12-05 (derive wind magnetization after the wind magnetic-field map). Nearest theory: Michel 1969, Weber & Davis 1967 (reproduced, recall plus Beskin 2011 passage), textbook MHD shock jumps. Radial geometry is an AI choice; collimation and field dissipation not modelled; a radiation-driven wind's seed field not fixed. Not UET-distinct; no data."
+    },
+    {
+      "claim_id": "C_HOLE_WIND_DISSIPATION",
+      "statement": "For a magnetically launched black-hole wind (sigma_w = 1, v = 0.1c, sigma = 200 km/s), the fast-kink rate of Giannios & Spruit 2006 leaves about 1-2% of the Poynting flux by r_h (decay is logarithmic in radius), while a striped wind dissipates inside r_h only if the disc flips polarity within about 220 yr. Electrons radiate on the quasar light faster than the free wind flows only inside 0.86 pc, and take about 0.19 of reconnection heating, so at most about a fifth of the wind's energy is burned directly; the rest heats protons.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_WD1_HOLE_WIND_DISSIPATION"
+      ],
+      "note": "Topic 0.2, author 2026-12-05 (field dissipation after WM1). Nearest theory: Giannios & Spruit 2006 kink dissipation, Coroniti 1990 / Lyubarsky & Kirk 2001 striped winds (recall), Rowan et al. 2017 heating split. Jet kink rate applied to a wide wind and constant v are AI assumptions; disc polarity flips not known. Not UET-distinct; no data. Correction (WH1, 2026-12-05): only half the lost field becomes heat, so electrons burn about 4% directly; the ~21% burned comes mostly from Coulomb coupling near launch (C_HOLE_WIND_HEATED)."
+    },
+    {
+      "claim_id": "C_HOLE_WIND_HEATED",
+      "statement": "In a steady two-temperature model of the dissipating magnetic wind (sigma_w = 1 at launch, 0.1c, sigma = 200 km/s), the proton heat never exceeds about 1% of the energy: adiabatic expansion and magnetic work turn it into speed, so the wind reaches 0.153c with 78% of its energy as motion, 1% as field and 0.1% as heat at r_h. About 21% is radiated, mostly by Coulomb coupling inside 0.01 pc (4% without coupling). The wind meets the bubble with sigma_w = 0.0065, is shock-heated (88%, beta = 14), and WC2's burned zone shrinks from 73 pc to 45-55 pc.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_WH1_HOLE_WIND_HEATED"
+      ],
+      "note": "Topic 0.2, author 2026-12-05 (proton heat in the bubble after WD1). Nearest theory: Drenkhahn & Spruit 2002 / Giannios & Spruit 2006 dissipative acceleration, FGQ 2012 two-temperature cooling. Launch mass flux, radius, temperature and cone angle are AI choices; the burned fifth scales with the inner density. Not UET-distinct; no data."
+    },
+    {
+      "claim_id": "C_HOLE_WIND_RESONANCE",
+      "statement": "For the hole's wind arriving at r_h (WH1), the reverse shock is perpendicular (B_r/B_phi = 4.5e-4), so the counter-streaming ions that drive Zhang et al.'s whistler resonance in quasi-parallel shocks are absent unless fluctuating fields of order B_phi make patches quasi-parallel (4.6% of the area at rms 0.5 B_phi, 32% at 1), and the reflected-ion drift (~25 v_A) sits at the edge of the whistler window (21 v_A). Even if electrons took half the shock heat, that half is burned at once but the proton half still follows Coulomb: burned share at r_h rises from 0.71 to 0.91 and at 1 kpc from 0.02 to 0.51.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_ZR1_HOLE_WIND_RESONANCE"
+      ],
+      "note": "Topic 0.2, author 2026-12-05 (Zhang resonance check after the e-p coupling map). Nearest theory: Zhang et al. 2025, cold whistler dispersion, FGQ two-temperature cooling. Alfven radius, drift and fluctuation model are AI choices; quasi-perpendicular electron heating not modelled. Not UET-distinct; no data."
+    },
+    {
+      "claim_id": "C_HOLE_THRESHOLD_PARTLY_BURNED",
+      "statement": "A thin shell in a smooth isothermal bulge, pushed by the burned part of the hole's wind as momentum L/c and by the kept part as bubble heat, with the burned share b(R) from ZR1: burned everywhere gives King's M_sigma, but with the chain's own b(R) a hole 60-400 times lighter clears the bulge (M/M_sigma = 0.0023-0.0046 for electron shares q = 0-0.5 at 200 km/s; up to 0.04 with other clearing criteria), because lighter holes have thinner winds that cool even less. Keeping the threshold at half of M_sigma needs all but 0.23% of the shocked heat lost or leaked.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TH1_HOLE_THRESHOLD"
+      ],
+      "note": "Topic 0.2, author 2026-12-05 (derive own threshold). Nearest theory: King 2010 (eqs. 26-27, 30), Faucher-Giguere & Quataert 2012; the field's fix is leaky or clumpy gas (Zubovas & Nayakshin 2014, Tartenas et al. 2025), not modelled. Interpolation, clearing criterion and resting shell are AI choices. Not UET-distinct; no data."
+    },
+    {
+      "claim_id": "C_HOLE_LEAK_RESTORES_THRESHOLD",
+      "statement": "If the hot bubble of TH1 leaks heat through an open fraction of the sky (Zubovas & Nayakshin's escape time lambda R/c_b), the hole-mass threshold returns near King's M_sigma: with 20% or more of the sky open it is 0.8-1.9 M_sigma for start radii 1-30 pc (fully open 1.8-2.2), because a hole near M_sigma burns its wind within ~10 pc where only L/c pushes. With a few % open the threshold depends on the start radius (0.99 at 1 pc, 0.065 at 30 pc), and 0.5 M_sigma needs the open fraction below ~1e-3.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_LK1_HOLE_LEAK"
+      ],
+      "note": "Topic 0.2, author 2026-12-05 (model energy leakage). Nearest theory: Zubovas & Nayakshin 2014, Tartenas et al. 2025, King 2010. Open fraction is gas geometry, not fixed by UET; leaked heat does no work; start radius matters at small open fractions (AI choices). Not UET-distinct; no data."
+    },
+    {
+      "claim_id": "C_HOLE_SHELL_SPEED_THRESHOLD",
+      "statement": "If the burned share of the hole's shocked wind follows the shell's own speed (FGQ flow time R/v_s) instead of R/sigma, the leaky-bubble threshold narrows to 0.98-1.22 M_sigma for 20% or more of the sky open (start 1-10 pc; was 0.8-1.9), because a shell near M_sigma moves below sigma and burns more; without leakage the threshold rises only to 0.005-0.010 M_sigma, still about 100 times below M_sigma; small open fractions stay start-dependent (0.99 at 1 pc, 0.098 at 10 pc).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SS1_HOLE_SHELL_SPEED"
+      ],
+      "note": "Topic 0.2, author 2026-12-06 (test shell speed). Nearest theory: Faucher-Giguere & Quataert 2012, King 2010, Zubovas & Nayakshin 2014. Speed fed to the burned share, age cap and FGQ steady density are AI choices; open fraction is gas geometry, not fixed by UET. Not UET-distinct; no data."
+    },
+    {
+      "claim_id": "C_L3_STORE_CLOSURE",
+      "statement": "If every structure lives on its own store (de/dt = c R - P, gone at zero, dividing at E), the steady threshold is R* = P / c for every store size, store-conserving division and uptake noise, the same as the registered 1/(a tau); a larger store gives no advantage under steady supply and is a cost (P + mu e_bar)/c when structures are lost from outside. Without supply nobody dies for half of the full life and all die in the other half, unlike the registered exponential. With gaps in supply the best store is one to two and a half times the burn over the gap.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SC1_STORE_CLOSURE"
+      ],
+      "note": "Topics 0.22 and 0.25; replaces the birth closure where LT1 found it fails. Equal division, constant burn, one gap length: AI choices. Nearest theory: stored-nutrient competition (Grover, Revilla and Weissing), Kooi and Troost 2006, Schink 2019. Any comparison needs a new system (16.4). Not UET-distinct."
+    },
+    {
+      "claim_id": "C_HORIZON_LEDGER_SCALAR",
+      "statement": "With F(psi) R the horizon ledger keeps its form with A replaced by F A: d(F A)/4G = 2 pi int lam (T_kk + K_ab q'^a q'^b), every source being non-negative when T_kk is, while A alone can fall. The fields of Card v1 and Card v2 carry heat into the horizon like matter. The potential, Lambda and the unimodular constant do not enter, and the temperature is the same in both frames. The trunk does not need psi and does not exclude it.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_KV1_HORIZON_LEDGER_SCALAR"
+      ],
+      "note": "Audit item K2. First order in the heat, nearly stationary horizons, area law assumed; the FRW apparent horizon needs an extra term (Cai and Cao 2006). Nearest theory: Kang 1996, Koga and Maeda 1998, Chatterjee, Easson and Parikh 2012. Whether the cards are kept is the author's decision. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_HORIZON_CAPACITY_C",
+      "statement": "With the author's capacity horizon taken as the future event horizon (holographic dark energy rho_de = 3 c^2 M_P^2/R_h^2, Li 2004), the vacuum energy inside the horizon sphere is c^2 times the black-hole mass of that radius, so the no-collapse bound gives c <= 1, while dR_h/dt = c/sqrt(Omega_de) - 1 and Omega_de -> 1, so the horizon area never falls (the registered horizon ledger) only if c >= 1, the same condition as w >= -1; together c = 1, giving w = -0.891 today at Omega_de = 0.70 and de Sitter later, while c = 0.725 shrinks the horizon already today.",
+      "level": "FAILED",
+      "evidence": [
+        "R_HC1_HORIZON_CAPACITY",
+        "R_T044_HDE_C1"
+      ],
+      "note": "FAILED in Test Card T044 (2026-12-02): with BAO, SN and the Planck 2018 distance priors c = 1 is 112 worse in chi2 than LambdaCDM; free c (0.69) is still 35 worse, so the holographic model form fails, not only c = 1; late-time data alone prefer c = 1 by 3.4. The derivation (R_HC1_HORIZON_CAPACITY) stands as L1 mathematics. The no-collapse bound counts only the vacuum energy: the author confirmed (chat 2026-12-02) that horizon capacity belongs to space of kind 1 (there before mass) and matter is kind 2 (information), matching CKN's meaning (a cutoff on zero-point modes); counting all energy is not a valid bound for an expanding region (Bousso 2002). Still open: a static-box bound applied to an expanding horizon (Li's step). Exact factor from Li 2004. No external comparison; not UET-distinct."
+    },
+    {
+      "claim_id": "C_HORIZON_MODE_COUNT",
+      "statement": "Counted at the author's horizon (the future event horizon) instead of the Hubble radius, the modes that cross the horizon in the late Lambda phase number (2/3pi) ln Q as in Padmanabhan's count, so his relation Lambda L_P^2 = 3 exp(-6 pi N) and its free number are unchanged; but the comoving event horizon shrinks at one unit per unit conformal time and never readmits a mode, so inflation and the radiation era add only (2/3pi) ln(3/2) = 0.086 and (2/3pi) ln 2 = 0.147 instead of 14.9 each, and the three-phase equality behind N = 4 pi is lost.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_MC1_HORIZON_MODE_COUNT"
+      ],
+      "note": "Padmanabhan's sharp three-phase toy universe; the late-phase formula is his. Does not fix N, mu or the inflation scale. Not UET-distinct. Next question it leaves: what, at the author's horizon, would fix the late-phase count."
+    },
+    {
+      "claim_id": "C_HORIZON_CEILING",
+      "statement": "With the Friedmann dynamics kept and the author's horizon (future event horizon) used only as a ceiling (vacuum energy inside it never above the black-hole mass of its radius, its area never falling), LambdaCDM passes (fill 0.907 today), any constant w != -1 for ever fails (overfill above -1, shrinking area below), and CPL continued with wa < 0 has no event horizon; a temporary phantom past is allowed, but the past verdict is set by the unseen future: a DESI-like past (w0 = -0.75, wa = -0.8) passes only if dark energy becomes Lambda soon after today (max past fill 0.94 with w = -1 from today, 1.05 when relaxing as a^-5).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_CE1_HORIZON_CEILING"
+      ],
+      "note": "Background only; Omega_m, Omega_r and the future histories are AI choices; vacuum-only counting carried from HC1. Not UET-distinct. The ceiling demands a Lambda future but cannot judge a past history from past data alone."
+    },
+    {
+      "claim_id": "C_PSI_FUTURE_CEILING",
+      "statement": "Run into the future with its own equations, UET's thawing psi (wave C1, the T040 grid allowed today) rolls to the bottom of its potential and leaves rho* as Lambda, so the future becomes Lambda without a chosen rate; under the author's horizon ceiling the area never falls, all 200 runs pass if psi's energy is not counted with the vacuum, and 93 of 200 pass if it is: an overdamped psi (m below 1.5 H_inf = 1.255 H0) overfills for ever after and a large displacement overfills today (T040's best point 1.013).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_CF1_PSI_FUTURE_CEILING"
+      ],
+      "note": "Background only; Omega_m = 0.30 and the grid are AI choices; radiation neglected. Which counting applies depends on whether a rolling psi is space (kind 1) or stuff (kind 2), an author question. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SEED_COUNT_INFLATION",
+      "statement": "With the author's seed of one Planck sphere (Padmanabhan's cosmic-information count I_c = 4 pi, counted at the Hubble radius) and the measured Lambda, the inflation energy scale is fixed at V^1/4 = 1.15e15 GeV for instant reheating (1.46e15 GeV with the Standard-Model degrees of freedom), so the tensor-to-scalar ratio is r = 1.6e-6 to 4.2e-6; it scales as x^(1/(3(1+w)) - 1/4) with the reheating ratio x, reaching today's bound 0.036 only for matter-like reheating with x below 1.5e-12, and UET's thawing psi (200 T040-grid runs) raises it to at most 7.3e-6.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SC1_SEED_COUNT_INFLATION"
+      ],
+      "note": "The law is Padmanabhan's (1302.3226, 1603.08658); the author's choices select it. Planck 2018 inputs, g = 106.75 and r bound are AI choices from memory; single-field slow roll assumed. A measured r above about 1e-3 would need extreme reheating; with standard reheating it would rule this route out. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_BURN_GRAVITY",
+      "statement": "In general relativity with conserved energy-momentum, energy use moves gravity and adds none: trapped light and its walls have no net stress, escaping light lowers the mass. Streaming light gives a flat rotation curve (v^2 = M/r + 2L) but its share is twice the light-crossing time over the rest-mass burn time, 1.3e-8 for solar mass-to-light at 30 kpc, and no slower carrier helps. Burning lowers the late expansion for the same early universe, the wrong sign and at most 3e-6 against the needed 7e-2. Traces of conserved energy use therefore answer neither 0.1, 0.15 nor 0.3.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_NM1_BURN_GRAVITY"
+      ],
+      "note": "Closes one route with its conditions; not a failure of any registered claim. Open routes: non-conserved energy (conflicts with Jacobson's condition), a changed response of space, a new field or particle; none chosen. Mapping trace = carrier of burnt energy: AI (VT1, MT1). Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SHARED_STORE",
+      "statement": "The layer-2 store of two systems is F_A + F_B + T I(A:B): the shared part belongs to neither, cannot be seen locally, and is the record term of R3. A bath at one side burns it without changing anything at the other side. Any CHSH value obeys B <= 2 + 4 sqrt(I), so nonlocality is paid for with shared store. In thermal baths CHSH violation dies first, then entanglement, both at finite times, while the shared store decays only asymptotically.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_NL1_SHARED_STORE"
+      ],
+      "note": "Topic 0.9. Does not say why quantum correlations stop at 2 sqrt 2 or why one result occurs; no thread is found or needed. Reading the January 2026 'shared address' as T I is AI. Nearest theory: Oppenheim et al. 2002, Perarnau-Llobet et al. 2015, Costa et al. 2016. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_RIPENING_SELECTION",
+      "statement": "For stores living on one closed pool without births, a small difference grows at -c(e) dR*/de with R*(e) = P(e)/c(e): they last together if and only if a bigger store needs a richer pool (P ~ e^p, c ~ e^q: together for p > q, one takes all for p < q). Droplets (R* = 1/r) take all, which is Lifshitz-Slyozov-Wagner ripening with burn equal to the loss of surface energy; black holes in a bath take all and bodies with positive heat capacity share.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_RP1_RIPENING_SELECTION"
+      ],
+      "note": "Topics 0.11 and 0.25, author 2026-11-17 on shared behaviour. Fast common pool, no space, no births. In animals the criterion is the known maintenance resource density (Persson et al. 1998, Hin and de Roos 2019). Nearest theory: LSW, Bray and Rutenberg 1994, size-structured competition. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_ONE_MEASURE",
+      "statement": "The registered layer 3 has an exact distance to balance, V = h(R, R1*) + F_1 h(n_1, n_1*) + sum F_j n_j, whose rate is -(delta + a_1 F_1 n_1*)(R - R1*)^2/R - sum a_j F_j n_j (R_j* - R1*). It is relative entropy with the balance first; layer 2 has relative entropy with the state first, and that order is not monotone in layer 3. At zero distance layer 3 still burns its whole supply, so distance and upkeep are two numbers; they coincide only where the balance is equilibrium.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_EQ1_ONE_MEASURE"
+      ],
+      "note": "Topic 0.14. One resource, known balance point, no data. Nearest theory: Volterra-Lyapunov functions, Baez and Pollard 2016, Wilming et al. 2017 (uniqueness of relative entropy), Hatano and Sasa 2001 (from memory). Not UET-distinct."
+    },
+    {
+      "claim_id": "C_LEDGER_ANY_MATTER",
+      "statement": "The horizon ledger does not depend on what the matter is: an operator of scaling dimension D in the vacuum seen at acceleration a is a bath at a / 2 pi for every D (scalar 1, Dirac field 3/2, electric field 2, Dirac density 3), P = T sigma >= 0 holds for each, and heat counts through T_kk alone. Only the friction depends on D, and the ohmic bath of layer 2 is special to the scalar. For the same reason the ledger fixes no mass, coupling, gap or mixing.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_GF1_LEDGER_ANY_MATTER"
+      ],
+      "note": "Audit 7.5 group C: the missing gauge and fermion fields are not the only block; a principle that fixes parameters is missing. Massless fields, weak coupling; gauge contact terms left to the references. Nearest theory: Arrechea et al. 2021, Louko and Toussaint 2016. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SCALE_FREE_BURN",
+      "statement": "If the burn is a power of the store, P = k F^m, the store decays as t^(-n) with n = 1/(m-1) for m > 1, the life left F/P tends to t/n, and an ensemble with steady births has number per unit ln F ~ F^(1-m): decay in time and abundance share one exponent. Turbulence with u^2 l^s kept has m = 3/2 + 1/s (n = 6/5 for s = 3, 10/7 for s = 5), conserved and non-conserved coarsening have m = 4 and 3, Mestel cooling m = 7/2, and a loss falling as t^(-1/3) has m = 4.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_AG1_SCALE_FREE_BURN"
+      ],
+      "note": "Topics 0.10, 0.11, 0.24. m is set by the system (an invariant or size law), not by UET; the learning loss is a distance, not energy, and its m is only a coincidence of numbers. No data. Nearest theory: Saffman, Kolmogorov, Bray and Rutenberg 1994, Henighan et al. 2020. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_L3_HOUSE_STORE",
+      "statement": "An occupant living on a house that is itself a layer-3 store (it can spare g, starts with F, dies empty or by its own hazard, h0 at birth) takes a saturating share c/(P + c) when the house gets nothing in, with no best draw; with a surplus and a fixed draw, taking everything at once is beaten by a slower draw, to first order, if and only if g/(h0 F) > 1/2, and for constant hazard the best draw obeys e^u = 1 + u + gam u^2. n rivals leave the house standing only above gam_n = min_u [n(e^u - 1) - u]/u^2 (0.5, 2.388, 3.962, 7.069 for n = 1, 2, 3, 5). No rule takes more than F + g D on any path. Old information costs nothing if nothing is random and the occupant counts its own draws; one that takes the old value for the present overshoots by (M - g) tau; noise s leaves the variance s^2 tau.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_HS1_HOUSE_STORE"
+      ],
+      "note": "Topic 0.14, step R2 of core/MAIN_LOGIC_DRAFT.md. Fixed draws, constant g and hazard, one house, no new houses, no moving, no births of occupants; first order in the emptying time for the general-life statement. Above gam_n there are two points where no rival gains alone; only the slow one holds under a common small shift. Neighbouring results exist: virulence trade-off (Anderson and May; Alizon and van Baalen 2005), Ebert and Weisser 1997, Hall et al. 2007 and 2009 and Clark 1973 (abstracts only), Tarui et al. 2008, de Finetti's dividend problem, Johnson et al. 2016. Mapping to parasites, harvests or firms is AI and untested. Not UET-distinct. Field map 2026-12-03 (topics/0.14_Complex_Systems/Doc/LITERATURE_MAP_HOUSE_THRESHOLD_2026-12-03.md): fisheries, insecure forest tenure, obligate-killer parasites, phage lysis and schistosomes in snails each break a condition of the threshold (adaptive or saturating draw, a host that does not refill, or death by hazard rather than on empty); no real system found; line closed by the author in chat on 2026-12-03, claim stays L1."
+    },
+    {
+      "claim_id": "C_L3_ONE_STORE",
+      "statement": "One store law, dF = [(1 - Tc/Th) c(F) R - P(F) + transfers + inflow - draw] dt + noise - (S - S0) dTc, with death at F = 0 or by hits at rate h and division of the store, has the layer-3 store waves as cases: loss only by hits is the registered layer 3, loss only by burn is SC1, and RP1, AG1 and HS1 follow from the same flow. Transfers, division and mean-zero noise leave the total store alone, so a steady population needs R (1 - Tc/Th) = (E[P] + h E[F]) / E[c] (Tc steady): food and sink enter as one product, and with one Th the lowest right-hand side wins under either limit. With equal constant burn and no intake the sum of the lives is total store / burn whether members share or eat each other. On a full table one linear sink carries G (Th - Ts)^2/(4 Th P) members at most. Work burnt for own upkeep has its own ceiling (below the exported one if burnt at the cold end, (1 + sqrt(Tc/Th))^2/4 of it for a good hot contact), and at given heat a row of structures that hand their heat on uses up to J ln(T0/TN) in total, limited by contact drops.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_OS1_ONE_STORE"
+      ],
+      "note": "Topic 0.14, steps R3F and R3G of core/MAIN_LOGIC_DRAFT.md. c, P, h, E and exchange rates are inputs; linear exchange, one heat source temperature, linear sink contact, positive heat capacity. Sharing lowers the threshold for burn F^2 and raises it for F^(1/2) in one set of values only. Radiation, black holes, waste that is not heat, stores of pairs (C_SHARED_STORE), agreements, and the distance of C_ONE_MEASURE (sandbox: it does not extend to individual stores in step) are outside. The law is a simple case of structured-population and energy-budget models (abstracts and search passages read); heat-limited endotherms: Speakman and Krol 2010 (abstract); internal dissipation in engines is disputed for storms (Makarieva et al. 2010). Mapping to real systems is AI and untested. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_L3_STORE_NETWORK",
+      "statement": "In the one store law, hits at a rate h(F) that take X cost a member l(F) = h(F) min(X, F) on average, and a steady population needs R (1 - Tc/Th) = (E[P] + E[l]) / E[c]; for hits that kill, E[l] = E[h] E[F] + cov(h, F), so at one kill rate takers of lean members cost less store than takers of fat ones. What is struck from one is the meal of another: takers hold steady at N = (E[P2] + E[l2]) / (y a E[phi F]) members, constant stores give Lotka-Volterra, and the ledger closes with the part not assimilated as heat. With one pool of heat and one sink the rest states lie on S - delta R = G(Tc) - G(Ts) whatever the types, so in general one type stays, the one whose curve R (1 - Tc/Th) = k meets that line at the lowest R, and the winner can turn with the supply when source temperatures differ. Sink contacts of any power, a trace that changes the uptake (C_L3_TRACE_FEEDBACK as the case of constant stores) and heat stores of negative heat capacity, which have no floor and so are never empty, fit the same law.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_OS2_STORE_NETWORK"
+      ],
+      "note": "Topic 0.14, step R5 of core/MAIN_LOGIC_DRAFT.md; the need came from an exploration (not a test) on published sockeye salmon means in which a constant hit rate is wrong in all six creeks. h, phi, X, y are inputs; well-mixed encounters, mean-zero noise, no learning or defence; the one-type result needs all heat eaten to be dumped in one sink. Field: condition-dependent predation and healthy herds (Packer et al. 2003 through Richards et al. 2023; no such effect in a laboratory test, Gutierrez et al. 2025), Lotka-Volterra, competitive exclusion. Stores of pairs, agreements and quantum parts are outside. Mapping to real systems is AI and untested. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_PAIR_STORE",
+      "statement": "Every boundary between two systems holds a store T I(X:Y); merging n parts along any hierarchy adds the same total, T (sum S_i - S_all). What is done on each side alone only lowers it; contact can fill it. If the world outside A is pure with it and S(A) does not change, what A loses with B it gains with the environment, so whether it is burnt depends on the boundary drawn. A measurement on A and a message reach at most T J(B|A) <= T I (all of a classical correlation, half of a singlet's), nothing is reached without the message, and B's bath only lowers J before it comes (for a bit flipped at rate g and small correlation as e^(-4 g t)). In equilibrium T I(X:Y) is at most the energy the contact gains by being correlated, which bounds the correlation part left out when stores of parts are added. I does not tell help from harm: shocks of correlation r and -r have the same I and opposite effect on two members that share.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_PS1_PAIR_STORE"
+      ],
+      "note": "Topics 0.9 and 0.14, page R6. One temperature and a product thermal reference; one-sided measurement and one message; size bound in global equilibrium. Field: Oppenheim et al. 2002, Manzano et al. 2018, Zurek, Wolf et al. 2008, Ollivier et al. 2004 (abstracts). Does not say why quantum correlations have their strength, why one result occurs, or what time is. The worth of news that steers a large store (agreements, sandbox R3E) is not T I and is not covered. Reading information as boundary store is AI. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_NEWS_VALUE",
+      "statement": "For payoffs that add, news is worth at most w sqrt(I/2) (w the largest spread over states of the payoff difference of two acts), and a faint cue at indifference reaches that up to a factor, while growth that multiplies gains at most I. For a member that eats or hides in a world that switches at rate L, news of the state a time a ago is worth exactly nothing from a date a* on, a* = ln[(1-p)/(q-p)]/L or ln[p/(p-q)]/L with p the chance of danger and q the break-even odds, and from the same date a reader who takes it for the present is worse off than without it. In the store law the steady pool obeys W(R) = P + p_news, so news pays if it burns less than its worth at the pool that is there; bought at a price it is best refreshed when its worth has fallen to the mean net gain, before a*. The news that keeps n members from breaking an agreement on one store may be as old as n V/((n-1) M), V the worth of the agreement per member and M the speed at which one can take; none is needed if the barrier a <= g/b.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_NV1_NEWS_VALUE"
+      ],
+      "note": "Topics 0.14 and 0.24, page R7. Two states and two acts, memoryless switching, one fully rational reader, payoffs that add while the store is not empty. If all act on the same news their fates become alike (C_PAIR_STORE, result 7): not covered. Field: value of information, Kelly and Bergstrom and Lachmann, the square-root bound in 2608.08377, costly sensing (Field and Bonsall 2017), age of information, marginal value theorem (abstracts or memory as marked in the module). Mapping to alarm cues, animals or societies is AI and untested. Not UET-distinct. Added 2026-12-01 (R8): the date of expiry is known in the field as the cost-loss model of forecasts (Murphy, Richardson; from memory) and as optimal hiding time (Sih; Cooper and Frederick); not new."
+    },
+    {
+      "claim_id": "C_TRACE_STORE",
+      "statement": "A trace of the past is a store: a memory at Tm in the state p holds F(p) - F_eq = Tm D(p || p_eq). Energy dE that reaches it from a side at Te >= Tm leaves at most the Carnot share (1 - Tm/Te) dE, so the information a trace can hold is at most dE (Te - Tm)/(Te Tm), the entropy the flow would produce; heating by contact stays below this and a reversible engine writing its work reaches it. With Rovelli's energy this is his 2022 bound term for term. A small trace on a two-level memory relaxing at rate g fades as exp(-2 g t). One joule of sunlight kept at 300 K holds at most 3.3e20 bits.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TR1_TRACE_STORE"
+      ],
+      "note": "Topic 0.26, page R11. One hot side and one memory temperature; the memory fades in contact with one bath; fading checked for a two-level memory. Rovelli's energy dE is his model input, the store law does not set it. Agreement with Rovelli 2022 eq. (6) is an algebraic identity (entropy produced = Carnot share / Tm), a re-reading, not a prediction. Field: Rovelli 2022 (read in part), Esposito and Van den Broeck 2011 (abstract), Clausius. Does not say why the past had the temperature difference (expansion faster than equilibration, open in the field) nor what time is. Reading a trace as a store is AI. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_FRAME_STORE",
+      "statement": "A thing that can tell apart only the cells of its frame counts the store T D(P || Q) of the cell weights. A finer frame counts at least as much, so two frames on the same matter can count different stores. Two gases mixing give Jaynes' W = T dS to the frame that tells them apart and zero to the frame that cannot (1.73 kJ per mole, half and half, at 300 K). A reading widens the frame and adds T I(X;M) on average (a Szilard box read with error eps gives T[ln 2 - h(eps)] by an explicit piston). Resetting the memory costs at least T H(M), so a read-and-reset cycle falls short by T H(M|X) and breaks even only for an exact reading.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_FR1_FRAME_STORE"
+      ],
+      "note": "Topic 0.26, page R11 sections 10-11. The author chose 'frame' = the limits a thing lives under (chat 2026-12-02); reading a frame as a sharp partition of microstates (the states a thing can tell apart) is AI. Classical, discrete states; reading cost from Landauer's bound, not a device model; a frame's running cost beyond reading and reset is not counted. Field: Jaynes 1992 The Gibbs Paradox sections 3-5 and Sagawa and Ueda 2008 (0710.0956 eq. 12) and 2009 (0809.4098 eqs. 2-4), read through a summarising tool; Esposito and Van den Broeck 2011 (abstract). All results are known; this is the store law reproducing them, not a prediction. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_HEAT_REVERSAL",
+      "statement": "Two parts that start in their own Gibbs states but know each other (mutual information I) obey beta_A Q_A + beta_B Q_B = dI + D_A + D_B under any global unitary, the D being the stores by which each part leaves its start. With energy kept, heat can run from the cold part to the hot one only by using up knowledge, and at most -dI/(beta_cold - beta_hot); the bound is reached when neither part leaves its Gibbs state. Classical knowledge does it too. At Micadei's spin temperatures (4.30 and 3.66 peV) that is 24.6 peV per nat.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_HR1_HEAT_REVERSAL"
+      ],
+      "note": "Topic 0.26, page R11 section 12. Mapping 'two things that know each other' = mutual information and 'opposite arrow' = heat into the hot side is AI. Closed pairs under one global unitary, both parts starting in their own Gibbs states; no bath, no time scale (how long a reversal lasts is not derived); says nothing on whether large opposite-arrow regions survive (Schulman 1999 cond-mat/9911101 read in full: weak coupling keeps both arrows; Kupervasser, Nikolic and Zlatic 1011.4173 abstract: decay to one arrow). Field: Micadei et al. 2019 Nat. Commun. 10:2456 eqs. 2 and 5 (read from the text), Partovi 2008 and Jennings and Rudolph 2010 (abstracts). All results are known; this is the store ledger of FR1 reproducing them, not a prediction. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_MOTION_STORE",
+      "statement": "When a thing's surroundings change while its insides relax at rate Gamma, the work beyond the free-energy change splits exactly into a store left over (T D) and what is burned (T Sigma). One number, Gamma times the time of the change, sets the share: much above 1 almost nothing is spent and the excess falls as 1/duration with Sivak and Crooks' friction T tau Fisher (tau = 1/Gamma); near 1 much is burned at once; much below 1 nothing is burned and the excess stays as store. A falling temperature with Gamma/H ~ T^3 freezes the neutron share above equilibrium and keeps a store. Motion is not burning; motion faster than relaxation is what leaves something to burn.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_MB1_MOTION_STORE"
+      ],
+      "note": "Topic 0.26, page R12; theory problem 1 of core/MAIN_LOGIC_DRAFT.md. One two-state thing, one temperature during a change, Markov relaxation with one rate; mapping 'motion of the surroundings = change of eps or T' is AI. Freeze-out with Gamma/H = (T/T_f)^3 and T_f = 0.7 MeV is an AI choice from the source's numbers; it freezes n/p at 0.219, above the source's 1/6, because the freeze is smooth (the source says it plays out over hundreds of Hubble times); neutron decay is left out; T_f was not tuned to hit 1/6. The hydrogen left for stars comes from the nuclear freeze-out, not computed here. Field: Sivak and Crooks 2012 PRL 108:190602 eq. 13; Grohs and Fuller 2023 (2301.12299) on weak freeze-out and Yp; both read through a text tool; Esposito and Van den Broeck 2011 (abstract). All known; not a prediction. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_HOUSE_BIRTH",
+      "statement": "In a fluid layer heated from below (Lorenz 1963 truncation), a ripple fed by the heat flowing through grows once feeding beats fading, at Ra/Ra_c = 1 exactly; below it every ripple fades. The born rolls carry Nu = 1 + 2(r-1)/r times the conducted heat, so the new house raises the energy flowing through (the author's behaviour) and the entropy made with it; just above birth the roll strength grows as (r-1)^(1/2) and the extra heat as (r-1). Ra_c = 27 pi^4/4 = 657.51 for free walls comes from minimising over roll shape, and the steady rolls end at r = 470/19.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_HB1_HOUSE_BIRTH"
+      ],
+      "note": "Topic 0.14 with 0.26, page R13; theory problem 3 of core/MAIN_LOGIC_DRAFT.md. Lorenz 1963 three-mode free-free truncation (read through a text tool), valid only slightly above onset; Ra_c values 1707.76 / 1100.65 / 657.51 from web summaries and Hebert et al. 2010 abstract. Nu = 1 + 2Z/r derived by AI from Lorenz's temperature expansion. Mapping 'house = roll, birth = onset, behaviour = heat through' is AI. The dispute over whether the most-burning state is chosen (Endres 2017 yes; Meysman and Bruers 2010 no in food webs; Volk and Pauluis 2010) is read, not settled. All results are known; not a prediction. Not UET-distinct."
     },
     {
       "claim_id": "C_TRACE_IN_CLOSED_ACTION",

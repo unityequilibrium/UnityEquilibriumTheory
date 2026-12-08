@@ -1,0 +1,73 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_T044_HDE_C1",
+  "claim_id": "C_HORIZON_CAPACITY_C",
+  "test_card_id": "T044",
+  "level": "FAILED",
+  "outcome": "FAIL",
+  "numbers": [
+    {
+      "name": "dchi2 = chi2_min(HDE c = 1) - chi2_min(LCDM), BAO + SN + CMB",
+      "value": "112.10 (PASS <= 4, FAIL > 9)",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "chi2_min LCDM / HDE c = 1 / HDE free c (BAO + SN + CMB)",
+      "value": "1417.30 / 1529.41 / 1452.29",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "CMB part of chi2 LCDM / HDE c = 1",
+      "value": "0.57 / 53.09",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "HDE c = 1 best (Omega_m, omega_b, omega_m), w0",
+      "value": "0.338, 0.0231, 0.1360; w0 = -0.876",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "HDE free c best c (BAO + SN + CMB), reported only",
+      "value": "0.694",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "Omega_de at z* for c = 1 best",
+      "value": "1.16e-4",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "late-time only (BAO + SN): chi2 LCDM / c = 1 / free c",
+      "value": "1416.16 / 1412.72 / 1412.71",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "late-time only: dchi2 (c = 1 - LCDM), best free c, w0 at c = 1",
+      "value": "-3.44; 0.990; -0.902",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "data points (BAO, SN, CMB)",
+      "value": "13, 1590, 3",
+      "uncertainty": null,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/03_lanes/scalar_tensor/t044_hde_c1_bao_sn_cmb.py",
+    "commit": "328267917"
+  },
+  "artifacts": [
+    "topics/0.3_Cosmology_Hubble_Tension/Result/T044_run_2026-12-02.json"
+  ],
+  "date": "2026-12-02",
+  "note": "FAILED under Test Card T044 (approved by the author 3ec71784f before the run). With the Planck 2018 distance priors holographic dark energy with c = 1 is 112 worse in chi2 than LambdaCDM, 53 of it from the three CMB numbers: the c = 1 history cannot match the CMB angle and the late-time distances together. Cause against brief item C, case (1): letting c float still leaves the model 35.0 worse than LambdaCDM (best c = 0.69), so the failure lies in the holographic model form taken from Li 2004 (mapping AI_FROM_FIELD), not only in the value c = 1; it does not test UET's core equation directly. Reported, not decisive: on BAO and SN alone c = 1 is 3.4 better than LambdaCDM and free c goes to 0.99, as the field map said; without the CMB omega_b and omega_m are unconstrained and sit on the fit bounds. Limits: background only, distance priors instead of the full CMB likelihood (they assume an early universe like LambdaCDM; Omega_de(z*) is 1e-4 here), not blind (data seen in T040 and T041). The derivation in R_HC1_HORIZON_CAPACITY stays as an L1 result; what failed is its use as the dark energy of our universe. No rescue started (STANDARD 16.4)."
+}

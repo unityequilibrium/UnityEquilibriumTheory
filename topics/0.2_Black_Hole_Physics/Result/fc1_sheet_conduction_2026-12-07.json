@@ -1,0 +1,418 @@
+{
+ "release_radius_kpc_for_densities": 10.0,
+ "x_independent_of_r0_check": {
+  "10.0": 216.747495,
+  "20.0": 216.747495,
+  "40.0": 216.747495
+ },
+ "rows": [
+  {
+   "kT_keV": 1.0,
+   "R0": 3.0,
+   "n_e_at_10kpc": 0.1652,
+   "t_cool_Gyr_at_10kpc": 0.0808,
+   "lambda_F_over_r0_spitzer": 0.488,
+   "mfp_over_delta_l1": 0.002,
+   "sheets": {
+    "1": {
+     "x_isotropic_spitzer": 7.03,
+     "x_along_sheet_spitzer": 0.0121,
+     "max_suppression_survive": 0.14225042892393233,
+     "max_suppression_keep_half": 0.07112521446196617
+    },
+    "2": {
+     "x_isotropic_spitzer": 21.182,
+     "x_along_sheet_spitzer": 0.0362,
+     "max_suppression_survive": 0.0472095291643816,
+     "max_suppression_keep_half": 0.0236047645821908
+    },
+    "4": {
+     "x_isotropic_spitzer": 70.75,
+     "x_along_sheet_spitzer": 0.1206,
+     "max_suppression_survive": 0.014134287656548571,
+     "max_suppression_keep_half": 0.007067143828274286
+    },
+    "10": {
+     "x_isotropic_spitzer": 413.199,
+     "x_along_sheet_spitzer": 0.6632,
+     "max_suppression_survive": 0.002420139622524368,
+     "max_suppression_keep_half": 0.001210069811262184
+    }
+   }
+  },
+  {
+   "kT_keV": 1.0,
+   "R0": 10.0,
+   "n_e_at_10kpc": 0.0496,
+   "t_cool_Gyr_at_10kpc": 0.2694,
+   "lambda_F_over_r0_spitzer": 1.626,
+   "mfp_over_delta_l1": 0.0068,
+   "sheets": {
+    "1": {
+     "x_isotropic_spitzer": 78.11,
+     "x_along_sheet_spitzer": 0.134,
+     "max_suppression_survive": 0.012802538603153913,
+     "max_suppression_keep_half": 0.006401269301576956
+    },
+    "2": {
+     "x_isotropic_spitzer": 235.357,
+     "x_along_sheet_spitzer": 0.4019,
+     "max_suppression_survive": 0.004248857624794346,
+     "max_suppression_keep_half": 0.002124428812397173
+    },
+    "4": {
+     "x_isotropic_spitzer": 786.11,
+     "x_along_sheet_spitzer": 1.3397,
+     "max_suppression_survive": 0.0012720858890893718,
+     "max_suppression_keep_half": 0.0006360429445446859
+    },
+    "10": {
+     "x_isotropic_spitzer": 4591.103,
+     "x_along_sheet_spitzer": 7.3684,
+     "max_suppression_survive": 0.00021781256602719317,
+     "max_suppression_keep_half": 0.00010890628301359658
+    }
+   }
+  },
+  {
+   "kT_keV": 1.0,
+   "R0": 30.0,
+   "n_e_at_10kpc": 0.0165,
+   "t_cool_Gyr_at_10kpc": 0.8082,
+   "lambda_F_over_r0_spitzer": 4.879,
+   "mfp_over_delta_l1": 0.0204,
+   "sheets": {
+    "1": {
+     "x_isotropic_spitzer": 702.986,
+     "x_along_sheet_spitzer": 1.2057,
+     "max_suppression_survive": 0.0014225042892393235,
+     "max_suppression_keep_half": 0.0007112521446196617
+    },
+    "2": {
+     "x_isotropic_spitzer": 2118.216,
+     "x_along_sheet_spitzer": 3.6172,
+     "max_suppression_survive": 0.000472095291643816,
+     "max_suppression_keep_half": 0.000236047645821908
+    },
+    "4": {
+     "x_isotropic_spitzer": 7074.994,
+     "x_along_sheet_spitzer": 12.0574,
+     "max_suppression_survive": 0.00014134287656548573,
+     "max_suppression_keep_half": 7.067143828274286e-05
+    },
+    "10": {
+     "x_isotropic_spitzer": 41319.93,
+     "x_along_sheet_spitzer": 66.3155,
+     "max_suppression_survive": 2.420139622524368e-05,
+     "max_suppression_keep_half": 1.210069811262184e-05
+    }
+   }
+  },
+  {
+   "kT_keV": 2.0,
+   "R0": 3.0,
+   "n_e_at_10kpc": 0.4101,
+   "t_cool_Gyr_at_10kpc": 0.0571,
+   "lambda_F_over_r0_spitzer": 0.619,
+   "mfp_over_delta_l1": 0.0033,
+   "sheets": {
+    "1": {
+     "x_isotropic_spitzer": 11.328,
+     "x_along_sheet_spitzer": 0.0194,
+     "max_suppression_survive": 0.0882769564829044,
+     "max_suppression_keep_half": 0.0441384782414522
+    },
+    "2": {
+     "x_isotropic_spitzer": 34.133,
+     "x_along_sheet_spitzer": 0.0583,
+     "max_suppression_survive": 0.029297019229735162,
+     "max_suppression_keep_half": 0.014648509614867581
+    },
+    "4": {
+     "x_isotropic_spitzer": 114.007,
+     "x_along_sheet_spitzer": 0.1943,
+     "max_suppression_survive": 0.008771375283804657,
+     "max_suppression_keep_half": 0.004385687641902328
+    },
+    "10": {
+     "x_isotropic_spitzer": 665.834,
+     "x_along_sheet_spitzer": 1.0686,
+     "max_suppression_survive": 0.0015018763862875981,
+     "max_suppression_keep_half": 0.0007509381931437991
+    }
+   }
+  },
+  {
+   "kT_keV": 2.0,
+   "R0": 10.0,
+   "n_e_at_10kpc": 0.123,
+   "t_cool_Gyr_at_10kpc": 0.1905,
+   "lambda_F_over_r0_spitzer": 2.064,
+   "mfp_over_delta_l1": 0.0109,
+   "sheets": {
+    "1": {
+     "x_isotropic_spitzer": 125.866,
+     "x_along_sheet_spitzer": 0.2159,
+     "max_suppression_survive": 0.007944926083461392,
+     "max_suppression_keep_half": 0.003972463041730696
+    },
+    "2": {
+     "x_isotropic_spitzer": 379.257,
+     "x_along_sheet_spitzer": 0.6476,
+     "max_suppression_survive": 0.002636731730676164,
+     "max_suppression_keep_half": 0.001318365865338082
+    },
+    "4": {
+     "x_isotropic_spitzer": 1266.747,
+     "x_along_sheet_spitzer": 2.1588,
+     "max_suppression_survive": 0.0007894237755424188,
+     "max_suppression_keep_half": 0.0003947118877712094
+    },
+    "10": {
+     "x_isotropic_spitzer": 7398.153,
+     "x_along_sheet_spitzer": 11.8735,
+     "max_suppression_survive": 0.0001351688747658838,
+     "max_suppression_keep_half": 6.75844373829419e-05
+    }
+   }
+  },
+  {
+   "kT_keV": 2.0,
+   "R0": 30.0,
+   "n_e_at_10kpc": 0.041,
+   "t_cool_Gyr_at_10kpc": 0.5715,
+   "lambda_F_over_r0_spitzer": 6.193,
+   "mfp_over_delta_l1": 0.0328,
+   "sheets": {
+    "1": {
+     "x_isotropic_spitzer": 1132.798,
+     "x_along_sheet_spitzer": 1.9429,
+     "max_suppression_survive": 0.0008827695648290436,
+     "max_suppression_keep_half": 0.0004413847824145218
+    },
+    "2": {
+     "x_isotropic_spitzer": 3413.317,
+     "x_along_sheet_spitzer": 5.8288,
+     "max_suppression_survive": 0.0002929701922973515,
+     "max_suppression_keep_half": 0.00014648509614867576
+    },
+    "4": {
+     "x_isotropic_spitzer": 11400.721,
+     "x_along_sheet_spitzer": 19.4294,
+     "max_suppression_survive": 8.771375283804653e-05,
+     "max_suppression_keep_half": 4.3856876419023267e-05
+    },
+    "10": {
+     "x_isotropic_spitzer": 66583.376,
+     "x_along_sheet_spitzer": 106.8615,
+     "max_suppression_survive": 1.5018763862875977e-05,
+     "max_suppression_keep_half": 7.509381931437988e-06
+    }
+   }
+  },
+  {
+   "kT_keV": 4.0,
+   "R0": 3.0,
+   "n_e_at_10kpc": 0.9527,
+   "t_cool_Gyr_at_10kpc": 0.0404,
+   "lambda_F_over_r0_spitzer": 0.813,
+   "mfp_over_delta_l1": 0.0057,
+   "sheets": {
+    "1": {
+     "x_isotropic_spitzer": 19.507,
+     "x_along_sheet_spitzer": 0.0335,
+     "max_suppression_survive": 0.05126292741643507,
+     "max_suppression_keep_half": 0.025631463708217533
+    },
+    "2": {
+     "x_isotropic_spitzer": 58.779,
+     "x_along_sheet_spitzer": 0.1004,
+     "max_suppression_survive": 0.017012944602169906,
+     "max_suppression_keep_half": 0.008506472301084953
+    },
+    "4": {
+     "x_isotropic_spitzer": 196.325,
+     "x_along_sheet_spitzer": 0.3346,
+     "max_suppression_survive": 0.005093587187762511,
+     "max_suppression_keep_half": 0.0025467935938812557
+    },
+    "10": {
+     "x_isotropic_spitzer": 1146.594,
+     "x_along_sheet_spitzer": 1.8402,
+     "max_suppression_survive": 0.0008721481034932241,
+     "max_suppression_keep_half": 0.00043607405174661204
+    }
+   }
+  },
+  {
+   "kT_keV": 4.0,
+   "R0": 10.0,
+   "n_e_at_10kpc": 0.2858,
+   "t_cool_Gyr_at_10kpc": 0.1347,
+   "lambda_F_over_r0_spitzer": 2.709,
+   "mfp_over_delta_l1": 0.0188,
+   "sheets": {
+    "1": {
+     "x_isotropic_spitzer": 216.747,
+     "x_along_sheet_spitzer": 0.3718,
+     "max_suppression_survive": 0.0046136634674791566,
+     "max_suppression_keep_half": 0.0023068317337395783
+    },
+    "2": {
+     "x_isotropic_spitzer": 653.097,
+     "x_along_sheet_spitzer": 1.1153,
+     "max_suppression_survive": 0.0015311650141952913,
+     "max_suppression_keep_half": 0.0007655825070976457
+    },
+    "4": {
+     "x_isotropic_spitzer": 2181.392,
+     "x_along_sheet_spitzer": 3.7176,
+     "max_suppression_survive": 0.000458422846898626,
+     "max_suppression_keep_half": 0.000229211423449313
+    },
+    "10": {
+     "x_isotropic_spitzer": 12739.936,
+     "x_along_sheet_spitzer": 20.4467,
+     "max_suppression_survive": 7.849332931439017e-05,
+     "max_suppression_keep_half": 3.924666465719508e-05
+    }
+   }
+  },
+  {
+   "kT_keV": 4.0,
+   "R0": 30.0,
+   "n_e_at_10kpc": 0.0953,
+   "t_cool_Gyr_at_10kpc": 0.4041,
+   "lambda_F_over_r0_spitzer": 8.127,
+   "mfp_over_delta_l1": 0.0565,
+   "sheets": {
+    "1": {
+     "x_isotropic_spitzer": 1950.727,
+     "x_along_sheet_spitzer": 3.3458,
+     "max_suppression_survive": 0.0005126292741643507,
+     "max_suppression_keep_half": 0.00025631463708217537
+    },
+    "2": {
+     "x_isotropic_spitzer": 5877.877,
+     "x_along_sheet_spitzer": 10.0375,
+     "max_suppression_survive": 0.00017012944602169905,
+     "max_suppression_keep_half": 8.506472301084952e-05
+    },
+    "4": {
+     "x_isotropic_spitzer": 19632.529,
+     "x_along_sheet_spitzer": 33.4582,
+     "max_suppression_survive": 5.0935871877625116e-05,
+     "max_suppression_keep_half": 2.5467935938812558e-05
+    },
+    "10": {
+     "x_isotropic_spitzer": 114659.425,
+     "x_along_sheet_spitzer": 184.0201,
+     "max_suppression_survive": 8.721481034932241e-06,
+     "max_suppression_keep_half": 4.3607405174661205e-06
+    }
+   }
+  },
+  {
+   "kT_keV": 8.0,
+   "R0": 3.0,
+   "n_e_at_10kpc": 2.1317,
+   "t_cool_Gyr_at_10kpc": 0.0286,
+   "lambda_F_over_r0_spitzer": 1.087,
+   "mfp_over_delta_l1": 0.0101,
+   "sheets": {
+    "1": {
+     "x_isotropic_spitzer": 34.873,
+     "x_along_sheet_spitzer": 0.0598,
+     "max_suppression_survive": 0.02867576831369979,
+     "max_suppression_keep_half": 0.014337884156849895
+    },
+    "2": {
+     "x_isotropic_spitzer": 105.077,
+     "x_along_sheet_spitzer": 0.1794,
+     "max_suppression_survive": 0.009516804488797579,
+     "max_suppression_keep_half": 0.0047584022443987895
+    },
+    "4": {
+     "x_isotropic_spitzer": 350.966,
+     "x_along_sheet_spitzer": 0.5981,
+     "max_suppression_survive": 0.0028492817996008425,
+     "max_suppression_keep_half": 0.0014246408998004213
+    },
+    "10": {
+     "x_isotropic_spitzer": 2049.737,
+     "x_along_sheet_spitzer": 3.2897,
+     "max_suppression_survive": 0.0004878675138436637,
+     "max_suppression_keep_half": 0.00024393375692183185
+    }
+   }
+  },
+  {
+   "kT_keV": 8.0,
+   "R0": 10.0,
+   "n_e_at_10kpc": 0.6395,
+   "t_cool_Gyr_at_10kpc": 0.0952,
+   "lambda_F_over_r0_spitzer": 3.622,
+   "mfp_over_delta_l1": 0.0337,
+   "sheets": {
+    "1": {
+     "x_isotropic_spitzer": 387.474,
+     "x_along_sheet_spitzer": 0.6646,
+     "max_suppression_survive": 0.002580819148232981,
+     "max_suppression_keep_half": 0.0012904095741164904
+    },
+    "2": {
+     "x_isotropic_spitzer": 1167.525,
+     "x_along_sheet_spitzer": 1.9937,
+     "max_suppression_survive": 0.0008565124039917821,
+     "max_suppression_keep_half": 0.00042825620199589106
+    },
+    "4": {
+     "x_isotropic_spitzer": 3899.618,
+     "x_along_sheet_spitzer": 6.6458,
+     "max_suppression_survive": 0.0002564353619640758,
+     "max_suppression_keep_half": 0.0001282176809820379
+    },
+    "10": {
+     "x_isotropic_spitzer": 22774.853,
+     "x_along_sheet_spitzer": 36.552,
+     "max_suppression_survive": 4.390807624592973e-05,
+     "max_suppression_keep_half": 2.1954038122964865e-05
+    }
+   }
+  },
+  {
+   "kT_keV": 8.0,
+   "R0": 30.0,
+   "n_e_at_10kpc": 0.2132,
+   "t_cool_Gyr_at_10kpc": 0.2857,
+   "lambda_F_over_r0_spitzer": 10.866,
+   "mfp_over_delta_l1": 0.1011,
+   "sheets": {
+    "1": {
+     "x_isotropic_spitzer": 3487.265,
+     "x_along_sheet_spitzer": 5.9812,
+     "max_suppression_survive": 0.0002867576831369978,
+     "max_suppression_keep_half": 0.0001433788415684989
+    },
+    "2": {
+     "x_isotropic_spitzer": 10507.729,
+     "x_along_sheet_spitzer": 17.9437,
+     "max_suppression_survive": 9.516804488797576e-05,
+     "max_suppression_keep_half": 4.758402244398788e-05
+    },
+    "4": {
+     "x_isotropic_spitzer": 35096.564,
+     "x_along_sheet_spitzer": 59.8123,
+     "max_suppression_survive": 2.8492817996008417e-05,
+     "max_suppression_keep_half": 1.4246408998004208e-05
+    },
+    "10": {
+     "x_isotropic_spitzer": 204973.681,
+     "x_along_sheet_spitzer": 328.9679,
+     "max_suppression_survive": 4.878675138436635e-06,
+     "max_suppression_keep_half": 2.4393375692183176e-06
+    }
+   }
+  }
+ ]
+}

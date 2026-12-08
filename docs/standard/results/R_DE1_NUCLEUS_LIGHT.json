@@ -1,0 +1,66 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_DE1_NUCLEUS_LIGHT",
+  "claim_id": "C_NUCLEUS_LIGHT_FORECAST",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "n_systems",
+      "value": 20,
+      "uncertainty": null,
+      "unit": "Rafferty et al. 2006 systems with JF1 and PB1 values"
+    },
+    {
+      "name": "disc_vs_MAD_bands_apart",
+      "value": 20,
+      "uncertainty": "bands over electron heating delta 1e-3 to 0.5",
+      "unit": "systems of 20"
+    },
+    {
+      "name": "median_gap_disc_MAD",
+      "value": 0.58,
+      "uncertainty": "mostly the factor 14 in jet efficiency",
+      "unit": "dex"
+    },
+    {
+      "name": "MAD_vs_spin_bands_apart",
+      "value": 18,
+      "uncertainty": "spin store: horizon rate Mdot_B (10 R_s / R_B)^0.5",
+      "unit": "systems of 20"
+    },
+    {
+      "name": "median_gap_MAD_spin",
+      "value": 4.07,
+      "uncertainty": null,
+      "unit": "dex"
+    },
+    {
+      "name": "MS_0735_L_MAD_vs_L_spin",
+      "value": "1.2e44-4.9e44 vs 4.3e35-2.2e37",
+      "uncertainty": "gap 6.7 dex",
+      "unit": "erg/s"
+    },
+    {
+      "name": "Zw_3146_L_MAD_vs_L_spin",
+      "value": "3.1e43-1.9e44 vs 8.5e37-3.7e39",
+      "uncertainty": "gap 3.9 dex",
+      "unit": "erg/s"
+    },
+    {
+      "name": "median_Toomre_disc_mass_100pc",
+      "value": 155000000.0,
+      "uncertainty": "c_s = 10 km/s, Q = 1",
+      "unit": "M_sun"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_nucleus_light.py",
+    "commit": "6257d446c710f1c938c1ba58b70b594bc7d177a0"
+  },
+  "artifacts": [
+    "topics/0.2_Black_Hole_Physics/Result/de1_nucleus_light_2026-12-07.json"
+  ],
+  "date": "2026-12-07",
+  "note": "Forecast, not a comparison with data. Radiative efficiency of hot accretion flows from Xie & Yuan 2012 Table 1 (alpha 0.1, delta 1e-3 to 0.5) [full text]; above their table the thin-disc 0.1 (AI choice). Scenario mapping (PB1 class, Mdot = P_cav / (eta c^2), spin store fed at the Bondi rate reduced by (10 R_s/R_B)^0.5) is AI. Result: MAD and spin-store nuclei differ by ~4 dex, so the nucleus decides between them for MS 0735.6+7421 and Zw 3146 (the field already read MS 0735's faint nucleus as a sign of spin power, McNamara et al. 2009 [recall]); disc and MAD differ by only 0.58 dex, less than the bolometric-to-X-ray correction (not modelled), so the nucleus alone does not decide that split. Luminosities are bolometric; hole masses partly from sigma or K-band; P_cav a lower limit. Not UET-distinct."
+}

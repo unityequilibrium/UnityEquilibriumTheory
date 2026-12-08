@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 93,
-    "entries": 1092,
+    "sources": 102,
+    "entries": 1242,
     "by_stream": {
       "book-history": 94,
-      "operations": 156,
-      "research": 841,
+      "operations": 158,
+      "research": 989,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -480,8 +480,53 @@
     },
     {
       "path": "2026/2026-11-30.md",
-      "sha256": "c0035ca6e0369fc37f2397979139d1638b03028cff34f1e9ddf50d05409fcd6d",
-      "entries": 20
+      "sha256": "80b5edf2d1830f2db3ce347d87c11abb428ca9df81da7fc8f765caf94a6e19b7",
+      "entries": 28
+    },
+    {
+      "path": "2026/2026-12-01.md",
+      "sha256": "47796ee8ade371ddb767006317a4d74e738dda0cd0740da16b70680f9c1019ee",
+      "entries": 25
+    },
+    {
+      "path": "2026/2026-12-02.md",
+      "sha256": "f023fa7f1981bd197ca9cb25abd33a8ce8d6997d62fc250ff1b41015678587cb",
+      "entries": 26
+    },
+    {
+      "path": "2026/2026-12-03.md",
+      "sha256": "17de53a4e7569a9e37b7823366ff578117e53dc2f8e1f8d8b1ba0be28fceab14",
+      "entries": 18
+    },
+    {
+      "path": "2026/2026-12-04.md",
+      "sha256": "1ddb1247debde38b80a89cb2955bfa5187cc2bee912b8eb59f7f9dd2aeaef22c",
+      "entries": 14
+    },
+    {
+      "path": "2026/2026-12-05.md",
+      "sha256": "eabf3eef674496e666a0a7e2e63c6d9d311422058dd955a50c3901569d77ba08",
+      "entries": 12
+    },
+    {
+      "path": "2026/2026-12-06.md",
+      "sha256": "c54850523a61fbecb030d905e042b2a374fc9f41ef905dcb8d9df4159167c771",
+      "entries": 4
+    },
+    {
+      "path": "2026/2026-12-07.md",
+      "sha256": "c550ec0fb964da72844b0598c53dc429a5f68cff53cb96d8d79d2155c40ba9ce",
+      "entries": 32
+    },
+    {
+      "path": "2026/2026-12-08.md",
+      "sha256": "ab3780aadd747a5946b97b00981cfc5395874c908af163753e8230f8b5128d2c",
+      "entries": 8
+    },
+    {
+      "path": "2026/2026-12-09.md",
+      "sha256": "034d30889dab254b8a6f0dc6e07c7a581612229e46b3cddf8c5576ceecfb6796",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -22217,11 +22262,51 @@
       "legacy_root_path": false
     },
     {
+      "id": "2026/2026-11-30.md#waves-bh2-sc1-kv1-nm1-nl1-code-and-tests-only-not-registered",
+      "source": "2026/2026-11-30.md",
+      "anchor": "waves-bh2-sc1-kv1-nm1-nl1-code-and-tests-only-not-registered",
+      "start_line": 163,
+      "end_line": 172,
+      "title": "Waves BH2, SC1, KV1, NM1, NL1: code and tests only, not registered",
+      "entry_sha256": "c300ab0e295c77dd3e376a734abd7fad397039d1882f2f16c5b331de3155aa4f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#nine-waves-registered-at-l1-bh2-sc1-kv1-nm1-nl1-rp1-eq1-gf1-ag1",
+      "source": "2026/2026-11-30.md",
+      "anchor": "nine-waves-registered-at-l1-bh2-sc1-kv1-nm1-nl1-rp1-eq1-gf1-ag1",
+      "start_line": 173,
+      "end_line": 182,
+      "title": "Nine waves registered at L1 (BH2, SC1, KV1, NM1, NL1, RP1, EQ1, GF1, AG1)",
+      "entry_sha256": "54e5bf5b957b618a924fad3e66cd7f811bfe09b3abadd748a6ad2ed033772784",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
       "id": "2026/2026-11-30.md#topic-01-field-map-and-correction-of-the-data-restored-in-pr-108",
       "source": "2026/2026-11-30.md",
       "anchor": "topic-01-field-map-and-correction-of-the-data-restored-in-pr-108",
-      "start_line": 163,
-      "end_line": 172,
+      "start_line": 183,
+      "end_line": 192,
       "title": "Topic 0.1 field map, and correction of the data restored in PR #108",
       "entry_sha256": "371ddaa1541ee40125accc0f322d591fe456fd9a6140d346a6c93d51a4c5f44d",
       "stream": "research",
@@ -22240,8 +22325,8 @@
       "id": "2026/2026-11-30.md#wave-gt1-topic-01-energy-budget-of-the-trace-a-galaxy-writes-l1-claim",
       "source": "2026/2026-11-30.md",
       "anchor": "wave-gt1-topic-01-energy-budget-of-the-trace-a-galaxy-writes-l1-claim",
-      "start_line": 173,
-      "end_line": 182,
+      "start_line": 193,
+      "end_line": 202,
       "title": "Wave GT1 (topic 0.1): energy budget of the trace a galaxy writes (L1 claim)",
       "entry_sha256": "4bdcb4d7ab9c9b2180b6097b76875990cf444b528d9c106eb769b7b0698162d9",
       "stream": "research",
@@ -22260,8 +22345,8 @@
       "id": "2026/2026-11-30.md#wave-en1-topic-01-entropy-assumptions-that-add-a-pull-l1-claim",
       "source": "2026/2026-11-30.md",
       "anchor": "wave-en1-topic-01-entropy-assumptions-that-add-a-pull-l1-claim",
-      "start_line": 183,
-      "end_line": 192,
+      "start_line": 203,
+      "end_line": 212,
       "title": "Wave EN1 (topic 0.1): entropy assumptions that add a pull (L1 claim)",
       "entry_sha256": "52c494d4f6194dd46c0ac0236dfe6b92627bd981c0dd9fb359a289a2db6c923f",
       "stream": "research",
@@ -22280,10 +22365,10 @@
       "id": "2026/2026-11-30.md#correct-the-labels-of-the-data-restored-in-pr-108",
       "source": "2026/2026-11-30.md",
       "anchor": "correct-the-labels-of-the-data-restored-in-pr-108",
-      "start_line": 193,
-      "end_line": 201,
+      "start_line": 213,
+      "end_line": 222,
       "title": "Correct the labels of the data restored in PR #108",
-      "entry_sha256": "25a8c3d91efd2980528f790795f3d59854f4d1d32d1b090856a80e4acb20bbab",
+      "entry_sha256": "749835ea48caf9397b4d7d634e1020dfdd566889b66970a26532866681a2dd30",
       "stream": "operations",
       "areas": [
         "repo-ops"
@@ -22294,6 +22379,2966 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#agentsmd-physics-before-mathematics-commit-often-prs-rarely",
+      "source": "2026/2026-11-30.md",
+      "anchor": "agentsmd-physics-before-mathematics-commit-often-prs-rarely",
+      "start_line": 223,
+      "end_line": 232,
+      "title": "AGENTS.md: physics before mathematics; commit often, PRs rarely",
+      "entry_sha256": "2d08b2fe53ca2be1b9c78e51254d533167acf4098446138102f384669df79ab0",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#one-page-draft-of-the-main-logic",
+      "source": "2026/2026-11-30.md",
+      "anchor": "one-page-draft-of-the-main-logic",
+      "start_line": 233,
+      "end_line": 242,
+      "title": "One-page draft of the main logic",
+      "entry_sha256": "751db203d9f3d7b087c4ac3502192f76a23fb4c3e5832f23249cafb372329d6c",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#topic-01-which-premises-create-the-galaxy-rotation-problem",
+      "source": "2026/2026-11-30.md",
+      "anchor": "topic-01-which-premises-create-the-galaxy-rotation-problem",
+      "start_line": 243,
+      "end_line": 252,
+      "title": "Topic 0.1: which premises create the galaxy rotation problem",
+      "entry_sha256": "d25720816594112c65f42cc36c91634a710279fa9d79ea0733842f5480f362e7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#research-direction-page-draft-2-draft-1-was-wrong",
+      "source": "2026/2026-11-30.md",
+      "anchor": "research-direction-page-draft-2-draft-1-was-wrong",
+      "start_line": 253,
+      "end_line": 262,
+      "title": "Research direction page, draft 2 (draft 1 was wrong)",
+      "entry_sha256": "8fcd3908cfe6dd4e9db6811f035bd8febbea666926f9a4c68a82c31a9c279038",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#r1-topic-026-which-now-is-the-universe-averaged-over",
+      "source": "2026/2026-11-30.md",
+      "anchor": "r1-topic-026-which-now-is-the-universe-averaged-over",
+      "start_line": 263,
+      "end_line": 272,
+      "title": "R1 (topic 0.26): which \"now\" is the universe averaged over",
+      "entry_sha256": "8213bf4a9e1628f41d599a8d8b627459de7c0fbe2536c93642b8c09aa576a46c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-11-30.md#r3-first-part-topic-026-supernova-age-correction-and-the-delay-law",
+      "source": "2026/2026-11-30.md",
+      "anchor": "r3-first-part-topic-026-supernova-age-correction-and-the-delay-law",
+      "start_line": 273,
+      "end_line": 281,
+      "title": "R3 first part (topic 0.26): supernova age correction and the delay law",
+      "entry_sha256": "401fed83b6b7179799bd9366dfbd76f8b983d7d4268271a54b865135b0ceb6b6",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-11-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r3-second-part-topic-026-mass-step-sets-the-size-of-the-age-correction",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r3-second-part-topic-026-mass-step-sets-the-size-of-the-age-correction",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "R3 second part (topic 0.26): mass step sets the size of the age correction",
+      "entry_sha256": "c6a916b28bb5ce0a6bbfdcdc0ad0dac99dc26ea2423e25f68555da8332488cc4",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r2-topic-014-nested-systems-what-the-field-has-already-written",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r2-topic-014-nested-systems-what-the-field-has-already-written",
+      "start_line": 13,
+      "end_line": 22,
+      "title": "R2 (topic 0.14): nested systems, what the field has already written",
+      "entry_sha256": "021a0c7000c9f51c9214c1b465fca1ce750737e837b5a2eff0ef423efbbd5c36",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r2b-topic-014-how-fast-should-an-occupant-eat-its-house",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r2b-topic-014-how-fast-should-an-occupant-eat-its-house",
+      "start_line": 23,
+      "end_line": 32,
+      "title": "R2B (topic 0.14): how fast should an occupant eat its house",
+      "entry_sha256": "eda5fd8518802a4ad669d5d9c1e2cf31dcb20b7b7f8aad0a7a32870ba75df82e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r2c-topic-014-a-house-as-a-depletable-store-calculated",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r2c-topic-014-a-house-as-a-depletable-store-calculated",
+      "start_line": 33,
+      "end_line": 42,
+      "title": "R2C (topic 0.14): a house as a depletable store, calculated",
+      "entry_sha256": "a32c191eec2e4ad74a923a8d4797550455705d72586fe5131bdba0a73981a4ef",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r2d-topic-014-stale-information-about-the-house",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r2d-topic-014-stale-information-about-the-house",
+      "start_line": 43,
+      "end_line": 52,
+      "title": "R2D (topic 0.14): stale information about the house",
+      "entry_sha256": "c2d653bfceb043f3275e2839fb9c5a0e5fe5d5d777130b1d52e60beded831822",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r2-closed-status-of-r1-to-r4-written-on-the-direction-page",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r2-closed-status-of-r1-to-r4-written-on-the-direction-page",
+      "start_line": 53,
+      "end_line": 62,
+      "title": "R2 closed; status of R1 to R4 written on the direction page",
+      "entry_sha256": "03129c00fd1b692c371f9a02f35e401a601b9794853df010fd12de9a9466c824",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#topic-025-field-map-of-firms-and-banks-as-stores-that-can-run-out",
+      "source": "2026/2026-12-01.md",
+      "anchor": "topic-025-field-map-of-firms-and-banks-as-stores-that-can-run-out",
+      "start_line": 63,
+      "end_line": 72,
+      "title": "Topic 0.25: field map of firms and banks as stores that can run out",
+      "entry_sha256": "79c49a8e5a7b964674e1d22f9de230a869253e444bc27501554ab1d7b4042ba8",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#topic-025-age-of-reported-capital-at-bank-failure-exploration",
+      "source": "2026/2026-12-01.md",
+      "anchor": "topic-025-age-of-reported-capital-at-bank-failure-exploration",
+      "start_line": 73,
+      "end_line": 82,
+      "title": "Topic 0.25: age of reported capital at bank failure, exploration",
+      "entry_sha256": "984fba18f7f44279d3881db02b2beab5aebf97a2c6e67ea23beab6aca6547155",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#wave-hs1-topic-014-step-r2-a-house-that-is-itself-a-store-l1",
+      "source": "2026/2026-12-01.md",
+      "anchor": "wave-hs1-topic-014-step-r2-a-house-that-is-itself-a-store-l1",
+      "start_line": 83,
+      "end_line": 92,
+      "title": "Wave HS1 (topic 0.14, step R2): a house that is itself a store, L1",
+      "entry_sha256": "bde7f262c01022e8195d675ae6fb0e2e6863603cae4c20c5cea90054dd179c7d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r3-original-burning-by-own-clock-and-two-ways-to-die",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r3-original-burning-by-own-clock-and-two-ways-to-die",
+      "start_line": 93,
+      "end_line": 102,
+      "title": "R3 original: burning by own clock, and two ways to die",
+      "entry_sha256": "4a6b6287bb7e72cb30e8f3a2f0d434eff2c4b1a5c57c476ec11906c16e904538",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r3d-what-picks-the-edge-of-a-system",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r3d-what-picks-the-edge-of-a-system",
+      "start_line": 103,
+      "end_line": 112,
+      "title": "R3D: what picks the edge of a system",
+      "entry_sha256": "162479851c73dc00b015ac67ea7a19bb59bae02c9e7c2dae4c939f0a18331aa6",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r3e-sharing-a-store-against-fighting-over-it",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r3e-sharing-a-store-against-fighting-over-it",
+      "start_line": 113,
+      "end_line": 122,
+      "title": "R3E: sharing a store against fighting over it",
+      "entry_sha256": "ce1d87674ed2c80df73542063fbdb4d0127fa450a70c2f129034c49b80ab9428",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r3f-one-store-equation",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r3f-one-store-equation",
+      "start_line": 123,
+      "end_line": 132,
+      "title": "R3F: one store equation",
+      "entry_sha256": "c9ab24bc5917ea664a97f0a63a95c4b3d23c7c2caaaee16e1d6c83d846fcc016",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r3g-the-place-waste-goes-in-the-store-equation",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r3g-the-place-waste-goes-in-the-store-equation",
+      "start_line": 133,
+      "end_line": 142,
+      "title": "R3G: the place waste goes, in the store equation",
+      "entry_sha256": "e81ffaf8b0d4b634bfd91b7e42de67944b41c89ca252076718a15672a5128d46",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#wave-os1-topic-014-steps-r3f-and-r3g-one-store-law-l1",
+      "source": "2026/2026-12-01.md",
+      "anchor": "wave-os1-topic-014-steps-r3f-and-r3g-one-store-law-l1",
+      "start_line": 143,
+      "end_line": 152,
+      "title": "Wave OS1 (topic 0.14, steps R3F and R3G): one store law, L1",
+      "entry_sha256": "422b0ba52d5b0be9d8569f6d906f22f208f2169a6f34366d1b49ce452a959da1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r4-looking-back-at-topics-01-and-03",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r4-looking-back-at-topics-01-and-03",
+      "start_line": 153,
+      "end_line": 162,
+      "title": "R4: looking back at topics 0.1 and 0.3",
+      "entry_sha256": "ac018e18115e5d3a449b6d9d4e67d74a95dd149c2a9700e1b69900f46bf5e0b9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r1-to-r4-as-one-story",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r1-to-r4-as-one-story",
+      "start_line": 163,
+      "end_line": 172,
+      "title": "R1 to R4 as one story",
+      "entry_sha256": "0796913e9d7ce3ab85653745cb305576c7a79f7270c50678dcfb65950447d717",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r5-store-left-at-death-data-search-and-exploration",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r5-store-left-at-death-data-search-and-exploration",
+      "start_line": 173,
+      "end_line": 182,
+      "title": "R5: store left at death, data search and exploration",
+      "entry_sha256": "0be256af0e83439ef79cbc3bbb29854aa3d3b525552d83370ee3cf81a577dbd8",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#wave-os2-topic-014-step-r5-hits-that-depend-on-the-store-l1",
+      "source": "2026/2026-12-01.md",
+      "anchor": "wave-os2-topic-014-step-r5-hits-that-depend-on-the-store-l1",
+      "start_line": 183,
+      "end_line": 192,
+      "title": "Wave OS2 (topic 0.14, step R5): hits that depend on the store, L1",
+      "entry_sha256": "9fc8cb1a2eba6879acde85fa64e23f6dadd793c3eabe03d34a9491be04665608",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#wave-ps1-topics-09-and-014-the-store-a-boundary-holds-l1",
+      "source": "2026/2026-12-01.md",
+      "anchor": "wave-ps1-topics-09-and-014-the-store-a-boundary-holds-l1",
+      "start_line": 193,
+      "end_line": 202,
+      "title": "Wave PS1 (topics 0.9 and 0.14): the store a boundary holds, L1",
+      "entry_sha256": "e124ad43193d320b09f6770d9852a3c0867d03a4e83cacf4f785c049a274319f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#wave-nv1-topics-014-and-024-what-news-is-worth-to-a-store-l1",
+      "source": "2026/2026-12-01.md",
+      "anchor": "wave-nv1-topics-014-and-024-what-news-is-worth-to-a-store-l1",
+      "start_line": 203,
+      "end_line": 212,
+      "title": "Wave NV1 (topics 0.14 and 0.24): what news is worth to a store, L1",
+      "entry_sha256": "12c87da1c0a93f0667d390ba49a18a47cbda719bb22ca8bc97e8a35aa62f5bc6",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r8-data-check-for-the-expiry-of-news",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r8-data-check-for-the-expiry-of-news",
+      "start_line": 213,
+      "end_line": 222,
+      "title": "R8: data check for the expiry of news",
+      "entry_sha256": "31770b0fc8ef968064efb3f2149d661bdeaade660960da6f1dca6aab902c5679",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r9-question-brief-a-mixture-of-two-starving-types-prediction-frozen-before-data",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r9-question-brief-a-mixture-of-two-starving-types-prediction-frozen-before-data",
+      "start_line": 223,
+      "end_line": 232,
+      "title": "R9: question brief, a mixture of two starving types (prediction frozen before data)",
+      "entry_sha256": "f23c389739739a426fd25e0eb25c9e7139bacbf4cae2a5e705737ff10735c1c2",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r9-stopped-before-a-test-card",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r9-stopped-before-a-test-card",
+      "start_line": 233,
+      "end_line": 242,
+      "title": "R9 stopped before a Test Card",
+      "entry_sha256": "4e1712b74f0aa66e8cf6cf4ae8c4351bd8ea008fa6273020aaf3348af52786bc",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-01.md#r10-field-map-starving-together-against-alone",
+      "source": "2026/2026-12-01.md",
+      "anchor": "r10-field-map-starving-together-against-alone",
+      "start_line": 243,
+      "end_line": 251,
+      "title": "R10: field map, starving together against alone",
+      "entry_sha256": "aab36e8b7660ef0e8d6a90f8074ace01236b295afc48d2233a59634b681e9257",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-01",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#stop-the-starvation-card-line-review-direction",
+      "source": "2026/2026-12-02.md",
+      "anchor": "stop-the-starvation-card-line-review-direction",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Stop the starvation card line, review direction",
+      "entry_sha256": "606610c7c1651da4d305c2da4b976dd51635746e8a5ac15e89bd84aabde5d0d8",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#r11-field-map-where-the-direction-of-time-comes-from",
+      "source": "2026/2026-12-02.md",
+      "anchor": "r11-field-map-where-the-direction-of-time-comes-from",
+      "start_line": 13,
+      "end_line": 22,
+      "title": "R11: field map, where the direction of time comes from",
+      "entry_sha256": "ca8901cb980e9a470e1b8b7acab332ec1ef94c43c7e15b2c31e25963afa4c4a0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#r11-loop-checked-step-by-step",
+      "source": "2026/2026-12-02.md",
+      "anchor": "r11-loop-checked-step-by-step",
+      "start_line": 23,
+      "end_line": 32,
+      "title": "R11 loop checked step by step",
+      "entry_sha256": "b8fc0461b02f56d060cf64f8a06a2105b38adb872e91495a01e9251816cf9342",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#r11-the-trace-ceiling-from-the-store-law",
+      "source": "2026/2026-12-02.md",
+      "anchor": "r11-the-trace-ceiling-from-the-store-law",
+      "start_line": 33,
+      "end_line": 42,
+      "title": "R11: the trace ceiling from the store law",
+      "entry_sha256": "d0e94c1b43b55e123a9d0c838a3154f756f1d077c0ecb339a0ec8a04d89d7e0e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#wave-tr1-trace-store-registered-at-l1",
+      "source": "2026/2026-12-02.md",
+      "anchor": "wave-tr1-trace-store-registered-at-l1",
+      "start_line": 43,
+      "end_line": 52,
+      "title": "Wave TR1: trace store registered at L1",
+      "entry_sha256": "a6c4abf0aea8deef245648f90564298dc78e063019d129811fae65bce1467414",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#r11-the-authors-frame-means-constraints",
+      "source": "2026/2026-12-02.md",
+      "anchor": "r11-the-authors-frame-means-constraints",
+      "start_line": 53,
+      "end_line": 62,
+      "title": "R11: the author's 'frame' means constraints",
+      "entry_sha256": "c398587819b84ebfdbeb5606db4ce5675279eb1d90f5b047a309e4ba6231941c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#r11-frame-and-store-field-reading",
+      "source": "2026/2026-12-02.md",
+      "anchor": "r11-frame-and-store-field-reading",
+      "start_line": 63,
+      "end_line": 72,
+      "title": "R11: frame and store, field reading",
+      "entry_sha256": "674c84643e2b98f7a67ec8d9e45e2e6ce46b8117294530eb03e21267528fa009",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#wave-fr1-the-store-a-frame-counts-registered-at-l1",
+      "source": "2026/2026-12-02.md",
+      "anchor": "wave-fr1-the-store-a-frame-counts-registered-at-l1",
+      "start_line": 73,
+      "end_line": 82,
+      "title": "Wave FR1: the store a frame counts, registered at L1",
+      "entry_sha256": "9d72850413a4f2b083917537779c6028e64ef861847d832901d1062bd3eb0bfe",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#wave-hr1-knowledge-two-things-share-can-run-heat-backwards-registered-at-l1",
+      "source": "2026/2026-12-02.md",
+      "anchor": "wave-hr1-knowledge-two-things-share-can-run-heat-backwards-registered-at-l1",
+      "start_line": 83,
+      "end_line": 92,
+      "title": "Wave HR1: knowledge two things share can run heat backwards, registered at L1",
+      "entry_sha256": "52ff5c3a07678adaa7cf5560ccafa4acc2a9521eb0de8af87dd5dd25fc0871df",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#wave-mb1-when-motion-turns-into-burning-registered-at-l1",
+      "source": "2026/2026-12-02.md",
+      "anchor": "wave-mb1-when-motion-turns-into-burning-registered-at-l1",
+      "start_line": 93,
+      "end_line": 102,
+      "title": "Wave MB1: when motion turns into burning, registered at L1",
+      "entry_sha256": "e50a85eb235bf2704db1c479ba92fdc82d58b86de81bc55336a2de68bcf4385f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#theory-problem-2-what-behaviour-resource-and-balance-measure",
+      "source": "2026/2026-12-02.md",
+      "anchor": "theory-problem-2-what-behaviour-resource-and-balance-measure",
+      "start_line": 103,
+      "end_line": 112,
+      "title": "Theory problem 2: what behaviour, resource and balance measure",
+      "entry_sha256": "c253ec0dcba232e592a247bd1a7256a970d2bfbd956ff000815dc4ee6141e8c3",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#wave-hb1-when-a-new-house-is-born-registered-at-l1",
+      "source": "2026/2026-12-02.md",
+      "anchor": "wave-hb1-when-a-new-house-is-born-registered-at-l1",
+      "start_line": 113,
+      "end_line": 122,
+      "title": "Wave HB1: when a new house is born, registered at L1",
+      "entry_sha256": "a60444b9fae5b1a79394bdbe288a561a16cf6b5e95b877545dc3a504ee336c3b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#reading-r14-horizon-capacity-and-the-size-of-the-vacuum-energy-theory-problem-4",
+      "source": "2026/2026-12-02.md",
+      "anchor": "reading-r14-horizon-capacity-and-the-size-of-the-vacuum-energy-theory-problem-4",
+      "start_line": 123,
+      "end_line": 132,
+      "title": "Reading R14: horizon capacity and the size of the vacuum energy (theory problem 4)",
+      "entry_sha256": "85d3cad06a07cf73d7ecc90b93986874e2ba1a39e6a2bb570269b6dca1e7cf56",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#author-choice-the-capacity-horizon-is-the-edge-of-what-can-be-seen",
+      "source": "2026/2026-12-02.md",
+      "anchor": "author-choice-the-capacity-horizon-is-the-edge-of-what-can-be-seen",
+      "start_line": 133,
+      "end_line": 142,
+      "title": "Author choice: the capacity horizon is the edge of what can be seen",
+      "entry_sha256": "4ef99495e39ea070ea8f047006199f3278f99d3d786ed7be5b29d54e91170ac4",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#wave-hc1-the-horizon-fixes-the-holographic-constant-c--1-registered-at-l1",
+      "source": "2026/2026-12-02.md",
+      "anchor": "wave-hc1-the-horizon-fixes-the-holographic-constant-c--1-registered-at-l1",
+      "start_line": 143,
+      "end_line": 152,
+      "title": "Wave HC1: the horizon fixes the holographic constant c = 1, registered at L1",
+      "entry_sha256": "cbabe3b1666acc5ca3902b518b4608438f3935d119d26b770f2bdb54efe406cb",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#reading-which-energy-the-no-collapse-bound-counts-hc1-weak-point",
+      "source": "2026/2026-12-02.md",
+      "anchor": "reading-which-energy-the-no-collapse-bound-counts-hc1-weak-point",
+      "start_line": 153,
+      "end_line": 162,
+      "title": "Reading: which energy the no-collapse bound counts (HC1 weak point)",
+      "entry_sha256": "eee5e693836d68f4a259f177fbc6addd9e0239120d8ba1a2616e7b690bc1a9c6",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#author-confirmed-horizon-capacity-belongs-to-space-of-kind-1-matter-is-kind-2",
+      "source": "2026/2026-12-02.md",
+      "anchor": "author-confirmed-horizon-capacity-belongs-to-space-of-kind-1-matter-is-kind-2",
+      "start_line": 163,
+      "end_line": 172,
+      "title": "Author confirmed: horizon capacity belongs to space of kind 1, matter is kind 2",
+      "entry_sha256": "5a1271912687637edf3f90235ccc68d947c10e45f65dc2e0a90b641ddd0b8bbb",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#field-map-the-c--1-prediction-against-published-data-theory-problem-5",
+      "source": "2026/2026-12-02.md",
+      "anchor": "field-map-the-c--1-prediction-against-published-data-theory-problem-5",
+      "start_line": 173,
+      "end_line": 182,
+      "title": "Field map: the c = 1 prediction against published data (theory problem 5)",
+      "entry_sha256": "395cb8c0678daad5094aa93f2d1b753dffd48a9fe453157e697c87a8f445d724",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#test-card-t044-drafted-holographic-dark-energy-at-c--1-against-bao-sn-and-cmb-priors",
+      "source": "2026/2026-12-02.md",
+      "anchor": "test-card-t044-drafted-holographic-dark-energy-at-c--1-against-bao-sn-and-cmb-priors",
+      "start_line": 183,
+      "end_line": 192,
+      "title": "Test Card T044 drafted: holographic dark energy at c = 1 against BAO, SN and CMB priors",
+      "entry_sha256": "f4126e269bf79cdbaec1e06baef47f4dea3b10d5fe6b3bf229bf0c7c166390ff",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#test-card-t044-run-and-recorded-holographic-dark-energy-at-c--1-is-failed",
+      "source": "2026/2026-12-02.md",
+      "anchor": "test-card-t044-run-and-recorded-holographic-dark-energy-at-c--1-is-failed",
+      "start_line": 193,
+      "end_line": 202,
+      "title": "Test Card T044 run and recorded: holographic dark energy at c = 1 is FAILED",
+      "entry_sha256": "34908d2c6df3c02b03f9b1a200a1193b37ad065428d45646bc5295d94ca34f2f",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#reading-why-holographic-dark-energy-fails-the-cmb",
+      "source": "2026/2026-12-02.md",
+      "anchor": "reading-why-holographic-dark-energy-fails-the-cmb",
+      "start_line": 203,
+      "end_line": 212,
+      "title": "Reading: why holographic dark energy fails the CMB",
+      "entry_sha256": "a4ac820033587028494f7d7d72a74ad3e237d0ad073ac6d7bf32c2e1f8c3aa7b",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#split-of-the-t044-dchi2--112-sandbox-diagnostic",
+      "source": "2026/2026-12-02.md",
+      "anchor": "split-of-the-t044-dchi2--112-sandbox-diagnostic",
+      "start_line": 213,
+      "end_line": 222,
+      "title": "Split of the T044 dchi2 = 112 (sandbox diagnostic)",
+      "entry_sha256": "86e561dd1c7d4bf65d8918d212f5efc86221ca9008029f4838188aee420cbd5d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#reading-capacity-fills-up-and-the-fields-answers-to-why-now",
+      "source": "2026/2026-12-02.md",
+      "anchor": "reading-capacity-fills-up-and-the-fields-answers-to-why-now",
+      "start_line": 223,
+      "end_line": 232,
+      "title": "Reading: capacity fills up, and the field's answers to \"why now\"",
+      "entry_sha256": "4484adedc328929cf6fa90b8d6546d8a8c733c226e3c5b2ef1b57bdb1925e5d1",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#author-choice-one-universe-only",
+      "source": "2026/2026-12-02.md",
+      "anchor": "author-choice-one-universe-only",
+      "start_line": 233,
+      "end_line": 242,
+      "title": "Author choice: one universe only",
+      "entry_sha256": "6ff65b28afd882eb992d2d18be742690747dea6df832c955b495a1fdd68b6eac",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#reading-padmanabhans-mode-count-and-holographic-equipartition",
+      "source": "2026/2026-12-02.md",
+      "anchor": "reading-padmanabhans-mode-count-and-holographic-equipartition",
+      "start_line": 243,
+      "end_line": 252,
+      "title": "Reading: Padmanabhan's mode count and holographic equipartition",
+      "entry_sha256": "7db92791816a2c48d9473ad9b82ca84d7193ca38e029c09c0062812a65356743",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-02.md#wave-mc1-padmanabhans-mode-count-at-the-authors-horizon-l1",
+      "source": "2026/2026-12-02.md",
+      "anchor": "wave-mc1-padmanabhans-mode-count-at-the-authors-horizon-l1",
+      "start_line": 253,
+      "end_line": 261,
+      "title": "Wave MC1: Padmanabhan's mode count at the author's horizon (L1)",
+      "entry_sha256": "4174cb18eba9977a79c93fabf1791f94559b2bb36e03c0caf8ad6dc9037181f4",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#r15-field-map-of-the-cosmic-dipole-topic-026",
+      "source": "2026/2026-12-03.md",
+      "anchor": "r15-field-map-of-the-cosmic-dipole-topic-026",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "R15: field map of the cosmic dipole (topic 0.26)",
+      "entry_sha256": "76de98ac421e24c430f9075285032292d025213971f7157696dea6edd217fc07",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#stress-18-meeting-limits-like-hc1-topic-023-problem-5",
+      "source": "2026/2026-12-03.md",
+      "anchor": "stress-18-meeting-limits-like-hc1-topic-023-problem-5",
+      "start_line": 13,
+      "end_line": 22,
+      "title": "Stress 18: meeting limits like HC1 (topic 0.23, problem 5)",
+      "entry_sha256": "7bf0f68104822bed8ace7193655537818956eb063439506e802ab678688719ab",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#field-map-house-threshold-gamma--12-across-scales-topic-014-problem-5",
+      "source": "2026/2026-12-03.md",
+      "anchor": "field-map-house-threshold-gamma--12-across-scales-topic-014-problem-5",
+      "start_line": 23,
+      "end_line": 32,
+      "title": "Field map: house threshold gamma = 1/2 across scales (topic 0.14, problem 5)",
+      "entry_sha256": "bdfd267b26954372c8d7bc1172f08c3720b3e2fea8cb07c8a7bb802a03f78f04",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#field-map-addendum-one-more-search-for-the-gamma-threshold-topic-014",
+      "source": "2026/2026-12-03.md",
+      "anchor": "field-map-addendum-one-more-search-for-the-gamma-threshold-topic-014",
+      "start_line": 33,
+      "end_line": 42,
+      "title": "Field map addendum: one more search for the gamma threshold (topic 0.14)",
+      "entry_sha256": "0f52d429872e460836b010b264a204a300afe659fd512e27cca2491481cab3ad",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#gamma-line-closed-topic-014-problem-5",
+      "source": "2026/2026-12-03.md",
+      "anchor": "gamma-line-closed-topic-014-problem-5",
+      "start_line": 43,
+      "end_line": 52,
+      "title": "Gamma line closed (topic 0.14, problem 5)",
+      "entry_sha256": "4e5d743e9c25415d07b51a159d8c37440a980e580d469268a9913b42088521d6",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#problem-5-parked",
+      "source": "2026/2026-12-03.md",
+      "anchor": "problem-5-parked",
+      "start_line": 53,
+      "end_line": 62,
+      "title": "Problem 5 parked",
+      "entry_sha256": "68978673e5f54d38ccbf7154e00aa337d1428fb5ab72f49229b34b9ab81b2459",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#field-map-maxep-dispute-topic-010",
+      "source": "2026/2026-12-03.md",
+      "anchor": "field-map-maxep-dispute-topic-010",
+      "start_line": 63,
+      "end_line": 72,
+      "title": "Field map: MaxEP dispute (topic 0.10)",
+      "entry_sha256": "cdfde2422390fa3c8a0f6a794a5da9fdefb316da68d9170b4923bb026250b058",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#wave-wp1-openness-ceiling-vs-two-box-work-peak-topic-010",
+      "source": "2026/2026-12-03.md",
+      "anchor": "wave-wp1-openness-ceiling-vs-two-box-work-peak-topic-010",
+      "start_line": 73,
+      "end_line": 82,
+      "title": "Wave WP1: openness ceiling vs two-box work peak (topic 0.10)",
+      "entry_sha256": "955061b6c6388ba1f05f873c17876bda7872fc3095a3f3ef7376242460f26168",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#field-map-hubble-tension-topic-03",
+      "source": "2026/2026-12-03.md",
+      "anchor": "field-map-hubble-tension-topic-03",
+      "start_line": 83,
+      "end_line": 92,
+      "title": "Field map: Hubble tension (topic 0.3)",
+      "entry_sha256": "93a150253084c693a09322b9e90e63ac37e6367456bd3572e3945b36bfd0cc00",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#wave-qh1-one-psi-for-two-roles-topic-03",
+      "source": "2026/2026-12-03.md",
+      "anchor": "wave-qh1-one-psi-for-two-roles-topic-03",
+      "start_line": 93,
+      "end_line": 102,
+      "title": "Wave QH1: one psi for two roles (topic 0.3)",
+      "entry_sha256": "30131a0d9d8fbfd7c3d226a029db17e5da7fcee5b1517e94794800ea535db2e2",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#wave-qh2-one-psi-window-vs-cmb-angle-topic-03",
+      "source": "2026/2026-12-03.md",
+      "anchor": "wave-qh2-one-psi-window-vs-cmb-angle-topic-03",
+      "start_line": 103,
+      "end_line": 112,
+      "title": "Wave QH2: one-psi window vs CMB angle (topic 0.3)",
+      "entry_sha256": "9b9bbcdd6ab500640eb4b94cb04241e38a7f26df211b8c20d0724f1410b92680",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#wave-qh3-negative-xi_c-early-gravity-vs-bbn-and-the-cmb-angle-topic-03",
+      "source": "2026/2026-12-03.md",
+      "anchor": "wave-qh3-negative-xi_c-early-gravity-vs-bbn-and-the-cmb-angle-topic-03",
+      "start_line": 113,
+      "end_line": 122,
+      "title": "Wave QH3: negative xi_c, early gravity vs BBN and the CMB angle (topic 0.3)",
+      "entry_sha256": "79bbd0a3d76e51e5c5c94bd3d9375e7872171f5feaadb517c1b2637b01abf0e9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#t046-question-brief-negative-xi_c-vs-cmb--bao-stops-at-b1b3-topic-03",
+      "source": "2026/2026-12-03.md",
+      "anchor": "t046-question-brief-negative-xi_c-vs-cmb--bao-stops-at-b1b3-topic-03",
+      "start_line": 123,
+      "end_line": 132,
+      "title": "T046 question brief: negative xi_c vs CMB + BAO stops at B1/B3 (topic 0.3)",
+      "entry_sha256": "a526ed54873b7cc83a16b10daad14880c4e019f742a06f37ceff07d19f8bd2b1",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#wave-sc1-curvature-screening-of-psi-in-the-sun-topic-03",
+      "source": "2026/2026-12-03.md",
+      "anchor": "wave-sc1-curvature-screening-of-psi-in-the-sun-topic-03",
+      "start_line": 133,
+      "end_line": 142,
+      "title": "Wave SC1: curvature screening of psi in the Sun (topic 0.3)",
+      "entry_sha256": "875910fd08ea357205e51a7538c169ec57edc61f8c8bcaf66e2db48fe66c847d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#wave-sy1-symmetron-screening-from-uets-own-potential-topic-03",
+      "source": "2026/2026-12-03.md",
+      "anchor": "wave-sy1-symmetron-screening-from-uets-own-potential-topic-03",
+      "start_line": 143,
+      "end_line": 152,
+      "title": "Wave SY1: symmetron screening from UET's own potential (topic 0.3)",
+      "entry_sha256": "364b977cba2b4da514a9e2de2c2f10e84edd9e5941d97189815e74821b6863c7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#reading-holographic-equipartition-at-the-authors-horizon-topic-026",
+      "source": "2026/2026-12-03.md",
+      "anchor": "reading-holographic-equipartition-at-the-authors-horizon-topic-026",
+      "start_line": 153,
+      "end_line": 162,
+      "title": "Reading: holographic equipartition at the author's horizon (topic 0.26)",
+      "entry_sha256": "6e68c85e252b9635ed96266615e7005d81dccaabc27467b1f85f0e329870b204",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#wave-ce1-the-authors-horizon-as-a-ceiling-topic-026",
+      "source": "2026/2026-12-03.md",
+      "anchor": "wave-ce1-the-authors-horizon-as-a-ceiling-topic-026",
+      "start_line": 163,
+      "end_line": 172,
+      "title": "Wave CE1: the author's horizon as a ceiling (topic 0.26)",
+      "entry_sha256": "2f5dfbe5a82941da8c25f6df87b4e73d275dc4590c0246c01043667accf0ea08",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-03.md#wave-cf1-uets-own-thawing-psi-under-the-horizon-ceiling-topic-026",
+      "source": "2026/2026-12-03.md",
+      "anchor": "wave-cf1-uets-own-thawing-psi-under-the-horizon-ceiling-topic-026",
+      "start_line": 173,
+      "end_line": 181,
+      "title": "Wave CF1: UET's own thawing psi under the horizon ceiling (topic 0.26)",
+      "entry_sha256": "dd5a0120cdc1508f6614128bd7c000b02e4c5e2d5f9b166a9bc140a10cdce6ce",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-03",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#author-answer-rolling-psi-is-kind-2-topic-026",
+      "source": "2026/2026-12-04.md",
+      "anchor": "author-answer-rolling-psi-is-kind-2-topic-026",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Author answer: rolling psi is kind 2 (topic 0.26)",
+      "entry_sha256": "896650d104d9669c97a9b13523bf20089c67c8a1b41bf81026696544a60e463b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#author-answer-horizon-capacity-fixed-before-mass-topic-026",
+      "source": "2026/2026-12-04.md",
+      "anchor": "author-answer-horizon-capacity-fixed-before-mass-topic-026",
+      "start_line": 13,
+      "end_line": 22,
+      "title": "Author answer: horizon capacity fixed before mass (topic 0.26)",
+      "entry_sha256": "febeaddb7db7c1d30eedf48b4f3578daaddca186d9ed79419ae2e78fee64c3f3",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#reading-laws-that-give-lambda-from-empty-space-topic-026",
+      "source": "2026/2026-12-04.md",
+      "anchor": "reading-laws-that-give-lambda-from-empty-space-topic-026",
+      "start_line": 23,
+      "end_line": 32,
+      "title": "Reading: laws that give Lambda from empty space (topic 0.26)",
+      "entry_sha256": "501de9a1acaccbc31edd9a4390c3d5eb9421bacd6e4d4b30d54ecec24fb5a4ee",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#author-answer-space-starts-as-one-planck-sphere-topic-026",
+      "source": "2026/2026-12-04.md",
+      "anchor": "author-answer-space-starts-as-one-planck-sphere-topic-026",
+      "start_line": 33,
+      "end_line": 42,
+      "title": "Author answer: space starts as one Planck sphere (topic 0.26)",
+      "entry_sha256": "6179a4ecd39b36fc907831dcf0216c231f39f7c5cb88eb4873125af603954d16",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#author-answer-4-pi-seed-at-the-hubble-radius-topic-026",
+      "source": "2026/2026-12-04.md",
+      "anchor": "author-answer-4-pi-seed-at-the-hubble-radius-topic-026",
+      "start_line": 43,
+      "end_line": 52,
+      "title": "Author answer: 4 pi seed at the Hubble radius (topic 0.26)",
+      "entry_sha256": "55ac181d4138a02d9e54ba76fb95e82a9a4a168b99de14baf5c9f68956ca9dc9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#wave-sc1-the-one-planck-sphere-seed-sets-the-inflation-scale-topic-026",
+      "source": "2026/2026-12-04.md",
+      "anchor": "wave-sc1-the-one-planck-sphere-seed-sets-the-inflation-scale-topic-026",
+      "start_line": 53,
+      "end_line": 62,
+      "title": "Wave SC1: the one-Planck-sphere seed sets the inflation scale (topic 0.26)",
+      "entry_sha256": "d01ea86e3ebc3c14bc4eea8e2073dccbf1babf9cffbf9a38dc6e9935c1024522",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#big-picture-after-the-lambda-line-core",
+      "source": "2026/2026-12-04.md",
+      "anchor": "big-picture-after-the-lambda-line-core",
+      "start_line": 63,
+      "end_line": 72,
+      "title": "Big picture after the Lambda line (core)",
+      "entry_sha256": "ebc06e0e660adebf4a04931617183baf25436a18ae110eaaf0bd77e45cadd400",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#lambda-line-closed-topic-026",
+      "source": "2026/2026-12-04.md",
+      "anchor": "lambda-line-closed-topic-026",
+      "start_line": 73,
+      "end_line": 82,
+      "title": "Lambda line closed (topic 0.26)",
+      "entry_sha256": "418f09ed7be414be2f2fbc9639fc752ec76224152b30928b49046470272a1efe",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#m-sigma-field-map-topic-02",
+      "source": "2026/2026-12-04.md",
+      "anchor": "m-sigma-field-map-topic-02",
+      "start_line": 83,
+      "end_line": 92,
+      "title": "M-sigma field map (topic 0.2)",
+      "entry_sha256": "78de90a311eb1a91b44faf3fbeb6317e9662691b20f0fa96ef333ee8ce97df8c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#wave-ms1-hole-wind-and-m_sigma-topic-02",
+      "source": "2026/2026-12-04.md",
+      "anchor": "wave-ms1-hole-wind-and-m_sigma-topic-02",
+      "start_line": 93,
+      "end_line": 102,
+      "title": "Wave MS1: hole wind and M_sigma (topic 0.2)",
+      "entry_sha256": "d36da3e1ccd9654d1b883c355d1de177ba131e38e1cdfa8ce6e7034994f57d87",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#wave-wc1-where-the-holes-wind-is-burned-topic-02",
+      "source": "2026/2026-12-04.md",
+      "anchor": "wave-wc1-where-the-holes-wind-is-burned-topic-02",
+      "start_line": 103,
+      "end_line": 112,
+      "title": "Wave WC1: where the hole's wind is burned (topic 0.2)",
+      "entry_sha256": "411db9ea4a659cb5c8c1d192fd9a2c804f44bec1257b9d2da1040ef1a3501082",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#electron-heating-field-map-topic-02",
+      "source": "2026/2026-12-04.md",
+      "anchor": "electron-heating-field-map-topic-02",
+      "start_line": 113,
+      "end_line": 122,
+      "title": "Electron heating field map (topic 0.2)",
+      "entry_sha256": "646c5bf41bdd9077de19334d2dd8fcec4f83d15aacc4132886eb9a490bdaeb88",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#wave-wc2-proton-electron-coupling-of-the-holes-wind-topic-02",
+      "source": "2026/2026-12-04.md",
+      "anchor": "wave-wc2-proton-electron-coupling-of-the-holes-wind-topic-02",
+      "start_line": 123,
+      "end_line": 132,
+      "title": "Wave WC2: proton-electron coupling of the hole's wind (topic 0.2)",
+      "entry_sha256": "2f72c981046915b355668d97b697cd2fd58815349c1f5a880a3efc79bcecdf09",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-04.md#wind-magnetic-field-map-topic-02",
+      "source": "2026/2026-12-04.md",
+      "anchor": "wind-magnetic-field-map-topic-02",
+      "start_line": 133,
+      "end_line": 141,
+      "title": "Wind magnetic field map (topic 0.2)",
+      "entry_sha256": "0a88661df476138cafa860d41b7cf3f0876163ff3802928c53a4aa3f6a0acd93",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-04",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#wave-wm1-magnetization-of-the-holes-wind-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "wave-wm1-magnetization-of-the-holes-wind-topic-02",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Wave WM1: magnetization of the hole's wind (topic 0.2)",
+      "entry_sha256": "8b31681209e55ae11c72c351653fd2d7a234be823693ed11b7844bc5dfbd9604",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#wave-wd1-field-dissipation-in-the-holes-magnetic-wind-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "wave-wd1-field-dissipation-in-the-holes-magnetic-wind-topic-02",
+      "start_line": 13,
+      "end_line": 22,
+      "title": "Wave WD1: field dissipation in the hole's magnetic wind (topic 0.2)",
+      "entry_sha256": "50869da63e4fb6ff0380911ee1ac3e6eccb4931cf22e7d5fd95e2c612cea2e73",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#wave-wh1-proton-heat-of-the-dissipated-magnetic-wind-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "wave-wh1-proton-heat-of-the-dissipated-magnetic-wind-topic-02",
+      "start_line": 23,
+      "end_line": 32,
+      "title": "Wave WH1: proton heat of the dissipated magnetic wind (topic 0.2)",
+      "entry_sha256": "0b2bfb3cbcf8c169c631fd300df755599f62882934a2e1e52a83fb47e54457b8",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#field-map-measured-e-p-coupling-behind-collisionless-shocks-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "field-map-measured-e-p-coupling-behind-collisionless-shocks-topic-02",
+      "start_line": 33,
+      "end_line": 42,
+      "title": "Field map: measured e-p coupling behind collisionless shocks (topic 0.2)",
+      "entry_sha256": "8ec21a947ae77296cc7191267da9f5837699a109a91584388db49037f9b639c6",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#wave-zr1-zhang-resonance-check-at-the-holes-reverse-shock-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "wave-zr1-zhang-resonance-check-at-the-holes-reverse-shock-topic-02",
+      "start_line": 43,
+      "end_line": 52,
+      "title": "Wave ZR1: Zhang resonance check at the hole's reverse shock (topic 0.2)",
+      "entry_sha256": "e2f924548a3828fee6809a9db277241e0a4604c397a76adabeb8f9ad0a7592d3",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#field-map-electron-heating-at-fast-perpendicular-shocks-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "field-map-electron-heating-at-fast-perpendicular-shocks-topic-02",
+      "start_line": 53,
+      "end_line": 62,
+      "title": "Field map: electron heating at fast perpendicular shocks (topic 0.2)",
+      "entry_sha256": "c184dacc28bfcd421e071c46fbd12fefd68fc3f6e20cfce8c5640411df6e53d4",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#zr1-burned-share-at-the-pic-electron-share-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "zr1-burned-share-at-the-pic-electron-share-topic-02",
+      "start_line": 63,
+      "end_line": 72,
+      "title": "ZR1 burned share at the PIC electron share (topic 0.2)",
+      "entry_sha256": "89e40dbe65b96f918cc1464ab10933d8fc8b524caefa514c6b0727c587ddc579",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#question-brief-m-sigma-to-data-verdict-no-card-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "question-brief-m-sigma-to-data-verdict-no-card-topic-02",
+      "start_line": 73,
+      "end_line": 82,
+      "title": "Question brief: M-sigma to data, verdict no card (topic 0.2)",
+      "entry_sha256": "ecf1253f9b7d1c909bbfc13448186a7e8728c044b2d88e09ec9769dd22490113",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#field-note-m-sigma-threshold-for-an-uncooled-wind-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "field-note-m-sigma-threshold-for-an-uncooled-wind-topic-02",
+      "start_line": 83,
+      "end_line": 92,
+      "title": "Field note: M-sigma threshold for an uncooled wind (topic 0.2)",
+      "entry_sha256": "d8cc59e78b3ae98f217d3c7d662c918be5354de7606aa22a06e486fc3b88717d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#wave-th1-hole-mass-threshold-with-the-chains-own-burned-share-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "wave-th1-hole-mass-threshold-with-the-chains-own-burned-share-topic-02",
+      "start_line": 93,
+      "end_line": 102,
+      "title": "Wave TH1: hole-mass threshold with the chain's own burned share (topic 0.2)",
+      "entry_sha256": "385870ee7aa1b6e8e3642757fd16b6245fd13e50d266687218c17a04a977688c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#wave-lk1-leaking-hot-bubble-and-the-hole-mass-threshold-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "wave-lk1-leaking-hot-bubble-and-the-hole-mass-threshold-topic-02",
+      "start_line": 103,
+      "end_line": 112,
+      "title": "Wave LK1: leaking hot bubble and the hole-mass threshold (topic 0.2)",
+      "entry_sha256": "d9eb6d2aff15fcc12079e6e6d7bf9da5e3268d70733986fbd7f725ea181c1c03",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-05.md#field-map-outflow-opening-angles-for-lk1-topic-02",
+      "source": "2026/2026-12-05.md",
+      "anchor": "field-map-outflow-opening-angles-for-lk1-topic-02",
+      "start_line": 113,
+      "end_line": 121,
+      "title": "Field map: outflow opening angles for LK1 (topic 0.2)",
+      "entry_sha256": "1dbbfc49070c6686691ae3301747c5f6a5cd3b0bb73ece596475d5428e6f79c3",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-05",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-06.md#check-zr1-burned-zone-against-fgq-2012-topic-02",
+      "source": "2026/2026-12-06.md",
+      "anchor": "check-zr1-burned-zone-against-fgq-2012-topic-02",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Check: ZR1 burned zone against FGQ 2012 (topic 0.2)",
+      "entry_sha256": "5bb83ef014b02b23498b48d202b9681cec088247726c276939fe23c161054329",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-06",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-06.md#wave-ss1-hole-threshold-with-the-shells-own-speed-topic-02",
+      "source": "2026/2026-12-06.md",
+      "anchor": "wave-ss1-hole-threshold-with-the-shells-own-speed-topic-02",
+      "start_line": 13,
+      "end_line": 22,
+      "title": "Wave SS1: hole threshold with the shell's own speed (topic 0.2)",
+      "entry_sha256": "bffa4c8d1c41dd7362aafe98cbdbaab7c7a93039e86490af6bc44b2aa4225650",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-06",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-06.md#close-topic-02-m-sigma-line-author-decision",
+      "source": "2026/2026-12-06.md",
+      "anchor": "close-topic-02-m-sigma-line-author-decision",
+      "start_line": 23,
+      "end_line": 32,
+      "title": "Close topic 0.2 M-sigma line (author decision)",
+      "entry_sha256": "0ca18b85bc74082591a9d6baeae11a0d29e1a2c7c413e05f8683f0b672ed3519",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-06",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-06.md#ci-fix-ss1-monotonic-test-tolerance",
+      "source": "2026/2026-12-06.md",
+      "anchor": "ci-fix-ss1-monotonic-test-tolerance",
+      "start_line": 33,
+      "end_line": 42,
+      "title": "CI fix: SS1 monotonic test tolerance",
+      "entry_sha256": "6562dfc7cbf37725892f6c19e73ca7926bc43642cfb1563577cc33dbc0f925ec",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-06",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-field-map-black-hole-jets-and-cluster-heating",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-field-map-black-hole-jets-and-cluster-heating",
+      "start_line": 3,
+      "end_line": 13,
+      "title": "Topic 0.2 field map: black hole jets and cluster heating",
+      "entry_sha256": "39879b7fb377bf57c229e4308b4b3050e043981a16ae0b8cc573279318fd0a78",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-jl1-spin-store-lifetime-of-a-jet",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-jl1-spin-store-lifetime-of-a-jet",
+      "start_line": 14,
+      "end_line": 24,
+      "title": "Topic 0.2 wave JL1: spin-store lifetime of a jet",
+      "entry_sha256": "b1b8215438e97bb93bdf591f78f18e165dd6cb9716554e96f71af5a11b8b9b57",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-eh1-bubble-heating-profile",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-eh1-bubble-heating-profile",
+      "start_line": 25,
+      "end_line": 35,
+      "title": "Topic 0.2 wave EH1: bubble heating profile",
+      "entry_sha256": "5b62caae1558119333139c176c824fe188f70fcf4ea38784bc5c164494bad7d9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-question-brief-bubble-only-balance-in-real-clusters",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-question-brief-bubble-only-balance-in-real-clusters",
+      "start_line": 36,
+      "end_line": 46,
+      "title": "Topic 0.2 question brief: bubble-only balance in real clusters",
+      "entry_sha256": "ad27d034ca2b8148d9363ac4641a737b9190d359332a22189dedde252596aaf1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-data-intake-rafferty-2006-cavity-tables",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-data-intake-rafferty-2006-cavity-tables",
+      "start_line": 47,
+      "end_line": 57,
+      "title": "Topic 0.2 data intake: Rafferty 2006 cavity tables",
+      "entry_sha256": "32526488087e28040c8bc1c7ffae6154f600cc58f13d1cd0336ab8a71f0f15e3",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-test-card-t045-drafted-bubble-only-balance",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-test-card-t045-drafted-bubble-only-balance",
+      "start_line": 58,
+      "end_line": 68,
+      "title": "Topic 0.2 Test Card T045 drafted (bubble-only balance)",
+      "entry_sha256": "03f244e50b0feaed7afbe332df4ab716a24e4be380451f6caf67539db9d75d4f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-test-card-t045-approved-run-once-pass",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-test-card-t045-approved-run-once-pass",
+      "start_line": 69,
+      "end_line": 79,
+      "title": "Topic 0.2 Test Card T045 approved, run once: PASS",
+      "entry_sha256": "48a0da948e4eef93b8bdf12b45f194d52e1904b05840ebacb48cb9bbfcb90c7b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-c_bubble_only_balance-approved-at-l2",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-c_bubble_only_balance-approved-at-l2",
+      "start_line": 80,
+      "end_line": 90,
+      "title": "Topic 0.2 C_BUBBLE_ONLY_BALANCE approved at L2",
+      "entry_sha256": "2df5868f141aee9d732cc656ab66cfefbead2918d91521cc2798502b37f2093b",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-jf1-hot-bondi-feeding-vs-measured-jet-power",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-jf1-hot-bondi-feeding-vs-measured-jet-power",
+      "start_line": 91,
+      "end_line": 101,
+      "title": "Topic 0.2 wave JF1: hot (Bondi) feeding vs measured jet power",
+      "entry_sha256": "f1c8f8c74a2cf64501d70b1199fcc43faa05d3e9cb69bd0b1bb9fc189a2ab896",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-pt1-blob-condensation-threshold-t_coolt_ff",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-pt1-blob-condensation-threshold-t_coolt_ff",
+      "start_line": 102,
+      "end_line": 112,
+      "title": "Topic 0.2 wave PT1: blob condensation threshold t_cool/t_ff",
+      "entry_sha256": "64d7cd38b2f12d913edeac62c62600f0deed8d6d8384739ec7d5b951f9006e27",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-cf1-cold-feeding-fraction-of-the-cooling-gas",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-cf1-cold-feeding-fraction-of-the-cooling-gas",
+      "start_line": 113,
+      "end_line": 123,
+      "title": "Topic 0.2 wave CF1: cold-feeding fraction of the cooling gas",
+      "entry_sha256": "ccb02547f4a77168eb102c3fdf37a12eda3e88dbe687a1c87f4ae998ce6a3d5c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-cd1-cloud-delivery-to-the-hole",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-cd1-cloud-delivery-to-the-hole",
+      "start_line": 124,
+      "end_line": 134,
+      "title": "Topic 0.2 wave CD1: cloud delivery to the hole",
+      "entry_sha256": "4899ee0c9abf848829783e27eb685dd77ab47dfe6208fb6519fd73e4685d58a0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-ls1-disc-ceiling-for-the-last-50-pc",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-ls1-disc-ceiling-for-the-last-50-pc",
+      "start_line": 135,
+      "end_line": 145,
+      "title": "Topic 0.2 wave LS1: disc ceiling for the last 50 pc",
+      "entry_sha256": "69fced6a6e1fb136379e264345b0cc0c3d9de5eac9fcff5bfcd94b3fbb4a189d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-pb1-per-system-jet-budget",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-pb1-per-system-jet-budget",
+      "start_line": 146,
+      "end_line": 156,
+      "title": "Topic 0.2 wave PB1: per-system jet budget",
+      "entry_sha256": "b1fb9d3504a363c361b158e1f09752ecc192a9d1f8b292366d411632528c48ff",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-de1-nuclear-light-per-feeding-scenario",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-de1-nuclear-light-per-feeding-scenario",
+      "start_line": 157,
+      "end_line": 167,
+      "title": "Topic 0.2 wave DE1: nuclear light per feeding scenario",
+      "entry_sha256": "7ca6e5f4988569b942ed2c7969451d8ebe4c5d9d5a27ad8c9c0f0e8abfb95036",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-de1-question-brief-nuclei-of-the-spin-store-pair",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-de1-question-brief-nuclei-of-the-spin-store-pair",
+      "start_line": 168,
+      "end_line": 178,
+      "title": "Topic 0.2 DE1 question brief: nuclei of the spin-store pair",
+      "entry_sha256": "70e7efd6e7fd78bc8ad999dfb16ce569bc75c883cff49849a6aea0e89358825a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-test-card-t046-drafted-spin-store-pair-nuclei",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-test-card-t046-drafted-spin-store-pair-nuclei",
+      "start_line": 179,
+      "end_line": 189,
+      "title": "Topic 0.2 Test Card T046 drafted (spin-store pair nuclei)",
+      "entry_sha256": "5c1345b6db8ab79a827b424465943072b3ee2907133de50103878b04e349f8ce",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-test-card-t046-approved-and-run-inconclusive",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-test-card-t046-approved-and-run-inconclusive",
+      "start_line": 190,
+      "end_line": 200,
+      "title": "Topic 0.2 Test Card T046 approved and run: INCONCLUSIVE",
+      "entry_sha256": "2947a8792f97b22e2c7d2dfb50dadbbd1299f5d5822cca1a283e824b738c18dc",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-search-for-deeper-nuclear-limits-after-t046",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-search-for-deeper-nuclear-limits-after-t046",
+      "start_line": 201,
+      "end_line": 211,
+      "title": "Topic 0.2 search for deeper nuclear limits (after T046)",
+      "entry_sha256": "c519a5e928f5f4e87dd0688642fa8ba3f2bc36a35bb854fa36a0dbb9d4e8b46b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-chandra-source-catalog-search-for-the-spin-store-pair",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-chandra-source-catalog-search-for-the-spin-store-pair",
+      "start_line": 212,
+      "end_line": 222,
+      "title": "Topic 0.2 Chandra Source Catalog search for the spin-store pair",
+      "entry_sha256": "4668f1165e4c28767a40117da56427a1dbf49b881e87ac25959de42baf627407",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-sc1-spherical-compression-and-the-threshold-10",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-sc1-spherical-compression-and-the-threshold-10",
+      "start_line": 223,
+      "end_line": 233,
+      "title": "Topic 0.2 wave SC1: spherical compression and the threshold 10",
+      "entry_sha256": "1d22cce521fbebe0489a7d7d7b93750faf72ea0b9af78b2679bbc59719c6244d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-sc2-seed-size-for-the-threshold-10-at-a-physical-cutoff",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-sc2-seed-size-for-the-threshold-10-at-a-physical-cutoff",
+      "start_line": 234,
+      "end_line": 244,
+      "title": "Topic 0.2 wave SC2: seed size for the threshold 10 at a physical cutoff",
+      "entry_sha256": "a92dcfc39631a56d881490dffab01c295de8a53dda80ace0d794bd6e5024e79e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-sh1-shell-and-sheet-perturbations",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-sh1-shell-and-sheet-perturbations",
+      "start_line": 245,
+      "end_line": 255,
+      "title": "Topic 0.2 wave SH1: shell and sheet perturbations",
+      "entry_sha256": "d006a9a80a2dc5191ee17cb20f1de4b2af175691bfda30fddd0d041db0ba8f74",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-fc1-flat-sheets-against-thermal-conduction",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-fc1-flat-sheets-against-thermal-conduction",
+      "start_line": 256,
+      "end_line": 266,
+      "title": "Topic 0.2 wave FC1: flat sheets against thermal conduction",
+      "entry_sha256": "fc594bc2cb8ceae8e496d75ab227b338839ab226790cb93588e04bf0c36f52fe",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-up1-lift-needed-for-condensation-at-t_coolt_ff--10",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-up1-lift-needed-for-condensation-at-t_coolt_ff--10",
+      "start_line": 267,
+      "end_line": 277,
+      "title": "Topic 0.2 wave UP1: lift needed for condensation at t_cool/t_ff = 10",
+      "entry_sha256": "578ede4d74efde0d68e34651fcd2a363638ec2fdeb10a3d50874862af3417196",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-fd1-drag-on-a-radial-filament",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-fd1-drag-on-a-radial-filament",
+      "start_line": 278,
+      "end_line": 288,
+      "title": "Topic 0.2 wave FD1: drag on a radial filament",
+      "entry_sha256": "672b69b683dc67665f164f11d31035242fcce4c06b0c70bfc9d330ce2acaae57",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#pr-107-ci-core-test-suite-hit-its-time-limit",
+      "source": "2026/2026-12-07.md",
+      "anchor": "pr-107-ci-core-test-suite-hit-its-time-limit",
+      "start_line": 289,
+      "end_line": 299,
+      "title": "PR #107 CI: core test suite hit its time limit",
+      "entry_sha256": "7caab2fd5f76af24a92a5d7c6fb5b41bf1d55884e2245892b5b6edff19d4e028",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-hl1-the-hole-cluster-loop-in-the-one-store-law",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-hl1-the-hole-cluster-loop-in-the-one-store-law",
+      "start_line": 300,
+      "end_line": 310,
+      "title": "Topic 0.2 wave HL1: the hole-cluster loop in the one store law",
+      "entry_sha256": "63ab9e6ba6b79ace4983977d5c0153378b31d27aa5d4fe992e98f3821ae86378",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-ld1-the-condensation-switch-from-the-spread-of-lift",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-ld1-the-condensation-switch-from-the-spread-of-lift",
+      "start_line": 311,
+      "end_line": 321,
+      "title": "Topic 0.2 wave LD1: the condensation switch from the spread of lift",
+      "entry_sha256": "c2203dcd9d19ae0be09b709ccc31452db49dfafc1da9e3fdfbcc818dc135cb60",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-cv1-the-holes-cavities-as-a-store-in-the-loop",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-cv1-the-holes-cavities-as-a-store-in-the-loop",
+      "start_line": 322,
+      "end_line": 332,
+      "title": "Topic 0.2 wave CV1: the hole's cavities as a store in the loop",
+      "entry_sha256": "25d8e60bb2edd4a2d3532cca6278512814a03804a91d62e6b4138969ebae2415",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-wave-sl1-whole-system-ledger-of-hole-gas-and-stars",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-wave-sl1-whole-system-ledger-of-hole-gas-and-stars",
+      "start_line": 333,
+      "end_line": 343,
+      "title": "Topic 0.2 wave SL1: whole-system ledger of hole, gas and stars",
+      "entry_sha256": "f92e3ffe6a07893489147cec13062ffd0cb2927780ca7925f8b60234b7bc67d8",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-07.md#topic-02-authors-choices-on-scraping-space-and-survival-recorded",
+      "source": "2026/2026-12-07.md",
+      "anchor": "topic-02-authors-choices-on-scraping-space-and-survival-recorded",
+      "start_line": 344,
+      "end_line": 353,
+      "title": "Topic 0.2: author's choices on \"scraping space\" and survival recorded",
+      "entry_sha256": "7bc7c5ab2303c25c0e5925dcaef61d1dc8963862fc357f410d320f7da5fd5cc9",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-07",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-08.md#topic-02-physics-term-for-the-authors-scraping-space",
+      "source": "2026/2026-12-08.md",
+      "anchor": "topic-02-physics-term-for-the-authors-scraping-space",
+      "start_line": 3,
+      "end_line": 13,
+      "title": "Topic 0.2: physics term for the author's \"scraping space\"",
+      "entry_sha256": "5a6409bfed1d5fdd80a6b5532ae2895f1080e1c0214b7f001a6b2683e4158efb",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-08",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-08.md#core-physics-term-for-the-authors-becoming",
+      "source": "2026/2026-12-08.md",
+      "anchor": "core-physics-term-for-the-authors-becoming",
+      "start_line": 14,
+      "end_line": 24,
+      "title": "Core: physics term for the author's \"becoming\"",
+      "entry_sha256": "84721351f6195ffd06e012c5421d9dd193478061d04aa1b254533315fc34fcfc",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-08",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-08.md#topic-02-question-brief-for-residual-star-formation-s-no-card",
+      "source": "2026/2026-12-08.md",
+      "anchor": "topic-02-question-brief-for-residual-star-formation-s-no-card",
+      "start_line": 25,
+      "end_line": 35,
+      "title": "Topic 0.2: question brief for residual star formation s (no card)",
+      "entry_sha256": "04230ba6ccf1019d4e671094eba0b8b1da3e1f1757dff5c03ccf602ae4bbb3cb",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-08",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-08.md#topic-02-wave-sf1-the-loop-with-stars",
+      "source": "2026/2026-12-08.md",
+      "anchor": "topic-02-wave-sf1-the-loop-with-stars",
+      "start_line": 36,
+      "end_line": 46,
+      "title": "Topic 0.2: wave SF1, the loop with stars",
+      "entry_sha256": "15d9ae4ae9825d87692e5d504af0e60e005785e731493c67f54da4f9cd9cf48f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-08",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-08.md#topic-02-question-brief-for-the-star-share-ceiling-card",
+      "source": "2026/2026-12-08.md",
+      "anchor": "topic-02-question-brief-for-the-star-share-ceiling-card",
+      "start_line": 47,
+      "end_line": 57,
+      "title": "Topic 0.2: question brief for the star-share ceiling card",
+      "entry_sha256": "32d1907c6c2866fb63fa763f1c9327b5faed076e767b1d8858e5205ba47fd870",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-08",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-08.md#topic-02-field-map-of-how-much-gas-cavities-lift-eta_lift",
+      "source": "2026/2026-12-08.md",
+      "anchor": "topic-02-field-map-of-how-much-gas-cavities-lift-eta_lift",
+      "start_line": 58,
+      "end_line": 68,
+      "title": "Topic 0.2: field map of how much gas cavities lift (eta_lift)",
+      "entry_sha256": "45a405ba6a531e95fcf8952339b565b4a0af201581497126cce18ceed8de33b1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-08",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-08.md#topic-02-per-cluster-brief-for-the-star-share-ceiling-card",
+      "source": "2026/2026-12-08.md",
+      "anchor": "topic-02-per-cluster-brief-for-the-star-share-ceiling-card",
+      "start_line": 69,
+      "end_line": 79,
+      "title": "Topic 0.2: per-cluster brief for the star-share ceiling card",
+      "entry_sha256": "f5a6c613dbe908d45a89fd4cbda017c373dfb0a2ed1ed711f5a4ff314d14cfba",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-08",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-08.md#topic-02-data-intake-for-the-per-cluster-star-share-card",
+      "source": "2026/2026-12-08.md",
+      "anchor": "topic-02-data-intake-for-the-per-cluster-star-share-card",
+      "start_line": 80,
+      "end_line": 89,
+      "title": "Topic 0.2: data intake for the per-cluster star-share card",
+      "entry_sha256": "9a4b83930bf8de734ed93f6858e1301d966dd12dba1e9bd20368a24e59a752cb",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-08",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-02-test-card-t047-drafted-star-share-below-lifted-share-per-cluster",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-02-test-card-t047-drafted-star-share-below-lifted-share-per-cluster",
+      "start_line": 3,
+      "end_line": 13,
+      "title": "Topic 0.2: Test Card T047 drafted (star share below lifted share, per cluster)",
+      "entry_sha256": "ae2baec9d20468a7a593c8b137dc09b523daa9e790081de338b54a17a62a1520",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-02-t047-approved-and-run-pass",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-02-t047-approved-and-run-pass",
+      "start_line": 14,
+      "end_line": 24,
+      "title": "Topic 0.2: T047 approved and run (PASS)",
+      "entry_sha256": "bb0adcc26e6f5ffef20fc86c7754058670f24d43216ef65ba0a21c60f1ad93a7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-02-c_star_share_below_lifted_share-raised-to-l2",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-02-c_star_share_below_lifted_share-raised-to-l2",
+      "start_line": 25,
+      "end_line": 34,
+      "title": "Topic 0.2: C_STAR_SHARE_BELOW_LIFTED_SHARE raised to L2",
+      "entry_sha256": "1b48d345701e3402ffbdd74d7b49919f6e17195cd82017df266fa7936959f751",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
       "legacy_root_path": false
     },
     {

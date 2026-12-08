@@ -1,0 +1,48 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_FD1_FILAMENT_DRAG",
+  "claim_id": "C_SLOW_FILAMENTS_NEED_STRONG_COUPLING",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "c_eq_axial_max",
+      "value": 0.093,
+      "uncertainty": "end cap A = 20-200: 0.0067-0.067; skin C_f 0.005-0.01: 0.013-0.027",
+      "unit": "sphere-equivalent drag coefficient"
+    },
+    {
+      "name": "lift_for_10_axial_drag",
+      "value": "5.8-8.4",
+      "uncertainty": "sphere 2.2, none 8.6",
+      "unit": "radius ratio"
+    },
+    {
+      "name": "lift_for_10_full_spitzer_viscosity",
+      "value": 1.02,
+      "uncertainty": "1e-1 Spitzer: 7.3, 1e-2: 8.5",
+      "unit": "radius ratio"
+    },
+    {
+      "name": "peak_speed_lift2_axial",
+      "value": "265-520",
+      "uncertainty": "none 595, sphere 105, full viscosity 205; kT = 4 keV",
+      "unit": "km/s"
+    },
+    {
+      "name": "peak_speed_at_lift_for_10_axial",
+      "value": "1100-2100",
+      "uncertainty": "kT = 4 keV",
+      "unit": "km/s"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_filament_drag.py",
+    "commit": "8095f49488b34abdfc7735b54346709013334971"
+  },
+  "artifacts": [
+    "topics/0.2_Black_Hole_Physics/Result/fd1_filament_drag_2026-12-07.json"
+  ],
+  "date": "2026-12-07",
+  "note": "UP1 parcel as a cylinder falling along its axis (aspect fixed, AI choice): end-cap pressure drag gives C_eq = 4 C_end/(3A), turbulent side friction C_eq = 8 C_f/3 (laboratory C_f [recall]), laminar viscous shear dv/dt = -2 nu v/(a^2 (1+delta)) with Spitzer nu (Sarazin 1988 [recall]) as an upper bound. Axial drag is 8-110 times below sphere drag, so the lift for t_cool/t_ff = 10 rises to 5.8-8.4 and infall reaches 1100-2100 km/s. Inference, not compared with data: observed ~100 km/s filament speeds [recall] need coupling as strong as sphere drag or unsuppressed viscosity (or magnetic support), which also makes lifts of ~1-2 enough. Not UET-distinct."
+}

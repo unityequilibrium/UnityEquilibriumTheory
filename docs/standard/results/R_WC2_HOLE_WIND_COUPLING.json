@@ -1,0 +1,76 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_WC2_HOLE_WIND_COUPLING",
+  "claim_id": "C_HOLE_WIND_COUPLING",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "burned_zone_coulomb_sigma_200",
+      "value": 73.0,
+      "uncertainty": null,
+      "unit": "pc"
+    },
+    {
+      "name": "burned_zone_full_coupling_ceiling_sigma_200",
+      "value": 365.0,
+      "uncertainty": null,
+      "unit": "pc"
+    },
+    {
+      "name": "coupling_boost_half_way",
+      "value": 19.4,
+      "uncertainty": null,
+      "unit": "times Coulomb"
+    },
+    {
+      "name": "coupling_boost_90_percent",
+      "value": 224.0,
+      "uncertainty": null,
+      "unit": "times Coulomb"
+    },
+    {
+      "name": "plateau_exponent_R_C_vs_boost",
+      "value": 0.4,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "beta_i_where_turbulence_burns_half",
+      "value": 1.21,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "turbulence_burned_share_beta_0p1",
+      "value": 0.97,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "turbulence_burned_share_beta_100",
+      "value": 0.03,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "field_for_beta_1p2_at_73pc",
+      "value": 0.075,
+      "uncertainty": null,
+      "unit": "G"
+    },
+    {
+      "name": "field_for_beta_1p2_at_365pc",
+      "value": 0.015,
+      "uncertainty": null,
+      "unit": "G"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_hole_wind_coupling.py",
+    "commit": "1ee0d719721d713b0129fa21c221d756cb80200f"
+  },
+  "artifacts": [],
+  "date": "2026-12-04",
+  "note": "FGQ 2012 two-temperature equations (12)-(13) with eq. (10) Compton exchange to first relativistic order, coupling multiplied by a boost A (A = 1 Coulomb), burning measured by the half-life of T_e + T_p. Exact R^2 scaling of all rates gives R_C = R0^2/(v_s t(R0)). Full-coupling ceiling checked against a closed-form one-temperature solution (1e-4). Turbulent heating partition from Kawazura, Barnes & Schekochihin 2019 eq. (2) (passages read), electrons Compton-capped so T_e/T_i -> 0. At M = M_sigma, sigma = 200 km/s, v_s = sigma (AI choice). WC1's 33 pc (FGQ eq. 17 e-fold, non-relativistic) and the 73 pc here differ by the time definition and the relativistic term; the WC1 reading 'about r_h' is therefore good to a factor ~2 only. The boost A stands for any collisionless coupling (Begelman & Chiueh 1988 give no rate); Kawazura's fit covers Alfvenic turbulence, beta_i 0.1-100. Not UET-distinct; no data."
+}

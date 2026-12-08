@@ -1,0 +1,61 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_T046_SPIN_PAIR_NUCLEI",
+  "claim_id": "C_SPIN_PAIR_NUCLEI_FAINT",
+  "test_card_id": "T046",
+  "level": "L0_SPECULATIVE",
+  "outcome": "INCONCLUSIVE",
+  "numbers": [
+    {
+      "name": "MS0735_LX_1sigma_limit",
+      "value": 1.64e+41,
+      "uncertainty": "2-10 keV, upper limit",
+      "unit": "erg/s"
+    },
+    {
+      "name": "MS0735_MAD_floor_bol",
+      "value": 1.23e+44,
+      "uncertainty": "min over delta",
+      "unit": "erg/s"
+    },
+    {
+      "name": "MS0735_margin",
+      "value": -0.3,
+      "uncertainty": "PASS needs > 0",
+      "unit": "dex"
+    },
+    {
+      "name": "Zw3146_LX_1sigma_limit",
+      "value": 8.85e+42,
+      "uncertainty": "2-10 keV, upper limit",
+      "unit": "erg/s"
+    },
+    {
+      "name": "Zw3146_MAD_floor_bol",
+      "value": 3.14e+43,
+      "uncertainty": "min over delta",
+      "unit": "erg/s"
+    },
+    {
+      "name": "Zw3146_margin",
+      "value": -2.63,
+      "uncertainty": "PASS needs > 0",
+      "unit": "dex"
+    },
+    {
+      "name": "MS0735_margin_at_kappa15.8_no_variability",
+      "value": 1.2,
+      "uncertainty": "reported, not deciding",
+      "unit": "dex"
+    }
+  ],
+  "producer": {
+    "script": "core/03_lanes/persistence/t046_spin_pair_nuclei.py",
+    "commit": "c5dc9ad45"
+  },
+  "artifacts": [
+    "topics/0.2_Black_Hole_Physics/Result/t046_spin_pair_nuclei_2026-12-07.json"
+  ],
+  "date": "2026-12-07",
+  "note": "INCONCLUSIVE under Test Card T046 (approved before any value was read; one run). Both nuclei are upper limits (Russell et al. 2013 Table 1). MS 0735.6+7421: 3 x the 1 sigma limit times the largest bolometric correction (50) and variability (10) is 0.30 dex above the MAD floor, so the card's margin is not met; at Ho's 15.8 and no variability the limit would sit 1.2 dex below the floor (reported, not deciding). Zw 3146: the limit is about as bright as the MAD floor itself (margin -2.6 dex): the data cannot tell. Cause (STANDARD 16.3): data (Zw 3146 limit too shallow) and question design (the allowances, chosen before the run, are together 2.7 dex, near MS 0735's room; an upper limit could never FAIL, disclosed in the card). Not a failure of the theory or mapping. No rescue: the criteria stay as approved. What would decide: a deeper Chandra limit for Zw 3146, or a measured bolometric correction and variability for these nuclei. Not UET-distinct."
+}

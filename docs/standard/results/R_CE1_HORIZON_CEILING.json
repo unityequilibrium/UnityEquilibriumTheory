@@ -1,0 +1,76 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_CE1_HORIZON_CEILING",
+  "claim_id": "C_HORIZON_CEILING",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "lcdm_H0_RE_today",
+      "value": 1.1467,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "lcdm_fill_today",
+      "value": 0.9072,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "constant_w_minus_0p9_fill_limit",
+      "value": 1.384,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "constant_w_minus_1p1_H_RE_limit",
+      "value": 0.87,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "cpl_continued_wa_negative_event_horizon",
+      "value": "none (overfills)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "phantom_w0_minus_1p2_min_H_RE_by_return_rate",
+      "value": "k=1: 0.941, k=2: 0.992, k=2.5: 0.9994, k=3: 1.000 (w = -1 + (w0+1) a^-k)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "desi_like_point_max_past_fill_by_future",
+      "value": "w0=-0.75, wa=-0.8 (AI recall): frozen 2.35, k=3 1.11, k=5 1.05, k=10 0.997, w=-1 from today 0.94",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "w0_max_lambda_future_wa_0",
+      "value": -0.771,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "w0_max_lambda_future_wa_minus_0p8",
+      "value": -0.649,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "w0_max_lambda_future_wa_minus_1p6",
+      "value": -0.565,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_horizon_ceiling.py",
+    "commit": "ff8f8f921ca01302edad985b10a80bf347a54072"
+  },
+  "artifacts": [],
+  "date": "2026-12-03",
+  "note": "Flat universe with Omega_m = 0.31, Omega_r = 9.1e-5 (AI, illustrative); CPL for a <= 1; the future (a > 1) is an AI choice scanned over frozen w, CPL continued, relaxing to -1 as a^-k, and w = -1 from today. Friedmann dynamics kept (first law at the apparent horizon); the future event horizon only bounds: vacuum energy within R_E <= R_E/(2G) (HC1 inequality, vacuum only, AI choice) and dR_E/dt >= 0. Scope: background only, no data opened. Cause of the main limitation: R_E depends on the whole future, so the past verdict is set by the unseen future. Field: Cohen-Kaplan-Nelson 1999, Li 2004 as bounds; event-horizon thermodynamics (Wang, Gong, Abdalla 2005, read). Not UET-distinct. Corrected 2026-12-03 (wave CF1): today's values are now taken exactly at N = 0, not at the nearest grid point (up to 0.005 away); LambdaCDM H0 R_E 1.1475 -> 1.1467, fill 0.9067 -> 0.9072; no verdict changed."
+}

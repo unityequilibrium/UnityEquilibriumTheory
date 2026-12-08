@@ -1,0 +1,124 @@
+{
+ "t_E_over_t_cool": 1.6666666666666667,
+ "chain_stages": 40,
+ "pinning": {
+  "cf1_median_eta0.1": {
+   "2": 19.407,
+   "4": 4.405,
+   "10": 1.81,
+   "20": 1.345
+  },
+  "cf1_median_eta1.4": {
+   "2": 72.713,
+   "4": 8.527,
+   "10": 2.357,
+   "20": 1.535
+  },
+  "cf1_max_eta0.1": {
+   "2": 3.927,
+   "4": 1.982,
+   "10": 1.315,
+   "20": 1.147
+  }
+ },
+ "critical_delay": {
+  "t_c_0.1": {
+   "1.2": {
+    "G": 1.077,
+    "tau_crit_tcool": 1.5431,
+    "period_at_onset_tcool": 17.949
+   },
+   "2": {
+    "G": 1.795,
+    "tau_crit_tcool": 1.0359,
+    "period_at_onset_tcool": 6.882
+   },
+   "4": {
+    "G": 3.59,
+    "tau_crit_tcool": 0.5528,
+    "period_at_onset_tcool": 3.128
+   },
+   "10": {
+    "G": 8.976,
+    "tau_crit_tcool": 0.2125,
+    "period_at_onset_tcool": 1.318
+   },
+   "20": {
+    "G": 17.952,
+    "tau_crit_tcool": 0.0992,
+    "period_at_onset_tcool": 0.763
+   }
+  },
+  "t_c_0.3": {
+   "1.2": {
+    "G": 1.077,
+    "tau_crit_tcool": 1.3485,
+    "period_at_onset_tcool": 18.183
+   },
+   "2": {
+    "G": 1.795,
+    "tau_crit_tcool": 0.8652,
+    "period_at_onset_tcool": 7.127
+   },
+   "4": {
+    "G": 3.59,
+    "tau_crit_tcool": 0.4353,
+    "period_at_onset_tcool": 3.488
+   },
+   "10": {
+    "G": 8.976,
+    "tau_crit_tcool": 0.166,
+    "period_at_onset_tcool": 1.745
+   },
+   "20": {
+    "G": 17.952,
+    "tau_crit_tcool": 0.0806,
+    "period_at_onset_tcool": 1.137
+   }
+  }
+ },
+ "closest_steady": {
+  "cf1_median_eta0.1": {
+   "0.1": {
+    "n_max": 19.861,
+    "min_x_s_over_xstar": 1.348
+   },
+   "0.3": {
+    "n_max": 7.267,
+    "min_x_s_over_xstar": 2.262
+   },
+   "1.0": {
+    "n_max": 2.086,
+    "min_x_s_over_xstar": 17.176
+   }
+  },
+  "cf1_median_eta1.4": {
+   "0.1": {
+    "n_max": 19.812,
+    "min_x_s_over_xstar": 1.541
+   },
+   "0.3": {
+    "n_max": 7.249,
+    "min_x_s_over_xstar": 3.263
+   },
+   "1.0": {
+    "n_max": 2.081,
+    "min_x_s_over_xstar": 61.567
+   }
+  },
+  "cf1_max_eta0.1": {
+   "0.1": {
+    "n_max": 21.093,
+    "min_x_s_over_xstar": 1.138
+   },
+   "0.3": {
+    "n_max": 7.718,
+    "min_x_s_over_xstar": 1.425
+   },
+   "1.0": {
+    "n_max": 2.215,
+    "min_x_s_over_xstar": 3.438
+   }
+  }
+ }
+}
