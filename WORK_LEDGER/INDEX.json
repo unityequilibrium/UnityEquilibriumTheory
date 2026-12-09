@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1263,
+    "entries": 1264,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1010,
+      "research": 1011,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "ece383df9eed09a2a9d57a2e4ef9be04a59538bc58322676cddb3e894acbb1fb",
-      "entries": 24
+      "sha256": "e1265055d66865a8cf3be3bb0259a8c6d035f160f5e8292ffc8023683bd7b2d6",
+      "entries": 25
     },
     {
       "path": "2026-08-14.md",
@@ -25746,9 +25746,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "author-decision-คิวบิต-pays-two-kills",
       "start_line": 256,
-      "end_line": 265,
+      "end_line": 266,
       "title": "Author decision: \"คิวบิต\" pays two kills",
-      "entry_sha256": "8a6e45da8b2d697918b4fe319f3086fe597817771655fd62a51047e963170fe4",
+      "entry_sha256": "122e1cfbdadede3717d7b9d9987c51de7dc13044b0bc3f8567b098cb09f912fe",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-wave-th1-two-horizons",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-wave-th1-two-horizons",
+      "start_line": 267,
+      "end_line": 276,
+      "title": "Topic 0.26: wave TH1, two horizons",
+      "entry_sha256": "8add14d5fcf25902f00110e5b860b6e75c2bd4c837b6dbcc9847cb0927a2f90a",
       "stream": "research",
       "areas": [
         "research-core"

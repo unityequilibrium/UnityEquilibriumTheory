@@ -1331,6 +1331,15 @@
       "note": "Background only; Omega_m, Omega_r and the future histories are AI choices; vacuum-only counting carried from HC1. Not UET-distinct. The ceiling demands a Lambda future but cannot judge a past history from past data alone."
     },
     {
+      "claim_id": "C_TWO_HORIZONS",
+      "statement": "The two cosmic horizons do different jobs. The apparent (Hubble) horizon records exactly the heat of the energy that flows through it (T dS = -dE with T = 1/2 pi R, S = A/4G) at every epoch of flat Lambda-CDM, so it is the edge where behaviour is booked. The future event horizon (the author's 'what can be seen', the edge of reach) records only 0.21 of that heat today and tends to exactly 1/4 for ever, although its radius approaches the Hubble radius (16.7 vs 14.5 Gly today). So the seed count belongs to the apparent horizon and the capacity limit to the event horizon; they coincide only in pure de Sitter.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TH1_TWO_HORIZONS"
+      ],
+      "note": "Topic 0.26; author asked to research whether the two horizons are the same edge of behaviour (2026-12-09). 'Edge of behaviour' read (AI) as the boundary where -dE = T dS (energy through = heat recorded) with T = 1/(2 pi R), S = A/4G. Field: Cai & Kim 2005, Cai & Cao gr-qc/0611071, Cai, Cao & Hu 0809.1554, Wang, Gong & Abdalla gr-qc/0511051 (event horizon fails). Planck 2018 inputs recalled (AI choice). Not UET-distinct."
+    },
+    {
       "claim_id": "C_PSI_FUTURE_CEILING",
       "statement": "Run into the future with its own equations, UET's thawing psi (wave C1, the T040 grid allowed today) rolls to the bottom of its potential and leaves rho* as Lambda, so the future becomes Lambda without a chosen rate; under the author's horizon ceiling the area never falls, all 200 runs pass if psi's energy is not counted with the vacuum, and 93 of 200 pass if it is: an overdamped psi (m below 1.5 H_inf = 1.255 H0) overfills for ever after and a large displacement overfills today (T040's best point 1.013).",
       "level": "L1_CONSISTENT",

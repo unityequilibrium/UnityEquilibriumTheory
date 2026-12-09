@@ -132,3 +132,9 @@
 - Owner chose two kills (clearing a slot for the copy, then the bit's death): 2 k T ln 2 per bit lifecycle, recorded in core/AUTHOR_PROPOSITION.md §4.
 - This closes BT1's energy factor 2 for bits counted from the entropy; that count (mu = 0.361) still fails n_s (RH1), so the data-favoured seed stays mu ≈ 1 with 1/2 k T per slot.
 - No new calculation (the words settle it). C_SLOT_BITS note updated, level unchanged.
+
+## 2026-12-09 Wave TH1: two horizons, two jobs (C_TWO_HORIZONS, L1)
+- Code core/03_lanes/observation/uet_two_horizons.py, 36 physics tests. Author: the two horizons are not the same; research it.
+- Apparent (Hubble) horizon: T dS = -dE exactly at every epoch, the edge where behaviour's heat is booked.
+- Event horizon (author's 'what can be seen'): records 0.21 of the heat today and tends to exactly 1/4 for ever, though 16.7 vs 14.5 Gly converge.
+- Seed count belongs to the apparent horizon, capacity to the event horizon; same only in pure de Sitter. Not UET-distinct.

@@ -1,0 +1,40 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_TH1_TWO_HORIZONS",
+  "claim_id": "C_TWO_HORIZONS",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "T dS / (-dE) at the apparent horizon, any epoch",
+      "value": 1.0,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "T dS / (-dE) at the event horizon: a = 0.01 / today / late limit",
+      "value": "0.0012 / 0.208 / 1/4",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "horizon radii today, apparent / event",
+      "value": "14.5 / 16.7",
+      "uncertainty": null,
+      "unit": "Gly"
+    },
+    {
+      "name": "N_bulk / N_sur today, apparent / event",
+      "value": "0.53 / 0.70",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_two_horizons.py",
+    "commit": "5b6bf250e"
+  },
+  "artifacts": [],
+  "date": "2026-12-09",
+  "note": "Topic 0.26; author asked to research whether the two horizons are the same edge of behaviour (2026-12-09). 'Edge of behaviour' read (AI) as the boundary where -dE = T dS (energy through = heat recorded) with T = 1/(2 pi R), S = A/4G. Field: Cai & Kim 2005, Cai & Cao gr-qc/0611071, Cai, Cao & Hu 0809.1554, Wang, Gong & Abdalla gr-qc/0511051 (event horizon fails). Planck 2018 inputs recalled (AI choice). Not UET-distinct."
+}

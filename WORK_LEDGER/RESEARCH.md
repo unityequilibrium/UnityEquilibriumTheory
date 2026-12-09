@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1010. Counts describe records, not accomplishments.
+Indexed entries: 1011. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-09 | [Topic 0.26: wave TH1, two horizons](2026/2026-12-09.md#topic-026-wave-th1-two-horizons) (L267) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Author decision: "คิวบิต" pays two kills](2026/2026-12-09.md#author-decision-คิวบิต-pays-two-kills) (L256) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: Λ line paused](2026/2026-12-09.md#topic-026-λ-line-paused) (L245) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: wave CM1, the 2017 CosmIn model](2026/2026-12-09.md#topic-026-wave-cm1-the-2017-cosmin-model) (L234) | research-core | explicit_stream_and_area |
