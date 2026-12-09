@@ -1358,6 +1358,15 @@
       "note": "Topic 0.12, follows the author's choice of 2026-12-09; placed after C_SEED_COUNT_INFLATION. Flat FRW only; transition sizes are AI-recalled standard numbers. Not UET-distinct: unimodular gravity (Weinberg 1989; Padilla and Saltas 2015)."
     },
     {
+      "claim_id": "C_DROP_COUNT",
+      "statement": "With Lambda set after the last vacuum drop (author's choice), the drops at the electroweak and QCD transitions do not move the 4 pi seed count: in a plasma the vacuum term cancels from the temperature law T ~ 1/a, so an adiabatic drop changes only how fast time runs, not the scale factor at the end of inflation, and the Lambda the count gives shifts by exactly zero. The Standard-Model transitions are crossovers, hence adiabatic. Only entropy made at a transition moves it, as rho_L ~ Delta^-2 at a fixed inflation scale: a hypothetical first-order QCD transition at 100-150 MeV would lower it by 0.94 to 0.25.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_DC1_DROP_COUNT"
+      ],
+      "note": "Topics 0.12 and 0.26, follows C_VACUUM_DIFFERENCES and C_SEED_COUNT_INFLATION. Count law is Padmanabhan's; thermal inputs AI-recalled. Not UET-distinct."
+    },
+    {
       "claim_id": "C_BURN_GRAVITY",
       "statement": "In general relativity with conserved energy-momentum, energy use moves gravity and adds none: trapped light and its walls have no net stress, escaping light lowers the mass. Streaming light gives a flat rotation curve (v^2 = M/r + 2L) but its share is twice the light-crossing time over the rest-mass burn time, 1.3e-8 for solar mass-to-light at 30 kpc, and no slower carrier helps. Burning lowers the late expansion for the same early universe, the wrong sign and at most 3e-6 against the needed 7e-2. Traces of conserved energy use therefore answer neither 0.1, 0.15 nor 0.3.",
       "level": "L1_CONSISTENT",

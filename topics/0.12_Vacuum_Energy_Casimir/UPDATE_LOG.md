@@ -1,5 +1,13 @@
 # Topic 0.12 update log
 
+## 2026-12-09 - Wave DC1: vacuum drops do not move the 4 pi count (C_DROP_COUNT, L1)
+
+- Code `core/03_lanes/observation/uet_drop_count.py`, 45 physics tests, result `R_DC1_DROP_COUNT`.
+- In a plasma the vacuum term cancels from T ~ 1/a: an adiabatic drop changes the clock, not a_end, so the 4 pi Lambda shifts by exactly zero. SM transitions are crossovers.
+- Only entropy made at a transition moves it: rho_L ~ Delta^-2; hypothetical first-order QCD at 100-150 MeV gives x 0.94-0.25.
+- Joins VD1 and SC1: 'only differences' + 'set after the last drop' + 4 pi seed fit together with no tuning in the Standard Model.
+- Not UET-distinct. Open root: why the seed is 4 pi; inflation scale 1.2-1.5e15 GeV (r about 1e-6) is the test.
+
 ## 2026-12-09 - Author answer: Lambda is set after the last vacuum drop
 
 - After VD1 (drops at the electroweak and QCD transitions are differences and curve space) the author chose 'set after the last drop' (other option: read the field first).

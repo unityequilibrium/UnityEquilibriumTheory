@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1252,
+    "entries": 1253,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 999,
+      "research": 1000,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "766268ed1e3faa7e44b322d4fa9bb4c75fe63966da51b63a18b24027e6be4f48",
-      "entries": 13
+      "sha256": "5043e75a40a0585a89817b4005bee9ffe88fec0c1e2aac5d113568298bbcfe0f",
+      "entries": 14
     },
     {
       "path": "2026-08-14.md",
@@ -25526,9 +25526,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-012-author-answer-lambda-set-after-the-last-vacuum-drop",
       "start_line": 135,
-      "end_line": 144,
+      "end_line": 145,
       "title": "Topic 0.12: author answer, Lambda set after the last vacuum drop",
-      "entry_sha256": "4174f05fa2ebf930bc1dd900778f7c8dd3ead168c860de37106b1a4ece427592",
+      "entry_sha256": "834e1ee486638e9883ed5510e71d8b0baf60d8f5eddc137a7e0bbc08fc42bf6c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topics-012-and-026-wave-dc1-vacuum-drops-and-the-4-pi-count",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topics-012-and-026-wave-dc1-vacuum-drops-and-the-4-pi-count",
+      "start_line": 146,
+      "end_line": 155,
+      "title": "Topics 0.12 and 0.26: wave DC1, vacuum drops and the 4 pi count",
+      "entry_sha256": "7ecaa93cdf8e0938d35ab770723eba0948757c9480fce22bac8920c500d4f341",
       "stream": "research",
       "areas": [
         "research-core"
