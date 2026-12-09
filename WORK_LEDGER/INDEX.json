@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1242,
+    "entries": 1243,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 989,
+      "research": 990,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "034d30889dab254b8a6f0dc6e07c7a581612229e46b3cddf8c5576ceecfb6796",
-      "entries": 3
+      "sha256": "eedc2f251a96ecda8e353b82b63e78f2cd3b54fe2e3fabb3a400c0c692fdd8c3",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -25326,9 +25326,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-02-c_star_share_below_lifted_share-raised-to-l2",
       "start_line": 25,
-      "end_line": 34,
+      "end_line": 35,
       "title": "Topic 0.2: C_STAR_SHARE_BELOW_LIFTED_SHARE raised to L2",
-      "entry_sha256": "1b48d345701e3402ffbdd74d7b49919f6e17195cd82017df266fa7936959f751",
+      "entry_sha256": "9643e357b4152e85397d21b1c1e9d1872c27125d4fd5708211c1366a347375b4",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-013-map-of-information-energy-and-mass-in-si",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-013-map-of-information-energy-and-mass-in-si",
+      "start_line": 36,
+      "end_line": 45,
+      "title": "Topic 0.13: map of information, energy and mass in SI",
+      "entry_sha256": "c46952dff4a26734c39c50daefb135abae4313f687cf3605d32079ea4919d946",
       "stream": "research",
       "areas": [
         "research-core"

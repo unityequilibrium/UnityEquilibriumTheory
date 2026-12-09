@@ -29,6 +29,14 @@
   declared historical gaps. Only then seek publication approval; no push/PR/merge
   performed during this preparation. Original worktree and463old statuses preserved.
 
+
+## 2026-12-09 - Map: what information is in SI, and how it links to energy and mass (reading only)
+
+- Author: "เขียนแผนที่ 0.13 เลย". File: `Doc/MAP_INFORMATION_ENERGY_MASS_SI_2026-12-09.md`. No code, data, card or claim.
+- Chain at L1: action -> SI (SI1), friction and burn (L2_FROM_ACTION, A3), P/(kT ln2) bits (L2_SECOND_LAW), bits = Sigma/ln2 = I + D (R3), stores (TR1, FR1, MB1), horizon area (TB1, KV1), trace in radiation (VT1).
+- Mass enters only through the carrier's E = mc^2; information itself has none (author 2026-11-30). Open: which of I, D, Sigma is the author's information; systems without horizons; data.
+- AUTHOR_PROPOSITION's "layer 2 has no equation" labelled LEGACY_UNREVIEWED. Not UET-distinct.
+
 ## 2026-11-30 - Wave GF1: the horizon ledger for gauge and fermion matter (L1)
 
 - Topic 0.13. Code: `core/03_lanes/open_system/uet_ledger_any_matter.py`, 86 physics tests, 10 mutations caught. Claim `C_LEDGER_ANY_MATTER`.

@@ -85,6 +85,7 @@
   - ร่องรอยเดินทางได้ไม่เร็วกว่าแสง จึงสังเกตได้ทีหลังเสมอ ภายใน light cone
 
 ใน repo ชั้นนี้**ยังไม่มีสมการ** คือ blocker `full_sk_kms_derivation` ใน [`uet_main_theory_closure_gate.json`](07_artifacts/gates/uet_main_theory_closure_gate.json)
+`LEGACY_UNREVIEWED` (2026-12-09): ข้อความ "ยังไม่มีสมการ" ล้าสมัยแล้ว ชั้น 2 มีสมการระดับ L1 จาก action และห่วงโซ่ข้อมูล–พลังงาน–มวล ดู [`MAP_INFORMATION_ENERGY_MASS_SI_2026-12-09.md`](../topics/0.13_Thermodynamic_Bridge/Doc/MAP_INFORMATION_ENERGY_MASS_SI_2026-12-09.md)
 
 ### ชั้น 3 — การคัดสรรด้วยการบริหารทรัพยากร (ข้อ 4, 5, 6, 10)
 
