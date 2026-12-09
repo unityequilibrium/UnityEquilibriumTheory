@@ -1,0 +1,267 @@
+{
+  "schema_version": "uet-calculation-contract-v1",
+  "contract_id": "CORE_T050_MU_DRIFT_V1",
+  "profile": "PHYSICAL_COMPARISON",
+  "review": {
+    "status": "INCOMPLETE",
+    "reviewer": "agent:claude-t050",
+    "rationale": "Methodological contract for Test Card T050. The evidence decision lives in docs/standard. Methanol values from Kanekar et al. 2015; clock drift from Lange et al. 2021.",
+    "coverage_evidence": [
+      "core/03_lanes/observation/uet_mass_ratio_drift.py"
+    ]
+  },
+  "question": "With one psi as dark energy and nucleon portal (g_c at the MICROSCOPE bound), is m_p/m_e at z = 0.886 and its drift today consistent with methanol and clock data?",
+  "output": {
+    "quantity": "pulls z = (pred - data)/sigma for Delta mu/mu at z = 0.88582 and (1/mu) dmu/dt today",
+    "unit": "sigma",
+    "domain": "methanol toward PKS 1830-211; 171Yb+ E3 against Cs fountains",
+    "accuracy": "Published 1 sigma errors as quoted.",
+    "claim_intent": "DIAGNOSTIC"
+  },
+  "model": {
+    "formula_ids": [
+      "mr1_mass_ratio_drift"
+    ],
+    "assumptions": "Only the nucleon portal moves mu; psi history at T040's best point; g_c at the T016 bound.",
+    "approximation": "Einstein-frame masses; portal shifts m_N^2 by -g_c psi.",
+    "initial_boundary": "T040 best-point background, OM = 0.30.",
+    "drive_environment": "None.",
+    "parameters": "No fitting."
+  },
+  "data_policy": {
+    "uses_observations": true,
+    "calibration_ids": [],
+    "comparison_ids": [
+      "KANEKAR2015_METHANOL_MU",
+      "LANGE2021_CLOCK_MU_DRIFT"
+    ],
+    "independent_validation": false,
+    "holdout_policy": "No holdout. Exposure SEEN_FULL under Test Card T050 (CONSTRAINT); primary value chosen after reading, disclosed."
+  },
+  "observation": {
+    "system_partition": {
+      "role_mode": "RELATIONAL",
+      "accounting_component_id": "system_state",
+      "boundary": "Published constraints on mu; no raw data.",
+      "systems": [
+        {
+          "id": "populations",
+          "state": "Proton-to-electron mass ratio at z = 0.886 and today",
+          "state_accounting": {
+            "kind": "INDEPENDENT",
+            "state_ids": [
+              "populations.state"
+            ],
+            "owner_ids": [],
+            "rule": "Each data value is judged once."
+          }
+        },
+        {
+          "id": "counts",
+          "state": "Methanol spectra (VLA) and clock frequency ratios as reduced by the source papers",
+          "state_accounting": {
+            "kind": "INDEPENDENT",
+            "state_ids": [
+              "counts.record"
+            ],
+            "owner_ids": [],
+            "rule": "Observer record only."
+          }
+        }
+      ],
+      "couplings": [
+        {
+          "id": "population_signal",
+          "source": "populations",
+          "target": "counts",
+          "kind": "SIGNAL",
+          "component_id": "propagation",
+          "map": "Measurement chain handled upstream"
+        },
+        {
+          "id": "population_detection",
+          "source": "populations",
+          "target": "counts",
+          "kind": "DETECTION",
+          "component_id": "detector",
+          "map": "Published values"
+        },
+        {
+          "id": "counts_backaction",
+          "source": "counts",
+          "target": "populations",
+          "kind": "BACKACTION",
+          "component_id": "detector",
+          "map": "No admitted backaction"
+        }
+      ],
+      "observables": [
+        {
+          "id": "outcome",
+          "detector_id": "counts",
+          "target_systems": [
+            "populations"
+          ],
+          "backaction_targets": [
+            "populations"
+          ],
+          "backaction_scope_reason": "The populations are the only assessed owner.",
+          "quantity": "pulls z = (pred - data)/sigma for Delta mu/mu at z = 0.88582 and (1/mu) dmu/dt today",
+          "readout_map": "Delta mu/mu +- err (Kanekar section 3); (1/mu) dmu/dt +- err (Lange Table II)",
+          "component_id": "detector"
+        }
+      ]
+    },
+    "source_state": "As described by the two source papers.",
+    "generated_trace": "Line frequencies and clock ratios; not a UET trace variable.",
+    "carrier": "Photons.",
+    "observer_state": "Published catalogue",
+    "readout": "Per-system verdict and card outcome.",
+    "backaction": "None admitted.",
+    "frame": "Absorber rest frame and laboratory frame (published)",
+    "time_convention": "Delta mu/mu = (mu_z - mu_0)/mu_0; drift per year today",
+    "product_level": "published derived rates (not raw data)",
+    "corrections": [
+      {
+        "id": "selection_upstream",
+        "state": "APPLIED_UPSTREAM",
+        "evidence": "docs/data/external/atomic/varying_mu/kanekar2015_results_excerpt.txt"
+      },
+      {
+        "id": "measurement_upstream",
+        "state": "APPLIED_UPSTREAM",
+        "evidence": "docs/data/external/atomic/varying_mu/kanekar2015_results_excerpt.txt"
+      }
+    ]
+  },
+  "components": [
+    {
+      "id": "system_state",
+      "group": "system_state",
+      "disposition": "MODELED",
+      "reason": "MR1 portal mass-ratio drift.",
+      "evidence": [
+        "docs/data/external/atomic/varying_mu/kanekar2015_results_excerpt.txt",
+        "docs/data/external/atomic/varying_mu/lange2021_results_excerpt.txt",
+        "core/03_lanes/observation/uet_mass_ratio_drift.py"
+      ]
+    },
+    {
+      "id": "drive_environment",
+      "group": "drive_environment",
+      "disposition": "NOT_APPLICABLE",
+      "reason": "No external drive.",
+      "evidence": []
+    },
+    {
+      "id": "propagation",
+      "group": "propagation",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Applied upstream by Kanekar et al. 2015 and Lange et al. 2021; not recomputed here.",
+      "evidence": [
+        "docs/data/external/atomic/varying_mu/kanekar2015_results_excerpt.txt",
+        "docs/data/external/atomic/varying_mu/lange2021_results_excerpt.txt"
+      ]
+    },
+    {
+      "id": "frame_time",
+      "group": "frame_time",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Applied upstream by Kanekar et al. 2015 and Lange et al. 2021; not recomputed here.",
+      "evidence": [
+        "docs/data/external/atomic/varying_mu/kanekar2015_results_excerpt.txt",
+        "docs/data/external/atomic/varying_mu/lange2021_results_excerpt.txt"
+      ]
+    },
+    {
+      "id": "detector",
+      "group": "detector",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Applied upstream by Kanekar et al. 2015 and Lange et al. 2021; not recomputed here.",
+      "evidence": [
+        "docs/data/external/atomic/varying_mu/kanekar2015_results_excerpt.txt",
+        "docs/data/external/atomic/varying_mu/lange2021_results_excerpt.txt"
+      ]
+    },
+    {
+      "id": "processing",
+      "group": "processing",
+      "disposition": "MODELED",
+      "reason": "Pulls and card criteria as defined in Test Card T050.",
+      "evidence": [
+        "core/03_lanes/observation/t050_mu_drift.py",
+        "core/03_lanes/observation/uet_mass_ratio_drift.py"
+      ]
+    },
+    {
+      "id": "numerics",
+      "group": "numerics",
+      "disposition": "MODELED",
+      "reason": "Background integration as in MR1; checked by its physics tests.",
+      "evidence": [
+        "core/03_lanes/observation/t050_mu_drift.py",
+        "core/05_tests/physics/test_mass_ratio_drift.py"
+      ]
+    }
+  ],
+  "error_budget": {
+    "unit": "sigma",
+    "numerical": "MR1 tests (rel < 1e-10 identities).",
+    "approximation": "See the Test Card.",
+    "measurement": "Published 1 sigma errors.",
+    "systematic": "Methanol line systematics (12.179 GHz line flagged by the source); sign convention assumed.",
+    "omissions": "Grid of other psi histories not judged.",
+    "dependence": "Two papers, two values judged.",
+    "acceptance": "Outcome categories fixed in Test Card T050.",
+    "omission_limit": null
+  },
+  "identities": [
+    {
+      "path": "docs/data/external/atomic/varying_mu/kanekar2015_results_excerpt.txt",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "7874c728f368ea8f1688f8d6b0d6ee3a288bb5e9fadd594c3ba661f4be691cb8",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/atomic/varying_mu/lange2021_results_excerpt.txt",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "4a9721b9a2dbb8f58a69dd706b84be2d9023c5e3a611d05d9781a2c3f6f3a03e",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/observation/uet_mass_ratio_drift.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "aea0326617ea48e7fab8023e720a801d2b606816a436b07321f8bb541943ca08",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/observation/t050_mu_drift.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "aff9515525d6a866476358bbca0f69f54d383dfa6d334b176b79daa789554e13",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/05_tests/physics/test_mass_ratio_drift.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "ce919c182297921fe1944a8fdc62f4a8046f08aeef05b9d85b637c206fbe61d4",
+      "availability": "REQUIRED"
+    }
+  ],
+  "entrypoints": [
+    "core/03_lanes/observation/t050_mu_drift.py",
+    "core/03_lanes/observation/uet_mass_ratio_drift.py"
+  ],
+  "evidence": [
+    "core/03_lanes/observation/t050_mu_drift.py",
+    "core/03_lanes/observation/uet_mass_ratio_drift.py",
+    "docs/data/external/atomic/varying_mu/kanekar2015_results_excerpt.txt",
+    "docs/data/external/atomic/varying_mu/lange2021_results_excerpt.txt"
+  ],
+  "claim_boundary": "Methodological coverage of the T050 comparison only. The evidence level is set in docs/standard.",
+  "next_action": "None; T050 run and recorded."
+}
