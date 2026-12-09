@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_VD1_VACUUM_DIFFERENCES",
+  "claim_id": "C_VACUUM_DIFFERENCES",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "dC/dt from the trace-free equations (sympy, general state, decaying vacuum included)",
+      "value": 0,
+      "uncertainty": null,
+      "unit": "exact"
+    },
+    {
+      "name": "largest drift of C along 20 random solutions",
+      "value": "below 1e-7",
+      "uncertainty": null,
+      "unit": "units of rho_m0"
+    },
+    {
+      "name": "trajectory change when 1e3 is added to W or a never-decaying vacuum of 50 is added",
+      "value": "below 1e-12",
+      "uncertainty": null,
+      "unit": "units of H0 and psi"
+    },
+    {
+      "name": "C = 0 against wave C1 (4 runs, xi = -0.02 to 0.02)",
+      "value": "psi and pi agree within 1e-8",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "late expansion rate after a vacuum drop of 5, 40, 300 against sqrt((C + W0)/3)",
+      "value": "3/3 within 1e-6",
+      "uncertainty": null,
+      "unit": "relative"
+    },
+    {
+      "name": "electroweak vacuum drop m_H^2 v^2 / 8 and its ratio to rho_Lambda",
+      "value": "1.19e8 GeV^4; 4.7e54",
+      "uncertainty": null,
+      "unit": "mixed"
+    },
+    {
+      "name": "QCD vacuum drop (bag constant 145-235 MeV) over rho_Lambda",
+      "value": "1.8e43 to 1.2e44",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "Planck zero-point sum over rho_Lambda (no longer a question under the author's choice)",
+      "value": 1.4e+120,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_vacuum_differences.py",
+    "commit": "16260b1e2"
+  },
+  "artifacts": [],
+  "date": "2026-12-09",
+  "note": "Topic 0.12; author chose (chat 2026-12-09) that only differences of vacuum energy curve space. Written as the trace-free (unimodular) form of the wave C1 FRW equations; flat FRW only, perturbations and quantum corrections not checked. Transition sizes use AI-recalled standard inputs (m_H 125.25 GeV, v 246.22 GeV, bag constant range, rho_Lambda 2.52e-47 GeV^4). Nearest theory: unimodular gravity (Weinberg 1989; Ellis et al. 2011); the remaining tuning is the one Padilla and Saltas 2015 describe. Not UET-distinct."
+}

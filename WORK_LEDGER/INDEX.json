@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1250,
+    "entries": 1251,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 997,
+      "research": 998,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "0e619d6baa4aa4c87bd5ad2fe291d531e586e2e3d6048ea826f98e4ae59a4d17",
-      "entries": 11
+      "sha256": "43fe1341e5d6b263fb685b922dcba2b08dcce1f4714f753f811b745c1360fa48",
+      "entries": 12
     },
     {
       "path": "2026-08-14.md",
@@ -25486,9 +25486,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-012-author-answer-only-differences-of-vacuum-energy-gravitate",
       "start_line": 113,
-      "end_line": 122,
+      "end_line": 123,
       "title": "Topic 0.12: author answer, only differences of vacuum energy gravitate",
-      "entry_sha256": "6215cedf73ecce6910c0ed9b58b2c5476c8585a6e404c64074e18dc2a6e50ecf",
+      "entry_sha256": "330fa75ee334d9a860deca504012489bc3f59342cdacba443cd67fa8cb65df9e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-012-wave-vd1-only-differences-of-vacuum-energy-curve-space",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-012-wave-vd1-only-differences-of-vacuum-energy-curve-space",
+      "start_line": 124,
+      "end_line": 133,
+      "title": "Topic 0.12: wave VD1, only differences of vacuum energy curve space",
+      "entry_sha256": "ef42966e16eaa0babd85f454d884cebec8515fac14ca81a733aec5e7d0d3aa40",
       "stream": "research",
       "areas": [
         "research-core"

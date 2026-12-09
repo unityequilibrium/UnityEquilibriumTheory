@@ -1349,6 +1349,15 @@
       "note": "The law is Padmanabhan's (1302.3226, 1603.08658); the author's choices select it. Planck 2018 inputs, g = 106.75 and r bound are AI choices from memory; single-field slow roll assumed. A measured r above about 1e-3 would need extreme reheating; with standard reheating it would rule this route out. Not UET-distinct."
     },
     {
+      "claim_id": "C_VACUUM_DIFFERENCES",
+      "statement": "Written so that only differences of vacuum energy curve space (the author's choice), the parent action's cosmology becomes the trace-free (unimodular) form of its FRW equations: a constant vacuum energy drops out exactly, Lambda returns as one integration constant fixed by the initial data, and choosing that constant reproduces the earlier background exactly. The 10^120 zero-point gap is then not a question, but a vacuum energy that drops at a phase transition is a difference and still curves space: the electroweak drop is 4.7e54 and the QCD drop 1.8e43 to 1.2e44 times today's rho_Lambda, so the value before those transitions must match today's plus the drops. The tuning moves from the zero point to the transition drops.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_VD1_VACUUM_DIFFERENCES"
+      ],
+      "note": "Topic 0.12, follows the author's choice of 2026-12-09; placed after C_SEED_COUNT_INFLATION. Flat FRW only; transition sizes are AI-recalled standard numbers. Not UET-distinct: unimodular gravity (Weinberg 1989; Padilla and Saltas 2015)."
+    },
+    {
       "claim_id": "C_BURN_GRAVITY",
       "statement": "In general relativity with conserved energy-momentum, energy use moves gravity and adds none: trapped light and its walls have no net stress, escaping light lowers the mass. Streaming light gives a flat rotation curve (v^2 = M/r + 2L) but its share is twice the light-crossing time over the rest-mass burn time, 1.3e-8 for solar mass-to-light at 30 kpc, and no slower carrier helps. Burning lowers the late expansion for the same early universe, the wrong sign and at most 3e-6 against the needed 7e-2. Traces of conserved energy use therefore answer neither 0.1, 0.15 nor 0.3.",
       "level": "L1_CONSISTENT",

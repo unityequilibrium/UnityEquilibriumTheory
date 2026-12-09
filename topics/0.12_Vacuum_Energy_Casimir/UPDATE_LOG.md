@@ -1,5 +1,13 @@
 # Topic 0.12 update log
 
+## 2026-12-09 - Wave VD1: only differences of vacuum energy curve space (C_VACUUM_DIFFERENCES, L1)
+
+- Code `core/03_lanes/scalar_tensor/uet_vacuum_differences.py`, 40 physics tests, result `R_VD1_VACUUM_DIFFERENCES`. Trace-free (unimodular) form of wave C1.
+- Constant vacuum energy drops out exactly; Lambda returns as one integration constant (dC/dt = 0 identically); C = 0 gives wave C1.
+- The 10^120 zero-point gap is not a question. A drop at a phase transition is a difference and still curves space.
+- Drops over rho_Lambda (AI-recalled inputs): electroweak 4.7e54, QCD 1.8e43-1.2e44: the tuning moves to the drops (Padilla & Saltas 2015).
+- Not UET-distinct. Next: does the 4 pi seed (SC1) fix the value after the last drop, and what would make the drops not shift it.
+
 ## 2026-12-09 - Author answer: only differences of vacuum energy gravitate
 
 - Author asked to take on vacuum energy vs Lambda; AI traced it to four premises (QFT zero-point sum, GR 'all energy gravitates', naturalness, measured Lambda).
