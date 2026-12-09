@@ -185,3 +185,9 @@
 - Kanekar 2015 has three values; the brief did not fix one. Primary proposed after reading: the 3-line fit (authors' "most reliable").
 - Disclosed pulls: methanol +0.1 / -0.4 / -5.2 sigma (12 GHz line, flagged by the authors); clocks +1.6 sigma.
 - Script t050_mu_drift.py refuses to run before approval and checks sha256. Awaiting author approval of the card.
+
+## 2026-12-09 T050 PASS (C_MU_DRIFT_ONE_PSI stays L0)
+- Author approved 'Approve, 3-line fit'; one run (23c18ab45): methanol 3-line pull +0.13 sigma, clocks +1.56 sigma.
+- Reported: 60/48 GHz -0.37 sigma; with the 12 GHz line -5.19 sigma (source flags that line for systematics).
+- g_c at the MICROSCOPE bound survives mu data in the one-psi lane; clocks ~1.3x better would test it.
+- Not UET-distinct: g_c = 0 (author) and the field also pass. Next: author decides on L2.

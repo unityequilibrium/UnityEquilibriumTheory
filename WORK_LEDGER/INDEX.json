@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1272,
+    "entries": 1273,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1019,
+      "research": 1020,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "bd247ec03d832004839a15de1bc79d91a6d66690b319e2ec63d802f9acc7cfd6",
-      "entries": 33
+      "sha256": "ff0f135ccb5054fae73cfb6f7c1b5fab1aabcf8355a16fea95e4adfaf3625f7c",
+      "entries": 34
     },
     {
       "path": "2026-08-14.md",
@@ -25926,9 +25926,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-026-data-intake-and-draft-test-card-t050-m_pm_e",
       "start_line": 355,
-      "end_line": 364,
+      "end_line": 365,
       "title": "Topic 0.26: data intake and draft Test Card T050 (m_p/m_e)",
-      "entry_sha256": "e23dfb441772a03752508e31f78f710bd5b140cf6c5b915548326fe0e0d30451",
+      "entry_sha256": "3f90baddc7bd6e92272777182cd6fcb6704a69b206ee058cd825b70702dd5a31",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-test-card-t050-approved-run-pass",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-test-card-t050-approved-run-pass",
+      "start_line": 366,
+      "end_line": 375,
+      "title": "Topic 0.26: Test Card T050 approved, run, PASS",
+      "entry_sha256": "1f2bee6572afccb9c1815ea08609d92297d2dd874145e0db3ea3aba993cbce96",
       "stream": "research",
       "areas": [
         "research-standards"
