@@ -1403,6 +1403,15 @@
       "note": "Topics 0.26, 0.12 and 0.13. Reading slots as bits is an AI mapping of the author's 'information = state numbers on a carrier'; the copy-then-kill reading of 2 k T ln 2 is an AI interpretation, to be put to the author. Not UET-distinct."
     },
     {
+      "claim_id": "C_HALF_KT_IS_SMARR",
+      "statement": "The 1/2 k T per Planck-area slot behind the 4 pi seed is not thermal equipartition: with one slot per Planck area the energy per slot of a D-dimensional horizon is (D-2)/(4(D-3)) k T, which is 1/2 only in four dimensions, so it is the factor 2 of the Smarr relation M = 2 T S read per Planck area. The slots are neither quantum modes at the horizon frequency (that count would need mu = 42.5) nor phase-space states of the Planck sphere (mu = 0.006-0.011); both are excluded by the data window. What remains open is why the cosmic count uses the horizon's Smarr degrees of freedom.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_HK1_HALF_KT"
+      ],
+      "note": "Topic 0.26; author asked 'ทำไมช่องละ ½kT' and 'คำนวณเลย' (2026-12-09). Tangherlini formulas and Smarr relation recalled and checked by first law; Padmanabhan's crossing-mode count reproduced by phase-space integration. Horizon frequency w = H is an AI choice for the oscillator check. Not UET-distinct."
+    },
+    {
       "claim_id": "C_SEED_REHEATING",
       "statement": "Padmanabhan's count with one slot per Planck area fixes the e-folds between pivot exit and the end of inflation, N_* = 53.7, whatever the reheating; reheating only trades the inflation scale against the reheating temperature. In the slow-roll attractor class this gives n_s = 0.963, inside Planck 2018 (2 sigma window mu = 0.87-1.36) but 3.4 sigma below the recalled ACT DR6 combination; the bit counts give n_s = 0.946 and 0.874 and fail both. With HE1, Planck 2018 leaves 0.37-0.57 k T per slot, so one classical degree of freedom per Planck area is the only candidate left.",
       "level": "L1_CONSISTENT",

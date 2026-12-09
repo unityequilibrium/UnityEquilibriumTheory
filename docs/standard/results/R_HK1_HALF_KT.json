@@ -1,0 +1,46 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_HK1_HALF_KT",
+  "claim_id": "C_HALF_KT_IS_SMARR",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "M / (T S) for D-dimensional black holes (sympy, D = 4-10)",
+      "value": "(D-2)/(D-3)",
+      "uncertainty": null,
+      "unit": "exact"
+    },
+    {
+      "name": "energy per Planck-area slot eta_D",
+      "value": "(D-2)/(4(D-3)) kT: 0.5 (D=4), 0.375 (D=5), 0.286 (D=10), -> 0.25",
+      "uncertainty": null,
+      "unit": "kT"
+    },
+    {
+      "name": "one quantum oscillator at w = H: energy, implied mu",
+      "value": "0.0118 kT; 42.5 (excluded)",
+      "uncertainty": null,
+      "unit": "mixed"
+    },
+    {
+      "name": "phase-space states in a Planck sphere, implied mu",
+      "value": "2/(9 pi) = 0.071; mu = 0.0056 (0.011 two polarisations, excluded)",
+      "uncertainty": null,
+      "unit": "mixed"
+    },
+    {
+      "name": "crossing-mode count per e-fold (numerical vs 2/(3 pi))",
+      "value": "agree within 1e-10",
+      "uncertainty": null,
+      "unit": "relative"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_half_kt.py",
+    "commit": "dd3a5bab5"
+  },
+  "artifacts": [],
+  "date": "2026-12-09",
+  "note": "Topic 0.26; author asked 'ทำไมช่องละ ½kT' and 'คำนวณเลย' (2026-12-09). Tangherlini formulas and Smarr relation recalled and checked by first law; Padmanabhan's crossing-mode count reproduced by phase-space integration. Horizon frequency w = H is an AI choice for the oscillator check. Not UET-distinct."
+}

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1258,
+    "entries": 1259,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1005,
+      "research": 1006,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "a4619a9615b4082e823d68b7dc0aec899daaf3ab68757c6fa9d0a331ad70132b",
-      "entries": 19
+      "sha256": "0b4b7af8e51bcbbbde0f707c76265614be360bdf34f982baedd3093387b64043",
+      "entries": 20
     },
     {
       "path": "2026-08-14.md",
@@ -25646,12 +25646,32 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-026-c_seed_spectral_index-raised-to-l2",
       "start_line": 201,
-      "end_line": 210,
+      "end_line": 211,
       "title": "Topic 0.26: C_SEED_SPECTRAL_INDEX raised to L2",
-      "entry_sha256": "cc508c7e23f4da9352592e98b6541a431bbf22d83275f10c9712c90cd736021f",
+      "entry_sha256": "d3de83162b9ebea5e79057d5dbed69a9d9939c26ad472338f8df334d17942e13",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-wave-hk1-why-12-k-t-per-slot",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-wave-hk1-why-12-k-t-per-slot",
+      "start_line": 212,
+      "end_line": 222,
+      "title": "Topic 0.26: wave HK1, why 1/2 k T per slot",
+      "entry_sha256": "5c0796fab434ce695ae4cdf6183e9e4c086c211b2080c12d83c789d0ea721e84",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"

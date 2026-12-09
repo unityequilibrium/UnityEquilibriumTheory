@@ -106,3 +106,10 @@
 ## 2026-12-09 C_SEED_SPECTRAL_INDEX raised to L2 (author)
 - Author in chat: 'ยกเป็น L2' after the T048 edge PASS (P-ACT z = -1.94) and the stated BAO tension (-3.2 to -3.9).
 - Counts 178: L0 1, L1 142, L2 28.
+
+## 2026-12-09 Wave HK1: the 1/2 k T per slot is the 4D Smarr factor (C_HALF_KT_IS_SMARR, L1)
+- Code core/03_lanes/observation/uet_half_kt.py, 56 physics tests. Author asked why 1/2 k T.
+- One slot per Planck area gives (D-2)/(4(D-3)) k T per slot: 1/2 only in D = 4 (M = 2TS), so geometry, not equipartition.
+- Horizon-frequency oscillators (mu = 42.5) and phase-space states (mu = 0.006-0.011) are excluded by SR1.
+- Open: why the cosmic count uses the horizon's Smarr degrees of freedom. Not UET-distinct.
+
