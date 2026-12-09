@@ -1,0 +1,40 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_BT1_SLOT_BITS",
+  "claim_id": "C_SLOT_BITS",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "bits from entropy per Planck area",
+      "value": 0.3607,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "energy per entropy-bit needed by gravity",
+      "value": "2 kT ln 2 = 1.386 kT",
+      "uncertainty": null,
+      "unit": "kT"
+    },
+    {
+      "name": "Landauer-bit count per Planck area",
+      "value": 0.7213,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "mu eta for entropy bits with Landauer energy",
+      "value": 0.25,
+      "uncertainty": null,
+      "unit": "dimensionless (gravity needs 0.5)"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_slot_bits.py",
+    "commit": "b86592230"
+  },
+  "artifacts": [],
+  "date": "2026-12-09",
+  "note": "Topics 0.26, 0.12 and 0.13. Reading slots as bits is an AI mapping of the author's 'information = state numbers on a carrier'; the copy-then-kill reading of 2 k T ln 2 is an AI interpretation, to be put to the author. Not UET-distinct."
+}

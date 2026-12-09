@@ -1,0 +1,46 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_HE1_SLOT_ONE_PLANCK",
+  "claim_id": "C_SLOT_ONE_PLANCK",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "de Sitter equilibrium: H^2 / (8 pi G rho / 3)",
+      "value": "1/(2 mu eta)",
+      "uncertainty": null,
+      "unit": "exact"
+    },
+    {
+      "name": "rate law matches Raychaudhuri iff",
+      "value": "kappa_V mu = 1, eta mu = 1/2",
+      "uncertainty": null,
+      "unit": "exact"
+    },
+    {
+      "name": "surface energy / (2 T S)",
+      "value": "2 mu eta",
+      "uncertainty": null,
+      "unit": "exact"
+    },
+    {
+      "name": "seed sphere count at mu = 1",
+      "value": "4 pi",
+      "uncertainty": null,
+      "unit": "exact"
+    },
+    {
+      "name": "SR1 window as energy per slot eta",
+      "value": "0.48-1.53 k T (w <= 1/3)",
+      "uncertainty": null,
+      "unit": "kT"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_slot_one_planck.py",
+    "commit": "aa527bb2b"
+  },
+  "artifacts": [],
+  "date": "2026-12-09",
+  "note": "Topics 0.26 and 0.12. Padmanabhan's holographic equipartition (recalled), generalised to mu slots per Planck area with eta k T each (AI). Gravity fixes only mu eta = 1/2; mu = 1 is the classical equipartition choice eta = 1/2. CosMIn's mode count identified with N_sur as Padmanabhan does. Not UET-distinct."
+}

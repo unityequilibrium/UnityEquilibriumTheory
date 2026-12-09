@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1254,
+    "entries": 1255,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1001,
+      "research": 1002,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "58bf0646a41f2916c8f2a8c5954a556657ebb5c5bf47273f18b04329222bba55",
-      "entries": 15
+      "sha256": "6ade4b235d5b0ddd14e3a2b23bb589a3f87f2ef17792f537daf78bfb6d12f44c",
+      "entries": 16
     },
     {
       "path": "2026-08-14.md",
@@ -25566,9 +25566,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topics-026-and-012-wave-sr1-slot-count-on-the-planck-seed",
       "start_line": 157,
-      "end_line": 166,
+      "end_line": 167,
       "title": "Topics 0.26 and 0.12: wave SR1, slot count on the Planck seed",
-      "entry_sha256": "50dc320dc10b6a5012b462314a8366ace07fa1c0950b829f832fa909006da682",
+      "entry_sha256": "17a2ce724adebf0d1a268c8de099cac31e0a84c9236158db47f920a691aa8d0d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topics-026-and-012-the-lambda-line-in-one-pass-waves-um1-he1-bt1-rh1",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topics-026-and-012-the-lambda-line-in-one-pass-waves-um1-he1-bt1-rh1",
+      "start_line": 168,
+      "end_line": 177,
+      "title": "Topics 0.26 and 0.12: the Lambda line in one pass (waves UM1, HE1, BT1, RH1)",
+      "entry_sha256": "5d2e06d2155fa5394e555cd32ed523fdc2532d3874e08ca23b2157af24acd743",
       "stream": "research",
       "areas": [
         "research-core"

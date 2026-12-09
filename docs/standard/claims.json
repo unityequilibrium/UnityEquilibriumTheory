@@ -1376,6 +1376,42 @@
       "note": "Topics 0.26 and 0.12, follows C_SEED_COUNT_INFLATION and C_DROP_COUNT. Bounds AI-recalled; rule-to-mu mapping is an AI choice. Not UET-distinct."
     },
     {
+      "claim_id": "C_UNIMODULAR_PARENT",
+      "statement": "The parent action can be written in Henneaux-Teitelboim unimodular form: Lambda is then a constant of motion by its own equation and equals the integration constant C of wave VD1; the Lagrangian history matches VD1's trace-free history, and a constant added to the potential only shifts Lambda and never changes the history (only differences of vacuum energy act).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_UM1_UNIMODULAR_PARENT"
+      ],
+      "note": "Topics 0.12 and 0.26; plan LAMBDA_LINE_PLAN_2026-12-09.md approved in chat ('คำนวณเลยทั้งหมด'). Henneaux-Teitelboim 1989 form (AI choice among unimodular forms) applied to the C1 minisuperspace with lapse, dust and radiation as fixed-EOS fluids. Value of Lambda not fixed. Quantum pair (Lambda, tau) left open. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SLOT_ONE_PLANCK",
+      "statement": "Holographic equipartition reproduces the Friedmann and Raychaudhuri equations only when the energy per Planck area of the Hubble horizon is half of k T (mu eta = 1/2, the de Sitter Smarr relation). Gravity fixes that product, not the count: mu = 1, the 4 pi of the seed, is exactly one classical quadratic degree of freedom (1/2 k T) per Planck area. SR1's window corresponds to 0.48-1.53 k T per slot.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_HE1_SLOT_ONE_PLANCK"
+      ],
+      "note": "Topics 0.26 and 0.12. Padmanabhan's holographic equipartition (recalled), generalised to mu slots per Planck area with eta k T each (AI). Gravity fixes only mu eta = 1/2; mu = 1 is the classical equipartition choice eta = 1/2. CosMIn's mode count identified with N_sur as Padmanabhan does. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SLOT_BITS",
+      "statement": "If the horizon slots are bits, counting them from the entropy (0.361 per Planck area) and giving each Landauer's k T ln 2 misses what gravity needs by a factor 2: entropy bits need 2 k T ln 2 each, and Landauer bits need 0.721 per Planck area (twice the entropy count). Both bit counts lie inside SR1's window.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_BT1_SLOT_BITS"
+      ],
+      "note": "Topics 0.26, 0.12 and 0.13. Reading slots as bits is an AI mapping of the author's 'information = state numbers on a carrier'; the copy-then-kill reading of 2 k T ln 2 is an AI interpretation, to be put to the author. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SEED_REHEATING",
+      "statement": "Padmanabhan's count with one slot per Planck area fixes the e-folds between pivot exit and the end of inflation, N_* = 53.7, whatever the reheating; reheating only trades the inflation scale against the reheating temperature. In the slow-roll attractor class this gives n_s = 0.963, inside Planck 2018 (2 sigma window mu = 0.87-1.36) but 3.4 sigma below the recalled ACT DR6 combination; the bit counts give n_s = 0.946 and 0.874 and fail both. With HE1, Planck 2018 leaves 0.37-0.57 k T per slot, so one classical degree of freedom per Planck area is the only candidate left.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_RH1_SEED_REHEATING"
+      ],
+      "note": "Topic 0.26. SC1's count with H at pivot exit = H_inf (N_* shifts by (1/2) ln(V_*/rho_end) otherwise, +1.15 for 10). Slow-roll class formulas and the n_s values are AI-recalled; the P-ACT-LB tension is reported, not decided, and would need a Test Card with the papers read. Constant-w reheating. Not UET-distinct."
+    },
+    {
       "claim_id": "C_BURN_GRAVITY",
       "statement": "In general relativity with conserved energy-momentum, energy use moves gravity and adds none: trapped light and its walls have no net stress, escaping light lowers the mass. Streaming light gives a flat rotation curve (v^2 = M/r + 2L) but its share is twice the light-crossing time over the rest-mass burn time, 1.3e-8 for solar mass-to-light at 30 kpc, and no slower carrier helps. Burning lowers the late expansion for the same early universe, the wrong sign and at most 3e-6 against the needed 7e-2. Traces of conserved energy use therefore answer neither 0.1, 0.15 nor 0.3.",
       "level": "L1_CONSISTENT",

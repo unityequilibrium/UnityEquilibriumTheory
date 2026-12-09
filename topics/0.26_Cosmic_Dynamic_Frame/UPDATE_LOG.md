@@ -90,3 +90,9 @@
 - Code core/03_lanes/observation/uet_seed_rule_bounds.py, 48 physics tests. V^1/4 rises e^59.2 per unit mu.
 - r < 0.036 and T_rh > 5 MeV allow mu = 0.326-1.038 (1.276 with kination). mu = 1 and bits (0.361) survive; A/4 and LQG punctures excluded.
 - Not UET-distinct. Why one slot per Planck area is still open.
+
+## 2026-12-09 Waves UM1, HE1, BT1, RH1: the Lambda line in one pass (4 claims, L1)
+- Plan LAMBDA_LINE_PLAN_2026-12-09.md, approved in chat; summary LAMBDA_LINE_SUMMARY_2026-12-09.md. 239 physics tests.
+- UM1: unimodular parent, Lambda = VD1's C by its own equation. HE1: gravity fixes mu eta = 1/2 (half k T per Planck area); mu = 1 = one classical dof.
+- BT1: entropy bits need 2 k T ln 2 each. RH1: mu = 1 fixes N_* = 53.7 for any reheating, attractor n_s = 0.963; bit rules fail n_s.
+- Risk: recalled ACT DR6 n_s = 0.9743 puts mu = 1 3.4 sigma low; next is a Test Card with the papers read. Not UET-distinct.

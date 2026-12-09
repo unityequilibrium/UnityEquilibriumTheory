@@ -1,5 +1,11 @@
 # Topic 0.12 update log
 
+## 2026-12-09 - Wave UM1: the parent action in unimodular form (C_UNIMODULAR_PARENT, L1)
+
+- Code `core/03_lanes/scalar_tensor/uet_unimodular_parent.py`, 42 physics tests. Henneaux-Teitelboim pair added to the C1 minisuperspace.
+- Lambda is constant by its own equation and equals VD1's C; the Lagrangian history matches VD1 to 1e-9; a constant in W only shifts Lambda.
+- Rest of the Lambda line (HE1, BT1, RH1) in topic 0.26. Not UET-distinct.
+
 ## 2026-12-09 - Wave DC1: vacuum drops do not move the 4 pi count (C_DROP_COUNT, L1)
 
 - Code `core/03_lanes/observation/uet_drop_count.py`, 45 physics tests, result `R_DC1_DROP_COUNT`.
