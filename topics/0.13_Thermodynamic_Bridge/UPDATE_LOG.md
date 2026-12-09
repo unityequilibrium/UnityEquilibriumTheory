@@ -30,6 +30,13 @@
   performed during this preparation. Original worktree and463old statuses preserved.
 
 
+## 2026-12-09 - Wave SD1: the Sun's trace as Sigma, I and D (C_SUN_SIGMA_I_D, L1)
+
+- Code `core/03_lanes/open_system/uet_sun_sigma_i_d.py`, 90 physics tests, result `R_SD1_SUN_SIGMA_I_D`. System chosen by the AI.
+- Sigma = 1.40e26 J/K per s (1.47e49 bits/s); D carries 0.99937 of it while light travels.
+- Readable I capped at 2 S_sun (about 6e35-7e35 J/K); Sigma passes it within 120-170 yr; I/Sigma <= 4e-8 over the Sun's age.
+- Light-entropy reading of the environment valid only for T0 <= 3 T_s/4. Not UET-distinct. Next: a system where I is not negligible.
+
 ## 2026-12-09 - Field map: are Sigma, I and D real quantities? (reading only)
 
 - Author asked whether these exist in real equations. File: `Doc/LITERATURE_MAP_SIGMA_I_D_2026-12-09.md`. No code, data, card or claim.

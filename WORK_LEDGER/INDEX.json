@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1244,
+    "entries": 1245,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 991,
+      "research": 992,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "12859a101c8df51a1bf40bca6a8ecdf9c7bee2843e075530a79407376ae78b1a",
-      "entries": 5
+      "sha256": "de360817e75d528134b88e67e662462759286d2f9b09359855123d6be7d07d58",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -25366,9 +25366,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-013-field-map-are-sigma-i-and-d-real-quantities",
       "start_line": 47,
-      "end_line": 56,
+      "end_line": 57,
       "title": "Topic 0.13: field map, are Sigma, I and D real quantities",
-      "entry_sha256": "abcd7673db914ff6678468be2619c65747151ce99e29d81e5fda54b72059703e",
+      "entry_sha256": "2f354eb54256a0e9815540fc5f4ffbb74b4d4e2c4ac11b4e4542ccb090345b2e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-013-wave-sd1-suns-trace-as-sigma-i-d",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-013-wave-sd1-suns-trace-as-sigma-i-d",
+      "start_line": 58,
+      "end_line": 67,
+      "title": "Topic 0.13 wave SD1: Sun's trace as Sigma, I, D",
+      "entry_sha256": "385e39cfbf9b526725c956e0cca81c64a64e2fff52c0a5cc7f9d4ad5147cde7a",
       "stream": "research",
       "areas": [
         "research-core"

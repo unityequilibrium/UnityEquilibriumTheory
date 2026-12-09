@@ -1,0 +1,82 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SD1_SUN_SIGMA_I_D",
+  "claim_id": "C_SUN_SIGMA_I_D",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "entropy carried by sunlight leaving the surface, (4/3) L / T_s",
+      "value": 8.84e+22,
+      "uncertainty": null,
+      "unit": "J/K/s"
+    },
+    {
+      "name": "same in bits",
+      "value": 9.24e+45,
+      "uncertainty": null,
+      "unit": "bit/s"
+    },
+    {
+      "name": "entropy production once absorbed at T0 = 2.7255 K, L / T0",
+      "value": 1.4e+26,
+      "uncertainty": null,
+      "unit": "J/K/s"
+    },
+    {
+      "name": "same in bits",
+      "value": 1.47e+49,
+      "uncertainty": null,
+      "unit": "bit/s"
+    },
+    {
+      "name": "D / Sigma, coarse reading",
+      "value": 0.99937,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "Sun entropy, Sackur-Tetrode, uniform density, T 1e6-1.5e7 K",
+      "value": "2.7e35 to 3.7e35",
+      "uncertainty": null,
+      "unit": "J/K"
+    },
+    {
+      "name": "time after which the Araki-Lieb cap 2 S_sun on I falls below Sigma",
+      "value": "120 to 170",
+      "uncertainty": null,
+      "unit": "yr"
+    },
+    {
+      "name": "I / Sigma upper bound over the Sun's age (Sigma 2.0e43 J/K)",
+      "value": 4e-08,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "coarse D >= 0 only for T0 / T_s at most",
+      "value": 0.75,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "Planck-spectrum entropy flux against (4/3) sigma T^3, 5 temperatures",
+      "value": "5/5 within 1e-8",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "Sigma = I + D and Petela exergy route, random rows",
+      "value": "20/20 each within 1e-10",
+      "uncertainty": null,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_sun_sigma_i_d.py",
+    "commit": "8b4871837"
+  },
+  "artifacts": [],
+  "date": "2026-12-09",
+  "note": "Topic 0.13, author asked for one real system after the field map LITERATURE_MAP_SIGMA_I_D. System chosen by the AI. Sun as a blackbody at 5772 K, space as a reservoir at 2.7255 K, Delta S_sun set to zero, uniform-density Sackur-Tetrode for S_sun: AI choices. Two readings of the environment entropy: coarse (the light's entropy) and fine (unitary, I capped by Araki-Lieb); the true readable I is model dependent and only bounded. Simpson convergence is third order because of a u^3 ln u term. Nearest theory: Esposito, Lindenberg and Van den Broeck 2010; Ptaszynski and Esposito 2019; Planck radiation entropy; Petela 1964 exergy. Not UET-distinct."
+}
