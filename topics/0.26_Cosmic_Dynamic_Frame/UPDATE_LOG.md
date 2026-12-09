@@ -150,3 +150,9 @@
 - The horizon chain needs total w >= -1; total w = Omega_DE w_DE, so dark energy may dip below -1.
 - DESI-like CPL: w_DE to -1.48, total w never below -0.535. UET psi: 40/200 runs apparent phantom (to -1.061), 0/200 total.
 - Breaks only for w_DE < -1/Omega_DE (-1.43 today) or a phantom future. Not UET-distinct.
+
+## 2026-12-09 Wave WC1: why the capacity never shrinks (C_CAPACITY_NEVER_SHRINKS, L1)
+- Code core/03_lanes/observation/uet_wald_capacity.py, 53 physics tests. Author: 'ต่อเลย' after PH1.
+- Wald entropy of the event horizon = Einstein-frame area; there dH_E/dt_E <= 0 if F > 0 and kinetic energy > 0.
+- Observer's H can rise (89 of 2000 random states) but the capacity's entropy cannot fall; 200/200 grid runs confirm.
+- The ledger (apparent horizon) is frame-dependent (4e-4 today); the capacity is not. Not UET-distinct.

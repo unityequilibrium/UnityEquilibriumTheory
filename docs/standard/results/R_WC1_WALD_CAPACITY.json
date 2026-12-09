@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_WC1_WALD_CAPACITY",
+  "claim_id": "C_CAPACITY_NEVER_SHRINKS",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "Einstein-frame dH_E/dt_E",
+      "value": "-(rho_m/F^2 + (2F + 3F'^2) pi^2/(2F^3))/2 <= 0",
+      "uncertainty": null,
+      "unit": "relation"
+    },
+    {
+      "name": "random admissible states with Jordan dH/dt > 0 (of 2000 draws)",
+      "value": 89,
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "max dH_E/dt_E over those draws",
+      "value": -0.0047,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "grid runs where the Wald entropy of the event horizon falls (of 200)",
+      "value": 0,
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "min H_E R_E over the 200 grid runs",
+      "value": "1 - 8e-12",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "apparent-horizon frame mismatch today at T040 best point",
+      "value": 0.00041,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_wald_capacity.py",
+    "commit": "1cd6baf34"
+  },
+  "artifacts": [],
+  "date": "2026-12-09",
+  "note": "Topic 0.26; author said 'ต่อเลย' after PH1 (2026-12-09), continuing 'why behaviour stays non-phantom'. Wald entropy (Wald 1993; Jacobson, Kang & Myers 1994) and Einstein-frame NEC for scalar-tensor theories are standard [recall]. Random-state ranges and the CF1/T040 grid are AI choices. Conditions: F > 0, scalar kinetic sign as in the action. Not UET-distinct."
+}

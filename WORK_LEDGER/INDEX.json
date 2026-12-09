@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1266,
+    "entries": 1267,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1013,
+      "research": 1014,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "f82c78fb45253884ebc220682dd13b9e90acd33167e7e35b102a3de7e3ec665d",
-      "entries": 27
+      "sha256": "703cba6b6c4fc7769788008304201048512e87e8cf116ed2ad8ead72193de80e",
+      "entries": 28
     },
     {
       "path": "2026-08-14.md",
@@ -25806,9 +25806,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-026-wave-ph1-phantom-dark-energy-vs-phantom-behaviour",
       "start_line": 289,
-      "end_line": 298,
+      "end_line": 299,
       "title": "Topic 0.26: wave PH1, phantom dark energy vs phantom behaviour",
-      "entry_sha256": "a7d4af89aa5335fd2cbe53996cd2ce4bf1abffd11ba73260b94ff1e5a6faf689",
+      "entry_sha256": "ebc258d95c39e1fc125ba5195b6131fa3dedfae87257cbe01243810e662fc37c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-wave-wc1-why-the-capacity-never-shrinks",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-wave-wc1-why-the-capacity-never-shrinks",
+      "start_line": 300,
+      "end_line": 309,
+      "title": "Topic 0.26: wave WC1, why the capacity never shrinks",
+      "entry_sha256": "f02c76d2d3685ce8b26f02fcc6623ba20b75f1dc963e3805b886584d225d1223",
       "stream": "research",
       "areas": [
         "research-core"

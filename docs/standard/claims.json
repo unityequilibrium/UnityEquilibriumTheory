@@ -1358,6 +1358,15 @@
       "note": "Topic 0.26; author asked 'Research phantom next' after HJ1 (2026-12-09). The horizon chain needs total w >= -1 (Hdot <= 0), not dark-energy w >= -1. DESI-like CPL (w0 = -0.75, wa = -0.8, Om = 0.30) is an AI choice as in CE1; UET runs are the CF1/T040 grid (AI grid). Nearest: scalar-tensor apparent phantom without ghosts (Boisseau et al. 2000). The future of the real universe is not seen by data. Not UET-distinct."
     },
     {
+      "claim_id": "C_CAPACITY_NEVER_SHRINKS",
+      "statement": "In the parent action the capacity never shrinks, by construction rather than by luck: counted with Wald entropy (proportional to F times the area), the future event horizon carries the same entropy in the observer's (Jordan) frame and in the Einstein frame, and there dH_E/dt_E = -(rho_m/F^2 + (2F + 3F'^2) pi^2/(2F^3))/2 <= 0 whenever gravity stays attractive (F > 0) and the field's kinetic energy is positive. The observer's H can still rise (89 of 2000 random admissible states), but the capacity's entropy cannot fall; all 200 grid runs allowed today confirm it. The ledger (apparent horizon) is frame-dependent (4e-4 today at T040's best point); the capacity is not.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_WC1_WALD_CAPACITY"
+      ],
+      "note": "Topic 0.26; author said 'ต่อเลย' after PH1 (2026-12-09), continuing 'why behaviour stays non-phantom'. Wald entropy (Wald 1993; Jacobson, Kang & Myers 1994) and Einstein-frame NEC for scalar-tensor theories are standard [recall]. Random-state ranges and the CF1/T040 grid are AI choices. Conditions: F > 0, scalar kinetic sign as in the action. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PSI_FUTURE_CEILING",
       "statement": "Run into the future with its own equations, UET's thawing psi (wave C1, the T040 grid allowed today) rolls to the bottom of its potential and leaves rho* as Lambda, so the future becomes Lambda without a chosen rate; under the author's horizon ceiling the area never falls, all 200 runs pass if psi's energy is not counted with the vacuum, and 93 of 200 pass if it is: an overdamped psi (m below 1.5 H_inf = 1.255 H0) overfills for ever after and a large displacement overfills today (T040's best point 1.013).",
       "level": "L1_CONSISTENT",
