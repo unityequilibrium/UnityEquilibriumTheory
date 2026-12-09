@@ -96,3 +96,9 @@
 - UM1: unimodular parent, Lambda = VD1's C by its own equation. HE1: gravity fixes mu eta = 1/2 (half k T per Planck area); mu = 1 = one classical dof.
 - BT1: entropy bits need 2 k T ln 2 each. RH1: mu = 1 fixes N_* = 53.7 for any reheating, attractor n_s = 0.963; bit rules fail n_s.
 - Risk: recalled ACT DR6 n_s = 0.9743 puts mu = 1 3.4 sigma low; next is a Test Card with the papers read. Not UET-distinct.
+
+## 2026-12-09 Test Card T048: one-slot seed against n_s, PASS at the edge (C_SEED_SPECTRAL_INDEX stays L0)
+- Approved by the author before the run. Predicted n_s 0.9627-0.9635 (mu = 1, attractor class).
+- ACT DR6 P-ACT 0.9709 +- 0.0038: z = -1.94, PASS (limit 2). CMB-only sets all within 2 sigma.
+- Reported: with BAO and lensing (P-ACT-LB) z = -3.17, last ACT column -3.89. The seed survives the CMB, not yet the BAO-led rise of n_s.
+- Not UET-distinct. Author decides on L2.

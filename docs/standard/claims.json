@@ -1415,8 +1415,10 @@
       "claim_id": "C_SEED_SPECTRAL_INDEX",
       "statement": "With one slot per Planck area on the seed (mu = 1, the 4 pi count), the e-folds after pivot exit are N_* = 53.7-54.8, so in the slow-roll attractor class (Starobinsky, Higgs inflation, alpha-attractors) the scalar spectral index is n_s = 0.9627-0.9635, consistent within 2 sigma with the ACT DR6 P-ACT measurement.",
       "level": "L0_SPECULATIVE",
-      "evidence": [],
-      "note": "Topic 0.26; to be confronted by Test Card T048 (brief PROPOSAL_T048_SEED_SPECTRAL_INDEX_2026-12-09.md). Attractor class is an AI choice declared before the data. Not UET-distinct."
+      "evidence": [
+        "R_T048_SEED_SPECTRAL_INDEX"
+      ],
+      "note": "Topic 0.26; to be confronted by Test Card T048 (brief PROPOSAL_T048_SEED_SPECTRAL_INDEX_2026-12-09.md). Attractor class is an AI choice declared before the data. Not UET-distinct. T048 PASS at the edge (z = -1.94 on P-ACT); with BAO and lensing z = -3.2 to -3.9 (reported)."
     },
     {
       "claim_id": "C_BURN_GRAVITY",
