@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_PH1_PHANTOM_TOTAL",
+  "claim_id": "C_PHANTOM_NOT_BEHAVIOUR",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "DESI-like CPL: w_DE crosses -1 at z",
+      "value": 0.455,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "DESI-like CPL: min w_DE over 0 <= z <= 10",
+      "value": -1.477,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "DESI-like CPL: min total w over 0 <= z <= 10",
+      "value": -0.535,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "chain breaks only if w_DE below -1/Omega_DE (today)",
+      "value": -1.43,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "UET psi runs with apparent phantom past (of 200 allowed)",
+      "value": 40,
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "UET psi: min apparent w_DE (z < 2)",
+      "value": -1.061,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "UET psi runs with total w below -1 (of 200)",
+      "value": 0,
+      "uncertainty": null,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_phantom_total.py",
+    "commit": "c78a02d76"
+  },
+  "artifacts": [],
+  "date": "2026-12-09",
+  "note": "Topic 0.26; author asked 'Research phantom next' after HJ1 (2026-12-09). The horizon chain needs total w >= -1 (Hdot <= 0), not dark-energy w >= -1. DESI-like CPL (w0 = -0.75, wa = -0.8, Om = 0.30) is an AI choice as in CE1; UET runs are the CF1/T040 grid (AI grid). Nearest: scalar-tensor apparent phantom without ghosts (Boisseau et al. 2000). The future of the real universe is not seen by data. Not UET-distinct."
+}

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1262,
+    "entries": 1266,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1009,
+      "research": 1013,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "80de500c8cfefbec43566bac1b23dd4f38e81f45794e36036814352ced66abeb",
-      "entries": 23
+      "sha256": "f82c78fb45253884ebc220682dd13b9e90acd33167e7e35b102a3de7e3ec665d",
+      "entries": 27
     },
     {
       "path": "2026-08-14.md",
@@ -25726,9 +25726,89 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-026-λ-line-paused",
       "start_line": 245,
-      "end_line": 254,
+      "end_line": 255,
       "title": "Topic 0.26: Λ line paused",
-      "entry_sha256": "722a3e4d3bfa929c3b14e7a47349b676bfe79e723bd2f6195ccc02c5c426f3cc",
+      "entry_sha256": "e27deba594c85c5df51f82c1a5a463fc40b5db6aa9338b3a2c3cf2dd9bc5d26f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#author-decision-คิวบิต-pays-two-kills",
+      "source": "2026/2026-12-09.md",
+      "anchor": "author-decision-คิวบิต-pays-two-kills",
+      "start_line": 256,
+      "end_line": 266,
+      "title": "Author decision: \"คิวบิต\" pays two kills",
+      "entry_sha256": "122e1cfbdadede3717d7b9d9987c51de7dc13044b0bc3f8567b098cb09f912fe",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-wave-th1-two-horizons",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-wave-th1-two-horizons",
+      "start_line": 267,
+      "end_line": 277,
+      "title": "Topic 0.26: wave TH1, two horizons",
+      "entry_sha256": "22baea5f8219d6e067053f2f2438dd417f03f9f39b8a90c9a286dc877f1fc5e8",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-wave-hj1-how-the-two-horizons-join",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-wave-hj1-how-the-two-horizons-join",
+      "start_line": 278,
+      "end_line": 288,
+      "title": "Topic 0.26: wave HJ1, how the two horizons join",
+      "entry_sha256": "0b6c08b5a1a98076c62999c6fdd3112ede9a0bcbe9109572af7d5d1bbf0e838d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-wave-ph1-phantom-dark-energy-vs-phantom-behaviour",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-wave-ph1-phantom-dark-energy-vs-phantom-behaviour",
+      "start_line": 289,
+      "end_line": 298,
+      "title": "Topic 0.26: wave PH1, phantom dark energy vs phantom behaviour",
+      "entry_sha256": "a7d4af89aa5335fd2cbe53996cd2ce4bf1abffd11ba73260b94ff1e5a6faf689",
       "stream": "research",
       "areas": [
         "research-core"

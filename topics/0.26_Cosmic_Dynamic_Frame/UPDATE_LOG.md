@@ -127,3 +127,26 @@
 
 ## 2026-12-09 Λ line paused (owner)
 - State and resume points recorded in Doc/LAMBDA_LINE_SUMMARY_2026-12-09.md (section "Paused").
+
+## 2026-12-09 Author: a "คิวบิต" pays two kills
+- Owner chose two kills (clearing a slot for the copy, then the bit's death): 2 k T ln 2 per bit lifecycle, recorded in core/AUTHOR_PROPOSITION.md §4.
+- This closes BT1's energy factor 2 for bits counted from the entropy; that count (mu = 0.361) still fails n_s (RH1), so the data-favoured seed stays mu ≈ 1 with 1/2 k T per slot.
+- No new calculation (the words settle it). C_SLOT_BITS note updated, level unchanged.
+
+## 2026-12-09 Wave TH1: two horizons, two jobs (C_TWO_HORIZONS, L1)
+- Code core/03_lanes/observation/uet_two_horizons.py, 36 physics tests. Author: the two horizons are not the same; research it.
+- Apparent (Hubble) horizon: T dS = -dE exactly at every epoch, the edge where behaviour's heat is booked.
+- Event horizon (author's 'what can be seen'): records 0.21 of the heat today and tends to exactly 1/4 for ever, though 16.7 vs 14.5 Gly converge.
+- Seed count belongs to the apparent horizon, capacity to the event horizon; same only in pure de Sitter. Not UET-distinct.
+
+## 2026-12-09 Wave HJ1: how the two horizons join (C_HORIZON_JOIN, L1)
+- Code core/03_lanes/observation/uet_horizon_join.py, 50 physics tests. Author: 'Research the join'.
+- With no phantom future: booked (R_A) <= reachable (R_E) <= final capacity (c/H_L), all meet at the end.
+- Booked share of the final capacity = Omega_Lambda(a) exactly (0.685 today); reachable share 0.905.
+- A phantom future (w < -1) puts the ledger outside the reach: the chain is the null energy condition. Not UET-distinct.
+
+## 2026-12-09 Wave PH1: phantom dark energy is not phantom behaviour (C_PHANTOM_NOT_BEHAVIOUR, L1)
+- Code core/03_lanes/observation/uet_phantom_total.py, 34 physics tests. Author: 'Research phantom next'.
+- The horizon chain needs total w >= -1; total w = Omega_DE w_DE, so dark energy may dip below -1.
+- DESI-like CPL: w_DE to -1.48, total w never below -0.535. UET psi: 40/200 runs apparent phantom (to -1.061), 0/200 total.
+- Breaks only for w_DE < -1/Omega_DE (-1.43 today) or a phantom future. Not UET-distinct.

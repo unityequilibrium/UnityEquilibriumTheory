@@ -1331,6 +1331,33 @@
       "note": "Background only; Omega_m, Omega_r and the future histories are AI choices; vacuum-only counting carried from HC1. Not UET-distinct. The ceiling demands a Lambda future but cannot judge a past history from past data alone."
     },
     {
+      "claim_id": "C_TWO_HORIZONS",
+      "statement": "The two cosmic horizons do different jobs. The apparent (Hubble) horizon records exactly the heat of the energy that flows through it (T dS = -dE with T = 1/2 pi R, S = A/4G) at every epoch of flat Lambda-CDM, so it is the edge where behaviour is booked. The future event horizon (the author's 'what can be seen', the edge of reach) records only 0.21 of that heat today and tends to exactly 1/4 for ever, although its radius approaches the Hubble radius (16.7 vs 14.5 Gly today). So the seed count belongs to the apparent horizon and the capacity limit to the event horizon; they coincide only in pure de Sitter.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TH1_TWO_HORIZONS"
+      ],
+      "note": "Topic 0.26; author asked to research whether the two horizons are the same edge of behaviour (2026-12-09). 'Edge of behaviour' read (AI) as the boundary where -dE = T dS (energy through = heat recorded) with T = 1/(2 pi R), S = A/4G. Field: Cai & Kim 2005, Cai & Cao gr-qc/0611071, Cai, Cao & Hu 0809.1554, Wang, Gong & Abdalla gr-qc/0511051 (event horizon fails). Planck 2018 inputs recalled (AI choice). Not UET-distinct."
+    },
+    {
+      "claim_id": "C_HORIZON_JOIN",
+      "statement": "The ledger (apparent horizon) and the capacity (future event horizon) join as one chain: when the future is never phantom (Hdot <= 0) and Lambda is the end state, R_A <= R_E <= c/H_L at every epoch, so what is booked never exceeds what can be reached, which never exceeds the final capacity S = 3 pi/(Lambda L_P^2), and all three meet at the end. The booked share of the final capacity is exactly Omega_Lambda(a) (0.685 today) and the reachable share is 0.905 today. A phantom future (constant w < -1: R_E/R_A = 2/(-1-3w) < 1) puts the ledger outside the reach, so the chain is the null energy condition, the same condition as the event-horizon area never falling.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_HJ1_HORIZON_JOIN"
+      ],
+      "note": "Topic 0.26; author asked 'Research the join' after TH1 (2026-12-09). Ledger = apparent horizon, capacity = event horizon, final page = de Sitter horizon of Lambda (AI reading of the author's 'what can be seen' and 'behaviour'). Planck 2018 inputs recalled (AI choice). The ordering under the null energy condition is standard; not UET-distinct."
+    },
+    {
+      "claim_id": "C_PHANTOM_NOT_BEHAVIOUR",
+      "statement": "A phantom dark energy is not phantom behaviour of the universe. The horizon chain (ledger inside reach inside final capacity) needs the total expansion never to speed up its rate (total w >= -1), and with matter present total w = Omega_DE w_DE, so dark energy can dip below -1 while the whole stays above. A DESI-like CPL past (w_DE down to -1.48, crossing -1 at z = 0.45) keeps total w above -0.535 for 0 <= z <= 10; in UET's own psi, 40 of the 200 runs allowed today show an apparent phantom past (w_DE down to -1.061) and none has total w below -1. The chain would break only for w_DE below -1/Omega_DE (-1.43 today) or a phantom future, which data cannot see.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_PH1_PHANTOM_TOTAL"
+      ],
+      "note": "Topic 0.26; author asked 'Research phantom next' after HJ1 (2026-12-09). The horizon chain needs total w >= -1 (Hdot <= 0), not dark-energy w >= -1. DESI-like CPL (w0 = -0.75, wa = -0.8, Om = 0.30) is an AI choice as in CE1; UET runs are the CF1/T040 grid (AI grid). Nearest: scalar-tensor apparent phantom without ghosts (Boisseau et al. 2000). The future of the real universe is not seen by data. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PSI_FUTURE_CEILING",
       "statement": "Run into the future with its own equations, UET's thawing psi (wave C1, the T040 grid allowed today) rolls to the bottom of its potential and leaves rho* as Lambda, so the future becomes Lambda without a chosen rate; under the author's horizon ceiling the area never falls, all 200 runs pass if psi's energy is not counted with the vacuum, and 93 of 200 pass if it is: an overdamped psi (m below 1.5 H_inf = 1.255 H0) overfills for ever after and a large displacement overfills today (T040's best point 1.013).",
       "level": "L1_CONSISTENT",
@@ -1400,7 +1427,7 @@
       "evidence": [
         "R_BT1_SLOT_BITS"
       ],
-      "note": "Topics 0.26, 0.12 and 0.13. Reading slots as bits is an AI mapping of the author's 'information = state numbers on a carrier'; the copy-then-kill reading of 2 k T ln 2 is an AI interpretation, to be put to the author. Not UET-distinct."
+      "note": "Topics 0.26, 0.12 and 0.13. Reading slots as bits is an AI mapping of the author's 'information = state numbers on a carrier'; the copy-then-kill reading of 2 k T ln 2 is an AI interpretation, to be put to the author. Not UET-distinct. Author 2026-12-09: the 'คิวบิต' (a bit copied then killed) pays two kills (clear a slot for the copy, then die), so 2 k T ln 2 per bit is the author's reading; this closes the energy factor 2 for the entropy count, but that count (mu = 0.361) still fails n_s (RH1). Level unchanged."
     },
     {
       "claim_id": "C_HALF_KT_IS_SMARR",

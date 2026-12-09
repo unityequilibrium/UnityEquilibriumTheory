@@ -1,0 +1,46 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_HJ1_HORIZON_JOIN",
+  "claim_id": "C_HORIZON_JOIN",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "ordering with no phantom future",
+      "value": "R_A <= R_E <= c/H_L, all equal at the end",
+      "uncertainty": null,
+      "unit": "relation"
+    },
+    {
+      "name": "booked share of final capacity (R_A H_L/c)^2",
+      "value": "Omega_Lambda(a); 0.685 today",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "reachable share of final capacity (R_E H_L/c)^2 today",
+      "value": 0.905,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "R_E / R_A for one fluid of constant w",
+      "value": "2/(-1-3w): 1.18 at w = -0.9, 0.87 at w = -1.1",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "R_E / R_A today with Planck matter and w = -1.1",
+      "value": 0.998,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_horizon_join.py",
+    "commit": "d953adc60"
+  },
+  "artifacts": [],
+  "date": "2026-12-09",
+  "note": "Topic 0.26; author asked 'Research the join' after TH1 (2026-12-09). Ledger = apparent horizon, capacity = event horizon, final page = de Sitter horizon of Lambda (AI reading of the author's 'what can be seen' and 'behaviour'). Planck 2018 inputs recalled (AI choice). The ordering under the null energy condition is standard; not UET-distinct."
+}
