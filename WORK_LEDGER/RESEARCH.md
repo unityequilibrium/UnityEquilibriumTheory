@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 995. Counts describe records, not accomplishments.
+Indexed entries: 996. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-09 | [Topic 0.13: wave SD4, quantum Darwinism plateau](2026/2026-12-09.md#topic-013-wave-sd4-quantum-darwinism-plateau) (L102) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.13: field map, quantum Darwinism](2026/2026-12-09.md#topic-013-field-map-quantum-darwinism) (L91) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.13 wave SD3: entangled qubit as Sigma, I, D](2026/2026-12-09.md#topic-013-wave-sd3-entangled-qubit-as-sigma-i-d) (L80) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.13 wave SD2: one-bit memory as Sigma, I, D](2026/2026-12-09.md#topic-013-wave-sd2-one-bit-memory-as-sigma-i-d) (L69) | research-core | explicit_stream_and_area |

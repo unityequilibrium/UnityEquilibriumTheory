@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1248,
+    "entries": 1249,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 995,
+      "research": 996,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "3f1ce1f9994c2094e797b0bcd1773d498179e316f627cd041bbff29517a91178",
-      "entries": 9
+      "sha256": "57a641cd31c22abb4bf073de8d1b94018ff099363305ddd44e566fd71c1e09fb",
+      "entries": 10
     },
     {
       "path": "2026-08-14.md",
@@ -25446,9 +25446,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-013-field-map-quantum-darwinism",
       "start_line": 91,
-      "end_line": 100,
+      "end_line": 101,
       "title": "Topic 0.13: field map, quantum Darwinism",
-      "entry_sha256": "7c4c0cab1c90547466467f97171a8435d62d002950ee61f2f1152cd5cf337b18",
+      "entry_sha256": "4de2b2f3e61936d3a8a27e9bba3317e3c6d831d416d534bf1fffe5bfced10556",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-013-wave-sd4-quantum-darwinism-plateau",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-013-wave-sd4-quantum-darwinism-plateau",
+      "start_line": 102,
+      "end_line": 111,
+      "title": "Topic 0.13: wave SD4, quantum Darwinism plateau",
+      "entry_sha256": "92a39f3c1526845bb2499a7c898e8cac1f1de9209656cd29478d6cdc87b1d4d1",
       "stream": "research",
       "areas": [
         "research-core"

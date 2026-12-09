@@ -943,6 +943,15 @@
       "note": "Topic 0.13, third system after C_SUN_SIGMA_I_D and C_ONE_BIT_SIGMA_I_D. Coupling, band and environment size are AI choices; results stable for N = 4-7 before the first recurrence. Not UET-distinct."
     },
     {
+      "claim_id": "C_QUBIT_DARWINISM",
+      "statement": "In the SD3 model (a qubit giving its energy to a small environment by exchange) the environment holds the qubit's information only as a whole: no fragment plateau, redundancy never above the automatic 2, and one environment qubit's share falls as the environment grows (0.59 to 0.39 S_S for N = 4 to 7). A look-only coupling gives the field's plateau: with a cold environment and strong coupling every single environment qubit holds almost one bit and the redundancy equals N. Making those copies raises Sigma by about N c(h) while I(S:E) stays at 2 ln 2: the redundant copies are carried by D, and a cleaner copy costs more per bit (a copy's own information stays below half its cost).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SD4_QUBIT_DARWINISM"
+      ],
+      "note": "Topic 0.13, follows C_QUBIT_SIGMA_I_D. Control coupling, energies, N = 4-7 and reading time are AI choices. Not UET-distinct: standard decoherence theory and quantum Darwinism."
+    },
+    {
       "claim_id": "C_ASH_AND_LIGHT",
       "statement": "Ash, light and lifetime of one energy-conserving burn form one ledger: with comoving emissivity e, the ash is int e dt and does not fade, the light is (1 - f_nu) ash <1/(1+z)>, so light over ash bounds the burn-weighted mean of 1 + z from below and dates the burn without a star model; the spent fuel E/T_0 splits into entropy made at emission and free energy that stays in the light as its relative entropy against the bath; and in a steady layer 3 population with burn P ~ F^n the mean ash fraction per member is fixed by the burn law, (1 - x)/2 for constant burn down to x F_0.",
       "level": "L1_CONSISTENT",

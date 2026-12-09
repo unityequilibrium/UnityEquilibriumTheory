@@ -30,6 +30,14 @@
   performed during this preparation. Original worktree and463old statuses preserved.
 
 
+## 2026-12-09 - Wave SD4: quantum Darwinism plateau in the SD3 qubit (C_QUBIT_DARWINISM, L1)
+
+- Code `core/03_lanes/open_system/uet_qubit_darwinism.py`, 111 physics tests, result `R_SD4_QUBIT_DARWINISM`. Control coupling chosen by the AI.
+- SD3 exchange: no plateau, R <= 2 (automatic for a pure state); one qubit's share 0.59 to 0.39 S_S for N = 4 to 7: shared, not copied.
+- Look-only control, cold and strong: 1-bit plateau from one qubit, R = N; hot: hazy copies ln 2 - h2(h), no plateau.
+- Records cost Sigma = ln 2 + N c(h) while I(S:E) stays 2 ln 2: copies sit in D. A copy's information < half its cost (grid).
+- Not UET-distinct. Next: author reads SD1-SD4 together; open question is a real system where the copy cost is measured.
+
 ## 2026-12-09 - Field map: quantum Darwinism (reading only)
 
 - Author asked for it after SD1-SD3. File: `Doc/LITERATURE_MAP_QUANTUM_DARWINISM_2026-12-09.md`. No code, data, card or claim.
