@@ -138,3 +138,9 @@
 - Apparent (Hubble) horizon: T dS = -dE exactly at every epoch, the edge where behaviour's heat is booked.
 - Event horizon (author's 'what can be seen'): records 0.21 of the heat today and tends to exactly 1/4 for ever, though 16.7 vs 14.5 Gly converge.
 - Seed count belongs to the apparent horizon, capacity to the event horizon; same only in pure de Sitter. Not UET-distinct.
+
+## 2026-12-09 Wave HJ1: how the two horizons join (C_HORIZON_JOIN, L1)
+- Code core/03_lanes/observation/uet_horizon_join.py, 50 physics tests. Author: 'Research the join'.
+- With no phantom future: booked (R_A) <= reachable (R_E) <= final capacity (c/H_L), all meet at the end.
+- Booked share of the final capacity = Omega_Lambda(a) exactly (0.685 today); reachable share 0.905.
+- A phantom future (w < -1) puts the ledger outside the reach: the chain is the null energy condition. Not UET-distinct.

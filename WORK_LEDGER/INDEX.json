@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1264,
+    "entries": 1265,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1011,
+      "research": 1012,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "e1265055d66865a8cf3be3bb0259a8c6d035f160f5e8292ffc8023683bd7b2d6",
-      "entries": 25
+      "sha256": "bdffa10cf6820026046469136e5300584c76ec592dff8e5ffc4975ff26f4e04f",
+      "entries": 26
     },
     {
       "path": "2026-08-14.md",
@@ -25766,9 +25766,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-026-wave-th1-two-horizons",
       "start_line": 267,
-      "end_line": 276,
+      "end_line": 277,
       "title": "Topic 0.26: wave TH1, two horizons",
-      "entry_sha256": "8add14d5fcf25902f00110e5b860b6e75c2bd4c837b6dbcc9847cb0927a2f90a",
+      "entry_sha256": "22baea5f8219d6e067053f2f2438dd417f03f9f39b8a90c9a286dc877f1fc5e8",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-wave-hj1-how-the-two-horizons-join",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-wave-hj1-how-the-two-horizons-join",
+      "start_line": 278,
+      "end_line": 287,
+      "title": "Topic 0.26: wave HJ1, how the two horizons join",
+      "entry_sha256": "07642793a0cef1787238e0ca9582eb69187b7066d93b36f4476f322232c1dfd2",
       "stream": "research",
       "areas": [
         "research-core"
