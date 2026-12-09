@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1247,
+    "entries": 1248,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 994,
+      "research": 995,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "f4abc12bb723f4e49e1f3d1813fc3cf70f40a15b17a7e6daf04145ca866f1417",
-      "entries": 8
+      "sha256": "3f1ce1f9994c2094e797b0bcd1773d498179e316f627cd041bbff29517a91178",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -25426,9 +25426,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-013-wave-sd3-entangled-qubit-as-sigma-i-d",
       "start_line": 80,
-      "end_line": 89,
+      "end_line": 90,
       "title": "Topic 0.13 wave SD3: entangled qubit as Sigma, I, D",
-      "entry_sha256": "ad7ba48242cb79b4fa228ca7bdf9bfbfee5db2ca017b8456de25940dc37c5c2a",
+      "entry_sha256": "aa73e6033fc904c45399308fbf436765f89c314db6e03f98fbb5b05fbf722989",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-013-field-map-quantum-darwinism",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-013-field-map-quantum-darwinism",
+      "start_line": 91,
+      "end_line": 100,
+      "title": "Topic 0.13: field map, quantum Darwinism",
+      "entry_sha256": "7c4c0cab1c90547466467f97171a8435d62d002950ee61f2f1152cd5cf337b18",
       "stream": "research",
       "areas": [
         "research-core"

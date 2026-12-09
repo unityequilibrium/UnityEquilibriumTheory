@@ -30,6 +30,13 @@
   performed during this preparation. Original worktree and463old statuses preserved.
 
 
+## 2026-12-09 - Field map: quantum Darwinism (reading only)
+
+- Author asked for it after SD1-SD3. File: `Doc/LITERATURE_MAP_QUANTUM_DARWINISM_2026-12-09.md`. No code, data, card or claim.
+- Zurek 2009: records of a system copied redundantly into environment fragments; a fragment holds up to H(S) (classical plateau), the rest up to 2 H(S) is global entanglement.
+- Measured: Unden 2019 (NV centre), Ciampini 2018 and Chen 2019 (photons), Zhu 2025 (superconducting, plateau seen). Riedel & Zurek 2010: sunlight-lit object, huge redundancy.
+- Joins SD3: excess of I over ln 2 is the unreadable global part. Energy cost of records not covered. Next: plateau in the SD3 model.
+
 ## 2026-12-09 - Wave SD3: entangled qubit as Sigma, I and D, exactly (C_QUBIT_SIGMA_I_D, L1)
 
 - Code `core/03_lanes/open_system/uet_qubit_sigma_i_d.py`, 78 physics tests, result `R_SD3_QUBIT_SIGMA_I_D`. Model chosen by the AI.
