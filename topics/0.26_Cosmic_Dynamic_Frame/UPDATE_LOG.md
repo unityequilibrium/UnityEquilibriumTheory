@@ -156,3 +156,9 @@
 - Wald entropy of the event horizon = Einstein-frame area; there dH_E/dt_E <= 0 if F > 0 and kinetic energy > 0.
 - Observer's H can rise (89 of 2000 random states) but the capacity's entropy cannot fall; 200/200 grid runs confirm.
 - The ledger (apparent horizon) is frame-dependent (4e-4 today); the capacity is not. Not UET-distinct.
+
+## 2026-12-09 Wave LF1: the ledger balances in the Einstein frame (C_LEDGER_EINSTEIN_FRAME, L1)
+- Code core/03_lanes/observation/uet_ledger_frame.py, 53 physics tests. Author: 'Research the frame'.
+- Observer's frame + Wald entropy: heat/flux = 1 + Fddot/(rho_m + pi^2); 0.93 to 1.08 on 155 grid runs.
+- Fddot < 0 in every run for part of the time, so the mismatch is not entropy production.
+- Einstein frame balances exactly (1e-15). Capacity is frame-free, ledger picks the Einstein frame. Not UET-distinct.

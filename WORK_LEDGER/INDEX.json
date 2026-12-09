@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1267,
+    "entries": 1268,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1014,
+      "research": 1015,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "703cba6b6c4fc7769788008304201048512e87e8cf116ed2ad8ead72193de80e",
-      "entries": 28
+      "sha256": "95427f13010f6739a1c231ac48ed085999c627300648f76cbb97620efcf57993",
+      "entries": 29
     },
     {
       "path": "2026-08-14.md",
@@ -25826,9 +25826,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-026-wave-wc1-why-the-capacity-never-shrinks",
       "start_line": 300,
-      "end_line": 309,
+      "end_line": 310,
       "title": "Topic 0.26: wave WC1, why the capacity never shrinks",
-      "entry_sha256": "f02c76d2d3685ce8b26f02fcc6623ba20b75f1dc963e3805b886584d225d1223",
+      "entry_sha256": "a9861c881fa9b299ca6662142c2318f7e077d936e438a8d055ccba2f2c1eb2ad",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-wave-lf1-which-frame-the-ledger-uses",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-wave-lf1-which-frame-the-ledger-uses",
+      "start_line": 311,
+      "end_line": 320,
+      "title": "Topic 0.26: wave LF1, which frame the ledger uses",
+      "entry_sha256": "b227a56fc7e5709f706a98ebe0df0af0d5a4bc2533bdd150aa1fa19cb75d4f27",
       "stream": "research",
       "areas": [
         "research-core"

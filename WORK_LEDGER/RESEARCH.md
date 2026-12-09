@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1014. Counts describe records, not accomplishments.
+Indexed entries: 1015. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-09 | [Topic 0.26: wave LF1, which frame the ledger uses](2026/2026-12-09.md#topic-026-wave-lf1-which-frame-the-ledger-uses) (L311) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: wave WC1, why the capacity never shrinks](2026/2026-12-09.md#topic-026-wave-wc1-why-the-capacity-never-shrinks) (L300) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: wave PH1, phantom dark energy vs phantom behaviour](2026/2026-12-09.md#topic-026-wave-ph1-phantom-dark-energy-vs-phantom-behaviour) (L289) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: wave HJ1, how the two horizons join](2026/2026-12-09.md#topic-026-wave-hj1-how-the-two-horizons-join) (L278) | research-core | explicit_stream_and_area |

@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_LF1_LEDGER_FRAME",
+  "claim_id": "C_LEDGER_EINSTEIN_FRAME",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "Jordan frame, Wald entropy: heat / flux at R_A",
+      "value": "1 + Fddot/(rho_m + pi^2)",
+      "uncertainty": null,
+      "unit": "relation"
+    },
+    {
+      "name": "Jordan ratio over 155 grid runs (z = 99 to N = 6)",
+      "value": "0.932 to 1.080",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "Jordan ratio today over the grid",
+      "value": "0.987 to 1.041",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "grid runs with Fddot < 0 somewhere (of 155)",
+      "value": 155,
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "mean share of steps with Fddot < 0",
+      "value": 0.59,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "Einstein frame: max |heat / flux - 1| on the grid",
+      "value": 1.1e-15,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_ledger_frame.py",
+    "commit": "c344c7fb1"
+  },
+  "artifacts": [],
+  "date": "2026-12-09",
+  "note": "Topic 0.26; author asked 'Research the frame' after WC1 (2026-12-09). Field: Eling, Guedens & Jacobson 2006 (gr-qc/0602001), Akbar & Cai 2006 (gr-qc/0612089), Cai & Cao 2007 on non-equilibrium horizon thermodynamics of f(R)/scalar-tensor gravity [recall]. CF1/T040 grid is an AI grid. Which booking the author means by behaviour is the author's choice. Not UET-distinct."
+}
