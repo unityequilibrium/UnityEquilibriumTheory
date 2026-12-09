@@ -102,3 +102,7 @@
 - ACT DR6 P-ACT 0.9709 +- 0.0038: z = -1.94, PASS (limit 2). CMB-only sets all within 2 sigma.
 - Reported: with BAO and lensing (P-ACT-LB) z = -3.17, last ACT column -3.89. The seed survives the CMB, not yet the BAO-led rise of n_s.
 - Not UET-distinct. Author decides on L2.
+
+## 2026-12-09 C_SEED_SPECTRAL_INDEX raised to L2 (author)
+- Author in chat: 'ยกเป็น L2' after the T048 edge PASS (P-ACT z = -1.94) and the stated BAO tension (-3.2 to -3.9).
+- Counts 178: L0 1, L1 142, L2 28.

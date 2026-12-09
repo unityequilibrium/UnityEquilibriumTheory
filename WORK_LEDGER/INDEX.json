@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1257,
+    "entries": 1258,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1004,
+      "research": 1005,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "ab8387043290abdb8bd429dba22ddcc279222957460aca68948b6fa0052e8e52",
-      "entries": 18
+      "sha256": "a4619a9615b4082e823d68b7dc0aec899daaf3ab68757c6fa9d0a331ad70132b",
+      "entries": 19
     },
     {
       "path": "2026-08-14.md",
@@ -25626,9 +25626,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-026-test-card-t048-run-pass-at-the-edge",
       "start_line": 190,
-      "end_line": 199,
+      "end_line": 200,
       "title": "Topic 0.26: Test Card T048 run, PASS at the edge",
-      "entry_sha256": "4c7a981069bc381954320f330d882005df963927aade2079db27ec86eaa25810",
+      "entry_sha256": "a5d4ec4149b191b84cde370b84f4d5ed5214e1e1cbf462fa88a127b3fd790dde",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-c_seed_spectral_index-raised-to-l2",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-c_seed_spectral_index-raised-to-l2",
+      "start_line": 201,
+      "end_line": 210,
+      "title": "Topic 0.26: C_SEED_SPECTRAL_INDEX raised to L2",
+      "entry_sha256": "cc508c7e23f4da9352592e98b6541a431bbf22d83275f10c9712c90cd736021f",
       "stream": "research",
       "areas": [
         "research-standards"

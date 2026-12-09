@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1004. Counts describe records, not accomplishments.
+Indexed entries: 1005. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-09 | [Topic 0.26: C_SEED_SPECTRAL_INDEX raised to L2](2026/2026-12-09.md#topic-026-c_seed_spectral_index-raised-to-l2) (L201) | research-standards | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: Test Card T048 run, PASS at the edge](2026/2026-12-09.md#topic-026-test-card-t048-run-pass-at-the-edge) (L190) | research-standards | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: Test Card T048 drafted (seed spectral index)](2026/2026-12-09.md#topic-026-test-card-t048-drafted-seed-spectral-index) (L179) | research-standards | explicit_stream_and_area |
 | 2026-12-09 | [Topics 0.26 and 0.12: the Lambda line in one pass (waves UM1, HE1, BT1, RH1)](2026/2026-12-09.md#topics-026-and-012-the-lambda-line-in-one-pass-waves-um1-he1-bt1-rh1) (L168) | research-core | explicit_stream_and_area |
