@@ -1,7 +1,7 @@
 {
   "schema": "uet-test-card-v2",
   "test_id": "T048",
-  "status": "DRAFT",
+  "status": "APPROVED",
   "claim_id": "C_SEED_SPECTRAL_INDEX",
   "theory_card": {
     "card_id": "UET_PARENT",
@@ -42,5 +42,10 @@
   "pass_criterion": "|z| <= 2 for P-ACT.",
   "fail_criterion": "|z| > 3 for P-ACT. INCONCLUSIVE if 2 < |z| <= 3. Reported, not judged: z for P-ACT-LB, the last ACT column and Planck 2018 X.",
   "drafted_by": "claude",
-  "note": "Brief: topics/0.26_Cosmic_Dynamic_Frame/Doc/PROPOSAL_T048_SEED_SPECTRAL_INDEX_2026-12-09.md. CONSTRAINT card, labelled a consistency check: the UET-minus-rival difference (attractor class with N_* free in 50-60, n_s = 0.960-0.967) is below 2 sigma. Disclosure, not blind: a search snippet showed the ACT DR6 abstract value n_s = 0.974 +- 0.003 (P-ACT-LB); Planck 2018 0.9649 +- 0.0042 is known from memory; the expected outcome is FAIL or INCONCLUSIVE on P-ACT. P-ACT value itself not read. A FAIL hits one of: one classical degree of freedom per Planck area (HE1, theory), Padmanabhan's identification of the mode count with N_sur (mapping), or the attractor class (added assumption); not VD1/UM1 or DC1."
+  "note": "Brief: topics/0.26_Cosmic_Dynamic_Frame/Doc/PROPOSAL_T048_SEED_SPECTRAL_INDEX_2026-12-09.md. CONSTRAINT card, labelled a consistency check: the UET-minus-rival difference (attractor class with N_* free in 50-60, n_s = 0.960-0.967) is below 2 sigma. Disclosure, not blind: a search snippet showed the ACT DR6 abstract value n_s = 0.974 +- 0.003 (P-ACT-LB); Planck 2018 0.9649 +- 0.0042 is known from memory; the expected outcome is FAIL or INCONCLUSIVE on P-ACT. P-ACT value itself not read. A FAIL hits one of: one classical degree of freedom per Planck area (HE1, theory), Padmanabhan's identification of the mode count with N_sur (mapping), or the attractor class (added assumption); not VD1/UM1 or DC1.",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-09",
+    "role": "AUTHOR"
+  }
 }
