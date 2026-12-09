@@ -17,7 +17,10 @@ the GR reading without a ghost (Boisseau, Esposito-Farese, Polarski & Starobinsk
 1. CPL in GR (DESI-like, AI choice as in CE1: w0 = -0.75, wa = -0.8, Om = 0.30): w_DE crosses -1 at
    z = 0.45 (a = 1 + (1+w0)/wa = 0.6875) and tends to -1.55 at high z, but w_tot stays above -0.535 over
    0 <= z <= 10 (minimum at z = 0.105; Hdot < 0 throughout the past).
-2. UET's psi (scan over the CF1 grid, Jordan-frame H from frw.accelerations): see SCAN below.
+2. UET's psi (scan(): the 200 CF1/T040-grid runs allowed today, Jordan-frame H from frw.accelerations, z = 99 to
+   N = 8): 40 of 200 show an apparent phantom past (GR-reading w_DE down to -1.061 for z < 2), and in none of the
+   200 does w_tot go below -1 (minimum -1 + 2e-11, reached only as psi settles and the future becomes Lambda).
+   So UET's apparent phantom is a reading of dark energy, not phantom behaviour: Hdot <= 0 holds throughout.
 3. Threshold: the chain breaks only if w_DE < -1/Omega_DE, i.e. below -1.43 today and lower in the past.
 
 What this does NOT fix: what the future of the real universe is (data see only the past). Not UET-distinct.
