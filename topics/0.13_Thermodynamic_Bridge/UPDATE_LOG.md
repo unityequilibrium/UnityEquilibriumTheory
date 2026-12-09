@@ -29,6 +29,57 @@
   declared historical gaps. Only then seek publication approval; no push/PR/merge
   performed during this preparation. Original worktree and463old statuses preserved.
 
+
+## 2026-12-09 - Wave SD4: quantum Darwinism plateau in the SD3 qubit (C_QUBIT_DARWINISM, L1)
+
+- Code `core/03_lanes/open_system/uet_qubit_darwinism.py`, 111 physics tests, result `R_SD4_QUBIT_DARWINISM`. Control coupling chosen by the AI.
+- SD3 exchange: no plateau, R <= 2 (automatic for a pure state); one qubit's share 0.59 to 0.39 S_S for N = 4 to 7: shared, not copied.
+- Look-only control, cold and strong: 1-bit plateau from one qubit, R = N; hot: hazy copies ln 2 - h2(h), no plateau.
+- Records cost Sigma = ln 2 + N c(h) while I(S:E) stays 2 ln 2: copies sit in D. A copy's information < half its cost (grid).
+- Not UET-distinct. Next: author reads SD1-SD4 together; open question is a real system where the copy cost is measured.
+
+## 2026-12-09 - Field map: quantum Darwinism (reading only)
+
+- Author asked for it after SD1-SD3. File: `Doc/LITERATURE_MAP_QUANTUM_DARWINISM_2026-12-09.md`. No code, data, card or claim.
+- Zurek 2009: records of a system copied redundantly into environment fragments; a fragment holds up to H(S) (classical plateau), the rest up to 2 H(S) is global entanglement.
+- Measured: Unden 2019 (NV centre), Ciampini 2018 and Chen 2019 (photons), Zhu 2025 (superconducting, plateau seen). Riedel & Zurek 2010: sunlight-lit object, huge redundancy.
+- Joins SD3: excess of I over ln 2 is the unreadable global part. Energy cost of records not covered. Next: plateau in the SD3 model.
+
+## 2026-12-09 - Wave SD3: entangled qubit as Sigma, I and D, exactly (C_QUBIT_SIGMA_I_D, L1)
+
+- Code `core/03_lanes/open_system/uet_qubit_sigma_i_d.py`, 78 physics tests, result `R_SD3_QUBIT_SIGMA_I_D`. Model chosen by the AI.
+- Sigma = I + D exact to 1e-14. Peak I 1.17-2.00 ln 2 (cooler environment, higher), always with negativity: excess over ln 2 is entanglement.
+- After decay I falls back (I/Sigma 0.41, 0.02, 0 at beta w = 1, 5, 30); D keeps Sigma. Quantum record transient, potential remains.
+- Stable for N = 4-7 before recurrence. Not UET-distinct. Next: author reads the three systems together.
+
+## 2026-12-09 - Wave SD2: one-bit memory as Sigma, I and D (C_ONE_BIT_SIGMA_I_D, L1)
+
+- Code `core/03_lanes/open_system/uet_one_bit_sigma_i_d.py`, 50 physics tests, result `R_SD2_ONE_BIT_SIGMA_I_D`. System after Berut 2012, chosen by the AI.
+- Perfect record I = k ln 2; erasure Sigma ~ 1.96 k/(G tau), equal to k ln 2 at tau = 1.84/G; slow read-use-erase cycle produces k h(eps).
+- Readable share I/Sigma: about 1 for one bit erased slowly, 4e-8 for the Sun. D dominates once Sigma passes k ln 2.
+- No comparison with Berut's data (needs a card). Not UET-distinct. Next: author reads both systems together.
+
+## 2026-12-09 - Wave SD1: the Sun's trace as Sigma, I and D (C_SUN_SIGMA_I_D, L1)
+
+- Code `core/03_lanes/open_system/uet_sun_sigma_i_d.py`, 90 physics tests, result `R_SD1_SUN_SIGMA_I_D`. System chosen by the AI.
+- Sigma = 1.40e26 J/K per s (1.47e49 bits/s); D carries 0.99937 of it while light travels.
+- Readable I capped at 2 S_sun (about 6e35-7e35 J/K); Sigma passes it within 120-170 yr; I/Sigma <= 4e-8 over the Sun's age.
+- Light-entropy reading of the environment valid only for T0 <= 3 T_s/4. Not UET-distinct. Next: a system where I is not negligible.
+
+## 2026-12-09 - Field map: are Sigma, I and D real quantities? (reading only)
+
+- Author asked whether these exist in real equations. File: `Doc/LITERATURE_MAP_SIGMA_I_D_2026-12-09.md`. No code, data, card or claim.
+- Yes: Sigma = I + D is the field's own split (Esposito, Lindenberg & Van den Broeck 2010); D dominates and I is bounded (Ptaszynski & Esposito 2019).
+- Measured through heat and work in small systems (Berut 2012 Landauer erasure; Toyabe 2010 information to work). I and D not separated in large systems.
+- Author's three phrases map to Sigma, I, D as angles of one quantity (AI reading). Not UET-distinct.
+
+## 2026-12-09 - Map: what information is in SI, and how it links to energy and mass (reading only)
+
+- Author: "เขียนแผนที่ 0.13 เลย". File: `Doc/MAP_INFORMATION_ENERGY_MASS_SI_2026-12-09.md`. No code, data, card or claim.
+- Chain at L1: action -> SI (SI1), friction and burn (L2_FROM_ACTION, A3), P/(kT ln2) bits (L2_SECOND_LAW), bits = Sigma/ln2 = I + D (R3), stores (TR1, FR1, MB1), horizon area (TB1, KV1), trace in radiation (VT1).
+- Mass enters only through the carrier's E = mc^2; information itself has none (author 2026-11-30). Open: which of I, D, Sigma is the author's information; systems without horizons; data.
+- AUTHOR_PROPOSITION's "layer 2 has no equation" labelled LEGACY_UNREVIEWED. Not UET-distinct.
+
 ## 2026-11-30 - Wave GF1: the horizon ledger for gauge and fermion matter (L1)
 
 - Topic 0.13. Code: `core/03_lanes/open_system/uet_ledger_any_matter.py`, 86 physics tests, 10 mutations caught. Claim `C_LEDGER_ANY_MATTER`.

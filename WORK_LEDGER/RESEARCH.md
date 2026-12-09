@@ -6,10 +6,30 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 989. Counts describe records, not accomplishments.
+Indexed entries: 1009. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-09 | [Topic 0.26: Λ line paused](2026/2026-12-09.md#topic-026-λ-line-paused) (L245) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.26: wave CM1, the 2017 CosmIn model](2026/2026-12-09.md#topic-026-wave-cm1-the-2017-cosmin-model) (L234) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.26: field map of horizon slots, wave HK2 correction](2026/2026-12-09.md#topic-026-field-map-of-horizon-slots-wave-hk2-correction) (L223) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.26: wave HK1, why 1/2 k T per slot](2026/2026-12-09.md#topic-026-wave-hk1-why-12-k-t-per-slot) (L212) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.26: C_SEED_SPECTRAL_INDEX raised to L2](2026/2026-12-09.md#topic-026-c_seed_spectral_index-raised-to-l2) (L201) | research-standards | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.26: Test Card T048 run, PASS at the edge](2026/2026-12-09.md#topic-026-test-card-t048-run-pass-at-the-edge) (L190) | research-standards | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.26: Test Card T048 drafted (seed spectral index)](2026/2026-12-09.md#topic-026-test-card-t048-drafted-seed-spectral-index) (L179) | research-standards | explicit_stream_and_area |
+| 2026-12-09 | [Topics 0.26 and 0.12: the Lambda line in one pass (waves UM1, HE1, BT1, RH1)](2026/2026-12-09.md#topics-026-and-012-the-lambda-line-in-one-pass-waves-um1-he1-bt1-rh1) (L168) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topics 0.26 and 0.12: wave SR1, slot count on the Planck seed](2026/2026-12-09.md#topics-026-and-012-wave-sr1-slot-count-on-the-planck-seed) (L157) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topics 0.12 and 0.26: wave DC1, vacuum drops and the 4 pi count](2026/2026-12-09.md#topics-012-and-026-wave-dc1-vacuum-drops-and-the-4-pi-count) (L146) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.12: author answer, Lambda set after the last vacuum drop](2026/2026-12-09.md#topic-012-author-answer-lambda-set-after-the-last-vacuum-drop) (L135) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.12: wave VD1, only differences of vacuum energy curve space](2026/2026-12-09.md#topic-012-wave-vd1-only-differences-of-vacuum-energy-curve-space) (L124) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.12: author answer, only differences of vacuum energy gravitate](2026/2026-12-09.md#topic-012-author-answer-only-differences-of-vacuum-energy-gravitate) (L113) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.13: wave SD4, quantum Darwinism plateau](2026/2026-12-09.md#topic-013-wave-sd4-quantum-darwinism-plateau) (L102) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.13: field map, quantum Darwinism](2026/2026-12-09.md#topic-013-field-map-quantum-darwinism) (L91) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.13 wave SD3: entangled qubit as Sigma, I, D](2026/2026-12-09.md#topic-013-wave-sd3-entangled-qubit-as-sigma-i-d) (L80) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.13 wave SD2: one-bit memory as Sigma, I, D](2026/2026-12-09.md#topic-013-wave-sd2-one-bit-memory-as-sigma-i-d) (L69) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.13 wave SD1: Sun's trace as Sigma, I, D](2026/2026-12-09.md#topic-013-wave-sd1-suns-trace-as-sigma-i-d) (L58) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.13: field map, are Sigma, I and D real quantities](2026/2026-12-09.md#topic-013-field-map-are-sigma-i-and-d-real-quantities) (L47) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.13: map of information, energy and mass in SI](2026/2026-12-09.md#topic-013-map-of-information-energy-and-mass-in-si) (L36) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.2: C_STAR_SHARE_BELOW_LIFTED_SHARE raised to L2](2026/2026-12-09.md#topic-02-c_star_share_below_lifted_share-raised-to-l2) (L25) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.2: T047 approved and run (PASS)](2026/2026-12-09.md#topic-02-t047-approved-and-run-pass) (L14) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.2: Test Card T047 drafted (star share below lifted share, per cluster)](2026/2026-12-09.md#topic-02-test-card-t047-drafted-star-share-below-lifted-share-per-cluster) (L3) | research-core | explicit_stream_and_area |

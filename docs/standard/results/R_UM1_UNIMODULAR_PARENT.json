@@ -1,0 +1,46 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_UM1_UNIMODULAR_PARENT",
+  "claim_id": "C_UNIMODULAR_PARENT",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "tau equation; Lambda equation (sympy)",
+      "value": "dLambda/dt = 0; dtau/dt = a^3",
+      "uncertainty": null,
+      "unit": "exact"
+    },
+    {
+      "name": "lapse-equation Lambda minus VD1's C (sympy)",
+      "value": 0,
+      "uncertainty": null,
+      "unit": "exact"
+    },
+    {
+      "name": "Lagrangian history against VD1 trace-free history, 20 random models",
+      "value": "H and psi agree within 1e-9",
+      "uncertainty": null,
+      "unit": "relative"
+    },
+    {
+      "name": "constant c0 added to W (10 models)",
+      "value": "Lambda shifts by -c0, history unchanged within 1e-10",
+      "uncertainty": null,
+      "unit": "relative"
+    },
+    {
+      "name": "Lambda along Lagrangian histories",
+      "value": "constant within 1e-8",
+      "uncertainty": null,
+      "unit": "absolute"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_unimodular_parent.py",
+    "commit": "ffd06e2cf"
+  },
+  "artifacts": [],
+  "date": "2026-12-09",
+  "note": "Topics 0.12 and 0.26; plan LAMBDA_LINE_PLAN_2026-12-09.md approved in chat ('คำนวณเลยทั้งหมด'). Henneaux-Teitelboim 1989 form (AI choice among unimodular forms) applied to the C1 minisuperspace with lapse, dust and radiation as fixed-EOS fluids. Value of Lambda not fixed. Quantum pair (Lambda, tau) left open. Not UET-distinct."
+}

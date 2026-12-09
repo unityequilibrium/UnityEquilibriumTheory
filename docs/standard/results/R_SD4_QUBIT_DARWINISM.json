@@ -1,0 +1,94 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SD4_QUBIT_DARWINISM",
+  "claim_id": "C_QUBIT_DARWINISM",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "exchange coupling (SD3): largest redundancy R_0.1 over N = 4-7, beta w = 0.5-30",
+      "value": 2.0,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "exchange, cold (beta w = 30): one environment qubit's share I(S:F_1)/S_S for N = 4, 5, 6, 7",
+      "value": "0.59, 0.50, 0.44, 0.39",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "look-only, cold (beta w_E >= 5) and strong (g >= 3 w_E): I(S:F_1)",
+      "value": "0.92-0.998",
+      "uncertainty": null,
+      "unit": "ln 2"
+    },
+    {
+      "name": "look-only, cold and strong: redundancy R_0.1",
+      "value": "N (4, 5, 6, 7)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "look-only, beta w_E = 2: one copy's information and R_0.1",
+      "value": "0.47 ln 2; 1.2-1.4",
+      "uncertainty": null,
+      "unit": "mixed"
+    },
+    {
+      "name": "look-only, N = 7, beta w_E = 5, g = 10: Sigma, I(S:E), I/Sigma",
+      "value": "17.9, 1.39, 0.08",
+      "uncertainty": null,
+      "unit": "k"
+    },
+    {
+      "name": "look-only, N = 7, beta w_E = 30, g = 10: Sigma, I/Sigma",
+      "value": "105, 0.013",
+      "uncertainty": null,
+      "unit": "k"
+    },
+    {
+      "name": "one copy's information over its cost a(h)/c(h) at beta w_E = 0.5, 5, 30",
+      "value": "0.49, 0.26, 0.05",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "grid points (4001) where a(h) > c(h)/2",
+      "value": 0,
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "hazy-environment limit against I(X;Y^m) of m noisy copies",
+      "value": "6/6 within 1e-9",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "pure-state symmetry I(S:F) + I(S:F') = 2 S_S",
+      "value": "5/5 runs within 1e-9",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "single-qubit I from amplitudes (second route), cold exchange",
+      "value": "4/4 runs within 1e-9",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "Sigma = I + D for the control, D by matrix logarithms",
+      "value": "20/20 within 1e-8",
+      "uncertainty": null,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_qubit_darwinism.py",
+    "commit": "7a0650fce"
+  },
+  "artifacts": [],
+  "date": "2026-12-09",
+  "note": "Topic 0.13, author asked to look for the quantum Darwinism plateau in the SD3 model. The look-only control coupling, its energies and couplings, N = 4-7 and the time of reading are AI choices; delta = 0.1 is the field's usual threshold. For a pure global state a half-size fragment always holds S_S, so R = 2 is automatic and a plateau means R > 2. The bound a(h) <= c(h)/2 is checked on a grid, not proved. Nearest theory: Zurek 2009; Blume-Kohout and Zurek 2004; Zwolak, Quan and Zurek 2009; Esposito, Lindenberg and Van den Broeck 2010. Not UET-distinct."
+}

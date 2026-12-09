@@ -1,5 +1,42 @@
 # Topic 0.12 update log
 
+## 2026-12-09 - Wave UM1: the parent action in unimodular form (C_UNIMODULAR_PARENT, L1)
+
+- Code `core/03_lanes/scalar_tensor/uet_unimodular_parent.py`, 42 physics tests. Henneaux-Teitelboim pair added to the C1 minisuperspace.
+- Lambda is constant by its own equation and equals VD1's C; the Lagrangian history matches VD1 to 1e-9; a constant in W only shifts Lambda.
+- Rest of the Lambda line (HE1, BT1, RH1) in topic 0.26. Not UET-distinct.
+
+## 2026-12-09 - Wave DC1: vacuum drops do not move the 4 pi count (C_DROP_COUNT, L1)
+
+- Code `core/03_lanes/observation/uet_drop_count.py`, 45 physics tests, result `R_DC1_DROP_COUNT`.
+- In a plasma the vacuum term cancels from T ~ 1/a: an adiabatic drop changes the clock, not a_end, so the 4 pi Lambda shifts by exactly zero. SM transitions are crossovers.
+- Only entropy made at a transition moves it: rho_L ~ Delta^-2; hypothetical first-order QCD at 100-150 MeV gives x 0.94-0.25.
+- Joins VD1 and SC1: 'only differences' + 'set after the last drop' + 4 pi seed fit together with no tuning in the Standard Model.
+- Not UET-distinct. Open root: why the seed is 4 pi; inflation scale 1.2-1.5e15 GeV (r about 1e-6) is the test.
+
+## 2026-12-09 - Author answer: Lambda is set after the last vacuum drop
+
+- After VD1 (drops at the electroweak and QCD transitions are differences and curve space) the author chose 'set after the last drop' (other option: read the field first).
+- Recorded in core/AUTHOR_PROPOSITION.md section 4.
+- Consequence (AI, words only): the law that fixes Lambda must use the post-drop value; the pre-drop vacuum energy is real and needs no tuning against it.
+- Next: does the extra vacuum energy before the drops shift the 4 pi mode count of SC1, and by how much; waits for the author's go-ahead.
+
+## 2026-12-09 - Wave VD1: only differences of vacuum energy curve space (C_VACUUM_DIFFERENCES, L1)
+
+- Code `core/03_lanes/scalar_tensor/uet_vacuum_differences.py`, 40 physics tests, result `R_VD1_VACUUM_DIFFERENCES`. Trace-free (unimodular) form of wave C1.
+- Constant vacuum energy drops out exactly; Lambda returns as one integration constant (dC/dt = 0 identically); C = 0 gives wave C1.
+- The 10^120 zero-point gap is not a question. A drop at a phase transition is a difference and still curves space.
+- Drops over rho_Lambda (AI-recalled inputs): electroweak 4.7e54, QCD 1.8e43-1.2e44: the tuning moves to the drops (Padilla & Saltas 2015).
+- Not UET-distinct. Next: does the 4 pi seed (SC1) fix the value after the last drop, and what would make the drops not shift it.
+
+## 2026-12-09 - Author answer: only differences of vacuum energy gravitate
+
+- Author asked to take on vacuum energy vs Lambda; AI traced it to four premises (QFT zero-point sum, GR 'all energy gravitates', naturalness, measured Lambda).
+- Unsecured premise: tested gravity of vacuum energy is for bound differences (equivalence-principle tests), never the constant part.
+- Author chose 'only the differences' (options: whole block / differences only / whole block fixed once with space). Recorded in core/AUTHOR_PROPOSITION.md section 4.
+- Consequence (AI, not yet derived): the 10^120 gap is no longer a question; Lambda needs its own origin (4 pi seed, SC1). Covariant form is likely trace-free Einstein (unimodular).
+- Next: check the parent action in that form; no code yet.
+
 ## 2026-11-30 - Wave MT1: ash, light and lifetime of one burn are one ledger (L1)
 
 - Question: does the ledger that gives the light also give the ash and the lifetime? Code: `core/03_lanes/persistence/uet_ash_and_light.py`, 78 physics tests.

@@ -1,0 +1,66 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_T048_SEED_SPECTRAL_INDEX",
+  "claim_id": "C_SEED_SPECTRAL_INDEX",
+  "test_card_id": "T048",
+  "level": "L2_CONFRONTED",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "predicted n_s band (mu = 1, attractor class)",
+      "value": "0.9627-0.9635",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "ACT DR6 P-ACT n_s (judged)",
+      "value": 0.9709,
+      "uncertainty": 0.0038,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "pull z, P-ACT (PASS |z| <= 2, FAIL |z| > 3)",
+      "value": -1.94,
+      "uncertainty": null,
+      "unit": "sigma"
+    },
+    {
+      "name": "reported: P-ACT-LB n_s and z",
+      "value": "0.9743 +- 0.0034; z = -3.17",
+      "uncertainty": null,
+      "unit": "mixed"
+    },
+    {
+      "name": "reported: last ACT column n_s and z",
+      "value": "0.9752 +- 0.0030; z = -3.89",
+      "uncertainty": null,
+      "unit": "mixed"
+    },
+    {
+      "name": "reported: ACT alone, Planck PR3 (ACT table), W-ACT z",
+      "value": "-0.40, -0.36, -0.54",
+      "uncertainty": null,
+      "unit": "sigma"
+    },
+    {
+      "name": "reported: Planck 2018 X abstract n_s and z",
+      "value": "0.9649 +- 0.0042; z = -0.33",
+      "uncertainty": null,
+      "unit": "mixed"
+    }
+  ],
+  "producer": {
+    "script": "core/03_lanes/observation/t048_seed_spectral_index.py",
+    "commit": "e9af963af"
+  },
+  "artifacts": [
+    "topics/0.26_Cosmic_Dynamic_Frame/Result/t048_seed_spectral_index.json"
+  ],
+  "date": "2026-12-09",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-09",
+    "role": "AUTHOR"
+  },
+  "note": "PASS under Test Card T048 (approved by the author in chat, 98681c4cf, before the run), at the edge: z = -1.94 against the PASS limit 2. Single run. Every CMB-only combination is within 2 sigma; every combination that adds BAO and lensing is beyond 3 sigma (P-ACT-LB -3.17; the last ACT column, header read as P-ACT-LB with a further suffix, -3.89). The trend is the known rise of n_s when BAO is added. Cause analysis (brief item C) not needed for a PASS; the weak point is the reported BAO tension, which would hit one classical degree of freedom per Planck area (theory), Padmanabhan's identification (mapping) or the attractor class (added assumption). CONSTRAINT card, consistency check, not UET-distinct; raised to L2 by the author in chat ('ยกเป็น L2', 2026-12-09) with the edge PASS and the BAO tension stated."
+}

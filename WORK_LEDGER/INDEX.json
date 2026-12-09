@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1242,
+    "entries": 1262,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 989,
+      "research": 1009,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "034d30889dab254b8a6f0dc6e07c7a581612229e46b3cddf8c5576ceecfb6796",
-      "entries": 3
+      "sha256": "80de500c8cfefbec43566bac1b23dd4f38e81f45794e36036814352ced66abeb",
+      "entries": 23
     },
     {
       "path": "2026-08-14.md",
@@ -25326,9 +25326,409 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-02-c_star_share_below_lifted_share-raised-to-l2",
       "start_line": 25,
-      "end_line": 34,
+      "end_line": 35,
       "title": "Topic 0.2: C_STAR_SHARE_BELOW_LIFTED_SHARE raised to L2",
-      "entry_sha256": "1b48d345701e3402ffbdd74d7b49919f6e17195cd82017df266fa7936959f751",
+      "entry_sha256": "9643e357b4152e85397d21b1c1e9d1872c27125d4fd5708211c1366a347375b4",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-013-map-of-information-energy-and-mass-in-si",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-013-map-of-information-energy-and-mass-in-si",
+      "start_line": 36,
+      "end_line": 46,
+      "title": "Topic 0.13: map of information, energy and mass in SI",
+      "entry_sha256": "2113d1faa27fca16437ccc3ca35c807b46d1b5bb588fafe5889d18df0c27d8e7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-013-field-map-are-sigma-i-and-d-real-quantities",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-013-field-map-are-sigma-i-and-d-real-quantities",
+      "start_line": 47,
+      "end_line": 57,
+      "title": "Topic 0.13: field map, are Sigma, I and D real quantities",
+      "entry_sha256": "2f354eb54256a0e9815540fc5f4ffbb74b4d4e2c4ac11b4e4542ccb090345b2e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-013-wave-sd1-suns-trace-as-sigma-i-d",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-013-wave-sd1-suns-trace-as-sigma-i-d",
+      "start_line": 58,
+      "end_line": 68,
+      "title": "Topic 0.13 wave SD1: Sun's trace as Sigma, I, D",
+      "entry_sha256": "341fac4e1abdce454188a9a1bacdcd7244c034a4db8fdebbc9e20608b2a3ab98",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-013-wave-sd2-one-bit-memory-as-sigma-i-d",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-013-wave-sd2-one-bit-memory-as-sigma-i-d",
+      "start_line": 69,
+      "end_line": 79,
+      "title": "Topic 0.13 wave SD2: one-bit memory as Sigma, I, D",
+      "entry_sha256": "c8fa27659684f389f06422e84246061706e39e6ec2103be45f0225c637eaa864",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-013-wave-sd3-entangled-qubit-as-sigma-i-d",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-013-wave-sd3-entangled-qubit-as-sigma-i-d",
+      "start_line": 80,
+      "end_line": 90,
+      "title": "Topic 0.13 wave SD3: entangled qubit as Sigma, I, D",
+      "entry_sha256": "aa73e6033fc904c45399308fbf436765f89c314db6e03f98fbb5b05fbf722989",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-013-field-map-quantum-darwinism",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-013-field-map-quantum-darwinism",
+      "start_line": 91,
+      "end_line": 101,
+      "title": "Topic 0.13: field map, quantum Darwinism",
+      "entry_sha256": "4de2b2f3e61936d3a8a27e9bba3317e3c6d831d416d534bf1fffe5bfced10556",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-013-wave-sd4-quantum-darwinism-plateau",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-013-wave-sd4-quantum-darwinism-plateau",
+      "start_line": 102,
+      "end_line": 112,
+      "title": "Topic 0.13: wave SD4, quantum Darwinism plateau",
+      "entry_sha256": "8f22b170e344266d713a82c029a434e340a0ca6834501d31a0ebd1a7fc6f0c69",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-012-author-answer-only-differences-of-vacuum-energy-gravitate",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-012-author-answer-only-differences-of-vacuum-energy-gravitate",
+      "start_line": 113,
+      "end_line": 123,
+      "title": "Topic 0.12: author answer, only differences of vacuum energy gravitate",
+      "entry_sha256": "330fa75ee334d9a860deca504012489bc3f59342cdacba443cd67fa8cb65df9e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-012-wave-vd1-only-differences-of-vacuum-energy-curve-space",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-012-wave-vd1-only-differences-of-vacuum-energy-curve-space",
+      "start_line": 124,
+      "end_line": 134,
+      "title": "Topic 0.12: wave VD1, only differences of vacuum energy curve space",
+      "entry_sha256": "6cf171fbc1f9769a2594d9f77f47f0b7d08cf66e88fcb5ca8f7474b5bbb1371d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-012-author-answer-lambda-set-after-the-last-vacuum-drop",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-012-author-answer-lambda-set-after-the-last-vacuum-drop",
+      "start_line": 135,
+      "end_line": 145,
+      "title": "Topic 0.12: author answer, Lambda set after the last vacuum drop",
+      "entry_sha256": "834e1ee486638e9883ed5510e71d8b0baf60d8f5eddc137a7e0bbc08fc42bf6c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topics-012-and-026-wave-dc1-vacuum-drops-and-the-4-pi-count",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topics-012-and-026-wave-dc1-vacuum-drops-and-the-4-pi-count",
+      "start_line": 146,
+      "end_line": 156,
+      "title": "Topics 0.12 and 0.26: wave DC1, vacuum drops and the 4 pi count",
+      "entry_sha256": "604b93e87538b732cb870f95cecf5419eb6019cdd34e53e65ced1a1aabe307e1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topics-026-and-012-wave-sr1-slot-count-on-the-planck-seed",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topics-026-and-012-wave-sr1-slot-count-on-the-planck-seed",
+      "start_line": 157,
+      "end_line": 167,
+      "title": "Topics 0.26 and 0.12: wave SR1, slot count on the Planck seed",
+      "entry_sha256": "17a2ce724adebf0d1a268c8de099cac31e0a84c9236158db47f920a691aa8d0d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topics-026-and-012-the-lambda-line-in-one-pass-waves-um1-he1-bt1-rh1",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topics-026-and-012-the-lambda-line-in-one-pass-waves-um1-he1-bt1-rh1",
+      "start_line": 168,
+      "end_line": 178,
+      "title": "Topics 0.26 and 0.12: the Lambda line in one pass (waves UM1, HE1, BT1, RH1)",
+      "entry_sha256": "000465eefc18d864cca3f468859ba6feade66c13faf08bccead698a6e0d72763",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-test-card-t048-drafted-seed-spectral-index",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-test-card-t048-drafted-seed-spectral-index",
+      "start_line": 179,
+      "end_line": 189,
+      "title": "Topic 0.26: Test Card T048 drafted (seed spectral index)",
+      "entry_sha256": "bdf3d156836b957ec82d3d4076ba7f4a8e9ac2ade196156861736d64a41a2a4e",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-test-card-t048-run-pass-at-the-edge",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-test-card-t048-run-pass-at-the-edge",
+      "start_line": 190,
+      "end_line": 200,
+      "title": "Topic 0.26: Test Card T048 run, PASS at the edge",
+      "entry_sha256": "a5d4ec4149b191b84cde370b84f4d5ed5214e1e1cbf462fa88a127b3fd790dde",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-c_seed_spectral_index-raised-to-l2",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-c_seed_spectral_index-raised-to-l2",
+      "start_line": 201,
+      "end_line": 211,
+      "title": "Topic 0.26: C_SEED_SPECTRAL_INDEX raised to L2",
+      "entry_sha256": "d3de83162b9ebea5e79057d5dbed69a9d9939c26ad472338f8df334d17942e13",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-wave-hk1-why-12-k-t-per-slot",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-wave-hk1-why-12-k-t-per-slot",
+      "start_line": 212,
+      "end_line": 222,
+      "title": "Topic 0.26: wave HK1, why 1/2 k T per slot",
+      "entry_sha256": "5c0796fab434ce695ae4cdf6183e9e4c086c211b2080c12d83c789d0ea721e84",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-field-map-of-horizon-slots-wave-hk2-correction",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-field-map-of-horizon-slots-wave-hk2-correction",
+      "start_line": 223,
+      "end_line": 233,
+      "title": "Topic 0.26: field map of horizon slots, wave HK2 correction",
+      "entry_sha256": "7b464b760bef59d48f270c3dcb3324042168539732292908933b7ed00fab0ce1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-wave-cm1-the-2017-cosmin-model",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-wave-cm1-the-2017-cosmin-model",
+      "start_line": 234,
+      "end_line": 244,
+      "title": "Topic 0.26: wave CM1, the 2017 CosmIn model",
+      "entry_sha256": "e4d9b6e71295adddab054b94a724fb1d428fc2ab13333619b25eeb3ec4dcafe9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-λ-line-paused",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-λ-line-paused",
+      "start_line": 245,
+      "end_line": 254,
+      "title": "Topic 0.26: Λ line paused",
+      "entry_sha256": "722a3e4d3bfa929c3b14e7a47349b676bfe79e723bd2f6195ccc02c5c426f3cc",
       "stream": "research",
       "areas": [
         "research-core"

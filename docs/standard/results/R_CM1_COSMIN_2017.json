@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_CM1_COSMIN_2017",
+  "claim_id": "C_COSMIN_2017_ONE_NU",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "nu from Lambda with I_c = 4 pi (Planck 2018 inputs)",
+      "value": 6230.0,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "c1 needed for A = sqrt(A_s) = 4.58e-5",
+      "value": 1.51,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "rho_Lambda predicted / measured at c1 = 1",
+      "value": 11.9,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "rho_Lambda span for c1 = 0.5-2",
+      "value": 3.6,
+      "uncertainty": null,
+      "unit": "dex"
+    },
+    {
+      "name": "I_c closed form vs full expansion history",
+      "value": "12.56637 vs 12.56634",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "n_s = 1 from Planck 2018 X / ACT DR6 P-ACT",
+      "value": "8.4 / 7.7",
+      "uncertainty": null,
+      "unit": "sigma"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_cosmin_2017.py",
+    "commit": "f276f1c34"
+  },
+  "artifacts": [],
+  "date": "2026-12-09",
+  "note": "Topic 0.26; owner asked 'Check 2017 version' (2026-12-09). Field model Padmanabhan & Padmanabhan 2017 (1703.06144) reproduced; Planck 2018 parameters (H0 67.4, Omega_L 0.685, Omega_m 0.315, z_eq 3402, ln 1e10 A_s 3.044) recalled, AI choice. n_s distances use the registered PLANCK2018_X_ABSTRACT and ACT_DR6_LCDM_MAIN_TABLE values and are reported for the field model, not as a Test Card. Not UET-distinct."
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_DC1_DROP_COUNT",
+  "claim_id": "C_DROP_COUNT",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "d ln T / d ln a + 1 with a vacuum term B (sympy)",
+      "value": 0,
+      "uncertainty": null,
+      "unit": "exact"
+    },
+    {
+      "name": "shift of the 4 pi Lambda for adiabatic drops (Standard-Model crossovers)",
+      "value": 0,
+      "uncertainty": null,
+      "unit": "exact"
+    },
+    {
+      "name": "solved count law against Padmanabhan eq. 59 (20 inflation scales)",
+      "value": "agree within 1e-10",
+      "uncertainty": null,
+      "unit": "relative"
+    },
+    {
+      "name": "solved Lambda fed back through SC1's forward count",
+      "value": "10/10 give 4 pi within 1e-9",
+      "uncertainty": null,
+      "unit": "relative"
+    },
+    {
+      "name": "Lambda scaling with entropy factor Delta",
+      "value": "Delta^-2",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "hypothetical first-order QCD at T_n = 150 MeV: Delta, Lambda factor",
+      "value": "1.03-1.22; 0.94-0.68",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "hypothetical first-order QCD at T_n = 100 MeV: Delta, Lambda factor",
+      "value": "1.16-1.99; 0.74-0.25",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "QCD vacuum outweighs radiation (count assumption fails) below",
+      "value": "68-111",
+      "uncertainty": null,
+      "unit": "MeV"
+    },
+    {
+      "name": "hypothetical first-order electroweak at 160 and 50 GeV: Lambda factor",
+      "value": "0.992 and 0.52",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "electroweak vacuum outweighs radiation below",
+      "value": 43,
+      "uncertainty": null,
+      "unit": "GeV"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_drop_count.py",
+    "commit": "8a18d339b"
+  },
+  "artifacts": [],
+  "date": "2026-12-09",
+  "note": "Topics 0.12 and 0.26; follows the author's choice that Lambda is set after the last vacuum drop. The count is Padmanabhan's (SC1); the bag-model vacuum term, g = 61.75 and 106.75, the bag range 145-235 MeV and the supercooled dilution estimate are AI-recalled standard inputs; first-order cases are hypothetical (lattice gives crossovers). Matter + Lambda at the turn, as in eq. 59. Not UET-distinct."
+}

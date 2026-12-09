@@ -916,6 +916,42 @@
       "note": "Topic 0.12, author point 9 with the 2026-11-22 statement that the trace is not space. Gives a law for r of stress test 11 in one channel. Records in neutrinos, gravitational waves, nuclear abundances and matter are not covered; the value of Lambda is not explained. Not UET-distinct; the relative-entropy reading is an AI composition, not claimed new."
     },
     {
+      "claim_id": "C_SUN_SIGMA_I_D",
+      "statement": "For the Sun radiating into space, the three parts of the trace in SI are: entropy production Sigma = 1.40e26 J/K per second (1.47e49 bits per second) once the light is absorbed at 2.7 K; the environment's displacement D carries 0.99937 of it while the light travels; the readable system-environment information I is capped at 2 S_sun (Araki-Lieb, about 6e35-7e35 J/K), which Sigma passes within 120-170 years, so over the Sun's age I / Sigma is at most 4e-8. Reading the light's own entropy as the environment's change is valid only while the environment is colder than three quarters of the source temperature.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SD1_SUN_SIGMA_I_D"
+      ],
+      "note": "Topic 0.13. Answers the author's 'are information, energy and potential different angles' for one real system: information as readable record (I) is a tiny bounded share; most of the trace is unused potential (D) that ends as Sigma. Blackbody Sun, 2.7 K space, Delta S_sun = 0 and uniform-density S_sun are AI choices; actual I is only bounded. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_ONE_BIT_SIGMA_I_D",
+      "statement": "In a one-bit memory the readable information and the entropy production are of the same size, unlike the Sun: a perfect record carries I = k ln 2 (9.6e-24 J/K); erasing the bit in time tau produces Sigma about 1.96 k / (G tau) at slow erasure (G the hopping rate), which reaches k ln 2 at tau = 1.84 / G. Slower than that, I may be all of Sigma; faster, the environment's displacement D carries at least Sigma - k ln 2. A full read-use-erase cycle run slowly produces exactly k h(eps), zero only for a perfect record.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SD2_ONE_BIT_SIGMA_I_D"
+      ],
+      "note": "Topic 0.13, second real system for the author's 'information, energy and potential are angles of one thing'. With C_SUN_SIGMA_I_D it shows the readable share I/Sigma ranges from about 1 (one bit, slow) to 4e-8 (the Sun). Two-state model and linear ramp are AI choices; no comparison with Berut's data. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_QUBIT_SIGMA_I_D",
+      "statement": "For a qubit that decays into a small quantum environment, computed exactly with Sigma = I + D to 1e-14: while the qubit is about half decayed the readable information I rises above the classical cap k ln 2, to 1.17-2.00 ln 2 as the environment cools, always with nonzero negativity, so the excess is entanglement. After the decay I falls back (I / Sigma = 0.41 at beta w = 1, 0.02 at 5, 0 at 30) while Sigma stays, carried by the environment's displacement D. The quantum part of the record is transient; the potential part remains.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SD3_QUBIT_SIGMA_I_D"
+      ],
+      "note": "Topic 0.13, third system after C_SUN_SIGMA_I_D and C_ONE_BIT_SIGMA_I_D. Coupling, band and environment size are AI choices; results stable for N = 4-7 before the first recurrence. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_QUBIT_DARWINISM",
+      "statement": "In the SD3 model (a qubit giving its energy to a small environment by exchange) the environment holds the qubit's information only as a whole: no fragment plateau, redundancy never above the automatic 2, and one environment qubit's share falls as the environment grows (0.59 to 0.39 S_S for N = 4 to 7). A look-only coupling gives the field's plateau: with a cold environment and strong coupling every single environment qubit holds almost one bit and the redundancy equals N. Making those copies raises Sigma by about N c(h) while I(S:E) stays at 2 ln 2: the redundant copies are carried by D, and a cleaner copy costs more per bit (a copy's own information stays below half its cost).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SD4_QUBIT_DARWINISM"
+      ],
+      "note": "Topic 0.13, follows C_QUBIT_SIGMA_I_D. Control coupling, energies, N = 4-7 and reading time are AI choices. Not UET-distinct: standard decoherence theory and quantum Darwinism."
+    },
+    {
       "claim_id": "C_ASH_AND_LIGHT",
       "statement": "Ash, light and lifetime of one energy-conserving burn form one ledger: with comoving emissivity e, the ash is int e dt and does not fade, the light is (1 - f_nu) ash <1/(1+z)>, so light over ash bounds the burn-weighted mean of 1 + z from below and dates the burn without a star model; the spent fuel E/T_0 splits into entropy made at emission and free energy that stays in the light as its relative entropy against the bath; and in a steady layer 3 population with burn P ~ F^n the mean ash fraction per member is fixed by the burn law, (1 - x)/2 for constant burn down to x F_0.",
       "level": "L1_CONSISTENT",
@@ -1311,6 +1347,97 @@
         "R_SC1_SEED_COUNT_INFLATION"
       ],
       "note": "The law is Padmanabhan's (1302.3226, 1603.08658); the author's choices select it. Planck 2018 inputs, g = 106.75 and r bound are AI choices from memory; single-field slow roll assumed. A measured r above about 1e-3 would need extreme reheating; with standard reheating it would rule this route out. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_VACUUM_DIFFERENCES",
+      "statement": "Written so that only differences of vacuum energy curve space (the author's choice), the parent action's cosmology becomes the trace-free (unimodular) form of its FRW equations: a constant vacuum energy drops out exactly, Lambda returns as one integration constant fixed by the initial data, and choosing that constant reproduces the earlier background exactly. The 10^120 zero-point gap is then not a question, but a vacuum energy that drops at a phase transition is a difference and still curves space: the electroweak drop is 4.7e54 and the QCD drop 1.8e43 to 1.2e44 times today's rho_Lambda, so the value before those transitions must match today's plus the drops. The tuning moves from the zero point to the transition drops.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_VD1_VACUUM_DIFFERENCES"
+      ],
+      "note": "Topic 0.12, follows the author's choice of 2026-12-09; placed after C_SEED_COUNT_INFLATION. Flat FRW only; transition sizes are AI-recalled standard numbers. Not UET-distinct: unimodular gravity (Weinberg 1989; Padilla and Saltas 2015)."
+    },
+    {
+      "claim_id": "C_DROP_COUNT",
+      "statement": "With Lambda set after the last vacuum drop (author's choice), the drops at the electroweak and QCD transitions do not move the 4 pi seed count: in a plasma the vacuum term cancels from the temperature law T ~ 1/a, so an adiabatic drop changes only how fast time runs, not the scale factor at the end of inflation, and the Lambda the count gives shifts by exactly zero. The Standard-Model transitions are crossovers, hence adiabatic. Only entropy made at a transition moves it, as rho_L ~ Delta^-2 at a fixed inflation scale: a hypothetical first-order QCD transition at 100-150 MeV would lower it by 0.94 to 0.25.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_DC1_DROP_COUNT"
+      ],
+      "note": "Topics 0.12 and 0.26, follows C_VACUUM_DIFFERENCES and C_SEED_COUNT_INFLATION. Count law is Padmanabhan's; thermal inputs AI-recalled. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SEED_RULE_BOUNDS",
+      "statement": "On the one-Planck-sphere seed, the number of slots per Planck area mu (I_c = 4 pi mu) is bounded by data: the inflation scale rises by e^(59.2) per unit mu, so the tensor-to-scalar bound r < 0.036 and a 5 MeV reheating floor allow only mu = 0.326 to 1.038 (to 1.276 with a kination phase). One slot per Planck area (mu = 1, Padmanabhan's 4 pi) and one bit per Planck-area entropy (mu = 0.361) survive; the Bekenstein-Hawking count A/4 and loop-quantum-gravity punctures are excluded. Why mu is 1 is not derived.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SR1_SEED_RULE_BOUNDS"
+      ],
+      "note": "Topics 0.26 and 0.12, follows C_SEED_COUNT_INFLATION and C_DROP_COUNT. Bounds AI-recalled; rule-to-mu mapping is an AI choice. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_UNIMODULAR_PARENT",
+      "statement": "The parent action can be written in Henneaux-Teitelboim unimodular form: Lambda is then a constant of motion by its own equation and equals the integration constant C of wave VD1; the Lagrangian history matches VD1's trace-free history, and a constant added to the potential only shifts Lambda and never changes the history (only differences of vacuum energy act).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_UM1_UNIMODULAR_PARENT"
+      ],
+      "note": "Topics 0.12 and 0.26; plan LAMBDA_LINE_PLAN_2026-12-09.md approved in chat ('คำนวณเลยทั้งหมด'). Henneaux-Teitelboim 1989 form (AI choice among unimodular forms) applied to the C1 minisuperspace with lapse, dust and radiation as fixed-EOS fluids. Value of Lambda not fixed. Quantum pair (Lambda, tau) left open. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SLOT_ONE_PLANCK",
+      "statement": "Holographic equipartition reproduces the Friedmann and Raychaudhuri equations only when the energy per Planck area of the Hubble horizon is half of k T (mu eta = 1/2, the de Sitter Smarr relation). Gravity fixes that product, not the count: mu = 1, the 4 pi of the seed, is exactly one classical quadratic degree of freedom (1/2 k T) per Planck area. SR1's window corresponds to 0.48-1.53 k T per slot.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_HE1_SLOT_ONE_PLANCK"
+      ],
+      "note": "Topics 0.26 and 0.12. Padmanabhan's holographic equipartition (recalled), generalised to mu slots per Planck area with eta k T each (AI). Gravity fixes only mu eta = 1/2; mu = 1 is the classical equipartition choice eta = 1/2. CosMIn's mode count identified with N_sur as Padmanabhan does. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SLOT_BITS",
+      "statement": "If the horizon slots are bits, counting them from the entropy (0.361 per Planck area) and giving each Landauer's k T ln 2 misses what gravity needs by a factor 2: entropy bits need 2 k T ln 2 each, and Landauer bits need 0.721 per Planck area (twice the entropy count). Both bit counts lie inside SR1's window.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_BT1_SLOT_BITS"
+      ],
+      "note": "Topics 0.26, 0.12 and 0.13. Reading slots as bits is an AI mapping of the author's 'information = state numbers on a carrier'; the copy-then-kill reading of 2 k T ln 2 is an AI interpretation, to be put to the author. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_HALF_KT_IS_SMARR",
+      "statement": "The 1/2 k T per Planck-area slot behind the 4 pi seed is the Komar-energy identity K = 2 T S (Komar energy is twice the horizon heat content), which holds in every dimension, so the energy per slot of area L_P^(D-2) is 1/2 k T in any D. (Corrected by wave HK2: HK1's result that it is 1/2 only in D = 4 used the ADM mass, and its reading 'geometry, not equipartition' is withdrawn.) The slots are neither quantum modes at the horizon frequency (that count would need mu = 42.5) nor phase-space states of the Planck sphere (mu = 0.006-0.011); both are excluded by the data window. Gravity fixes only the product mu eta = 1/2; the split into one slot of 1/2 k T is a convention unless something else fixes the slot size.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_HK1_HALF_KT",
+        "R_HK2_HALF_KT_KOMAR"
+      ],
+      "note": "Topic 0.26; author asked 'ทำไมช่องละ ½kT' and 'คำนวณเลย' (2026-12-09). Tangherlini formulas and Smarr relation recalled and checked by first law; Padmanabhan's crossing-mode count reproduced by phase-space integration. Horizon frequency w = H is an AI choice for the oscillator check. Not UET-distinct. Corrected 2026-12-09 by wave HK2 after the field map (Padmanabhan 1003.5665, Banerjee et al. 1007.5204, Basari et al. 2209.00304)."
+    },
+    {
+      "claim_id": "C_COSMIN_2017_ONE_NU",
+      "statement": "In the 2017 CosmIn model (no inflaton; transition from a pre-geometric phase at E_Pl/nu; I_c = 4 pi), the measured Lambda fixes nu = 6.2e3 and the perturbation amplitude then needs an order-one factor c1 = 1.51, so the 'one number for both' agreement holds only at the level that c1 is of order one (c1 = 1 puts Lambda 11.9 times too high; c1 = 0.5-2 spans 3.6 dex). Its perturbation spectrum is scale invariant, n_s = 1, which is 8.4 sigma (Planck 2018) and 7.7 sigma (ACT DR6 P-ACT) from the measured tilt; the 2017 route without inflation is excluded as written, and the seed needs an inflationary stage as in T048.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_CM1_COSMIN_2017"
+      ],
+      "note": "Topic 0.26; owner asked 'Check 2017 version' (2026-12-09). Field model Padmanabhan & Padmanabhan 2017 (1703.06144) reproduced; Planck 2018 parameters (H0 67.4, Omega_L 0.685, Omega_m 0.315, z_eq 3402, ln 1e10 A_s 3.044) recalled, AI choice. n_s distances use the registered PLANCK2018_X_ABSTRACT and ACT_DR6_LCDM_MAIN_TABLE values and are reported for the field model, not as a Test Card. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SEED_REHEATING",
+      "statement": "Padmanabhan's count with one slot per Planck area fixes the e-folds between pivot exit and the end of inflation, N_* = 53.7, whatever the reheating; reheating only trades the inflation scale against the reheating temperature. In the slow-roll attractor class this gives n_s = 0.963, inside Planck 2018 (2 sigma window mu = 0.87-1.36) but 3.4 sigma below the recalled ACT DR6 combination; the bit counts give n_s = 0.946 and 0.874 and fail both. With HE1, Planck 2018 leaves 0.37-0.57 k T per slot, so one classical degree of freedom per Planck area is the only candidate left.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_RH1_SEED_REHEATING"
+      ],
+      "note": "Topic 0.26. SC1's count with H at pivot exit = H_inf (N_* shifts by (1/2) ln(V_*/rho_end) otherwise, +1.15 for 10). Slow-roll class formulas and the n_s values are AI-recalled; the P-ACT-LB tension is reported, not decided, and would need a Test Card with the papers read. Constant-w reheating. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SEED_SPECTRAL_INDEX",
+      "statement": "With one slot per Planck area on the seed (mu = 1, the 4 pi count), the e-folds after pivot exit are N_* = 53.7-54.8, so in the slow-roll attractor class (Starobinsky, Higgs inflation, alpha-attractors) the scalar spectral index is n_s = 0.9627-0.9635, consistent within 2 sigma with the ACT DR6 P-ACT measurement.",
+      "level": "L2_CONFRONTED",
+      "evidence": [
+        "R_T048_SEED_SPECTRAL_INDEX"
+      ],
+      "note": "Topic 0.26; to be confronted by Test Card T048 (brief PROPOSAL_T048_SEED_SPECTRAL_INDEX_2026-12-09.md). Attractor class is an AI choice declared before the data. Not UET-distinct. T048 PASS at the edge (z = -1.94 on P-ACT); with BAO and lensing z = -3.2 to -3.9 (reported). Raised to L2 by the author in chat ('ยกเป็น L2', 2026-12-09), edge PASS and BAO tension stated."
     },
     {
       "claim_id": "C_BURN_GRAVITY",

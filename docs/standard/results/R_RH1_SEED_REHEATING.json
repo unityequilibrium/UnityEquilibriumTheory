@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_RH1_SEED_REHEATING",
+  "claim_id": "C_SEED_REHEATING",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "N_* at mu = 1 (k = 0.05/Mpc), any reheating",
+      "value": 53.68,
+      "uncertainty": null,
+      "unit": "e-folds"
+    },
+    {
+      "name": "attractor-class n_s at mu = 1",
+      "value": 0.9627,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "tension with Planck 2018 / P-ACT-LB n_s (recalled)",
+      "value": "-0.5 sigma / -3.4 sigma",
+      "uncertainty": null,
+      "unit": "sigma"
+    },
+    {
+      "name": "2 sigma mu window, attractor class, Planck 2018 / P-ACT-LB",
+      "value": "0.870-1.358 / 1.133-1.880",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "energy per slot allowed by Planck 2018 with HE1",
+      "value": "0.37-0.57 kT",
+      "uncertainty": null,
+      "unit": "kT"
+    },
+    {
+      "name": "bit counts mu = 0.721 / 0.361: N_*, n_s",
+      "value": "37.2, 0.946 / 15.8, 0.874",
+      "uncertainty": null,
+      "unit": "mixed"
+    },
+    {
+      "name": "Starobinsky at mu = 1: r, V^1/4, T_rh for matter reheating",
+      "value": "4.16e-3; 8.2e15 GeV; 1.9e13 GeV",
+      "uncertainty": null,
+      "unit": "mixed"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_seed_reheating.py",
+    "commit": "2da8c2925"
+  },
+  "artifacts": [],
+  "date": "2026-12-09",
+  "note": "Topic 0.26. SC1's count with H at pivot exit = H_inf (N_* shifts by (1/2) ln(V_*/rho_end) otherwise, +1.15 for 10). Slow-roll class formulas and the n_s values are AI-recalled; the P-ACT-LB tension is reported, not decided, and would need a Test Card with the papers read. Constant-w reheating. Not UET-distinct."
+}

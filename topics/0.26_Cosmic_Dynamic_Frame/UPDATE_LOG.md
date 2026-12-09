@@ -84,3 +84,46 @@
 
 ## 2026-12-04 Lambda line closed by the author
 - Author chose 'close Lambda, next topic' after the big-picture review. Open root left as a research question: why the seed is exactly 4 pi at the Hubble radius (Planck-scale physics).
+
+## 2026-12-09 Wave SR1: which slot count on the Planck seed survives (C_SEED_RULE_BOUNDS, L1)
+- Author asked 'why 4 pi' (after VD1, DC1 in topic 0.12). Seed size is the author's; open part is slots per Planck area mu.
+- Code core/03_lanes/observation/uet_seed_rule_bounds.py, 48 physics tests. V^1/4 rises e^59.2 per unit mu.
+- r < 0.036 and T_rh > 5 MeV allow mu = 0.326-1.038 (1.276 with kination). mu = 1 and bits (0.361) survive; A/4 and LQG punctures excluded.
+- Not UET-distinct. Why one slot per Planck area is still open.
+
+## 2026-12-09 Waves UM1, HE1, BT1, RH1: the Lambda line in one pass (4 claims, L1)
+- Plan LAMBDA_LINE_PLAN_2026-12-09.md, approved in chat; summary LAMBDA_LINE_SUMMARY_2026-12-09.md. 239 physics tests.
+- UM1: unimodular parent, Lambda = VD1's C by its own equation. HE1: gravity fixes mu eta = 1/2 (half k T per Planck area); mu = 1 = one classical dof.
+- BT1: entropy bits need 2 k T ln 2 each. RH1: mu = 1 fixes N_* = 53.7 for any reheating, attractor n_s = 0.963; bit rules fail n_s.
+- Risk: recalled ACT DR6 n_s = 0.9743 puts mu = 1 3.4 sigma low; next is a Test Card with the papers read. Not UET-distinct.
+
+## 2026-12-09 Test Card T048: one-slot seed against n_s, PASS at the edge (C_SEED_SPECTRAL_INDEX stays L0)
+- Approved by the author before the run. Predicted n_s 0.9627-0.9635 (mu = 1, attractor class).
+- ACT DR6 P-ACT 0.9709 +- 0.0038: z = -1.94, PASS (limit 2). CMB-only sets all within 2 sigma.
+- Reported: with BAO and lensing (P-ACT-LB) z = -3.17, last ACT column -3.89. The seed survives the CMB, not yet the BAO-led rise of n_s.
+- Not UET-distinct. Author decides on L2.
+
+## 2026-12-09 C_SEED_SPECTRAL_INDEX raised to L2 (author)
+- Author in chat: 'ยกเป็น L2' after the T048 edge PASS (P-ACT z = -1.94) and the stated BAO tension (-3.2 to -3.9).
+- Counts 178: L0 1, L1 142, L2 28.
+
+## 2026-12-09 Wave HK1: the 1/2 k T per slot is the 4D Smarr factor (C_HALF_KT_IS_SMARR, L1)
+- Code core/03_lanes/observation/uet_half_kt.py, 56 physics tests. Author asked why 1/2 k T.
+- One slot per Planck area gives (D-2)/(4(D-3)) k T per slot: 1/2 only in D = 4 (M = 2TS), so geometry, not equipartition.
+- Horizon-frequency oscillators (mu = 42.5) and phase-space states (mu = 0.006-0.011) are excluded by SR1.
+- Open: why the cosmic count uses the horizon's Smarr degrees of freedom. Not UET-distinct.
+
+## 2026-12-09 Field map of horizon slots and wave HK2 (correction to HK1)
+- Doc/LITERATURE_MAP_HORIZON_SLOTS_2026-12-09.md; code core/03_lanes/observation/uet_half_kt_komar.py, 30 physics tests.
+- Correction: with the Komar energy the field uses, K = 2TS in every D, so 1/2 k T per slot holds in any D; HK1's 'only in 4D, not equipartition' came from the ADM mass and is withdrawn.
+- Field's reason for I_c = 4 pi: modes born at the Planck transition = surface slots of the Planck horizon (holographic equipartition, or 2D spacetime near L_P); a postulate, called 'the weakest part' by its author.
+- C_HALF_KT_IS_SMARR statement corrected, stays L1. Next: check 1703.06144 (one nu for both Lambda and A_s), or stop the Lambda line.
+
+## 2026-12-09 Wave CM1: the 2017 CosmIn model (C_COSMIN_2017_ONE_NU, L1)
+- Code core/03_lanes/observation/uet_cosmin_2017.py, 33 physics tests; paper's nu = 6.2e3 reproduced, closed form checked against the full expansion history.
+- One nu for Lambda and A_s holds only with c1 = 1.51 (c1 = 1: Lambda x11.9; c1 0.5-2 spans 3.6 dex).
+- Its spectrum is scale invariant: n_s = 1 is 8.4 sigma (Planck 2018) and 7.7 sigma (ACT P-ACT) away; the no-inflation route is excluded as written.
+- So the seed keeps an inflationary stage (the T048 picture). Not UET-distinct.
+
+## 2026-12-09 Λ line paused (owner)
+- State and resume points recorded in Doc/LAMBDA_LINE_SUMMARY_2026-12-09.md (section "Paused").
