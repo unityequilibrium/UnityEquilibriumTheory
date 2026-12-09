@@ -7538,3 +7538,8 @@ EVIDENCE_PATHS:
 - The tracked figure stays at `docs/topics/0.13_Thermodynamic_Bridge/Data/03_Research/raw/ding_2022_fig1.png` (pr-scope blocks raw/ changes). The digitization producer now falls back to it when no current-path copy exists; it no longer stops with FileNotFoundError.
 - Check: figure sha256 equals the recorded input hash; re-run gives 432 rows and CSV sha256 equal to the recorded pre-repair hash. Saved outputs were not rewritten.
 - Added `test_ding2022_figure_locator.py` (3 passed). No equation, threshold, saved artifact or evidence level changed.
+
+## 2026-12-09 Author: a "คิวบิต" pays two kills
+- Owner chose two kills (clearing a slot for the copy, then the bit's death): 2 k T ln 2 per bit lifecycle, recorded in core/AUTHOR_PROPOSITION.md §4.
+- This closes BT1's energy factor 2 for bits counted from the entropy; that count (mu = 0.361) still fails n_s (RH1), so the data-favoured seed stays mu ≈ 1 with 1/2 k T per slot.
+- No new calculation (the words settle it). C_SLOT_BITS note updated, level unchanged.

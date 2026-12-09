@@ -1400,7 +1400,7 @@
       "evidence": [
         "R_BT1_SLOT_BITS"
       ],
-      "note": "Topics 0.26, 0.12 and 0.13. Reading slots as bits is an AI mapping of the author's 'information = state numbers on a carrier'; the copy-then-kill reading of 2 k T ln 2 is an AI interpretation, to be put to the author. Not UET-distinct."
+      "note": "Topics 0.26, 0.12 and 0.13. Reading slots as bits is an AI mapping of the author's 'information = state numbers on a carrier'; the copy-then-kill reading of 2 k T ln 2 is an AI interpretation, to be put to the author. Not UET-distinct. Author 2026-12-09: the 'คิวบิต' (a bit copied then killed) pays two kills (clear a slot for the copy, then die), so 2 k T ln 2 per bit is the author's reading; this closes the energy factor 2 for the entropy count, but that count (mu = 0.361) still fails n_s (RH1). Level unchanged."
     },
     {
       "claim_id": "C_HALF_KT_IS_SMARR",

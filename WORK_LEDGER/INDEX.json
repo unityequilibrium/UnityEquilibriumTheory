@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1262,
+    "entries": 1263,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1009,
+      "research": 1010,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "80de500c8cfefbec43566bac1b23dd4f38e81f45794e36036814352ced66abeb",
-      "entries": 23
+      "sha256": "ece383df9eed09a2a9d57a2e4ef9be04a59538bc58322676cddb3e894acbb1fb",
+      "entries": 24
     },
     {
       "path": "2026-08-14.md",
@@ -25726,9 +25726,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-026-λ-line-paused",
       "start_line": 245,
-      "end_line": 254,
+      "end_line": 255,
       "title": "Topic 0.26: Λ line paused",
-      "entry_sha256": "722a3e4d3bfa929c3b14e7a47349b676bfe79e723bd2f6195ccc02c5c426f3cc",
+      "entry_sha256": "e27deba594c85c5df51f82c1a5a463fc40b5db6aa9338b3a2c3cf2dd9bc5d26f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#author-decision-คิวบิต-pays-two-kills",
+      "source": "2026/2026-12-09.md",
+      "anchor": "author-decision-คิวบิต-pays-two-kills",
+      "start_line": 256,
+      "end_line": 265,
+      "title": "Author decision: \"คิวบิต\" pays two kills",
+      "entry_sha256": "8a6e45da8b2d697918b4fe319f3086fe597817771655fd62a51047e963170fe4",
       "stream": "research",
       "areas": [
         "research-core"
