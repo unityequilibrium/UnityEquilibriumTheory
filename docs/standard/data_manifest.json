@@ -624,6 +624,30 @@
       "license": "Abstract text of a public paper (arXiv licence); kept as the data source for one number; cite Planck 2018 X",
       "visibility": "PUBLIC",
       "note": "Author's permission 2026-12-09. Source archive 32,647,351 bytes, sha256 8e6c372d5f3df403aa9ae593428710c0b424a36be4b6e56b59dd9f34c123626e. Trailing spaces stripped (git whitespace check). Opened with digits masked; the value was known from memory (0.9649 +- 0.0042). For Test Card T048 (reported only)."
+    },
+    {
+      "data_id": "KANEKAR2015_METHANOL_MU",
+      "description": "Methanol constraints on Delta mu/mu at z = 0.88582 toward PKS1830-211 (VLA): joint fit of the three high-frequency lines, cross-correlation, and the 12.179 GHz analysis, with the authors' recommendation; hand-copied excerpt of the results",
+      "source": "Kanekar et al. 2015, MNRAS 448, L104 (arXiv 1412.7757v1), section 3 and abstract",
+      "doi_or_url": "https://arxiv.org/abs/1412.7757",
+      "retrieved": "2026-12-09",
+      "path": "docs/data/external/atomic/varying_mu/kanekar2015_results_excerpt.txt",
+      "sha256": "7874c728f368ea8f1688f8d6b0d6ee3a288bb5e9fadd594c3ba661f4be691cb8",
+      "license": "Short excerpts of a public paper for one comparison; cite Kanekar et al. 2015",
+      "visibility": "PUBLIC",
+      "note": "Author's permission 2026-12-09 ('Approve both'). PDF 201,516 bytes, sha256 786b897dd268e84c60d4ef14554908d95e29253e557947b2753d7e44d7f419a7, kept outside the repo. Read in full before drafting T050 (exposure SEEN_FULL). The paper does not state its sign convention for Delta mu/mu explicitly."
+    },
+    {
+      "data_id": "LANGE2021_CLOCK_MU_DRIFT",
+      "description": "Atomic-clock limit on the present drift of mu = m_p/m_e from 171Yb+ E3 against Cs fountains, 2010-2019; hand-copied excerpt of the result and how it is obtained",
+      "source": "Lange et al. 2021, PRL 126, 011102 (arXiv 2010.06620v2), abstract and Table II",
+      "doi_or_url": "https://arxiv.org/abs/2010.06620",
+      "retrieved": "2026-12-09",
+      "path": "docs/data/external/atomic/varying_mu/lange2021_results_excerpt.txt",
+      "sha256": "4a9721b9a2dbb8f58a69dd706b84be2d9023c5e3a611d05d9781a2c3f6f3a03e",
+      "license": "Short excerpts of a public paper for one comparison; cite Lange et al. 2021",
+      "visibility": "PUBLIC",
+      "note": "Author's permission 2026-12-09 ('Approve both'). PDF 469,535 bytes, sha256 8ce87b84b6066dcf8969758395043b266332e4c82d21353c7a3a3e9be707314b, kept outside the repo. Read in full (SEEN_FULL). The mu drift uses an external bound on X_q = m_q/Lambda_QCD (Guena et al. 2012)."
     }
   ]
 }

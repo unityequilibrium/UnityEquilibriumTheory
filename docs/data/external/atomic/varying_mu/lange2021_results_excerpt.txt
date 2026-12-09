@@ -1,0 +1,7 @@
+Source: R. Lange et al. 2021, Phys. Rev. Lett. 126, 011102, "Improved limits for violations of local position invariance from atomic clock comparisons", arXiv:2010.06620v2. Short excerpts of the results (abstract and Table II), copied by hand for one comparison; cite the paper.
+
+[Abstract and Table II, this work]
+(1/mu)(dmu/dt) = -8(36) x 10^-18 /yr, mu = m_p/m_e, 1 sigma.
+
+[Text, how it is obtained]
+From the drift of nu_E3 (171Yb+) against caesium fountains, (1/R_E3,Cs)(dR_E3,Cs/dt) = -3.1(3.4) x 10^-17 /yr, using the bound on (1/alpha)(dalpha/dt) from nu_E3/nu_E2 and the bound on (1/X_q)(dX_q/dt) (X_q = m_q/Lambda_QCD) from Guena et al. 2012. Measurements 2010-2019 (MJD 55479 to 58830).
