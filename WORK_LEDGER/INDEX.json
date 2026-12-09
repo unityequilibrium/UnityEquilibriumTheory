@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1259,
+    "entries": 1260,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1006,
+      "research": 1007,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "283e133c5227d38ce8fce8fc739308e1ecffdcd5e519e3b9ab2cf13fbe65a16b",
-      "entries": 20
+      "sha256": "9434f82034123f6f96b4b84426bf64076abb203c192f647b2d422876d9acf789",
+      "entries": 21
     },
     {
       "path": "2026-08-14.md",
@@ -25666,9 +25666,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-026-wave-hk1-why-12-k-t-per-slot",
       "start_line": 212,
-      "end_line": 221,
+      "end_line": 222,
       "title": "Topic 0.26: wave HK1, why 1/2 k T per slot",
-      "entry_sha256": "fd0bb8f1a5f326a5cef314d1e8c98f8645343264c37a9ca5ebd4c9dc365bdaca",
+      "entry_sha256": "5c0796fab434ce695ae4cdf6183e9e4c086c211b2080c12d83c789d0ea721e84",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-field-map-of-horizon-slots-wave-hk2-correction",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-field-map-of-horizon-slots-wave-hk2-correction",
+      "start_line": 223,
+      "end_line": 232,
+      "title": "Topic 0.26: field map of horizon slots, wave HK2 correction",
+      "entry_sha256": "75b435fe2396ef3fcfc1154cbab34c6be7aded4ed24b432b0cb936b5a14d0311",
       "stream": "research",
       "areas": [
         "research-core"

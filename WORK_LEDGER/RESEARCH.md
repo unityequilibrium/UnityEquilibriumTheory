@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1006. Counts describe records, not accomplishments.
+Indexed entries: 1007. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-09 | [Topic 0.26: field map of horizon slots, wave HK2 correction](2026/2026-12-09.md#topic-026-field-map-of-horizon-slots-wave-hk2-correction) (L223) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: wave HK1, why 1/2 k T per slot](2026/2026-12-09.md#topic-026-wave-hk1-why-12-k-t-per-slot) (L212) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: C_SEED_SPECTRAL_INDEX raised to L2](2026/2026-12-09.md#topic-026-c_seed_spectral_index-raised-to-l2) (L201) | research-standards | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: Test Card T048 run, PASS at the edge](2026/2026-12-09.md#topic-026-test-card-t048-run-pass-at-the-edge) (L190) | research-standards | explicit_stream_and_area |

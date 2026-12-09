@@ -112,3 +112,9 @@
 - One slot per Planck area gives (D-2)/(4(D-3)) k T per slot: 1/2 only in D = 4 (M = 2TS), so geometry, not equipartition.
 - Horizon-frequency oscillators (mu = 42.5) and phase-space states (mu = 0.006-0.011) are excluded by SR1.
 - Open: why the cosmic count uses the horizon's Smarr degrees of freedom. Not UET-distinct.
+
+## 2026-12-09 Field map of horizon slots and wave HK2 (correction to HK1)
+- Doc/LITERATURE_MAP_HORIZON_SLOTS_2026-12-09.md; code core/03_lanes/observation/uet_half_kt_komar.py, 30 physics tests.
+- Correction: with the Komar energy the field uses, K = 2TS in every D, so 1/2 k T per slot holds in any D; HK1's 'only in 4D, not equipartition' came from the ADM mass and is withdrawn.
+- Field's reason for I_c = 4 pi: modes born at the Planck transition = surface slots of the Planck horizon (holographic equipartition, or 2D spacetime near L_P); a postulate, called 'the weakest part' by its author.
+- C_HALF_KT_IS_SMARR statement corrected, stays L1. Next: check 1703.06144 (one nu for both Lambda and A_s), or stop the Lambda line.

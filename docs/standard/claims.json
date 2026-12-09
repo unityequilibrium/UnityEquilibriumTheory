@@ -1404,12 +1404,13 @@
     },
     {
       "claim_id": "C_HALF_KT_IS_SMARR",
-      "statement": "The 1/2 k T per Planck-area slot behind the 4 pi seed is not thermal equipartition: with one slot per Planck area the energy per slot of a D-dimensional horizon is (D-2)/(4(D-3)) k T, which is 1/2 only in four dimensions, so it is the factor 2 of the Smarr relation M = 2 T S read per Planck area. The slots are neither quantum modes at the horizon frequency (that count would need mu = 42.5) nor phase-space states of the Planck sphere (mu = 0.006-0.011); both are excluded by the data window. What remains open is why the cosmic count uses the horizon's Smarr degrees of freedom.",
+      "statement": "The 1/2 k T per Planck-area slot behind the 4 pi seed is the Komar-energy identity K = 2 T S (Komar energy is twice the horizon heat content), which holds in every dimension, so the energy per slot of area L_P^(D-2) is 1/2 k T in any D. (Corrected by wave HK2: HK1's result that it is 1/2 only in D = 4 used the ADM mass, and its reading 'geometry, not equipartition' is withdrawn.) The slots are neither quantum modes at the horizon frequency (that count would need mu = 42.5) nor phase-space states of the Planck sphere (mu = 0.006-0.011); both are excluded by the data window. Gravity fixes only the product mu eta = 1/2; the split into one slot of 1/2 k T is a convention unless something else fixes the slot size.",
       "level": "L1_CONSISTENT",
       "evidence": [
-        "R_HK1_HALF_KT"
+        "R_HK1_HALF_KT",
+        "R_HK2_HALF_KT_KOMAR"
       ],
-      "note": "Topic 0.26; author asked 'ทำไมช่องละ ½kT' and 'คำนวณเลย' (2026-12-09). Tangherlini formulas and Smarr relation recalled and checked by first law; Padmanabhan's crossing-mode count reproduced by phase-space integration. Horizon frequency w = H is an AI choice for the oscillator check. Not UET-distinct."
+      "note": "Topic 0.26; author asked 'ทำไมช่องละ ½kT' and 'คำนวณเลย' (2026-12-09). Tangherlini formulas and Smarr relation recalled and checked by first law; Padmanabhan's crossing-mode count reproduced by phase-space integration. Horizon frequency w = H is an AI choice for the oscillator check. Not UET-distinct. Corrected 2026-12-09 by wave HK2 after the field map (Padmanabhan 1003.5665, Banerjee et al. 1007.5204, Basari et al. 2209.00304)."
     },
     {
       "claim_id": "C_SEED_REHEATING",

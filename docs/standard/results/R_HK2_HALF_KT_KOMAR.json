@@ -1,0 +1,34 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_HK2_HALF_KT_KOMAR",
+  "claim_id": "C_HALF_KT_IS_SMARR",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "Komar energy over ADM mass, D-dimensional black hole",
+      "value": "2(D-3)/(D-2)",
+      "uncertainty": null,
+      "unit": "exact"
+    },
+    {
+      "name": "Komar energy over T S (D = 4-10)",
+      "value": "2 in every D",
+      "uncertainty": null,
+      "unit": "exact"
+    },
+    {
+      "name": "energy per slot of area L_P^(D-2), Komar energy",
+      "value": "1/2 kT in every D (ADM mass: 0.375 kT at D = 5)",
+      "uncertainty": null,
+      "unit": "kT"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_half_kt_komar.py",
+    "commit": "94629bbba"
+  },
+  "artifacts": [],
+  "date": "2026-12-09",
+  "note": "Topic 0.26; correction to R_HK1_HALF_KT after the field map (LITERATURE_MAP_HORIZON_SLOTS_2026-12-09.md). Komar normalisation fixed so K = M in D = 4 (AI choice, standard). HK1's ADM-mass numbers stand as numbers; its reading 'not equipartition' is withdrawn. Not UET-distinct."
+}
