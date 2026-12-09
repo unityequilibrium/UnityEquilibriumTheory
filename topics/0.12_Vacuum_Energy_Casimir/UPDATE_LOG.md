@@ -1,5 +1,13 @@
 # Topic 0.12 update log
 
+## 2026-12-09 - Author answer: only differences of vacuum energy gravitate
+
+- Author asked to take on vacuum energy vs Lambda; AI traced it to four premises (QFT zero-point sum, GR 'all energy gravitates', naturalness, measured Lambda).
+- Unsecured premise: tested gravity of vacuum energy is for bound differences (equivalence-principle tests), never the constant part.
+- Author chose 'only the differences' (options: whole block / differences only / whole block fixed once with space). Recorded in core/AUTHOR_PROPOSITION.md section 4.
+- Consequence (AI, not yet derived): the 10^120 gap is no longer a question; Lambda needs its own origin (4 pi seed, SC1). Covariant form is likely trace-free Einstein (unimodular).
+- Next: check the parent action in that form; no code yet.
+
 ## 2026-11-30 - Wave MT1: ash, light and lifetime of one burn are one ledger (L1)
 
 - Question: does the ledger that gives the light also give the ash and the lifetime? Code: `core/03_lanes/persistence/uet_ash_and_light.py`, 78 physics tests.

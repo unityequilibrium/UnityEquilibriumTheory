@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1249,
+    "entries": 1250,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 996,
+      "research": 997,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "57a641cd31c22abb4bf073de8d1b94018ff099363305ddd44e566fd71c1e09fb",
-      "entries": 10
+      "sha256": "0e619d6baa4aa4c87bd5ad2fe291d531e586e2e3d6048ea826f98e4ae59a4d17",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -25466,9 +25466,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-013-wave-sd4-quantum-darwinism-plateau",
       "start_line": 102,
-      "end_line": 111,
+      "end_line": 112,
       "title": "Topic 0.13: wave SD4, quantum Darwinism plateau",
-      "entry_sha256": "92a39f3c1526845bb2499a7c898e8cac1f1de9209656cd29478d6cdc87b1d4d1",
+      "entry_sha256": "8f22b170e344266d713a82c029a434e340a0ca6834501d31a0ebd1a7fc6f0c69",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-012-author-answer-only-differences-of-vacuum-energy-gravitate",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-012-author-answer-only-differences-of-vacuum-energy-gravitate",
+      "start_line": 113,
+      "end_line": 122,
+      "title": "Topic 0.12: author answer, only differences of vacuum energy gravitate",
+      "entry_sha256": "6215cedf73ecce6910c0ed9b58b2c5476c8585a6e404c64074e18dc2a6e50ecf",
       "stream": "research",
       "areas": [
         "research-core"
