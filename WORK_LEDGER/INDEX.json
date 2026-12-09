@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1265,
+    "entries": 1266,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1012,
+      "research": 1013,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "bdffa10cf6820026046469136e5300584c76ec592dff8e5ffc4975ff26f4e04f",
-      "entries": 26
+      "sha256": "f82c78fb45253884ebc220682dd13b9e90acd33167e7e35b102a3de7e3ec665d",
+      "entries": 27
     },
     {
       "path": "2026-08-14.md",
@@ -25786,9 +25786,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-026-wave-hj1-how-the-two-horizons-join",
       "start_line": 278,
-      "end_line": 287,
+      "end_line": 288,
       "title": "Topic 0.26: wave HJ1, how the two horizons join",
-      "entry_sha256": "07642793a0cef1787238e0ca9582eb69187b7066d93b36f4476f322232c1dfd2",
+      "entry_sha256": "0b6c08b5a1a98076c62999c6fdd3112ede9a0bcbe9109572af7d5d1bbf0e838d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-wave-ph1-phantom-dark-energy-vs-phantom-behaviour",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-wave-ph1-phantom-dark-energy-vs-phantom-behaviour",
+      "start_line": 289,
+      "end_line": 298,
+      "title": "Topic 0.26: wave PH1, phantom dark energy vs phantom behaviour",
+      "entry_sha256": "a7d4af89aa5335fd2cbe53996cd2ce4bf1abffd11ba73260b94ff1e5a6faf689",
       "stream": "research",
       "areas": [
         "research-core"

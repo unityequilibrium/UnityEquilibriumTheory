@@ -144,3 +144,9 @@
 - With no phantom future: booked (R_A) <= reachable (R_E) <= final capacity (c/H_L), all meet at the end.
 - Booked share of the final capacity = Omega_Lambda(a) exactly (0.685 today); reachable share 0.905.
 - A phantom future (w < -1) puts the ledger outside the reach: the chain is the null energy condition. Not UET-distinct.
+
+## 2026-12-09 Wave PH1: phantom dark energy is not phantom behaviour (C_PHANTOM_NOT_BEHAVIOUR, L1)
+- Code core/03_lanes/observation/uet_phantom_total.py, 34 physics tests. Author: 'Research phantom next'.
+- The horizon chain needs total w >= -1; total w = Omega_DE w_DE, so dark energy may dip below -1.
+- DESI-like CPL: w_DE to -1.48, total w never below -0.535. UET psi: 40/200 runs apparent phantom (to -1.061), 0/200 total.
+- Breaks only for w_DE < -1/Omega_DE (-1.43 today) or a phantom future. Not UET-distinct.
