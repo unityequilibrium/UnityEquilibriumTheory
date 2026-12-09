@@ -124,3 +124,6 @@
 - One nu for Lambda and A_s holds only with c1 = 1.51 (c1 = 1: Lambda x11.9; c1 0.5-2 spans 3.6 dex).
 - Its spectrum is scale invariant: n_s = 1 is 8.4 sigma (Planck 2018) and 7.7 sigma (ACT P-ACT) away; the no-inflation route is excluded as written.
 - So the seed keeps an inflationary stage (the T048 picture). Not UET-distinct.
+
+## 2026-12-09 Λ line paused (owner)
+- State and resume points recorded in Doc/LAMBDA_LINE_SUMMARY_2026-12-09.md (section "Paused").

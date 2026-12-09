@@ -50,3 +50,17 @@ DESI: T040/T041 (L2) ส่วนที่เปลี่ยนตามเว�
 ## คำถามถึงผู้เขียน (รอบหน้า)
 - 2kT ln2 ต่อบิต (= การลบสองครั้ง) ตรงกับ "คิวบิต" ของคุณ (บิตที่ทำสำเนาแล้วถูกฆ่า) ไหม ข้อนี้เป็นการตีความของ AI
 - Λ กับเวลาจักรวาล τ เป็นคู่กันแบบควอนตัม (UM1): Λ อาจสั่นได้ (Sorkin) ขัดกับ "จักรวาลเดียว Λ จากกฎ" ไหม
+
+## Paused (owner, chat 2026-12-09: "Pause Λ line")
+
+State when paused:
+- Closed at L1: the 10^120 gap (VD1, UM1) and the phase-transition shift (DC1).
+- L2 (T048): the 4π seed with one slot per Planck area gives n_s 0.9627–0.9635. That is a PASS at the edge against ACT P-ACT; the fits that add BAO are 3.2–3.9σ away.
+- ½kT per slot: Komar energy = 2TS in every dimension (HK2 corrects HK1). Gravity fixes only μη = ½.
+- 2017 CosmIn without inflation (CM1): one ν for both Λ and A_s needs c1 = 1.51, and n_s = 1 is 8.4σ away. The seed keeps an inflationary stage.
+- Open step: modes born at the Planck transition = surface slots (N_bulk = N_sur). This is a postulate in the field; its author calls it the weakest part.
+
+To resume, possible entry points:
+- (a) Read the sources on 2D spacetime near L_P (Carlip; Ambjørn, Jurkiewicz & Loll; Modesto; Padmanabhan et al. 1507.05669).
+- (b) Redo T048 when new n_s data settle the BAO tension.
+- (c) Ask the owner about "คิวบิต" and the 2kT ln 2 of BT1.

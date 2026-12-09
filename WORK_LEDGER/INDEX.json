@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1261,
+    "entries": 1262,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1008,
+      "research": 1009,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "419bdedd4688f63e6e4229dfdcac956eb399aeb22982c5c063292f61362549cb",
-      "entries": 22
+      "sha256": "80de500c8cfefbec43566bac1b23dd4f38e81f45794e36036814352ced66abeb",
+      "entries": 23
     },
     {
       "path": "2026-08-14.md",
@@ -25706,9 +25706,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-026-wave-cm1-the-2017-cosmin-model",
       "start_line": 234,
-      "end_line": 243,
+      "end_line": 244,
       "title": "Topic 0.26: wave CM1, the 2017 CosmIn model",
-      "entry_sha256": "4c6b074b6ce058d4cb1d2001480bc7eaff73fefda7f7aec2f301cfb55e0ec919",
+      "entry_sha256": "e4d9b6e71295adddab054b94a724fb1d428fc2ab13333619b25eeb3ec4dcafe9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-λ-line-paused",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-λ-line-paused",
+      "start_line": 245,
+      "end_line": 254,
+      "title": "Topic 0.26: Λ line paused",
+      "entry_sha256": "722a3e4d3bfa929c3b14e7a47349b676bfe79e723bd2f6195ccc02c5c426f3cc",
       "stream": "research",
       "areas": [
         "research-core"
