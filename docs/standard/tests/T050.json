@@ -1,7 +1,7 @@
 {
   "schema": "uet-test-card-v2",
   "test_id": "T050",
-  "status": "DRAFT",
+  "status": "APPROVED",
   "claim_id": "C_MU_DRIFT_ONE_PSI",
   "theory_card": {
     "card_id": "UET_PARENT",
@@ -41,5 +41,10 @@
   "pass_criterion": "|z| <= 2 for the methanol three-line joint fit and |z| <= 2 for the Lange 2021 clock value.",
   "fail_criterion": "|z| > 3 for either the methanol three-line joint fit or the clock value. INCONCLUSIVE otherwise. Reported, not judged: pulls for the 60/48 GHz cross-correlation (-2.4 +- 2.3) x 1e-7 and for the 12.179 GHz result (-2.9 +- 5.7) x 1e-8.",
   "drafted_by": "claude",
-  "note": "Brief: topics/0.26_Cosmic_Dynamic_Frame/Doc/PROPOSAL_T050_MU_DRIFT_2026-12-09.md. CONSTRAINT card on g_c, labelled a consistency check: the author's own reading (g_c = 0) gives zero, like the field, so no outcome separates UET from the field. Not blind: both papers were read in full before drafting. Kanekar 2015 gives three values and the brief did not fix which is primary; the choice was made after reading them. Against the prediction -3.25e-7 the pulls are about +0.1 sigma (three-line fit), -0.4 sigma (60/48 GHz) and -5.2 sigma (with the 12.179 GHz line, which the authors say is likely limited by unknown systematics); the clock pull is about +1.6 sigma. The brief's earlier recall of (0.0 +- 1.0) x 1e-7 is the Bagdonaite et al. 2013 value, not used. Data stored under docs/data/external/atomic/varying_mu/ (the brief said docs/data/external/varying_mu/). A FAIL would hit the added assumption (g_c at its bound), not the core equation or the frame decision."
+  "note": "Brief: topics/0.26_Cosmic_Dynamic_Frame/Doc/PROPOSAL_T050_MU_DRIFT_2026-12-09.md. CONSTRAINT card on g_c, labelled a consistency check: the author's own reading (g_c = 0) gives zero, like the field, so no outcome separates UET from the field. Not blind: both papers were read in full before drafting. Kanekar 2015 gives three values and the brief did not fix which is primary; the choice was made after reading them. Against the prediction -3.25e-7 the pulls are about +0.1 sigma (three-line fit), -0.4 sigma (60/48 GHz) and -5.2 sigma (with the 12.179 GHz line, which the authors say is likely limited by unknown systematics); the clock pull is about +1.6 sigma. The brief's earlier recall of (0.0 +- 1.0) x 1e-7 is the Bagdonaite et al. 2013 value, not used. Data stored under docs/data/external/atomic/varying_mu/ (the brief said docs/data/external/varying_mu/). A FAIL would hit the added assumption (g_c at its bound), not the core equation or the frame decision. Author in chat 2026-12-09: 'Approve, 3-line fit' (primary methanol value = the three-line joint fit).",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-09",
+    "role": "AUTHOR"
+  }
 }
