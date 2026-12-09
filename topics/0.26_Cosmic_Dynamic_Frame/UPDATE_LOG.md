@@ -191,3 +191,8 @@
 - Reported: 60/48 GHz -0.37 sigma; with the 12 GHz line -5.19 sigma (source flags that line for systematics).
 - g_c at the MICROSCOPE bound survives mu data in the one-psi lane; clocks ~1.3x better would test it.
 - Not UET-distinct: g_c = 0 (author) and the field also pass. Next: author decides on L2.
+
+## 2026-12-10 C_MU_DRIFT_ONE_PSI raised to L2 (author: 'ยก L สองเลย')
+- Evidence R_T050_MU_DRIFT (PASS: methanol 3-line +0.13 sigma, clocks +1.56 sigma).
+- Limits kept on the record: primary value chosen after reading; 12 GHz value -5.2 sigma; clock close to 2 sigma.
+- Not UET-distinct: g_c = 0 (author's reading) and the field also pass. Counts 187 (L0 1, L1 150, L2 29).

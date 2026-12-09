@@ -1387,11 +1387,11 @@
     {
       "claim_id": "C_MU_DRIFT_ONE_PSI",
       "statement": "With one psi as both the T040 dark energy (best point) and the nucleon portal, and g_c at the T016 MICROSCOPE bound, the proton-to-electron mass ratio at z = 0.886 differs from today's by Delta mu/mu = -3.25e-7 and drifts today by +4.8e-17 per yr; these values are consistent with the methanol constraint toward PKS 1830-211 and the Yb+/Cs clock limit.",
-      "level": "L0_SPECULATIVE",
+      "level": "L2_CONFRONTED",
       "evidence": [
         "R_T050_MU_DRIFT"
       ],
-      "note": "Topic 0.26 (and 0.20). Test Card T050 (CONSTRAINT on g_c, consistency check). Brief: topics/0.26_Cosmic_Dynamic_Frame/Doc/PROPOSAL_T050_MU_DRIFT_2026-12-09.md. g_c at its bound is an AI choice against the author's lean (space structure not a fifth force, g_c = 0, which gives zero drift like the field). Not UET-distinct as a mechanism. T050 PASS (methanol 3-line +0.13 sigma, clocks +1.56 sigma); stays L0 until the author decides on L2."
+      "note": "Topic 0.26 (and 0.20). Test Card T050 (CONSTRAINT on g_c, consistency check). Brief: topics/0.26_Cosmic_Dynamic_Frame/Doc/PROPOSAL_T050_MU_DRIFT_2026-12-09.md. g_c at its bound is an AI choice against the author's lean (space structure not a fifth force, g_c = 0, which gives zero drift like the field). Not UET-distinct as a mechanism. T050 PASS (methanol 3-line +0.13 sigma, clocks +1.56 sigma); L2 approved by the author in chat on 2026-12-10 ('ยก L สองเลย') with these limits stated (primary methanol value chosen after reading; 12 GHz value at -5.2 sigma; clock pull 1.56 sigma near the line; sign convention assumed; not UET-distinct)."
     },
     {
       "claim_id": "C_PSI_FUTURE_CEILING",
