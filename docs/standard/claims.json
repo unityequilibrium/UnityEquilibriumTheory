@@ -1412,6 +1412,13 @@
       "note": "Topic 0.26. SC1's count with H at pivot exit = H_inf (N_* shifts by (1/2) ln(V_*/rho_end) otherwise, +1.15 for 10). Slow-roll class formulas and the n_s values are AI-recalled; the P-ACT-LB tension is reported, not decided, and would need a Test Card with the papers read. Constant-w reheating. Not UET-distinct."
     },
     {
+      "claim_id": "C_SEED_SPECTRAL_INDEX",
+      "statement": "With one slot per Planck area on the seed (mu = 1, the 4 pi count), the e-folds after pivot exit are N_* = 53.7-54.8, so in the slow-roll attractor class (Starobinsky, Higgs inflation, alpha-attractors) the scalar spectral index is n_s = 0.9627-0.9635, consistent within 2 sigma with the ACT DR6 P-ACT measurement.",
+      "level": "L0_SPECULATIVE",
+      "evidence": [],
+      "note": "Topic 0.26; to be confronted by Test Card T048 (brief PROPOSAL_T048_SEED_SPECTRAL_INDEX_2026-12-09.md). Attractor class is an AI choice declared before the data. Not UET-distinct."
+    },
+    {
       "claim_id": "C_BURN_GRAVITY",
       "statement": "In general relativity with conserved energy-momentum, energy use moves gravity and adds none: trapped light and its walls have no net stress, escaping light lowers the mass. Streaming light gives a flat rotation curve (v^2 = M/r + 2L) but its share is twice the light-crossing time over the rest-mass burn time, 1.3e-8 for solar mass-to-light at 30 kpc, and no slower carrier helps. Burning lowers the late expansion for the same early universe, the wrong sign and at most 3e-6 against the needed 7e-2. Traces of conserved energy use therefore answer neither 0.1, 0.15 nor 0.3.",
       "level": "L1_CONSISTENT",

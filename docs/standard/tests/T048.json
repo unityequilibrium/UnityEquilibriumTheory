@@ -1,0 +1,46 @@
+{
+  "schema": "uet-test-card-v2",
+  "test_id": "T048",
+  "status": "DRAFT",
+  "claim_id": "C_SEED_SPECTRAL_INDEX",
+  "theory_card": {
+    "card_id": "UET_PARENT",
+    "version": 1
+  },
+  "hypothesis": "With one slot per Planck area on the Planck seed sphere (mu = 1), Padmanabhan's count fixes N_* = 53.68 e-folds from pivot exit (k = 0.05/Mpc) to the end of inflation for any reheating (wave RH1); in the slow-roll attractor class n_s = 1 - 2/N_*, so n_s lies in [0.9627, 0.9635].",
+  "observable": {
+    "quantity": "pull z = (n_s,pred - n_s,data)/sigma_data, n_s,pred the end of the band nearest the data",
+    "unit": "sigma",
+    "domain": "scalar spectral index at k = 0.05/Mpc, LambdaCDM fits of CMB power spectra"
+  },
+  "test_kind": "CONSTRAINT",
+  "data_sources": [
+    {
+      "data_id": "ACT_DR6_LCDM_MAIN_TABLE",
+      "role": "COMPARISON",
+      "exposure": "SEEN_SUMMARY"
+    },
+    {
+      "data_id": "PLANCK2018_X_ABSTRACT",
+      "role": "COMPARISON",
+      "exposure": "SEEN_SUMMARY"
+    }
+  ],
+  "prediction_method": {
+    "script": "core/03_lanes/observation/t048_seed_spectral_index.py",
+    "description": "Band from uet_seed_reheating.n_star(1) = 53.68 and 53.68 + (1/2) ln 10 (V_*/rho_end up to 10), n_s = 1 - 2/N_*. Data: n_s row of the ACT DR6 main table (pdftotext -layout; six columns ACT, Planck, W-ACT, P-ACT, P-ACT-LB, last), Planck 2018 X abstract n_s. z per data set; verdict on P-ACT."
+  },
+  "free_parameters": [],
+  "fixed_parameters": [
+    "mu = 1 (author's one Planck sphere; HE1 reading: one classical degree of freedom per Planck area)",
+    "count and inputs of SC1 (Planck 2018 background, Standard-Model g correction), k = 0.05/Mpc",
+    "slow-roll attractor class n_s = 1 - 2/N_* (AI choice, declared before the data; other classes not covered and not to be substituted after a FAIL)",
+    "V_*/rho_end from 1 to 10 for the band (AI choice)",
+    "P-ACT as the judged data set because P-ACT-LB includes DESI BAO, which fitted psi in T040/T041 (AI choice)",
+    "thresholds 2 and 3 sigma (AI choice)"
+  ],
+  "pass_criterion": "|z| <= 2 for P-ACT.",
+  "fail_criterion": "|z| > 3 for P-ACT. INCONCLUSIVE if 2 < |z| <= 3. Reported, not judged: z for P-ACT-LB, the last ACT column and Planck 2018 X.",
+  "drafted_by": "claude",
+  "note": "Brief: topics/0.26_Cosmic_Dynamic_Frame/Doc/PROPOSAL_T048_SEED_SPECTRAL_INDEX_2026-12-09.md. CONSTRAINT card, labelled a consistency check: the UET-minus-rival difference (attractor class with N_* free in 50-60, n_s = 0.960-0.967) is below 2 sigma. Disclosure, not blind: a search snippet showed the ACT DR6 abstract value n_s = 0.974 +- 0.003 (P-ACT-LB); Planck 2018 0.9649 +- 0.0042 is known from memory; the expected outcome is FAIL or INCONCLUSIVE on P-ACT. P-ACT value itself not read. A FAIL hits one of: one classical degree of freedom per Planck area (HE1, theory), Padmanabhan's identification of the mode count with N_sur (mapping), or the attractor class (added assumption); not VD1/UM1 or DC1."
+}

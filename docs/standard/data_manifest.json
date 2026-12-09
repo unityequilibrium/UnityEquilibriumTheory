@@ -600,6 +600,30 @@
       "license": "Table values are factual data from a public paper; the source archive is not stored; cite McDonald et al. 2018 (doi 10.3847/1538-4357/aabace)",
       "visibility": "PUBLIC",
       "note": "Author's permission 2026-12-08 ('ดาวน์โหลดได้'). Source archive 136,456 bytes, sha256 d1c8047083a3551843552be42d10ce02ebc54bf649e17c31faa898e6ede4bf5d. Opened only with digits masked: captions, headers, names; a script counted names in both tables and which have Mdot_cool > 30 Msun/yr and SFR upper limits, printing names only. Median and scatter known from the abstract (SEEN_SUMMARY). Trailing spaces stripped from each line (git whitespace check). Exposure slip, 2026-12-08: a git whitespace check printed four unmasked rows (MS 1455.0+2232, H1821+643, IRAS 09104+4109, RXJ1532.9+3021: their log Mdot_cool and log SFR). None of them is among the 13 clusters the card would use."
+    },
+    {
+      "data_id": "ACT_DR6_LCDM_MAIN_TABLE",
+      "description": "ACT DR6 main LCDM parameter table (PDF as distributed in the arXiv source): sampled and derived parameters for ACT, Planck, W-ACT, P-ACT, P-ACT-LB and a sixth combination, including n_s with errors",
+      "source": "Louis et al. 2025, The Atacama Cosmology Telescope: DR6 Power Spectra, Likelihoods and LambdaCDM Parameters (arXiv 2503.14452), file tables/TABLE_LCDM_MAIN_COSMO_250515.pdf of the source archive",
+      "doi_or_url": "https://arxiv.org/src/2503.14452",
+      "retrieved": "2026-12-09",
+      "path": "docs/data/external/cosmology/cmb_ns/act_dr6_table_lcdm_main_cosmo_250515.pdf",
+      "sha256": "d41febf4d3b32601f0d6925c33499da923cdb590441357bb3b405b54986dab68",
+      "license": "Table values are factual data from a public paper; the source archive (arXiv licence) is not stored; cite Louis et al. 2025",
+      "visibility": "PUBLIC",
+      "note": "Author's permission 2026-12-09 ('ดาวน์โหลดได้'). Source archive 7,583,934 bytes, sha256 d7d6fd801b7fd8cc81de014b63a364da059f9d55a5b3a3a29dd7de847c18d60e. Opened only with digits masked: column headers and row names; the n_s row has 6 value pairs. Values not read (the abstract snippet n_s = 0.974 +- 0.003 for P-ACT-LB was seen in a search result). For Test Card T048."
+    },
+    {
+      "data_id": "PLANCK2018_X_ABSTRACT",
+      "description": "Planck 2018 results X (constraints on inflation): abstract TeX, with n_s from temperature, polarization and lensing",
+      "source": "Planck Collaboration 2020, A&A 641, A10 (arXiv 1807.06211), file abstract.tex of the source archive",
+      "doi_or_url": "https://arxiv.org/src/1807.06211",
+      "retrieved": "2026-12-09",
+      "path": "docs/data/external/cosmology/cmb_ns/planck2018_x_abstract.tex",
+      "sha256": "53bbd21b891dc177f4a0d5d290b40b8811c7157e505da3afe31a00f82ed2ab01",
+      "license": "Abstract text of a public paper (arXiv licence); kept as the data source for one number; cite Planck 2018 X",
+      "visibility": "PUBLIC",
+      "note": "Author's permission 2026-12-09. Source archive 32,647,351 bytes, sha256 8e6c372d5f3df403aa9ae593428710c0b424a36be4b6e56b59dd9f34c123626e. Trailing spaces stripped (git whitespace check). Opened with digits masked; the value was known from memory (0.9649 +- 0.0042). For Test Card T048 (reported only)."
     }
   ]
 }
