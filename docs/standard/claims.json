@@ -934,6 +934,15 @@
       "note": "Topic 0.13, second real system for the author's 'information, energy and potential are angles of one thing'. With C_SUN_SIGMA_I_D it shows the readable share I/Sigma ranges from about 1 (one bit, slow) to 4e-8 (the Sun). Two-state model and linear ramp are AI choices; no comparison with Berut's data. Not UET-distinct."
     },
     {
+      "claim_id": "C_QUBIT_SIGMA_I_D",
+      "statement": "For a qubit that decays into a small quantum environment, computed exactly with Sigma = I + D to 1e-14: while the qubit is about half decayed the readable information I rises above the classical cap k ln 2, to 1.17-2.00 ln 2 as the environment cools, always with nonzero negativity, so the excess is entanglement. After the decay I falls back (I / Sigma = 0.41 at beta w = 1, 0.02 at 5, 0 at 30) while Sigma stays, carried by the environment's displacement D. The quantum part of the record is transient; the potential part remains.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SD3_QUBIT_SIGMA_I_D"
+      ],
+      "note": "Topic 0.13, third system after C_SUN_SIGMA_I_D and C_ONE_BIT_SIGMA_I_D. Coupling, band and environment size are AI choices; results stable for N = 4-7 before the first recurrence. Not UET-distinct."
+    },
+    {
       "claim_id": "C_ASH_AND_LIGHT",
       "statement": "Ash, light and lifetime of one energy-conserving burn form one ledger: with comoving emissivity e, the ash is int e dt and does not fade, the light is (1 - f_nu) ash <1/(1+z)>, so light over ash bounds the burn-weighted mean of 1 + z from below and dates the burn without a star model; the spent fuel E/T_0 splits into entropy made at emission and free energy that stays in the light as its relative entropy against the bath; and in a steady layer 3 population with burn P ~ F^n the mean ash fraction per member is fixed by the burn law, (1 - x)/2 for constant burn down to x F_0.",
       "level": "L1_CONSISTENT",

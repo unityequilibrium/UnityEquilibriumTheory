@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1246,
+    "entries": 1247,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 993,
+      "research": 994,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "beb76f86d354bcf79668584516240cc0bc7decd1530b5829378921b1f8a8f743",
-      "entries": 7
+      "sha256": "f4abc12bb723f4e49e1f3d1813fc3cf70f40a15b17a7e6daf04145ca866f1417",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -25406,9 +25406,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-013-wave-sd2-one-bit-memory-as-sigma-i-d",
       "start_line": 69,
-      "end_line": 78,
+      "end_line": 79,
       "title": "Topic 0.13 wave SD2: one-bit memory as Sigma, I, D",
-      "entry_sha256": "28d04e702b6002e8eede1ddf0d65944453df47d78f2098700533ede2742cfffe",
+      "entry_sha256": "c8fa27659684f389f06422e84246061706e39e6ec2103be45f0225c637eaa864",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-013-wave-sd3-entangled-qubit-as-sigma-i-d",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-013-wave-sd3-entangled-qubit-as-sigma-i-d",
+      "start_line": 80,
+      "end_line": 89,
+      "title": "Topic 0.13 wave SD3: entangled qubit as Sigma, I, D",
+      "entry_sha256": "ad7ba48242cb79b4fa228ca7bdf9bfbfee5db2ca017b8456de25940dc37c5c2a",
       "stream": "research",
       "areas": [
         "research-core"

@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 993. Counts describe records, not accomplishments.
+Indexed entries: 994. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-09 | [Topic 0.13 wave SD3: entangled qubit as Sigma, I, D](2026/2026-12-09.md#topic-013-wave-sd3-entangled-qubit-as-sigma-i-d) (L80) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.13 wave SD2: one-bit memory as Sigma, I, D](2026/2026-12-09.md#topic-013-wave-sd2-one-bit-memory-as-sigma-i-d) (L69) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.13 wave SD1: Sun's trace as Sigma, I, D](2026/2026-12-09.md#topic-013-wave-sd1-suns-trace-as-sigma-i-d) (L58) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.13: field map, are Sigma, I and D real quantities](2026/2026-12-09.md#topic-013-field-map-are-sigma-i-and-d-real-quantities) (L47) | research-core | explicit_stream_and_area |

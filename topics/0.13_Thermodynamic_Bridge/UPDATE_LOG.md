@@ -30,6 +30,13 @@
   performed during this preparation. Original worktree and463old statuses preserved.
 
 
+## 2026-12-09 - Wave SD3: entangled qubit as Sigma, I and D, exactly (C_QUBIT_SIGMA_I_D, L1)
+
+- Code `core/03_lanes/open_system/uet_qubit_sigma_i_d.py`, 78 physics tests, result `R_SD3_QUBIT_SIGMA_I_D`. Model chosen by the AI.
+- Sigma = I + D exact to 1e-14. Peak I 1.17-2.00 ln 2 (cooler environment, higher), always with negativity: excess over ln 2 is entanglement.
+- After decay I falls back (I/Sigma 0.41, 0.02, 0 at beta w = 1, 5, 30); D keeps Sigma. Quantum record transient, potential remains.
+- Stable for N = 4-7 before recurrence. Not UET-distinct. Next: author reads the three systems together.
+
 ## 2026-12-09 - Wave SD2: one-bit memory as Sigma, I and D (C_ONE_BIT_SIGMA_I_D, L1)
 
 - Code `core/03_lanes/open_system/uet_one_bit_sigma_i_d.py`, 50 physics tests, result `R_SD2_ONE_BIT_SIGMA_I_D`. System after Berut 2012, chosen by the AI.
