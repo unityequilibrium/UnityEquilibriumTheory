@@ -525,7 +525,7 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "0b4b7af8e51bcbbbde0f707c76265614be360bdf34f982baedd3093387b64043",
+      "sha256": "283e133c5227d38ce8fce8fc739308e1ecffdcd5e519e3b9ab2cf13fbe65a16b",
       "entries": 20
     },
     {
@@ -25666,9 +25666,9 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-026-wave-hk1-why-12-k-t-per-slot",
       "start_line": 212,
-      "end_line": 222,
+      "end_line": 221,
       "title": "Topic 0.26: wave HK1, why 1/2 k T per slot",
-      "entry_sha256": "5c0796fab434ce695ae4cdf6183e9e4c086c211b2080c12d83c789d0ea721e84",
+      "entry_sha256": "fd0bb8f1a5f326a5cef314d1e8c98f8645343264c37a9ca5ebd4c9dc365bdaca",
       "stream": "research",
       "areas": [
         "research-core"
