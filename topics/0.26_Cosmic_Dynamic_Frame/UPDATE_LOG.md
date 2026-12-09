@@ -162,3 +162,8 @@
 - Observer's frame + Wald entropy: heat/flux = 1 + Fddot/(rho_m + pi^2); 0.93 to 1.08 on 155 grid runs.
 - Fddot < 0 in every run for part of the time, so the mismatch is not entropy production.
 - Einstein frame balances exactly (1e-15). Capacity is frame-free, ledger picks the Einstein frame. Not UET-distinct.
+
+## 2026-12-09 Author decision: behaviour is booked where gravity is fixed
+- Author chose 'Gravity fixed' (Einstein frame) after LF1; recorded in core/AUTHOR_PROPOSITION.md section 4.
+- There the ledger balances exactly; masses vary as F^-1/2 instead. Predictions unchanged (booking choice only).
+- Horizon line now: capacity frame-free and never shrinking (WC1); ledger exact in the chosen frame (LF1).

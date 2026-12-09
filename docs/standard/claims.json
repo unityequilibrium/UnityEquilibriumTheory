@@ -1373,7 +1373,7 @@
       "evidence": [
         "R_LF1_LEDGER_FRAME"
       ],
-      "note": "Topic 0.26; author asked 'Research the frame' after WC1 (2026-12-09). Field: Eling, Guedens & Jacobson 2006 (gr-qc/0602001), Akbar & Cai 2006 (gr-qc/0612089), Cai & Cao 2007 on non-equilibrium horizon thermodynamics of f(R)/scalar-tensor gravity [recall]. CF1/T040 grid is an AI grid. Which booking the author means by behaviour is the author's choice. Not UET-distinct."
+      "note": "Topic 0.26; author asked 'Research the frame' after WC1 (2026-12-09). Field: Eling, Guedens & Jacobson 2006 (gr-qc/0602001), Akbar & Cai 2006 (gr-qc/0612089), Cai & Cao 2007 on non-equilibrium horizon thermodynamics of f(R)/scalar-tensor gravity [recall]. CF1/T040 grid is an AI grid. Which booking the author means by behaviour is the author's choice. Not UET-distinct. Author chose in chat 2026-12-09 ('Gravity fixed'): behaviour is booked in the frame where gravity's strength is fixed (Einstein frame); recorded in core/AUTHOR_PROPOSITION.md section 4. The claim's level is unchanged."
     },
     {
       "claim_id": "C_PSI_FUTURE_CEILING",

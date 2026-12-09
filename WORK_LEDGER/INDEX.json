@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1268,
+    "entries": 1269,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1015,
+      "research": 1016,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "95427f13010f6739a1c231ac48ed085999c627300648f76cbb97620efcf57993",
-      "entries": 29
+      "sha256": "1e76590111214366e4774e155514cd274c251d39d691007b7bc405ed33591545",
+      "entries": 30
     },
     {
       "path": "2026-08-14.md",
@@ -25846,9 +25846,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-026-wave-lf1-which-frame-the-ledger-uses",
       "start_line": 311,
-      "end_line": 320,
+      "end_line": 321,
       "title": "Topic 0.26: wave LF1, which frame the ledger uses",
-      "entry_sha256": "b227a56fc7e5709f706a98ebe0df0af0d5a4bc2533bdd150aa1fa19cb75d4f27",
+      "entry_sha256": "29680c17a589bda25f191c05307f4123996ee42a0617f6267eebe53fce02263d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-author-decision-ledger-frame",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-author-decision-ledger-frame",
+      "start_line": 322,
+      "end_line": 331,
+      "title": "Topic 0.26: author decision, ledger frame",
+      "entry_sha256": "d68412010c1f6579d372a64ceb3a9499a9dcf71b906046fbd7f399fa5d2583d2",
       "stream": "research",
       "areas": [
         "research-core"
