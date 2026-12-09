@@ -30,6 +30,13 @@
   performed during this preparation. Original worktree and463old statuses preserved.
 
 
+## 2026-12-09 - Wave SD2: one-bit memory as Sigma, I and D (C_ONE_BIT_SIGMA_I_D, L1)
+
+- Code `core/03_lanes/open_system/uet_one_bit_sigma_i_d.py`, 50 physics tests, result `R_SD2_ONE_BIT_SIGMA_I_D`. System after Berut 2012, chosen by the AI.
+- Perfect record I = k ln 2; erasure Sigma ~ 1.96 k/(G tau), equal to k ln 2 at tau = 1.84/G; slow read-use-erase cycle produces k h(eps).
+- Readable share I/Sigma: about 1 for one bit erased slowly, 4e-8 for the Sun. D dominates once Sigma passes k ln 2.
+- No comparison with Berut's data (needs a card). Not UET-distinct. Next: author reads both systems together.
+
 ## 2026-12-09 - Wave SD1: the Sun's trace as Sigma, I and D (C_SUN_SIGMA_I_D, L1)
 
 - Code `core/03_lanes/open_system/uet_sun_sigma_i_d.py`, 90 physics tests, result `R_SD1_SUN_SIGMA_I_D`. System chosen by the AI.

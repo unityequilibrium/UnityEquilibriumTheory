@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SD2_ONE_BIT_SIGMA_I_D",
+  "claim_id": "C_ONE_BIT_SIGMA_I_D",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "readable information of one perfect bit, k ln 2",
+      "value": 9.57e-24,
+      "uncertainty": null,
+      "unit": "J/K"
+    },
+    {
+      "name": "Landauer heat k T ln 2 at 300 K",
+      "value": 2.87e-21,
+      "uncertainty": null,
+      "unit": "J"
+    },
+    {
+      "name": "erasure Sigma at tau = 1, 10, 100, 1000 (Emax = 10 kT, time 1/G)",
+      "value": "1.02, 0.179, 0.0195, 0.00196",
+      "uncertainty": null,
+      "unit": "k"
+    },
+    {
+      "name": "slow-erasure coefficient B in Sigma ~ B / tau",
+      "value": 1.96,
+      "uncertainty": null,
+      "unit": "k / G"
+    },
+    {
+      "name": "erasure time where Sigma equals k ln 2",
+      "value": 1.84,
+      "uncertainty": null,
+      "unit": "1 / G"
+    },
+    {
+      "name": "quasistatic read-use-erase cycle entropy production",
+      "value": "k h(eps): 0 at eps = 0, 0.325 k at 0.1, 0.693 k at 0.5",
+      "uncertainty": null,
+      "unit": "k"
+    },
+    {
+      "name": "second law and generalised Landauer bound, random protocols",
+      "value": "20/20 hold",
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "RK4-Simpson convergence order on three grids",
+      "value": "above 3.5 both halvings",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_one_bit_sigma_i_d.py",
+    "commit": "591c1a819"
+  },
+  "artifacts": [],
+  "date": "2026-12-09",
+  "note": "Topic 0.13, author chose the one-bit memory after wave SD1. System and linear-ramp protocol chosen by the AI after Berut et al. 2012 (abstract only); Berut's numbers set scale only and no comparison with data is made (that needs a Test Card). Two-state Markov model; I between bead and water only bounded (I <= k ln 2 for a classical bit); I between bit and record exact. Time unit 1/G is not mapped to seconds. Nearest theory: Landauer 1961, Sagawa and Ueda 2008 and 2009, Esposito, Lindenberg and Van den Broeck 2010, Seifert 2012. Not UET-distinct."
+}

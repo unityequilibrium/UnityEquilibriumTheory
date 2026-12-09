@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1245,
+    "entries": 1246,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 992,
+      "research": 993,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "de360817e75d528134b88e67e662462759286d2f9b09359855123d6be7d07d58",
-      "entries": 6
+      "sha256": "beb76f86d354bcf79668584516240cc0bc7decd1530b5829378921b1f8a8f743",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -25386,9 +25386,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-013-wave-sd1-suns-trace-as-sigma-i-d",
       "start_line": 58,
-      "end_line": 67,
+      "end_line": 68,
       "title": "Topic 0.13 wave SD1: Sun's trace as Sigma, I, D",
-      "entry_sha256": "385e39cfbf9b526725c956e0cca81c64a64e2fff52c0a5cc7f9d4ad5147cde7a",
+      "entry_sha256": "341fac4e1abdce454188a9a1bacdcd7244c034a4db8fdebbc9e20608b2a3ab98",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-013-wave-sd2-one-bit-memory-as-sigma-i-d",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-013-wave-sd2-one-bit-memory-as-sigma-i-d",
+      "start_line": 69,
+      "end_line": 78,
+      "title": "Topic 0.13 wave SD2: one-bit memory as Sigma, I, D",
+      "entry_sha256": "28d04e702b6002e8eede1ddf0d65944453df47d78f2098700533ede2742cfffe",
       "stream": "research",
       "areas": [
         "research-core"

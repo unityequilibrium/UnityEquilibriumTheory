@@ -925,6 +925,15 @@
       "note": "Topic 0.13. Answers the author's 'are information, energy and potential different angles' for one real system: information as readable record (I) is a tiny bounded share; most of the trace is unused potential (D) that ends as Sigma. Blackbody Sun, 2.7 K space, Delta S_sun = 0 and uniform-density S_sun are AI choices; actual I is only bounded. Not UET-distinct."
     },
     {
+      "claim_id": "C_ONE_BIT_SIGMA_I_D",
+      "statement": "In a one-bit memory the readable information and the entropy production are of the same size, unlike the Sun: a perfect record carries I = k ln 2 (9.6e-24 J/K); erasing the bit in time tau produces Sigma about 1.96 k / (G tau) at slow erasure (G the hopping rate), which reaches k ln 2 at tau = 1.84 / G. Slower than that, I may be all of Sigma; faster, the environment's displacement D carries at least Sigma - k ln 2. A full read-use-erase cycle run slowly produces exactly k h(eps), zero only for a perfect record.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SD2_ONE_BIT_SIGMA_I_D"
+      ],
+      "note": "Topic 0.13, second real system for the author's 'information, energy and potential are angles of one thing'. With C_SUN_SIGMA_I_D it shows the readable share I/Sigma ranges from about 1 (one bit, slow) to 4e-8 (the Sun). Two-state model and linear ramp are AI choices; no comparison with Berut's data. Not UET-distinct."
+    },
+    {
       "claim_id": "C_ASH_AND_LIGHT",
       "statement": "Ash, light and lifetime of one energy-conserving burn form one ledger: with comoving emissivity e, the ash is int e dt and does not fade, the light is (1 - f_nu) ash <1/(1+z)>, so light over ash bounds the burn-weighted mean of 1 + z from below and dates the burn without a star model; the spent fuel E/T_0 splits into entropy made at emission and free energy that stays in the light as its relative entropy against the bath; and in a steady layer 3 population with burn P ~ F^n the mean ash fraction per member is fixed by the burn law, (1 - x)/2 for constant burn down to x F_0.",
       "level": "L1_CONSISTENT",
