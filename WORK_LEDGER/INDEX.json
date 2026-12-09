@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1251,
+    "entries": 1252,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 998,
+      "research": 999,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "43fe1341e5d6b263fb685b922dcba2b08dcce1f4714f753f811b745c1360fa48",
-      "entries": 12
+      "sha256": "766268ed1e3faa7e44b322d4fa9bb4c75fe63966da51b63a18b24027e6be4f48",
+      "entries": 13
     },
     {
       "path": "2026-08-14.md",
@@ -25506,9 +25506,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-012-wave-vd1-only-differences-of-vacuum-energy-curve-space",
       "start_line": 124,
-      "end_line": 133,
+      "end_line": 134,
       "title": "Topic 0.12: wave VD1, only differences of vacuum energy curve space",
-      "entry_sha256": "ef42966e16eaa0babd85f454d884cebec8515fac14ca81a733aec5e7d0d3aa40",
+      "entry_sha256": "6cf171fbc1f9769a2594d9f77f47f0b7d08cf66e88fcb5ca8f7474b5bbb1371d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-012-author-answer-lambda-set-after-the-last-vacuum-drop",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-012-author-answer-lambda-set-after-the-last-vacuum-drop",
+      "start_line": 135,
+      "end_line": 144,
+      "title": "Topic 0.12: author answer, Lambda set after the last vacuum drop",
+      "entry_sha256": "4174f05fa2ebf930bc1dd900778f7c8dd3ead168c860de37106b1a4ece427592",
       "stream": "research",
       "areas": [
         "research-core"

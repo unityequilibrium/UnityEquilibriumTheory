@@ -1,5 +1,12 @@
 # Topic 0.12 update log
 
+## 2026-12-09 - Author answer: Lambda is set after the last vacuum drop
+
+- After VD1 (drops at the electroweak and QCD transitions are differences and curve space) the author chose 'set after the last drop' (other option: read the field first).
+- Recorded in core/AUTHOR_PROPOSITION.md section 4.
+- Consequence (AI, words only): the law that fixes Lambda must use the post-drop value; the pre-drop vacuum energy is real and needs no tuning against it.
+- Next: does the extra vacuum energy before the drops shift the 4 pi mode count of SC1, and by how much; waits for the author's go-ahead.
+
 ## 2026-12-09 - Wave VD1: only differences of vacuum energy curve space (C_VACUUM_DIFFERENCES, L1)
 
 - Code `core/03_lanes/scalar_tensor/uet_vacuum_differences.py`, 40 physics tests, result `R_VD1_VACUUM_DIFFERENCES`. Trace-free (unimodular) form of wave C1.

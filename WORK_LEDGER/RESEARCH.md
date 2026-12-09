@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 998. Counts describe records, not accomplishments.
+Indexed entries: 999. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-09 | [Topic 0.12: author answer, Lambda set after the last vacuum drop](2026/2026-12-09.md#topic-012-author-answer-lambda-set-after-the-last-vacuum-drop) (L135) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.12: wave VD1, only differences of vacuum energy curve space](2026/2026-12-09.md#topic-012-wave-vd1-only-differences-of-vacuum-energy-curve-space) (L124) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.12: author answer, only differences of vacuum energy gravitate](2026/2026-12-09.md#topic-012-author-answer-only-differences-of-vacuum-energy-gravitate) (L113) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.13: wave SD4, quantum Darwinism plateau](2026/2026-12-09.md#topic-013-wave-sd4-quantum-darwinism-plateau) (L102) | research-core | explicit_stream_and_area |
