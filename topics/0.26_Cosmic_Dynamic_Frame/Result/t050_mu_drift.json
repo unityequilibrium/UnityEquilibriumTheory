@@ -1,0 +1,31 @@
+{
+  "test_card": "T050",
+  "prediction": {
+    "c": 3.2103418333249985e-06,
+    "dmu_over_mu_z": -3.247785537779583e-07,
+    "drift_per_yr": 4.8039344486334615e-17
+  },
+  "methanol": {
+    "three_line_joint_fit": {
+      "value": -3.5e-07,
+      "sigma": 2e-07,
+      "pull": 0.12610723111020855
+    },
+    "cross_correlation_60_48": {
+      "value": -2.4e-07,
+      "sigma": 2.2999999999999997e-07,
+      "pull": -0.36860240773025355
+    },
+    "with_12GHz_line": {
+      "value": -2.8999999999999998e-08,
+      "sigma": 5.7e-08,
+      "pull": -5.189097434701022
+    }
+  },
+  "clock": {
+    "value": -8e-18,
+    "sigma": 3.6000000000000006e-17,
+    "pull": 1.5566484579537392
+  },
+  "verdict": "PASS"
+}
