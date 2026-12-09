@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1253,
+    "entries": 1254,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1000,
+      "research": 1001,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "5043e75a40a0585a89817b4005bee9ffe88fec0c1e2aac5d113568298bbcfe0f",
-      "entries": 14
+      "sha256": "58bf0646a41f2916c8f2a8c5954a556657ebb5c5bf47273f18b04329222bba55",
+      "entries": 15
     },
     {
       "path": "2026-08-14.md",
@@ -25546,9 +25546,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topics-012-and-026-wave-dc1-vacuum-drops-and-the-4-pi-count",
       "start_line": 146,
-      "end_line": 155,
+      "end_line": 156,
       "title": "Topics 0.12 and 0.26: wave DC1, vacuum drops and the 4 pi count",
-      "entry_sha256": "7ecaa93cdf8e0938d35ab770723eba0948757c9480fce22bac8920c500d4f341",
+      "entry_sha256": "604b93e87538b732cb870f95cecf5419eb6019cdd34e53e65ced1a1aabe307e1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topics-026-and-012-wave-sr1-slot-count-on-the-planck-seed",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topics-026-and-012-wave-sr1-slot-count-on-the-planck-seed",
+      "start_line": 157,
+      "end_line": 166,
+      "title": "Topics 0.26 and 0.12: wave SR1, slot count on the Planck seed",
+      "entry_sha256": "50dc320dc10b6a5012b462314a8366ace07fa1c0950b829f832fa909006da682",
       "stream": "research",
       "areas": [
         "research-core"

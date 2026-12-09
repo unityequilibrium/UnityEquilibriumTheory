@@ -84,3 +84,9 @@
 
 ## 2026-12-04 Lambda line closed by the author
 - Author chose 'close Lambda, next topic' after the big-picture review. Open root left as a research question: why the seed is exactly 4 pi at the Hubble radius (Planck-scale physics).
+
+## 2026-12-09 Wave SR1: which slot count on the Planck seed survives (C_SEED_RULE_BOUNDS, L1)
+- Author asked 'why 4 pi' (after VD1, DC1 in topic 0.12). Seed size is the author's; open part is slots per Planck area mu.
+- Code core/03_lanes/observation/uet_seed_rule_bounds.py, 48 physics tests. V^1/4 rises e^59.2 per unit mu.
+- r < 0.036 and T_rh > 5 MeV allow mu = 0.326-1.038 (1.276 with kination). mu = 1 and bits (0.361) survive; A/4 and LQG punctures excluded.
+- Not UET-distinct. Why one slot per Planck area is still open.

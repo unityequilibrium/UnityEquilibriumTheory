@@ -1367,6 +1367,15 @@
       "note": "Topics 0.12 and 0.26, follows C_VACUUM_DIFFERENCES and C_SEED_COUNT_INFLATION. Count law is Padmanabhan's; thermal inputs AI-recalled. Not UET-distinct."
     },
     {
+      "claim_id": "C_SEED_RULE_BOUNDS",
+      "statement": "On the one-Planck-sphere seed, the number of slots per Planck area mu (I_c = 4 pi mu) is bounded by data: the inflation scale rises by e^(59.2) per unit mu, so the tensor-to-scalar bound r < 0.036 and a 5 MeV reheating floor allow only mu = 0.326 to 1.038 (to 1.276 with a kination phase). One slot per Planck area (mu = 1, Padmanabhan's 4 pi) and one bit per Planck-area entropy (mu = 0.361) survive; the Bekenstein-Hawking count A/4 and loop-quantum-gravity punctures are excluded. Why mu is 1 is not derived.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SR1_SEED_RULE_BOUNDS"
+      ],
+      "note": "Topics 0.26 and 0.12, follows C_SEED_COUNT_INFLATION and C_DROP_COUNT. Bounds AI-recalled; rule-to-mu mapping is an AI choice. Not UET-distinct."
+    },
+    {
       "claim_id": "C_BURN_GRAVITY",
       "statement": "In general relativity with conserved energy-momentum, energy use moves gravity and adds none: trapped light and its walls have no net stress, escaping light lowers the mass. Streaming light gives a flat rotation curve (v^2 = M/r + 2L) but its share is twice the light-crossing time over the rest-mass burn time, 1.3e-8 for solar mass-to-light at 30 kpc, and no slower carrier helps. Burning lowers the late expansion for the same early universe, the wrong sign and at most 3e-6 against the needed 7e-2. Traces of conserved energy use therefore answer neither 0.1, 0.15 nor 0.3.",
       "level": "L1_CONSISTENT",
