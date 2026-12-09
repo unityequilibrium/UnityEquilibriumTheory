@@ -173,3 +173,9 @@
 - Gravity's coupling scales all SM masses alike; only the nucleon portal moves mu = m_p/m_e.
 - One psi + g_c at the MICROSCOPE bound: |Delta mu/mu| at z = 0.89 = 1e-9 to 1.2e-6; today up to 1.5e-16 per yr.
 - That is the size quasar and clock data reach: a Test Card candidate (not run). Mechanism not UET-distinct.
+
+## 2026-12-09 Brief T050: m_p/m_e with one psi as dark energy and portal (no card yet)
+- Doc/PROPOSAL_T050_MU_DRIFT_2026-12-09.md: CONSTRAINT card on g_c (consistency check), methanol z = 0.886 + clocks.
+- Forecast disclosed: best point -3.3e-7 vs about 1e-7 (methanol, ~3.3 sigma) and 4.8e-17 vs 36e-18 per yr (clocks).
+- Warning: tests g_c at its bound, against the author's 'not a fifth force' (g_c = 0); cannot separate UET from the field.
+- Awaiting author: approve the brief and two downloads (0.20 MB, 0.47 MB).

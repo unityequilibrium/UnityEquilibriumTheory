@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1270,
+    "entries": 1271,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1017,
+      "research": 1018,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "2a9f07f32d56adc4ee2a51f10379f20c954a5024f01a29c5236133def42d5799",
-      "entries": 31
+      "sha256": "efa2559993778a802dcc51444a311b5ee1dc9cb79661cf1ac4b923358efe03c9",
+      "entries": 32
     },
     {
       "path": "2026-08-14.md",
@@ -25886,12 +25886,32 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-026-wave-mr1-do-sm-masses-scale-together",
       "start_line": 333,
-      "end_line": 342,
+      "end_line": 343,
       "title": "Topic 0.26: wave MR1, do SM masses scale together",
-      "entry_sha256": "a898ac6e5b4e7087827657932f375611cdee1b374babb6113d2eead8e1e8586a",
+      "entry_sha256": "f018ba4dc78c682bb033e2d8bd846bb017b23a3a37aca6656f6fbb9713a9cc3d",
       "stream": "research",
       "areas": [
         "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-question-brief-t050-m_pm_e-drift",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-question-brief-t050-m_pm_e-drift",
+      "start_line": 344,
+      "end_line": 353,
+      "title": "Topic 0.26: question brief T050 (m_p/m_e drift)",
+      "entry_sha256": "4ddbf1bde65580c3b00b655c1291a98112117724dc56e85e254f4116b2d5133d",
+      "stream": "research",
+      "areas": [
+        "research-standards"
       ],
       "related_streams": [
         "research"
