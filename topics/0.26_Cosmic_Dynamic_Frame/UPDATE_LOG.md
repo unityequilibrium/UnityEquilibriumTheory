@@ -179,3 +179,9 @@
 - Forecast disclosed: best point -3.3e-7 vs about 1e-7 (methanol, ~3.3 sigma) and 4.8e-17 vs 36e-18 per yr (clocks).
 - Warning: tests g_c at its bound, against the author's 'not a fifth force' (g_c = 0); cannot separate UET from the field.
 - Awaiting author: approve the brief and two downloads (0.20 MB, 0.47 MB).
+
+## 2026-12-09 Card T050 drafted (C_MU_DRIFT_ONE_PSI, L0; DRAFT, not run)
+- Author approved brief + downloads ('Approve both'); excerpts of Kanekar 2015 and Lange 2021 registered (d397df475).
+- Kanekar 2015 has three values; the brief did not fix one. Primary proposed after reading: the 3-line fit (authors' "most reliable").
+- Disclosed pulls: methanol +0.1 / -0.4 / -5.2 sigma (12 GHz line, flagged by the authors); clocks +1.6 sigma.
+- Script t050_mu_drift.py refuses to run before approval and checks sha256. Awaiting author approval of the card.

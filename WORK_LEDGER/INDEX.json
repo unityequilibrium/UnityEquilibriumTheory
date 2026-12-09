@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1271,
+    "entries": 1272,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1018,
+      "research": 1019,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "efa2559993778a802dcc51444a311b5ee1dc9cb79661cf1ac4b923358efe03c9",
-      "entries": 32
+      "sha256": "bd247ec03d832004839a15de1bc79d91a6d66690b319e2ec63d802f9acc7cfd6",
+      "entries": 33
     },
     {
       "path": "2026-08-14.md",
@@ -25906,9 +25906,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-026-question-brief-t050-m_pm_e-drift",
       "start_line": 344,
-      "end_line": 353,
+      "end_line": 354,
       "title": "Topic 0.26: question brief T050 (m_p/m_e drift)",
-      "entry_sha256": "4ddbf1bde65580c3b00b655c1291a98112117724dc56e85e254f4116b2d5133d",
+      "entry_sha256": "9888d100b81945f48194e286e438c3bf02cf0efa0d6286e68b6f5238b299fc41",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-data-intake-and-draft-test-card-t050-m_pm_e",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-data-intake-and-draft-test-card-t050-m_pm_e",
+      "start_line": 355,
+      "end_line": 364,
+      "title": "Topic 0.26: data intake and draft Test Card T050 (m_p/m_e)",
+      "entry_sha256": "e23dfb441772a03752508e31f78f710bd5b140cf6c5b915548326fe0e0d30451",
       "stream": "research",
       "areas": [
         "research-standards"

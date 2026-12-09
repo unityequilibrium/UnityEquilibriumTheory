@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1018. Counts describe records, not accomplishments.
+Indexed entries: 1019. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-09 | [Topic 0.26: data intake and draft Test Card T050 (m_p/m_e)](2026/2026-12-09.md#topic-026-data-intake-and-draft-test-card-t050-m_pm_e) (L355) | research-standards | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: question brief T050 (m_p/m_e drift)](2026/2026-12-09.md#topic-026-question-brief-t050-m_pm_e-drift) (L344) | research-standards | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: wave MR1, do SM masses scale together](2026/2026-12-09.md#topic-026-wave-mr1-do-sm-masses-scale-together) (L333) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: author decision, ledger frame](2026/2026-12-09.md#topic-026-author-decision-ledger-frame) (L322) | research-core | explicit_stream_and_area |

@@ -1,0 +1,45 @@
+{
+  "schema": "uet-test-card-v2",
+  "test_id": "T050",
+  "status": "DRAFT",
+  "claim_id": "C_MU_DRIFT_ONE_PSI",
+  "theory_card": {
+    "card_id": "UET_PARENT",
+    "version": 1
+  },
+  "hypothesis": "One psi serving as both T040's dark energy (best point Omega_m = 0.30, psi_i = 0.6, m = 2 H0, xi = -0.003) and the nucleon portal (1/2) g_c psi |chi|^2, with g_c at the T016 MICROSCOPE bound (c = g_c M_Pl/m_N^2 = 3.21e-6), gives Delta mu/mu = exp{(1/2) ln[(1 - c psi(z))/(1 - c psi(0))]} - 1 = -3.25e-7 at z = 0.88582 and (1/mu) dmu/dt = +4.8e-17 per yr today (wave MR1).",
+  "observable": {
+    "quantity": "pulls z = (pred - data)/sigma_data for Delta mu/mu at z = 0.88582 and for (1/mu) dmu/dt today",
+    "unit": "sigma",
+    "domain": "proton-to-electron mass ratio: methanol absorption toward PKS 1830-211 and 171Yb+ (E3) versus Cs fountain clocks"
+  },
+  "test_kind": "CONSTRAINT",
+  "data_sources": [
+    {
+      "data_id": "KANEKAR2015_METHANOL_MU",
+      "role": "COMPARISON",
+      "exposure": "SEEN_FULL"
+    },
+    {
+      "data_id": "LANGE2021_CLOCK_MU_DRIFT",
+      "role": "COMPARISON",
+      "exposure": "SEEN_FULL"
+    }
+  ],
+  "prediction_method": {
+    "script": "core/03_lanes/observation/t050_mu_drift.py",
+    "description": "Prediction from uet_mass_ratio_drift (T040 best-point history, c from uet_portal_cosmology.c_portal()), evaluated at the absorber redshift 0.88582. Data parsed from the two hand-copied excerpts after a sha256 check. Pull per data value; verdict on the methanol three-line joint fit and the clock value."
+  },
+  "free_parameters": [],
+  "fixed_parameters": [
+    "g_c at the T016 MICROSCOPE bound (AI choice, against the author's lean g_c = 0)",
+    "psi history at T040's best point (AI_FROM_FIELD: fitted to DESI DR2 BAO + Pantheon+, no mu data)",
+    "sign convention Delta mu/mu = (mu_z - mu_0)/mu_0 for Kanekar 2015 (the paper does not state it; standard in the field, AI reading)",
+    "primary methanol value = the three-line joint fit (-3.5 +- 2.0) x 1e-7, the authors' own 'most reliable' result; chosen after reading all three values (see note)",
+    "thresholds 2 and 3 sigma (AI choice, as in the brief)"
+  ],
+  "pass_criterion": "|z| <= 2 for the methanol three-line joint fit and |z| <= 2 for the Lange 2021 clock value.",
+  "fail_criterion": "|z| > 3 for either the methanol three-line joint fit or the clock value. INCONCLUSIVE otherwise. Reported, not judged: pulls for the 60/48 GHz cross-correlation (-2.4 +- 2.3) x 1e-7 and for the 12.179 GHz result (-2.9 +- 5.7) x 1e-8.",
+  "drafted_by": "claude",
+  "note": "Brief: topics/0.26_Cosmic_Dynamic_Frame/Doc/PROPOSAL_T050_MU_DRIFT_2026-12-09.md. CONSTRAINT card on g_c, labelled a consistency check: the author's own reading (g_c = 0) gives zero, like the field, so no outcome separates UET from the field. Not blind: both papers were read in full before drafting. Kanekar 2015 gives three values and the brief did not fix which is primary; the choice was made after reading them. Against the prediction -3.25e-7 the pulls are about +0.1 sigma (three-line fit), -0.4 sigma (60/48 GHz) and -5.2 sigma (with the 12.179 GHz line, which the authors say is likely limited by unknown systematics); the clock pull is about +1.6 sigma. The brief's earlier recall of (0.0 +- 1.0) x 1e-7 is the Bagdonaite et al. 2013 value, not used. Data stored under docs/data/external/atomic/varying_mu/ (the brief said docs/data/external/varying_mu/). A FAIL would hit the added assumption (g_c at its bound), not the core equation or the frame decision."
+}
