@@ -1413,6 +1413,15 @@
       "note": "Topic 0.26; author asked 'ทำไมช่องละ ½kT' and 'คำนวณเลย' (2026-12-09). Tangherlini formulas and Smarr relation recalled and checked by first law; Padmanabhan's crossing-mode count reproduced by phase-space integration. Horizon frequency w = H is an AI choice for the oscillator check. Not UET-distinct. Corrected 2026-12-09 by wave HK2 after the field map (Padmanabhan 1003.5665, Banerjee et al. 1007.5204, Basari et al. 2209.00304)."
     },
     {
+      "claim_id": "C_COSMIN_2017_ONE_NU",
+      "statement": "In the 2017 CosmIn model (no inflaton; transition from a pre-geometric phase at E_Pl/nu; I_c = 4 pi), the measured Lambda fixes nu = 6.2e3 and the perturbation amplitude then needs an order-one factor c1 = 1.51, so the 'one number for both' agreement holds only at the level that c1 is of order one (c1 = 1 puts Lambda 11.9 times too high; c1 = 0.5-2 spans 3.6 dex). Its perturbation spectrum is scale invariant, n_s = 1, which is 8.4 sigma (Planck 2018) and 7.7 sigma (ACT DR6 P-ACT) from the measured tilt; the 2017 route without inflation is excluded as written, and the seed needs an inflationary stage as in T048.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_CM1_COSMIN_2017"
+      ],
+      "note": "Topic 0.26; owner asked 'Check 2017 version' (2026-12-09). Field model Padmanabhan & Padmanabhan 2017 (1703.06144) reproduced; Planck 2018 parameters (H0 67.4, Omega_L 0.685, Omega_m 0.315, z_eq 3402, ln 1e10 A_s 3.044) recalled, AI choice. n_s distances use the registered PLANCK2018_X_ABSTRACT and ACT_DR6_LCDM_MAIN_TABLE values and are reported for the field model, not as a Test Card. Not UET-distinct."
+    },
+    {
       "claim_id": "C_SEED_REHEATING",
       "statement": "Padmanabhan's count with one slot per Planck area fixes the e-folds between pivot exit and the end of inflation, N_* = 53.7, whatever the reheating; reheating only trades the inflation scale against the reheating temperature. In the slow-roll attractor class this gives n_s = 0.963, inside Planck 2018 (2 sigma window mu = 0.87-1.36) but 3.4 sigma below the recalled ACT DR6 combination; the bit counts give n_s = 0.946 and 0.874 and fail both. With HE1, Planck 2018 leaves 0.37-0.57 k T per slot, so one classical degree of freedom per Planck area is the only candidate left.",
       "level": "L1_CONSISTENT",

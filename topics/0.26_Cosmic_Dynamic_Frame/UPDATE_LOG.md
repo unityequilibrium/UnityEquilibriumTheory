@@ -118,3 +118,9 @@
 - Correction: with the Komar energy the field uses, K = 2TS in every D, so 1/2 k T per slot holds in any D; HK1's 'only in 4D, not equipartition' came from the ADM mass and is withdrawn.
 - Field's reason for I_c = 4 pi: modes born at the Planck transition = surface slots of the Planck horizon (holographic equipartition, or 2D spacetime near L_P); a postulate, called 'the weakest part' by its author.
 - C_HALF_KT_IS_SMARR statement corrected, stays L1. Next: check 1703.06144 (one nu for both Lambda and A_s), or stop the Lambda line.
+
+## 2026-12-09 Wave CM1: the 2017 CosmIn model (C_COSMIN_2017_ONE_NU, L1)
+- Code core/03_lanes/observation/uet_cosmin_2017.py, 33 physics tests; paper's nu = 6.2e3 reproduced, closed form checked against the full expansion history.
+- One nu for Lambda and A_s holds only with c1 = 1.51 (c1 = 1: Lambda x11.9; c1 0.5-2 spans 3.6 dex).
+- Its spectrum is scale invariant: n_s = 1 is 8.4 sigma (Planck 2018) and 7.7 sigma (ACT P-ACT) away; the no-inflation route is excluded as written.
+- So the seed keeps an inflationary stage (the T048 picture). Not UET-distinct.

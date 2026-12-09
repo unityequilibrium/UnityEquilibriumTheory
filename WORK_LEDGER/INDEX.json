@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1260,
+    "entries": 1261,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1007,
+      "research": 1008,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "9434f82034123f6f96b4b84426bf64076abb203c192f647b2d422876d9acf789",
-      "entries": 21
+      "sha256": "419bdedd4688f63e6e4229dfdcac956eb399aeb22982c5c063292f61362549cb",
+      "entries": 22
     },
     {
       "path": "2026-08-14.md",
@@ -25686,9 +25686,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-026-field-map-of-horizon-slots-wave-hk2-correction",
       "start_line": 223,
-      "end_line": 232,
+      "end_line": 233,
       "title": "Topic 0.26: field map of horizon slots, wave HK2 correction",
-      "entry_sha256": "75b435fe2396ef3fcfc1154cbab34c6be7aded4ed24b432b0cb936b5a14d0311",
+      "entry_sha256": "7b464b760bef59d48f270c3dcb3324042168539732292908933b7ed00fab0ce1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-wave-cm1-the-2017-cosmin-model",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-wave-cm1-the-2017-cosmin-model",
+      "start_line": 234,
+      "end_line": 243,
+      "title": "Topic 0.26: wave CM1, the 2017 CosmIn model",
+      "entry_sha256": "4c6b074b6ce058d4cb1d2001480bc7eaff73fefda7f7aec2f301cfb55e0ec919",
       "stream": "research",
       "areas": [
         "research-core"
