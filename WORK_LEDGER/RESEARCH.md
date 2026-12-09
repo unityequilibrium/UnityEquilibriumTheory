@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 990. Counts describe records, not accomplishments.
+Indexed entries: 991. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-09 | [Topic 0.13: field map, are Sigma, I and D real quantities](2026/2026-12-09.md#topic-013-field-map-are-sigma-i-and-d-real-quantities) (L47) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.13: map of information, energy and mass in SI](2026/2026-12-09.md#topic-013-map-of-information-energy-and-mass-in-si) (L36) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.2: C_STAR_SHARE_BELOW_LIFTED_SHARE raised to L2](2026/2026-12-09.md#topic-02-c_star_share_below_lifted_share-raised-to-l2) (L25) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.2: T047 approved and run (PASS)](2026/2026-12-09.md#topic-02-t047-approved-and-run-pass) (L14) | research-core | explicit_stream_and_area |

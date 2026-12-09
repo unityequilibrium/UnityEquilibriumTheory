@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1243,
+    "entries": 1244,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 990,
+      "research": 991,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "eedc2f251a96ecda8e353b82b63e78f2cd3b54fe2e3fabb3a400c0c692fdd8c3",
-      "entries": 4
+      "sha256": "12859a101c8df51a1bf40bca6a8ecdf9c7bee2843e075530a79407376ae78b1a",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -25346,9 +25346,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-013-map-of-information-energy-and-mass-in-si",
       "start_line": 36,
-      "end_line": 45,
+      "end_line": 46,
       "title": "Topic 0.13: map of information, energy and mass in SI",
-      "entry_sha256": "c46952dff4a26734c39c50daefb135abae4313f687cf3605d32079ea4919d946",
+      "entry_sha256": "2113d1faa27fca16437ccc3ca35c807b46d1b5bb588fafe5889d18df0c27d8e7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-013-field-map-are-sigma-i-and-d-real-quantities",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-013-field-map-are-sigma-i-and-d-real-quantities",
+      "start_line": 47,
+      "end_line": 56,
+      "title": "Topic 0.13: field map, are Sigma, I and D real quantities",
+      "entry_sha256": "abcd7673db914ff6678468be2619c65747151ce99e29d81e5fda54b72059703e",
       "stream": "research",
       "areas": [
         "research-core"

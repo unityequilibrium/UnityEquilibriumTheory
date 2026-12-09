@@ -30,6 +30,13 @@
   performed during this preparation. Original worktree and463old statuses preserved.
 
 
+## 2026-12-09 - Field map: are Sigma, I and D real quantities? (reading only)
+
+- Author asked whether these exist in real equations. File: `Doc/LITERATURE_MAP_SIGMA_I_D_2026-12-09.md`. No code, data, card or claim.
+- Yes: Sigma = I + D is the field's own split (Esposito, Lindenberg & Van den Broeck 2010); D dominates and I is bounded (Ptaszynski & Esposito 2019).
+- Measured through heat and work in small systems (Berut 2012 Landauer erasure; Toyabe 2010 information to work). I and D not separated in large systems.
+- Author's three phrases map to Sigma, I, D as angles of one quantity (AI reading). Not UET-distinct.
+
 ## 2026-12-09 - Map: what information is in SI, and how it links to energy and mass (reading only)
 
 - Author: "เขียนแผนที่ 0.13 เลย". File: `Doc/MAP_INFORMATION_ENERGY_MASS_SI_2026-12-09.md`. No code, data, card or claim.
