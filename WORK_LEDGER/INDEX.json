@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 102,
-    "entries": 1269,
+    "entries": 1270,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1016,
+      "research": 1017,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,8 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "1e76590111214366e4774e155514cd274c251d39d691007b7bc405ed33591545",
-      "entries": 30
+      "sha256": "2a9f07f32d56adc4ee2a51f10379f20c954a5024f01a29c5236133def42d5799",
+      "entries": 31
     },
     {
       "path": "2026-08-14.md",
@@ -25866,9 +25866,29 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-026-author-decision-ledger-frame",
       "start_line": 322,
-      "end_line": 331,
+      "end_line": 332,
       "title": "Topic 0.26: author decision, ledger frame",
-      "entry_sha256": "d68412010c1f6579d372a64ceb3a9499a9dcf71b906046fbd7f399fa5d2583d2",
+      "entry_sha256": "06b788b18cf24d250a0497958ab2370c3d6476fd2c3e6cc08f6fa4ae11a1469a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-wave-mr1-do-sm-masses-scale-together",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-wave-mr1-do-sm-masses-scale-together",
+      "start_line": 333,
+      "end_line": 342,
+      "title": "Topic 0.26: wave MR1, do SM masses scale together",
+      "entry_sha256": "a898ac6e5b4e7087827657932f375611cdee1b374babb6113d2eead8e1e8586a",
       "stream": "research",
       "areas": [
         "research-core"

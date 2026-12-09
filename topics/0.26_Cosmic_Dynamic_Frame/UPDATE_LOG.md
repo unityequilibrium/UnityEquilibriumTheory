@@ -167,3 +167,9 @@
 - Author chose 'Gravity fixed' (Einstein frame) after LF1; recorded in core/AUTHOR_PROPOSITION.md section 4.
 - There the ledger balances exactly; masses vary as F^-1/2 instead. Predictions unchanged (booking choice only).
 - Horizon line now: capacity frame-free and never shrinking (WC1); ledger exact in the chosen frame (LF1).
+
+## 2026-12-09 Wave MR1: mass ratios move only through the portal (C_MASS_RATIOS_PORTAL_ONLY, L1)
+- Code core/03_lanes/observation/uet_mass_ratio_drift.py, 44 physics tests. Author: 'Masses scale together'.
+- Gravity's coupling scales all SM masses alike; only the nucleon portal moves mu = m_p/m_e.
+- One psi + g_c at the MICROSCOPE bound: |Delta mu/mu| at z = 0.89 = 1e-9 to 1.2e-6; today up to 1.5e-16 per yr.
+- That is the size quasar and clock data reach: a Test Card candidate (not run). Mechanism not UET-distinct.

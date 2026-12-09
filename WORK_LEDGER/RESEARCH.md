@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1016. Counts describe records, not accomplishments.
+Indexed entries: 1017. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-09 | [Topic 0.26: wave MR1, do SM masses scale together](2026/2026-12-09.md#topic-026-wave-mr1-do-sm-masses-scale-together) (L333) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: author decision, ledger frame](2026/2026-12-09.md#topic-026-author-decision-ledger-frame) (L322) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: wave LF1, which frame the ledger uses](2026/2026-12-09.md#topic-026-wave-lf1-which-frame-the-ledger-uses) (L311) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: wave WC1, why the capacity never shrinks](2026/2026-12-09.md#topic-026-wave-wc1-why-the-capacity-never-shrinks) (L300) | research-core | explicit_stream_and_area |
