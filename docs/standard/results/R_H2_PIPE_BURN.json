@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_H2_PIPE_BURN",
+  "claim_id": "C_PIPE_BURN_LEDGER",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "steady_burn_over_dP_Q",
+      "value": 1.0,
+      "uncertainty": "exact; rel 1e-12 at 20 random pipes",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "spinup_ledger_rel_error",
+      "value": 1e-06,
+      "uncertainty": "bound at 20 random times",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "slowest_rate_over_nu_R2",
+      "value": 5.783,
+      "uncertainty": "j1^2, rel 1e-6",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "water_burn_per_metre",
+      "value": 0.000251,
+      "uncertainty": "R = 5 mm, 0.1 m/s, Re 1000, 20 C",
+      "unit": "W"
+    },
+    {
+      "name": "water_entropy_rate",
+      "value": 8.6e-07,
+      "uncertainty": "same",
+      "unit": "W/K"
+    },
+    {
+      "name": "water_burn_in_bits",
+      "value": 9e+16,
+      "uncertainty": "Phi/(k_B T ln 2)",
+      "unit": "1/s"
+    },
+    {
+      "name": "physics_tests",
+      "value": 73,
+      "uncertainty": "passed",
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_pipe_burn.py",
+    "commit": "4c7c679d1"
+  },
+  "artifacts": [],
+  "date": "2026-12-10",
+  "note": "Wave H2, topic 0.10. In the H1 Navier-Stokes, the pressure work Delta P Q through a pipe is the energy flowing through; during spin-up dK/dt = Delta P Q - Phi at every instant (kept motion plus burned heat), the store fills to pi rho L G^2 R^6/(96 eta^2) at the slowest rate j1^2 nu/R^2, and once steady all of it is burned (Phi = Delta P Q). At fixed flux the Poiseuille profile burns least (Helmholtz-Korteweg); at fixed Delta P the burn is Delta P Q, so which extremum holds depends on what is held fixed, as in the MaxEP field map. Rewrites the legacy 'Poiseuille PASS' (which evaluated the textbook formula) as a ledger derived from the action's fluid. Nearest theory: Hagen-Poiseuille, Szymanski 1932, Helmholtz minimum dissipation. Not UET-distinct."
+}

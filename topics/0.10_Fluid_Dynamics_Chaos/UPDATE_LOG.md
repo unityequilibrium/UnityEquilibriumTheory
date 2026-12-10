@@ -34,3 +34,10 @@
 - Free O(2) gas gives the EOS; the exchange term becomes the body force -(dp/dm^2) g_c grad psi = -n grad m_eff (dilute).
 - NS modes, Galilean shift, dissipation >= 0, rigid rotation burns nothing, hydrostatic n ~ exp(-m_eff/T) checked.
 - Force at most 5.1e-12 of gravity (T016); eta, zeta still inputs. Not UET-distinct. Next: H2 (viscous burn ledger).
+
+## 2026-12-10 - Wave H2: the pipe's energy ledger (C_PIPE_BURN_LEDGER, L1)
+
+- Code `core/03_lanes/open_system/uet_pipe_burn.py`, 73 physics tests (4c7c679d1).
+- Spin-up: dK/dt = Delta P Q - Phi at every instant; steady: all burned; store fills at rate j1^2 nu/R^2.
+- At fixed flux laminar flow burns least (Helmholtz); at fixed Delta P the burn is Delta P Q: the extremum depends on what is held fixed.
+- Water, R 5 mm, Re 1000: 2.5e-4 W per metre, 9e16 bit/s in k_B T ln 2 units. Not UET-distinct. Next: H4 (Kolmogorov throughput).

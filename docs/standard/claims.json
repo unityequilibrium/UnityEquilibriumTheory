@@ -766,6 +766,15 @@
       "note": "Topic 0.10, wave H1. Free-gas EOS; eta and zeta are not fixed here (H3). Not UET-distinct (relativistic hydrodynamics, varying-mass force)."
     },
     {
+      "claim_id": "C_PIPE_BURN_LEDGER",
+      "statement": "In pipe flow of the action's fluid the pressure work through the pipe splits at every instant into kept motion and viscous burn (dK/dt = Delta P Q - Phi); once steady all of it is burned, and at fixed flux the laminar profile burns least, while at fixed pressure drop the burn is Delta P Q, so the extremum depends on what is held fixed.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_H2_PIPE_BURN"
+      ],
+      "note": "Topic 0.10, wave H2. Layer-2 burn (C_B7) in a real flow; author's 'behaviour = energy through'. Not UET-distinct (Hagen-Poiseuille, Szymanski, Helmholtz)."
+    },
+    {
       "claim_id": "C_L3_OPENNESS_LAYER3",
       "statement": "The openness ceiling of D13 composes with the layer-3 pool equation of L3-2: with the drawn work filling the pool, S = eta K (sqrt T_h - sqrt T_c)^2 / e, the steady pool is linear in openness, the two persistence thresholds are one condition (T_c sigma_d = e delta R*_min / eta), a structure survives ln(R_ss/R*_i)/delta after the system closes and appears -ln(1 - R*_i/R_ss)/delta after it opens.",
       "level": "FAILED",

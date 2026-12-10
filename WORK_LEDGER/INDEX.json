@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1279,
+    "entries": 1280,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1026,
+      "research": 1027,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "af1da0bec5d24d38abc529c4f663dae47327c70648a5c7c6c5ec25a516b5daa2",
-      "entries": 6
+      "sha256": "7780b15660e78ff2bbda7ae6acc9ceba7bc4cbe20581bde858faa74175814d5f",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -26071,9 +26071,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "topic-010-wave-h1-navier-stokes-from-the-parent-action-l1",
       "start_line": 58,
-      "end_line": 67,
+      "end_line": 68,
       "title": "Topic 0.10: wave H1, Navier-Stokes from the parent action (L1)",
-      "entry_sha256": "226ddd036dff92b4014cf7301bafe532bc78954ee5b89afdf9fdce522645f40a",
+      "entry_sha256": "1c1477cc457d8ed226aed179a4ccc7b7831c277c481a3e4342c3855bb10935e0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-010-wave-h2-the-pipes-energy-ledger-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-010-wave-h2-the-pipes-energy-ledger-l1",
+      "start_line": 69,
+      "end_line": 78,
+      "title": "Topic 0.10: wave H2, the pipe's energy ledger (L1)",
+      "entry_sha256": "e4eb3a531c45f5bffa011d9ffd4b7dc610be569ea7496ff17c840449880e8e0c",
       "stream": "research",
       "areas": [
         "research-core"
