@@ -1,6 +1,6 @@
 {
   "schema": "uet-test-card-v2",
-  "status": "DRAFT",
+  "status": "APPROVED",
   "theory_card": {
     "card_id": "UET_PARENT",
     "version": 1
@@ -39,5 +39,10 @@
   ],
   "pass_criterion": "PASS if alpha_max is positive and finite at every listed lambda (g_c = 0 admissible); the Result reports alpha_max, g_c_max, the central-dQ alpha_max and m_psi at each lambda.",
   "fail_criterion": "FAIL only if eta_obs - 2 sigma > 0 (the data require eta > 0, which route B cannot give for TA6V-PtRh10). INCONCLUSIVE if the composition rows disagree with CIAAW or the instrument papers by more than 20 percent in dQ.",
-  "note": "Brief: core/PROPOSAL_T051_T052_ROUTE_B_2026-12-10.md. Not blind: the MICROSCOPE values were read for T016. Hand estimate while drafting: alpha_max about 1.4e-11 and g_c_max about 1.9e-15 eV for lambda >= 1e8 m, about 1.65 times T016's g_c. Route-B successor of T016, which stays true for the nucleon-number lane. Not UET-distinct: any dilaton with these charges gives the same bound."
+  "note": "Brief: core/PROPOSAL_T051_T052_ROUTE_B_2026-12-10.md. Not blind: the MICROSCOPE values were read for T016. Hand estimate while drafting: alpha_max about 1.4e-11 and g_c_max about 1.9e-15 eV for lambda >= 1e8 m, about 1.65 times T016's g_c. Route-B successor of T016, which stays true for the nucleon-number lane. Not UET-distinct: any dilaton with these charges gives the same bound.",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-10",
+    "role": "AUTHOR"
+  }
 }

@@ -1,6 +1,6 @@
 {
   "schema": "uet-test-card-v2",
-  "status": "DRAFT",
+  "status": "APPROVED",
   "theory_card": {
     "card_id": "UET_PARENT",
     "version": 1
@@ -46,5 +46,10 @@
   ],
   "pass_criterion": "|z| <= 2 for the methanol three-line joint fit and |z| <= 2 for the Lange 2021 clock value.",
   "fail_criterion": "|z| > 3 for either the methanol three-line joint fit or the clock value. INCONCLUSIVE otherwise. Reported, not judged: pulls for the 60/48 GHz cross-correlation and the 12.179 GHz result.",
-  "note": "Brief: core/PROPOSAL_T051_T052_ROUTE_B_2026-12-10.md. Not blind: all data read for T016 and T050. Hand forecast while drafting: Delta mu/mu about +3.7e-7 (methanol pull about +3.6 sigma, expected FAIL) and drift about -5.5e-17 per yr (clock pull about -1.3 sigma). A FAIL would hit the added assumptions (one psi for both roles, g_c at its bound, T040 history), not the core equation or route B. MICROSCOPE enters only through T051's g_c (role CALIBRATION for g_c, not for any charge). Alternative form offered in the brief: a constraint on c from methanol. Route-B successor of T050, which stays true for the nucleon-number lane."
+  "note": "Brief: core/PROPOSAL_T051_T052_ROUTE_B_2026-12-10.md. Not blind: all data read for T016 and T050. Hand forecast while drafting: Delta mu/mu about +3.7e-7 (methanol pull about +3.6 sigma, expected FAIL) and drift about -5.5e-17 per yr (clock pull about -1.3 sigma). A FAIL would hit the added assumptions (one psi for both roles, g_c at its bound, T040 history), not the core equation or route B. MICROSCOPE enters only through T051's g_c (role CALIBRATION for g_c, not for any charge). Alternative form offered in the brief: a constraint on c from methanol. Route-B successor of T050, which stays true for the nucleon-number lane.",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-10",
+    "role": "AUTHOR"
+  }
 }
