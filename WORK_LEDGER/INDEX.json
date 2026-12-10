@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1274,
+    "entries": 1275,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1021,
+      "research": 1022,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "97084bf63985dc6285ba4594c1a8d8c21dc194860fb56374861e9ad271e0e98e",
-      "entries": 1
+      "sha256": "0bf9fd27c9327063f20628d147319c7221acec2d1707bc57416f526b7fa87a35",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -25971,9 +25971,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "topic-026-c_mu_drift_one_psi-raised-to-l2",
       "start_line": 3,
-      "end_line": 12,
+      "end_line": 13,
       "title": "Topic 0.26: C_MU_DRIFT_ONE_PSI raised to L2",
-      "entry_sha256": "386f305a1721c9a643b38524336e44a2dca662c1ae3ecbd5f9efef93872aee33",
+      "entry_sha256": "ce33b45c8025d19a81dd750eb0ea9951e94d65f3a2e65ecdbcfd104b8fc5e21d",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-021-field-map-of-the-yang-mills-mass-gap",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-021-field-map-of-the-yang-mills-mass-gap",
+      "start_line": 14,
+      "end_line": 23,
+      "title": "Topic 0.21: field map of the Yang-Mills mass gap",
+      "entry_sha256": "345b8ffdfee7370f55672d676a7531c62bce963ee54ecec3663889f6c8451205",
       "stream": "research",
       "areas": [
         "research-standards"
