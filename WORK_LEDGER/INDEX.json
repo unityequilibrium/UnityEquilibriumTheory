@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1281,
+    "entries": 1282,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1028,
+      "research": 1029,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "7ab40221c93614a88875de0b536c60a8fbe16ccee822627136565aed6126ba56",
-      "entries": 8
+      "sha256": "b28830a9a20b9d20c84c93dfc29bd7a8e018936c07bf9c65e4ea0627b0738cd6",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -26111,9 +26111,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "topic-010-wave-h4-the-cascade-as-energy-flowing-through-l1",
       "start_line": 80,
-      "end_line": 89,
+      "end_line": 90,
       "title": "Topic 0.10: wave H4, the cascade as energy flowing through (L1)",
-      "entry_sha256": "8f0e8507a70fc4ffc32971eb6882ec31c3d537cb49bd2e4c5739a7472aac5ae0",
+      "entry_sha256": "804711c5fcd245443012a2ca8b600e6baf52646ab63f4d78eacacff0e1fca8b1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-010-wave-h5-chaos-as-new-state-values-and-their-cost-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-010-wave-h5-chaos-as-new-state-values-and-their-cost-l1",
+      "start_line": 91,
+      "end_line": 100,
+      "title": "Topic 0.10: wave H5, chaos as new state values and their cost (L1)",
+      "entry_sha256": "528c487cfc0c3a50baec23bebcbcb667641c13beafe6fa90bda6b8204ee22232",
       "stream": "research",
       "areas": [
         "research-core"

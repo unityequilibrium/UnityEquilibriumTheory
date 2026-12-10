@@ -1,0 +1,76 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_H5_CHAOS_INFORMATION",
+  "claim_id": "C_CHAOS_INFORMATION_COST",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "logistic_r4_exponent",
+      "value": 0.6931,
+      "uncertainty": "exact ln 2",
+      "unit": "nats/step"
+    },
+    {
+      "name": "lorenz_largest_exponent",
+      "value": 0.908,
+      "uncertainty": "literature about 0.906",
+      "unit": "1/time"
+    },
+    {
+      "name": "lorenz_exponent_sum",
+      "value": -13.667,
+      "uncertainty": "exact -(sigma+1+beta)",
+      "unit": "1/time"
+    },
+    {
+      "name": "sabra_lambda_nu_1e-4",
+      "value": 0.57,
+      "uncertainty": "H4 cascade",
+      "unit": "model 1/time"
+    },
+    {
+      "name": "sabra_lambda_nu_1e-5",
+      "value": 1.5,
+      "uncertainty": "ratio 2.6 against K41 3.1",
+      "unit": "model 1/time"
+    },
+    {
+      "name": "sabra_lambda_tau_K",
+      "value": 0.02,
+      "uncertainty": "0.023 and 0.020",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "air_info_rate",
+      "value": 2700000000.0,
+      "uncertainty": "eps 1e-3 W/kg; Ruelle scaling, O(1) prefactor unknown",
+      "unit": "nats/s/kg"
+    },
+    {
+      "name": "air_burn_over_least_wipe",
+      "value": 90000000.0,
+      "uncertainty": "smallest eddy energy over k_B T, 293 K",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "water_burn_over_least_wipe",
+      "value": 44000000.0,
+      "uncertainty": "same",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics_tests",
+      "value": 27,
+      "uncertainty": "passed",
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_chaos_information.py",
+    "commit": "c5c2a4039"
+  },
+  "artifacts": [],
+  "date": "2026-12-10",
+  "note": "Wave H5, topic 0.10. Author's 'chaos = information accumulating', read with the author's 'information = state values that changed' [AI reading]: a chaotic flow makes new distinguishable state values at the Kolmogorov-Sinai rate (sum of positive Lyapunov exponents); in a steady flow they must be wiped as fast as they are made, at least k_B T per nat (Landauer; 2 k_B T per nat for the author's killed bit). Machinery checked on the logistic map (ln 2) and Lorenz (sum of exponents exact). In the H4 cascade lambda tau_K stays about 0.02. For 3D turbulence (Ruelle 1982: one nat per Kolmogorov cell per Kolmogorov time, prefactor unknown) burn / least wiping = rho eta^3 u_K^2 / (k_B T), the smallest eddy's energy over the thermal energy: about 1e8 for air and water at 1e-3 W/kg. So information is not what the burn pays for; laminar flow (H2) burns with no new information. The ratio reaches 1 only where thermal noise takes over and the H1 fluid ends. Not UET-distinct."
+}

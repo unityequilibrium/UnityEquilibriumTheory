@@ -48,3 +48,10 @@
 - nu down 100x: eps 0.092 -> 0.053 (laminar would be 100x less); burn peak moves 5 shells (K41: 5.0); flux = eps through shells 0-7.
 - zeta2 = 0.79 (K41 2/3, Sabra about 0.72). Air: eta_K = 1.4 mm, about 4e14 degrees of freedom in 100 m.
 - Not derived from H1; why eps stays finite as nu -> 0 stays open. Not UET-distinct. Next: H5 (chaos as changed state values).
+
+## 2026-12-10 - Wave H5: chaos as new state values and their cost (C_CHAOS_INFORMATION_COST, L1)
+
+- Code `core/03_lanes/open_system/uet_chaos_information.py`, 27 physics tests (c5c2a4039). Checked on logistic (ln 2) and Lorenz (sum exact).
+- Cascade: lambda tau_K about 0.02. 3D (Ruelle): one nat per Kolmogorov cell per Kolmogorov time, 2.7e9 nats/s/kg in air.
+- Burn / least wiping = smallest eddy energy / k_B T: about 1e8 (air 9e7, water 4e7). Laminar flow burns with no new information.
+- AI reading of the author's picture; not UET-distinct. Next: H6 (superfluid from O(2) symmetry), or H3/H7 after the chi choice.
