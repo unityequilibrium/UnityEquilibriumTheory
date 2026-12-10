@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1277,
+    "entries": 1278,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1024,
+      "research": 1025,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "8bba0d85d2b50035b4da45bed126d697dd6f93bf8a2da984a0b7fecc3439d504",
-      "entries": 4
+      "sha256": "1bb74bdeb214f4341827588161fdaa1ed781136de5b98677d8df5510b3ae328f",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -26031,9 +26031,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "topic-021-wave-gs1-sm-gauge-sector-added-as-given-l1",
       "start_line": 36,
-      "end_line": 45,
+      "end_line": 46,
       "title": "Topic 0.21: wave GS1, SM gauge sector added as given (L1)",
-      "entry_sha256": "0b9540e666722e1e34706709935f473b2ad21a103d3e19ff3f870d005c62c49b",
+      "entry_sha256": "23ad6ef0833b13aacc1b4dbe4660510b0ab2984f94f3df789751d86f546867b7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-010-research-design-on-the-current-parent-action",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-010-research-design-on-the-current-parent-action",
+      "start_line": 47,
+      "end_line": 56,
+      "title": "Topic 0.10: research design on the current parent action",
+      "entry_sha256": "4440c0f65d1f7fb9462b716da3d66872ca5515fe17680544fcd9aea2d00e9e68",
       "stream": "research",
       "areas": [
         "research-core"

@@ -20,3 +20,10 @@
 - The ceiling is exactly the work peak when the work leaves the system. The field's model dissipates the work into the cold box: its peak is lower by about d/4 (0.84 of the ceiling at T1*/T0* = 0.5) and sits right of the MaxEP point by about d/8, since W = T1 S.
 - The MaxEP point gives up only 1 percent of the peak work at T1*/T0* = 0.5; sigma T^4 radiation changes the peak by under 2 percent against the linearised ceiling.
 - Reproduces Gordon and Zarmi 1989 and Lorenz et al. 2001; not UET-distinct. No data used.
+
+## 2026-12-10 - Research design on the current parent action
+
+- Author asked to redesign 0.10 on the current equations. Note: `Doc/RESEARCH_DESIGN_2026-12-10.md`.
+- Old Omega[C,I] engines dropped (u = -M grad C has no vortices; 930x, Re_c = 360 x 2 pi, 1750 bridge not derived); O(2) two-fluid notes kept as structure only (T015 tree level FAILED).
+- Eight waves proposed (H1 NS from the action with the psi body force, H2 viscous burn, H3 Kubo viscosity, H4 Kolmogorov throughput, H5 chaos as changed state values, H6 superfluid from symmetry, H7 pipe transition, H8 Millennium out of scope), physics in words first.
+- No calculation; waiting for the author.
