@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1298,
+    "entries": 1299,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1045,
+      "research": 1046,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "b7a4d696df40fff0d0e3ed95184a4d53e39eb939d2b799a84131f3c806c68a10",
-      "entries": 25
+      "sha256": "debd1d4d509ee486854d9c61229609032aa11dba002b6994d1013497d90f1e0a",
+      "entries": 26
     },
     {
       "path": "2026-08-14.md",
@@ -26451,9 +26451,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "core-t051-pass-and-t052-fail-route-b-against-microscope-and-m_pm_e",
       "start_line": 267,
-      "end_line": 276,
+      "end_line": 277,
       "title": "Core: T051 PASS and T052 FAIL (route B against MICROSCOPE and m_p/m_e)",
-      "entry_sha256": "1d514fd40bca480136988e166ad67414ae3d697a06ec10902afd7ffbc1371bda",
+      "entry_sha256": "7b29347c249d1f7416231cb350570148ae0cd2afa25859d1a218016b625a12b0",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-t051-raised-to-l2",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-t051-raised-to-l2",
+      "start_line": 278,
+      "end_line": 287,
+      "title": "Core: T051 raised to L2",
+      "entry_sha256": "93dba209d0c0d5dc23d983444e701c031dbec305667d2d79f0f9f56c4e0ad2cf",
       "stream": "research",
       "areas": [
         "research-standards"

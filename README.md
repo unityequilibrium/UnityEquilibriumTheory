@@ -146,7 +146,7 @@ What UET can add is a tested map of where one set of rules holds across fields, 
 ## 4. Evidence so far
 
 Levels follow [`docs/STANDARD.md`](docs/STANDARD.md): `L1` internally consistent, `L2` confronted with external data, `L3` externally replicated.
-The registry is [`docs/standard/claims.json`](docs/standard/claims.json) (203 claims: 2 at L0, 164 at L1, 29 at L2, 8 FAILED; none at L3).
+The registry is [`docs/standard/claims.json`](docs/standard/claims.json) (203 claims: 1 at L0, 164 at L1, 30 at L2, 8 FAILED; none at L3).
 Test criteria were committed and approved before each comparison. None of these comparisons was blind.
 
 **Failed** (kept as results, not hidden):
@@ -182,6 +182,7 @@ Test criteria were committed and approved before each comparison. None of these 
 | T052 | m_p/m_e in route B (core matter sector), one ψ as dark energy and matter coupling with g_c at the route-B MICROSCOPE bound of T051 (g_c ≤ 1.91×10⁻¹⁵ eV, PASS) | FAILED: Δμ/μ = +3.7×10⁻⁷ at z = 0.89 against methanol (−3.5 ± 2.0)×10⁻⁷, +3.6σ; hits the added assumptions (g_c at its bound, one ψ for both roles), not the core equation or route B |
 | T022 | Michelson–Morley and Kennedy–Thorndike tests (relativity) | L2 PASS: two-way light speed independent of orientation (z = 0.50) and of lab velocity (z = 1.30); with T013 the whole Lorentz transformation is tested |
 | T016 | MICROSCOPE equivalence-principle test (gravity) | L2 PASS: bounds the portal to g_c < 1.16×10⁻¹⁵ eV, 11.6 times tighter than T005 |
+| T051 | MICROSCOPE equivalence-principle test with route-B material charges (core matter sector) | L2 PASS: route B gives η ≤ 0; bounds g_c ≤ 1.91×10⁻¹⁵ eV for λ ≥ 10⁸ m, 1.65 times looser than T016 |
 | T017 | Yeast cell cycles (biology) | L2 PASS: doubling time from single-cell cycle times matches the counted one in all five conditions |
 | T019 | Eöt-Wash equivalence-principle data (gravity) | L2 PASS: bounds the portal to g_c ≤ 1.30×10⁻¹² eV for ranges 2 m to 10⁵ m |
 | Route B | Lunar laser ranging (gravity, AI proposal) | L2 PASS: bounds a coupling to free-energy destruction, time constant ≤ 1.46×10⁸ yr |

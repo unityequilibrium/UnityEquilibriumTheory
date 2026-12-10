@@ -8,7 +8,8 @@ Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/up
 - T051 PASS: eta >= -6.99e-15 gives g_c <= 1.91e-15 eV (lambda >= 1e8 m), 1.65 times T016's; claim stays L0 until the author decides.
 - T052 FAIL: Delta mu/mu = +3.72e-7 at z = 0.886, methanol pull +3.61 sigma (clock -1.31); C_T052_ROUTE_B_MU_DRIFT is FAILED.
 - Cause: the added assumptions (one psi for both roles, g_c at its bound, T040 history); route B and the core stand; points to g_c = 0.
-- Next: author decides on T051 at L2; a methanol-based bound on g_c in route B is possible as a new card, not a rescue.
+- L2: author raised C_T051_ROUTE_B_MICROSCOPE_G_C to L2 in chat ("Raise T051 to L2"); counts 203 (L0 1, L2 30).
+- Next: a methanol-based bound on g_c in route B is possible as a new card, not a rescue.
 
 ## 2026-12-10 - Route-B Test Cards drafted: T051 (MICROSCOPE), T052 (m_p/m_e)
 
