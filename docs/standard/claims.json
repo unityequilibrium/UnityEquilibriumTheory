@@ -1466,6 +1466,15 @@
       "note": "Topic 0.21 (and 0.20, 0.26). Author decision 2026-12-10 ('Add SM gauge as given'). Not UET-distinct (scalar-tensor gravity with minimal matter; Damour & Donoghue 2010). Does not address the Clay proof."
     },
     {
+      "claim_id": "C_FERMION_MATTER_PORTAL",
+      "statement": "With ordinary matter written as Dirac fermions whose mass carries psi (m_eff = m - y psi, y = g_c/(2m)), each fermion sources psi exactly as a chi quantum of the same energy, so the portal and fifth-force results carry over; the fluid force keeps the H1 form through dP/dm = -<psibar psi>; and atoms get their size from QED (Bohr radius), which a common psi mass shift scales for all atoms together.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_MS1_FERMION_MATTER"
+      ],
+      "note": "Core matter sector, wave MS1, author route B (2026-12-10). Theory Card not yet changed. Not UET-distinct (dilaton couplings, atomic QED)."
+    },
+    {
       "claim_id": "C_PSI_FUTURE_CEILING",
       "statement": "Run into the future with its own equations, UET's thawing psi (wave C1, the T040 grid allowed today) rolls to the bottom of its potential and leaves rho* as Lambda, so the future becomes Lambda without a chosen rate; under the author's horizon ceiling the area never falls, all 200 runs pass if psi's energy is not counted with the vacuum, and 93 of 200 pass if it is: an overdamped psi (m below 1.5 H_inf = 1.255 H0) overfills for ever after and a large displacement overfills today (T040's best point 1.013).",
       "level": "L1_CONSISTENT",

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1286,
+    "entries": 1287,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1033,
+      "research": 1034,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "1b914d51fe42a218540836ca17bbb52d28f441db928732c5fcbdc5e53268751b",
-      "entries": 13
+      "sha256": "48fe45d41a5d7a0c96cad9c89ae1e90e336d05c443aceea2a1f3de8ac47c1ff0",
+      "entries": 14
     },
     {
       "path": "2026-08-14.md",
@@ -26211,9 +26211,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "core-physics-plan-for-the-matter-sector-of-the-parent-action",
       "start_line": 135,
-      "end_line": 144,
+      "end_line": 145,
       "title": "Core: physics plan for the matter sector of the parent action",
-      "entry_sha256": "3348abb9968dbda14c05c8b2294b6aaf80399b20e510110ce9b10060d54f8fdc",
+      "entry_sha256": "12b00532e489b3f6681febb6208ae40a97d50f0f5189d76a922d93b364064b35",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-author-route-b-for-the-matter-sector-wave-ms1-fermion-matter-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-author-route-b-for-the-matter-sector-wave-ms1-fermion-matter-l1",
+      "start_line": 146,
+      "end_line": 155,
+      "title": "Core: author route B for the matter sector; wave MS1, fermion matter (L1)",
+      "entry_sha256": "02bbdcef5f9f9a93e7f1b2bd2795f0a87039b50de050e9f861badc45b13c3b3d",
       "stream": "research",
       "areas": [
         "research-core"

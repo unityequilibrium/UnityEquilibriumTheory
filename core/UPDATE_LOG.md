@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-10 - Matter sector, author route B; wave MS1: fermion matter with psi in the mass (C_FERMION_MATTER_PORTAL, L1)
+
+- Plan `core/MATTER_SECTOR_PLAN_2026-12-10.md`; author chose route B (AUTHOR_PROPOSITION section 4). Code `core/03_lanes/scalar_tensor/uet_fermion_matter.py`, 102 physics tests (5bc3f67fd).
+- y = g_c/(2m): a fermion sources psi exactly as a chi quantum of the same energy, so portal results carry over; dP/dm = -<psibar psi> gives H1's force.
+- Atom size is the QED Bohr radius; a common psi mass shift scales all atoms together. Theory Card not changed yet (needs the author).
+- Not UET-distinct. Next: MS2 (chi as the low-energy limit of a bosonic composite), MS3 (atom-atom forces, helium viscosity at 300 K).
+
 ## 2026-12-02 - Wave MC1: counting modes at the author's horizon (L1)
 
 - Topic 0.26, page R14; theory problem 4. Code: `core/03_lanes/observation/uet_horizon_mode_count.py`, 9 physics tests, 7 of 8 mutations caught. Claim `C_HORIZON_MODE_COUNT`.

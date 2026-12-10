@@ -1,0 +1,46 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_MS1_FERMION_MATTER",
+  "claim_id": "C_FERMION_MATTER_PORTAL",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "source_fermion_over_scalar",
+      "value": 1.0,
+      "uncertainty": "rel 1e-14 at 20 random (g_c, m, p)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "dP_dm_plus_scalar_density",
+      "value": 0.0,
+      "uncertainty": "rel 1e-7 at 20 random (T, m)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "y_nucleon_at_T016_bound",
+      "value": 6.18e-25,
+      "uncertainty": "g_c = 1.16e-15 eV, m = 938.9 MeV",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "hydrogen_mean_radius_over_bohr",
+      "value": 1.5,
+      "uncertainty": "rel 5e-5, 20 random (m, alpha); second-order convergence",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics_tests",
+      "value": 102,
+      "uncertainty": "passed",
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_fermion_matter.py",
+    "commit": "5bc3f67fd"
+  },
+  "artifacts": [],
+  "date": "2026-12-10",
+  "note": "Wave MS1, core matter sector, author route B (2026-12-10). Writing the matter as Dirac fermions with m_eff = m - y psi and matching y = g_c/(2m) makes a fermion and a chi quantum source psi equally at every momentum (g_c/2E), so results that only count matter (T005, T016, T019, C_PORTAL_FIFTH_FORCE) carry over unchanged; thermal gases agree in the Boltzmann limit and split when statistics matter. The ideal Fermi gas obeys dP/dm = -<psibar psi>, which gives the H1 fluid force in fermion form. Atom size is the QED Bohr radius (hydrogen solved numerically, <r> = 3/(2 alpha m)); a common psi mass shift scales every atom together. Not done: nucleon structure, atom-atom forces (MS3), which fermions couple (equal scaling taken from C_MASS_RATIOS_PORTAL_ONLY). T015 stays FAILED and is not rescued. The approved Theory Card is not changed by this wave. Nearest theory: dilaton/Yukawa couplings to matter (Damour and Polyakov 1994), atomic QED. Not UET-distinct."
+}
