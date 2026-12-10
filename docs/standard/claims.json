@@ -1529,6 +1529,13 @@
       "note": "Wave AR1 (core matter sector). Gauge couplings held at a high scale (AI reading); light-quark screening weight is an AI range. Built on C_NUCLEON_PSI_CHARGE and C_MU_ROUTE_B. Not UET-distinct."
     },
     {
+      "claim_id": "C_T053_ROUTE_B_CLOCKS_ONE_DRIFT",
+      "statement": "In route B, the Yb+ E3/E2 ratio (alpha only) and the Yb+ E3/Cs ratio (mainly mu) measure one and the same present drift d ln s/dt, through the fixed route-B charges of alpha, mu and X_q; the two inferred drifts agree within the clock errors.",
+      "level": "L0_SPECULATIVE",
+      "evidence": [],
+      "note": "Draft Test Card T053 (CONSTRAINT, consistency check); brief core/PROPOSAL_T053_ROUTE_B_CLOCKS_2026-12-10.md. Built on C_ALPHA_ROUTE_B. Both measurements are null; a model with nothing moving passes too. Not UET-distinct."
+    },
+    {
       "claim_id": "C_T051_ROUTE_B_MICROSCOPE_G_C",
       "statement": "In route B, MICROSCOPE's eta(Ti, Pt) limits the psi coupling g_c through the route-B material charges (eta <= 0 for g_c^2 >= 0), as a function of lambda = 1/m_psi.",
       "level": "L2_CONFRONTED",

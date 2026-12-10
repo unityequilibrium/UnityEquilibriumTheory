@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-10 - Route-B clock card T053 drafted (E3/E2 and E3/Cs, one psi drift)
+
+- Brief `core/PROPOSAL_T053_ROUTE_B_CLOCKS_2026-12-10.md`; card DRAFT; script refuses to run before approval; L0 claim C_T053_ROUTE_B_CLOCKS_ONE_DRIFT.
+- New data: LANGE2021_CLOCK_ALPHA_DRIFT (excerpt of the PDF already read) and FLAMBAUM_DZUBA_2009_SENSITIVITY (downloaded with the author's permission).
+- Disclosed forecast: chi2 about 0.17, expected PASS; combined d ln s/dt about (4.7 +- 3.9)e-17 /yr. Consistency check only, not UET-distinct.
+- Next: author approves, changes or rejects the card.
+
 ## 2026-12-10 - Wave AR1: alpha in route B, next to mu and X_q (C_ALPHA_ROUTE_B, L1)
 
 - Code `core/03_lanes/scalar_tensor/uet_alpha_route_b.py`, 10 physics tests (324d8a005). Author chose 'alpha clocks in route B'.

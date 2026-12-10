@@ -662,6 +662,18 @@
       "note": "From the same PDF as LANGE2021_CLOCK_MU_DRIFT (downloaded with the author's permission 2026-12-09, sha256 8ce87b84b6066dcf8969758395043b266332e4c82d21353c7a3a3e9be707314b, kept outside the repo; read in full, SEEN_FULL). The E3/E2 ratio does not depend on mu or X_q."
     },
     {
+      "data_id": "FLAMBAUM_DZUBA_2009_SENSITIVITY",
+      "description": "Sensitivity coefficients of clock frequencies to alpha and X_q: 133Cs hyperfine (K_rel, kappa) and 171Yb+ E3/E2 q-coefficients; hand-copied excerpt",
+      "source": "Flambaum and Dzuba 2009, Can. J. Phys. 87, 25 (arXiv 0805.0462v2), Eq. 10, Tables I and III",
+      "doi_or_url": "https://arxiv.org/abs/0805.0462",
+      "retrieved": "2026-12-10",
+      "path": "docs/data/external/atomic/varying_mu/flambaum_dzuba2009_excerpt.txt",
+      "sha256": "7907d553fa5f18897348c25a1af2895fa2d7ed97e44d1df685dfe5097489e3f9",
+      "license": "Short excerpts of a public paper for one comparison; cite Flambaum and Dzuba 2009",
+      "visibility": "PUBLIC",
+      "note": "Author's permission 2026-12-10 ('Yes, download it'). PDF 203,383 bytes, sha256 89527376bdf66b53636cbe6c9c51edc60fa52587a4a67feb5a5d3061c5148cc2, kept outside the repo. Theory coefficients, not measurements. Table text was two-column scrambled in extraction; the Yb II rows were matched by the known E3 (21419 cm-1) and E2 (22961 cm-1) energies, and K(E3) - K(E2) = -6.99 agrees with Lange's -6.95."
+    },
+    {
       "data_id": "SIGMA_TERMS_2015_2024",
       "description": "Nucleon sigma terms: pion-nucleon sigma term from Roy-Steiner scattering analysis and FLAG 2024 lattice averages of sigma_piN and sigma_s; hand-copied excerpt",
       "source": "Hoferichter et al. 2015, PRL 115, 092301 (arXiv 1506.04142v2), eqs. 21, 23 and 24; FLAG Review 2024 (arXiv 2411.04268v3), eqs. 444-447",

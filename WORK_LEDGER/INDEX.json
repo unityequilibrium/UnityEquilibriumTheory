@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1300,
+    "entries": 1301,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1047,
+      "research": 1048,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "48af122949d979c50b3706e8a6783057e92ffea56b00b170646dd93fc4a03362",
-      "entries": 27
+      "sha256": "2bb40d09a45d64ded2d85f50e93da27d3db36606048035028eaad6c0227cdd21",
+      "entries": 28
     },
     {
       "path": "2026-08-14.md",
@@ -26491,12 +26491,32 @@
       "source": "2026/2026-12-10.md",
       "anchor": "core-wave-ar1-alpha-in-route-b",
       "start_line": 289,
-      "end_line": 298,
+      "end_line": 299,
       "title": "Core: wave AR1, alpha in route B",
-      "entry_sha256": "9c38f4701d5f5cbf68660936071997079fa71df89ae37ee2b042c5d6d0b53360",
+      "entry_sha256": "0952fee871d9bc1618e43b4e3e4ed4a06ee24936bb48d7a519dc9ca717990b7c",
       "stream": "research",
       "areas": [
         "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-route-b-clock-card-t053-drafted",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-route-b-clock-card-t053-drafted",
+      "start_line": 300,
+      "end_line": 309,
+      "title": "Core: route-B clock card T053 drafted",
+      "entry_sha256": "b0c083b2c1e182ee7acb9e87a781263ccd4a8eb8ceff1b6e9c903a5f15470b80",
+      "stream": "research",
+      "areas": [
+        "research-standards"
       ],
       "related_streams": [
         "research"
