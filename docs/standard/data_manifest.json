@@ -650,6 +650,18 @@
       "note": "Author's permission 2026-12-09 ('Approve both'). PDF 469,535 bytes, sha256 8ce87b84b6066dcf8969758395043b266332e4c82d21353c7a3a3e9be707314b, kept outside the repo. Read in full (SEEN_FULL). The mu drift uses an external bound on X_q = m_q/Lambda_QCD (Guena et al. 2012)."
     },
     {
+      "data_id": "LANGE2021_CLOCK_ALPHA_DRIFT",
+      "description": "Atomic-clock limit on the present drift of alpha from the 171Yb+ E3/E2 frequency ratio (alpha only, sensitivity -6.95), 2010-2019; hand-copied excerpt",
+      "source": "Lange et al. 2021, PRL 126, 011102 (arXiv 2010.06620v2), Eq. 2, text and Table II",
+      "doi_or_url": "https://arxiv.org/abs/2010.06620",
+      "retrieved": "2026-12-10",
+      "path": "docs/data/external/atomic/varying_mu/lange2021_alpha_excerpt.txt",
+      "sha256": "5428e9e63009f9ee4ac64b381dd845a60364e66e6a2a7bf94ae57923942ffc2d",
+      "license": "Short excerpts of a public paper for one comparison; cite Lange et al. 2021",
+      "visibility": "PUBLIC",
+      "note": "From the same PDF as LANGE2021_CLOCK_MU_DRIFT (downloaded with the author's permission 2026-12-09, sha256 8ce87b84b6066dcf8969758395043b266332e4c82d21353c7a3a3e9be707314b, kept outside the repo; read in full, SEEN_FULL). The E3/E2 ratio does not depend on mu or X_q."
+    },
+    {
       "data_id": "SIGMA_TERMS_2015_2024",
       "description": "Nucleon sigma terms: pion-nucleon sigma term from Roy-Steiner scattering analysis and FLAG 2024 lattice averages of sigma_piN and sigma_s; hand-copied excerpt",
       "source": "Hoferichter et al. 2015, PRL 115, 092301 (arXiv 1506.04142v2), eqs. 21, 23 and 24; FLAG Review 2024 (arXiv 2411.04268v3), eqs. 444-447",
