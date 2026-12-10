@@ -61,3 +61,15 @@ def test_mu_charge_sign_flips_from_old_lane():
         q = npc.mu_ratio_charge(npc.nucleon_charge(sig))
         assert -0.74 < q < -0.68
     assert npc.mu_ratio_charge(1.0, 0.0) == 1.0
+
+
+def test_published_sigma_sets():
+    """External comparison with a published number: Hoferichter et al. 2015 eq. 24 give 2/9 + (7/9) sum f = 0.305(9);
+    the same inputs (sigma_piN 59.1, sigma_s 41.0 -> sum f = 100.1/m_N) reproduce it within its error, and all three
+    published sets agree to 0.013."""
+    r = npc.report()
+    q = [r[k]["Q_N"] for k in npc.SIGMA_SETS]
+    assert abs(r["scattering_2015_with_flag_s_2p1p1"]["Q_N"] - 0.305) < 0.009
+    assert max(q) - min(q) < 0.015
+    for k in npc.SIGMA_SETS:
+        assert -0.71 < r[k]["mu_charge"] < -0.69

@@ -648,6 +648,18 @@
       "license": "Short excerpts of a public paper for one comparison; cite Lange et al. 2021",
       "visibility": "PUBLIC",
       "note": "Author's permission 2026-12-09 ('Approve both'). PDF 469,535 bytes, sha256 8ce87b84b6066dcf8969758395043b266332e4c82d21353c7a3a3e9be707314b, kept outside the repo. Read in full (SEEN_FULL). The mu drift uses an external bound on X_q = m_q/Lambda_QCD (Guena et al. 2012)."
+    },
+    {
+      "data_id": "SIGMA_TERMS_2015_2024",
+      "description": "Nucleon sigma terms: pion-nucleon sigma term from Roy-Steiner scattering analysis and FLAG 2024 lattice averages of sigma_piN and sigma_s; hand-copied excerpt",
+      "source": "Hoferichter et al. 2015, PRL 115, 092301 (arXiv 1506.04142v2), eqs. 21 and 24; FLAG Review 2024 (arXiv 2411.04268v3), eqs. 444-447",
+      "doi_or_url": "https://arxiv.org/abs/1506.04142 ; https://arxiv.org/abs/2411.04268",
+      "retrieved": "2026-12-10",
+      "path": "docs/data/external/qcd/sigma_terms/sigma_terms_excerpt.txt",
+      "sha256": "a5f3f2c3d0de289fe03934c511c647d9e611f708d4d66fad98b4b124452d1d99",
+      "license": "Short excerpts of public papers for one derived number; cite Hoferichter et al. 2015 and FLAG 2024",
+      "visibility": "PUBLIC",
+      "note": "Author's permission 2026-12-10 ('Yes, download both'). PDFs kept outside the repo: 1506.04142 186,087 bytes sha256 c397058d30ca900f20c1ee471e8d6e80341732c0e6c91415e487a41741526509; 2411.04268 9,756,051 bytes sha256 6252842558fba7e072db4d61e682b0678f7fe9582734f8860dc7858651e5bc6d. Used as inputs to the nucleon psi charge (wave NP1), not to fit or test any claim."
     }
   ]
 }

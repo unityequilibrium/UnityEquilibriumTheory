@@ -9,7 +9,7 @@
   },
   "question": "In route B, what fraction of the nucleon mass does psi reach?",
   "output": {
-    "quantity": "Lambda_3 heavy-quark matching, d ln Lambda_3 / d ln m_Q, SVZ heavy sigma terms, nucleon psi charge Q_N, mu = m_p/m_e psi charge",
+    "quantity": "Lambda_3 heavy-quark matching, d ln Lambda_3 / d ln m_Q, SVZ heavy sigma terms, nucleon psi charge Q_N with published sigma terms, mu = m_p/m_e psi charge",
     "unit": "natural",
     "domain": "declared formal domain of the code",
     "accuracy": "exact or as asserted by the listed physics tests",
@@ -117,14 +117,14 @@
       "path": "core/03_lanes/scalar_tensor/uet_nucleon_psi_charge.py",
       "kind": "working_file",
       "role": "code",
-      "sha256": "467ac733bea1055e50ffd34369841a2c5e4bef36e51796fa9a19cd1a90cb5076",
+      "sha256": "6e6103232a7c2cfb2400a331e63177fde8ea1dd8b68e888edf6afcf5256dd981",
       "availability": "REQUIRED"
     },
     {
       "path": "core/05_tests/physics/test_nucleon_psi_charge.py",
       "kind": "working_file",
       "role": "code",
-      "sha256": "f00bf6a9c7aa43fff3ea56305bc97c5280369eb7d48f791a40862f47fe4c1202",
+      "sha256": "b68967579c26a3a6058d4e86fb14c76dfd79d6f2bed87b81e66ab42b4d93c930",
       "availability": "REQUIRED"
     }
   ],

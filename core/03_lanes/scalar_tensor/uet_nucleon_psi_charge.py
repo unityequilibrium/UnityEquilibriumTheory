@@ -17,8 +17,10 @@ Lambda_3 depends on where c, b and t drop out of the running, so it moves when t
 3. Hence Q_N = 2/9 + (7/9) sigma_light / m_N with sigma_light = sigma_piN + sigma_s. The electron has Q_e = 1.
    Limits: sigma_light -> 0 gives 2/9; sigma_light -> m_N gives 1.
 4. sigma_light is NOT fixed by the action: it is measured (pion-nucleon scattering) or computed (lattice QCD), and the
-   two disagree (about 40 against 60 MeV for sigma_piN [recall]). Until published values are taken in, Q_N is reported as a
-   function; the recalled range sigma_light/m_N = 0.06-0.12 gives Q_N = 0.27-0.31 [recall, not a result].
+   two disagree. Published inputs (data SIGMA_TERMS_2015_2024): scattering sigma_piN = 59.1(3.5) (Hoferichter et al. 2015);
+   FLAG 2024 sigma_piN = 60.9(6.5) (Nf=2+1+1) or 42.2(2.4) (Nf=2+1), sigma_s = 41.0(8.8) or 44.9(6.4). The three sets give
+   Q_N = 0.305, 0.307, 0.294; the sigma dispute moves Q_N by about 0.013. Hoferichter et al. eq. 24 quote the same
+   combination 2/9 + (7/9)(f_u + f_d + f_s) = 0.305(9) (a published second route).
 Not included: two-loop running, isospin (proton vs neutron), electromagnetic and nuclear binding (NP2).
 
 Consequence (AI): in route B psi reaches about 30%, not all, of the nucleon mass, and all of the electron mass. The old
@@ -90,10 +92,25 @@ def mu_ratio_charge(q_n, q_e=1.0):
     return q_n - q_e
 
 
+# Published sigma terms in MeV, (value, error), data SIGMA_TERMS_2015_2024
+SIGMA_SETS = {
+    "scattering_2015_with_flag_s_2p1p1": ((59.1, 3.5), (41.0, 8.8)),
+    "flag_2024_2p1p1": ((60.9, 6.5), (41.0, 8.8)),
+    "flag_2024_2p1": ((42.2, 2.4), (44.9, 6.4)),
+}
+
+
+def charge_with_error(sigma_pin, sigma_s, m_n=M_NUCLEON_MEV):
+    (a, da), (b, db) = sigma_pin, sigma_s
+    return nucleon_charge(a + b, m_n), 7.0 / 9.0 * (da * da + db * db) ** 0.5 / m_n
+
+
 def report() -> dict:
-    lo, hi = 0.06 * M_NUCLEON_MEV, 0.12 * M_NUCLEON_MEV  # recalled range, not a result
-    return {"Q_N_sigma0": nucleon_charge(0.0), "Q_N_range_recall": (nucleon_charge(lo), nucleon_charge(hi)),
-            "mu_charge_range": (mu_ratio_charge(nucleon_charge(hi)), mu_ratio_charge(nucleon_charge(lo)))}
+    out = {"Q_N_sigma0": nucleon_charge(0.0)}
+    for k, (spn, ss) in SIGMA_SETS.items():
+        q, dq = charge_with_error(spn, ss)
+        out[k] = {"Q_N": q, "dQ_N": dq, "mu_charge": mu_ratio_charge(q)}
+    return out
 
 
 if __name__ == "__main__":  # pragma: no cover
