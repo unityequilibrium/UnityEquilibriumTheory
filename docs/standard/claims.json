@@ -1520,6 +1520,20 @@
       "note": "Core matter sector, wave NP3. T050 stays L2 for its stated lane; route-B numbers not yet compared with methanol or clock data (would need a new Test Card). Not UET-distinct."
     },
     {
+      "claim_id": "C_T051_ROUTE_B_MICROSCOPE_G_C",
+      "statement": "In route B, MICROSCOPE's eta(Ti, Pt) limits the psi coupling g_c through the route-B material charges (eta <= 0 for g_c^2 >= 0), as a function of lambda = 1/m_psi.",
+      "level": "L0_SPECULATIVE",
+      "evidence": [],
+      "note": "Draft Test Card T051 (CONSTRAINT); brief core/PROPOSAL_T051_T052_ROUTE_B_2026-12-10.md. Built on C_MATERIAL_PSI_CHARGE. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_T052_ROUTE_B_MU_DRIFT",
+      "statement": "In route B, one psi as both T040's dark energy and the matter coupling, with g_c at the T051 bound, keeps m_p/m_e within the methanol (z = 0.886) and atomic-clock data.",
+      "level": "L0_SPECULATIVE",
+      "evidence": [],
+      "note": "Draft Test Card T052 (CONSTRAINT, consistency check); expected FAIL disclosed in the brief (methanol pull about +3.6 sigma). Built on C_MU_ROUTE_B. g_c at its bound is an AI choice against the author's lean. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PSI_FUTURE_CEILING",
       "statement": "Run into the future with its own equations, UET's thawing psi (wave C1, the T040 grid allowed today) rolls to the bottom of its potential and leaves rho* as Lambda, so the future becomes Lambda without a chosen rate; under the author's horizon ceiling the area never falls, all 200 runs pass if psi's energy is not counted with the vacuum, and 93 of 200 pass if it is: an overdamped psi (m below 1.5 H_inf = 1.255 H0) overfills for ever after and a large displacement overfills today (T040's best point 1.013).",
       "level": "L1_CONSISTENT",

@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-10 - Route-B Test Cards drafted: T051 (MICROSCOPE), T052 (m_p/m_e)
+
+- Brief `core/PROPOSAL_T051_T052_ROUTE_B_2026-12-10.md`; cards DRAFT; scripts refuse to run before approval; L0 claims C_T051_ROUTE_B_MICROSCOPE_G_C, C_T052_ROUTE_B_MU_DRIFT.
+- Same data and criteria as T016 and T050; only the route-B physics changes.
+- Disclosed forecast: T051 PASS (g_c about 1.65 times T016's); T052 expected FAIL (methanol about +3.6 sigma, from the sign flip).
+- Next: author approves, changes or rejects the cards.
+
 ## 2026-12-10 - Wave NP3: m_p/m_e in route B (C_MU_ROUTE_B, L1)
 
 - Code `core/03_lanes/scalar_tensor/uet_mu_route_b.py`, 43 physics tests (ad7efefcb).

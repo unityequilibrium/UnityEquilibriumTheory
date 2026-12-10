@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1043. Counts describe records, not accomplishments.
+Indexed entries: 1044. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-10 | [Core: route-B Test Cards T051 and T052 drafted](2026/2026-12-10.md#core-route-b-test-cards-t051-and-t052-drafted) (L256) | research-standards | explicit_stream_and_area |
 | 2026-12-10 | [Core: wave NP3, m_p/m_e in route B (L1)](2026/2026-12-10.md#core-wave-np3-m_pm_e-in-route-b-l1) (L245) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Core: wave NP2 inputs, published binding sensitivity (Damour-Donoghue 2010)](2026/2026-12-10.md#core-wave-np2-inputs-published-binding-sensitivity-damour-donoghue-2010) (L234) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Core: wave NP2, material psi charges in route B (L1)](2026/2026-12-10.md#core-wave-np2-material-psi-charges-in-route-b-l1) (L223) | research-core | explicit_stream_and_area |

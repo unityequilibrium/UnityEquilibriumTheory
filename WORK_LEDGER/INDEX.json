@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1296,
+    "entries": 1297,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1043,
+      "research": 1044,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "6a70dfb468001df3ca7001b4f3693e8408427c852bb0edb77601db1ac5046158",
-      "entries": 23
+      "sha256": "604030ffff04a5b3f2eb7a90d56878cdfd654887e7fe13b68e4148d6fd79dff9",
+      "entries": 24
     },
     {
       "path": "2026-08-14.md",
@@ -26411,12 +26411,32 @@
       "source": "2026/2026-12-10.md",
       "anchor": "core-wave-np3-m_pm_e-in-route-b-l1",
       "start_line": 245,
-      "end_line": 254,
+      "end_line": 255,
       "title": "Core: wave NP3, m_p/m_e in route B (L1)",
-      "entry_sha256": "47b719a39ba25e345729a9faac8ffab0e38377777da750ce37120ed355b41f15",
+      "entry_sha256": "5fea336ce24dc77236a2514610138d9d10f0a21c26559541961bcc42c3df739a",
       "stream": "research",
       "areas": [
         "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-route-b-test-cards-t051-and-t052-drafted",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-route-b-test-cards-t051-and-t052-drafted",
+      "start_line": 256,
+      "end_line": 265,
+      "title": "Core: route-B Test Cards T051 and T052 drafted",
+      "entry_sha256": "3612e948bec84bd75f16b2f25d6f6ffacd6b81a55ceb859f0f0cfc0b50fce283",
+      "stream": "research",
+      "areas": [
+        "research-standards"
       ],
       "related_streams": [
         "research"

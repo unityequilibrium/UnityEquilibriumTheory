@@ -1,0 +1,43 @@
+{
+  "schema": "uet-test-card-v2",
+  "status": "DRAFT",
+  "theory_card": {
+    "card_id": "UET_PARENT",
+    "version": 1
+  },
+  "test_kind": "CONSTRAINT",
+  "drafted_by": "claude",
+  "test_id": "T051",
+  "claim_id": "C_T051_ROUTE_B_MICROSCOPE_G_C",
+  "hypothesis": "In route B (Theory Card 1b) psi couples to each body with charge per unit mass Q from wave NP2 (sigma terms, Damour-Donoghue binding sensitivity, alpha threshold running), giving eta(TA6V, PtRh10) = alpha Q_E (Q_TA6V - Q_PtRh10) Phi with Q_TA6V - Q_PtRh10 < 0, so eta <= 0 for alpha >= 0. MICROSCOPE's measured eta then limits alpha, hence g_c, as a function of lambda = 1/m_psi.",
+  "observable": {
+    "quantity": "upper bound alpha_max and g_c_max on psi in route B at lambda = 1e5, 1e6, 7e6, 1.922e8 and 1e12 m",
+    "unit": "alpha dimensionless, g_c and m_psi in eV",
+    "domain": "MICROSCOPE orbit (altitude 710 km), Earth as a uniform sphere, test masses TA6V and PtRh10"
+  },
+  "data_sources": [
+    {
+      "data_id": "MICROSCOPE22_ETA_COMPOSITION",
+      "role": "COMPARISON",
+      "exposure": "SEEN_FULL"
+    }
+  ],
+  "prediction_method": {
+    "script": "core/03_lanes/scalar_tensor/t051_route_b_microscope.py",
+    "description": "Q per element from uet_material_psi_charge.element_q_dd, mass-fraction weighted per alloy, Q_E = Q(TA6V); eta_allowed_min = eta_obs - 2 sqrt(stat^2 + syst^2); alpha_max = |eta_allowed_min| / (Q_E |dQ_weak| Phi), dQ_weak with the binding term at 1 - 0.10/0.35 of its central value (conservative); central-dQ bound reported; g_c_max = 5.1198e-10 eV sqrt(alpha_max)."
+  },
+  "free_parameters": [
+    "g_c",
+    "m_psi"
+  ],
+  "fixed_parameters": [
+    "route B charges from waves NP1-NP2 (author's route B; gauge couplings held at a high scale is an AI reading)",
+    "binding sensitivity Damour-Donoghue 2010 eq. 58 (AI_FROM_FIELD), weak end of its 29 percent error for the bound",
+    "alpha = g_c^2/(2 kappa m_N^4) with m_chi = m_N, as in T005 and T016 (AI choice)",
+    "Earth: uniform sphere, R = 6.371e6 m, Q_E = Q(TA6V) (AI approximation)",
+    "MICROSCOPE eta(Ti,Pt) = (-1.5 +- 2.3 stat +- 1.5 syst)e-15, combined in quadrature, one-sided 2 sigma on the negative side because route B gives eta <= 0"
+  ],
+  "pass_criterion": "PASS if alpha_max is positive and finite at every listed lambda (g_c = 0 admissible); the Result reports alpha_max, g_c_max, the central-dQ alpha_max and m_psi at each lambda.",
+  "fail_criterion": "FAIL only if eta_obs - 2 sigma > 0 (the data require eta > 0, which route B cannot give for TA6V-PtRh10). INCONCLUSIVE if the composition rows disagree with CIAAW or the instrument papers by more than 20 percent in dQ.",
+  "note": "Brief: core/PROPOSAL_T051_T052_ROUTE_B_2026-12-10.md. Not blind: the MICROSCOPE values were read for T016. Hand estimate while drafting: alpha_max about 1.4e-11 and g_c_max about 1.9e-15 eV for lambda >= 1e8 m, about 1.65 times T016's g_c. Route-B successor of T016, which stays true for the nucleon-number lane. Not UET-distinct: any dilaton with these charges gives the same bound."
+}
