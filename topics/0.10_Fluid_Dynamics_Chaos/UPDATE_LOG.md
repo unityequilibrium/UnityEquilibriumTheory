@@ -69,3 +69,10 @@
 - eta = 5 sqrt(m k T)/(128 sqrt(pi) a^2) for k a << 1; unitary 15 (m k T)^(3/2)/(128 sqrt(pi) hbar^2) above; hard spheres reproduced.
 - Helium: 1.4e-6 Pa s at 4.2 K; 8.6e-4 Pa s at 300 K, about 40x the measured 2e-5 [recall]: the action lacks the atoms' size.
 - Cold s-wave gases only. Not UET-distinct. Next: H7 needs puff lifetime data (download asks first).
+
+## 2026-12-10 - Wave H7: pipe transition as births and deaths of puff stores (C_PUFF_STORE_TRANSITION, L1)
+
+- Code `uet_puff_ledger.py`, 74 physics tests (6ea048089); Avila 2011 PDF downloaded with permission, kept outside the repo.
+- Published split and decay fits cross at Re 2036.7 (paper 2040 +- 10); contact-process threshold +8; one line dies with min(1, d/b).
+- Laminar 64/Re from the H2 ledger; at the crossing a turbulent pipe burns about 1.5x for the same flux. Legacy Re_c numerology dropped.
+- Rates are the field's, not derived. Not UET-distinct. Design waves H1-H7 done; H8 out of scope.

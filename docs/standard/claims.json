@@ -811,6 +811,15 @@
       "note": "Topic 0.10, wave H6. Structure only; T015 (chi = He-4 atom, tree level) stays FAILED and is not rescued. Not UET-distinct (Landau two-fluid, Son 2002)."
     },
     {
+      "claim_id": "C_PUFF_STORE_TRANSITION",
+      "statement": "Read as stores that are born (puff splitting) and die (relaminarisation), the published pipe-flow rates make turbulent stores persist above Re about 2040, the 1D contact-process threshold moves this by under 10, and at that point a turbulent pipe burns about 1.5 times the laminar power for the same flux; the rates themselves come from experiment and simulation, not from the action.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_H7_PUFF_LEDGER"
+      ],
+      "note": "Topic 0.10, wave H7. Uses Avila et al. 2011 fits as given; legacy Re_c numerology dropped. Not UET-distinct."
+    },
+    {
       "claim_id": "C_L3_OPENNESS_LAYER3",
       "statement": "The openness ceiling of D13 composes with the layer-3 pool equation of L3-2: with the drawn work filling the pool, S = eta K (sqrt T_h - sqrt T_c)^2 / e, the steady pool is linear in openness, the two persistence thresholds are one condition (T_c sigma_d = e delta R*_min / eta), a structure survives ln(R_ss/R*_i)/delta after the system closes and appears -ln(1 - R*_i/R_ss)/delta after it opens.",
       "level": "FAILED",

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1284,
+    "entries": 1285,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1031,
+      "research": 1032,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "8f6452d718d93ab4b8af8a5a2935be0a03de8d1b8d788abc9b3e1fe5599cb811",
-      "entries": 11
+      "sha256": "fe6efd450f62bf5d6355f896c4aaa0b26e3b0678e42ebe3390bebdb77ccf64f8",
+      "entries": 12
     },
     {
       "path": "2026-08-14.md",
@@ -26171,9 +26171,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "topic-010-author-choice-chi--gas-atom-wave-h3-gas-viscosity-l1",
       "start_line": 113,
-      "end_line": 122,
+      "end_line": 123,
       "title": "Topic 0.10: author choice chi = gas atom; wave H3, gas viscosity (L1)",
-      "entry_sha256": "9319c7614ff56227f1579e4a8cfd9a9e32cd9c6af179608bbfb760018d59aa67",
+      "entry_sha256": "d63af1c1630a17678ef7f4003659f5311724e1ce90d4a9226ec0aa2350ae7f06",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-010-wave-h7-pipe-transition-as-puff-births-and-deaths-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-010-wave-h7-pipe-transition-as-puff-births-and-deaths-l1",
+      "start_line": 124,
+      "end_line": 133,
+      "title": "Topic 0.10: wave H7, pipe transition as puff births and deaths (L1)",
+      "entry_sha256": "c3d804121a25fac154edd403bc9a3a736d28e6971e864f5dbad592956441df78",
       "stream": "research",
       "areas": [
         "research-core"

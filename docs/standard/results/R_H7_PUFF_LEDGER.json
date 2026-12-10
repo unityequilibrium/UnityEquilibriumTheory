@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_H7_PUFF_LEDGER",
+  "claim_id": "C_PUFF_STORE_TRANSITION",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "Re_crossing_of_published_fits",
+      "value": 2036.7,
+      "uncertainty": "paper states 2040 +- 10",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "Re_contact_process_threshold",
+      "value": 2044.8,
+      "uncertainty": "b/d = 3.298, 1D contact process [recall]",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "rate_ratio_10_above_crossing",
+      "value": 4.34,
+      "uncertainty": "paper: about 4",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "mean_time_at_crossing",
+      "value": 18300000.0,
+      "uncertainty": "advective units D/U",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "turbulent_over_laminar_burn_at_crossing",
+      "value": 1.5,
+      "uncertainty": "Blasius extrapolated below its fitted range",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics_tests",
+      "value": 74,
+      "uncertainty": "passed",
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_puff_ledger.py",
+    "commit": "6ea048089"
+  },
+  "artifacts": [],
+  "date": "2026-12-10",
+  "note": "Wave H7, topic 0.10. Author allowed the download of Avila et al. 2011 (Science 333, 192), PDF 807,694 bytes, sha256 060f9b94572e89b6de7e2163ec1eea1180b22b0652824cbb1be325b1a0408874, kept outside the repo, read in full. Only the two published superexponential fits are used (split tau = exp(exp(-0.003115 Re + 9.161)), decay tau = exp(exp(0.005556 Re - 8.499))); they come from experiment and Navier-Stokes simulation and are not derived from the parent action. Read as layer-3 stores: births outweigh deaths above Re 2036.7, a single puff line dies with probability min(1, d/b) (gambler's ruin, checked by Monte Carlo), the spatial contact-process threshold moves the point by 8, and the laminar friction 64/Re follows from the H2 ledger, so at the crossing a turbulent pipe burns about 1.5 times more for the same flux. Replaces the legacy Re_c = 360 x 2 pi x beta numerology, which is dropped. Nearest theory: Avila et al. 2011; directed percolation (Hinrichsen 2000). Not UET-distinct; UET adds a common language, not a number."
+}

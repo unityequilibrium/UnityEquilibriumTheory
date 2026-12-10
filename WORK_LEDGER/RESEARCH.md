@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1031. Counts describe records, not accomplishments.
+Indexed entries: 1032. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-10 | [Topic 0.10: wave H7, pipe transition as puff births and deaths (L1)](2026/2026-12-10.md#topic-010-wave-h7-pipe-transition-as-puff-births-and-deaths-l1) (L124) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Topic 0.10: author choice chi = gas atom; wave H3, gas viscosity (L1)](2026/2026-12-10.md#topic-010-author-choice-chi--gas-atom-wave-h3-gas-viscosity-l1) (L113) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Topic 0.10: wave H6, superfluid from the O(2) sector (L1)](2026/2026-12-10.md#topic-010-wave-h6-superfluid-from-the-o2-sector-l1) (L102) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Topic 0.10: wave H5, chaos as new state values and their cost (L1)](2026/2026-12-10.md#topic-010-wave-h5-chaos-as-new-state-values-and-their-cost-l1) (L91) | research-core | explicit_stream_and_area |
