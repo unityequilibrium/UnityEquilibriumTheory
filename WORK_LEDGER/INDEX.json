@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1283,
+    "entries": 1284,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1030,
+      "research": 1031,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "ca38c6ee79349ac8759d64c27b3b23e3937c1416073ba3fc3cbea38b535edcff",
-      "entries": 10
+      "sha256": "8f6452d718d93ab4b8af8a5a2935be0a03de8d1b8d788abc9b3e1fe5599cb811",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -26151,9 +26151,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "topic-010-wave-h6-superfluid-from-the-o2-sector-l1",
       "start_line": 102,
-      "end_line": 111,
+      "end_line": 112,
       "title": "Topic 0.10: wave H6, superfluid from the O(2) sector (L1)",
-      "entry_sha256": "0c183bb840dd8bbf5adb53d98a582dfc616eb01853f52c8a22c91601626a5ff7",
+      "entry_sha256": "c296d378ebf29a9569f4bf8fb34dc2007554bf755369a7762f54fcc10e7cc4d0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-010-author-choice-chi--gas-atom-wave-h3-gas-viscosity-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-010-author-choice-chi--gas-atom-wave-h3-gas-viscosity-l1",
+      "start_line": 113,
+      "end_line": 122,
+      "title": "Topic 0.10: author choice chi = gas atom; wave H3, gas viscosity (L1)",
+      "entry_sha256": "9319c7614ff56227f1579e4a8cfd9a9e32cd9c6af179608bbfb760018d59aa67",
       "stream": "research",
       "areas": [
         "research-core"

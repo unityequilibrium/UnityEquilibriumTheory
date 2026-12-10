@@ -775,6 +775,15 @@
       "note": "Topic 0.10, wave H2. Layer-2 burn (C_B7) in a real flow; author's 'behaviour = energy through'. Not UET-distinct (Hagen-Poiseuille, Szymanski, Helmholtz)."
     },
     {
+      "claim_id": "C_GAS_VISCOSITY_CONTACT",
+      "statement": "With chi the atom of a dilute gas, the action's contact self-interaction gives the viscosity eta = 5 sqrt(m k T)/(128 sqrt(pi) a^2) for k a << 1, rising to the unitary 15 (m k T)^(3/2)/(128 sqrt(pi) hbar^2); this fits cold s-wave gases only, since for helium at 300 K it is about 40 times the measured value: ordinary gases need a finite-range chi-chi force the action does not have.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_H3_GAS_VISCOSITY"
+      ],
+      "note": "Topic 0.10, wave H3; author choice chi = gas atom (2026-12-10). Room-temperature comparison is recalled, not confronted. Not UET-distinct."
+    },
+    {
       "claim_id": "C_CASCADE_THROUGHPUT",
       "statement": "In a turbulent cascade (Sabra shell model) the energy throughput is set by the stirring and flows unchanged through every inertial scale; viscosity only chooses where it is burned: a 100-fold drop in viscosity changes the throughput by a factor 0.57 (laminar flow: 0.01) and moves the burn 5 shells smaller, as Kolmogorov 1941 says.",
       "level": "L1_CONSISTENT",

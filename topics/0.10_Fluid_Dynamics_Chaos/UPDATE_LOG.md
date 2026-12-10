@@ -62,3 +62,10 @@
 - Goldstone ripple = sound by two routes; Landau critical speed = c_s (no rotons at tree level); second sound c/sqrt(3) at low T.
 - psi pushes the superflow with the H1 force. No He-4 numbers: T015 stays FAILED and is not rescued.
 - Not UET-distinct. Next: H3 and H7 need the author's choice of what chi is.
+
+## 2026-12-10 - Author choice chi = gas atom; wave H3: gas viscosity from the contact term (C_GAS_VISCOSITY_CONTACT, L1)
+
+- Author chose chi = gas atom (row in core/AUTHOR_PROPOSITION.md section 4). Code `uet_gas_viscosity.py`, 83 physics tests (5b2006557).
+- eta = 5 sqrt(m k T)/(128 sqrt(pi) a^2) for k a << 1; unitary 15 (m k T)^(3/2)/(128 sqrt(pi) hbar^2) above; hard spheres reproduced.
+- Helium: 1.4e-6 Pa s at 4.2 K; 8.6e-4 Pa s at 300 K, about 40x the measured 2e-5 [recall]: the action lacks the atoms' size.
+- Cold s-wave gases only. Not UET-distinct. Next: H7 needs puff lifetime data (download asks first).
