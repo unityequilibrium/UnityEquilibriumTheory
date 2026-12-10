@@ -793,6 +793,15 @@
       "note": "Topic 0.10, wave H5. AI reading of the author's 'chaos = information accumulating' with 'information = state values that changed'. Ruelle 1982 scaling, O(1) prefactor unknown. Not UET-distinct."
     },
     {
+      "claim_id": "C_SUPERFLUID_FROM_O2",
+      "statement": "When the parent action's O(2) matter condenses, symmetry alone makes its Goldstone ripple the fluid's sound (two routes agree), keeps the superflow stable below that speed (no rotons at tree level), gives a phonon normal fluid with second sound c/sqrt(3) at low temperature, and psi pushes the superflow with the same force as the H1 fluid; the equation of state of a real superfluid is not fixed by the action.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_H6_SUPERFLUID_O2"
+      ],
+      "note": "Topic 0.10, wave H6. Structure only; T015 (chi = He-4 atom, tree level) stays FAILED and is not rescued. Not UET-distinct (Landau two-fluid, Son 2002)."
+    },
+    {
       "claim_id": "C_L3_OPENNESS_LAYER3",
       "statement": "The openness ceiling of D13 composes with the layer-3 pool equation of L3-2: with the drawn work filling the pool, S = eta K (sqrt T_h - sqrt T_c)^2 / e, the steady pool is linear in openness, the two persistence thresholds are one condition (T_c sigma_d = e delta R*_min / eta), a structure survives ln(R_ss/R*_i)/delta after the system closes and appears -ln(1 - R*_i/R_ss)/delta after it opens.",
       "level": "FAILED",

@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_H6_SUPERFLUID_O2",
+  "claim_id": "C_SUPERFLUID_FROM_O2",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "goldstone_vs_eft_sound",
+      "value": 0.0,
+      "uncertainty": "rel 1e-7 at 20 random (mu, m, lam)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "cs2_high_density_limit",
+      "value": 0.3333,
+      "uncertainty": "mu >> m",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "landau_vc_over_cs",
+      "value": 1.0,
+      "uncertainty": "rel 1e-6; no rotons at tree level",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "second_sound_over_c_low_T",
+      "value": 0.5774,
+      "uncertainty": "1/sqrt(3), Landau with phonon normal fluid",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "phonon_entropy_correction_order",
+      "value": 2,
+      "uncertainty": "full branch vs linear phonons, T^2",
+      "unit": "order"
+    },
+    {
+      "name": "physics_tests",
+      "value": 113,
+      "uncertainty": "passed",
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_superfluid_o2.py",
+    "commit": "9cdc19ce9"
+  },
+  "artifacts": [],
+  "date": "2026-12-10",
+  "note": "Wave H6, topic 0.10; rewrites the legacy CORE_O2 two-fluid notes on the current parent action. When chi condenses, the O(2) symmetry fixes the structure: the Goldstone ripple is the fluid's sound (fluctuation slope equals Son's n/(mu dn/dmu); c_s^2 = (mu^2 - m^2)/(3 mu^2 - m^2) at tree level), the radial mode has gap 2 lam rho0^2 + 4 mu^2, the superflow is stable below c_s (Landau critical speed = c_s: the branch bends upward, no rotons), and at low T a phonon normal fluid gives Landau's second sound c/sqrt(3). psi pushes the superflow with the H1 force, (1/2) g_c rho0^2 grad psi. A first numerical pass seemed to show v_c slightly below c_s; that was round-off in the small root and was fixed before the tests. No He-4 numbers: T015 FAILED for chi = He-4 atom at tree level, and the rescue rule forbids using this wave to recover it; real He II (rotons, v_c about 60 m/s) needs the measured equation of state. Nearest theory: Landau two-fluid hydrodynamics, Son 2002. Not UET-distinct."
+}

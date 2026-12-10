@@ -55,3 +55,10 @@
 - Cascade: lambda tau_K about 0.02. 3D (Ruelle): one nat per Kolmogorov cell per Kolmogorov time, 2.7e9 nats/s/kg in air.
 - Burn / least wiping = smallest eddy energy / k_B T: about 1e8 (air 9e7, water 4e7). Laminar flow burns with no new information.
 - AI reading of the author's picture; not UET-distinct. Next: H6 (superfluid from O(2) symmetry), or H3/H7 after the chi choice.
+
+## 2026-12-10 - Wave H6: superfluid from the O(2) sector (C_SUPERFLUID_FROM_O2, L1)
+
+- Code `core/03_lanes/open_system/uet_superfluid_o2.py`, 113 physics tests (9cdc19ce9); rewrites the legacy CORE_O2 notes.
+- Goldstone ripple = sound by two routes; Landau critical speed = c_s (no rotons at tree level); second sound c/sqrt(3) at low T.
+- psi pushes the superflow with the H1 force. No He-4 numbers: T015 stays FAILED and is not rescued.
+- Not UET-distinct. Next: H3 and H7 need the author's choice of what chi is.

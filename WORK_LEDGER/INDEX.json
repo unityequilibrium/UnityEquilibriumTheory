@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1282,
+    "entries": 1283,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1029,
+      "research": 1030,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "b28830a9a20b9d20c84c93dfc29bd7a8e018936c07bf9c65e4ea0627b0738cd6",
-      "entries": 9
+      "sha256": "ca38c6ee79349ac8759d64c27b3b23e3937c1416073ba3fc3cbea38b535edcff",
+      "entries": 10
     },
     {
       "path": "2026-08-14.md",
@@ -26131,9 +26131,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "topic-010-wave-h5-chaos-as-new-state-values-and-their-cost-l1",
       "start_line": 91,
-      "end_line": 100,
+      "end_line": 101,
       "title": "Topic 0.10: wave H5, chaos as new state values and their cost (L1)",
-      "entry_sha256": "528c487cfc0c3a50baec23bebcbcb667641c13beafe6fa90bda6b8204ee22232",
+      "entry_sha256": "7e51b5b2c44c037b49715ac2171629cb0294da9ca0f36584aa2ef75ad1322deb",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-010-wave-h6-superfluid-from-the-o2-sector-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-010-wave-h6-superfluid-from-the-o2-sector-l1",
+      "start_line": 102,
+      "end_line": 111,
+      "title": "Topic 0.10: wave H6, superfluid from the O(2) sector (L1)",
+      "entry_sha256": "0c183bb840dd8bbf5adb53d98a582dfc616eb01853f52c8a22c91601626a5ff7",
       "stream": "research",
       "areas": [
         "research-core"

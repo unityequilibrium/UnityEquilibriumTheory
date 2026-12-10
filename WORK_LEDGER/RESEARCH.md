@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1029. Counts describe records, not accomplishments.
+Indexed entries: 1030. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-10 | [Topic 0.10: wave H6, superfluid from the O(2) sector (L1)](2026/2026-12-10.md#topic-010-wave-h6-superfluid-from-the-o2-sector-l1) (L102) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Topic 0.10: wave H5, chaos as new state values and their cost (L1)](2026/2026-12-10.md#topic-010-wave-h5-chaos-as-new-state-values-and-their-cost-l1) (L91) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Topic 0.10: wave H4, the cascade as energy flowing through (L1)](2026/2026-12-10.md#topic-010-wave-h4-the-cascade-as-energy-flowing-through-l1) (L80) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Topic 0.10: wave H2, the pipe's energy ledger (L1)](2026/2026-12-10.md#topic-010-wave-h2-the-pipes-energy-ledger-l1) (L69) | research-core | explicit_stream_and_area |
