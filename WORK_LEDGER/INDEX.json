@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1293,
+    "entries": 1294,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1040,
+      "research": 1041,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "3a9f5c79302d25bd5bb34900129bcedf00220e0579157a0ac618cf21ec13bdf6",
-      "entries": 20
+      "sha256": "e7bb625e2d770aa873e0343d85cb233273282a076d1103a5c462cabebbb323ba",
+      "entries": 21
     },
     {
       "path": "2026-08-14.md",
@@ -26351,9 +26351,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "core-wave-np1-inputs-published-nucleon-sigma-terms",
       "start_line": 212,
-      "end_line": 221,
+      "end_line": 222,
       "title": "Core: wave NP1 inputs, published nucleon sigma terms",
-      "entry_sha256": "d2bf9d67084974728365417d0e1e655f9d387647df4d032aed3e4273ba122c1e",
+      "entry_sha256": "e524f4f55546b8fee6743631f2fd24ffa75edd5e84b0e64af911e10242c74265",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-wave-np2-material-psi-charges-in-route-b-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-wave-np2-material-psi-charges-in-route-b-l1",
+      "start_line": 223,
+      "end_line": 232,
+      "title": "Core: wave NP2, material psi charges in route B (L1)",
+      "entry_sha256": "24436c4906c83bfaba0e83cca73faad761e2aaa1e4a4eb4d81dbfa3bd7a76f1c",
       "stream": "research",
       "areas": [
         "research-core"

@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_NP2_MATERIAL_PSI_CHARGE",
+  "claim_id": "C_MATERIAL_PSI_CHARGE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "Q_proton",
+      "value": 0.3044,
+      "uncertainty": "from Hoferichter 2015 eq. 23 and FLAG 2024 sigma_s",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "Q_neutron",
+      "value": 0.3059,
+      "uncertainty": "same inputs",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "Q_TA6V_at_K_B_0",
+      "value": 0.3062,
+      "uncertainty": "Earth's charge taken equal to this (AI approximation, under 1e-3 relative)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "dQ_TA6V_minus_PtRh10_at_K_B_0",
+      "value": -7.8e-06,
+      "uncertainty": "about 1.3e-4 from a 3e-3 shift of the neutron f_u + f_d (input uncertainty)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "dQ_slope_in_K_B",
+      "value": -0.000572,
+      "uncertainty": "binding sensitivity K_B = d ln B/d ln m_q at fixed Lambda_3, not yet from a source",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "old_lane_d_eps",
+      "value": 0.000783,
+      "uncertainty": "T016 nucleon-number lane",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "alpha_bound_loosening_K_B_0",
+      "value": 327,
+      "uncertainty": "nominal; at least about 18 if the isospin piece takes its 1.3e-4 size",
+      "unit": "ratio"
+    },
+    {
+      "name": "physics_tests",
+      "value": 63,
+      "uncertainty": "passed",
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_material_psi_charge.py",
+    "commit": "84895b2a6"
+  },
+  "artifacts": [],
+  "date": "2026-12-10",
+  "note": "Wave NP2, core matter sector (route B, Theory Card 1b). Feynman-Hellmann for a whole atom: dM/d ln s = Z m_p Q_p + N m_n Q_n + Z m_e - B Q_B with Q_B = 2/9 + (7/9) K_B (any QCD energy Lambda_3 f(m_q/Lambda_3)). Binding energies come from the T016 atomic weights (Ti 8.70, Pt 7.93 MeV per nucleon). Every element carries Q = 0.306 per unit mass; TA6V and PtRh10 differ by -0.8e-5 at K_B = 0 because electrons, neutron excess and binding cancel, but the neutron-proton piece is uncertain by about 1.3e-4, and the binding sensitivity K_B (pion-mass dependence of nuclear binding, Damour and Donoghue 2010) is not taken in yet and adds -5.7e-4 K_B. Consequence: in route B the MICROSCOPE signal per g_c^2 is at least several times, and nominally 300 times, smaller than in the old nucleon-number lane, so the T016 bound read in route B is looser (alpha by 18 to 330, g_c by 4 to 18, pending K_B); the sign of the signal is not fixed either, so T016's one-sided bound does not carry over. T016 itself stays true for its stated lane. Same normalisation as the old lane (m_chi = m_N, AI choice). Not UET-distinct (dilaton charges)."
+}

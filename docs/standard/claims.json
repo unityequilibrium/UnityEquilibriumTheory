@@ -1502,6 +1502,15 @@
       "note": "Core matter sector, wave NP1. sigma terms from Hoferichter et al. 2015 and FLAG 2024 (data SIGMA_TERMS_2015_2024), inputs only. Old-lane records (T005, T016, T019, MR1, C_MU_DRIFT_ONE_PSI) stay true for their stated lane and await re-reading (NP2, NP3). Not UET-distinct (Damour-Donoghue dilaton charges)."
     },
     {
+      "claim_id": "C_MATERIAL_PSI_CHARGE",
+      "statement": "In route B every element carries psi charge about 0.306 per unit mass; between titanium and platinum alloys the electron, neutron-proton and nuclear-binding pieces nearly cancel (difference -0.8e-5, input uncertainty about 1.3e-4), so the equivalence-principle signal is set mainly by the quark-mass sensitivity of nuclear binding K_B (difference -5.7e-4 K_B) and is several to 300 times smaller per g_c^2 than in the old nucleon-number lane.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_NP2_MATERIAL_PSI_CHARGE"
+      ],
+      "note": "Core matter sector, wave NP2. K_B not yet taken from a source (Damour-Donoghue 2010). T016, T019 stay true for their lane; their route-B reading is looser and of open sign. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PSI_FUTURE_CEILING",
       "statement": "Run into the future with its own equations, UET's thawing psi (wave C1, the T040 grid allowed today) rolls to the bottom of its potential and leaves rho* as Lambda, so the future becomes Lambda without a chosen rate; under the author's horizon ceiling the area never falls, all 200 runs pass if psi's energy is not counted with the vacuum, and 93 of 200 pass if it is: an overdamped psi (m below 1.5 H_inf = 1.255 H0) overfills for ever after and a large displacement overfills today (T040's best point 1.013).",
       "level": "L1_CONSISTENT",

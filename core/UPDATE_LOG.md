@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-10 - Wave NP2: material psi charges in route B (C_MATERIAL_PSI_CHARGE, L1)
+
+- Code `core/03_lanes/scalar_tensor/uet_material_psi_charge.py`, 63 physics tests (84895b2a6); T016 composition rows reused.
+- Q per mass 0.306 for every element. TA6V - PtRh10: -0.8e-5 at K_B = 0 (pieces cancel; isospin input uncertainty 1.3e-4), slope -5.7e-4 K_B.
+- Old lane: 7.8e-4. Route-B reading of T016 is looser (alpha 18-330x) and of open sign; T016 stays true for its lane.
+- Next: K_B from Damour-Donoghue 2010 (ask before download); NP3 (mu).
+
 ## 2026-12-10 - Wave NP1 inputs: published sigma terms (C_NUCLEON_PSI_CHARGE, L1)
 
 - Data SIGMA_TERMS_2015_2024 (Hoferichter 2015; FLAG 2024), excerpt registered; code c9e56f6bc, 54 physics tests.
