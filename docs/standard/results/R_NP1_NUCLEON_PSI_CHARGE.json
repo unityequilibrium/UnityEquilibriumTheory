@@ -1,0 +1,46 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_NP1_NUCLEON_PSI_CHARGE",
+  "claim_id": "C_NUCLEON_PSI_CHARGE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "dlnLambda3_dln_s_all_heavy",
+      "value": 0.2222,
+      "uncertainty": "2/9, one loop; numeric running rel 1e-6",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "Q_N_formula",
+      "value": "2/9 + (7/9) sigma_light/m_N",
+      "uncertainty": "exact at one loop and leading order SVZ",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "Q_N_range_recalled_sigma",
+      "value": "0.27-0.31",
+      "uncertainty": "sigma_light/m_N = 0.06-0.12 recalled, not taken from a source yet",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "mu_psi_charge_route_B",
+      "value": "-0.73 to -0.68",
+      "uncertainty": "Q_N - Q_e, Q_e = 1; old lane +1",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics_tests",
+      "value": 53,
+      "uncertainty": "passed",
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_nucleon_psi_charge.py",
+    "commit": "8761e4fb1"
+  },
+  "artifacts": [],
+  "date": "2026-12-10",
+  "note": "Wave NP1, core matter sector (route B, Theory Card 1b). Holding the strong coupling at a high scale (AI reading of 'gauge as given'), one-loop threshold matching gives Lambda_3 = Lambda_6^(7/9)(m_c m_b m_t)^(2/27): psi reaches the nucleon's gluon energy with weight 2/9 through the heavy-quark masses, the same 2/27 per heavy quark as the SVZ heavy-quark sigma terms (second route). Feynman-Hellmann then gives Q_N = d ln m_N/d ln s = 2/9 + (7/9) sigma_light/m_N; the electron has Q_e = 1. sigma_light is not fixed by the action and the published values disagree; the recalled range gives Q_N = 0.27-0.31 (not yet from a source). Consequence: the old nucleon-number lane (Q_N = 1, Q_e = 0) used by T005, T016, T019, MR1 and C_MU_DRIFT_ONE_PSI is not route B; those records stay true for their stated lane but must be re-read (NP2, NP3), and the mu charge becomes Q_N - 1 (about -0.7, sign opposite to the old lane). This narrows the author's 'masses scale together' (2026-12-09): fermion masses do, the nucleon mass only by about 0.3. Not included: two-loop running, isospin, binding energies. Nearest theory: Damour and Donoghue 2010; Shifman, Vainshtein and Zakharov 1978. Not UET-distinct."
+}

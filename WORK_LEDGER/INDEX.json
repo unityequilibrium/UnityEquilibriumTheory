@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1291,
+    "entries": 1292,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1038,
+      "research": 1039,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "794d45e285ef675430964744cef3c069c302ff9063b0d319274303236345531f",
-      "entries": 18
+      "sha256": "c825c2d7440ca02a99235e97f6ae461e9a5dce48a6130ea07e278c8c7467d70b",
+      "entries": 19
     },
     {
       "path": "2026-08-14.md",
@@ -26311,9 +26311,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "core-physics-plan-for-psi-and-the-nucleon-mass",
       "start_line": 190,
-      "end_line": 199,
+      "end_line": 200,
       "title": "Core: physics plan for psi and the nucleon mass",
-      "entry_sha256": "a8d5c90c2775769c6ece8f4f6fd12ae57d7b9f314bf00a23b4376800249d5914",
+      "entry_sha256": "a60b0e3d5df371809dfae509364bdceb1e582d9b808d690558993dda3d28011f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-wave-np1-nucleon-psi-charge-in-route-b-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-wave-np1-nucleon-psi-charge-in-route-b-l1",
+      "start_line": 201,
+      "end_line": 210,
+      "title": "Core: wave NP1, nucleon psi charge in route B (L1)",
+      "entry_sha256": "ccb84cac88b1b7003ff5fb9040183ebb5e6f2be2741f0fb6df2c38ce277ad3d1",
       "stream": "research",
       "areas": [
         "research-core"

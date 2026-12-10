@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-10 - Wave NP1: nucleon psi charge in route B (C_NUCLEON_PSI_CHARGE, L1)
+
+- Plan `core/NUCLEON_PSI_PLAN_2026-12-10.md`; code `core/03_lanes/scalar_tensor/uet_nucleon_psi_charge.py`, 53 physics tests (8761e4fb1).
+- Lambda_3 = Lambda_6^(7/9)(mc mb mt)^(2/27): psi reaches gluon energy with weight 2/9 (SVZ second route). Q_N = 2/9 + (7/9) sigma/m_N.
+- Recalled sigma gives Q_N 0.27-0.31; electron 1; mu charge Q_N - 1 about -0.7 (old lane +1). Old-lane L2 records need re-reading.
+- Narrows 'masses scale together'. Not UET-distinct. Next: sigma values from a source (ask), NP2 (materials, eta), NP3 (mu).
+
 ## 2026-12-10 - Wave MS3: atom force and gas viscosity in route B (C_ATOM_FORCE_VISCOSITY, L1)
 
 - Code `core/03_lanes/scalar_tensor/uet_atom_force.py`, 47 physics tests (af90f01a3); deflection exact against 1/r and 1/r^2 orbits.
