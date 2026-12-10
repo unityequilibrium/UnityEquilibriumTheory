@@ -1494,12 +1494,12 @@
     },
     {
       "claim_id": "C_NUCLEON_PSI_CHARGE",
-      "statement": "In route B, with the strong coupling held at a high scale, psi reaches the nucleon mass with charge Q_N = 2/9 + (7/9) sigma_light/m_N (about 0.3 for the usual sigma terms): the gluon energy only through the heavy-quark thresholds (weight 2/9) and the light-quark part directly; the electron has charge 1, so the m_p/m_e charge is Q_N - 1, about -0.7, opposite in sign to the old nucleon-number lane.",
+      "statement": "In route B, with the strong coupling held at a high scale, psi reaches the nucleon mass with charge Q_N = 2/9 + (7/9) sigma_light/m_N (0.29-0.31 for the published sigma terms): the gluon energy only through the heavy-quark thresholds (weight 2/9) and the light-quark part directly; the electron has charge 1, so the m_p/m_e charge is Q_N - 1, -0.69 to -0.71, opposite in sign to the old nucleon-number lane.",
       "level": "L1_CONSISTENT",
       "evidence": [
         "R_NP1_NUCLEON_PSI_CHARGE"
       ],
-      "note": "Core matter sector, wave NP1. sigma_light values recalled, not yet taken from a source. Old-lane records (T005, T016, T019, MR1, C_MU_DRIFT_ONE_PSI) stay true for their stated lane and await re-reading (NP2, NP3). Not UET-distinct (Damour-Donoghue dilaton charges)."
+      "note": "Core matter sector, wave NP1. sigma terms from Hoferichter et al. 2015 and FLAG 2024 (data SIGMA_TERMS_2015_2024), inputs only. Old-lane records (T005, T016, T019, MR1, C_MU_DRIFT_ONE_PSI) stay true for their stated lane and await re-reading (NP2, NP3). Not UET-distinct (Damour-Donoghue dilaton charges)."
     },
     {
       "claim_id": "C_PSI_FUTURE_CEILING",

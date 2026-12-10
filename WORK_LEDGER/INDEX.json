@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1292,
+    "entries": 1293,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1039,
+      "research": 1040,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "c825c2d7440ca02a99235e97f6ae461e9a5dce48a6130ea07e278c8c7467d70b",
-      "entries": 19
+      "sha256": "3a9f5c79302d25bd5bb34900129bcedf00220e0579157a0ac618cf21ec13bdf6",
+      "entries": 20
     },
     {
       "path": "2026-08-14.md",
@@ -26331,9 +26331,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "core-wave-np1-nucleon-psi-charge-in-route-b-l1",
       "start_line": 201,
-      "end_line": 210,
+      "end_line": 211,
       "title": "Core: wave NP1, nucleon psi charge in route B (L1)",
-      "entry_sha256": "ccb84cac88b1b7003ff5fb9040183ebb5e6f2be2741f0fb6df2c38ce277ad3d1",
+      "entry_sha256": "f8207dc7e0eaa8628ec43736f980455afc258810edb37a636b0fbdff70d8ec7b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-wave-np1-inputs-published-nucleon-sigma-terms",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-wave-np1-inputs-published-nucleon-sigma-terms",
+      "start_line": 212,
+      "end_line": 221,
+      "title": "Core: wave NP1 inputs, published nucleon sigma terms",
+      "entry_sha256": "d2bf9d67084974728365417d0e1e655f9d387647df4d032aed3e4273ba122c1e",
       "stream": "research",
       "areas": [
         "research-core"

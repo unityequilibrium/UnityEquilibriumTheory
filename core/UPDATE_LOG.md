@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-10 - Wave NP1 inputs: published sigma terms (C_NUCLEON_PSI_CHARGE, L1)
+
+- Data SIGMA_TERMS_2015_2024 (Hoferichter 2015; FLAG 2024), excerpt registered; code c9e56f6bc, 54 physics tests.
+- Q_N = 0.305(8) scattering, 0.307(9) FLAG Nf=2+1+1, 0.294(6) FLAG Nf=2+1; Hoferichter eq. 24 quotes 0.305(9).
+- The sigma_piN dispute (59 vs 42 MeV) moves Q_N by 0.013 only. mu charge -0.69 to -0.71.
+- Next: NP2 (material charges, eta) and NP3 (mu drift under route B).
+
 ## 2026-12-10 - Wave NP1: nucleon psi charge in route B (C_NUCLEON_PSI_CHARGE, L1)
 
 - Plan `core/NUCLEON_PSI_PLAN_2026-12-10.md`; code `core/03_lanes/scalar_tensor/uet_nucleon_psi_charge.py`, 53 physics tests (8761e4fb1).

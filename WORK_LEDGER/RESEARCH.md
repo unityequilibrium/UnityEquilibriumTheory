@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1039. Counts describe records, not accomplishments.
+Indexed entries: 1040. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-10 | [Core: wave NP1 inputs, published nucleon sigma terms](2026/2026-12-10.md#core-wave-np1-inputs-published-nucleon-sigma-terms) (L212) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Core: wave NP1, nucleon psi charge in route B (L1)](2026/2026-12-10.md#core-wave-np1-nucleon-psi-charge-in-route-b-l1) (L201) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Core: physics plan for psi and the nucleon mass](2026/2026-12-10.md#core-physics-plan-for-psi-and-the-nucleon-mass) (L190) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Core: wave MS3, atom force and gas viscosity in route B (L1)](2026/2026-12-10.md#core-wave-ms3-atom-force-and-gas-viscosity-in-route-b-l1) (L179) | research-core | explicit_stream_and_area |
