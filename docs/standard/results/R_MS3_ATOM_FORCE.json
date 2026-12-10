@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_MS3_ATOM_FORCE",
+  "claim_id": "C_ATOM_FORCE_VISCOSITY",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "he_eta_300K_lennard_jones",
+      "value": 2.01e-05,
+      "uncertainty": "classical Chapman-Enskog first approximation; measured near 2.0e-5 [recall, not confronted]",
+      "unit": "Pa s"
+    },
+    {
+      "name": "he_eta_77K_lennard_jones",
+      "value": 8.32e-06,
+      "uncertainty": "same method",
+      "unit": "Pa s"
+    },
+    {
+      "name": "contact_over_finite_force_300K",
+      "value": 42.6,
+      "uncertainty": "H3 contact term / this wave",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "lj_c6_over_ab_initio",
+      "value": 1.126,
+      "uncertainty": "1.644 / 1.46 atomic units [recall]",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "inverse_power_T_exponent_n12",
+      "value": 0.6667,
+      "uncertainty": "1/2 + 2/n, rel 2e-3",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics_tests",
+      "value": 47,
+      "uncertainty": "passed",
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_atom_force.py",
+    "commit": "af90f01a3"
+  },
+  "artifacts": [],
+  "date": "2026-12-10",
+  "note": "Wave MS3, core matter sector, route B (Theory Card 1b). Atoms as QED bound states repel at short range (Pauli) and attract at long range (London dispersion); the simplest published effective form for helium, Lennard-Jones with eps/k = 10.22 K and sigma = 2.556 Angstrom (de Boer and Michels 1938 [recall]; AI choice of form), has a C6 within 13% of the ab initio value. Classical deflection (exact against 1/r and 1/r^2 orbits) and the H3 Chapman-Enskog code give 2.01e-5 Pa s at 300 K, near the measured value of about 2.0e-5 [recall, not confronted], so the finite core removes the factor of about 43 that chi's contact term produced (H3, MS2). Quantum corrections and higher Chapman-Enskog orders are left out. The field already computes helium viscosity from ab initio potentials to about 0.1% (Cencek et al. 2012 [recall]), so no Test Card: route B reproduces the field's route. Not UET-distinct."
+}

@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1036. Counts describe records, not accomplishments.
+Indexed entries: 1037. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-10 | [Core: wave MS3, atom force and gas viscosity in route B (L1)](2026/2026-12-10.md#core-wave-ms3-atom-force-and-gas-viscosity-in-route-b-l1) (L179) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Core: wave MS2, chi as the low-energy field of a bosonic composite (L1)](2026/2026-12-10.md#core-wave-ms2-chi-as-the-low-energy-field-of-a-bosonic-composite-l1) (L168) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Core: Theory Card amended with the route B matter sector](2026/2026-12-10.md#core-theory-card-amended-with-the-route-b-matter-sector) (L157) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Core: author route B for the matter sector; wave MS1, fermion matter (L1)](2026/2026-12-10.md#core-author-route-b-for-the-matter-sector-wave-ms1-fermion-matter-l1) (L146) | research-core | explicit_stream_and_area |

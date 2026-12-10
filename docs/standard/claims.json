@@ -1484,6 +1484,15 @@
       "note": "Core matter sector, wave MS2, route B. Helium a and r_e are recalled, not confronted. Not UET-distinct (effective range theory, short-range EFT)."
     },
     {
+      "claim_id": "C_ATOM_FORCE_VISCOSITY",
+      "statement": "In route B the force between atoms has a Pauli core and a QED dispersion tail; with the published helium Lennard-Jones form this gives through classical kinetic theory a room-temperature viscosity of 2.0e-5 Pa s, the measured size, removing the factor of about 40 that chi's contact term produced; the potential's values come from the field, not from the action.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_MS3_ATOM_FORCE"
+      ],
+      "note": "Core matter sector, wave MS3. Measured value recalled, not confronted; the field already does this to 0.1% from ab initio potentials, so no Test Card. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PSI_FUTURE_CEILING",
       "statement": "Run into the future with its own equations, UET's thawing psi (wave C1, the T040 grid allowed today) rolls to the bottom of its potential and leaves rho* as Lambda, so the future becomes Lambda without a chosen rate; under the author's horizon ceiling the area never falls, all 200 runs pass if psi's energy is not counted with the vacuum, and 93 of 200 pass if it is: an overdamped psi (m below 1.5 H_inf = 1.255 H0) overfills for ever after and a large displacement overfills today (T040's best point 1.013).",
       "level": "L1_CONSISTENT",

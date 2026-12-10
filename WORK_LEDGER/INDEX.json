@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1289,
+    "entries": 1290,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1036,
+      "research": 1037,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "3944d46b9e71442cc6a5cfce7e947dd37703b60426b13f9707873869189e523a",
-      "entries": 16
+      "sha256": "5ad847b9d717d1ca59bc14cd1615fa38e6356c9d719052619cc91443ed289096",
+      "entries": 17
     },
     {
       "path": "2026-08-14.md",
@@ -26271,9 +26271,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "core-wave-ms2-chi-as-the-low-energy-field-of-a-bosonic-composite-l1",
       "start_line": 168,
-      "end_line": 177,
+      "end_line": 178,
       "title": "Core: wave MS2, chi as the low-energy field of a bosonic composite (L1)",
-      "entry_sha256": "fa77e2fdfd79b4c9a67d80930f26b863725d61d7ecf4cd5dd3daaeafecc3fe05",
+      "entry_sha256": "38fb65a389779b089a0e5b7d30ad2fe83862d1515d363c8025dcff53f2839707",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-wave-ms3-atom-force-and-gas-viscosity-in-route-b-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-wave-ms3-atom-force-and-gas-viscosity-in-route-b-l1",
+      "start_line": 179,
+      "end_line": 188,
+      "title": "Core: wave MS3, atom force and gas viscosity in route B (L1)",
+      "entry_sha256": "a032e0ab6ac3fe8d5aac79849c11fe9ce319bee46c73ee8a84674a7613e4c273",
       "stream": "research",
       "areas": [
         "research-core"

@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-10 - Wave MS3: atom force and gas viscosity in route B (C_ATOM_FORCE_VISCOSITY, L1)
+
+- Code `core/03_lanes/scalar_tensor/uet_atom_force.py`, 47 physics tests (af90f01a3); deflection exact against 1/r and 1/r^2 orbits.
+- Pauli core + QED dispersion tail (helium LJ, C6 within 13% of ab initio): 2.01e-5 Pa s at 300 K, measured about 2.0e-5 [recall].
+- Removes H3's factor of about 43; the matter sector now reaches gas transport. Field does this to 0.1% already: no card.
+- Not UET-distinct. Matter sector MS1-MS3 done; open: psi coupling of QCD mass (GS1) and nucleon structure.
+
 ## 2026-12-10 - Wave MS2: chi as the low-energy field of a bosonic composite (C_CHI_COMPOSITE_LIMIT, L1)
 
 - Code `core/03_lanes/scalar_tensor/uet_composite_chi.py`, 55 physics tests (795db125d).
