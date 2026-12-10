@@ -46,6 +46,7 @@
     "script": "core/05_tests/physics/test_gauge_sector.py",
     "commit": "f2b1cc401"
   },
+  "artifacts": [],
   "date": "2026-12-10",
   "note": "Wave GS1, topic 0.21; author chose 'Add SM gauge as given' (2026-12-10). The SM gauge sector minimally coupled to the observer-frame metric does not feel psi classically in 4D (conformal invariance of Yang-Mills and Maxwell, traceless stress); radiation is the same in both frames. The mass-gap scale comes only from the trace anomaly, and must be held in the frame where the other masses are fixed (observer frame); then mu = m_p/m_e cannot move through gravity and the portal stays the only channel (MR1, T050). Holding it where gravity is fixed is a physical change, not a booking choice (unlike LF1): it gives -2.5e-4 at z = 0.886 and +2.8e-14 per yr, about 1e3 sigma from Kanekar 2015 and Lange 2021 (reported, no card; those data were not used to set anything here). Same choice as Card v2 decision 5 in the scale-invariant model. Nearest theory: scalar-tensor gravity with minimally coupled matter; Damour & Donoghue 2010. Not UET-distinct. Does not prove the mass gap (Clay problem is pure Yang-Mills on flat space). The approved Theory Card is not edited; the gauge sector is recorded as an author decision."
 }
