@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1034. Counts describe records, not accomplishments.
+Indexed entries: 1035. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-10 | [Core: Theory Card amended with the route B matter sector](2026/2026-12-10.md#core-theory-card-amended-with-the-route-b-matter-sector) (L157) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Core: author route B for the matter sector; wave MS1, fermion matter (L1)](2026/2026-12-10.md#core-author-route-b-for-the-matter-sector-wave-ms1-fermion-matter-l1) (L146) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Core: physics plan for the matter sector of the parent action](2026/2026-12-10.md#core-physics-plan-for-the-matter-sector-of-the-parent-action) (L135) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Topic 0.10: wave H7, pipe transition as puff births and deaths (L1)](2026/2026-12-10.md#topic-010-wave-h7-pipe-transition-as-puff-births-and-deaths-l1) (L124) | research-core | explicit_stream_and_area |

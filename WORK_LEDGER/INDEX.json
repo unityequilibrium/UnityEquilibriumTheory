@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1287,
+    "entries": 1288,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1034,
+      "research": 1035,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "48fe45d41a5d7a0c96cad9c89ae1e90e336d05c443aceea2a1f3de8ac47c1ff0",
-      "entries": 14
+      "sha256": "18d9c9c792c6898d9c0cad3d71c78e2df2e3c8435da4cadada2b4dc590a5b128",
+      "entries": 15
     },
     {
       "path": "2026-08-14.md",
@@ -26231,9 +26231,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "core-author-route-b-for-the-matter-sector-wave-ms1-fermion-matter-l1",
       "start_line": 146,
-      "end_line": 155,
+      "end_line": 156,
       "title": "Core: author route B for the matter sector; wave MS1, fermion matter (L1)",
-      "entry_sha256": "02bbdcef5f9f9a93e7f1b2bd2795f0a87039b50de050e9f861badc45b13c3b3d",
+      "entry_sha256": "d0713c6f31492c9b219b676dafd64d4e5c9512eb5ef4409d5947440a3008d97d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-theory-card-amended-with-the-route-b-matter-sector",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-theory-card-amended-with-the-route-b-matter-sector",
+      "start_line": 157,
+      "end_line": 166,
+      "title": "Core: Theory Card amended with the route B matter sector",
+      "entry_sha256": "3bfad4535feaca7559c9e82796bdda5f57bb18c17d60bb1cb44c1c2427fb1555",
       "stream": "research",
       "areas": [
         "research-core"

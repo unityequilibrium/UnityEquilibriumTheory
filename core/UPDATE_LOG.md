@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-10 - Theory Card amended: matter sector route B (author approval in chat)
+
+- Author: 'Yes, edit the card'. Added UET-PARENT-MATTER-B: SM fermions with masses m_f s(psi), s = sqrt(1 - g_c psi/m_chi2), plus SM gauge as given (GS1).
+- chi_A kept as the low-energy field of bosonic composites; atom sizes and atom-atom forces from QED and Pauli.
+- Card version stays 1 so earlier Test Cards keep their reference; the four original equations are unchanged; T015 stays FAILED.
+- Files: core/theory_card.json, core/THEORY_CARD.md section 1b and lane table, AUTHOR_PROPOSITION section 4. Next: MS2, MS3.
+
 ## 2026-12-10 - Matter sector, author route B; wave MS1: fermion matter with psi in the mass (C_FERMION_MATTER_PORTAL, L1)
 
 - Plan `core/MATTER_SECTOR_PLAN_2026-12-10.md`; author chose route B (AUTHOR_PROPOSITION section 4). Code `core/03_lanes/scalar_tensor/uet_fermion_matter.py`, 102 physics tests (5bc3f67fd).
