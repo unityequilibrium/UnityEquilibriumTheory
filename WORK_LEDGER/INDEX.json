@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1294,
+    "entries": 1295,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1041,
+      "research": 1042,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "e7bb625e2d770aa873e0343d85cb233273282a076d1103a5c462cabebbb323ba",
-      "entries": 21
+      "sha256": "d7203d55220e0bd5ccc74daba83f160e470b9dfd8e3a19905610d327c09557f5",
+      "entries": 22
     },
     {
       "path": "2026-08-14.md",
@@ -26371,9 +26371,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "core-wave-np2-material-psi-charges-in-route-b-l1",
       "start_line": 223,
-      "end_line": 232,
+      "end_line": 233,
       "title": "Core: wave NP2, material psi charges in route B (L1)",
-      "entry_sha256": "24436c4906c83bfaba0e83cca73faad761e2aaa1e4a4eb4d81dbfa3bd7a76f1c",
+      "entry_sha256": "edf5c5735cdc9159688daa42bc6ebda5188778248f92a54dccc90cf6de17ed0c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-wave-np2-inputs-published-binding-sensitivity-damour-donoghue-2010",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-wave-np2-inputs-published-binding-sensitivity-damour-donoghue-2010",
+      "start_line": 234,
+      "end_line": 243,
+      "title": "Core: wave NP2 inputs, published binding sensitivity (Damour-Donoghue 2010)",
+      "entry_sha256": "eae84c60d22476eb03d9c21f10278a9c49ce1982868cd76a5e37e0f1cb9de4c8",
       "stream": "research",
       "areas": [
         "research-core"

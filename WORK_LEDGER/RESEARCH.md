@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1041. Counts describe records, not accomplishments.
+Indexed entries: 1042. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-10 | [Core: wave NP2 inputs, published binding sensitivity (Damour-Donoghue 2010)](2026/2026-12-10.md#core-wave-np2-inputs-published-binding-sensitivity-damour-donoghue-2010) (L234) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Core: wave NP2, material psi charges in route B (L1)](2026/2026-12-10.md#core-wave-np2-material-psi-charges-in-route-b-l1) (L223) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Core: wave NP1 inputs, published nucleon sigma terms](2026/2026-12-10.md#core-wave-np1-inputs-published-nucleon-sigma-terms) (L212) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Core: wave NP1, nucleon psi charge in route B (L1)](2026/2026-12-10.md#core-wave-np1-nucleon-psi-charge-in-route-b-l1) (L201) | research-core | explicit_stream_and_area |

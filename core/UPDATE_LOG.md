@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-10 - Wave NP2 inputs: published binding sensitivity (C_MATERIAL_PSI_CHARGE, L1, restated)
+
+- Data DAMOUR_DONOGHUE_2010_BINDING (eq. 58); code 4d0f67398, 86 physics tests; alpha threshold running added (+0.0124, sign caught by a numeric test).
+- K_B = -3.7 (Ti) to -4.4 (Pt): binding dominates. Q per mass 0.33; Q(TA6V) - Q(PtRh10) = -2.1e-3 (-1.5e-3 to -2.7e-3).
+- Supersedes the K_B = 0 reading (-0.8e-5). Old lane +7.8e-4: same size of alpha bound, opposite sign; T016 one-sided bound does not carry over.
+- Next: NP3 (mu under route B); a route-B MICROSCOPE Test Card only if the author asks.
+
 ## 2026-12-10 - Wave NP2: material psi charges in route B (C_MATERIAL_PSI_CHARGE, L1)
 
 - Code `core/03_lanes/scalar_tensor/uet_material_psi_charge.py`, 63 physics tests (84895b2a6); T016 composition rows reused.
