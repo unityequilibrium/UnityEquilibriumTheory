@@ -122,8 +122,8 @@
     "observer_state": "Published catalogue",
     "readout": "Per-system verdict and card outcome.",
     "backaction": "None admitted.",
-    "frame": "Absorber rest frame and laboratory frame (published)",
-    "time_convention": "Delta mu/mu = (mu_z - mu_0)/mu_0; drift per year today",
+    "frame": "Laboratory frame, PTB clocks (published)",
+    "time_convention": "(1/R)(dR/dt) per year, 2010-2019; d ln s/dt per year today",
     "product_level": "published derived rates (not raw data)",
     "corrections": [
       {
