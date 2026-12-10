@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1297,
+    "entries": 1298,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1044,
+      "research": 1045,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "604030ffff04a5b3f2eb7a90d56878cdfd654887e7fe13b68e4148d6fd79dff9",
-      "entries": 24
+      "sha256": "b7a4d696df40fff0d0e3ed95184a4d53e39eb939d2b799a84131f3c806c68a10",
+      "entries": 25
     },
     {
       "path": "2026-08-14.md",
@@ -26431,9 +26431,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "core-route-b-test-cards-t051-and-t052-drafted",
       "start_line": 256,
-      "end_line": 265,
+      "end_line": 266,
       "title": "Core: route-B Test Cards T051 and T052 drafted",
-      "entry_sha256": "3612e948bec84bd75f16b2f25d6f6ffacd6b81a55ceb859f0f0cfc0b50fce283",
+      "entry_sha256": "3586616d61535a79724277eb1a55d0f2a98fd941255a1d05c48e72fc5a956f21",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-t051-pass-and-t052-fail-route-b-against-microscope-and-m_pm_e",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-t051-pass-and-t052-fail-route-b-against-microscope-and-m_pm_e",
+      "start_line": 267,
+      "end_line": 276,
+      "title": "Core: T051 PASS and T052 FAIL (route B against MICROSCOPE and m_p/m_e)",
+      "entry_sha256": "1d514fd40bca480136988e166ad67414ae3d697a06ec10902afd7ffbc1371bda",
       "stream": "research",
       "areas": [
         "research-standards"

@@ -1,0 +1,61 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_T052_ROUTE_B_MU",
+  "claim_id": "C_T052_ROUTE_B_MU_DRIFT",
+  "level": "FAILED",
+  "test_card_id": "T052",
+  "outcome": "FAIL",
+  "numbers": [
+    {
+      "name": "g_c_used",
+      "value": 1.911e-15,
+      "uncertainty": "T051 bound at lambda 1e12 m",
+      "unit": "eV"
+    },
+    {
+      "name": "pred_dmu_over_mu_z0.886",
+      "value": 3.722e-07,
+      "uncertainty": "route-B mu charge -0.696, T040 best-point history",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "pull_methanol_3line",
+      "value": 3.61,
+      "uncertainty": "data (-3.5 +- 2.0)e-7; FAIL when |z| > 3",
+      "unit": "sigma"
+    },
+    {
+      "name": "pred_drift_today",
+      "value": -5.505e-17,
+      "uncertainty": "same history",
+      "unit": "1/yr"
+    },
+    {
+      "name": "pull_clock",
+      "value": -1.31,
+      "uncertainty": "data -8(36)e-18 /yr",
+      "unit": "sigma"
+    },
+    {
+      "name": "pull_methanol_60_48",
+      "value": 2.66,
+      "uncertainty": "data (-2.4 +- 2.3)e-7; reported, not judged",
+      "unit": "sigma"
+    },
+    {
+      "name": "pull_methanol_with_12GHz",
+      "value": 7.04,
+      "uncertainty": "data (-2.9 +- 5.7)e-8; reported, not judged",
+      "unit": "sigma"
+    }
+  ],
+  "producer": {
+    "script": "core/03_lanes/observation/t052_route_b_mu.py",
+    "commit": "51c2d588e"
+  },
+  "artifacts": [
+    "core/07_artifacts/t052_route_b_mu.json"
+  ],
+  "date": "2026-12-10",
+  "note": "FAIL under Test Card T052 (approved by the author in chat 2026-12-10, 'Approve both'; one run, from the repo root with PYTHONPATH=.). In route B the proton mass moves only 0.30 as fast as the electron mass, so mu = m_p/m_e moves opposite to the old lane: with g_c at the T051 bound and T040's history, Delta mu/mu = +3.72e-7 at z = 0.886, +3.61 sigma from Kanekar 2015's three-line fit (-3.5 +- 2.0)e-7; the present drift -5.5e-17/yr is -1.31 sigma from Lange 2021. Expected outcome, disclosed in the brief before approval. Cause (STANDARD 16.3, against brief item C): added assumptions, refuted together: one psi as both T040's dark energy and the matter coupling, g_c at its MICROSCOPE bound, and the T040 history. Not the core equation and not route B itself (C_MU_ROUTE_B stays L1); the T050 PASS (old lane, charge +1) does not carry over to route B. The result pushes toward the author's reading g_c = 0, or a much smaller g_c, under which mu stays put as in the field. No rescue term is proposed (STANDARD 16.4)."
+}

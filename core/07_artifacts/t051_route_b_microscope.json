@@ -37,5 +37,72 @@
       "m_psi_eV": 1.973269804e-19
     }
   },
-  "outcome": "PASS"
+  "outcome": "PASS",
+  "contract_id": "CORE_T051_ROUTE_B_MICROSCOPE_V1",
+  "contract_sha256": "3d8044bc1cc6dab9a6c6e76b30a9edeae0541983b1d35678cbdb4cf98cf6ef93",
+  "identities": [
+    {
+      "path": "docs/data/external/gravity/microscope/microscope2022_eta_and_composition.csv",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "ddad69b8ce3f46c1f01d0cf51a0e53a6be87dd1db6351810947315a660ebd749",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/qcd/sigma_terms/sigma_terms_excerpt.txt",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "11538114120278dd21c3681c3c4d78c15eb1fc4ca4ef38c46cc672208bcd2bbe",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/nuclear/dilaton_binding/damour_donoghue2010_excerpt.txt",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "d986c177435513f92b56bce7a401a4d58315790c1fb945315e91c1b421f20c07",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/t051_route_b_microscope.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "8f32513cfcf45c672cc52af867d4c482ea6787de8a3006a492f0aa0550c55d15",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/uet_material_psi_charge.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "b7d93752d942afff79b2bf2d3580cd05bac7e54d7c09c006c8ffc423af50e20f",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/uet_nucleon_psi_charge.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "6e6103232a7c2cfb2400a331e63177fde8ea1dd8b68e888edf6afcf5256dd981",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/uet_portal_composition.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "ac6c7412f8d6f3baa52612ca807e815da674393ef1c5545b75c4681adbff96c6",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/05_tests/physics/test_material_psi_charge.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "9ca72b71982684cc68ee8b744f98de8875cbce640a4ba46f0df5b62d361608e0",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/05_tests/physics/test_nucleon_psi_charge.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "b68967579c26a3a6058d4e86fb14c76dfd79d6f2bed87b81e66ab42b4d93c930",
+      "availability": "REQUIRED"
+    }
+  ]
 }

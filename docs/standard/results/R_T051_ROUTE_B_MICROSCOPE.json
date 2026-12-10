@@ -1,0 +1,73 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_T051_ROUTE_B_MICROSCOPE",
+  "claim_id": "C_T051_ROUTE_B_MICROSCOPE_G_C",
+  "test_card_id": "T051",
+  "level": "L0_SPECULATIVE",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "Q_TA6V",
+      "value": 0.33301,
+      "uncertainty": "NP2 route-B charge (sigma terms, Damour-Donoghue binding, alpha running)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "dQ_TA6V_minus_PtRh10_central",
+      "value": -0.002097,
+      "uncertainty": "Damour-Donoghue binding error 29%",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "dQ_weak_used",
+      "value": -0.001507,
+      "uncertainty": "weak end, conservative",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "eta_allowed_min",
+      "value": -6.992e-15,
+      "uncertainty": "eta_obs - 2 sigma (stat and syst in quadrature)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "g_c_max_lambda_1e12m",
+      "value": 1.911e-15,
+      "uncertainty": "alpha_max 1.393e-11 (1.001e-11 with central dQ)",
+      "unit": "eV"
+    },
+    {
+      "name": "g_c_max_lambda_1.922e8m",
+      "value": 1.911e-15,
+      "uncertainty": "same method",
+      "unit": "eV"
+    },
+    {
+      "name": "g_c_max_lambda_7e6m",
+      "value": 2.145e-15,
+      "uncertainty": "same method",
+      "unit": "eV"
+    },
+    {
+      "name": "g_c_max_lambda_1e6m",
+      "value": 5.431e-15,
+      "uncertainty": "same method",
+      "unit": "eV"
+    },
+    {
+      "name": "g_c_max_lambda_1e5m",
+      "value": 4.116e-13,
+      "uncertainty": "same method",
+      "unit": "eV"
+    }
+  ],
+  "producer": {
+    "script": "core/03_lanes/scalar_tensor/t051_route_b_microscope.py",
+    "commit": "51c2d588e"
+  },
+  "artifacts": [
+    "core/07_artifacts/t051_route_b_microscope.json"
+  ],
+  "date": "2026-12-10",
+  "note": "PASS under Test Card T051 (approved by the author in chat 2026-12-10, 'Approve both'; one run, from the repo root with PYTHONPATH=. because the script imports core as a package). Route B gives eta <= 0 for TA6V against PtRh10, so only the negative side of MICROSCOPE constrains: eta >= -6.99e-15. With the weak end of the Damour-Donoghue binding error, g_c <= 1.91e-15 eV for lambda >= 1e8 m, about 1.65 times T016's old-lane bound, as forecast in the brief (expected outcome, disclosed; not blind). Not UET-distinct: the author's reading g_c = 0 and the field's no-fifth-force picture both pass. The claim stays L0 until the author decides on L2. Cause analysis (STANDARD 16.3): not needed for a PASS."
+}
