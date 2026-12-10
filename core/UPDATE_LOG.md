@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-10 - Wave MS2: chi as the low-energy field of a bosonic composite (C_CHI_COMPOSITE_LIMIT, L1)
+
+- Code `core/03_lanes/scalar_tensor/uet_composite_chi.py`, 55 physics tests (795db125d).
+- lambda|chi|^4 carries only the scattering length (error k^2); the size enters as the effective range (error k^4), not fixed by the action.
+- Helium (recalled a, r_e): chi alone holds below about 0.23 K; k r_e = 36 at 300 K, the expected cause of H3's miss.
+- Not UET-distinct. Next: MS3, atom-atom force from QED and Pauli, helium viscosity at 300 K (Test Card if compared with data).
+
 ## 2026-12-10 - Theory Card amended: matter sector route B (author approval in chat)
 
 - Author: 'Yes, edit the card'. Added UET-PARENT-MATTER-B: SM fermions with masses m_f s(psi), s = sqrt(1 - g_c psi/m_chi2), plus SM gauge as given (GS1).

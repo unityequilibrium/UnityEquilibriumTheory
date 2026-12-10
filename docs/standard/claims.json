@@ -1475,6 +1475,15 @@
       "note": "Core matter sector, wave MS1, author route B (2026-12-10). Theory Card not yet changed. Not UET-distinct (dilaton couplings, atomic QED)."
     },
     {
+      "claim_id": "C_CHI_COMPOSITE_LIMIT",
+      "statement": "As the low-energy field of a bosonic composite, chi's contact term carries only the scattering length (amplitude error of order k^2); the composite's size enters next as the effective range (error of order k^4), whose value the action does not fix; chi alone is valid while k r_e < 1, which for helium gas means below about 0.2 K.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_MS2_COMPOSITE_CHI"
+      ],
+      "note": "Core matter sector, wave MS2, route B. Helium a and r_e are recalled, not confronted. Not UET-distinct (effective range theory, short-range EFT)."
+    },
+    {
       "claim_id": "C_PSI_FUTURE_CEILING",
       "statement": "Run into the future with its own equations, UET's thawing psi (wave C1, the T040 grid allowed today) rolls to the bottom of its potential and leaves rho* as Lambda, so the future becomes Lambda without a chosen rate; under the author's horizon ceiling the area never falls, all 200 runs pass if psi's energy is not counted with the vacuum, and 93 of 200 pass if it is: an overdamped psi (m below 1.5 H_inf = 1.255 H0) overfills for ever after and a large displacement overfills today (T040's best point 1.013).",
       "level": "L1_CONSISTENT",

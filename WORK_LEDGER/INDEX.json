@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1288,
+    "entries": 1289,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1035,
+      "research": 1036,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "18d9c9c792c6898d9c0cad3d71c78e2df2e3c8435da4cadada2b4dc590a5b128",
-      "entries": 15
+      "sha256": "3944d46b9e71442cc6a5cfce7e947dd37703b60426b13f9707873869189e523a",
+      "entries": 16
     },
     {
       "path": "2026-08-14.md",
@@ -26251,9 +26251,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "core-theory-card-amended-with-the-route-b-matter-sector",
       "start_line": 157,
-      "end_line": 166,
+      "end_line": 167,
       "title": "Core: Theory Card amended with the route B matter sector",
-      "entry_sha256": "3bfad4535feaca7559c9e82796bdda5f57bb18c17d60bb1cb44c1c2427fb1555",
+      "entry_sha256": "369ab21ea39affb2a939d02a6ede8be2517385e67ff3a24061b644943bb47c2a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-wave-ms2-chi-as-the-low-energy-field-of-a-bosonic-composite-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-wave-ms2-chi-as-the-low-energy-field-of-a-bosonic-composite-l1",
+      "start_line": 168,
+      "end_line": 177,
+      "title": "Core: wave MS2, chi as the low-energy field of a bosonic composite (L1)",
+      "entry_sha256": "fa77e2fdfd79b4c9a67d80930f26b863725d61d7ecf4cd5dd3daaeafecc3fe05",
       "stream": "research",
       "areas": [
         "research-core"

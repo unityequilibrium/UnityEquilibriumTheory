@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_MS2_COMPOSITE_CHI",
+  "claim_id": "C_CHI_COMPOSITE_LIMIT",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "contact_amplitude_error_order",
+      "value": 2,
+      "uncertainty": "error ratio 4 per halving of k",
+      "unit": "order"
+    },
+    {
+      "name": "with_effective_range_error_order",
+      "value": 4,
+      "uncertainty": "error ratio 16 per halving of k",
+      "unit": "order"
+    },
+    {
+      "name": "hard_core_re_over_R",
+      "value": 0.6667,
+      "uncertainty": "infinite barrier, general code path",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "helium_T_where_k_re_is_1",
+      "value": 0.227,
+      "uncertainty": "recalled a = 100 Angstrom, r_e = 7.3 Angstrom; not confronted",
+      "unit": "K"
+    },
+    {
+      "name": "helium_k_re_at_300K",
+      "value": 36.3,
+      "uncertainty": "recalled r_e",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics_tests",
+      "value": 55,
+      "uncertainty": "passed",
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_composite_chi.py",
+    "commit": "795db125d"
+  },
+  "artifacts": [],
+  "date": "2026-12-10",
+  "note": "Wave MS2, core matter sector, route B (Theory Card 1b). chi kept as the low-energy field of a bosonic composite: its contact term lambda|chi|^4 = 8 pi a m carries exactly the scattering length, so the leading-order amplitude errs by O(k^2); the composite's size enters as the effective range r_e (a derivative contact term whose coefficient must be measured or computed, MS3), lowering the error to O(k^4). Checked on a square well and barrier (AI choice of model force) with analytic and Numerov phase shifts. For helium (recalled a and r_e, not confronted) chi alone holds below about 0.23 K; at 300 K k r_e is 36 and about 13 partial waves contribute, so H3's room-temperature miss is the expected breakdown of the contact field, not a failure of route B. Nearest theory: effective range theory (Bethe 1949), short-range EFT (Kaplan, Savage and Wise 1998; Braaten and Hammer 2006). Not UET-distinct."
+}
