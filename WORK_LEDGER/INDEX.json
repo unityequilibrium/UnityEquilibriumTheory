@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1290,
+    "entries": 1291,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1037,
+      "research": 1038,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "5ad847b9d717d1ca59bc14cd1615fa38e6356c9d719052619cc91443ed289096",
-      "entries": 17
+      "sha256": "794d45e285ef675430964744cef3c069c302ff9063b0d319274303236345531f",
+      "entries": 18
     },
     {
       "path": "2026-08-14.md",
@@ -26291,9 +26291,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "core-wave-ms3-atom-force-and-gas-viscosity-in-route-b-l1",
       "start_line": 179,
-      "end_line": 188,
+      "end_line": 189,
       "title": "Core: wave MS3, atom force and gas viscosity in route B (L1)",
-      "entry_sha256": "a032e0ab6ac3fe8d5aac79849c11fe9ce319bee46c73ee8a84674a7613e4c273",
+      "entry_sha256": "a2b857c78d7c57b9fc36d114c8f89459c154d1d4f1914003360f118ca4d2acef",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-physics-plan-for-psi-and-the-nucleon-mass",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-physics-plan-for-psi-and-the-nucleon-mass",
+      "start_line": 190,
+      "end_line": 199,
+      "title": "Core: physics plan for psi and the nucleon mass",
+      "entry_sha256": "a8d5c90c2775769c6ece8f4f6fd12ae57d7b9f314bf00a23b4376800249d5914",
       "stream": "research",
       "areas": [
         "research-core"
