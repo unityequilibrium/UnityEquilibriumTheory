@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1276,
+    "entries": 1277,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1023,
+      "research": 1024,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "15d1022e886a5c106f93be0cdf5d4de8bc442a2c1380ba8fd09d9895202cccd2",
-      "entries": 3
+      "sha256": "8bba0d85d2b50035b4da45bed126d697dd6f93bf8a2da984a0b7fecc3439d504",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -26011,9 +26011,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "topic-021-author-chose-that-the-mass-gaps-cost-is-one-visible-change",
       "start_line": 25,
-      "end_line": 34,
+      "end_line": 35,
       "title": "Topic 0.21: author chose that the mass gap's cost is one visible change",
-      "entry_sha256": "8bbc33a38c47c627dd18701c7d3bfde5e8bcf1551d00d292188c0ac4d7d88f26",
+      "entry_sha256": "f43c065f147d7dcb3a9e1ad4ab581b06b27972d36105503ade75abd9f0c70dac",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-021-wave-gs1-sm-gauge-sector-added-as-given-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-021-wave-gs1-sm-gauge-sector-added-as-given-l1",
+      "start_line": 36,
+      "end_line": 45,
+      "title": "Topic 0.21: wave GS1, SM gauge sector added as given (L1)",
+      "entry_sha256": "0b9540e666722e1e34706709935f473b2ad21a103d3e19ff3f870d005c62c49b",
       "stream": "research",
       "areas": [
         "research-core"

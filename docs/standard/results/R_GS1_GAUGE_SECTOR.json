@@ -1,0 +1,51 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_GS1_GAUGE_SECTOR",
+  "claim_id": "C_GAUGE_SECTOR_AS_GIVEN",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "weyl_factor_4d",
+      "value": 1.0,
+      "uncertainty": "exact; Omega^(D-4) in D dims",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "gauge_stress_trace_4d",
+      "value": 0.0,
+      "uncertainty": "exact; (1 - D/4) F^2 in D dims",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "dln_mu_observer_scale",
+      "value": 0.0,
+      "uncertainty": "exact",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "dln_mu_gravity_fixed_scale_z0.886",
+      "value": -0.000252,
+      "uncertainty": "T040 best point; proton mass taken as all QCD scale",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "drift_gravity_fixed_scale_today",
+      "value": 2.81e-14,
+      "uncertainty": "same history",
+      "unit": "1/yr"
+    },
+    {
+      "name": "physics_tests",
+      "value": 129,
+      "uncertainty": "passed",
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_gauge_sector.py",
+    "commit": "f2b1cc401"
+  },
+  "date": "2026-12-10",
+  "note": "Wave GS1, topic 0.21; author chose 'Add SM gauge as given' (2026-12-10). The SM gauge sector minimally coupled to the observer-frame metric does not feel psi classically in 4D (conformal invariance of Yang-Mills and Maxwell, traceless stress); radiation is the same in both frames. The mass-gap scale comes only from the trace anomaly, and must be held in the frame where the other masses are fixed (observer frame); then mu = m_p/m_e cannot move through gravity and the portal stays the only channel (MR1, T050). Holding it where gravity is fixed is a physical change, not a booking choice (unlike LF1): it gives -2.5e-4 at z = 0.886 and +2.8e-14 per yr, about 1e3 sigma from Kanekar 2015 and Lange 2021 (reported, no card; those data were not used to set anything here). Same choice as Card v2 decision 5 in the scale-invariant model. Nearest theory: scalar-tensor gravity with minimally coupled matter; Damour & Donoghue 2010. Not UET-distinct. Does not prove the mass gap (Clay problem is pure Yang-Mills on flat space). The approved Theory Card is not edited; the gauge sector is recorded as an author decision."
+}

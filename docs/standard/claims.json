@@ -1394,6 +1394,15 @@
       "note": "Topic 0.26 (and 0.20). Test Card T050 (CONSTRAINT on g_c, consistency check). Brief: topics/0.26_Cosmic_Dynamic_Frame/Doc/PROPOSAL_T050_MU_DRIFT_2026-12-09.md. g_c at its bound is an AI choice against the author's lean (space structure not a fifth force, g_c = 0, which gives zero drift like the field). Not UET-distinct as a mechanism. T050 PASS (methanol 3-line +0.13 sigma, clocks +1.56 sigma); L2 approved by the author in chat on 2026-12-10 ('ยก L สองเลย') with these limits stated (primary methanol value chosen after reading; 12 GHz value at -5.2 sigma; clock pull 1.56 sigma near the line; sign convention assumed; not UET-distinct)."
     },
     {
+      "claim_id": "C_GAUGE_SECTOR_AS_GIVEN",
+      "statement": "With the Standard Model gauge sector added to the parent action as given (minimally coupled to the observer-frame metric), gluons and light do not feel psi classically in four dimensions and do not source it; the mass-gap scale Lambda_QCD comes only from the trace anomaly, and holding its renormalization scale where the other masses are fixed keeps m_p/m_e independent of gravity, while holding it where gravity is fixed would make mu drift by about 2.5e-4 since z = 0.886, far outside methanol and clock data.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_GS1_GAUGE_SECTOR"
+      ],
+      "note": "Topic 0.21 (and 0.20, 0.26). Author decision 2026-12-10 ('Add SM gauge as given'). Not UET-distinct (scalar-tensor gravity with minimal matter; Damour & Donoghue 2010). Does not address the Clay proof."
+    },
+    {
       "claim_id": "C_PSI_FUTURE_CEILING",
       "statement": "Run into the future with its own equations, UET's thawing psi (wave C1, the T040 grid allowed today) rolls to the bottom of its potential and leaves rho* as Lambda, so the future becomes Lambda without a chosen rate; under the author's horizon ceiling the area never falls, all 200 runs pass if psi's energy is not counted with the vacuum, and 93 of 200 pass if it is: an overdamped psi (m below 1.5 H_inf = 1.255 H0) overfills for ever after and a large displacement overfills today (T040's best point 1.013).",
       "level": "L1_CONSISTENT",
