@@ -41,3 +41,10 @@
 - Spin-up: dK/dt = Delta P Q - Phi at every instant; steady: all burned; store fills at rate j1^2 nu/R^2.
 - At fixed flux laminar flow burns least (Helmholtz); at fixed Delta P the burn is Delta P Q: the extremum depends on what is held fixed.
 - Water, R 5 mm, Re 1000: 2.5e-4 W per metre, 9e16 bit/s in k_B T ln 2 units. Not UET-distinct. Next: H4 (Kolmogorov throughput).
+
+## 2026-12-10 - Wave H4: the cascade as energy flowing through (C_CASCADE_THROUGHPUT, L1)
+
+- Code `core/03_lanes/open_system/uet_cascade_throughput.py` (Sabra shell model, AI choice), 72 physics tests (5cab24b72).
+- nu down 100x: eps 0.092 -> 0.053 (laminar would be 100x less); burn peak moves 5 shells (K41: 5.0); flux = eps through shells 0-7.
+- zeta2 = 0.79 (K41 2/3, Sabra about 0.72). Air: eta_K = 1.4 mm, about 4e14 degrees of freedom in 100 m.
+- Not derived from H1; why eps stays finite as nu -> 0 stays open. Not UET-distinct. Next: H5 (chaos as changed state values).

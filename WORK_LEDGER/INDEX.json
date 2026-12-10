@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1280,
+    "entries": 1281,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1027,
+      "research": 1028,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "7780b15660e78ff2bbda7ae6acc9ceba7bc4cbe20581bde858faa74175814d5f",
-      "entries": 7
+      "sha256": "7ab40221c93614a88875de0b536c60a8fbe16ccee822627136565aed6126ba56",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -26091,9 +26091,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "topic-010-wave-h2-the-pipes-energy-ledger-l1",
       "start_line": 69,
-      "end_line": 78,
+      "end_line": 79,
       "title": "Topic 0.10: wave H2, the pipe's energy ledger (L1)",
-      "entry_sha256": "e4eb3a531c45f5bffa011d9ffd4b7dc610be569ea7496ff17c840449880e8e0c",
+      "entry_sha256": "ad69fc47df03f8ed817c176ac71245cd2f77adb69c6c6036aaa8c5110e522239",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-010-wave-h4-the-cascade-as-energy-flowing-through-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-010-wave-h4-the-cascade-as-energy-flowing-through-l1",
+      "start_line": 80,
+      "end_line": 89,
+      "title": "Topic 0.10: wave H4, the cascade as energy flowing through (L1)",
+      "entry_sha256": "8f0e8507a70fc4ffc32971eb6882ec31c3d537cb49bd2e4c5739a7472aac5ae0",
       "stream": "research",
       "areas": [
         "research-core"

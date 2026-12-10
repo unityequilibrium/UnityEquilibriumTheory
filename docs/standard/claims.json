@@ -775,6 +775,15 @@
       "note": "Topic 0.10, wave H2. Layer-2 burn (C_B7) in a real flow; author's 'behaviour = energy through'. Not UET-distinct (Hagen-Poiseuille, Szymanski, Helmholtz)."
     },
     {
+      "claim_id": "C_CASCADE_THROUGHPUT",
+      "statement": "In a turbulent cascade (Sabra shell model) the energy throughput is set by the stirring and flows unchanged through every inertial scale; viscosity only chooses where it is burned: a 100-fold drop in viscosity changes the throughput by a factor 0.57 (laminar flow: 0.01) and moves the burn 5 shells smaller, as Kolmogorov 1941 says.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_H4_CASCADE_THROUGHPUT"
+      ],
+      "note": "Topic 0.10, wave H4. Model is an AI choice from the field, not derived from the H1 Navier-Stokes. Not UET-distinct. The finite limit of eps as nu -> 0 is not derived."
+    },
+    {
       "claim_id": "C_L3_OPENNESS_LAYER3",
       "statement": "The openness ceiling of D13 composes with the layer-3 pool equation of L3-2: with the drawn work filling the pool, S = eta K (sqrt T_h - sqrt T_c)^2 / e, the steady pool is linear in openness, the two persistence thresholds are one condition (T_c sigma_d = e delta R*_min / eta), a structure survives ln(R_ss/R*_i)/delta after the system closes and appears -ln(1 - R*_i/R_ss)/delta after it opens.",
       "level": "FAILED",

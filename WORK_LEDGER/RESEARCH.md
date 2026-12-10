@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1027. Counts describe records, not accomplishments.
+Indexed entries: 1028. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-10 | [Topic 0.10: wave H4, the cascade as energy flowing through (L1)](2026/2026-12-10.md#topic-010-wave-h4-the-cascade-as-energy-flowing-through-l1) (L80) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Topic 0.10: wave H2, the pipe's energy ledger (L1)](2026/2026-12-10.md#topic-010-wave-h2-the-pipes-energy-ledger-l1) (L69) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Topic 0.10: wave H1, Navier-Stokes from the parent action (L1)](2026/2026-12-10.md#topic-010-wave-h1-navier-stokes-from-the-parent-action-l1) (L58) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Topic 0.10: research design on the current parent action](2026/2026-12-10.md#topic-010-research-design-on-the-current-parent-action) (L47) | research-core | explicit_stream_and_area |
