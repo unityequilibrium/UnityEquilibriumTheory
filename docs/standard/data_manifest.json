@@ -660,6 +660,18 @@
       "license": "Short excerpts of public papers for one derived number; cite Hoferichter et al. 2015 and FLAG 2024",
       "visibility": "PUBLIC",
       "note": "Author's permission 2026-12-10 ('Yes, download both'). PDFs kept outside the repo: 1506.04142 186,087 bytes sha256 c397058d30ca900f20c1ee471e8d6e80341732c0e6c91415e487a41741526509; 2411.04268 9,756,051 bytes sha256 6252842558fba7e072db4d61e682b0678f7fe9582734f8860dc7858651e5bc6d. Used as inputs to the nucleon psi charge (wave NP1), not to fit or test any claim."
+    },
+    {
+      "data_id": "DAMOUR_DONOGHUE_2010_BINDING",
+      "description": "Light-quark-mass sensitivity of nuclear binding energy per atom (semi-empirical form) and its error; hand-copied excerpt",
+      "source": "Damour and Donoghue 2010, Phys. Rev. D 82, 084033 (arXiv 1007.2792v2), eqs. 49, 51, 57, 58",
+      "doi_or_url": "https://arxiv.org/abs/1007.2792",
+      "retrieved": "2026-12-10",
+      "path": "docs/data/external/nuclear/dilaton_binding/damour_donoghue2010_excerpt.txt",
+      "sha256": "d986c177435513f92b56bce7a401a4d58315790c1fb945315e91c1b421f20c07",
+      "license": "Short excerpts of a public paper for one derived number; cite Damour and Donoghue 2010",
+      "visibility": "PUBLIC",
+      "note": "Author's permission 2026-12-10 ('Yes, download it'). PDF 442,399 bytes, sha256 4159cd5c6bbac301acd3bffd06e47e659709e3545a5b68302f34150a11a46e28, kept outside the repo. Input to wave NP2 material psi charges, not a fit or test of any claim."
     }
   ]
 }
