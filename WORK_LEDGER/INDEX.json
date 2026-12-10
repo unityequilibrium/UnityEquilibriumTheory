@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1285,
+    "entries": 1286,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1032,
+      "research": 1033,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "fe6efd450f62bf5d6355f896c4aaa0b26e3b0678e42ebe3390bebdb77ccf64f8",
-      "entries": 12
+      "sha256": "1b914d51fe42a218540836ca17bbb52d28f441db928732c5fcbdc5e53268751b",
+      "entries": 13
     },
     {
       "path": "2026-08-14.md",
@@ -26191,9 +26191,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "topic-010-wave-h7-pipe-transition-as-puff-births-and-deaths-l1",
       "start_line": 124,
-      "end_line": 133,
+      "end_line": 134,
       "title": "Topic 0.10: wave H7, pipe transition as puff births and deaths (L1)",
-      "entry_sha256": "c3d804121a25fac154edd403bc9a3a736d28e6971e864f5dbad592956441df78",
+      "entry_sha256": "dc7159519114c0f3c63b643fa7a1dc0fba8a897931432cbb5f1f546be07ab7ae",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-physics-plan-for-the-matter-sector-of-the-parent-action",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-physics-plan-for-the-matter-sector-of-the-parent-action",
+      "start_line": 135,
+      "end_line": 144,
+      "title": "Core: physics plan for the matter sector of the parent action",
+      "entry_sha256": "3348abb9968dbda14c05c8b2294b6aaf80399b20e510110ce9b10060d54f8fdc",
       "stream": "research",
       "areas": [
         "research-core"
