@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_H1_FLUID_FROM_ACTION",
+  "claim_id": "C_FLUID_FROM_ACTION",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "dp_dm2_plus_half_chi2",
+      "value": 0.0,
+      "uncertainty": "identity, 20 random states, rel 1e-6",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "p_over_nT_at_T_over_m_0.01",
+      "value": 0.9988,
+      "uncertainty": "dilute, mu = m - 5T",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "m_chi2_over_n_at_T_over_m_0.01",
+      "value": 0.985,
+      "uncertainty": "correction -3T/(2m)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "cs2_over_5T_3m_at_T_over_m_0.01",
+      "value": 0.965,
+      "uncertainty": "relativistic and Bose corrections",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "psi_force_over_gravity_max",
+      "value": 5.1e-12,
+      "uncertainty": "T016 MICROSCOPE bound, chi = nucleon",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics_tests",
+      "value": 123,
+      "uncertainty": "passed",
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_fluid_from_action.py",
+    "commit": "db7bdeb78"
+  },
+  "artifacts": [],
+  "date": "2026-12-10",
+  "note": "Wave H1, topic 0.10 (design RESEARCH_DESIGN_2026-12-10, author 'Physics OK, start H1'). The parent action's matter sector, as a free thermal O(2) gas, gives the hydrodynamic EOS (massless and dilute limits reproduced, c_s^2 from 1/3 to 5T/3m). The exchange of C_EXCHANGE_DERIVED becomes a body force (1/2) g_c <|chi|^2> grad psi = -(dp/dm^2) g_c grad psi, which is -n grad m_eff for a dilute gas: each particle is pushed down the gradient of its own mass. Navier-Stokes with this force keeps its linear modes (exact shear and sound roots), Galilean invariance, non-negative dissipation and zero dissipation for rigid rotation; a fluid at rest settles to n ~ exp(-m_eff/T). For chi = nucleon the force is at most 5.1e-12 of gravity, so laboratory flows are unchanged. Viscosities eta, zeta are inputs here (wave H3). Nearest theory: relativistic kinetic theory and hydrodynamics (Landau-Lifshitz; Kovtun 2012); the psi term is the varying-mass (chameleon) force on a fluid. Not UET-distinct."
+}

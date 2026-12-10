@@ -27,3 +27,10 @@
 - Old Omega[C,I] engines dropped (u = -M grad C has no vortices; 930x, Re_c = 360 x 2 pi, 1750 bridge not derived); O(2) two-fluid notes kept as structure only (T015 tree level FAILED).
 - Eight waves proposed (H1 NS from the action with the psi body force, H2 viscous burn, H3 Kubo viscosity, H4 Kolmogorov throughput, H5 chaos as changed state values, H6 superfluid from symmetry, H7 pipe transition, H8 Millennium out of scope), physics in words first.
 - No calculation; waiting for the author.
+
+## 2026-12-10 - Wave H1: Navier-Stokes from the parent action (C_FLUID_FROM_ACTION, L1)
+
+- Code `core/03_lanes/open_system/uet_fluid_from_action.py`, 123 physics tests (db7bdeb78).
+- Free O(2) gas gives the EOS; the exchange term becomes the body force -(dp/dm^2) g_c grad psi = -n grad m_eff (dilute).
+- NS modes, Galilean shift, dissipation >= 0, rigid rotation burns nothing, hydrostatic n ~ exp(-m_eff/T) checked.
+- Force at most 5.1e-12 of gravity (T016); eta, zeta still inputs. Not UET-distinct. Next: H2 (viscous burn ledger).

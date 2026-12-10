@@ -757,6 +757,15 @@
       "note": "Reproduces the field (Gordon and Zarmi 1989; Lorenz et al. 2001); not UET-distinct. Mapping AI_FROM_FIELD. Answers which bookkeeping the ceiling assumes and how close the work peak and MaxEP are; it does not say where the real atmosphere sits (the field dispute, topics/0.10_Fluid_Dynamics_Chaos/Doc/LITERATURE_MAP_MAXEP_2026-12-03.md)."
     },
     {
+      "claim_id": "C_FLUID_FROM_ACTION",
+      "statement": "At long wavelengths the parent action's matter sector is a fluid obeying Navier-Stokes with one extra body force from psi, f = (1/2) g_c <|chi|^2> grad psi = -(dp/dm^2) g_c grad psi, which for a dilute gas is -n grad m_eff (each particle pushed down the gradient of its own mass); for chi = nucleon it is at most 5.1e-12 of gravity, so laboratory flows are unchanged.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_H1_FLUID_FROM_ACTION"
+      ],
+      "note": "Topic 0.10, wave H1. Free-gas EOS; eta and zeta are not fixed here (H3). Not UET-distinct (relativistic hydrodynamics, varying-mass force)."
+    },
+    {
       "claim_id": "C_L3_OPENNESS_LAYER3",
       "statement": "The openness ceiling of D13 composes with the layer-3 pool equation of L3-2: with the drawn work filling the pool, S = eta K (sqrt T_h - sqrt T_c)^2 / e, the steady pool is linear in openness, the two persistence thresholds are one condition (T_c sigma_d = e delta R*_min / eta), a structure survives ln(R_ss/R*_i)/delta after the system closes and appears -ln(1 - R*_i/R_ss)/delta after it opens.",
       "level": "FAILED",

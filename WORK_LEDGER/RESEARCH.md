@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1025. Counts describe records, not accomplishments.
+Indexed entries: 1026. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-10 | [Topic 0.10: wave H1, Navier-Stokes from the parent action (L1)](2026/2026-12-10.md#topic-010-wave-h1-navier-stokes-from-the-parent-action-l1) (L58) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Topic 0.10: research design on the current parent action](2026/2026-12-10.md#topic-010-research-design-on-the-current-parent-action) (L47) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Topic 0.21: wave GS1, SM gauge sector added as given (L1)](2026/2026-12-10.md#topic-021-wave-gs1-sm-gauge-sector-added-as-given-l1) (L36) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Topic 0.21: author chose that the mass gap's cost is one visible change](2026/2026-12-10.md#topic-021-author-chose-that-the-mass-gaps-cost-is-one-visible-change) (L25) | research-core | explicit_stream_and_area |
