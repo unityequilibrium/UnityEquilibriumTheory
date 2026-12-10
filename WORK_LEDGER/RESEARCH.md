@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1046. Counts describe records, not accomplishments.
+Indexed entries: 1047. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-10 | [Core: wave AR1, alpha in route B](2026/2026-12-10.md#core-wave-ar1-alpha-in-route-b) (L289) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Core: T051 raised to L2](2026/2026-12-10.md#core-t051-raised-to-l2) (L278) | research-standards | explicit_stream_and_area |
 | 2026-12-10 | [Core: T051 PASS and T052 FAIL (route B against MICROSCOPE and m_p/m_e)](2026/2026-12-10.md#core-t051-pass-and-t052-fail-route-b-against-microscope-and-m_pm_e) (L267) | research-standards | explicit_stream_and_area |
 | 2026-12-10 | [Core: route-B Test Cards T051 and T052 drafted](2026/2026-12-10.md#core-route-b-test-cards-t051-and-t052-drafted) (L256) | research-standards | explicit_stream_and_area |

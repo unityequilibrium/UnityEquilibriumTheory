@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-10 - Wave AR1: alpha in route B, next to mu and X_q (C_ALPHA_ROUTE_B, L1)
+
+- Code `core/03_lanes/scalar_tensor/uet_alpha_route_b.py`, 10 physics tests (324d8a005). Author chose 'alpha clocks in route B'.
+- q_alpha = (2 alpha/3pi)(6 + 2 w_light) = 0.0100-0.0124 (light-quark screening weight w is an AI range); mu moves 56-70 times more, opposite sign.
+- X_q = m_q/Lambda_3 moves by 7/9, so Lange's mu drift (which assumed X_q bounded apart) is not a clean route-B number; Yb+ E3/E2 sees alpha only (K = -6.95).
+- Not UET-distinct. Next: a CONSTRAINT card on d ln s/dt from the E3/E2 alpha drift (needs a new excerpt of the Lange paper already read).
+
 ## 2026-12-10 - T051 PASS, T052 FAIL: route B meets MICROSCOPE and m_p/m_e
 
 - Author approved both cards in chat ("Approve both"); one run each (R_T051_ROUTE_B_MICROSCOPE, R_T052_ROUTE_B_MU).

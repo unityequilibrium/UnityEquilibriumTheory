@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_AR1_ALPHA_ROUTE_B",
+  "claim_id": "C_ALPHA_ROUTE_B",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "alpha_charge_quark_mass",
+      "value": 0.01239,
+      "uncertainty": "light quarks screen at their masses (NP2's value)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "alpha_charge_pion_like",
+      "value": 0.01118,
+      "uncertainty": "light-quark screening at sqrt(m_q Lambda_3)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "alpha_charge_hadron_lambda3",
+      "value": 0.00998,
+      "uncertainty": "light-quark screening by hadrons following Lambda_3",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "alpha_over_mu_charge",
+      "value": -0.0178,
+      "uncertainty": "range -0.0143 to -0.0178 over the three light-quark readings; mu charge -0.696 (NP3)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "xq_charge",
+      "value": 0.7778,
+      "uncertainty": "X_q = m_q/Lambda_3, 1 - 2/9 (NP1)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "e3_e2_response_per_unit_dlns",
+      "value": -0.0861,
+      "uncertainty": "K = -6.95 (Lange 2021) times q_alpha; -0.0694 with hadron screening",
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_alpha_route_b.py",
+    "commit": "324d8a005"
+  },
+  "artifacts": [],
+  "date": "2026-12-10",
+  "note": "Wave AR1, core matter sector (route B, Theory Card 1b; gauge couplings held at a high scale, AI reading as in NP1/NP2). One-loop QED with decoupling: d ln alpha(0)/d ln s = (2 alpha/3pi) sum N_c Q^2 w_f, depending only on alpha(0). Leptons and c, b, t give 6; u, d, s give 2 w_light, where w_light is an AI range (2/9 hadrons follow Lambda_3, 11/18 pion-like, 1 quark masses), so q_alpha = 0.0100-0.0124. Per unit psi shift mu moves 56-70 times more than alpha with the opposite sign; X_q moves by 7/9. The Yb+ E3/E2 ratio responds to alpha only (K = -6.95, Lange 2021), so mu and X_q drop out. Consequence for earlier work: Lange's mu drift (used in T050/T052) assumed an independent bound on X_q, which in route B moves with mu; T052's FAIL came from methanol and is unchanged. Second routes: ODE across thresholds; numeric Lambda_3 for X_q. Not included: W boson and Higgs vev (gauge sector as given), two-loop QED, EM part of hadron masses. Nearest theory: coupled variation of constants (Damour-Donoghue 2010; Calmet-Fritzsch 2002; Langacker-Segre-Strassler 2002), where the alpha:mu ratio is model dependent. Not UET-distinct while every measured drift is zero."
+}

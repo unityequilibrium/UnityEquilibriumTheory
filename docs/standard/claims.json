@@ -1520,6 +1520,15 @@
       "note": "Core matter sector, wave NP3. T050 stays L2 for its stated lane; route-B numbers not yet compared with methanol or clock data (would need a new Test Card). Not UET-distinct."
     },
     {
+      "claim_id": "C_ALPHA_ROUTE_B",
+      "statement": "In route B, low-energy alpha moves with psi with charge d ln alpha/d ln s = 0.0100-0.0124 (light-quark screening by hadrons or at quark masses), 56-70 times less than mu = m_p/m_e and opposite in sign, while X_q = m_q/Lambda_QCD moves by 7/9; the Yb+ E3/E2 clock ratio responds to alpha only.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_AR1_ALPHA_ROUTE_B"
+      ],
+      "note": "Wave AR1 (core matter sector). Gauge couplings held at a high scale (AI reading); light-quark screening weight is an AI range. Built on C_NUCLEON_PSI_CHARGE and C_MU_ROUTE_B. Not UET-distinct."
+    },
+    {
       "claim_id": "C_T051_ROUTE_B_MICROSCOPE_G_C",
       "statement": "In route B, MICROSCOPE's eta(Ti, Pt) limits the psi coupling g_c through the route-B material charges (eta <= 0 for g_c^2 >= 0), as a function of lambda = 1/m_psi.",
       "level": "L2_CONFRONTED",

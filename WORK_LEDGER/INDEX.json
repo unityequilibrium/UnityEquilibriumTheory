@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1299,
+    "entries": 1300,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1046,
+      "research": 1047,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "debd1d4d509ee486854d9c61229609032aa11dba002b6994d1013497d90f1e0a",
-      "entries": 26
+      "sha256": "48af122949d979c50b3706e8a6783057e92ffea56b00b170646dd93fc4a03362",
+      "entries": 27
     },
     {
       "path": "2026-08-14.md",
@@ -26471,12 +26471,32 @@
       "source": "2026/2026-12-10.md",
       "anchor": "core-t051-raised-to-l2",
       "start_line": 278,
-      "end_line": 287,
+      "end_line": 288,
       "title": "Core: T051 raised to L2",
-      "entry_sha256": "93dba209d0c0d5dc23d983444e701c031dbec305667d2d79f0f9f56c4e0ad2cf",
+      "entry_sha256": "a3c0ca131f65cc38b564597f35deefabcbedfdebee26cda8c09a8de8ae8de88e",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-wave-ar1-alpha-in-route-b",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-wave-ar1-alpha-in-route-b",
+      "start_line": 289,
+      "end_line": 298,
+      "title": "Core: wave AR1, alpha in route B",
+      "entry_sha256": "9c38f4701d5f5cbf68660936071997079fa71df89ae37ee2b042c5d6d0b53360",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"
