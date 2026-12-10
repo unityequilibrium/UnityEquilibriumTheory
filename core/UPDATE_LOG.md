@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-10 - Wave NP3: m_p/m_e in route B (C_MU_ROUTE_B, L1)
+
+- Code `core/03_lanes/scalar_tensor/uet_mu_route_b.py`, 43 physics tests (ad7efefcb).
+- Delta ln mu = (Q_p - 1) Delta ln s = -0.696 Delta ln s (old lane +1). MR1 best point: +2.26e-7 at z = 0.89 (old -3.25e-7), -3.3e-17/yr (old +4.8e-17).
+- T050 stays L2 for its lane; route-B numbers not compared with data (new card needed). Fermions scale together, mu still moves.
+- Next: author decides on route-B Test Cards (MICROSCOPE, methanol/clocks).
+
 ## 2026-12-10 - Wave NP2 inputs: published binding sensitivity (C_MATERIAL_PSI_CHARGE, L1, restated)
 
 - Data DAMOUR_DONOGHUE_2010_BINDING (eq. 58); code 4d0f67398, 86 physics tests; alpha threshold running added (+0.0124, sign caught by a numeric test).

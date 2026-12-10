@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_NP3_MU_ROUTE_B",
+  "claim_id": "C_MU_ROUTE_B",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "mu_psi_charge_Q_p_minus_1",
+      "value": -0.696,
+      "uncertainty": "sigma inputs as NP2; old lane +1",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "route_B_dmu_over_mu_z0.89_best_point",
+      "value": 2.26e-07,
+      "uncertainty": "T040 best point, g_c at the T016 bound (old-lane bound, AI choice kept for comparison); old lane -3.25e-7",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "route_B_drift_today_best_point",
+      "value": -3.34e-17,
+      "uncertainty": "old lane +4.80e-17",
+      "unit": "per yr"
+    },
+    {
+      "name": "route_B_dmu_over_mu_range_200_runs",
+      "value": "0.9e-9 to 8.3e-7 in size",
+      "uncertainty": "MR1 range times 0.696",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "route_B_drift_range_200_runs",
+      "value": "up to 1.0e-16 in size",
+      "uncertainty": "MR1 range times 0.696",
+      "unit": "per yr"
+    },
+    {
+      "name": "physics_tests",
+      "value": 43,
+      "uncertainty": "passed",
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_mu_route_b.py",
+    "commit": "ad7efefcb"
+  },
+  "artifacts": [],
+  "date": "2026-12-10",
+  "note": "Wave NP3, core matter sector (route B, Theory Card 1b). With the old normalisation (m_chi = m_N), ln s(psi) equals the old lane's Delta ln mu, so MR1's psi histories carry over. In route B the electron mass scales as s and the proton as (1 - w) s^(2/9) + w s (gluon part through Lambda_3, NP1; w = sigma/m_p = 0.105), giving Delta ln mu = (Q_p - 1) Delta ln s = -0.696 Delta ln s. Every MR1 and T050 number changes sign and falls by 30 percent: best point Delta mu/mu(z = 0.89) = +2.26e-7 (old -3.25e-7), drift today -3.3e-17 per yr (old +4.8e-17). T050 (L2, PASS) stays true for its stated lane; it compared the old-lane numbers with methanol and clock data. The route-B numbers have not been compared with those data: that would need a new Test Card with criteria set first (the data are already seen). The g_c value is the T016 old-lane bound, kept for a like-for-like comparison although NP2 shows the route-B MICROSCOPE reading differs. Bears on the author's 'masses scale together' (2026-12-09): the fermion masses do, but mu still moves through the gluon part of m_p. Not included: EM part of m_p, alpha running (order 1e-3 of the effect). Not UET-distinct."
+}

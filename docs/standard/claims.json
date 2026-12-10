@@ -1511,6 +1511,15 @@
       "note": "Core matter sector, wave NP2. Binding sensitivity from Damour-Donoghue eq. 58 (29 percent error), sigma terms from Hoferichter 2015 and FLAG 2024; alpha threshold running included (1 percent). T016, T019 stay true for their lane; a route-B reading of MICROSCOPE needs a new Test Card. Not UET-distinct."
     },
     {
+      "claim_id": "C_MU_ROUTE_B",
+      "statement": "In route B the proton-to-electron mass ratio moves with psi as Delta ln mu = (Q_p - 1) Delta ln s = -0.696 Delta ln s, because the electron mass scales fully with s and the proton mass mostly through the gluon energy; the old nucleon-number lane's mu shifts (MR1, T050) change sign and fall by 30 percent, e.g. +2.26e-7 at z = 0.89 and -3.3e-17 per yr today for the T040 best point with g_c at the T016 bound.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_NP3_MU_ROUTE_B"
+      ],
+      "note": "Core matter sector, wave NP3. T050 stays L2 for its stated lane; route-B numbers not yet compared with methanol or clock data (would need a new Test Card). Not UET-distinct."
+    },
+    {
       "claim_id": "C_PSI_FUTURE_CEILING",
       "statement": "Run into the future with its own equations, UET's thawing psi (wave C1, the T040 grid allowed today) rolls to the bottom of its potential and leaves rho* as Lambda, so the future becomes Lambda without a chosen rate; under the author's horizon ceiling the area never falls, all 200 runs pass if psi's energy is not counted with the vacuum, and 93 of 200 pass if it is: an overdamped psi (m below 1.5 H_inf = 1.255 H0) overfills for ever after and a large displacement overfills today (T040's best point 1.013).",
       "level": "L1_CONSISTENT",

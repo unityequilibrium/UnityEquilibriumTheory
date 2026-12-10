@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1295,
+    "entries": 1296,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1042,
+      "research": 1043,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "d7203d55220e0bd5ccc74daba83f160e470b9dfd8e3a19905610d327c09557f5",
-      "entries": 22
+      "sha256": "6a70dfb468001df3ca7001b4f3693e8408427c852bb0edb77601db1ac5046158",
+      "entries": 23
     },
     {
       "path": "2026-08-14.md",
@@ -26391,9 +26391,29 @@
       "source": "2026/2026-12-10.md",
       "anchor": "core-wave-np2-inputs-published-binding-sensitivity-damour-donoghue-2010",
       "start_line": 234,
-      "end_line": 243,
+      "end_line": 244,
       "title": "Core: wave NP2 inputs, published binding sensitivity (Damour-Donoghue 2010)",
-      "entry_sha256": "eae84c60d22476eb03d9c21f10278a9c49ce1982868cd76a5e37e0f1cb9de4c8",
+      "entry_sha256": "3a850840ebf1009b5b1df2a59900f8a7e22e87824e4168f4fbecdee093c91cb1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-wave-np3-m_pm_e-in-route-b-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-wave-np3-m_pm_e-in-route-b-l1",
+      "start_line": 245,
+      "end_line": 254,
+      "title": "Core: wave NP3, m_p/m_e in route B (L1)",
+      "entry_sha256": "47b719a39ba25e345729a9faac8ffab0e38377777da750ce37120ed355b41f15",
       "stream": "research",
       "areas": [
         "research-core"
