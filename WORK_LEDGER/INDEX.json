@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 103,
-    "entries": 1275,
+    "entries": 1276,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1022,
+      "research": 1023,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "0bf9fd27c9327063f20628d147319c7221acec2d1707bc57416f526b7fa87a35",
-      "entries": 2
+      "sha256": "15d1022e886a5c106f93be0cdf5d4de8bc442a2c1380ba8fd09d9895202cccd2",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -25991,12 +25991,32 @@
       "source": "2026/2026-12-10.md",
       "anchor": "topic-021-field-map-of-the-yang-mills-mass-gap",
       "start_line": 14,
-      "end_line": 23,
+      "end_line": 24,
       "title": "Topic 0.21: field map of the Yang-Mills mass gap",
-      "entry_sha256": "345b8ffdfee7370f55672d676a7531c62bce963ee54ecec3663889f6c8451205",
+      "entry_sha256": "c8ecdbebbe6d41a48099a56d31133b25c007572e1700f22e2da35819f94f297b",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-021-author-chose-that-the-mass-gaps-cost-is-one-visible-change",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-021-author-chose-that-the-mass-gaps-cost-is-one-visible-change",
+      "start_line": 25,
+      "end_line": 34,
+      "title": "Topic 0.21: author chose that the mass gap's cost is one visible change",
+      "entry_sha256": "8bbc33a38c47c627dd18701c7d3bfde5e8bcf1551d00d292188c0ac4d7d88f26",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"

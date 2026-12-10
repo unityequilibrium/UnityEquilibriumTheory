@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1022. Counts describe records, not accomplishments.
+Indexed entries: 1023. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-10 | [Topic 0.21: author chose that the mass gap's cost is one visible change](2026/2026-12-10.md#topic-021-author-chose-that-the-mass-gaps-cost-is-one-visible-change) (L25) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Topic 0.21: field map of the Yang-Mills mass gap](2026/2026-12-10.md#topic-021-field-map-of-the-yang-mills-mass-gap) (L14) | research-standards | explicit_stream_and_area |
 | 2026-12-10 | [Topic 0.26: C_MU_DRIFT_ONE_PSI raised to L2](2026/2026-12-10.md#topic-026-c_mu_drift_one_psi-raised-to-l2) (L3) | research-standards | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: Test Card T050 approved, run, PASS](2026/2026-12-09.md#topic-026-test-card-t050-approved-run-pass) (L366) | research-standards | explicit_stream_and_area |

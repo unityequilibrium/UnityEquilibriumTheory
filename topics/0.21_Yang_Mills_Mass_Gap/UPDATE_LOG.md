@@ -6,3 +6,9 @@
 - Correction: the chat's "open question" whether F scales the gap like other masses was settled by Card v2 decision 5.
 - Blocker: the parent action has no gauge sector; any glueball number would at best reproduce lattice (L1).
 - Next: author picks a question (author's information-cost picture, gauge sector, or none) before any wave.
+
+## 2026-12-10 Author: the gap's cost is one visible change (no heat)
+- Author chose 'One visible change' over killed bits paid at a temperature; recorded in core/AUTHOR_PROPOSITION.md section 4.
+- [AI] Reading: the least energy that makes the gluon field differ from the vacuum, seen later; self-charged carrier cannot spread.
+- This is the field's definition of Delta, not UET-distinct; the words settle it, so no calculation was made.
+- Next: what stays open is the Clay proof, which needs a gauge sector in the parent action.
