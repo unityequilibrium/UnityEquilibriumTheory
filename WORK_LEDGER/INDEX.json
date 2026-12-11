@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1320,
+    "entries": 1321,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1067,
+      "research": 1068,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "bed0aa43fa84c13be13b9c27e9b10caa8c620e18c781287c51c7fb8e42a9adeb",
-      "entries": 19
+      "sha256": "719fd8665a8ef9f0d9a290c1cc243cbd405045d8a9b829d2175f844be19e1150",
+      "entries": 20
     },
     {
       "path": "2026-08-14.md",
@@ -26896,9 +26896,29 @@
       "source": "2026/2026-12-11.md",
       "anchor": "topic-023-t042-and-the-route-b-methanol-bound-closed-in-words",
       "start_line": 201,
-      "end_line": 210,
+      "end_line": 211,
       "title": "Topic 0.23: T042 and the route-B methanol bound closed in words",
-      "entry_sha256": "35130e1735684d6d5a89c2fa75502a748f39adc0031a29a34a09531b3831100c",
+      "entry_sha256": "64a45ceb9af9ec1f8689af144a138be0fa42f6f19919fea31d330e6dcaedf880",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-023-t026-follow-up-no-new-card",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-023-t026-follow-up-no-new-card",
+      "start_line": 212,
+      "end_line": 221,
+      "title": "Topic 0.23: T026 follow-up (no new card)",
+      "entry_sha256": "5e051e21ee0e460b233baa4c9b1076fdaaa2ab4996e4f4036de6037ec0e50f9a",
       "stream": "research",
       "areas": [
         "research-core"

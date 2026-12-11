@@ -1,5 +1,10 @@
 # Topic 0.23 update log
 
+## 2026-12-11 - T026 follow-up: a new yeast card would be decided by Monod saturation; none drafted
+
+- The card's threshold 0.457/h is about mu_max (0.46/h), which a Monod curve reaches only near 140 K_s: about 13 mM (K_s 0.09 mM) or 80 mM (K_s 0.55 mM, Verduyn 1990), both above the FAIL line 4.7 mM, whatever the trace mapping.
+- Also: invertase releases fructose too, and Dai's switch is a population threshold, not single-cell mu_max. Cause: question design. T026 stays INCONCLUSIVE; note `Doc/T026_FOLLOWUP_YEAST_2026-12-11.md`.
+
 ## 2026-12-11 - Two remaining STRESS_14 items closed in words (T042 optomechanics; route-B methanol bound)
 
 - T042: at fixed input power the linear optomechanics damping change is exactly odd in the detuning (intracavity photon number is even in it), so R = 0 is the field's identity; a nonzero R points to photothermal force or blue-side self-oscillation, both known. A new card would test the field's model only; none drafted (AI decision, autonomous mode).
