@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1309,
+    "entries": 1310,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1056,
+      "research": 1057,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "85fd5bf11b9dbc01251cde3e120173646749ce949957fc3494a253bb260a8955",
-      "entries": 8
+      "sha256": "995388a776b6a94938b70c3f3fe0c85742de49bb31a0b598b67262518c3c61dd",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -26676,9 +26676,29 @@
       "source": "2026/2026-12-11.md",
       "anchor": "topic-022-question-brief-for-leaf-versus-air-deficit-on-fluxnet",
       "start_line": 80,
-      "end_line": 89,
+      "end_line": 90,
       "title": "Topic 0.22: question brief for leaf versus air deficit on FLUXNET",
-      "entry_sha256": "b1ed90f57dbf85e3622098398a34f0eb5594c71c295cbd15f8ca4169e5b99f11",
+      "entry_sha256": "c9661500722c964798aa3373cbd7770dd40e7c748e1f42bc3964309084d05a37",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-022-b1-search-stops-the-leaf-deficit-card",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-022-b1-search-stops-the-leaf-deficit-card",
+      "start_line": 91,
+      "end_line": 100,
+      "title": "Topic 0.22: B1 search stops the leaf-deficit card",
+      "entry_sha256": "6340f178e9043df8c876c0a9482dd65dac041b524bf2d1304e0599baebcf7b97",
       "stream": "research",
       "areas": [
         "research-standards"

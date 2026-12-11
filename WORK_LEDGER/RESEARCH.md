@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1056. Counts describe records, not accomplishments.
+Indexed entries: 1057. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-11 | [Topic 0.22: B1 search stops the leaf-deficit card](2026/2026-12-11.md#topic-022-b1-search-stops-the-leaf-deficit-card) (L91) | research-standards | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.22: question brief for leaf versus air deficit on FLUXNET](2026/2026-12-11.md#topic-022-question-brief-for-leaf-versus-air-deficit-on-fluxnet) (L80) | research-standards | explicit_stream_and_area |
 | 2026-12-11 | [Core: DW1 daily cycle of water-use efficiency](2026/2026-12-11.md#core-dw1-daily-cycle-of-water-use-efficiency) (L69) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Core: LA1 canopy warmer than air](2026/2026-12-11.md#core-la1-canopy-warmer-than-air) (L58) | research-core | explicit_stream_and_area |

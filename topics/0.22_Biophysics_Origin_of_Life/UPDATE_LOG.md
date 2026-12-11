@@ -1,5 +1,10 @@
 # Topic 0.22 update log
 
+## 2026-12-11 - B1 search: field already answered leaf versus air deficit (no card)
+
+- Knauer et al. 2018 (GCB 24:694): six forest EC sites; G1 less sensitive to canopy-surface versus measurement-height meteorology; energy-balance non-closure dominates. `bigleaf` computes VPD_surf.
+- LA1 reproduces the field (small effect at high g_a); stays L1, no card. Cause: brief drafted before the B1 search. Possibly open, unsearched: low-g_a dry sites.
+
 ## 2026-12-11 - Question brief: leaf versus air deficit on FLUXNET (no card yet)
 
 - `Doc/PROPOSAL_LEAF_DEFICIT_WUE_FLUXNET_2026-12-11.md`: does GPP/LE follow leaf-surface D (LA1) or air D (P-model)? Rival b = 0, chain b in [-1, -0.5].
