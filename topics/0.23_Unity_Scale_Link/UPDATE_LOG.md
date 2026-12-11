@@ -1,5 +1,11 @@
 # Topic 0.23 update log
 
+## 2026-12-11 - "One law across scales" through route B: already tested by T052 (no new work)
+
+- Author chose Claude's pick ("Go with Claude's pick"): does route B's one psi drift reach cosmology without a refit? Records already answer it.
+- T052 (FAILED, 2026-12-10): one psi as both T040's dark energy and the matter coupling breaks methanol m_p/m_e (+3.61 sigma); T053 (L2) only shows two lab clocks agree on a null drift.
+- With g_c pushed toward 0 (author's reading) and Lambda from vacuum differences (author, 2026-12-09), psi carries no testable lab-to-cosmos drift; no rescue (STANDARD 16.4). Cause of the overlap: Claude proposed before reading R_T052.
+
 ## 2026-11-30 - Correction: stress test 17 asked the wrong question
 
 - "Differs from the field" does not judge a synthesis theory; the drag row used the author's analogy as a model; four values were AI guesses. Section 0 added; section 5 options withdrawn.

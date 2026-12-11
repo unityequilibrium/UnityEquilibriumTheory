@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1314,
+    "entries": 1315,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1061,
+      "research": 1062,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "2624f099887f55082d281af4b00d899d483cbfaf652dc618f021f5108ed3fbc7",
-      "entries": 13
+      "sha256": "40b015ad71a1a43ce6fff03cc1b68bf9894599f89ed7335ce885ae3ee6760a48",
+      "entries": 14
     },
     {
       "path": "2026-08-14.md",
@@ -26776,9 +26776,29 @@
       "source": "2026/2026-12-11.md",
       "anchor": "topic-022-search-on-one-selection-rule-for-both-plant-principles",
       "start_line": 135,
-      "end_line": 144,
+      "end_line": 145,
       "title": "Topic 0.22: search on one selection rule for both plant principles",
-      "entry_sha256": "5cbd570cdb97b0dfaf52c9f62e35e0ffaae9f13336ba7a7e46dabbf49dff5c5f",
+      "entry_sha256": "25a57db64a3edd7a972feeb60f9c881bf2dbc5d873221b25a0a97dc7fce6f297",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-023-claudes-cross-scale-pick-is-already-answered-by-t052",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-023-claudes-cross-scale-pick-is-already-answered-by-t052",
+      "start_line": 146,
+      "end_line": 155,
+      "title": "Topic 0.23: Claude's cross-scale pick is already answered by T052",
+      "entry_sha256": "3b4155ec7a1f4fe77f44d6ab5559158e4153fe9e1492f0fd75c0d239c73423e8",
       "stream": "research",
       "areas": [
         "research-core"
