@@ -1,3 +1,8 @@
+## 2026-12-11 - Search: is the energy cost of a copied record measured anywhere? (no card)
+
+- Erasure cost is measured in many systems (colloid, micro-oscillator, quantum dot, MscS channel); single-measurement demons (Koski 2014) test SD4's N = 1 case, which the field already gives.
+- Quantum Darwinism experiments measure the information plateau, not energy; no system measures redundancy and cost together, so SD4's "copy information < half its cost" has no data yet. Added to LITERATURE_MAP_QUANTUM_DARWINISM.
+
 ## 2026-10-26 - BaTiO3 clean-main publication review packet (not published)
 
 - Wave: provenance/dependency packaging only, on public main6da62c33f6e61311990f4588b44c7737f089710e,
