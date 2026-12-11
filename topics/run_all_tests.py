@@ -22,6 +22,7 @@ import argparse
 import ast
 import hashlib
 import json
+import os
 import platform
 import re
 import subprocess
@@ -99,6 +100,7 @@ class Suite:
     topic: str | None = None
     timeout_seconds: int = 1800
     success_pattern: str | None = None
+    env: dict[str, str] | None = None
 
 
 @dataclass
@@ -423,8 +425,15 @@ def resolve_topic(selector: str, topics: list[Path]) -> Path | None:
 
 
 def _pytest_suite(suite_id: str, paths: list[str], topic: str | None = None,
-                  extra_args: tuple[str, ...] = ()) -> Suite:
-    return Suite(suite_id, "pytest", [sys.executable, "-m", "pytest", "-q", *extra_args, *paths], paths, topic)
+                  extra_args: tuple[str, ...] = (), env: dict[str, str] | None = None) -> Suite:
+    return Suite(suite_id, "pytest", [sys.executable, "-m", "pytest", "-q", *extra_args, *paths], paths, topic,
+                 env=env)
+
+
+# With pytest-xdist every worker is its own process. If each one also lets
+# OpenBLAS start a thread per CPU, a 4-CPU runner carries 16 busy threads and
+# the parallel run is slower than one process. One BLAS thread per worker.
+SINGLE_THREAD_BLAS = {"OPENBLAS_NUM_THREADS": "1", "OMP_NUM_THREADS": "1", "MKL_NUM_THREADS": "1"}
 
 
 def all_suites(root: Path = REPO_ROOT) -> tuple[list[Suite], list[dict[str, Any]], list[str]]:
@@ -439,7 +448,8 @@ def all_suites(root: Path = REPO_ROOT) -> tuple[list[Suite], list[dict[str, Any]
         core_paths = ["core/05_tests"]
         # About 6,600 tests: run them on every CPU (pytest-xdist) so one slow
         # runner cannot push the suite past the job limit.
-        suites.append(_pytest_suite("core-tests", core_paths, extra_args=("-n", "auto")))
+        suites.append(_pytest_suite("core-tests", core_paths, extra_args=("-n", "auto"),
+                                    env=SINGLE_THREAD_BLAS))
     else:
         missing.append("core/05_tests: no pytest-compatible test modules found")
 
@@ -702,6 +712,7 @@ def run_suite(suite: Suite, report_dir: Path) -> SuiteResult:
         proc = subprocess.run(
             suite.command, cwd=REPO_ROOT, capture_output=True, text=True,
             encoding="utf-8", errors="replace", timeout=suite.timeout_seconds,
+            env={**os.environ, **suite.env} if suite.env else None,
         )
     except subprocess.TimeoutExpired as exc:
         stdout = exc.stdout.decode("utf-8", errors="replace") if isinstance(exc.stdout, bytes) else (exc.stdout or "")

@@ -357,6 +357,8 @@ def test_full_inventory_includes_the_runner_self_tests(tmp_path: Path, monkeypat
     assert "--count-only" in by_id["physics-tests"].command
     assert by_id["physics-tests"].kind == "check"
     assert "core/05_tests/physics".startswith(by_id["core-tests"].paths[0])
+    # Each xdist worker uses one BLAS thread so the workers do not oversubscribe the CPUs.
+    assert by_id["core-tests"].env["OPENBLAS_NUM_THREADS"] == "1"
 
 
 def test_list_mode_reports_gaps_without_becoming_a_test_failure(monkeypatch, capsys) -> None:
