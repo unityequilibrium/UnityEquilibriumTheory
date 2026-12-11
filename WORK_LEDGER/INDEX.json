@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1340,
+    "entries": 1341,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1084,
+      "research": 1085,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "077534ea24a448c8250d278658789b2011ca8b23a722ccbfc29e163a0f4e5bb2",
-      "entries": 39
+      "sha256": "46f858591fbbfb5d310cf23f58807c6b5cc1cb8d9e62164bee918ffecb99e7b0",
+      "entries": 40
     },
     {
       "path": "2026-08-14.md",
@@ -27296,9 +27296,29 @@
       "source": "2026/2026-12-11.md",
       "anchor": "topic-06-electroweak-field-map-and-the-higgs-vev-question",
       "start_line": 421,
-      "end_line": 430,
+      "end_line": 431,
       "title": "Topic 0.6: electroweak field map and the Higgs-vev question",
-      "entry_sha256": "cad839493a4ae25ec7435b878a01b6ff9d1c697600e02aed0d87bd462bab7123",
+      "entry_sha256": "76f2ff937439bc99fecdf5b26c6a27b5fe46829bb81b3ba721ddd2042a046ff0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-016-oklo-bound-on-psi-through-route-b",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-016-oklo-bound-on-psi-through-route-b",
+      "start_line": 432,
+      "end_line": 441,
+      "title": "Topic 0.16: Oklo bound on psi through route B",
+      "entry_sha256": "f6210dcb69004c048607e5dc994445264be8ce5f62e49ee2fd0af43586b669c2",
       "stream": "research",
       "areas": [
         "research-core"
