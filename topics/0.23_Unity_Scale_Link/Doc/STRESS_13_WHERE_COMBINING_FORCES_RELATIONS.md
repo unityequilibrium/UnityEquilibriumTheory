@@ -89,3 +89,27 @@ UET derive ชั้น 2 และ 3 ออกมาจาก action เดี�
 1. ขอข้อมูลดิบจากผู้เขียนงาน หรือหา supplementary/data repository ที่มีตาราง (ต้องขออนุญาตก่อนดาวน์โหลด)
 2. ใช้งานที่มีทั้งสองฝั่งในรูปเดียว แล้วอ่านจุดจากรูป ซึ่งต้องตกลงวิธีอ่านรูปใน Test Card ก่อนเปิด
 3. ใช้ความสัมพันธ์ที่อ่อนกว่า: Ma et al. รายงานว่า mechanical Q ฝั่งแดงกับฝั่งน้ำเงิน "ตรงกัน" ซึ่งเป็นข้อความ ไม่ใช่ตัวเลข จึงใช้ทดสอบไม่ได้
+
+## Addendum 2026-12-11: junction 12 and a new scan (Claude, autonomous mode)
+
+**12. Λ × inflation (horizon slots).** One slot per Planck area (μ = 1) means the measured Λ fixes N* = 53.68–54.83. With α = 1 this gives r = 0.00399–0.00416 and T_rh ≈ 7×10¹²–2×10¹⁴ GeV.
+- **Type:** value (a measured input gives a number in another field).
+- **Testable:** yes.
+  - n_s has already been tested: T048, L2, consistency.
+  - r is preregistered as a blind card: T054, approved, waiting for data with σ(r) ≤ 0.002.
+- **Is the null a pass?** No. Detecting r outside the band would make it FAIL.
+- **What it chooses:** Higgs inflation, or the middle of the mixed Higgs–R² family, but not minimal R²; see `topics/0.26_Cosmic_Dynamic_Frame/Doc/NOTE_T054_WHICH_ALPHA1_MODEL_2026-12-11.md`.
+- **Unresolved pressures:** the Higgs-mass stability bound for Higgs inflation, and the ACT n_s.
+- **Why it differs from junctions 1–11:** it does not tie free parameters together (type 2.2a), and the lab does not suppress it (2.2b). It is the first value-type junction that can be FAILED by data the field does not use to fix the same number.
+
+**Scan of the current 210 claims (2026-12-11).** I looked for other value-type junctions that use a measured input from one field to give a number in another field that the data do not yet fix.
+- **None found beyond 12.**
+- The candidates looked at, and why each does not qualify:
+  - **ψ as both dark energy and portal (J1/T052):** already refuted by T052. It is not reused (STANDARD §16.4).
+  - **Σ capped by the horizon capacity S_dS:** an inequality far from saturation (today's Σ is about 10¹⁰⁴ k against 3×10¹²² k [recall: Egan & Lineweaver 2010]). It is not testable.
+  - **Clocks × MICROSCOPE (T053 × T051):** both are null, so the null passes.
+  - **CosmIn 2017 one-ν:** excluded by n_s (C_COSMIN_2017_ONE_NU).
+- **Where a new value junction could come from (AI reading):**
+  - Only the seed (Λ) gives a fixed number that other fields leave free.
+  - The next link in its chain is the T_rh it needs: (β, ξ) of Higgs–R² first, and then the Higgs self-coupling at the inflation scale, which the measured m_h and m_t fix.
+  - Whether that region of the mixed model keeps the electroweak vacuum safe is a field question. It is unanswered in the papers read so far.

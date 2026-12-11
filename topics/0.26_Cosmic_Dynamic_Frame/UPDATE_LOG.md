@@ -1,5 +1,25 @@
 # 0.26 update log
 
+## 2026-12-11 Addendum 3: vacuum stability in R2 and Higgs-R2 (no card)
+- 2206.05926: lambda < 0 above 3.3e10 GeV (m_t 172.76); pure R2 survives preheating for xi <~ 1.6-1.7 [summary]. 2008.01096: scalaron lifts lambda at high energy only in a xi^2/alpha window; no T_reh bound given.
+- R2-like corner is stable but too slow for the seed's T_reh; Higgs-like corner is fast enough, its stability uncomputed in the sources read.
+- Junction 12 stays open; one field calculation decides it (Higgs-like Higgs-R2 at T_reh ~1e13 GeV).
+
+## 2026-12-11 Addendum 2: mixed Higgs-R2 model (no card)
+- 1904.04737: R2 cures Higgs inflation's strong coupling; n_s = 1 - 2/N, r = 12/N^2 kept. Reheating 1e9-1e15 GeV across the family (2207.04924 eq. 92; instant preheating Higgs-like).
+- Seed band 53.68-54.83 maps to T_reh 7e12-2e14 GeV (AI arithmetic, BG2012 eq. 4), matching the seed's 1.9e13: a mid-family region, a parameter constraint, not a test.
+- Vacuum stability at m_h = 125 GeV not answered in the papers read; ACT n_s tension unchanged.
+
+## 2026-12-11 Addendum: R2 vs Higgs markers (no card)
+- Higgs-mass stability bounds (Bezrukov & Gorbunov 2012) with recalled m_t 172.57, alpha_s 0.1180: R2 needs m_h > 115.8, Higgs inflation > 128.4 +- 2; measured 125.2 is 3.2 GeV below the Higgs-inflation bound.
+- So the seed's N* favours Higgs inflation while the Higgs mass favours R2 (or a UV-completed Higgs inflation): opposite pressures, neither decisive.
+- Future falsifier of seed + alpha = 1: R2 scalaron-clump gravitational waves (advanced DECIGO). Higgs-R2 mixed models not read.
+
+## 2026-12-11 Note: the seed's N* fits Higgs inflation, not minimal R2 (no card)
+- Bezrukov & Gorbunov 2012 (1111.4397): own reheating gives N = 54.37 (R2, T 3.1e9 GeV) and 57.66 (Higgs, T 6e13) at k = 0.002/Mpc.
+- At k = 0.05/Mpc (minus ln 25, AI arithmetic): R2 51.15 (outside the seed band 53.68-54.83), Higgs 54.44 (inside); seed T_rh 1.9e13 matches Higgs's order.
+- T054 unchanged (r band holds Higgs 0.00405). Not UET-distinct; ACT n_s tension shared by both. Doc/NOTE_T054_WHICH_ALPHA1_MODEL_2026-12-11.md.
+
 ## 2026-12-11 Brief T054 approved by the author
 - Author in chat: "Approve T054". Criteria of a2fa11539 unchanged; approval recorded in the brief header and the claim note. Claim stays L0 until a judged release exists.
 

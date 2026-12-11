@@ -6,10 +6,15 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1076. Counts describe records, not accomplishments.
+Indexed entries: 1081. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-11 | [Topic 0.26: electroweak vacuum stability along junction 12](2026/2026-12-11.md#topic-026-electroweak-vacuum-stability-along-junction-12) (L377) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.23: STRESS_13 junction 12 and scan for more value junctions](2026/2026-12-11.md#topic-023-stress_13-junction-12-and-scan-for-more-value-junctions) (L366) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.26: mixed Higgs-R2 model against the seed's N*](2026/2026-12-11.md#topic-026-mixed-higgs-r2-model-against-the-seeds-n) (L355) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.26: markers separating R2 from Higgs inflation](2026/2026-12-11.md#topic-026-markers-separating-r2-from-higgs-inflation) (L344) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.26: which alpha = 1 model fits the seed's N*](2026/2026-12-11.md#topic-026-which-alpha--1-model-fits-the-seeds-n) (L333) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.26: brief T054 approved](2026/2026-12-11.md#topic-026-brief-t054-approved) (L300) | research-standards | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.26: brief T054, blind prediction of r from the 4 pi seed](2026/2026-12-11.md#topic-026-brief-t054-blind-prediction-of-r-from-the-4-pi-seed) (L289) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.21: paused by the author](2026/2026-12-11.md#topic-021-paused-by-the-author) (L278) | research-core | explicit_stream_and_area |

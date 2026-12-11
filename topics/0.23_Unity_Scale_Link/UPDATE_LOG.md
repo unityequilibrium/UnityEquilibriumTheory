@@ -1,5 +1,10 @@
 # Topic 0.23 update log
 
+## 2026-12-11 STRESS_13 addendum: junction 12 (Lambda x inflation) and a scan for more
+- Added junction 12: the measured Lambda fixes N* (53.68-54.83), hence r (T054, blind) and T_rh; the first value-type junction that data can FAIL.
+- Scanned the 210 claims: no other value-type junction (J1 refuted by T052; Sigma <= S_dS far from saturation; clocks x MICROSCOPE null; CosmIn 2017 excluded).
+- Next link of the chain: Higgs-R2 region needed by T_rh -> electroweak vacuum stability with measured m_h, m_t (field question, unread).
+
 ## 2026-12-11 - Author closed T023, T025 and T033
 
 - Author in chat: "Close all three". Cards set to CLOSED with the reason in each note; results stay INCONCLUSIVE, claim levels unchanged.

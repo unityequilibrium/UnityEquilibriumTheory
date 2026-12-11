@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1331,
+    "entries": 1336,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1076,
+      "research": 1081,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "d3ccdd83b60fbfd98f25298ccb0f54c8d7e9c957cf5ef442fda9b0cda5a99d61",
-      "entries": 30
+      "sha256": "32c05e3999407487251a8b8370358bb3fb770be2e83b82469e56717a19b09e80",
+      "entries": 35
     },
     {
       "path": "2026-08-14.md",
@@ -27116,15 +27116,115 @@
       "source": "2026/2026-12-11.md",
       "anchor": "ci-cache-gauss-legendre-nodes-in-core-tests-and-give-each-xdist-worker-one-blas-thread",
       "start_line": 322,
-      "end_line": 331,
+      "end_line": 332,
       "title": "CI: cache Gauss-Legendre nodes in core tests and give each xdist worker one BLAS thread",
-      "entry_sha256": "344a6e820548a5b64964aec219f9bdd9fc52f5768dcc1b2732bc2b3affafbc88",
+      "entry_sha256": "3ab0e320c8db652dbd783a1b5a162c57e8a40eb5cef4e2a6b3c40242e82f30f0",
       "stream": "operations",
       "areas": [
         "repo-ops"
       ],
       "related_streams": [
         "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-026-which-alpha--1-model-fits-the-seeds-n",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-026-which-alpha--1-model-fits-the-seeds-n",
+      "start_line": 333,
+      "end_line": 343,
+      "title": "Topic 0.26: which alpha = 1 model fits the seed's N*",
+      "entry_sha256": "d28cb102019dd510d72341eebe7d65215aee805fea0f6d2528df15e2aab0ef10",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-026-markers-separating-r2-from-higgs-inflation",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-026-markers-separating-r2-from-higgs-inflation",
+      "start_line": 344,
+      "end_line": 354,
+      "title": "Topic 0.26: markers separating R2 from Higgs inflation",
+      "entry_sha256": "595d619656ae84605fbaaa1106aadfcf86bb5a3bdd5838bfe25b104eb34b42c9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-026-mixed-higgs-r2-model-against-the-seeds-n",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-026-mixed-higgs-r2-model-against-the-seeds-n",
+      "start_line": 355,
+      "end_line": 365,
+      "title": "Topic 0.26: mixed Higgs-R2 model against the seed's N*",
+      "entry_sha256": "558c898b863e84ca1f9ebdcaf7a0b37a663adeb6a80af66b60e9e00aa3434efd",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-023-stress_13-junction-12-and-scan-for-more-value-junctions",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-023-stress_13-junction-12-and-scan-for-more-value-junctions",
+      "start_line": 366,
+      "end_line": 376,
+      "title": "Topic 0.23: STRESS_13 junction 12 and scan for more value junctions",
+      "entry_sha256": "9e11c78627d8e892fe1ae58fe9b0541e883da389ab8661c8bfb628940bf0f041",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-026-electroweak-vacuum-stability-along-junction-12",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-026-electroweak-vacuum-stability-along-junction-12",
+      "start_line": 377,
+      "end_line": 386,
+      "title": "Topic 0.26: electroweak vacuum stability along junction 12",
+      "entry_sha256": "e6a1f668a1442451b421e8d8aea38808c8acb2ebbb183e3b24cd47eb33733733",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],
