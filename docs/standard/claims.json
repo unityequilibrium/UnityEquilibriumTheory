@@ -656,6 +656,15 @@
       "note": "Maximum power fixes H but not the warming: g_a is a position value. Dry sites lose more, in the direction of Kleidon's arid water-use efficiencies. Not UET-distinct."
     },
     {
+      "claim_id": "C_DW1_DAILY_WUE",
+      "statement": "Weighting the least-cost water-use efficiency by the daily cycle (carbon only in light, air driest in the afternoon) gives daily WUE = c_a (1 - chi)/(1.6 <D>_I) with <D>_I/D24 = 1 - a pi sin(phi)/4, a factor 0.90 (a = 0.3) and 0.80 (a = 0.6) at a 14.5 h peak, divided again by 1 + f_night for night water loss; slow (acclimated) and instant stomatal adjustment agree within 0.5%.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_DW1_DAILY_WUE"
+      ],
+      "note": "The two field readings of stomatal timing cannot be separated by daily totals. Shapes and night fraction are AI examples. Not UET-distinct."
+    },
+    {
       "claim_id": "C_L3_ENTROPY_DIVIDER",
       "statement": "The environment that receives a system's entropy (the divider, at T_c) sets both its resource and its ability to persist: the usable part of a heat store is the exergy C[(T0 - T_c) - T_c ln(T0/T_c)], which vanishes as C (T0 - T_c)^2/(2 T0) when the divider is as warm as the store (alone), and a structure that needs work W_m through linear contacts persists only if T_c <= T_c* = (sqrt(T_h) - sqrt(W_m/K))^2 with K = K_h K_c/(K_h + K_c), a sink threshold beside the supply threshold S* of C_L3_SUPPLY.",
       "level": "L1_CONSISTENT",

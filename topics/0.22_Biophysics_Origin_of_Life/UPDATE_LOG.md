@@ -1,5 +1,10 @@
 # Topic 0.22 update log
 
+## 2026-12-11 - Wave DW1: daily cycle (L1, core)
+
+- Code `core/03_lanes/persistence/uet_daily_wue.py`, 6 physics tests; claim C_DW1_DAILY_WUE.
+- Daily factor 0.73-0.90; slow and instant stomata agree; joined eta_water now brackets Kleidon's 0.034.
+
 ## 2026-12-11 - Wave LA1: canopy warmer than air (L1, core)
 
 - Code `core/03_lanes/persistence/uet_leaf_air.py`, 6 physics tests; claim C_LA1_LEAF_AIR.

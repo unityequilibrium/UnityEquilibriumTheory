@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1054. Counts describe records, not accomplishments.
+Indexed entries: 1055. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-11 | [Core: DW1 daily cycle of water-use efficiency](2026/2026-12-11.md#core-dw1-daily-cycle-of-water-use-efficiency) (L69) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Core: LA1 canopy warmer than air](2026/2026-12-11.md#core-la1-canopy-warmer-than-air) (L58) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Core: PF1 plant share f2 from both paths](2026/2026-12-11.md#core-pf1-plant-share-f2-from-both-paths) (L47) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.22: field map for the plant share f2](2026/2026-12-11.md#topic-022-field-map-for-the-plant-share-f2) (L36) | research-core | explicit_stream_and_area |

@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-11 - DW1: daily cycle (leaf-to-ecosystem step 2)
+
+- Author in chat: "ต่อๆ". Light only in daytime, afternoon-dry air, night water loss; slow (P-model) and instant (Medlyn form) stomata.
+- Factor 0.90 humid, 0.80 dry (0.81, 0.73 with 10% night loss); the two stomatal readings differ by under 0.5% (Claude's guess of 2x was wrong).
+- With PF1 and LA1: eta_water 0.037-0.042 humid, 0.022-0.024 dry, either side of Kleidon's fitted 0.034. AI example climates, not data.
+- C_DW1_DAILY_WUE -> L1; counts 209 (L1 169). Not UET-distinct. Next: step 3 in words, or a card on data no fit has used.
+
 ## 2026-12-11 - LA1: canopy warmer than air (leaf-to-ecosystem step 1)
 
 - Author in chat: "ต่อๆ". Correction: maximum power fixes the sensible heat H, not the canopy-to-air gap; that needs g_a (position).

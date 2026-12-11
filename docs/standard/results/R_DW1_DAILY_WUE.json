@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_DW1_DAILY_WUE",
+  "claim_id": "C_DW1_DAILY_WUE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "light_weighted_deficit_ratio_humid",
+      "value": 1.187,
+      "uncertainty": "a 0.3, peak 14.5 h; closed form 1 - a pi sin(phi)/4",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "light_weighted_deficit_ratio_dry",
+      "value": 1.374,
+      "uncertainty": "a 0.6",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "daily_factor_slow_humid",
+      "value": 0.896,
+      "uncertainty": "no night loss; 0.814 with 10% night loss",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "daily_factor_fast_humid",
+      "value": 0.897,
+      "uncertainty": "no night loss; 0.815 with 10%",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "daily_factor_slow_dry",
+      "value": 0.805,
+      "uncertainty": "no night loss; 0.732 with 10%",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "daily_factor_fast_dry",
+      "value": 0.808,
+      "uncertainty": "no night loss; 0.735 with 10%",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "eta_water_humid_PF1_LA1_DW1",
+      "value": "0.037-0.042",
+      "uncertainty": "0.046 (LA1, g_a 0.02) times 0.81-0.90; AI example climate",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "eta_water_dry_PF1_LA1_DW1",
+      "value": "0.022-0.024",
+      "uncertainty": "0.030 (LA1, g_a 0.02) times 0.73-0.80; AI example climate",
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_daily_wue.py",
+    "commit": "f7b6f78ca"
+  },
+  "artifacts": [],
+  "date": "2026-12-11",
+  "note": "Wave DW1, step 2 of the leaf-to-ecosystem gap (author in chat 2026-12-11: 'ต่อๆ'). Daily WUE = sum A / sum E with light only from 6 to 18 h, afternoon-peaked deficit, and night water loss; slow (P-model acclimated chi) and fast (instant least cost, the Medlyn 2011 form with g1 = xi) stomata. Both modes give the same factor within 0.5%, against Claude's words-first guess of a factor-two difference: the light-weighted deficit does the work, so this step cannot separate the two readings. With LA1, the joined eta_water is 0.037-0.042 (humid) and 0.022-0.024 (dry), on either side of Kleidon's fitted all-land median 0.034; the climates, daily shapes and night fraction are AI examples, not data. Step 3 (shade, mesophyll) not computed. Nearest known theory: P-model acclimation and Medlyn-type stomatal optimisation. Not UET-distinct."
+}

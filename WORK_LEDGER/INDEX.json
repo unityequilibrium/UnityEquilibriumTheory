@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1307,
+    "entries": 1308,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1054,
+      "research": 1055,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "d67dc1c5766dfb01004d1eb587b33c5ea0274fbca703cbea05bc0d765f4894bd",
-      "entries": 6
+      "sha256": "c3bab11507494ee6c70ab52eedc81ef2c68619384d3e206d52ddfb2d879edcb8",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -26636,9 +26636,29 @@
       "source": "2026/2026-12-11.md",
       "anchor": "core-la1-canopy-warmer-than-air",
       "start_line": 58,
-      "end_line": 67,
+      "end_line": 68,
       "title": "Core: LA1 canopy warmer than air",
-      "entry_sha256": "be1d125ccfae6bc6708a8e8177de894ec32e33015ac3218c792edd66676b213c",
+      "entry_sha256": "5387dc4080adb5f1bf3eb965e9c64cbb92b752e3e30c205132aed5c0c38aa267",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#core-dw1-daily-cycle-of-water-use-efficiency",
+      "source": "2026/2026-12-11.md",
+      "anchor": "core-dw1-daily-cycle-of-water-use-efficiency",
+      "start_line": 69,
+      "end_line": 78,
+      "title": "Core: DW1 daily cycle of water-use efficiency",
+      "entry_sha256": "d316e8b41c1b6815501d570d64c0c1286e58857b3464aa063cf035a61bf5ac36",
       "stream": "research",
       "areas": [
         "research-core"
