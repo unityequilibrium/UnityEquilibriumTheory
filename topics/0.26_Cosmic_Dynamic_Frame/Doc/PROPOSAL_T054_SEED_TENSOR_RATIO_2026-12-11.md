@@ -1,7 +1,7 @@
 # Question brief T054: r from the 4π seed (blind prediction for future data)
 
-> **Topic 0.26** · Claude drafted this 2026-12-11 (author in chat: "Draft r card") · STANDARD §16.2 · status: **DRAFT, waiting for author approval**
-> **This file is the preregistration.** The numbers and criteria below are frozen at this file's commit. Data that can decide the question do not exist yet.
+> **Topic 0.26** · Claude drafted this 2026-12-11 (author in chat: "Draft r card") · STANDARD §16.2 · status: **APPROVED by the author in chat on 2026-12-11 ("Approve T054"), role AUTHOR; brief and criteria approved together, before any judging data exist**
+> **This file is the preregistration.** The numbers and criteria below were frozen at commit a2fa11539 and approved without change. Data that can decide the question do not exist yet.
 
 ## A. Question
 - **A1.** In the Λ line built on the author's choices (one universe, only differences of vacuum energy, Λ set after the last drop, horizon = what can be seen), the 4π count fixes N* at one slot per Planck area. If inflation is Starobinsky-type, does the measured tensor-to-scalar ratio r fall in the band that N* gives?

@@ -1,5 +1,8 @@
 # 0.26 update log
 
+## 2026-12-11 Brief T054 approved by the author
+- Author in chat: "Approve T054". Criteria of a2fa11539 unchanged; approval recorded in the brief header and the claim note. Claim stays L0 until a judged release exists.
+
 ## 2026-12-11 Brief T054: r from the 4pi seed, blind prediction for future data (C_SEED_TENSOR_RATIO, L0)
 - Author: "Draft r card". Brief Doc/PROPOSAL_T054_SEED_TENSOR_RATIO_2026-12-11.md freezes the criteria; data do not exist yet.
 - mu = 1 gives N_* = 53.68-54.83; with alpha = 1 (AI choice) r = 0.00399-0.00416, n_s = 0.96274-0.96353. Judged on the first release with sigma(r) <= 0.002.

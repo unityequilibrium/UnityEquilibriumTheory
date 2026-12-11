@@ -1705,7 +1705,7 @@
       "statement": "With one slot per Planck area on the seed (mu = 1), N_* = 53.68-54.83, so if inflation is Starobinsky or Higgs type (alpha-attractor with alpha = 1, an AI choice) the tensor-to-scalar ratio is r = 12/N_*^2 = 0.00399-0.00416 at k = 0.05/Mpc, with n_s = 0.96274-0.96353.",
       "level": "L0_SPECULATIVE",
       "evidence": [],
-      "note": "Topic 0.26. Blind prediction preregistered in topics/0.26_Cosmic_Dynamic_Frame/Doc/PROPOSAL_T054_SEED_TENSOR_RATIO_2026-12-11.md (criteria frozen at that commit; judged on the first release with sigma(r) <= 0.002). Card JSON T054 waits for the data to exist (manifest needs a file and hash). Against Starobinsky with N_* free (r 0.0033-0.0048) the difference is below 2 sigma, so a PASS is not UET-distinct; a FAIL hits mu = 1 or the alpha = 1 choice."
+      "note": "Topic 0.26. Blind prediction preregistered in topics/0.26_Cosmic_Dynamic_Frame/Doc/PROPOSAL_T054_SEED_TENSOR_RATIO_2026-12-11.md (criteria frozen at that commit; judged on the first release with sigma(r) <= 0.002). Brief approved by the author in chat on 2026-12-11 ('Approve T054'). Card JSON T054 waits for the data to exist (manifest needs a file and hash); it will copy the approved criteria unchanged. Against Starobinsky with N_* free (r 0.0033-0.0048) the difference is below 2 sigma, so a PASS is not UET-distinct; a FAIL hits mu = 1 or the alpha = 1 choice."
     },
     {
       "claim_id": "C_BURN_GRAVITY",
