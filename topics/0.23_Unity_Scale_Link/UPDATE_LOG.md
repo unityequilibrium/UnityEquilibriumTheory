@@ -1,5 +1,10 @@
 # Topic 0.23 update log
 
+## 2026-12-11 - Two remaining STRESS_14 items closed in words (T042 optomechanics; route-B methanol bound)
+
+- T042: at fixed input power the linear optomechanics damping change is exactly odd in the detuning (intracavity photon number is even in it), so R = 0 is the field's identity; a nonzero R points to photothermal force or blue-side self-oscillation, both known. A new card would test the field's model only; none drafted (AI decision, autonomous mode).
+- Route-B methanol bound on g_c (core log, 2026-12-10): it needs a psi history, and the only one on record is T040's dark-energy psi, which T052 failed and the author's constant Lambda removes. With no history there is no bound to draw from methanol; no card.
+
 ## 2026-12-11 - T002/T014 follow-up: no independent R data yet; the line tests stellar models, not layer 3
 
 - Newest R data (Gontcharov 2026, 27 clusters) is T014's own source; TRGB and R2 papers set particle bounds. No independent HB/RGB count exists yet.

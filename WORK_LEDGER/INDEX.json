@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1319,
+    "entries": 1320,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1066,
+      "research": 1067,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "e8b431a65bd568174d7e0292e5ab3c12f881fea73859988b6b2f47a93faa408d",
-      "entries": 18
+      "sha256": "bed0aa43fa84c13be13b9c27e9b10caa8c620e18c781287c51c7fb8e42a9adeb",
+      "entries": 19
     },
     {
       "path": "2026-08-14.md",
@@ -26876,9 +26876,29 @@
       "source": "2026/2026-12-11.md",
       "anchor": "topic-013-search-for-a-measured-copy-cost-search-only",
       "start_line": 190,
-      "end_line": 199,
+      "end_line": 200,
       "title": "Topic 0.13: search for a measured copy cost (search only)",
-      "entry_sha256": "3d5d858faa60dc4c9e601069f2c384fe9ae1033579eb8a30cd2a6a87dbe760e2",
+      "entry_sha256": "37e8a0d9c36d85041e76a1c0d74dcf4dccbdcc03778a60a9c9acf72449975989",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-023-t042-and-the-route-b-methanol-bound-closed-in-words",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-023-t042-and-the-route-b-methanol-bound-closed-in-words",
+      "start_line": 201,
+      "end_line": 210,
+      "title": "Topic 0.23: T042 and the route-B methanol bound closed in words",
+      "entry_sha256": "35130e1735684d6d5a89c2fa75502a748f39adc0031a29a34a09531b3831100c",
       "stream": "research",
       "areas": [
         "research-core"

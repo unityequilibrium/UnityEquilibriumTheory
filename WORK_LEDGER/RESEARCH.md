@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1066. Counts describe records, not accomplishments.
+Indexed entries: 1067. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-11 | [Topic 0.23: T042 and the route-B methanol bound closed in words](2026/2026-12-11.md#topic-023-t042-and-the-route-b-methanol-bound-closed-in-words) (L201) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.13: search for a measured copy cost (search only)](2026/2026-12-11.md#topic-013-search-for-a-measured-copy-cost-search-only) (L190) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.23: T002/T014 follow-up (search only)](2026/2026-12-11.md#topic-023-t002t014-follow-up-search-only) (L179) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.26: 4 pi seed n_s against newer CMB and DESI DR2 (search only)](2026/2026-12-11.md#topic-026-4-pi-seed-n_s-against-newer-cmb-and-desi-dr2-search-only) (L168) | research-core | explicit_stream_and_area |
