@@ -1,0 +1,122 @@
+{
+  "test_card": "T053",
+  "inputs": {
+    "y1": -6.8e-18,
+    "s1": 7.5e-18,
+    "y2": -3.1000000000000005e-17,
+    "s2": 3.4000000000000004e-17,
+    "K_E3_E2": -6.95,
+    "K_rel_Cs": 0.83,
+    "kappa_Cs": -0.016,
+    "K_E3": -5.952845604369952
+  },
+  "q_mu": -0.6956465087317142,
+  "q_Xq": 0.7777777777777778,
+  "per_w_light": {
+    "hadron_lambda3": {
+      "w_light": 0.2222222222222222,
+      "q_alpha": 0.0099795206738772,
+      "a1_E3_E2": -0.06935766868344653,
+      "a2_E3_Cs": -0.7708506535715511,
+      "x1": 9.804251107452439e-17,
+      "sigma_x1": 1.0813512250866661e-16,
+      "x2": 4.021531259832104e-17,
+      "sigma_x2": 4.410711704331984e-17,
+      "chi2": 0.24518458381156166,
+      "dlns_dt_combined": 4.846387665619528e-17,
+      "sigma_combined": 4.084038955496268e-17,
+      "dlns_dt_2sigma_interval": [
+        -3.3216902453730076e-17,
+        1.3014465576612064e-16
+      ]
+    },
+    "pion_like": {
+      "w_light": 0.6111111111111112,
+      "q_alpha": 0.011183945582793413,
+      "a1_E3_E2": -0.07772842180041423,
+      "a2_E3_Cs": -0.7814289315886196,
+      "x1": 8.748408680496022e-17,
+      "sigma_x1": 9.648980162311789e-17,
+      "x2": 3.967091407401312e-17,
+      "sigma_x2": 4.3510034790853096e-17,
+      "chi2": 0.20405399053852893,
+      "dlns_dt_combined": 4.77502634809471e-17,
+      "sigma_combined": 3.966393769346722e-17,
+      "dlns_dt_2sigma_interval": [
+        -3.1577611905987336e-17,
+        1.2707813886788153e-16
+      ]
+    },
+    "quark_mass": {
+      "w_light": 1.0,
+      "q_alpha": 0.012388370491709627,
+      "a1_E3_E2": -0.08609917491738191,
+      "a2_E3_Cs": -0.792007209605688,
+      "x1": 7.89786894767002e-17,
+      "sigma_x1": 8.710884868753698e-17,
+      "x2": 3.9141057838897443e-17,
+      "sigma_x2": 4.2928902145887516e-17,
+      "chi2": 0.16828156677128103,
+      "dlns_dt_combined": 4.6925770720792005e-17,
+      "sigma_combined": 3.8506745770281225e-17,
+      "dlns_dt_2sigma_interval": [
+        -3.0087720819770445e-17,
+        1.2393926226135445e-16
+      ]
+    }
+  },
+  "outcome": "PASS",
+  "contract_id": "CORE_T053_ROUTE_B_CLOCKS_V1",
+  "contract_sha256": "563c2b609f30f91bd24ce46da6e11d96d8466c52d68d3218360d0816f72ee984",
+  "identities": [
+    {
+      "path": "docs/data/external/atomic/varying_mu/lange2021_alpha_excerpt.txt",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "5428e9e63009f9ee4ac64b381dd845a60364e66e6a2a7bf94ae57923942ffc2d",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/atomic/varying_mu/lange2021_results_excerpt.txt",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "4a9721b9a2dbb8f58a69dd706b84be2d9023c5e3a611d05d9781a2c3f6f3a03e",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/atomic/varying_mu/flambaum_dzuba2009_excerpt.txt",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "7907d553fa5f18897348c25a1af2895fa2d7ed97e44d1df685dfe5097489e3f9",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/observation/t053_route_b_clocks.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "b90dd89c7d8e4bc63405b6ab20e64a958e82dbb12161d5ab0f400dc59e0f520f",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/uet_alpha_route_b.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "57e7682357d5c2f1289553310351e6bce2288a1c7de8949c3562a33b6a2ae763",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/uet_mu_route_b.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "381919e2c8cb4896e2f8d5204ee5f330bc5429a5cc7e50bb0f0808fb423e0e47",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/uet_material_psi_charge.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "b7d93752d942afff79b2bf2d3580cd05bac7e54d7c09c006c8ffc423af50e20f",
+      "availability": "REQUIRED"
+    }
+  ]
+}
