@@ -1,5 +1,10 @@
 # Topic 0.23 update log
 
+## 2026-12-11 - T002/T014 follow-up: no independent R data yet; the line tests stellar models, not layer 3
+
+- Newest R data (Gontcharov 2026, 27 clusters) is T014's own source; TRGB and R2 papers set particle bounds. No independent HB/RGB count exists yet.
+- N = b tau is Little's law, already the field's R-method; the z ~ 2 gap tests stellar physics (He, core mixing, axion-like loss). No card; note `Doc/T002_T014_FOLLOWUP_2026-12-11.md`.
+
 ## 2026-12-11 - T028 follow-up: Lewin & Eyre-Walker 2026 Ne data; no new card
 
 - Lewin 2026 has 120 eukaryote Ne (8 protists, 8 fungi, no bacteria); overlap with Lynch-Marinov costs likely 6-8 species with Sung's, at the card's edge (AI estimate; Table S1 not opened, needs a download).

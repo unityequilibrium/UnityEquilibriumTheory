@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1064. Counts describe records, not accomplishments.
+Indexed entries: 1065. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-11 | [Topic 0.23: T002/T014 follow-up (search only)](2026/2026-12-11.md#topic-023-t002t014-follow-up-search-only) (L179) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.26: 4 pi seed n_s against newer CMB and DESI DR2 (search only)](2026/2026-12-11.md#topic-026-4-pi-seed-n_s-against-newer-cmb-and-desi-dr2-search-only) (L168) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.23: T028 follow-up with Lewin & Eyre-Walker 2026 Ne data](2026/2026-12-11.md#topic-023-t028-follow-up-with-lewin--eyre-walker-2026-ne-data) (L157) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.23: Claude's cross-scale pick is already answered by T052](2026/2026-12-11.md#topic-023-claudes-cross-scale-pick-is-already-answered-by-t052) (L146) | research-core | explicit_stream_and_area |
