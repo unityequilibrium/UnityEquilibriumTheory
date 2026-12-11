@@ -1,5 +1,10 @@
 # Topic 0.22 update log
 
+## 2026-12-11 - Search: one selection rule for maximum power and least cost (overlaps closed Q1)
+
+- Dewar 2010 already unifies plant optimisation theories via MEP (contested); Wolf et al. 2016 give the stomatal ESS under competition for water; beta is estimated from d13C against soils (Cheaib 2025), not derived.
+- The question overlaps Q1 "R* or MaxEP", which the author closed (STRESS_14); cause: Claude did not grep earlier maps first. Not reopened. Open, field-level only: a mechanistic beta.
+
 ## 2026-12-11 - Search: plant C:N from optimality already exists
 
 - Dong et al. 2022 (leaf N = optimal Vcmax N + structural N), Smith et al. 2019 (Vcmax from climate, 64%), McMurtrie 2008 and Caldararu 2019 (whole-plant C-N allocation), Raven 2003 (algae vs land C:N from composition).
