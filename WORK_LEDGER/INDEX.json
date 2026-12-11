@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1338,
+    "entries": 1339,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1082,
+      "research": 1083,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "d47f4bb916b9e14b192ee3d9c01b043ba4f3ebdd9118aeb01040dc6fc433004c",
-      "entries": 37
+      "sha256": "c27d0cbe2ba1cf4a06269a120eb2e80b412a9c6c8f5ace5e9d9e8a3849c089e5",
+      "entries": 38
     },
     {
       "path": "2026-08-14.md",
@@ -27256,9 +27256,29 @@
       "source": "2026/2026-12-11.md",
       "anchor": "topic-07-neutrino-mass-field-map-and-the-route-b-link-to-m_e",
       "start_line": 399,
-      "end_line": 408,
+      "end_line": 409,
       "title": "Topic 0.7: neutrino-mass field map and the route-B link to m_e",
-      "entry_sha256": "e7138659ff93e82ae4cfd6723a7e2821a293a9bde6aa3981f92dd56f2608fde6",
+      "entry_sha256": "d80ed3f37625adbc7c435e27151dc50368d97f56bd40a9805acf4c0c646366db",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-07-author-decision-m_r-carries-psi",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-07-author-decision-m_r-carries-psi",
+      "start_line": 410,
+      "end_line": 419,
+      "title": "Topic 0.7: author decision, M_R carries psi",
+      "entry_sha256": "6937e971b8f4d25f832e3399130e6d5a627102dc4ce379314cc2a08b67b7c1c6",
       "stream": "research",
       "areas": [
         "research-core"

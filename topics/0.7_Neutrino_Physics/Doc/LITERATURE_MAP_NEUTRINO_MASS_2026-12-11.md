@@ -45,3 +45,9 @@
 ## 5. Open questions
 1. Does the heavy Majorana mass M_R carry ψ? This structural question decides q_ν. It belongs to the author or the theory, not to the data.
 2. If the author wants to proceed, a short brief could test a fixed q_ν with the DESI fits for m_e and Σm together. With a ~1% bound on Δm_e, however, no difference from ΛCDM is expected (forecast below 2σ). Per §16.2 B3, no card.
+
+## 6. Author decision (2026-12-11)
+- Author in chat: M_R "carries ψ" (choice "Yes, carries ψ").
+- So q_ν = 1 for both Dirac and seesaw masses, the same as the electron. In route B, m_ν/m_e does not move with ψ, and every lepton mass moves together. This matches the author's earlier "masses scale together" (2026-12-09).
+- Consequence: the neutrino mass changes exactly as m_e does. The about 1% m_e bound from CMB + BAO is therefore also the bound on the neutrino mass since recombination. A test of the neutrino mass through ψ adds nothing beyond the m_e fits.
+- Recorded in core/AUTHOR_PROPOSITION.md §4.

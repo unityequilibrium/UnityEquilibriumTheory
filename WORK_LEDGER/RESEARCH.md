@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1082. Counts describe records, not accomplishments.
+Indexed entries: 1083. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-11 | [Topic 0.7: author decision, M_R carries psi](2026/2026-12-11.md#topic-07-author-decision-m_r-carries-psi) (L410) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.7: neutrino-mass field map and the route-B link to m_e](2026/2026-12-11.md#topic-07-neutrino-mass-field-map-and-the-route-b-link-to-m_e) (L399) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.26: electroweak vacuum stability along junction 12](2026/2026-12-11.md#topic-026-electroweak-vacuum-stability-along-junction-12) (L377) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.23: STRESS_13 junction 12 and scan for more value junctions](2026/2026-12-11.md#topic-023-stress_13-junction-12-and-scan-for-more-value-junctions) (L366) | research-core | explicit_stream_and_area |
