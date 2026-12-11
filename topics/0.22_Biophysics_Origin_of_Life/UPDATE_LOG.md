@@ -1,5 +1,10 @@
 # Topic 0.22 update log
 
+## 2026-12-11 - Search: plant C:N from optimality already exists
+
+- Dong et al. 2022 (leaf N = optimal Vcmax N + structural N), Smith et al. 2019 (Vcmax from climate, 64%), McMurtrie 2008 and Caldararu 2019 (whole-plant C-N allocation), Raven 2003 (algae vs land C:N from composition).
+- The "possibly open" piece is answered by least-cost theory (same family as PF1). Not seen (one search): optimal C:N chained to the grazing/detritus split, whose link (Cebrian) is a fit.
+
 ## 2026-12-11 - Field map for share f3 (plant to animal, both paths)
 
 - Author in chat: "Both paths" (f3 counts grazing and detritus). `Doc/LITERATURE_MAP_F3_PLANT_TO_ANIMAL_2026-12-11.md`.

@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1059. Counts describe records, not accomplishments.
+Indexed entries: 1060. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-11 | [Topic 0.22: search shows plant C:N already predicted by optimality](2026/2026-12-11.md#topic-022-search-shows-plant-cn-already-predicted-by-optimality) (L124) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.22: field map for share f3 (plant to animal)](2026/2026-12-11.md#topic-022-field-map-for-share-f3-plant-to-animal) (L113) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.22: dry low-g_a search closes the plant card line](2026/2026-12-11.md#topic-022-dry-low-g_a-search-closes-the-plant-card-line) (L102) | research-standards | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.22: B1 search stops the leaf-deficit card](2026/2026-12-11.md#topic-022-b1-search-stops-the-leaf-deficit-card) (L91) | research-standards | explicit_stream_and_area |

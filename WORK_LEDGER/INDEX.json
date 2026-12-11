@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1312,
+    "entries": 1313,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1059,
+      "research": 1060,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "717f822b1321f730224b1c2301fd53205288eda55bccc78def7382d60becd439",
-      "entries": 11
+      "sha256": "60bc9a54352d4d8aa155ca762a6b8c7bc8b552c70248dd3c3b26bbdc11c6ff05",
+      "entries": 12
     },
     {
       "path": "2026-08-14.md",
@@ -26736,9 +26736,29 @@
       "source": "2026/2026-12-11.md",
       "anchor": "topic-022-field-map-for-share-f3-plant-to-animal",
       "start_line": 113,
-      "end_line": 122,
+      "end_line": 123,
       "title": "Topic 0.22: field map for share f3 (plant to animal)",
-      "entry_sha256": "4f6057c341ad10966b798ba91dc0be6ec3acf996afc3d9025a0d626106982e4b",
+      "entry_sha256": "3d11bca6518db28309ab8908e9c9be3ebc2e28805fff8741e0f8079e1ad02929",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-022-search-shows-plant-cn-already-predicted-by-optimality",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-022-search-shows-plant-cn-already-predicted-by-optimality",
+      "start_line": 124,
+      "end_line": 133,
+      "title": "Topic 0.22: search shows plant C:N already predicted by optimality",
+      "entry_sha256": "6de09764a93b66bee52f4a2ca3910e26469730e0a5c9911b436be5eca8794aa6",
       "stream": "research",
       "areas": [
         "research-core"
