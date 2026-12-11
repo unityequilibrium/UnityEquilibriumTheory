@@ -62,4 +62,4 @@ Does the Higgs vev v (and therefore the W, Z and Higgs masses) carry ψ, like th
   - The scalings are G_F ∝ s⁻² and weak decay rates ∝ s.
   - The field's BBN bounds on Δv/v apply directly to s at BBN: about −1% to +2% from He-4, and [−0.5%, −0.1%] from deuterium (2403.09325). These bounds depend on which He-4 value is used.
   - ψ's history up to BBN is not fixed after T052, so this is a bound, not a test.
-- **Theory Card:** §1b of core/theory_card.json still names only the fermion masses. A wording amendment ("the Higgs vev carries s(ψ); fermion masses follow from fixed Yukawas, and M_R carries s(ψ) as well") is proposed here but **not made**: the Theory Card is edited only with the author's explicit approval.
+- **Theory Card:** §1b of core/theory_card.json still names only the fermion masses. A wording amendment ("the Higgs vev carries s(ψ); fermion masses follow from fixed Yukawas, and M_R carries s(ψ) as well") was made on 2026-12-11 after the author said "Amend card" (UET-PARENT-MATTER-B expression, the m_f meaning, and the card note).

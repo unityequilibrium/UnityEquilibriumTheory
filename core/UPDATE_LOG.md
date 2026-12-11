@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-11 Theory Card amendment: every mass scale carries s(psi)
+- Author in chat: "Yes, carries psi" (M_R, topic 0.7; Higgs vev, topic 0.6), then "Amend card".
+- UET-PARENT-MATTER-B now names the Higgs vev (W, Z, H masses; G_F as s^-2) and M_R as carrying s(psi); route B = varying-Higgs-vev class with the strong coupling fixed high.
+- Fermion-mass results unchanged (v s times a fixed Yukawa = m_f s). Version kept at 1. Checks: schema, preregistration, standard tests, calculation audit 0 errors.
+
 ## 2026-12-11 - DW1: daily cycle (leaf-to-ecosystem step 2)
 
 - Author in chat: "ต่อๆ". Light only in daytime, afternoon-dry air, night water loss; slow (P-model) and instant (Medlyn form) stomata.

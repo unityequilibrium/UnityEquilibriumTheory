@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1342,
+    "entries": 1343,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1086,
+      "research": 1087,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "9de5e3c3e446870f78b34b1556fec977ec0ee73808566c220dcfbf8e0548bd00",
-      "entries": 41
+      "sha256": "f1782be04c909cae0223cf95dd7fc7d662b92e80887a9e2ed3cc84e237dcb889",
+      "entries": 42
     },
     {
       "path": "2026-08-14.md",
@@ -27336,12 +27336,32 @@
       "source": "2026/2026-12-11.md",
       "anchor": "topic-06-author-decision-the-higgs-vev-carries-psi",
       "start_line": 443,
-      "end_line": 452,
+      "end_line": 453,
       "title": "Topic 0.6: author decision, the Higgs vev carries psi",
-      "entry_sha256": "de48949e957d87852100af9931a5e736ee9ce013dd4d63c6f97de8f3168c5fef",
+      "entry_sha256": "ca3ea5e3e92eb4011292f6c571a884d62378783046980f6fc370fd314604dd46",
       "stream": "research",
       "areas": [
         "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#core-theory-card-amended-every-mass-scale-carries-spsi",
+      "source": "2026/2026-12-11.md",
+      "anchor": "core-theory-card-amended-every-mass-scale-carries-spsi",
+      "start_line": 454,
+      "end_line": 463,
+      "title": "Core: Theory Card amended, every mass scale carries s(psi)",
+      "entry_sha256": "2d4cf1cf581a36ca22143481872f60459bdc8a0f96b92143c6858fe7643dabb1",
+      "stream": "research",
+      "areas": [
+        "research-standards"
       ],
       "related_streams": [
         "research"
