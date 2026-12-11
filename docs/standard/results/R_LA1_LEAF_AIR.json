@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_LA1_LEAF_AIR",
+  "claim_id": "C_LA1_LEAF_AIR",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "canopy_warming_humid_ga0.02",
+      "value": 0.75,
+      "uncertainty": "H 18 W/m2 from maximum power; AI example climate",
+      "unit": "K"
+    },
+    {
+      "name": "canopy_warming_dry_ga0.02",
+      "value": 2.71,
+      "uncertainty": "H 65 W/m2 (rain-limited); AI example climate",
+      "unit": "K"
+    },
+    {
+      "name": "wue_factor_humid",
+      "value": "0.888-0.976",
+      "uncertainty": "g_a 0.01-0.05 m/s",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "wue_factor_dry",
+      "value": "0.764-0.946",
+      "uncertainty": "g_a 0.01-0.05 m/s",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "eta_water_humid_ga0.02",
+      "value": 0.0464,
+      "uncertainty": "PF1 at D 1.5 kPa times the factor",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "eta_water_dry_ga0.02",
+      "value": 0.0304,
+      "uncertainty": "PF1 at D 2.5 kPa times the factor",
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_leaf_air.py",
+    "commit": "cbc55caeb"
+  },
+  "artifacts": [],
+  "date": "2026-12-11",
+  "note": "Wave LA1, step 1 of the leaf-to-ecosystem gap of PF1 (author in chat 2026-12-11: 'ต่อๆ'). Correction to Claude's words-first note: Kleidon's maximum power gives T_s - T_r with T_r the radiative temperature, not the canopy-to-air gap; maximum power fixes the sensible heat H, and the warming needs the aerodynamic conductance g_a (position). dT = H/(rho c_p g_a), canopy deficit D_c = e_sat(T_a + dT) - e_a, least-cost WUE at D_c. Factor 0.89-0.98 humid, 0.76-0.95 dry; the dry case moves the joined eta_water to 0.030, near Kleidon's fitted 0.034, the humid case to 0.046. Climates and g_a range are AI examples, not data. Steps 2-3 (daytime weighting, shade and mesophyll) not computed. Nearest known theory: Penman-Monteith canopy energy balance with decoupling (Jarvis and McNaughton 1986). Not UET-distinct."
+}

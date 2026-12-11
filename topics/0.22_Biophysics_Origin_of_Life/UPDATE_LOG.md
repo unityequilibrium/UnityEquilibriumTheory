@@ -1,5 +1,10 @@
 # Topic 0.22 update log
 
+## 2026-12-11 - Wave LA1: canopy warmer than air (L1, core)
+
+- Code `core/03_lanes/persistence/uet_leaf_air.py`, 6 physics tests; claim C_LA1_LEAF_AIR.
+- WUE factor 0.76-0.98; dry sites lose more. Needs the aerodynamic conductance g_a, a position value.
+
 ## 2026-12-11 - Wave PF1: the two paths joined (L1, core)
 
 - Code `core/03_lanes/persistence/uet_plant_share.py`, 8 physics tests; claim C_PF1_PLANT_SHARE.

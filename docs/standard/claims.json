@@ -647,6 +647,15 @@
       "note": "Path A = position (layer-2 maximum power), path B = selection (layer-3 least cost), joined at the author's request. The leaf-to-ecosystem step is not computed; beta is the field's fitted cost ratio. Not UET-distinct."
     },
     {
+      "claim_id": "C_LA1_LEAF_AIR",
+      "statement": "The sensible heat left by maximum power, H = J_opt - L E, warms the canopy by H/(rho c_p g_a) above the air; at the larger canopy vapour deficit the least-cost water-use efficiency of PF1 falls by a factor 0.89-0.98 where rain does not limit and 0.76-0.95 where it does, for g_a = 0.01-0.05 m/s.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_LA1_LEAF_AIR"
+      ],
+      "note": "Maximum power fixes H but not the warming: g_a is a position value. Dry sites lose more, in the direction of Kleidon's arid water-use efficiencies. Not UET-distinct."
+    },
+    {
       "claim_id": "C_L3_ENTROPY_DIVIDER",
       "statement": "The environment that receives a system's entropy (the divider, at T_c) sets both its resource and its ability to persist: the usable part of a heat store is the exergy C[(T0 - T_c) - T_c ln(T0/T_c)], which vanishes as C (T0 - T_c)^2/(2 T0) when the divider is as warm as the store (alone), and a structure that needs work W_m through linear contacts persists only if T_c <= T_c* = (sqrt(T_h) - sqrt(W_m/K))^2 with K = K_h K_c/(K_h + K_c), a sink threshold beside the supply threshold S* of C_L3_SUPPLY.",
       "level": "L1_CONSISTENT",

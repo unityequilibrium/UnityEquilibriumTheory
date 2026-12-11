@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-11 - LA1: canopy warmer than air (leaf-to-ecosystem step 1)
+
+- Author in chat: "ต่อๆ". Correction: maximum power fixes the sensible heat H, not the canopy-to-air gap; that needs g_a (position).
+- dT = H/(rho c_p g_a): 0.3-1.5 K humid, 1.1-5.4 K dry for g_a 0.05-0.01 m/s; WUE factor 0.89-0.98 humid, 0.76-0.95 dry.
+- Joined eta_water at g_a 0.02: 0.046 humid, 0.030 dry, against Kleidon's fitted 0.034. AI example climates, not data.
+- C_LA1_LEAF_AIR -> L1; counts 208 (L1 168). Not UET-distinct. Next: daytime weighting (step 2) in words.
+
 ## 2026-12-11 - PF1: plant share f2 from maximum power (position) and least cost (selection)
 
 - Author in chat: research both paths together, "Yes, join them". Field map in topic 0.22.

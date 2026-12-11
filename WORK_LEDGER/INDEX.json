@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1306,
+    "entries": 1307,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1053,
+      "research": 1054,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "490f70c89d743e25143b5d6a1394b307d1496003b89413c202fef5141dd54ead",
-      "entries": 5
+      "sha256": "d67dc1c5766dfb01004d1eb587b33c5ea0274fbca703cbea05bc0d765f4894bd",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -26616,9 +26616,29 @@
       "source": "2026/2026-12-11.md",
       "anchor": "core-pf1-plant-share-f2-from-both-paths",
       "start_line": 47,
-      "end_line": 56,
+      "end_line": 57,
       "title": "Core: PF1 plant share f2 from both paths",
-      "entry_sha256": "a280befc05d1940d488143c7a14c87a66206f0734f568e386629eebba1a706ce",
+      "entry_sha256": "d30f077b0ba3d0c857151d21c42004e1fa7d71fdbf450583f458390d3e0d49cc",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#core-la1-canopy-warmer-than-air",
+      "source": "2026/2026-12-11.md",
+      "anchor": "core-la1-canopy-warmer-than-air",
+      "start_line": 58,
+      "end_line": 67,
+      "title": "Core: LA1 canopy warmer than air",
+      "entry_sha256": "be1d125ccfae6bc6708a8e8177de894ec32e33015ac3218c792edd66676b213c",
       "stream": "research",
       "areas": [
         "research-core"
