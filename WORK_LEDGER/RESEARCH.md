@@ -6,10 +6,21 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1021. Counts describe records, not accomplishments.
+Indexed entries: 1032. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-10 | [Topic 0.10: wave H7, pipe transition as puff births and deaths (L1)](2026/2026-12-10.md#topic-010-wave-h7-pipe-transition-as-puff-births-and-deaths-l1) (L124) | research-core | explicit_stream_and_area |
+| 2026-12-10 | [Topic 0.10: author choice chi = gas atom; wave H3, gas viscosity (L1)](2026/2026-12-10.md#topic-010-author-choice-chi--gas-atom-wave-h3-gas-viscosity-l1) (L113) | research-core | explicit_stream_and_area |
+| 2026-12-10 | [Topic 0.10: wave H6, superfluid from the O(2) sector (L1)](2026/2026-12-10.md#topic-010-wave-h6-superfluid-from-the-o2-sector-l1) (L102) | research-core | explicit_stream_and_area |
+| 2026-12-10 | [Topic 0.10: wave H5, chaos as new state values and their cost (L1)](2026/2026-12-10.md#topic-010-wave-h5-chaos-as-new-state-values-and-their-cost-l1) (L91) | research-core | explicit_stream_and_area |
+| 2026-12-10 | [Topic 0.10: wave H4, the cascade as energy flowing through (L1)](2026/2026-12-10.md#topic-010-wave-h4-the-cascade-as-energy-flowing-through-l1) (L80) | research-core | explicit_stream_and_area |
+| 2026-12-10 | [Topic 0.10: wave H2, the pipe's energy ledger (L1)](2026/2026-12-10.md#topic-010-wave-h2-the-pipes-energy-ledger-l1) (L69) | research-core | explicit_stream_and_area |
+| 2026-12-10 | [Topic 0.10: wave H1, Navier-Stokes from the parent action (L1)](2026/2026-12-10.md#topic-010-wave-h1-navier-stokes-from-the-parent-action-l1) (L58) | research-core | explicit_stream_and_area |
+| 2026-12-10 | [Topic 0.10: research design on the current parent action](2026/2026-12-10.md#topic-010-research-design-on-the-current-parent-action) (L47) | research-core | explicit_stream_and_area |
+| 2026-12-10 | [Topic 0.21: wave GS1, SM gauge sector added as given (L1)](2026/2026-12-10.md#topic-021-wave-gs1-sm-gauge-sector-added-as-given-l1) (L36) | research-core | explicit_stream_and_area |
+| 2026-12-10 | [Topic 0.21: author chose that the mass gap's cost is one visible change](2026/2026-12-10.md#topic-021-author-chose-that-the-mass-gaps-cost-is-one-visible-change) (L25) | research-core | explicit_stream_and_area |
+| 2026-12-10 | [Topic 0.21: field map of the Yang-Mills mass gap](2026/2026-12-10.md#topic-021-field-map-of-the-yang-mills-mass-gap) (L14) | research-standards | explicit_stream_and_area |
 | 2026-12-10 | [Topic 0.26: C_MU_DRIFT_ONE_PSI raised to L2](2026/2026-12-10.md#topic-026-c_mu_drift_one_psi-raised-to-l2) (L3) | research-standards | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: Test Card T050 approved, run, PASS](2026/2026-12-09.md#topic-026-test-card-t050-approved-run-pass) (L366) | research-standards | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: data intake and draft Test Card T050 (m_p/m_e)](2026/2026-12-09.md#topic-026-data-intake-and-draft-test-card-t050-m_pm_e) (L355) | research-standards | explicit_stream_and_area |

@@ -1,0 +1,70 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_H4_CASCADE_THROUGHPUT",
+  "claim_id": "C_CASCADE_THROUGHPUT",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "eps_nu_1e-3",
+      "value": 0.092,
+      "uncertainty": "time average, Sabra, N = 16, f0 = 0.05(1+i)",
+      "unit": "model units"
+    },
+    {
+      "name": "eps_nu_1e-5",
+      "value": 0.053,
+      "uncertainty": "same",
+      "unit": "model units"
+    },
+    {
+      "name": "eps_ratio_for_100x_lower_nu",
+      "value": 0.57,
+      "uncertainty": "laminar flow would give 0.01",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "burn_peak_shift_shells",
+      "value": 5,
+      "uncertainty": "K41 expects (3/4) log2(100) = 5.0",
+      "unit": "shells"
+    },
+    {
+      "name": "flux_over_eps_shells_0_7",
+      "value": 1.0,
+      "uncertainty": "within 0.1 at nu = 1e-5",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "zeta2_shells_2_9",
+      "value": 0.79,
+      "uncertainty": "K41 2/3; Sabra intermittent about 0.72; finite inertial range",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "air_kolmogorov_length",
+      "value": 0.00136,
+      "uncertainty": "eps 1e-3 W/kg, nu 1.5e-5 m^2/s (AI-chosen typical values)",
+      "unit": "m"
+    },
+    {
+      "name": "air_degrees_of_freedom_100m",
+      "value": 400000000000000.0,
+      "uncertainty": "(L/eta)^3, L = 100 m",
+      "unit": "count"
+    },
+    {
+      "name": "physics_tests",
+      "value": 72,
+      "uncertainty": "passed",
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_cascade_throughput.py",
+    "commit": "5cab24b72"
+  },
+  "artifacts": [],
+  "date": "2026-12-10",
+  "note": "Wave H4, topic 0.10. Author's 'behaviour = energy flowing through' read on turbulence: the throughput eps is set by the stirring and passes through every inertial scale (flux = eps), viscosity only sets where it is burned (eta_K = (nu^3/eps)^(1/4)); over a 100-fold drop in nu eps changes by 0.57 against 0.01 for laminar flow, and the burn moves 5 shells smaller as K41 says. Model: Sabra shell model (L'vov et al. 1998), an AI choice from the field; it shares the energy and helicity invariants and local cascade of 3D Navier-Stokes but is not derived from the H1 equations, so the 3D statement it stands for is Kolmogorov's 4/5 law. Why eps stays finite as nu -> 0 is not derived (open, tied to the Millennium problem). Rewrites the legacy 'Kolmogorov k^-5/3 match', which the old solver had built in. Not UET-distinct."
+}

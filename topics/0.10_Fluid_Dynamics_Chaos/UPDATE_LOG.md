@@ -20,3 +20,59 @@
 - The ceiling is exactly the work peak when the work leaves the system. The field's model dissipates the work into the cold box: its peak is lower by about d/4 (0.84 of the ceiling at T1*/T0* = 0.5) and sits right of the MaxEP point by about d/8, since W = T1 S.
 - The MaxEP point gives up only 1 percent of the peak work at T1*/T0* = 0.5; sigma T^4 radiation changes the peak by under 2 percent against the linearised ceiling.
 - Reproduces Gordon and Zarmi 1989 and Lorenz et al. 2001; not UET-distinct. No data used.
+
+## 2026-12-10 - Research design on the current parent action
+
+- Author asked to redesign 0.10 on the current equations. Note: `Doc/RESEARCH_DESIGN_2026-12-10.md`.
+- Old Omega[C,I] engines dropped (u = -M grad C has no vortices; 930x, Re_c = 360 x 2 pi, 1750 bridge not derived); O(2) two-fluid notes kept as structure only (T015 tree level FAILED).
+- Eight waves proposed (H1 NS from the action with the psi body force, H2 viscous burn, H3 Kubo viscosity, H4 Kolmogorov throughput, H5 chaos as changed state values, H6 superfluid from symmetry, H7 pipe transition, H8 Millennium out of scope), physics in words first.
+- No calculation; waiting for the author.
+
+## 2026-12-10 - Wave H1: Navier-Stokes from the parent action (C_FLUID_FROM_ACTION, L1)
+
+- Code `core/03_lanes/open_system/uet_fluid_from_action.py`, 123 physics tests (db7bdeb78).
+- Free O(2) gas gives the EOS; the exchange term becomes the body force -(dp/dm^2) g_c grad psi = -n grad m_eff (dilute).
+- NS modes, Galilean shift, dissipation >= 0, rigid rotation burns nothing, hydrostatic n ~ exp(-m_eff/T) checked.
+- Force at most 5.1e-12 of gravity (T016); eta, zeta still inputs. Not UET-distinct. Next: H2 (viscous burn ledger).
+
+## 2026-12-10 - Wave H2: the pipe's energy ledger (C_PIPE_BURN_LEDGER, L1)
+
+- Code `core/03_lanes/open_system/uet_pipe_burn.py`, 73 physics tests (4c7c679d1).
+- Spin-up: dK/dt = Delta P Q - Phi at every instant; steady: all burned; store fills at rate j1^2 nu/R^2.
+- At fixed flux laminar flow burns least (Helmholtz); at fixed Delta P the burn is Delta P Q: the extremum depends on what is held fixed.
+- Water, R 5 mm, Re 1000: 2.5e-4 W per metre, 9e16 bit/s in k_B T ln 2 units. Not UET-distinct. Next: H4 (Kolmogorov throughput).
+
+## 2026-12-10 - Wave H4: the cascade as energy flowing through (C_CASCADE_THROUGHPUT, L1)
+
+- Code `core/03_lanes/open_system/uet_cascade_throughput.py` (Sabra shell model, AI choice), 72 physics tests (5cab24b72).
+- nu down 100x: eps 0.092 -> 0.053 (laminar would be 100x less); burn peak moves 5 shells (K41: 5.0); flux = eps through shells 0-7.
+- zeta2 = 0.79 (K41 2/3, Sabra about 0.72). Air: eta_K = 1.4 mm, about 4e14 degrees of freedom in 100 m.
+- Not derived from H1; why eps stays finite as nu -> 0 stays open. Not UET-distinct. Next: H5 (chaos as changed state values).
+
+## 2026-12-10 - Wave H5: chaos as new state values and their cost (C_CHAOS_INFORMATION_COST, L1)
+
+- Code `core/03_lanes/open_system/uet_chaos_information.py`, 27 physics tests (c5c2a4039). Checked on logistic (ln 2) and Lorenz (sum exact).
+- Cascade: lambda tau_K about 0.02. 3D (Ruelle): one nat per Kolmogorov cell per Kolmogorov time, 2.7e9 nats/s/kg in air.
+- Burn / least wiping = smallest eddy energy / k_B T: about 1e8 (air 9e7, water 4e7). Laminar flow burns with no new information.
+- AI reading of the author's picture; not UET-distinct. Next: H6 (superfluid from O(2) symmetry), or H3/H7 after the chi choice.
+
+## 2026-12-10 - Wave H6: superfluid from the O(2) sector (C_SUPERFLUID_FROM_O2, L1)
+
+- Code `core/03_lanes/open_system/uet_superfluid_o2.py`, 113 physics tests (9cdc19ce9); rewrites the legacy CORE_O2 notes.
+- Goldstone ripple = sound by two routes; Landau critical speed = c_s (no rotons at tree level); second sound c/sqrt(3) at low T.
+- psi pushes the superflow with the H1 force. No He-4 numbers: T015 stays FAILED and is not rescued.
+- Not UET-distinct. Next: H3 and H7 need the author's choice of what chi is.
+
+## 2026-12-10 - Author choice chi = gas atom; wave H3: gas viscosity from the contact term (C_GAS_VISCOSITY_CONTACT, L1)
+
+- Author chose chi = gas atom (row in core/AUTHOR_PROPOSITION.md section 4). Code `uet_gas_viscosity.py`, 83 physics tests (5b2006557).
+- eta = 5 sqrt(m k T)/(128 sqrt(pi) a^2) for k a << 1; unitary 15 (m k T)^(3/2)/(128 sqrt(pi) hbar^2) above; hard spheres reproduced.
+- Helium: 1.4e-6 Pa s at 4.2 K; 8.6e-4 Pa s at 300 K, about 40x the measured 2e-5 [recall]: the action lacks the atoms' size.
+- Cold s-wave gases only. Not UET-distinct. Next: H7 needs puff lifetime data (download asks first).
+
+## 2026-12-10 - Wave H7: pipe transition as births and deaths of puff stores (C_PUFF_STORE_TRANSITION, L1)
+
+- Code `uet_puff_ledger.py`, 74 physics tests (6ea048089); Avila 2011 PDF downloaded with permission, kept outside the repo.
+- Published split and decay fits cross at Re 2036.7 (paper 2040 +- 10); contact-process threshold +8; one line dies with min(1, d/b).
+- Laminar 64/Re from the H2 ledger; at the crossing a turbulent pipe burns about 1.5x for the same flux. Legacy Re_c numerology dropped.
+- Rates are the field's, not derived. Not UET-distinct. Design waves H1-H7 done; H8 out of scope.

@@ -757,6 +757,69 @@
       "note": "Reproduces the field (Gordon and Zarmi 1989; Lorenz et al. 2001); not UET-distinct. Mapping AI_FROM_FIELD. Answers which bookkeeping the ceiling assumes and how close the work peak and MaxEP are; it does not say where the real atmosphere sits (the field dispute, topics/0.10_Fluid_Dynamics_Chaos/Doc/LITERATURE_MAP_MAXEP_2026-12-03.md)."
     },
     {
+      "claim_id": "C_FLUID_FROM_ACTION",
+      "statement": "At long wavelengths the parent action's matter sector is a fluid obeying Navier-Stokes with one extra body force from psi, f = (1/2) g_c <|chi|^2> grad psi = -(dp/dm^2) g_c grad psi, which for a dilute gas is -n grad m_eff (each particle pushed down the gradient of its own mass); for chi = nucleon it is at most 5.1e-12 of gravity, so laboratory flows are unchanged.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_H1_FLUID_FROM_ACTION"
+      ],
+      "note": "Topic 0.10, wave H1. Free-gas EOS; eta and zeta are not fixed here (H3). Not UET-distinct (relativistic hydrodynamics, varying-mass force)."
+    },
+    {
+      "claim_id": "C_PIPE_BURN_LEDGER",
+      "statement": "In pipe flow of the action's fluid the pressure work through the pipe splits at every instant into kept motion and viscous burn (dK/dt = Delta P Q - Phi); once steady all of it is burned, and at fixed flux the laminar profile burns least, while at fixed pressure drop the burn is Delta P Q, so the extremum depends on what is held fixed.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_H2_PIPE_BURN"
+      ],
+      "note": "Topic 0.10, wave H2. Layer-2 burn (C_B7) in a real flow; author's 'behaviour = energy through'. Not UET-distinct (Hagen-Poiseuille, Szymanski, Helmholtz)."
+    },
+    {
+      "claim_id": "C_GAS_VISCOSITY_CONTACT",
+      "statement": "With chi the atom of a dilute gas, the action's contact self-interaction gives the viscosity eta = 5 sqrt(m k T)/(128 sqrt(pi) a^2) for k a << 1, rising to the unitary 15 (m k T)^(3/2)/(128 sqrt(pi) hbar^2); this fits cold s-wave gases only, since for helium at 300 K it is about 40 times the measured value: ordinary gases need a finite-range chi-chi force the action does not have.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_H3_GAS_VISCOSITY"
+      ],
+      "note": "Topic 0.10, wave H3; author choice chi = gas atom (2026-12-10). Room-temperature comparison is recalled, not confronted. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_CASCADE_THROUGHPUT",
+      "statement": "In a turbulent cascade (Sabra shell model) the energy throughput is set by the stirring and flows unchanged through every inertial scale; viscosity only chooses where it is burned: a 100-fold drop in viscosity changes the throughput by a factor 0.57 (laminar flow: 0.01) and moves the burn 5 shells smaller, as Kolmogorov 1941 says.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_H4_CASCADE_THROUGHPUT"
+      ],
+      "note": "Topic 0.10, wave H4. Model is an AI choice from the field, not derived from the H1 Navier-Stokes. Not UET-distinct. The finite limit of eps as nu -> 0 is not derived."
+    },
+    {
+      "claim_id": "C_CHAOS_INFORMATION_COST",
+      "statement": "A turbulent flow makes new state values at about one nat per Kolmogorov cell per Kolmogorov time; the least power to wipe them (k_B T per nat) is below the viscous burn by the smallest eddy's kinetic energy over k_B T, about 1e8 for air and water at 1e-3 W/kg, so the burn does not pay for the information, and laminar flow burns with none.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_H5_CHAOS_INFORMATION"
+      ],
+      "note": "Topic 0.10, wave H5. AI reading of the author's 'chaos = information accumulating' with 'information = state values that changed'. Ruelle 1982 scaling, O(1) prefactor unknown. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_SUPERFLUID_FROM_O2",
+      "statement": "When the parent action's O(2) matter condenses, symmetry alone makes its Goldstone ripple the fluid's sound (two routes agree), keeps the superflow stable below that speed (no rotons at tree level), gives a phonon normal fluid with second sound c/sqrt(3) at low temperature, and psi pushes the superflow with the same force as the H1 fluid; the equation of state of a real superfluid is not fixed by the action.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_H6_SUPERFLUID_O2"
+      ],
+      "note": "Topic 0.10, wave H6. Structure only; T015 (chi = He-4 atom, tree level) stays FAILED and is not rescued. Not UET-distinct (Landau two-fluid, Son 2002)."
+    },
+    {
+      "claim_id": "C_PUFF_STORE_TRANSITION",
+      "statement": "Read as stores that are born (puff splitting) and die (relaminarisation), the published pipe-flow rates make turbulent stores persist above Re about 2040, the 1D contact-process threshold moves this by under 10, and at that point a turbulent pipe burns about 1.5 times the laminar power for the same flux; the rates themselves come from experiment and simulation, not from the action.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_H7_PUFF_LEDGER"
+      ],
+      "note": "Topic 0.10, wave H7. Uses Avila et al. 2011 fits as given; legacy Re_c numerology dropped. Not UET-distinct."
+    },
+    {
       "claim_id": "C_L3_OPENNESS_LAYER3",
       "statement": "The openness ceiling of D13 composes with the layer-3 pool equation of L3-2: with the drawn work filling the pool, S = eta K (sqrt T_h - sqrt T_c)^2 / e, the steady pool is linear in openness, the two persistence thresholds are one condition (T_c sigma_d = e delta R*_min / eta), a structure survives ln(R_ss/R*_i)/delta after the system closes and appears -ln(1 - R*_i/R_ss)/delta after it opens.",
       "level": "FAILED",
@@ -1392,6 +1455,15 @@
         "R_T050_MU_DRIFT"
       ],
       "note": "Topic 0.26 (and 0.20). Test Card T050 (CONSTRAINT on g_c, consistency check). Brief: topics/0.26_Cosmic_Dynamic_Frame/Doc/PROPOSAL_T050_MU_DRIFT_2026-12-09.md. g_c at its bound is an AI choice against the author's lean (space structure not a fifth force, g_c = 0, which gives zero drift like the field). Not UET-distinct as a mechanism. T050 PASS (methanol 3-line +0.13 sigma, clocks +1.56 sigma); L2 approved by the author in chat on 2026-12-10 ('ยก L สองเลย') with these limits stated (primary methanol value chosen after reading; 12 GHz value at -5.2 sigma; clock pull 1.56 sigma near the line; sign convention assumed; not UET-distinct)."
+    },
+    {
+      "claim_id": "C_GAUGE_SECTOR_AS_GIVEN",
+      "statement": "With the Standard Model gauge sector added to the parent action as given (minimally coupled to the observer-frame metric), gluons and light do not feel psi classically in four dimensions and do not source it; the mass-gap scale Lambda_QCD comes only from the trace anomaly, and holding its renormalization scale where the other masses are fixed keeps m_p/m_e independent of gravity, while holding it where gravity is fixed would make mu drift by about 2.5e-4 since z = 0.886, far outside methanol and clock data.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_GS1_GAUGE_SECTOR"
+      ],
+      "note": "Topic 0.21 (and 0.20, 0.26). Author decision 2026-12-10 ('Add SM gauge as given'). Not UET-distinct (scalar-tensor gravity with minimal matter; Damour & Donoghue 2010). Does not address the Clay proof."
     },
     {
       "claim_id": "C_PSI_FUTURE_CEILING",

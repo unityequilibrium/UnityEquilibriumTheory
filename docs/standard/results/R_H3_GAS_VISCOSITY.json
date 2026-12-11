@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_H3_GAS_VISCOSITY",
+  "claim_id": "C_GAS_VISCOSITY_CONTACT",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "eta_low_ka_prefactor",
+      "value": 0.02204,
+      "uncertainty": "5/(128 sqrt(pi)); eta = this * sqrt(m k T)/a^2",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "eta_unitary_prefactor",
+      "value": 0.06612,
+      "uncertainty": "15/(128 sqrt(pi)); eta = this * (m k T)^1.5/hbar^2",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "he4_eta_4p2K",
+      "value": 1.42e-06,
+      "uncertainty": "contact, a = 100 Angstrom, k a = 59 (unitary)",
+      "unit": "Pa s"
+    },
+    {
+      "name": "he4_eta_300K",
+      "value": 0.000859,
+      "uncertainty": "contact; measured value near 2e-5 Pa s [recall, not confronted]",
+      "unit": "Pa s"
+    },
+    {
+      "name": "he4_ka_1mK",
+      "value": 0.91,
+      "uncertainty": "s-wave regime only well below 1 mK",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics_tests",
+      "value": 83,
+      "uncertainty": "passed",
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_gas_viscosity.py",
+    "commit": "5b2006557"
+  },
+  "artifacts": [],
+  "date": "2026-12-10",
+  "note": "Wave H3, topic 0.10, author choice 'chi = gas atom' (2026-12-10). The action's only chi-chi force is the contact term lam/4 |chi|^4 (a = lam/(8 pi m), SI-1); Chapman-Enskog with the symmetrised s-wave cross-section 2 a^2/(1 + k^2 a^2) gives eta = 5 sqrt(m k T)/(128 sqrt(pi) a^2) for k a << 1 and the unitary 15 (m k T)^(3/2)/(128 sqrt(pi) hbar^2) above (hard-sphere limit reproduced through the same code). For helium-4 the gas is near unitary already at 1 mK; at 300 K the contact term gives 8.6e-4 Pa s, about 40 times the measured value near 2e-5 Pa s [recall, not confronted]: the action's chi sector lacks the atoms' finite size, so 'chi = gas atom' describes cold s-wave gases, and ordinary gases need a finite-range chi-chi interaction (a new term, the author's call). A Test Card against measured low-temperature helium viscosity would be the confrontation. Nearest theory: kinetic theory of dilute gases. Not UET-distinct."
+}

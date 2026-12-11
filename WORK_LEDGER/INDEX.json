@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1276,
+    "entries": 1287,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1021,
+      "research": 1032,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "97084bf63985dc6285ba4594c1a8d8c21dc194860fb56374861e9ad271e0e98e",
-      "entries": 1
+      "sha256": "fe6efd450f62bf5d6355f896c4aaa0b26e3b0678e42ebe3390bebdb77ccf64f8",
+      "entries": 12
     },
     {
       "path": "2026/2026-12-11.md",
@@ -25976,12 +25976,232 @@
       "source": "2026/2026-12-10.md",
       "anchor": "topic-026-c_mu_drift_one_psi-raised-to-l2",
       "start_line": 3,
-      "end_line": 12,
+      "end_line": 13,
       "title": "Topic 0.26: C_MU_DRIFT_ONE_PSI raised to L2",
-      "entry_sha256": "386f305a1721c9a643b38524336e44a2dca662c1ae3ecbd5f9efef93872aee33",
+      "entry_sha256": "ce33b45c8025d19a81dd750eb0ea9951e94d65f3a2e65ecdbcfd104b8fc5e21d",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-021-field-map-of-the-yang-mills-mass-gap",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-021-field-map-of-the-yang-mills-mass-gap",
+      "start_line": 14,
+      "end_line": 24,
+      "title": "Topic 0.21: field map of the Yang-Mills mass gap",
+      "entry_sha256": "c8ecdbebbe6d41a48099a56d31133b25c007572e1700f22e2da35819f94f297b",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-021-author-chose-that-the-mass-gaps-cost-is-one-visible-change",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-021-author-chose-that-the-mass-gaps-cost-is-one-visible-change",
+      "start_line": 25,
+      "end_line": 35,
+      "title": "Topic 0.21: author chose that the mass gap's cost is one visible change",
+      "entry_sha256": "f43c065f147d7dcb3a9e1ad4ab581b06b27972d36105503ade75abd9f0c70dac",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-021-wave-gs1-sm-gauge-sector-added-as-given-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-021-wave-gs1-sm-gauge-sector-added-as-given-l1",
+      "start_line": 36,
+      "end_line": 46,
+      "title": "Topic 0.21: wave GS1, SM gauge sector added as given (L1)",
+      "entry_sha256": "23ad6ef0833b13aacc1b4dbe4660510b0ab2984f94f3df789751d86f546867b7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-010-research-design-on-the-current-parent-action",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-010-research-design-on-the-current-parent-action",
+      "start_line": 47,
+      "end_line": 57,
+      "title": "Topic 0.10: research design on the current parent action",
+      "entry_sha256": "346ff9ce2e013185c47d18a51c731d4025f9e51b54b8c0572f343c517ca3b45a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-010-wave-h1-navier-stokes-from-the-parent-action-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-010-wave-h1-navier-stokes-from-the-parent-action-l1",
+      "start_line": 58,
+      "end_line": 68,
+      "title": "Topic 0.10: wave H1, Navier-Stokes from the parent action (L1)",
+      "entry_sha256": "1c1477cc457d8ed226aed179a4ccc7b7831c277c481a3e4342c3855bb10935e0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-010-wave-h2-the-pipes-energy-ledger-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-010-wave-h2-the-pipes-energy-ledger-l1",
+      "start_line": 69,
+      "end_line": 79,
+      "title": "Topic 0.10: wave H2, the pipe's energy ledger (L1)",
+      "entry_sha256": "ad69fc47df03f8ed817c176ac71245cd2f77adb69c6c6036aaa8c5110e522239",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-010-wave-h4-the-cascade-as-energy-flowing-through-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-010-wave-h4-the-cascade-as-energy-flowing-through-l1",
+      "start_line": 80,
+      "end_line": 90,
+      "title": "Topic 0.10: wave H4, the cascade as energy flowing through (L1)",
+      "entry_sha256": "804711c5fcd245443012a2ca8b600e6baf52646ab63f4d78eacacff0e1fca8b1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-010-wave-h5-chaos-as-new-state-values-and-their-cost-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-010-wave-h5-chaos-as-new-state-values-and-their-cost-l1",
+      "start_line": 91,
+      "end_line": 101,
+      "title": "Topic 0.10: wave H5, chaos as new state values and their cost (L1)",
+      "entry_sha256": "7e51b5b2c44c037b49715ac2171629cb0294da9ca0f36584aa2ef75ad1322deb",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-010-wave-h6-superfluid-from-the-o2-sector-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-010-wave-h6-superfluid-from-the-o2-sector-l1",
+      "start_line": 102,
+      "end_line": 112,
+      "title": "Topic 0.10: wave H6, superfluid from the O(2) sector (L1)",
+      "entry_sha256": "c296d378ebf29a9569f4bf8fb34dc2007554bf755369a7762f54fcc10e7cc4d0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-010-author-choice-chi--gas-atom-wave-h3-gas-viscosity-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-010-author-choice-chi--gas-atom-wave-h3-gas-viscosity-l1",
+      "start_line": 113,
+      "end_line": 123,
+      "title": "Topic 0.10: author choice chi = gas atom; wave H3, gas viscosity (L1)",
+      "entry_sha256": "d63af1c1630a17678ef7f4003659f5311724e1ce90d4a9226ec0aa2350ae7f06",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-010-wave-h7-pipe-transition-as-puff-births-and-deaths-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-010-wave-h7-pipe-transition-as-puff-births-and-deaths-l1",
+      "start_line": 124,
+      "end_line": 133,
+      "title": "Topic 0.10: wave H7, pipe transition as puff births and deaths (L1)",
+      "entry_sha256": "c3d804121a25fac154edd403bc9a3a736d28e6971e864f5dbad592956441df78",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"
