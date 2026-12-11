@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1341,
+    "entries": 1342,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1085,
+      "research": 1086,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "46f858591fbbfb5d310cf23f58807c6b5cc1cb8d9e62164bee918ffecb99e7b0",
-      "entries": 40
+      "sha256": "9de5e3c3e446870f78b34b1556fec977ec0ee73808566c220dcfbf8e0548bd00",
+      "entries": 41
     },
     {
       "path": "2026-08-14.md",
@@ -27316,9 +27316,29 @@
       "source": "2026/2026-12-11.md",
       "anchor": "topic-016-oklo-bound-on-psi-through-route-b",
       "start_line": 432,
-      "end_line": 441,
+      "end_line": 442,
       "title": "Topic 0.16: Oklo bound on psi through route B",
-      "entry_sha256": "f6210dcb69004c048607e5dc994445264be8ce5f62e49ee2fd0af43586b669c2",
+      "entry_sha256": "4247c2f5c49aa975bd12ad24e3d32e8f069d307880cca597458e0399a90700c5",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-06-author-decision-the-higgs-vev-carries-psi",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-06-author-decision-the-higgs-vev-carries-psi",
+      "start_line": 443,
+      "end_line": 452,
+      "title": "Topic 0.6: author decision, the Higgs vev carries psi",
+      "entry_sha256": "de48949e957d87852100af9931a5e736ee9ce013dd4d63c6f97de8f3168c5fef",
       "stream": "research",
       "areas": [
         "research-core"

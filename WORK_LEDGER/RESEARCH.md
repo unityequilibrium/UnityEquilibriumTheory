@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1085. Counts describe records, not accomplishments.
+Indexed entries: 1086. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-11 | [Topic 0.6: author decision, the Higgs vev carries psi](2026/2026-12-11.md#topic-06-author-decision-the-higgs-vev-carries-psi) (L443) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.16: Oklo bound on psi through route B](2026/2026-12-11.md#topic-016-oklo-bound-on-psi-through-route-b) (L432) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.6: electroweak field map and the Higgs-vev question](2026/2026-12-11.md#topic-06-electroweak-field-map-and-the-higgs-vev-question) (L421) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.7: author decision, M_R carries psi](2026/2026-12-11.md#topic-07-author-decision-m_r-carries-psi) (L410) | research-core | explicit_stream_and_area |
