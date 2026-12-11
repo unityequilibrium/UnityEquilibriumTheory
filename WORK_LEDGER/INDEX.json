@@ -4,11 +4,11 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 103,
-    "entries": 1274,
+    "sources": 104,
+    "entries": 1276,
     "by_stream": {
       "book-history": 94,
-      "operations": 158,
+      "operations": 160,
       "research": 1021,
       "review": 1
     },
@@ -532,6 +532,11 @@
       "path": "2026/2026-12-10.md",
       "sha256": "97084bf63985dc6285ba4594c1a8d8c21dc194860fb56374861e9ad271e0e98e",
       "entries": 1
+    },
+    {
+      "path": "2026/2026-12-11.md",
+      "sha256": "674c83d68003be129ec25a68161d8301c06a33f4720c4172a20eeafbf3619323",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -25984,6 +25989,46 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#ci-core-tests-run-once-in-parallel-fix-for-runner-shutdowns-on-prs-115-118",
+      "source": "2026/2026-12-11.md",
+      "anchor": "ci-core-tests-run-once-in-parallel-fix-for-runner-shutdowns-on-prs-115-118",
+      "start_line": 3,
+      "end_line": 13,
+      "title": "CI: core tests run once, in parallel (fix for runner shutdowns on PRs #115-#118)",
+      "entry_sha256": "fa937d19088019e753b1b1a4eeb9921c6744af6113ea76438460a70d0f023bd6",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#ci-cache-gauss-legendre-nodes-in-core-tests-and-give-each-xdist-worker-one-blas-thread",
+      "source": "2026/2026-12-11.md",
+      "anchor": "ci-cache-gauss-legendre-nodes-in-core-tests-and-give-each-xdist-worker-one-blas-thread",
+      "start_line": 14,
+      "end_line": 23,
+      "title": "CI: cache Gauss-Legendre nodes in core tests and give each xdist worker one BLAS thread",
+      "entry_sha256": "344a6e820548a5b64964aec219f9bdd9fc52f5768dcc1b2732bc2b3affafbc88",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
       "legacy_root_path": false
     },
     {
