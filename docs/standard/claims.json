@@ -1532,8 +1532,10 @@
       "claim_id": "C_T053_ROUTE_B_CLOCKS_ONE_DRIFT",
       "statement": "In route B, the Yb+ E3/E2 ratio (alpha only) and the Yb+ E3/Cs ratio (mainly mu) measure one and the same present drift d ln s/dt, through the fixed route-B charges of alpha, mu and X_q; the two inferred drifts agree within the clock errors.",
       "level": "L0_SPECULATIVE",
-      "evidence": [],
-      "note": "Draft Test Card T053 (CONSTRAINT, consistency check); brief core/PROPOSAL_T053_ROUTE_B_CLOCKS_2026-12-10.md. Built on C_ALPHA_ROUTE_B. Both measurements are null; a model with nothing moving passes too. Not UET-distinct."
+      "evidence": [
+        "R_T053_ROUTE_B_CLOCKS"
+      ],
+      "note": "Test Card T053 PASS (2026-12-11): chi2 0.17-0.25 over the light-quark range; combined d ln s/dt (4.7 +- 3.9)e-17 per yr, 2 sigma -3.0e-17 to 1.24e-16. Expected outcome, disclosed. Brief core/PROPOSAL_T053_ROUTE_B_CLOCKS_2026-12-10.md. Built on C_ALPHA_ROUTE_B. Both data null; not UET-distinct. Stays L0 until the author decides on L2."
     },
     {
       "claim_id": "C_T051_ROUTE_B_MICROSCOPE_G_C",

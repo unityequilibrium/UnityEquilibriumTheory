@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 103,
-    "entries": 1301,
+    "sources": 104,
+    "entries": 1302,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1048,
+      "research": 1049,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -532,6 +532,11 @@
       "path": "2026/2026-12-10.md",
       "sha256": "2bb40d09a45d64ded2d85f50e93da27d3db36606048035028eaad6c0227cdd21",
       "entries": 28
+    },
+    {
+      "path": "2026/2026-12-11.md",
+      "sha256": "9e1d813b296d5cc4a2d4603df0826a4d91df0e65eb0041771c6f43000c65dc5e",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -26524,6 +26529,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#core-t053-pass-route-b-clocks-one-psi-drift",
+      "source": "2026/2026-12-11.md",
+      "anchor": "core-t053-pass-route-b-clocks-one-psi-drift",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Core: T053 PASS (route-B clocks, one psi drift)",
+      "entry_sha256": "0f47dfac9044e20a78d34d24caace228224528033065c2afa9de5dada3296dbe",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
       "legacy_root_path": false
     },
     {

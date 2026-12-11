@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-11 - T053 PASS: two clocks give one psi drift in route B
+
+- Author approved T053 in chat ("Approve T053"); one run (bcd0ceec2), result R_T053_ROUTE_B_CLOCKS.
+- E3/E2 (alpha only) gives (7.9 +- 8.7)e-17 /yr, E3/Cs (mostly mu) (3.9 +- 4.3)e-17 /yr; chi2 0.17-0.25 over the light-quark range.
+- Combined present psi drift (4.7 +- 3.9)e-17 /yr, needing no outside X_q bound. Both data null; not UET-distinct.
+- Next: author decides on T053 at L2.
+
 ## 2026-12-10 - Route-B clock card T053 drafted (E3/E2 and E3/Cs, one psi drift)
 
 - Brief `core/PROPOSAL_T053_ROUTE_B_CLOCKS_2026-12-10.md`; card DRAFT; script refuses to run before approval; L0 claim C_T053_ROUTE_B_CLOCKS_ONE_DRIFT.
