@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1337,
+    "entries": 1338,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1081,
+      "research": 1082,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "5d9f7634caac399b533d4aae721f6e257017a8a463e6b2426999683621f5aea8",
-      "entries": 36
+      "sha256": "d47f4bb916b9e14b192ee3d9c01b043ba4f3ebdd9118aeb01040dc6fc433004c",
+      "entries": 37
     },
     {
       "path": "2026-08-14.md",
@@ -27236,15 +27236,35 @@
       "source": "2026/2026-12-11.md",
       "anchor": "ci-topic-only-changes-ran-zero-suites-and-failed-pr-120",
       "start_line": 388,
-      "end_line": 397,
+      "end_line": 398,
       "title": "CI: topic-only changes ran zero suites and failed (PR #120)",
-      "entry_sha256": "fd4cd6b9753a370913b6f5e41eb68498dac06bfb29632f2fb89cdf9b4e733ff3",
+      "entry_sha256": "45b6420eaa7f64c102b838193264ee0194845e3aacb19d4b5cc2e39abbe80dee",
       "stream": "operations",
       "areas": [
         "repo-ops"
       ],
       "related_streams": [
         "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-07-neutrino-mass-field-map-and-the-route-b-link-to-m_e",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-07-neutrino-mass-field-map-and-the-route-b-link-to-m_e",
+      "start_line": 399,
+      "end_line": 408,
+      "title": "Topic 0.7: neutrino-mass field map and the route-B link to m_e",
+      "entry_sha256": "e7138659ff93e82ae4cfd6723a7e2821a293a9bde6aa3981f92dd56f2608fde6",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],

@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1081. Counts describe records, not accomplishments.
+Indexed entries: 1082. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-11 | [Topic 0.7: neutrino-mass field map and the route-B link to m_e](2026/2026-12-11.md#topic-07-neutrino-mass-field-map-and-the-route-b-link-to-m_e) (L399) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.26: electroweak vacuum stability along junction 12](2026/2026-12-11.md#topic-026-electroweak-vacuum-stability-along-junction-12) (L377) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.23: STRESS_13 junction 12 and scan for more value junctions](2026/2026-12-11.md#topic-023-stress_13-junction-12-and-scan-for-more-value-junctions) (L366) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.26: mixed Higgs-R2 model against the seed's N*](2026/2026-12-11.md#topic-026-mixed-higgs-r2-model-against-the-seeds-n) (L355) | research-core | explicit_stream_and_area |
