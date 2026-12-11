@@ -37,6 +37,9 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("paths", nargs="*", default=DEFAULT_PATHS)
     parser.add_argument("--min-physics", type=int, default=1)
+    parser.add_argument("--count-only", action="store_true",
+                        help="check the marker count only; skip running the tests "
+                             "(for callers that already ran the same paths)")
     args = parser.parse_args(argv)
     missing = [p for p in args.paths if not (REPO_ROOT / p).exists()]
     if missing:
@@ -58,6 +61,8 @@ def main(argv: list[str] | None = None) -> int:
     if total == 0 or physics == 0:
         print("ERROR requested suite collected no tests or no physics tests", file=sys.stderr)
         return 2
+    if args.count_only:
+        return 0
     proc = subprocess.run([sys.executable, "-m", "pytest", "-q", "-m", "physics", *paths], cwd=REPO_ROOT)
     return proc.returncode
 

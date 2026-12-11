@@ -422,8 +422,9 @@ def resolve_topic(selector: str, topics: list[Path]) -> Path | None:
     return matches[0] if len(matches) == 1 else None
 
 
-def _pytest_suite(suite_id: str, paths: list[str], topic: str | None = None) -> Suite:
-    return Suite(suite_id, "pytest", [sys.executable, "-m", "pytest", "-q", *paths], paths, topic)
+def _pytest_suite(suite_id: str, paths: list[str], topic: str | None = None,
+                  extra_args: tuple[str, ...] = ()) -> Suite:
+    return Suite(suite_id, "pytest", [sys.executable, "-m", "pytest", "-q", *extra_args, *paths], paths, topic)
 
 
 def all_suites(root: Path = REPO_ROOT) -> tuple[list[Suite], list[dict[str, Any]], list[str]]:
@@ -436,7 +437,9 @@ def all_suites(root: Path = REPO_ROOT) -> tuple[list[Suite], list[dict[str, Any]
     core_tests = pytest_files(root / "core" / "05_tests")
     if core_tests:
         core_paths = ["core/05_tests"]
-        suites.append(_pytest_suite("core-tests", core_paths))
+        # About 6,600 tests: run them on every CPU (pytest-xdist) so one slow
+        # runner cannot push the suite past the job limit.
+        suites.append(_pytest_suite("core-tests", core_paths, extra_args=("-n", "auto")))
     else:
         missing.append("core/05_tests: no pytest-compatible test modules found")
 
@@ -483,10 +486,12 @@ def all_suites(root: Path = REPO_ROOT) -> tuple[list[Suite], list[dict[str, Any]
         ("research-schema", "docs/scripts/standard/check_schema.py", [], r"^check_schema: 0 error\(s\)$"),
         ("test-preregistration", "docs/scripts/standard/check_preregistration.py", [], r"^check_preregistration: 0 error\(s\)$"),
         ("calculation-completeness", "docs/scripts/audit/audit_calculation_completeness.py", ["--check"], r'^\{"contracts":\s*\d+,\s*"discovered_routes":\s*\d+,\s*"errors":\s*0,'),
-        ("physics-tests", "docs/scripts/standard/check_physics_tests.py", ["core/05_tests/physics", "--min-physics", "1"], r"^check_physics_tests: physics=[1-9]\d* "),
+        # core-tests above already runs every test in core/05_tests/physics; this
+        # suite only checks that the physics marker count meets the minimum.
+        ("physics-tests", "docs/scripts/standard/check_physics_tests.py", ["core/05_tests/physics", "--min-physics", "1", "--count-only"], r"^check_physics_tests: physics=[1-9]\d* "),
     ):
         if (root / script).is_file():
-            suites.append(Suite(suite_id, "physics" if suite_id == "physics-tests" else "check", [sys.executable, script, *args], [script, *args],
+            suites.append(Suite(suite_id, "check", [sys.executable, script, *args], [script, *args],
                                 success_pattern=success_pattern))
         else:
             missing.append(f"{script}: required checker missing")

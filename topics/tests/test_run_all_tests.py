@@ -350,6 +350,14 @@ def test_full_inventory_includes_the_runner_self_tests(tmp_path: Path, monkeypat
     assert "runner-tests" in {suite.suite_id for suite in suites}
     assert inventory == []
 
+    by_id = {suite.suite_id: suite for suite in suites}
+    # The core physics tests run once, in parallel, inside core-tests; the
+    # physics-tests suite only checks the marker count over a path core-tests covers.
+    assert by_id["core-tests"].command[-3:] == ["-n", "auto", "core/05_tests"]
+    assert "--count-only" in by_id["physics-tests"].command
+    assert by_id["physics-tests"].kind == "check"
+    assert "core/05_tests/physics".startswith(by_id["core-tests"].paths[0])
+
 
 def test_list_mode_reports_gaps_without_becoming_a_test_failure(monkeypatch, capsys) -> None:
     missing = ["0.40_Example: no pytest regression suite discovered"]

@@ -4,11 +4,11 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 102,
-    "entries": 1266,
+    "sources": 103,
+    "entries": 1267,
     "by_stream": {
       "book-history": 94,
-      "operations": 158,
+      "operations": 159,
       "research": 1013,
       "review": 1
     },
@@ -527,6 +527,11 @@
       "path": "2026/2026-12-09.md",
       "sha256": "f82c78fb45253884ebc220682dd13b9e90acd33167e7e35b102a3de7e3ec665d",
       "entries": 27
+    },
+    {
+      "path": "2026/2026-12-11.md",
+      "sha256": "0d2517ad11b0ac14c31e745def8f6c896fd4910e23435c911f35d55b4772885c",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -25819,6 +25824,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#ci-core-tests-run-once-in-parallel-fix-for-runner-shutdowns-on-prs-115-118",
+      "source": "2026/2026-12-11.md",
+      "anchor": "ci-core-tests-run-once-in-parallel-fix-for-runner-shutdowns-on-prs-115-118",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "CI: core tests run once, in parallel (fix for runner shutdowns on PRs #115-#118)",
+      "entry_sha256": "bc1a771b9b71b73d7ec26004f2c864bb02a15e62fc2d1eadccc43aa2547539c6",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
       "legacy_root_path": false
     },
     {
