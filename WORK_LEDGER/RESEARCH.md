@@ -6,10 +6,15 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1032. Counts describe records, not accomplishments.
+Indexed entries: 1037. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-10 | [Core: wave MS3, atom force and gas viscosity in route B (L1)](2026/2026-12-10.md#core-wave-ms3-atom-force-and-gas-viscosity-in-route-b-l1) (L179) | research-core | explicit_stream_and_area |
+| 2026-12-10 | [Core: wave MS2, chi as the low-energy field of a bosonic composite (L1)](2026/2026-12-10.md#core-wave-ms2-chi-as-the-low-energy-field-of-a-bosonic-composite-l1) (L168) | research-core | explicit_stream_and_area |
+| 2026-12-10 | [Core: Theory Card amended with the route B matter sector](2026/2026-12-10.md#core-theory-card-amended-with-the-route-b-matter-sector) (L157) | research-core | explicit_stream_and_area |
+| 2026-12-10 | [Core: author route B for the matter sector; wave MS1, fermion matter (L1)](2026/2026-12-10.md#core-author-route-b-for-the-matter-sector-wave-ms1-fermion-matter-l1) (L146) | research-core | explicit_stream_and_area |
+| 2026-12-10 | [Core: physics plan for the matter sector of the parent action](2026/2026-12-10.md#core-physics-plan-for-the-matter-sector-of-the-parent-action) (L135) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Topic 0.10: wave H7, pipe transition as puff births and deaths (L1)](2026/2026-12-10.md#topic-010-wave-h7-pipe-transition-as-puff-births-and-deaths-l1) (L124) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Topic 0.10: author choice chi = gas atom; wave H3, gas viscosity (L1)](2026/2026-12-10.md#topic-010-author-choice-chi--gas-atom-wave-h3-gas-viscosity-l1) (L113) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Topic 0.10: wave H6, superfluid from the O(2) sector (L1)](2026/2026-12-10.md#topic-010-wave-h6-superfluid-from-the-o2-sector-l1) (L102) | research-core | explicit_stream_and_area |

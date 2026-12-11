@@ -2,6 +2,34 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-10 - Wave MS3: atom force and gas viscosity in route B (C_ATOM_FORCE_VISCOSITY, L1)
+
+- Code `core/03_lanes/scalar_tensor/uet_atom_force.py`, 47 physics tests (af90f01a3); deflection exact against 1/r and 1/r^2 orbits.
+- Pauli core + QED dispersion tail (helium LJ, C6 within 13% of ab initio): 2.01e-5 Pa s at 300 K, measured about 2.0e-5 [recall].
+- Removes H3's factor of about 43; the matter sector now reaches gas transport. Field does this to 0.1% already: no card.
+- Not UET-distinct. Matter sector MS1-MS3 done; open: psi coupling of QCD mass (GS1) and nucleon structure.
+
+## 2026-12-10 - Wave MS2: chi as the low-energy field of a bosonic composite (C_CHI_COMPOSITE_LIMIT, L1)
+
+- Code `core/03_lanes/scalar_tensor/uet_composite_chi.py`, 55 physics tests (795db125d).
+- lambda|chi|^4 carries only the scattering length (error k^2); the size enters as the effective range (error k^4), not fixed by the action.
+- Helium (recalled a, r_e): chi alone holds below about 0.23 K; k r_e = 36 at 300 K, the expected cause of H3's miss.
+- Not UET-distinct. Next: MS3, atom-atom force from QED and Pauli, helium viscosity at 300 K (Test Card if compared with data).
+
+## 2026-12-10 - Theory Card amended: matter sector route B (author approval in chat)
+
+- Author: 'Yes, edit the card'. Added UET-PARENT-MATTER-B: SM fermions with masses m_f s(psi), s = sqrt(1 - g_c psi/m_chi2), plus SM gauge as given (GS1).
+- chi_A kept as the low-energy field of bosonic composites; atom sizes and atom-atom forces from QED and Pauli.
+- Card version stays 1 so earlier Test Cards keep their reference; the four original equations are unchanged; T015 stays FAILED.
+- Files: core/theory_card.json, core/THEORY_CARD.md section 1b and lane table, AUTHOR_PROPOSITION section 4. Next: MS2, MS3.
+
+## 2026-12-10 - Matter sector, author route B; wave MS1: fermion matter with psi in the mass (C_FERMION_MATTER_PORTAL, L1)
+
+- Plan `core/MATTER_SECTOR_PLAN_2026-12-10.md`; author chose route B (AUTHOR_PROPOSITION section 4). Code `core/03_lanes/scalar_tensor/uet_fermion_matter.py`, 102 physics tests (5bc3f67fd).
+- y = g_c/(2m): a fermion sources psi exactly as a chi quantum of the same energy, so portal results carry over; dP/dm = -<psibar psi> gives H1's force.
+- Atom size is the QED Bohr radius; a common psi mass shift scales all atoms together. Theory Card not changed yet (needs the author).
+- Not UET-distinct. Next: MS2 (chi as the low-energy limit of a bosonic composite), MS3 (atom-atom forces, helium viscosity at 300 K).
+
 ## 2026-12-02 - Wave MC1: counting modes at the author's horizon (L1)
 
 - Topic 0.26, page R14; theory problem 4. Code: `core/03_lanes/observation/uet_horizon_mode_count.py`, 9 physics tests, 7 of 8 mutations caught. Claim `C_HORIZON_MODE_COUNT`.

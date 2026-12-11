@@ -32,6 +32,12 @@
       "expression": "Z box chi_A - (m2 + lambda_chi|chi|^2 - epsilon h delta) chi_A = 0",
       "code_path": "docs/core/02_equations/covariant/uet_covariant_matter.py::matter_eom_residual",
       "level": "L1_CONSISTENT"
+    },
+    {
+      "formula_id": "UET-PARENT-MATTER-B",
+      "expression": "S_matter = int d^4x sqrt(-g) [ sum_f psibar_f (i gamma^mu D_mu - m_f s(psi)) psi_f ] + S_gauge(SU(3)xSU(2)xU(1), as given), s(psi) = sqrt(1 - g_c psi/m_chi2): every Standard Model fermion mass carries the same psi factor as chi's mass (m_eff,f = m_f - y_f psi + O(psi^2), y_f = g_c m_f/(2 m_chi2)); chi_A is kept as the low-energy limit of bosonic composites",
+      "code_path": "core/03_lanes/scalar_tensor/uet_fermion_matter.py::source_fermion",
+      "level": "L1_CONSISTENT"
     }
   ],
   "unit_system": "natural units hbar = c = 1; mass dimensions per NATURAL_UNIT_MASS_DIMENSIONS in uet_covariant_response.py",
@@ -175,6 +181,24 @@
       "meaning": "Lambda + kappa epsilon rho_star",
       "mass_dimension": 2,
       "independent": true
+    },
+    {
+      "symbol": "psi_f",
+      "meaning": "Standard Model fermions (quarks, leptons): ordinary matter in route B",
+      "mass_dimension": 1.5,
+      "independent": true
+    },
+    {
+      "symbol": "A_mu^a",
+      "meaning": "Standard Model gauge fields, added as given and minimally coupled to the observer-frame metric (GS1)",
+      "mass_dimension": 1,
+      "independent": true
+    },
+    {
+      "symbol": "m_f",
+      "meaning": "Standard Model fermion masses (measured, not fixed by the action); scaled together by s(psi)",
+      "mass_dimension": 1,
+      "independent": false
     }
   ],
   "nearest_known_class": {
@@ -250,7 +274,12 @@
       "lane": "He-4 (Topic 13)",
       "symbol": "O(2) sector",
       "standard_quantity": "not from the action: chi = He-4 atom at tree level FAILED in T015 (2026-11-16); author decision 2026-11-16: Topic 13 Phi (He II superfluid fraction, e0 and Z_Phi by calibration) is a phenomenological closure outside the action"
+    },
+    {
+      "lane": "matter (route B)",
+      "symbol": "C, chi",
+      "standard_quantity": "ordinary matter = Standard Model fermions with QED/QCD; chi_A = effective low-energy field of a bosonic composite (nucleon-number, gas-atom lanes); atom sizes and atom-atom forces come from QED and Pauli, not from lambda_chi"
     }
   ],
-  "note": "Drafted by Claude in W3 from the existing code; pending author approval. All core equations stay L0 until the W4 sympy derivation check passes. Author decision 2026-11-08: the W5-W6 pilot is binary-pulsar scalarization bounds; Cassini is a sanity check only."
+  "note": "Drafted by Claude in W3 from the existing code; pending author approval. All core equations stay L0 until the W4 sympy derivation check passes. Author decision 2026-11-08: the W5-W6 pilot is binary-pulsar scalarization bounds; Cassini is a sanity check only. Amendment 2026-12-10 (author in chat: 'Route B', then 'Yes, edit the card'): matter sector route B added (UET-PARENT-MATTER-B, fermions psi_f, gauge fields A_mu^a as given, masses m_f), with chi kept as the low-energy limit of bosonic composites; see core/MATTER_SECTOR_PLAN_2026-12-10.md and C_FERMION_MATTER_PORTAL, C_GAUGE_SECTOR_AS_GIVEN. Card version kept at 1 so earlier Test Cards keep their reference; the original four equations are unchanged. T015 stays FAILED."
 }

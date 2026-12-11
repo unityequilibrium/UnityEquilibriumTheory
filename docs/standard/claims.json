@@ -1466,6 +1466,33 @@
       "note": "Topic 0.21 (and 0.20, 0.26). Author decision 2026-12-10 ('Add SM gauge as given'). Not UET-distinct (scalar-tensor gravity with minimal matter; Damour & Donoghue 2010). Does not address the Clay proof."
     },
     {
+      "claim_id": "C_FERMION_MATTER_PORTAL",
+      "statement": "With ordinary matter written as Dirac fermions whose mass carries psi (m_eff = m - y psi, y = g_c/(2m)), each fermion sources psi exactly as a chi quantum of the same energy, so the portal and fifth-force results carry over; the fluid force keeps the H1 form through dP/dm = -<psibar psi>; and atoms get their size from QED (Bohr radius), which a common psi mass shift scales for all atoms together.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_MS1_FERMION_MATTER"
+      ],
+      "note": "Core matter sector, wave MS1, author route B (2026-12-10). Theory Card not yet changed. Not UET-distinct (dilaton couplings, atomic QED)."
+    },
+    {
+      "claim_id": "C_CHI_COMPOSITE_LIMIT",
+      "statement": "As the low-energy field of a bosonic composite, chi's contact term carries only the scattering length (amplitude error of order k^2); the composite's size enters next as the effective range (error of order k^4), whose value the action does not fix; chi alone is valid while k r_e < 1, which for helium gas means below about 0.2 K.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_MS2_COMPOSITE_CHI"
+      ],
+      "note": "Core matter sector, wave MS2, route B. Helium a and r_e are recalled, not confronted. Not UET-distinct (effective range theory, short-range EFT)."
+    },
+    {
+      "claim_id": "C_ATOM_FORCE_VISCOSITY",
+      "statement": "In route B the force between atoms has a Pauli core and a QED dispersion tail; with the published helium Lennard-Jones form this gives through classical kinetic theory a room-temperature viscosity of 2.0e-5 Pa s, the measured size, removing the factor of about 40 that chi's contact term produced; the potential's values come from the field, not from the action.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_MS3_ATOM_FORCE"
+      ],
+      "note": "Core matter sector, wave MS3. Measured value recalled, not confronted; the field already does this to 0.1% from ab initio potentials, so no Test Card. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PSI_FUTURE_CEILING",
       "statement": "Run into the future with its own equations, UET's thawing psi (wave C1, the T040 grid allowed today) rolls to the bottom of its potential and leaves rho* as Lambda, so the future becomes Lambda without a chosen rate; under the author's horizon ceiling the area never falls, all 200 runs pass if psi's energy is not counted with the vacuum, and 93 of 200 pass if it is: an overdamped psi (m below 1.5 H_inf = 1.255 H0) overfills for ever after and a large displacement overfills today (T040's best point 1.013).",
       "level": "L1_CONSISTENT",

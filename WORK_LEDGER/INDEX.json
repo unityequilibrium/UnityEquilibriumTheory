@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1287,
+    "entries": 1292,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1032,
+      "research": 1037,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,8 +530,8 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "fe6efd450f62bf5d6355f896c4aaa0b26e3b0678e42ebe3390bebdb77ccf64f8",
-      "entries": 12
+      "sha256": "5ad847b9d717d1ca59bc14cd1615fa38e6356c9d719052619cc91443ed289096",
+      "entries": 17
     },
     {
       "path": "2026/2026-12-11.md",
@@ -26196,9 +26196,109 @@
       "source": "2026/2026-12-10.md",
       "anchor": "topic-010-wave-h7-pipe-transition-as-puff-births-and-deaths-l1",
       "start_line": 124,
-      "end_line": 133,
+      "end_line": 134,
       "title": "Topic 0.10: wave H7, pipe transition as puff births and deaths (L1)",
-      "entry_sha256": "c3d804121a25fac154edd403bc9a3a736d28e6971e864f5dbad592956441df78",
+      "entry_sha256": "dc7159519114c0f3c63b643fa7a1dc0fba8a897931432cbb5f1f546be07ab7ae",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-physics-plan-for-the-matter-sector-of-the-parent-action",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-physics-plan-for-the-matter-sector-of-the-parent-action",
+      "start_line": 135,
+      "end_line": 145,
+      "title": "Core: physics plan for the matter sector of the parent action",
+      "entry_sha256": "12b00532e489b3f6681febb6208ae40a97d50f0f5189d76a922d93b364064b35",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-author-route-b-for-the-matter-sector-wave-ms1-fermion-matter-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-author-route-b-for-the-matter-sector-wave-ms1-fermion-matter-l1",
+      "start_line": 146,
+      "end_line": 156,
+      "title": "Core: author route B for the matter sector; wave MS1, fermion matter (L1)",
+      "entry_sha256": "d0713c6f31492c9b219b676dafd64d4e5c9512eb5ef4409d5947440a3008d97d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-theory-card-amended-with-the-route-b-matter-sector",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-theory-card-amended-with-the-route-b-matter-sector",
+      "start_line": 157,
+      "end_line": 167,
+      "title": "Core: Theory Card amended with the route B matter sector",
+      "entry_sha256": "369ab21ea39affb2a939d02a6ede8be2517385e67ff3a24061b644943bb47c2a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-wave-ms2-chi-as-the-low-energy-field-of-a-bosonic-composite-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-wave-ms2-chi-as-the-low-energy-field-of-a-bosonic-composite-l1",
+      "start_line": 168,
+      "end_line": 178,
+      "title": "Core: wave MS2, chi as the low-energy field of a bosonic composite (L1)",
+      "entry_sha256": "38fb65a389779b089a0e5b7d30ad2fe83862d1515d363c8025dcff53f2839707",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-wave-ms3-atom-force-and-gas-viscosity-in-route-b-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-wave-ms3-atom-force-and-gas-viscosity-in-route-b-l1",
+      "start_line": 179,
+      "end_line": 188,
+      "title": "Core: wave MS3, atom force and gas viscosity in route B (L1)",
+      "entry_sha256": "a032e0ab6ac3fe8d5aac79849c11fe9ce319bee46c73ee8a84674a7613e4c273",
       "stream": "research",
       "areas": [
         "research-core"
