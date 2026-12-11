@@ -1,5 +1,12 @@
 # Topic 0.22 update log
 
+## 2026-12-11 - Field map: how much light plants keep (f2 of the supply chain)
+
+- Author in chat: research f2 by both paths together (position and selection), starting where Claude recommends.
+- Map `Doc/LITERATURE_MAP_PLANT_LIGHT_SHARE_2026-12-11.md`: Kleidon 2021 (transport limit by maximum power, median 0.77%, r2 0.66, WUE assumed) = path A; P-model least-cost optimality = path B.
+- The two meet at WUE: Kleidon assumes it, P-model predicts it. One search found no work joining them (not proof none exists).
+- No data opened, no card. Next: physics in words for the joined wave, then the author decides.
+
 ## 2026-11-30 - Wave SC1: layer 3 with a store in each structure (L1)
 
 - Topic 0.22. Code: `core/03_lanes/persistence/uet_store_closure.py`, 63 physics tests, 11 mutations caught. Claim `C_L3_STORE_CLOSURE`.

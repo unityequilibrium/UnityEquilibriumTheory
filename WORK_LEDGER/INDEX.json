@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1304,
+    "entries": 1305,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1051,
+      "research": 1052,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "86c16d61d3bbbed616bb7da8851406b83a199083cdc76a00f1677cbc4dc51f71",
-      "entries": 3
+      "sha256": "3ca9d7d8abf733e68ef819d9fbe012e3285d7df01ad9ffab9f125345a00b0cd7",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -26576,9 +26576,29 @@
       "source": "2026/2026-12-11.md",
       "anchor": "core-sc2-layer-3-supply-as-a-chain",
       "start_line": 25,
-      "end_line": 34,
+      "end_line": 35,
       "title": "Core: SC2 layer-3 supply as a chain",
-      "entry_sha256": "dfcc4932b9e7cac4973aa04452b72afc2abf1a2cd034cc5478c7ccf464d0fe6a",
+      "entry_sha256": "0f54a5fbf219af37245ea4c5123f7cdb0eed545d8035b377c9fc3f579c16003a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-022-field-map-for-the-plant-share-f2",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-022-field-map-for-the-plant-share-f2",
+      "start_line": 36,
+      "end_line": 45,
+      "title": "Topic 0.22: field map for the plant share f2",
+      "entry_sha256": "c417cd133fab68aa13fce60c86784cb79788f9fcfc7d030daaa3bbed0589a868",
       "stream": "research",
       "areas": [
         "research-core"
