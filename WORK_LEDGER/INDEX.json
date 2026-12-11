@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1316,
+    "entries": 1317,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1063,
+      "research": 1064,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "da2e63a20ddcfed952c734e2aceea45731bea731914ffa7af164dc37d42b0f00",
-      "entries": 15
+      "sha256": "04c180fb08beec077f58b99d82bdcaf8987b25698e5033be54fbb7970583ebc4",
+      "entries": 16
     },
     {
       "path": "2026-08-14.md",
@@ -26816,9 +26816,29 @@
       "source": "2026/2026-12-11.md",
       "anchor": "topic-023-t028-follow-up-with-lewin--eyre-walker-2026-ne-data",
       "start_line": 157,
-      "end_line": 166,
+      "end_line": 167,
       "title": "Topic 0.23: T028 follow-up with Lewin & Eyre-Walker 2026 Ne data",
-      "entry_sha256": "cf3bd70d3005d03ba2a8c13d83d08441932d5c09b9df8d6ce03ba255ecdfd85e",
+      "entry_sha256": "cdd42775dc3a41ff695085d694f4b6a756e8b1aab6c6ce2983e529438164ce3c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-026-4-pi-seed-n_s-against-newer-cmb-and-desi-dr2-search-only",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-026-4-pi-seed-n_s-against-newer-cmb-and-desi-dr2-search-only",
+      "start_line": 168,
+      "end_line": 177,
+      "title": "Topic 0.26: 4 pi seed n_s against newer CMB and DESI DR2 (search only)",
+      "entry_sha256": "4797c3f041ab4a95d14e4dd73b41a44bee9134e73a35c2f5fc83a0f66c5106ea",
       "stream": "research",
       "areas": [
         "research-core"

@@ -1,5 +1,9 @@
 # 0.26 update log
 
+## 2026-12-11 Search: the 4 pi seed's n_s against SPT-3G and DESI DR2 (no card)
+- Field (McDonough & Ferreira 2025; Ellis et al. 2025; Chudaykin et al. 2026): attractor n_s passes CMB-only (Planck+ACT+SPT) and is over 2 sigma low with DESI DR2; the shift tracks tau and the CMB-BAO tension.
+- The seed's n_s = 0.963 is the attractor value, so it shares that verdict; the field's escape (w0wa, negative curvature) is closed by the author's constant Lambda and T052. No card (B1); recorded in LITERATURE_MAP_HORIZON_SLOTS.
+
 ## 2026-12-02 - Wave HC1: the horizon fixes the holographic constant c = 1 (L1)
 
 - Topic 0.26, page R14; theory problem 4. Code: `core/03_lanes/observation/uet_horizon_capacity.py`, 9 physics tests, 8 mutations caught. Claim `C_HORIZON_CAPACITY_C`.
