@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1311,
+    "entries": 1312,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1058,
+      "research": 1059,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "076e22d1455c2d2e8ca112b5f6e5d87bb147054dd6bf0808d6702b793265d748",
-      "entries": 10
+      "sha256": "717f822b1321f730224b1c2301fd53205288eda55bccc78def7382d60becd439",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -26716,12 +26716,32 @@
       "source": "2026/2026-12-11.md",
       "anchor": "topic-022-dry-low-g_a-search-closes-the-plant-card-line",
       "start_line": 102,
-      "end_line": 111,
+      "end_line": 112,
       "title": "Topic 0.22: dry low-g_a search closes the plant card line",
-      "entry_sha256": "1d8b88f94711a32e8fe129468a64df3af6ac464fd5d434e506d2f21a2f69f120",
+      "entry_sha256": "2df3f4e8fc115f962cb62b315f9f3876690404d2ee75ec0dc0ea0dc14b15155a",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-022-field-map-for-share-f3-plant-to-animal",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-022-field-map-for-share-f3-plant-to-animal",
+      "start_line": 113,
+      "end_line": 122,
+      "title": "Topic 0.22: field map for share f3 (plant to animal)",
+      "entry_sha256": "4f6057c341ad10966b798ba91dc0be6ec3acf996afc3d9025a0d626106982e4b",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"

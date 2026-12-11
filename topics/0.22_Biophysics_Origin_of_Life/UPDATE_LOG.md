@@ -1,5 +1,11 @@
 # Topic 0.22 update log
 
+## 2026-12-11 - Field map for share f3 (plant to animal, both paths)
+
+- Author in chat: "Both paths" (f3 counts grazing and detritus). `Doc/LITERATURE_MAP_F3_PLANT_TO_ANIMAL_2026-12-11.md`.
+- Field: plant nutrient content sets the grazing/detritus split (Cebrian 1999, empirical); land vs water (Shurin 2006, Elser 2000); production efficiency is life history, not body heat (van der Meer 2021, corrects Claude); metabolic theory for whole systems.
+- Possibly open (unsearched): plant C:N from structural cost, which would predict the split without a fit.
+
 ## 2026-12-11 - Dry low-g_a search: also answered (plant line reproduces the field)
 
 - Sexton et al. 2021: at low boundary-layer conductance leaf temperature changes canopy WUE through VPD_leaf; Tarin et al. 2020: semi-arid woodland EC g1 matches leaf g1 once post-rain days are removed.
