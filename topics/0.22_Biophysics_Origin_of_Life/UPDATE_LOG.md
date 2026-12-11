@@ -1,5 +1,11 @@
 # Topic 0.22 update log
 
+## 2026-12-11 - Question brief: leaf versus air deficit on FLUXNET (no card yet)
+
+- `Doc/PROPOSAL_LEAF_DEFICIT_WUE_FLUXNET_2026-12-11.md`: does GPP/LE follow leaf-surface D (LA1) or air D (P-model)? Rival b = 0, chain b in [-1, -0.5].
+- Correction: beta = 146 comes from leaf d13C, not FLUXNET; DW1's daytime weighting is already field practice, so LA1 is the only differing step.
+- Kleidon's 0.034 is model over model (CASA/GLEAM), possibly NPP; not used as a comparator. Next: one search for B1, then L0 claim and card.
+
 ## 2026-12-11 - Wave DW1: daily cycle (L1, core)
 
 - Code `core/03_lanes/persistence/uet_daily_wue.py`, 6 physics tests; claim C_DW1_DAILY_WUE.

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1308,
+    "entries": 1309,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1055,
+      "research": 1056,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "c3bab11507494ee6c70ab52eedc81ef2c68619384d3e206d52ddfb2d879edcb8",
-      "entries": 7
+      "sha256": "85fd5bf11b9dbc01251cde3e120173646749ce949957fc3494a253bb260a8955",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -26656,12 +26656,32 @@
       "source": "2026/2026-12-11.md",
       "anchor": "core-dw1-daily-cycle-of-water-use-efficiency",
       "start_line": 69,
-      "end_line": 78,
+      "end_line": 79,
       "title": "Core: DW1 daily cycle of water-use efficiency",
-      "entry_sha256": "d316e8b41c1b6815501d570d64c0c1286e58857b3464aa063cf035a61bf5ac36",
+      "entry_sha256": "df3c14d21c879bdfa437b95bc1a1680774e4f4b80ef288d2128ac53ec5b17dc7",
       "stream": "research",
       "areas": [
         "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-022-question-brief-for-leaf-versus-air-deficit-on-fluxnet",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-022-question-brief-for-leaf-versus-air-deficit-on-fluxnet",
+      "start_line": 80,
+      "end_line": 89,
+      "title": "Topic 0.22: question brief for leaf versus air deficit on FLUXNET",
+      "entry_sha256": "b1ed90f57dbf85e3622098398a34f0eb5594c71c295cbd15f8ca4169e5b99f11",
+      "stream": "research",
+      "areas": [
+        "research-standards"
       ],
       "related_streams": [
         "research"
