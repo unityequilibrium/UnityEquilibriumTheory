@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1052. Counts describe records, not accomplishments.
+Indexed entries: 1053. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-11 | [Core: PF1 plant share f2 from both paths](2026/2026-12-11.md#core-pf1-plant-share-f2-from-both-paths) (L47) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.22: field map for the plant share f2](2026/2026-12-11.md#topic-022-field-map-for-the-plant-share-f2) (L36) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Core: SC2 layer-3 supply as a chain](2026/2026-12-11.md#core-sc2-layer-3-supply-as-a-chain) (L25) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Core: T053 raised to L2](2026/2026-12-11.md#core-t053-raised-to-l2) (L14) | research-standards | explicit_stream_and_area |

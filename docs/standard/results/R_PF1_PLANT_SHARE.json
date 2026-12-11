@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_PF1_PLANT_SHARE",
+  "claim_id": "C_PF1_PLANT_SHARE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "eta_water_25C_D1kPa",
+      "value": 0.0641,
+      "uncertainty": "leaf-level least-cost, beta 146, 400 ppm; no leaf-to-ecosystem step",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "eta_water_25C_D2kPa",
+      "value": 0.0406,
+      "uncertainty": "same; beta 240 at D 1.5 kPa gives 0.0413",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "eta_water_kleidon_fitted",
+      "value": 0.034,
+      "uncertainty": "Kleidon 2021 regression on CASA-GFED and GLEAM (reference, not computed here)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "chi_25C_D1kPa",
+      "value": 0.754,
+      "uncertainty": "P-model eq. 8",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "eta_light_humid_example",
+      "value": 0.0128,
+      "uncertainty": "AI example climate R_s 200, R_t0 60 W/m2, D 1.5 kPa, rain not limiting; not data",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "eta_light_dry_example",
+      "value": 0.0028,
+      "uncertainty": "AI example climate R_s 250, R_t0 80 W/m2, D 2.5 kPa, L P 20 W/m2; not data",
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_plant_share.py",
+    "commit": "9e71ef1e6"
+  },
+  "artifacts": [],
+  "date": "2026-12-11",
+  "note": "Wave PF1, share f2 eta2 of the layer-3 supply chain (SC2). Author in chat 2026-12-11: research both paths together, 'Yes, join them'. Path A (position): Kleidon 2021 maximum-power evaporation, J_opt = (R_s - R_t0)/2, equilibrium partition, capped by rain. Path B (selection): P-model least-cost chi (Stocker 2020 eq. 8, beta 146) and Fick's law give A/E = c_a (1 - chi)/(1.6 D), replacing the water-use efficiency Kleidon fitted to his data. The joined leaf-level eta_water (0.04-0.06 at D 1-2 kPa) is 1.2-1.9 times Kleidon's ecosystem fit 0.034; the gap is the leaf-to-ecosystem step, not computed. Example eta_light 1.3% (humid) and 0.28% (dry) bracket Kleidon's median 0.77% but are AI example climates, not data. beta is the field's fitted cost ratio, not from the action. Nearest known theory: Kleidon's maximum-power land surface plus P-model optimality. Not UET-distinct."
+}

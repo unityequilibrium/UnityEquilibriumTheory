@@ -1,5 +1,11 @@
 # Topic 0.22 update log
 
+## 2026-12-11 - Wave PF1: the two paths joined (L1, core)
+
+- Code `core/03_lanes/persistence/uet_plant_share.py`, 8 physics tests; claim C_PF1_PLANT_SHARE.
+- Joined leaf-level eta_water 0.04-0.06 vs Kleidon's fitted 0.034; the gap is the leaf-to-ecosystem step, not yet computed.
+- No data opened. Kleidon's data (CASA-GFED, GLEAM) and P-model's beta fit (FLUXNET) cannot test this; a card needs data neither used.
+
 ## 2026-12-11 - Field map: how much light plants keep (f2 of the supply chain)
 
 - Author in chat: research f2 by both paths together (position and selection), starting where Claude recommends.

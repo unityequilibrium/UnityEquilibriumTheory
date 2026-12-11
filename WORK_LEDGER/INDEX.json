@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1305,
+    "entries": 1306,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1052,
+      "research": 1053,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "3ca9d7d8abf733e68ef819d9fbe012e3285d7df01ad9ffab9f125345a00b0cd7",
-      "entries": 4
+      "sha256": "490f70c89d743e25143b5d6a1394b307d1496003b89413c202fef5141dd54ead",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -26596,9 +26596,29 @@
       "source": "2026/2026-12-11.md",
       "anchor": "topic-022-field-map-for-the-plant-share-f2",
       "start_line": 36,
-      "end_line": 45,
+      "end_line": 46,
       "title": "Topic 0.22: field map for the plant share f2",
-      "entry_sha256": "c417cd133fab68aa13fce60c86784cb79788f9fcfc7d030daaa3bbed0589a868",
+      "entry_sha256": "2ce27980fbc83d18ebba4f515411a0aa9f3e6f18c940267fbb8dab3595425a96",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#core-pf1-plant-share-f2-from-both-paths",
+      "source": "2026/2026-12-11.md",
+      "anchor": "core-pf1-plant-share-f2-from-both-paths",
+      "start_line": 47,
+      "end_line": 56,
+      "title": "Core: PF1 plant share f2 from both paths",
+      "entry_sha256": "a280befc05d1940d488143c7a14c87a66206f0734f568e386629eebba1a706ce",
       "stream": "research",
       "areas": [
         "research-core"

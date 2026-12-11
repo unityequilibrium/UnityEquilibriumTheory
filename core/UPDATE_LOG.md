@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-11 - PF1: plant share f2 from maximum power (position) and least cost (selection)
+
+- Author in chat: research both paths together, "Yes, join them". Field map in topic 0.22.
+- Kleidon's maximum-power evaporation times the P-model least-cost water-use efficiency A/E = c_a (1 - chi)/(1.6 D): no fitted WUE.
+- Leaf-level eta_water 0.064 (D 1 kPa) and 0.041 (D 2 kPa) against Kleidon's ecosystem fit 0.034; example eta_light 1.3% humid, 0.28% dry.
+- C_PF1_PLANT_SHARE -> L1; counts 207 (L1 167). Not UET-distinct. Next: leaf-to-ecosystem step, then a card on gridded data unused by both fits.
+
 ## 2026-12-11 - SC2: layer-3 supply S is a chain whose top the action sets
 
 - Author accepted the frame in chat ("ได้ ทำต่อแบบนี้"): S = top from the action times shares set by position and history.

@@ -638,6 +638,15 @@
       "note": "The action fixes the top given eta_B; the shares f_k depend on position and history (author's frame, 2026-12-11). Nearest known theory: standard BBN and trophic energy bookkeeping. Not UET-distinct."
     },
     {
+      "claim_id": "C_PF1_PLANT_SHARE",
+      "statement": "The share of absorbed sunlight land plants keep (f2 eta2 of the supply chain) follows from maximum-power evaporation (Kleidon 2021: J_opt = (R_s - R_t0)/2, equilibrium partition, capped by rain) times the least-cost water-use efficiency of the P-model, A/E = c_a (1 - chi)/(1.6 D); this removes the water-use efficiency Kleidon fitted, giving a leaf-level eta_water of 0.04-0.06 at 25 C, 400 ppm and D = 1-2 kPa against his fitted 0.034.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_PF1_PLANT_SHARE"
+      ],
+      "note": "Path A = position (layer-2 maximum power), path B = selection (layer-3 least cost), joined at the author's request. The leaf-to-ecosystem step is not computed; beta is the field's fitted cost ratio. Not UET-distinct."
+    },
+    {
       "claim_id": "C_L3_ENTROPY_DIVIDER",
       "statement": "The environment that receives a system's entropy (the divider, at T_c) sets both its resource and its ability to persist: the usable part of a heat store is the exergy C[(T0 - T_c) - T_c ln(T0/T_c)], which vanishes as C (T0 - T_c)^2/(2 T0) when the divider is as warm as the store (alone), and a structure that needs work W_m through linear contacts persists only if T_c <= T_c* = (sqrt(T_h) - sqrt(W_m/K))^2 with K = K_h K_c/(K_h + K_c), a sink threshold beside the supply threshold S* of C_L3_SUPPLY.",
       "level": "L1_CONSISTENT",
