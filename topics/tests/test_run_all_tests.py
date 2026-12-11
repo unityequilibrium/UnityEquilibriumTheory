@@ -101,6 +101,22 @@ def test_profile_shared_change_selects_all_consumers_without_core_rerun(tmp_path
     assert len(missing) == len(runner.PROFILE_CHECK_TOPICS) - len(runner.PROFILE_ONLY_CODE)
 
 
+def test_topic_change_without_suite_runs_record_checks(tmp_path: Path, monkeypatch) -> None:
+    from types import SimpleNamespace
+
+    root = tmp_path / "repo"
+    (root / "topics" / "0.40_Example" / "Doc").mkdir(parents=True)
+    for _, script, _ in runner.TOPIC_RECORD_CHECKS:
+        (root / script).parent.mkdir(parents=True, exist_ok=True)
+        (root / script).write_text("", encoding="utf-8")
+    monkeypatch.setattr(runner.subprocess, "run", lambda *a, **k: SimpleNamespace(
+        returncode=0, stdout="topics/0.40_Example/Doc/note.md\n", stderr=""))
+    suites, _, missing = runner.changed_suites("BASE", root)
+    assert {suite.suite_id for suite in suites} == {"research-schema", "test-preregistration"}
+    assert missing == ["0.40_Example: no pytest regression suite discovered"]
+    assert runner.blocking_gaps(missing) == []
+
+
 def test_test_filename_discovery_is_narrow(tmp_path: Path) -> None:
     topic = tmp_path / "topic"
     (topic / "Code" / "03_Research").mkdir(parents=True)

@@ -5,10 +5,10 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1336,
+    "entries": 1337,
     "by_stream": {
       "book-history": 94,
-      "operations": 160,
+      "operations": 161,
       "research": 1081,
       "review": 1
     },
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "32c05e3999407487251a8b8370358bb3fb770be2e83b82469e56717a19b09e80",
-      "entries": 35
+      "sha256": "5d9f7634caac399b533d4aae721f6e257017a8a463e6b2426999683621f5aea8",
+      "entries": 36
     },
     {
       "path": "2026-08-14.md",
@@ -27216,15 +27216,35 @@
       "source": "2026/2026-12-11.md",
       "anchor": "topic-026-electroweak-vacuum-stability-along-junction-12",
       "start_line": 377,
-      "end_line": 386,
+      "end_line": 387,
       "title": "Topic 0.26: electroweak vacuum stability along junction 12",
-      "entry_sha256": "e6a1f668a1442451b421e8d8aea38808c8acb2ebbb183e3b24cd47eb33733733",
+      "entry_sha256": "79f34a4c3bb6ecfdaecd706589b29519fddc058159a233eaa64a7c83ad4dfe8e",
       "stream": "research",
       "areas": [
         "research-core"
       ],
       "related_streams": [
         "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#ci-topic-only-changes-ran-zero-suites-and-failed-pr-120",
+      "source": "2026/2026-12-11.md",
+      "anchor": "ci-topic-only-changes-ran-zero-suites-and-failed-pr-120",
+      "start_line": 388,
+      "end_line": 397,
+      "title": "CI: topic-only changes ran zero suites and failed (PR #120)",
+      "entry_sha256": "fd4cd6b9753a370913b6f5e41eb68498dac06bfb29632f2fb89cdf9b4e733ff3",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],
