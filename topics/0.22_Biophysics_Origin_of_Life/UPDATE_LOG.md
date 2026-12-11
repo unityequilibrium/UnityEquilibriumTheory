@@ -1,5 +1,10 @@
 # Topic 0.22 update log
 
+## 2026-12-11 - Dry low-g_a search: also answered (plant line reproduces the field)
+
+- Sexton et al. 2021: at low boundary-layer conductance leaf temperature changes canopy WUE through VPD_leaf; Tarin et al. 2020: semi-arid woodland EC g1 matches leaf g1 once post-rain days are removed.
+- Same physics as canopy decoupling (Omega); PF1, LA1, DW1 all reproduce the field. No card; levels unchanged. Plant line paused unless the author asks.
+
 ## 2026-12-11 - B1 search: field already answered leaf versus air deficit (no card)
 
 - Knauer et al. 2018 (GCB 24:694): six forest EC sites; G1 less sensitive to canopy-surface versus measurement-height meteorology; energy-balance non-closure dominates. `bigleaf` computes VPD_surf.
