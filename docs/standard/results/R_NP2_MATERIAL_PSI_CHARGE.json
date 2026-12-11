@@ -1,0 +1,88 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_NP2_MATERIAL_PSI_CHARGE",
+  "claim_id": "C_MATERIAL_PSI_CHARGE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "Q_proton",
+      "value": 0.3044,
+      "uncertainty": "from Hoferichter 2015 eq. 23 and FLAG 2024 sigma_s",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "Q_neutron",
+      "value": 0.3059,
+      "uncertainty": "same inputs",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "K_B_published_Ti",
+      "value": -3.7,
+      "uncertainty": "29 percent (Damour-Donoghue eq. 49)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "K_B_published_Pt",
+      "value": -4.37,
+      "uncertainty": "29 percent",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "Q_TA6V",
+      "value": 0.333,
+      "uncertainty": "Earth's charge taken equal to this (AI approximation, under 1e-2 relative)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "Q_PtRh10",
+      "value": 0.3351,
+      "uncertainty": "",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "dQ_TA6V_minus_PtRh10",
+      "value": -0.0021,
+      "uncertainty": "-1.51e-3 to -2.69e-3 over the binding error; about 1.3e-4 from the isospin input",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "dQ_at_K_B_0_for_comparison",
+      "value": -7.8e-06,
+      "uncertainty": "binding scaling with Lambda_3 only; superseded by the published K_B",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "old_lane_d_eps",
+      "value": 0.000783,
+      "uncertainty": "T016 nucleon-number lane",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "alpha_bound_ratio_route_B_over_old_same_eta_limit",
+      "value": 1.12,
+      "uncertainty": "0.86 to 1.60; the sign of the signal is opposite, so the observed eta's other side applies",
+      "unit": "ratio"
+    },
+    {
+      "name": "dln_alpha_dln_s",
+      "value": 0.0124,
+      "uncertainty": "one loop, gauge coupling held at high scale",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics_tests",
+      "value": 86,
+      "uncertainty": "passed",
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_material_psi_charge.py",
+    "commit": "4d0f67398"
+  },
+  "artifacts": [],
+  "date": "2026-12-10",
+  "note": "Wave NP2, core matter sector (route B, Theory Card 1b). Feynman-Hellmann for a whole atom: dM/d ln s = Z m_p Q_p + N m_n Q_n + Z m_e - (2/9) B + (7/9) m_hat d(-B)/d m_hat + E_C d ln alpha/d ln s. Binding energies from the T016 atomic weights (Ti 8.70, Pt 7.93 MeV per nucleon). With binding scaling only through Lambda_3 (K_B = 0) the Ti/Pt pieces cancel (-0.8e-5), but the published light-quark sensitivity of binding (Damour and Donoghue 2010 eq. 58, data DAMOUR_DONOGHUE_2010_BINDING) is large, K_B = -3.7 (Ti) to -4.4 (Pt): binding weakens as light quarks get heavier, and it dominates. Result: every element carries Q = 0.33 per unit mass and Q(TA6V) - Q(PtRh10) = -2.1e-3 (-1.5e-3 to -2.7e-3 over their 29 percent error), opposite in sign to the old nucleon-number lane (+7.8e-4) and 2.7 times larger. Holding alpha at a high scale makes it run with the fermion masses (+0.0124 per ln s), a 1 percent change here. Consequence: the T016 bound on alpha read in route B is about the same size (ratio 0.86-1.60 at equal eta limit), but the signal sign is opposite, so the observed eta = -1.5e-15 sits on the side the signal points to and T016's one-sided bound does not carry over; a new Test Card would be needed. T016 stays true for its stated lane. Same normalisation as the old lane (m_chi = m_N, AI choice). Not included: strange-quark sensitivity of binding, EM parts of nucleon masses, electron binding. Not UET-distinct (Damour-Donoghue dilaton charges)."
+}

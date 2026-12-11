@@ -6,10 +6,49 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1037. Counts describe records, not accomplishments.
+Indexed entries: 1076. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-11 | [Topic 0.26: brief T054 approved](2026/2026-12-11.md#topic-026-brief-t054-approved) (L300) | research-standards | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.26: brief T054, blind prediction of r from the 4 pi seed](2026/2026-12-11.md#topic-026-brief-t054-blind-prediction-of-r-from-the-4-pi-seed) (L289) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.21: paused by the author](2026/2026-12-11.md#topic-021-paused-by-the-author) (L278) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Core: correction to the Sigma decision's consequence (horizon cap)](2026/2026-12-11.md#core-correction-to-the-sigma-decisions-consequence-horizon-cap) (L267) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Core: author decision, the universe's information counts Sigma](2026/2026-12-11.md#core-author-decision-the-universes-information-counts-sigma) (L256) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.13: reading page for SD1-SD4](2026/2026-12-11.md#topic-013-reading-page-for-sd1-sd4) (L245) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.23: author closed T023, T025 and T033](2026/2026-12-11.md#topic-023-author-closed-t023-t025-and-t033) (L234) | research-standards | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.23: Lewin & Eyre-Walker 2026 S1 data-shape check for T028](2026/2026-12-11.md#topic-023-lewin--eyre-walker-2026-s1-data-shape-check-for-t028) (L223) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.23: T026 follow-up (no new card)](2026/2026-12-11.md#topic-023-t026-follow-up-no-new-card) (L212) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.23: T042 and the route-B methanol bound closed in words](2026/2026-12-11.md#topic-023-t042-and-the-route-b-methanol-bound-closed-in-words) (L201) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.13: search for a measured copy cost (search only)](2026/2026-12-11.md#topic-013-search-for-a-measured-copy-cost-search-only) (L190) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.23: T002/T014 follow-up (search only)](2026/2026-12-11.md#topic-023-t002t014-follow-up-search-only) (L179) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.26: 4 pi seed n_s against newer CMB and DESI DR2 (search only)](2026/2026-12-11.md#topic-026-4-pi-seed-n_s-against-newer-cmb-and-desi-dr2-search-only) (L168) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.23: T028 follow-up with Lewin & Eyre-Walker 2026 Ne data](2026/2026-12-11.md#topic-023-t028-follow-up-with-lewin--eyre-walker-2026-ne-data) (L157) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.23: Claude's cross-scale pick is already answered by T052](2026/2026-12-11.md#topic-023-claudes-cross-scale-pick-is-already-answered-by-t052) (L146) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.22: search on one selection rule for both plant principles](2026/2026-12-11.md#topic-022-search-on-one-selection-rule-for-both-plant-principles) (L135) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.22: search shows plant C:N already predicted by optimality](2026/2026-12-11.md#topic-022-search-shows-plant-cn-already-predicted-by-optimality) (L124) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.22: field map for share f3 (plant to animal)](2026/2026-12-11.md#topic-022-field-map-for-share-f3-plant-to-animal) (L113) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.22: dry low-g_a search closes the plant card line](2026/2026-12-11.md#topic-022-dry-low-g_a-search-closes-the-plant-card-line) (L102) | research-standards | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.22: B1 search stops the leaf-deficit card](2026/2026-12-11.md#topic-022-b1-search-stops-the-leaf-deficit-card) (L91) | research-standards | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.22: question brief for leaf versus air deficit on FLUXNET](2026/2026-12-11.md#topic-022-question-brief-for-leaf-versus-air-deficit-on-fluxnet) (L80) | research-standards | explicit_stream_and_area |
+| 2026-12-11 | [Core: DW1 daily cycle of water-use efficiency](2026/2026-12-11.md#core-dw1-daily-cycle-of-water-use-efficiency) (L69) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Core: LA1 canopy warmer than air](2026/2026-12-11.md#core-la1-canopy-warmer-than-air) (L58) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Core: PF1 plant share f2 from both paths](2026/2026-12-11.md#core-pf1-plant-share-f2-from-both-paths) (L47) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.22: field map for the plant share f2](2026/2026-12-11.md#topic-022-field-map-for-the-plant-share-f2) (L36) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Core: SC2 layer-3 supply as a chain](2026/2026-12-11.md#core-sc2-layer-3-supply-as-a-chain) (L25) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Core: T053 raised to L2](2026/2026-12-11.md#core-t053-raised-to-l2) (L14) | research-standards | explicit_stream_and_area |
+| 2026-12-11 | [Core: T053 PASS (route-B clocks, one psi drift)](2026/2026-12-11.md#core-t053-pass-route-b-clocks-one-psi-drift) (L3) | research-standards | explicit_stream_and_area |
+| 2026-12-10 | [Core: route-B clock card T053 drafted](2026/2026-12-10.md#core-route-b-clock-card-t053-drafted) (L300) | research-standards | explicit_stream_and_area |
+| 2026-12-10 | [Core: wave AR1, alpha in route B](2026/2026-12-10.md#core-wave-ar1-alpha-in-route-b) (L289) | research-core | explicit_stream_and_area |
+| 2026-12-10 | [Core: T051 raised to L2](2026/2026-12-10.md#core-t051-raised-to-l2) (L278) | research-standards | explicit_stream_and_area |
+| 2026-12-10 | [Core: T051 PASS and T052 FAIL (route B against MICROSCOPE and m_p/m_e)](2026/2026-12-10.md#core-t051-pass-and-t052-fail-route-b-against-microscope-and-m_pm_e) (L267) | research-standards | explicit_stream_and_area |
+| 2026-12-10 | [Core: route-B Test Cards T051 and T052 drafted](2026/2026-12-10.md#core-route-b-test-cards-t051-and-t052-drafted) (L256) | research-standards | explicit_stream_and_area |
+| 2026-12-10 | [Core: wave NP3, m_p/m_e in route B (L1)](2026/2026-12-10.md#core-wave-np3-m_pm_e-in-route-b-l1) (L245) | research-core | explicit_stream_and_area |
+| 2026-12-10 | [Core: wave NP2 inputs, published binding sensitivity (Damour-Donoghue 2010)](2026/2026-12-10.md#core-wave-np2-inputs-published-binding-sensitivity-damour-donoghue-2010) (L234) | research-core | explicit_stream_and_area |
+| 2026-12-10 | [Core: wave NP2, material psi charges in route B (L1)](2026/2026-12-10.md#core-wave-np2-material-psi-charges-in-route-b-l1) (L223) | research-core | explicit_stream_and_area |
+| 2026-12-10 | [Core: wave NP1 inputs, published nucleon sigma terms](2026/2026-12-10.md#core-wave-np1-inputs-published-nucleon-sigma-terms) (L212) | research-core | explicit_stream_and_area |
+| 2026-12-10 | [Core: wave NP1, nucleon psi charge in route B (L1)](2026/2026-12-10.md#core-wave-np1-nucleon-psi-charge-in-route-b-l1) (L201) | research-core | explicit_stream_and_area |
+| 2026-12-10 | [Core: physics plan for psi and the nucleon mass](2026/2026-12-10.md#core-physics-plan-for-psi-and-the-nucleon-mass) (L190) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Core: wave MS3, atom force and gas viscosity in route B (L1)](2026/2026-12-10.md#core-wave-ms3-atom-force-and-gas-viscosity-in-route-b-l1) (L179) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Core: wave MS2, chi as the low-energy field of a bosonic composite (L1)](2026/2026-12-10.md#core-wave-ms2-chi-as-the-low-energy-field-of-a-bosonic-composite-l1) (L168) | research-core | explicit_stream_and_area |
 | 2026-12-10 | [Core: Theory Card amended with the route B matter sector](2026/2026-12-10.md#core-theory-card-amended-with-the-route-b-matter-sector) (L157) | research-core | explicit_stream_and_area |

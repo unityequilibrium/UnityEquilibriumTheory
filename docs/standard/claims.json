@@ -629,6 +629,42 @@
       "note": "The pool loss follows from the action; the supply is a boundary flux set by an enclosing system. Nearest known theory: beam attenuation, chemostat dilution, laser pump threshold. Not UET-distinct."
     },
     {
+      "claim_id": "C_SC2_SUPPLY_CHAIN",
+      "statement": "A layer-3 supply is a chain: S_n = P0 prod_k f_k eta_k (captured share times work share at each step, books closing exactly); its top is the free energy the expansion left frozen in matter, which under the parent action's GR limit and route-B weak rates is the hydrogen left by weak freeze-out, Y = 0.250 and fuel >= 0.53% of rest mass, falling as the expansion rate rises (dY/dln H = 0.17).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SC2_SUPPLY_CHAIN"
+      ],
+      "note": "The action fixes the top given eta_B; the shares f_k depend on position and history (author's frame, 2026-12-11). Nearest known theory: standard BBN and trophic energy bookkeeping. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_PF1_PLANT_SHARE",
+      "statement": "The share of absorbed sunlight land plants keep (f2 eta2 of the supply chain) follows from maximum-power evaporation (Kleidon 2021: J_opt = (R_s - R_t0)/2, equilibrium partition, capped by rain) times the least-cost water-use efficiency of the P-model, A/E = c_a (1 - chi)/(1.6 D); this removes the water-use efficiency Kleidon fitted, giving a leaf-level eta_water of 0.04-0.06 at 25 C, 400 ppm and D = 1-2 kPa against his fitted 0.034.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_PF1_PLANT_SHARE"
+      ],
+      "note": "Path A = position (layer-2 maximum power), path B = selection (layer-3 least cost), joined at the author's request. The leaf-to-ecosystem step is not computed; beta is the field's fitted cost ratio. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_LA1_LEAF_AIR",
+      "statement": "The sensible heat left by maximum power, H = J_opt - L E, warms the canopy by H/(rho c_p g_a) above the air; at the larger canopy vapour deficit the least-cost water-use efficiency of PF1 falls by a factor 0.89-0.98 where rain does not limit and 0.76-0.95 where it does, for g_a = 0.01-0.05 m/s.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_LA1_LEAF_AIR"
+      ],
+      "note": "Maximum power fixes H but not the warming: g_a is a position value. Dry sites lose more, in the direction of Kleidon's arid water-use efficiencies. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_DW1_DAILY_WUE",
+      "statement": "Weighting the least-cost water-use efficiency by the daily cycle (carbon only in light, air driest in the afternoon) gives daily WUE = c_a (1 - chi)/(1.6 <D>_I) with <D>_I/D24 = 1 - a pi sin(phi)/4, a factor 0.90 (a = 0.3) and 0.80 (a = 0.6) at a 14.5 h peak, divided again by 1 + f_night for night water loss; slow (acclimated) and instant stomatal adjustment agree within 0.5%.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_DW1_DAILY_WUE"
+      ],
+      "note": "The two field readings of stomatal timing cannot be separated by daily totals. Shapes and night fraction are AI examples. Not UET-distinct."
+    },
+    {
       "claim_id": "C_L3_ENTROPY_DIVIDER",
       "statement": "The environment that receives a system's entropy (the divider, at T_c) sets both its resource and its ability to persist: the usable part of a heat store is the exergy C[(T0 - T_c) - T_c ln(T0/T_c)], which vanishes as C (T0 - T_c)^2/(2 T0) when the divider is as warm as the store (alone), and a structure that needs work W_m through linear contacts persists only if T_c <= T_c* = (sqrt(T_h) - sqrt(W_m/K))^2 with K = K_h K_c/(K_h + K_c), a sink threshold beside the supply threshold S* of C_L3_SUPPLY.",
       "level": "L1_CONSISTENT",
@@ -1493,6 +1529,69 @@
       "note": "Core matter sector, wave MS3. Measured value recalled, not confronted; the field already does this to 0.1% from ab initio potentials, so no Test Card. Not UET-distinct."
     },
     {
+      "claim_id": "C_NUCLEON_PSI_CHARGE",
+      "statement": "In route B, with the strong coupling held at a high scale, psi reaches the nucleon mass with charge Q_N = 2/9 + (7/9) sigma_light/m_N (0.29-0.31 for the published sigma terms): the gluon energy only through the heavy-quark thresholds (weight 2/9) and the light-quark part directly; the electron has charge 1, so the m_p/m_e charge is Q_N - 1, -0.69 to -0.71, opposite in sign to the old nucleon-number lane.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_NP1_NUCLEON_PSI_CHARGE"
+      ],
+      "note": "Core matter sector, wave NP1. sigma terms from Hoferichter et al. 2015 and FLAG 2024 (data SIGMA_TERMS_2015_2024), inputs only. Old-lane records (T005, T016, T019, MR1, C_MU_DRIFT_ONE_PSI) stay true for their stated lane and await re-reading (NP2, NP3). Not UET-distinct (Damour-Donoghue dilaton charges)."
+    },
+    {
+      "claim_id": "C_MATERIAL_PSI_CHARGE",
+      "statement": "In route B every element carries psi charge about 0.33 per unit mass, and with the published quark-mass sensitivity of nuclear binding (Damour and Donoghue 2010) the binding term dominates the difference between materials: Q(TA6V) - Q(PtRh10) = -2.1e-3 (-1.5e-3 to -2.7e-3), opposite in sign to the old nucleon-number lane's +7.8e-4 and 2.7 times larger, so the MICROSCOPE bound on alpha keeps its size but the signal points the other way.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_NP2_MATERIAL_PSI_CHARGE"
+      ],
+      "note": "Core matter sector, wave NP2. Binding sensitivity from Damour-Donoghue eq. 58 (29 percent error), sigma terms from Hoferichter 2015 and FLAG 2024; alpha threshold running included (1 percent). T016, T019 stay true for their lane; a route-B reading of MICROSCOPE needs a new Test Card. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_MU_ROUTE_B",
+      "statement": "In route B the proton-to-electron mass ratio moves with psi as Delta ln mu = (Q_p - 1) Delta ln s = -0.696 Delta ln s, because the electron mass scales fully with s and the proton mass mostly through the gluon energy; the old nucleon-number lane's mu shifts (MR1, T050) change sign and fall by 30 percent, e.g. +2.26e-7 at z = 0.89 and -3.3e-17 per yr today for the T040 best point with g_c at the T016 bound.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_NP3_MU_ROUTE_B"
+      ],
+      "note": "Core matter sector, wave NP3. T050 stays L2 for its stated lane; route-B numbers not yet compared with methanol or clock data (would need a new Test Card). Not UET-distinct."
+    },
+    {
+      "claim_id": "C_ALPHA_ROUTE_B",
+      "statement": "In route B, low-energy alpha moves with psi with charge d ln alpha/d ln s = 0.0100-0.0124 (light-quark screening by hadrons or at quark masses), 56-70 times less than mu = m_p/m_e and opposite in sign, while X_q = m_q/Lambda_QCD moves by 7/9; the Yb+ E3/E2 clock ratio responds to alpha only.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_AR1_ALPHA_ROUTE_B"
+      ],
+      "note": "Wave AR1 (core matter sector). Gauge couplings held at a high scale (AI reading); light-quark screening weight is an AI range. Built on C_NUCLEON_PSI_CHARGE and C_MU_ROUTE_B. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_T053_ROUTE_B_CLOCKS_ONE_DRIFT",
+      "statement": "In route B, the Yb+ E3/E2 ratio (alpha only) and the Yb+ E3/Cs ratio (mainly mu) measure one and the same present drift d ln s/dt, through the fixed route-B charges of alpha, mu and X_q; the two inferred drifts agree within the clock errors.",
+      "level": "L2_CONFRONTED",
+      "evidence": [
+        "R_T053_ROUTE_B_CLOCKS"
+      ],
+      "note": "Test Card T053 PASS (2026-12-11): chi2 0.17-0.25 over the light-quark range; combined d ln s/dt (4.7 +- 3.9)e-17 per yr, 2 sigma -3.0e-17 to 1.24e-16. Expected outcome, disclosed. Brief core/PROPOSAL_T053_ROUTE_B_CLOCKS_2026-12-10.md. Built on C_ALPHA_ROUTE_B. Both data null; not UET-distinct. L2 approved by the author in chat 2026-12-11 ('Raise T053 to L2')."
+    },
+    {
+      "claim_id": "C_T051_ROUTE_B_MICROSCOPE_G_C",
+      "statement": "In route B, MICROSCOPE's eta(Ti, Pt) limits the psi coupling g_c through the route-B material charges (eta <= 0 for g_c^2 >= 0), as a function of lambda = 1/m_psi.",
+      "level": "L2_CONFRONTED",
+      "evidence": [
+        "R_T051_ROUTE_B_MICROSCOPE"
+      ],
+      "note": "Test Card T051 PASS (2026-12-10): eta >= -6.99e-15 gives g_c <= 1.91e-15 eV for lambda >= 1e8 m (weak end of the Damour-Donoghue error), about 1.65 times T016's old-lane bound. Expected outcome, disclosed. Brief core/PROPOSAL_T051_T052_ROUTE_B_2026-12-10.md. Built on C_MATERIAL_PSI_CHARGE. Not UET-distinct. L2 approved by the author in chat 2026-12-10 ('Raise T051 to L2')."
+    },
+    {
+      "claim_id": "C_T052_ROUTE_B_MU_DRIFT",
+      "statement": "In route B, one psi as both T040's dark energy and the matter coupling, with g_c at the T051 bound, keeps m_p/m_e within the methanol (z = 0.886) and atomic-clock data.",
+      "level": "FAILED",
+      "evidence": [
+        "R_T052_ROUTE_B_MU"
+      ],
+      "note": "FAILED in T052 (2026-12-10): route B with g_c at the T051 bound gives Delta mu/mu = +3.72e-7 at z = 0.886, +3.61 sigma from the methanol three-line fit; clocks -1.31 sigma. Expected outcome, disclosed. The failure removes only the added assumptions (one psi as dark energy and matter coupling, g_c at its bound, T040 history), not the core equation or route B (C_MU_ROUTE_B stays L1); it points toward the author's g_c = 0. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PSI_FUTURE_CEILING",
       "statement": "Run into the future with its own equations, UET's thawing psi (wave C1, the T040 grid allowed today) rolls to the bottom of its potential and leaves rho* as Lambda, so the future becomes Lambda without a chosen rate; under the author's horizon ceiling the area never falls, all 200 runs pass if psi's energy is not counted with the vacuum, and 93 of 200 pass if it is: an overdamped psi (m below 1.5 H_inf = 1.255 H0) overfills for ever after and a large displacement overfills today (T040's best point 1.013).",
       "level": "L1_CONSISTENT",
@@ -1600,6 +1699,13 @@
         "R_T048_SEED_SPECTRAL_INDEX"
       ],
       "note": "Topic 0.26; to be confronted by Test Card T048 (brief PROPOSAL_T048_SEED_SPECTRAL_INDEX_2026-12-09.md). Attractor class is an AI choice declared before the data. Not UET-distinct. T048 PASS at the edge (z = -1.94 on P-ACT); with BAO and lensing z = -3.2 to -3.9 (reported). Raised to L2 by the author in chat ('ยกเป็น L2', 2026-12-09), edge PASS and BAO tension stated."
+    },
+    {
+      "claim_id": "C_SEED_TENSOR_RATIO",
+      "statement": "With one slot per Planck area on the seed (mu = 1), N_* = 53.68-54.83, so if inflation is Starobinsky or Higgs type (alpha-attractor with alpha = 1, an AI choice) the tensor-to-scalar ratio is r = 12/N_*^2 = 0.00399-0.00416 at k = 0.05/Mpc, with n_s = 0.96274-0.96353.",
+      "level": "L0_SPECULATIVE",
+      "evidence": [],
+      "note": "Topic 0.26. Blind prediction preregistered in topics/0.26_Cosmic_Dynamic_Frame/Doc/PROPOSAL_T054_SEED_TENSOR_RATIO_2026-12-11.md (criteria frozen at that commit; judged on the first release with sigma(r) <= 0.002). Brief approved by the author in chat on 2026-12-11 ('Approve T054'). Card JSON T054 waits for the data to exist (manifest needs a file and hash); it will copy the approved criteria unchanged. Against Starobinsky with N_* free (r 0.0033-0.0048) the difference is below 2 sigma, so a PASS is not UET-distinct; a FAIL hits mu = 1 or the alpha = 1 choice."
     },
     {
       "claim_id": "C_BURN_GRAVITY",
@@ -1790,7 +1896,7 @@
       "evidence": [
         "R_T028_SELECTION_READABLE_FRACTION"
       ],
-      "note": "Confronted under Test Card T028: INCONCLUSIVE (only five species in both tables; slope +0.83, 95% CI -0.62 to 2.29). L2 approved by the author on 2026-11-20. Nearest theory: Lynch's drift-barrier hypothesis, which predicts the same sign; not UET-distinct unless the size of the effect is predicted."
+      "note": "Confronted under Test Card T028: INCONCLUSIVE (only five species in both tables; slope +0.83, 95% CI -0.62 to 2.29). L2 approved by the author on 2026-11-20. Nearest theory: Lynch's drift-barrier hypothesis on energy cost, which predicts the same sign (correction 2026-12-11: Lynch and Conery's mutational-hazard route predicts the opposite sign through genome size, and counting all genome bits as readable is an AI mapping; topics/0.23_Unity_Scale_Link/Doc/T028_FOLLOWUP_LEWIN_NE_2026-12-11.md); not UET-distinct unless the size of the effect is predicted."
     },
     {
       "claim_id": "C_T024_INNOVATION_INTERVAL",

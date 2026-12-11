@@ -1,0 +1,12 @@
+Source: V. V. Flambaum and V. A. Dzuba, "Search for variation of the fundamental constants in atomic, molecular and nuclear spectra", Can. J. Phys. 87, 25-33 (2009), arXiv:0805.0462v2. Short excerpts (Eq. 10, Tables I and III), copied by hand for one comparison; cite the paper.
+
+[Eq. 10] Hyperfine frequencies in atomic units:
+(A/E) proportional to V = alpha^(2 + K_rel) (m_q/Lambda_QCD)^kappa (m_e/m_p), E = m_e e^4/hbar^2.
+
+[Table III, 133Cs, Z = 55]
+K_rel = 0.83
+kappa_mu = 0.009, kappa_hr = -0.025, kappa = kappa_mu + kappa_hr = -0.016
+
+[Table I, optical clock transitions, q-coefficients in cm^-1; sensitivity K = 2 q / omega]
+70 Yb II 4f13 6s2 2F7/2 (E3): E(exp) = 21419, E(calc) = 20060, q = -63752
+70 Yb II 4f14 5d 2D3/2 (E2): E(exp) = 22961, E(calc) = 23942, q = 11438

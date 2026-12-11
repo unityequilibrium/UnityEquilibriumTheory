@@ -648,6 +648,54 @@
       "license": "Short excerpts of a public paper for one comparison; cite Lange et al. 2021",
       "visibility": "PUBLIC",
       "note": "Author's permission 2026-12-09 ('Approve both'). PDF 469,535 bytes, sha256 8ce87b84b6066dcf8969758395043b266332e4c82d21353c7a3a3e9be707314b, kept outside the repo. Read in full (SEEN_FULL). The mu drift uses an external bound on X_q = m_q/Lambda_QCD (Guena et al. 2012)."
+    },
+    {
+      "data_id": "LANGE2021_CLOCK_ALPHA_DRIFT",
+      "description": "Atomic-clock limit on the present drift of alpha from the 171Yb+ E3/E2 frequency ratio (alpha only, sensitivity -6.95), 2010-2019; hand-copied excerpt",
+      "source": "Lange et al. 2021, PRL 126, 011102 (arXiv 2010.06620v2), Eq. 2, text and Table II",
+      "doi_or_url": "https://arxiv.org/abs/2010.06620",
+      "retrieved": "2026-12-10",
+      "path": "docs/data/external/atomic/varying_mu/lange2021_alpha_excerpt.txt",
+      "sha256": "5428e9e63009f9ee4ac64b381dd845a60364e66e6a2a7bf94ae57923942ffc2d",
+      "license": "Short excerpts of a public paper for one comparison; cite Lange et al. 2021",
+      "visibility": "PUBLIC",
+      "note": "From the same PDF as LANGE2021_CLOCK_MU_DRIFT (downloaded with the author's permission 2026-12-09, sha256 8ce87b84b6066dcf8969758395043b266332e4c82d21353c7a3a3e9be707314b, kept outside the repo; read in full, SEEN_FULL). The E3/E2 ratio does not depend on mu or X_q."
+    },
+    {
+      "data_id": "FLAMBAUM_DZUBA_2009_SENSITIVITY",
+      "description": "Sensitivity coefficients of clock frequencies to alpha and X_q: 133Cs hyperfine (K_rel, kappa) and 171Yb+ E3/E2 q-coefficients; hand-copied excerpt",
+      "source": "Flambaum and Dzuba 2009, Can. J. Phys. 87, 25 (arXiv 0805.0462v2), Eq. 10, Tables I and III",
+      "doi_or_url": "https://arxiv.org/abs/0805.0462",
+      "retrieved": "2026-12-10",
+      "path": "docs/data/external/atomic/varying_mu/flambaum_dzuba2009_excerpt.txt",
+      "sha256": "7907d553fa5f18897348c25a1af2895fa2d7ed97e44d1df685dfe5097489e3f9",
+      "license": "Short excerpts of a public paper for one comparison; cite Flambaum and Dzuba 2009",
+      "visibility": "PUBLIC",
+      "note": "Author's permission 2026-12-10 ('Yes, download it'). PDF 203,383 bytes, sha256 89527376bdf66b53636cbe6c9c51edc60fa52587a4a67feb5a5d3061c5148cc2, kept outside the repo. Theory coefficients, not measurements. Table text was two-column scrambled in extraction; the Yb II rows were matched by the known E3 (21419 cm-1) and E2 (22961 cm-1) energies, and K(E3) - K(E2) = -6.99 agrees with Lange's -6.95."
+    },
+    {
+      "data_id": "SIGMA_TERMS_2015_2024",
+      "description": "Nucleon sigma terms: pion-nucleon sigma term from Roy-Steiner scattering analysis and FLAG 2024 lattice averages of sigma_piN and sigma_s; hand-copied excerpt",
+      "source": "Hoferichter et al. 2015, PRL 115, 092301 (arXiv 1506.04142v2), eqs. 21, 23 and 24; FLAG Review 2024 (arXiv 2411.04268v3), eqs. 444-447",
+      "doi_or_url": "https://arxiv.org/abs/1506.04142 ; https://arxiv.org/abs/2411.04268",
+      "retrieved": "2026-12-10",
+      "path": "docs/data/external/qcd/sigma_terms/sigma_terms_excerpt.txt",
+      "sha256": "11538114120278dd21c3681c3c4d78c15eb1fc4ca4ef38c46cc672208bcd2bbe",
+      "license": "Short excerpts of public papers for one derived number; cite Hoferichter et al. 2015 and FLAG 2024",
+      "visibility": "PUBLIC",
+      "note": "Author's permission 2026-12-10 ('Yes, download both'). PDFs kept outside the repo: 1506.04142 186,087 bytes sha256 c397058d30ca900f20c1ee471e8d6e80341732c0e6c91415e487a41741526509; 2411.04268 9,756,051 bytes sha256 6252842558fba7e072db4d61e682b0678f7fe9582734f8860dc7858651e5bc6d. Used as inputs to the nucleon psi charge (wave NP1), not to fit or test any claim."
+    },
+    {
+      "data_id": "DAMOUR_DONOGHUE_2010_BINDING",
+      "description": "Light-quark-mass sensitivity of nuclear binding energy per atom (semi-empirical form) and its error; hand-copied excerpt",
+      "source": "Damour and Donoghue 2010, Phys. Rev. D 82, 084033 (arXiv 1007.2792v2), eqs. 49, 51, 57, 58",
+      "doi_or_url": "https://arxiv.org/abs/1007.2792",
+      "retrieved": "2026-12-10",
+      "path": "docs/data/external/nuclear/dilaton_binding/damour_donoghue2010_excerpt.txt",
+      "sha256": "d986c177435513f92b56bce7a401a4d58315790c1fb945315e91c1b421f20c07",
+      "license": "Short excerpts of a public paper for one derived number; cite Damour and Donoghue 2010",
+      "visibility": "PUBLIC",
+      "note": "Author's permission 2026-12-10 ('Yes, download it'). PDF 442,399 bytes, sha256 4159cd5c6bbac301acd3bffd06e47e659709e3545a5b68302f34150a11a46e28, kept outside the repo. Input to wave NP2 material psi charges, not a fit or test of any claim."
     }
   ]
 }

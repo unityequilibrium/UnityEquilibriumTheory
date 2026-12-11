@@ -63,3 +63,25 @@ Sources are marked [full text], [abstract] or [recall]. The interpretations are 
 - A. Check the 2017 version: does I_c = 4π with one ν give both Λ and A_s from published data (Planck A_s, ρ_Λ, ρ_eq)? This is a calculation from published numbers, not a new Test Card. It would show whether the 2017 picture differs from what T048 tested.
 - B. Read the dimensional-reduction sources (spectral dimension 2 near the Planck scale) to see what they say about counting a Planck sphere's area. This is the only route the field offers that is not a postulate.
 - C. Stop the Λ line here. The open step is the same one the field calls its weakest; nothing in UET adds to it yet.
+
+## ค้นเพิ่ม 2026-12-11 (โหมดทำงานเอง): n_s ของเมล็ด 4π เทียบข้อมูลใหม่ (SPT-3G, CMB-SPA, DESI DR2)
+
+อ่านบทคัดย่อ:
+- **McDonough & Ferreira 2025** (arXiv:2512.05108): n_s เลื่อนขึ้นทุกครั้งที่รวม DESI DR2 BAO เข้าไป ผูกกับ τ (optical depth) และความตึงระหว่าง CMB กับ BAO
+  - CMB-SPA (Planck + ACT + SPT) รวมกับ DESI ค้านโมเดลกลุ่ม attractor (Starobinsky, Higgs, α-attractor แบบ exponential) เกิน 2σ
+- **Ellis, Garcia, Olive & Verner 2025** (2510.18656): Starobinsky ได้ n_s = 0.958 ถึง 0.963 อยู่ใน 95% ของ Planck–ACT–SPT (CMB อย่างเดียว) แต่ต่ำกว่า 95% ของ Planck–ACT–DESI
+- **German & Hidalgo 2025** (2508.01017): ACT DR6 เดี่ยวเข้ากับ Planck การเลื่อนไป n_s ≈ 0.975 มาจากการรวมกับ DESI เท่านั้น
+- **Chudaykin, Ivanov, Kallosh, Linde, Philcox & Yamada 2026** (2607.28445): ความตึงมีเฉพาะใต้ ΛCDM ถ้ายอมให้ w₀w_a เปลี่ยนตามเวลา หรือมีความโค้งลบเล็กน้อย n_s จะลดลงมาใกล้กลุ่ม attractor
+
+**ผลต่อ UET (AI อ่าน):**
+- เมล็ด 4π กับ μ = 1 ให้ n_s = 0.9627 ถึง 0.9635 (C_SEED_SPECTRAL_INDEX) ซึ่งเป็นค่าเดียวกับกลุ่ม attractor ของวงการ
+- ผลจึงตามวงการทุกข้อ: ผ่านเมื่อใช้ CMB อย่างเดียว (T048 กับ ACT P-ACT) และตึงเกิน 2σ เมื่อรวมกับ DESI
+- **ทางออกที่วงการใช้ ผู้เขียนปิดไว้แล้ว:**
+  - ผู้เขียนเลือกให้ Λ เป็นค่าคงที่จากกฎ ไม่ใช่สนามที่เปลี่ยนตามเวลา (vacuum differences + unimodular, 2026-12-09) พื้นหลังของ UET จึงเป็น ΛCDM ทางออก w₀w_a จึงใช้ไม่ได้
+  - ψ ที่เป็นพลังงานมืดก็ FAILED ไปแล้วใน T052
+  - ทางความโค้งลบไม่มีที่มาในแกนของ UET การเติมเข้าไปจะเป็นการกู้ผล (§16.4)
+- **ตัดสิน:**
+  - ไม่ร่างการ์ด เพราะวงการตอบไว้แล้ว (B1) และผลรู้อยู่แล้วจากบทคัดย่อ
+  - บันทึกว่าเมล็ดของ UET รับความตึงระหว่าง CMB กับ DESI ไปเต็มๆ
+  - สิ่งที่จะตัดสินคือ CMB กับ BAO ฝั่งไหนถูก ซึ่งเป็นคำถามของวงการ ข้อมูล DESI รอบถัดไปกับ τ จาก LiteBIRD [ความจำ] จะชี้ขาด
+- **ความเสี่ยงที่ต้องบอกตรงๆ:** ถ้า n_s ≈ 0.975 ยืนได้ μ = 1 จะตก แต่ไม่ได้ตกคนเดียว Starobinsky และ Higgs inflation ก็ตกด้วย

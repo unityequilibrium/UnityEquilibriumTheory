@@ -10,8 +10,8 @@ Indexed entries: 160. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
-| 2026-12-11 | [CI: cache Gauss-Legendre nodes in core tests and give each xdist worker one BLAS thread](2026/2026-12-11.md#ci-cache-gauss-legendre-nodes-in-core-tests-and-give-each-xdist-worker-one-blas-thread) (L14) | repo-ops | explicit_stream_and_area |
-| 2026-12-11 | [CI: core tests run once, in parallel (fix for runner shutdowns on PRs #115-#118)](2026/2026-12-11.md#ci-core-tests-run-once-in-parallel-fix-for-runner-shutdowns-on-prs-115-118) (L3) | repo-ops | explicit_stream_and_area |
+| 2026-12-11 | [CI: cache Gauss-Legendre nodes in core tests and give each xdist worker one BLAS thread](2026/2026-12-11.md#ci-cache-gauss-legendre-nodes-in-core-tests-and-give-each-xdist-worker-one-blas-thread) (L322) | repo-ops | explicit_stream_and_area |
+| 2026-12-11 | [CI: core tests run once, in parallel (fix for runner shutdowns on PRs #115-#118)](2026/2026-12-11.md#ci-core-tests-run-once-in-parallel-fix-for-runner-shutdowns-on-prs-115-118) (L311) | repo-ops | explicit_stream_and_area |
 | 2026-12-07 | [PR #107 CI: core test suite hit its time limit](2026/2026-12-07.md#pr-107-ci-core-test-suite-hit-its-time-limit) (L289) | repo-ops | explicit_stream_and_area |
 | 2026-12-06 | [CI fix: SS1 monotonic test tolerance](2026/2026-12-06.md#ci-fix-ss1-monotonic-test-tolerance) (L33) | repo-ops | explicit_stream_and_area |
 | 2026-11-30 | [Correct the labels of the data restored in PR #108](2026/2026-11-30.md#correct-the-labels-of-the-data-restored-in-pr-108) (L213) | repo-ops | explicit_stream_and_area |

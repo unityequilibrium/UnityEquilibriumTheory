@@ -1,5 +1,17 @@
 # 0.26 update log
 
+## 2026-12-11 Brief T054 approved by the author
+- Author in chat: "Approve T054". Criteria of a2fa11539 unchanged; approval recorded in the brief header and the claim note. Claim stays L0 until a judged release exists.
+
+## 2026-12-11 Brief T054: r from the 4pi seed, blind prediction for future data (C_SEED_TENSOR_RATIO, L0)
+- Author: "Draft r card". Brief Doc/PROPOSAL_T054_SEED_TENSOR_RATIO_2026-12-11.md freezes the criteria; data do not exist yet.
+- mu = 1 gives N_* = 53.68-54.83; with alpha = 1 (AI choice) r = 0.00399-0.00416, n_s = 0.96274-0.96353. Judged on the first release with sigma(r) <= 0.002.
+- Against free-N_* Starobinsky the gap is below 2 sigma (PASS not UET-distinct); FAIL hits mu = 1 or alpha = 1. Card JSON waits for the data (manifest needs a file); author approval needed.
+
+## 2026-12-11 Search: the 4 pi seed's n_s against SPT-3G and DESI DR2 (no card)
+- Field (McDonough & Ferreira 2025; Ellis et al. 2025; Chudaykin et al. 2026): attractor n_s passes CMB-only (Planck+ACT+SPT) and is over 2 sigma low with DESI DR2; the shift tracks tau and the CMB-BAO tension.
+- The seed's n_s = 0.963 is the attractor value, so it shares that verdict; the field's escape (w0wa, negative curvature) is closed by the author's constant Lambda and T052. No card (B1); recorded in LITERATURE_MAP_HORIZON_SLOTS.
+
 ## 2026-12-02 - Wave HC1: the horizon fixes the holographic constant c = 1 (L1)
 
 - Topic 0.26, page R14; theory problem 4. Code: `core/03_lanes/observation/uet_horizon_capacity.py`, 9 physics tests, 8 mutations caught. Claim `C_HORIZON_CAPACITY_C`.

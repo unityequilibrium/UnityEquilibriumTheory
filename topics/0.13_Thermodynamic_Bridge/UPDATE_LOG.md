@@ -1,3 +1,18 @@
+## 2026-12-11 - Author answer: the universe's information counts Sigma, not I
+
+- Author in chat: "Count Σ". Recorded in core/AUTHOR_PROPOSITION.md section 4 and the SD1-SD4 reading page.
+- Consequence (AI, words only): the trace is all entropy produced, never lost, capped by the horizon capacity (C_L3_COSMIC_DIVIDER), not by system size; readable I is a capped subset; trace is not capital T·D, and TR1 already bounds trace information by the flow's Sigma. No new claim.
+
+## 2026-12-11 - Reading page: SD1-SD4 together (no new numbers)
+
+- Author asked to read SD1-SD4 together. Page `Doc/READING_SD1_SD4_2026-12-11.md` in plain Thai: Sigma = I + D matches the author's three phrases; I is capped by the system's own entropy, Sigma is not.
+- Sun: almost all D; one bit: I about Sigma; qubit: quantum part transient; copies cost Sigma without raising I. Question left for the author: does UET's store count Sigma or I?
+
+## 2026-12-11 - Search: is the energy cost of a copied record measured anywhere? (no card)
+
+- Erasure cost is measured in many systems (colloid, micro-oscillator, quantum dot, MscS channel); single-measurement demons (Koski 2014) test SD4's N = 1 case, which the field already gives.
+- Quantum Darwinism experiments measure the information plateau, not energy; no system measures redundancy and cost together, so SD4's "copy information < half its cost" has no data yet. Added to LITERATURE_MAP_QUANTUM_DARWINISM.
+
 ## 2026-10-26 - BaTiO3 clean-main publication review packet (not published)
 
 - Wave: provenance/dependency packaging only, on public main6da62c33f6e61311990f4588b44c7737f089710e,

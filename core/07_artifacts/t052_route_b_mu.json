@@ -1,0 +1,114 @@
+{
+  "test_card": "T052",
+  "prediction": {
+    "g_c_eV": 1.910835071883304e-15,
+    "c": 5.28830497228582e-06,
+    "dln_s_z": -5.349990398001917e-07,
+    "dmu_over_mu_z": 3.7217029164377524e-07,
+    "drift_per_yr": -5.50492212595228e-17
+  },
+  "methanol": {
+    "three_line_joint_fit": {
+      "value": -3.5e-07,
+      "sigma": 2e-07,
+      "pull": 3.6108514582188764
+    },
+    "cross_correlation_60_48": {
+      "value": -2.4e-07,
+      "sigma": 2.2999999999999997e-07,
+      "pull": 2.6616099636685884
+    },
+    "with_12GHz_line": {
+      "value": -2.8999999999999998e-08,
+      "sigma": 5.7e-08,
+      "pull": 7.038075291996057
+    }
+  },
+  "clock": {
+    "value": -8e-18,
+    "sigma": 3.6000000000000006e-17,
+    "pull": -1.306922812764522
+  },
+  "verdict": "FAIL",
+  "contract_id": "CORE_T052_ROUTE_B_MU_V1",
+  "contract_sha256": "30cd850552da93622db1916a599897b345af17674595800771348cc26f87347d",
+  "identities": [
+    {
+      "path": "docs/data/external/atomic/varying_mu/kanekar2015_results_excerpt.txt",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "7874c728f368ea8f1688f8d6b0d6ee3a288bb5e9fadd594c3ba661f4be691cb8",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/atomic/varying_mu/lange2021_results_excerpt.txt",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "4a9721b9a2dbb8f58a69dd706b84be2d9023c5e3a611d05d9781a2c3f6f3a03e",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/gravity/microscope/microscope2022_eta_and_composition.csv",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "ddad69b8ce3f46c1f01d0cf51a0e53a6be87dd1db6351810947315a660ebd749",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/observation/t052_route_b_mu.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "0b86ef83a8dc15c6a4e224c3efd8e2395c4598cbca13b7a99834f15ec81ec59a",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/uet_mu_route_b.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "381919e2c8cb4896e2f8d5204ee5f330bc5429a5cc7e50bb0f0808fb423e0e47",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/observation/uet_mass_ratio_drift.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "aea0326617ea48e7fab8023e720a801d2b606816a436b07321f8bb541943ca08",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/observation/t050_mu_drift.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "aff9515525d6a866476358bbca0f69f54d383dfa6d334b176b79daa789554e13",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/t051_route_b_microscope.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "8f32513cfcf45c672cc52af867d4c482ea6787de8a3006a492f0aa0550c55d15",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/uet_material_psi_charge.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "b7d93752d942afff79b2bf2d3580cd05bac7e54d7c09c006c8ffc423af50e20f",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/05_tests/physics/test_mu_route_b.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "4c6568b0152cce9830cabe298ce8b131e99384eb0dd8e628b087393af1076557",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/05_tests/physics/test_mass_ratio_drift.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "ce919c182297921fe1944a8fdc62f4a8046f08aeef05b9d85b637c206fbe61d4",
+      "availability": "REQUIRED"
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "schema_version": "uet-calculation-contract-v1",
+  "contract_id": "CORE_T053_ROUTE_B_CLOCKS_V1",
+  "profile": "PHYSICAL_COMPARISON",
+  "review": {
+    "status": "INCOMPLETE",
+    "reviewer": "agent:claude-t053",
+    "rationale": "Methodological contract for draft Test Card T053 (route B). The evidence decision lives in docs/standard. Clock drifts from Lange et al. 2021; sensitivity coefficients from Flambaum and Dzuba 2009.",
+    "coverage_evidence": [
+      "core/03_lanes/scalar_tensor/uet_alpha_route_b.py",
+      "core/03_lanes/scalar_tensor/uet_mu_route_b.py"
+    ]
+  },
+  "question": "In route B, do the Yb+ E3/E2 and E3/Cs clock ratios give one and the same present psi drift d ln s/dt?",
+  "output": {
+    "quantity": "chi2 between the two inferred d ln s/dt, combined d ln s/dt and 2 sigma interval",
+    "unit": "chi2 dimensionless; 1/yr",
+    "domain": "171Yb+ E3, E2 and 133Cs fountain clocks, PTB 2010-2019",
+    "accuracy": "Published 1 sigma errors as quoted.",
+    "claim_intent": "DIAGNOSTIC"
+  },
+  "model": {
+    "formula_ids": [
+      "UET_AR1_ALPHA_ROUTE_B",
+      "np3_mu_route_b"
+    ],
+    "assumptions": "Route-B charges for alpha, mu and X_q (AR1, NP1, NP3); clock sensitivities from Flambaum-Dzuba 2009 and Lange 2021.",
+    "approximation": "One-loop QED thresholds; light-quark screening weight in an AI range.",
+    "initial_boundary": "Present epoch only.",
+    "drive_environment": "None.",
+    "parameters": "One free parameter, d ln s/dt, fitted to the two values."
+  },
+  "data_policy": {
+    "uses_observations": true,
+    "calibration_ids": [
+      "FLAMBAUM_DZUBA_2009_SENSITIVITY"
+    ],
+    "comparison_ids": [
+      "LANGE2021_CLOCK_ALPHA_DRIFT",
+      "LANGE2021_CLOCK_MU_DRIFT"
+    ],
+    "independent_validation": false,
+    "holdout_policy": "No holdout. Exposure SEEN_FULL under draft Test Card T053 (CONSTRAINT); expected outcome disclosed in the brief."
+  },
+  "observation": {
+    "system_partition": {
+      "role_mode": "RELATIONAL",
+      "accounting_component_id": "system_state",
+      "boundary": "Published clock drifts and theory coefficients; no raw data.",
+      "systems": [
+        {
+          "id": "populations",
+          "state": "alpha, m_p/m_e and m_q/Lambda_QCD today",
+          "state_accounting": {
+            "kind": "INDEPENDENT",
+            "state_ids": [
+              "populations.state"
+            ],
+            "owner_ids": [],
+            "rule": "Each data value is judged once."
+          }
+        },
+        {
+          "id": "counts",
+          "state": "Clock frequency ratios as reduced by Lange et al. 2021",
+          "state_accounting": {
+            "kind": "INDEPENDENT",
+            "state_ids": [
+              "counts.record"
+            ],
+            "owner_ids": [],
+            "rule": "Observer record only."
+          }
+        }
+      ],
+      "couplings": [
+        {
+          "id": "population_signal",
+          "source": "populations",
+          "target": "counts",
+          "kind": "SIGNAL",
+          "component_id": "propagation",
+          "map": "Measurement chain handled upstream"
+        },
+        {
+          "id": "population_detection",
+          "source": "populations",
+          "target": "counts",
+          "kind": "DETECTION",
+          "component_id": "detector",
+          "map": "Published values"
+        },
+        {
+          "id": "counts_backaction",
+          "source": "counts",
+          "target": "populations",
+          "kind": "BACKACTION",
+          "component_id": "detector",
+          "map": "No admitted backaction"
+        }
+      ],
+      "observables": [
+        {
+          "id": "outcome",
+          "detector_id": "counts",
+          "target_systems": [
+            "populations"
+          ],
+          "backaction_targets": [
+            "populations"
+          ],
+          "backaction_scope_reason": "The populations are the only assessed owner.",
+          "quantity": "chi2 between the two inferred d ln s/dt, combined d ln s/dt and 2 sigma interval",
+          "readout_map": "(1/R)(dR/dt) +- err for E3/E2 and E3/Cs (Lange text and Table II)",
+          "component_id": "detector"
+        }
+      ]
+    },
+    "source_state": "As described by the source papers.",
+    "generated_trace": "Clock frequency ratios; not a UET trace variable.",
+    "carrier": "Photons.",
+    "observer_state": "Published catalogue",
+    "readout": "Per-system verdict and card outcome.",
+    "backaction": "None admitted.",
+    "frame": "Laboratory frame, PTB clocks (published)",
+    "time_convention": "(1/R)(dR/dt) per year, 2010-2019; d ln s/dt per year today",
+    "product_level": "published derived rates (not raw data)",
+    "corrections": [
+      {
+        "id": "selection_upstream",
+        "state": "APPLIED_UPSTREAM",
+        "evidence": "docs/data/external/atomic/varying_mu/lange2021_alpha_excerpt.txt"
+      },
+      {
+        "id": "measurement_upstream",
+        "state": "APPLIED_UPSTREAM",
+        "evidence": "docs/data/external/atomic/varying_mu/lange2021_alpha_excerpt.txt"
+      }
+    ]
+  },
+  "components": [
+    {
+      "id": "system_state",
+      "group": "system_state",
+      "disposition": "MODELED",
+      "reason": "Route-B charges of alpha, mu, X_q (AR1).",
+      "evidence": [
+        "docs/data/external/atomic/varying_mu/lange2021_alpha_excerpt.txt",
+        "docs/data/external/atomic/varying_mu/lange2021_results_excerpt.txt",
+        "core/03_lanes/scalar_tensor/uet_alpha_route_b.py"
+      ]
+    },
+    {
+      "id": "drive_environment",
+      "group": "drive_environment",
+      "disposition": "NOT_APPLICABLE",
+      "reason": "No external drive.",
+      "evidence": []
+    },
+    {
+      "id": "propagation",
+      "group": "propagation",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Applied upstream by Lange et al. 2021; not recomputed here.",
+      "evidence": [
+        "docs/data/external/atomic/varying_mu/lange2021_alpha_excerpt.txt",
+        "docs/data/external/atomic/varying_mu/lange2021_results_excerpt.txt"
+      ]
+    },
+    {
+      "id": "frame_time",
+      "group": "frame_time",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Applied upstream by Lange et al. 2021; not recomputed here.",
+      "evidence": [
+        "docs/data/external/atomic/varying_mu/lange2021_alpha_excerpt.txt",
+        "docs/data/external/atomic/varying_mu/lange2021_results_excerpt.txt"
+      ]
+    },
+    {
+      "id": "detector",
+      "group": "detector",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Applied upstream by Lange et al. 2021; not recomputed here.",
+      "evidence": [
+        "docs/data/external/atomic/varying_mu/lange2021_alpha_excerpt.txt",
+        "docs/data/external/atomic/varying_mu/lange2021_results_excerpt.txt"
+      ]
+    },
+    {
+      "id": "processing",
+      "group": "processing",
+      "disposition": "MODELED",
+      "reason": "Two inferred drifts, chi2 and card criteria as defined in Test Card T053.",
+      "evidence": [
+        "core/03_lanes/observation/t053_route_b_clocks.py",
+        "core/03_lanes/scalar_tensor/uet_alpha_route_b.py"
+      ]
+    },
+    {
+      "id": "numerics",
+      "group": "numerics",
+      "disposition": "MODELED",
+      "reason": "Closed-form charges; checked by AR1 physics tests.",
+      "evidence": [
+        "core/03_lanes/observation/t053_route_b_clocks.py",
+        "core/03_lanes/scalar_tensor/uet_alpha_route_b.py"
+      ]
+    }
+  ],
+  "error_budget": {
+    "unit": "chi2 dimensionless; 1/yr",
+    "numerical": "AR1 tests (rel < 1e-8).",
+    "approximation": "See the Test Card.",
+    "measurement": "Published 1 sigma errors.",
+    "systematic": "Clock sensitivities are theory values; light-quark screening range evaluated.",
+    "omissions": "Correlation between the two clock results neglected.",
+    "dependence": "One paper's two values judged, coefficients from a second.",
+    "acceptance": "Outcome categories fixed in Test Card T053.",
+    "omission_limit": null
+  },
+  "identities": [
+    {
+      "path": "docs/data/external/atomic/varying_mu/lange2021_alpha_excerpt.txt",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "5428e9e63009f9ee4ac64b381dd845a60364e66e6a2a7bf94ae57923942ffc2d",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/atomic/varying_mu/lange2021_results_excerpt.txt",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "4a9721b9a2dbb8f58a69dd706b84be2d9023c5e3a611d05d9781a2c3f6f3a03e",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/atomic/varying_mu/flambaum_dzuba2009_excerpt.txt",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "7907d553fa5f18897348c25a1af2895fa2d7ed97e44d1df685dfe5097489e3f9",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/observation/t053_route_b_clocks.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "b90dd89c7d8e4bc63405b6ab20e64a958e82dbb12161d5ab0f400dc59e0f520f",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/uet_alpha_route_b.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "57e7682357d5c2f1289553310351e6bce2288a1c7de8949c3562a33b6a2ae763",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/uet_mu_route_b.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "381919e2c8cb4896e2f8d5204ee5f330bc5429a5cc7e50bb0f0808fb423e0e47",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/uet_material_psi_charge.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "b7d93752d942afff79b2bf2d3580cd05bac7e54d7c09c006c8ffc423af50e20f",
+      "availability": "REQUIRED"
+    }
+  ],
+  "entrypoints": [
+    "core/03_lanes/observation/t053_route_b_clocks.py",
+    "core/03_lanes/scalar_tensor/uet_alpha_route_b.py"
+  ],
+  "evidence": [
+    "core/03_lanes/observation/t053_route_b_clocks.py",
+    "core/03_lanes/scalar_tensor/uet_alpha_route_b.py",
+    "docs/data/external/atomic/varying_mu/lange2021_alpha_excerpt.txt",
+    "docs/data/external/atomic/varying_mu/lange2021_results_excerpt.txt",
+    "docs/data/external/atomic/varying_mu/flambaum_dzuba2009_excerpt.txt"
+  ],
+  "claim_boundary": "Methodological coverage of the T053 comparison only. The evidence level is set in docs/standard.",
+  "next_action": "Author approval of T053 before any run."
+}

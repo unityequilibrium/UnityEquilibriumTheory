@@ -1,0 +1,108 @@
+{
+  "Q_TA6V": 0.33300889681646295,
+  "Q_PtRh10": 0.3351063017138822,
+  "dQ_central": -0.002097404897419275,
+  "dQ_weak": -0.0015072903694932083,
+  "eta_allowed_min": -6.991812087098392e-15,
+  "eta_allowed_max": 3.991812087098392e-15,
+  "bounds": {
+    "1.000e+05": {
+      "alpha_max": 6.463051804691899e-07,
+      "g_c_max_eV": 4.115982588326011e-13,
+      "alpha_max_central_dQ": 4.6446424125043016e-07,
+      "m_psi_eV": 1.973269804e-12
+    },
+    "1.000e+06": {
+      "alpha_max": 1.125370748163859e-10,
+      "g_c_max_eV": 5.431284113337876e-15,
+      "alpha_max_central_dQ": 8.087425050374838e-11,
+      "m_psi_eV": 1.9732698039999998e-13
+    },
+    "7.000e+06": {
+      "alpha_max": 1.7545339369963826e-11,
+      "g_c_max_eV": 2.144547139147298e-15,
+      "alpha_max_central_dQ": 1.2608877329492534e-11,
+      "m_psi_eV": 2.8189568628571428e-14
+    },
+    "1.922e+08": {
+      "alpha_max": 1.3937245883243231e-11,
+      "g_c_max_eV": 1.9113630734295923e-15,
+      "alpha_max_central_dQ": 1.0015937563090355e-11,
+      "m_psi_eV": 1.0266752362122789e-15
+    },
+    "1.000e+12": {
+      "alpha_max": 1.3929546800784866e-11,
+      "g_c_max_eV": 1.910835071883304e-15,
+      "alpha_max_central_dQ": 1.0010404652941385e-11,
+      "m_psi_eV": 1.973269804e-19
+    }
+  },
+  "outcome": "PASS",
+  "contract_id": "CORE_T051_ROUTE_B_MICROSCOPE_V1",
+  "contract_sha256": "3d8044bc1cc6dab9a6c6e76b30a9edeae0541983b1d35678cbdb4cf98cf6ef93",
+  "identities": [
+    {
+      "path": "docs/data/external/gravity/microscope/microscope2022_eta_and_composition.csv",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "ddad69b8ce3f46c1f01d0cf51a0e53a6be87dd1db6351810947315a660ebd749",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/qcd/sigma_terms/sigma_terms_excerpt.txt",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "11538114120278dd21c3681c3c4d78c15eb1fc4ca4ef38c46cc672208bcd2bbe",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/nuclear/dilaton_binding/damour_donoghue2010_excerpt.txt",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "d986c177435513f92b56bce7a401a4d58315790c1fb945315e91c1b421f20c07",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/t051_route_b_microscope.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "8f32513cfcf45c672cc52af867d4c482ea6787de8a3006a492f0aa0550c55d15",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/uet_material_psi_charge.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "b7d93752d942afff79b2bf2d3580cd05bac7e54d7c09c006c8ffc423af50e20f",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/uet_nucleon_psi_charge.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "6e6103232a7c2cfb2400a331e63177fde8ea1dd8b68e888edf6afcf5256dd981",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/scalar_tensor/uet_portal_composition.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "ac6c7412f8d6f3baa52612ca807e815da674393ef1c5545b75c4681adbff96c6",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/05_tests/physics/test_material_psi_charge.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "9ca72b71982684cc68ee8b744f98de8875cbce640a4ba46f0df5b62d361608e0",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/05_tests/physics/test_nucleon_psi_charge.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "b68967579c26a3a6058d4e86fb14c76dfd79d6f2bed87b81e66ab42b4d93c930",
+      "availability": "REQUIRED"
+    }
+  ]
+}

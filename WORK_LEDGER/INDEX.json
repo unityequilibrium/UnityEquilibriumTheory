@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1292,
+    "entries": 1331,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1037,
+      "research": 1076,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -530,13 +530,13 @@
     },
     {
       "path": "2026/2026-12-10.md",
-      "sha256": "5ad847b9d717d1ca59bc14cd1615fa38e6356c9d719052619cc91443ed289096",
-      "entries": 17
+      "sha256": "2bb40d09a45d64ded2d85f50e93da27d3db36606048035028eaad6c0227cdd21",
+      "entries": 28
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "674c83d68003be129ec25a68161d8301c06a33f4720c4172a20eeafbf3619323",
-      "entries": 2
+      "sha256": "d3ccdd83b60fbfd98f25298ccb0f54c8d7e9c957cf5ef442fda9b0cda5a99d61",
+      "entries": 30
     },
     {
       "path": "2026-08-14.md",
@@ -26296,9 +26296,9 @@
       "source": "2026/2026-12-10.md",
       "anchor": "core-wave-ms3-atom-force-and-gas-viscosity-in-route-b-l1",
       "start_line": 179,
-      "end_line": 188,
+      "end_line": 189,
       "title": "Core: wave MS3, atom force and gas viscosity in route B (L1)",
-      "entry_sha256": "a032e0ab6ac3fe8d5aac79849c11fe9ce319bee46c73ee8a84674a7613e4c273",
+      "entry_sha256": "a2b857c78d7c57b9fc36d114c8f89459c154d1d4f1914003360f118ca4d2acef",
       "stream": "research",
       "areas": [
         "research-core"
@@ -26312,11 +26312,791 @@
       "legacy_root_path": false
     },
     {
+      "id": "2026/2026-12-10.md#core-physics-plan-for-psi-and-the-nucleon-mass",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-physics-plan-for-psi-and-the-nucleon-mass",
+      "start_line": 190,
+      "end_line": 200,
+      "title": "Core: physics plan for psi and the nucleon mass",
+      "entry_sha256": "a60b0e3d5df371809dfae509364bdceb1e582d9b808d690558993dda3d28011f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-wave-np1-nucleon-psi-charge-in-route-b-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-wave-np1-nucleon-psi-charge-in-route-b-l1",
+      "start_line": 201,
+      "end_line": 211,
+      "title": "Core: wave NP1, nucleon psi charge in route B (L1)",
+      "entry_sha256": "f8207dc7e0eaa8628ec43736f980455afc258810edb37a636b0fbdff70d8ec7b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-wave-np1-inputs-published-nucleon-sigma-terms",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-wave-np1-inputs-published-nucleon-sigma-terms",
+      "start_line": 212,
+      "end_line": 222,
+      "title": "Core: wave NP1 inputs, published nucleon sigma terms",
+      "entry_sha256": "e524f4f55546b8fee6743631f2fd24ffa75edd5e84b0e64af911e10242c74265",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-wave-np2-material-psi-charges-in-route-b-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-wave-np2-material-psi-charges-in-route-b-l1",
+      "start_line": 223,
+      "end_line": 233,
+      "title": "Core: wave NP2, material psi charges in route B (L1)",
+      "entry_sha256": "edf5c5735cdc9159688daa42bc6ebda5188778248f92a54dccc90cf6de17ed0c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-wave-np2-inputs-published-binding-sensitivity-damour-donoghue-2010",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-wave-np2-inputs-published-binding-sensitivity-damour-donoghue-2010",
+      "start_line": 234,
+      "end_line": 244,
+      "title": "Core: wave NP2 inputs, published binding sensitivity (Damour-Donoghue 2010)",
+      "entry_sha256": "3a850840ebf1009b5b1df2a59900f8a7e22e87824e4168f4fbecdee093c91cb1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-wave-np3-m_pm_e-in-route-b-l1",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-wave-np3-m_pm_e-in-route-b-l1",
+      "start_line": 245,
+      "end_line": 255,
+      "title": "Core: wave NP3, m_p/m_e in route B (L1)",
+      "entry_sha256": "5fea336ce24dc77236a2514610138d9d10f0a21c26559541961bcc42c3df739a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-route-b-test-cards-t051-and-t052-drafted",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-route-b-test-cards-t051-and-t052-drafted",
+      "start_line": 256,
+      "end_line": 266,
+      "title": "Core: route-B Test Cards T051 and T052 drafted",
+      "entry_sha256": "3586616d61535a79724277eb1a55d0f2a98fd941255a1d05c48e72fc5a956f21",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-t051-pass-and-t052-fail-route-b-against-microscope-and-m_pm_e",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-t051-pass-and-t052-fail-route-b-against-microscope-and-m_pm_e",
+      "start_line": 267,
+      "end_line": 277,
+      "title": "Core: T051 PASS and T052 FAIL (route B against MICROSCOPE and m_p/m_e)",
+      "entry_sha256": "7b29347c249d1f7416231cb350570148ae0cd2afa25859d1a218016b625a12b0",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-t051-raised-to-l2",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-t051-raised-to-l2",
+      "start_line": 278,
+      "end_line": 288,
+      "title": "Core: T051 raised to L2",
+      "entry_sha256": "a3c0ca131f65cc38b564597f35deefabcbedfdebee26cda8c09a8de8ae8de88e",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-wave-ar1-alpha-in-route-b",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-wave-ar1-alpha-in-route-b",
+      "start_line": 289,
+      "end_line": 299,
+      "title": "Core: wave AR1, alpha in route B",
+      "entry_sha256": "0952fee871d9bc1618e43b4e3e4ed4a06ee24936bb48d7a519dc9ca717990b7c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#core-route-b-clock-card-t053-drafted",
+      "source": "2026/2026-12-10.md",
+      "anchor": "core-route-b-clock-card-t053-drafted",
+      "start_line": 300,
+      "end_line": 309,
+      "title": "Core: route-B clock card T053 drafted",
+      "entry_sha256": "b0c083b2c1e182ee7acb9e87a781263ccd4a8eb8ceff1b6e9c903a5f15470b80",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#core-t053-pass-route-b-clocks-one-psi-drift",
+      "source": "2026/2026-12-11.md",
+      "anchor": "core-t053-pass-route-b-clocks-one-psi-drift",
+      "start_line": 3,
+      "end_line": 13,
+      "title": "Core: T053 PASS (route-B clocks, one psi drift)",
+      "entry_sha256": "cc60ac31a6c7a9aef1c86d8ab6ebb353bf31abfe7bd51f3c26ae590f84763396",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#core-t053-raised-to-l2",
+      "source": "2026/2026-12-11.md",
+      "anchor": "core-t053-raised-to-l2",
+      "start_line": 14,
+      "end_line": 24,
+      "title": "Core: T053 raised to L2",
+      "entry_sha256": "60e3f9328bef9a2ebea8e06045be0ec85a41c3bb7488a1864c5c55ef4f6e0155",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#core-sc2-layer-3-supply-as-a-chain",
+      "source": "2026/2026-12-11.md",
+      "anchor": "core-sc2-layer-3-supply-as-a-chain",
+      "start_line": 25,
+      "end_line": 35,
+      "title": "Core: SC2 layer-3 supply as a chain",
+      "entry_sha256": "0f54a5fbf219af37245ea4c5123f7cdb0eed545d8035b377c9fc3f579c16003a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-022-field-map-for-the-plant-share-f2",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-022-field-map-for-the-plant-share-f2",
+      "start_line": 36,
+      "end_line": 46,
+      "title": "Topic 0.22: field map for the plant share f2",
+      "entry_sha256": "2ce27980fbc83d18ebba4f515411a0aa9f3e6f18c940267fbb8dab3595425a96",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#core-pf1-plant-share-f2-from-both-paths",
+      "source": "2026/2026-12-11.md",
+      "anchor": "core-pf1-plant-share-f2-from-both-paths",
+      "start_line": 47,
+      "end_line": 57,
+      "title": "Core: PF1 plant share f2 from both paths",
+      "entry_sha256": "d30f077b0ba3d0c857151d21c42004e1fa7d71fdbf450583f458390d3e0d49cc",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#core-la1-canopy-warmer-than-air",
+      "source": "2026/2026-12-11.md",
+      "anchor": "core-la1-canopy-warmer-than-air",
+      "start_line": 58,
+      "end_line": 68,
+      "title": "Core: LA1 canopy warmer than air",
+      "entry_sha256": "5387dc4080adb5f1bf3eb965e9c64cbb92b752e3e30c205132aed5c0c38aa267",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#core-dw1-daily-cycle-of-water-use-efficiency",
+      "source": "2026/2026-12-11.md",
+      "anchor": "core-dw1-daily-cycle-of-water-use-efficiency",
+      "start_line": 69,
+      "end_line": 79,
+      "title": "Core: DW1 daily cycle of water-use efficiency",
+      "entry_sha256": "df3c14d21c879bdfa437b95bc1a1680774e4f4b80ef288d2128ac53ec5b17dc7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-022-question-brief-for-leaf-versus-air-deficit-on-fluxnet",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-022-question-brief-for-leaf-versus-air-deficit-on-fluxnet",
+      "start_line": 80,
+      "end_line": 90,
+      "title": "Topic 0.22: question brief for leaf versus air deficit on FLUXNET",
+      "entry_sha256": "c9661500722c964798aa3373cbd7770dd40e7c748e1f42bc3964309084d05a37",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-022-b1-search-stops-the-leaf-deficit-card",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-022-b1-search-stops-the-leaf-deficit-card",
+      "start_line": 91,
+      "end_line": 101,
+      "title": "Topic 0.22: B1 search stops the leaf-deficit card",
+      "entry_sha256": "012e79be3586930c3a721b9fd2fca376df0f0db804c4aa2f02d9d4613badb36a",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-022-dry-low-g_a-search-closes-the-plant-card-line",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-022-dry-low-g_a-search-closes-the-plant-card-line",
+      "start_line": 102,
+      "end_line": 112,
+      "title": "Topic 0.22: dry low-g_a search closes the plant card line",
+      "entry_sha256": "2df3f4e8fc115f962cb62b315f9f3876690404d2ee75ec0dc0ea0dc14b15155a",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-022-field-map-for-share-f3-plant-to-animal",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-022-field-map-for-share-f3-plant-to-animal",
+      "start_line": 113,
+      "end_line": 123,
+      "title": "Topic 0.22: field map for share f3 (plant to animal)",
+      "entry_sha256": "3d11bca6518db28309ab8908e9c9be3ebc2e28805fff8741e0f8079e1ad02929",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-022-search-shows-plant-cn-already-predicted-by-optimality",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-022-search-shows-plant-cn-already-predicted-by-optimality",
+      "start_line": 124,
+      "end_line": 134,
+      "title": "Topic 0.22: search shows plant C:N already predicted by optimality",
+      "entry_sha256": "cc39db0d8ef007f07058204957d3b45d4eb88b4f77f421e2c765b2595a2275a7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-022-search-on-one-selection-rule-for-both-plant-principles",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-022-search-on-one-selection-rule-for-both-plant-principles",
+      "start_line": 135,
+      "end_line": 145,
+      "title": "Topic 0.22: search on one selection rule for both plant principles",
+      "entry_sha256": "25a57db64a3edd7a972feeb60f9c881bf2dbc5d873221b25a0a97dc7fce6f297",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-023-claudes-cross-scale-pick-is-already-answered-by-t052",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-023-claudes-cross-scale-pick-is-already-answered-by-t052",
+      "start_line": 146,
+      "end_line": 156,
+      "title": "Topic 0.23: Claude's cross-scale pick is already answered by T052",
+      "entry_sha256": "10e956c3cf95c0d9683cafe8b9698159c6deca44884e436bc2284de8ce76752e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-023-t028-follow-up-with-lewin--eyre-walker-2026-ne-data",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-023-t028-follow-up-with-lewin--eyre-walker-2026-ne-data",
+      "start_line": 157,
+      "end_line": 167,
+      "title": "Topic 0.23: T028 follow-up with Lewin & Eyre-Walker 2026 Ne data",
+      "entry_sha256": "cdd42775dc3a41ff695085d694f4b6a756e8b1aab6c6ce2983e529438164ce3c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-026-4-pi-seed-n_s-against-newer-cmb-and-desi-dr2-search-only",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-026-4-pi-seed-n_s-against-newer-cmb-and-desi-dr2-search-only",
+      "start_line": 168,
+      "end_line": 178,
+      "title": "Topic 0.26: 4 pi seed n_s against newer CMB and DESI DR2 (search only)",
+      "entry_sha256": "85eb1cc1fd4930b07461fc0b8652d4a77782b943d13cb223fe170436fe478b91",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-023-t002t014-follow-up-search-only",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-023-t002t014-follow-up-search-only",
+      "start_line": 179,
+      "end_line": 189,
+      "title": "Topic 0.23: T002/T014 follow-up (search only)",
+      "entry_sha256": "227494699bdc59af96d4997d8e00ed5cb0180797a61e4e95c85250d9639e6dc6",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-013-search-for-a-measured-copy-cost-search-only",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-013-search-for-a-measured-copy-cost-search-only",
+      "start_line": 190,
+      "end_line": 200,
+      "title": "Topic 0.13: search for a measured copy cost (search only)",
+      "entry_sha256": "37e8a0d9c36d85041e76a1c0d74dcf4dccbdcc03778a60a9c9acf72449975989",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-023-t042-and-the-route-b-methanol-bound-closed-in-words",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-023-t042-and-the-route-b-methanol-bound-closed-in-words",
+      "start_line": 201,
+      "end_line": 211,
+      "title": "Topic 0.23: T042 and the route-B methanol bound closed in words",
+      "entry_sha256": "64a45ceb9af9ec1f8689af144a138be0fa42f6f19919fea31d330e6dcaedf880",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-023-t026-follow-up-no-new-card",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-023-t026-follow-up-no-new-card",
+      "start_line": 212,
+      "end_line": 222,
+      "title": "Topic 0.23: T026 follow-up (no new card)",
+      "entry_sha256": "276297db7cf6f967d601b7118788164e30c8aa4c0c08959fbb802c75ceb97b39",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-023-lewin--eyre-walker-2026-s1-data-shape-check-for-t028",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-023-lewin--eyre-walker-2026-s1-data-shape-check-for-t028",
+      "start_line": 223,
+      "end_line": 233,
+      "title": "Topic 0.23: Lewin & Eyre-Walker 2026 S1 data-shape check for T028",
+      "entry_sha256": "65aeff2810691b24f9899b6d35bcee69e307d08254584c2b1091e08f67f6af2a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-023-author-closed-t023-t025-and-t033",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-023-author-closed-t023-t025-and-t033",
+      "start_line": 234,
+      "end_line": 244,
+      "title": "Topic 0.23: author closed T023, T025 and T033",
+      "entry_sha256": "427f438dd887351a149b969061ace142eea6272fe73a092c742de2784390b059",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-013-reading-page-for-sd1-sd4",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-013-reading-page-for-sd1-sd4",
+      "start_line": 245,
+      "end_line": 255,
+      "title": "Topic 0.13: reading page for SD1-SD4",
+      "entry_sha256": "ce1f621df9f1f7cf2658bea567604d8c43435eac4ae7ee2c750beb17660f42c9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#core-author-decision-the-universes-information-counts-sigma",
+      "source": "2026/2026-12-11.md",
+      "anchor": "core-author-decision-the-universes-information-counts-sigma",
+      "start_line": 256,
+      "end_line": 266,
+      "title": "Core: author decision, the universe's information counts Sigma",
+      "entry_sha256": "7aebe2050aab125a5817f250eff0fa81028538e9665475e1d75527ebaaa8f017",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#core-correction-to-the-sigma-decisions-consequence-horizon-cap",
+      "source": "2026/2026-12-11.md",
+      "anchor": "core-correction-to-the-sigma-decisions-consequence-horizon-cap",
+      "start_line": 267,
+      "end_line": 277,
+      "title": "Core: correction to the Sigma decision's consequence (horizon cap)",
+      "entry_sha256": "e01cbd2cfa2510a3c575efe96aef367b6c51bde980d18711a46993112ad7d92b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-021-paused-by-the-author",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-021-paused-by-the-author",
+      "start_line": 278,
+      "end_line": 288,
+      "title": "Topic 0.21: paused by the author",
+      "entry_sha256": "cff324591fb3b966b520b857e8f5786579e66ee61164088396731276b060a877",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-026-brief-t054-blind-prediction-of-r-from-the-4-pi-seed",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-026-brief-t054-blind-prediction-of-r-from-the-4-pi-seed",
+      "start_line": 289,
+      "end_line": 299,
+      "title": "Topic 0.26: brief T054, blind prediction of r from the 4 pi seed",
+      "entry_sha256": "162a950ce64f9380644da6ebd59615e519761ae7636ed00bcb09cc9165d87280",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-026-brief-t054-approved",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-026-brief-t054-approved",
+      "start_line": 300,
+      "end_line": 310,
+      "title": "Topic 0.26: brief T054 approved",
+      "entry_sha256": "3a2b4aa390f99b57bbcbf76af3dba1c1527c5d1b1bfcc691f068c67d75c3c384",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
       "id": "2026/2026-12-11.md#ci-core-tests-run-once-in-parallel-fix-for-runner-shutdowns-on-prs-115-118",
       "source": "2026/2026-12-11.md",
       "anchor": "ci-core-tests-run-once-in-parallel-fix-for-runner-shutdowns-on-prs-115-118",
-      "start_line": 3,
-      "end_line": 13,
+      "start_line": 311,
+      "end_line": 321,
       "title": "CI: core tests run once, in parallel (fix for runner shutdowns on PRs #115-#118)",
       "entry_sha256": "fa937d19088019e753b1b1a4eeb9921c6744af6113ea76438460a70d0f023bd6",
       "stream": "operations",
@@ -26335,8 +27115,8 @@
       "id": "2026/2026-12-11.md#ci-cache-gauss-legendre-nodes-in-core-tests-and-give-each-xdist-worker-one-blas-thread",
       "source": "2026/2026-12-11.md",
       "anchor": "ci-cache-gauss-legendre-nodes-in-core-tests-and-give-each-xdist-worker-one-blas-thread",
-      "start_line": 14,
-      "end_line": 23,
+      "start_line": 322,
+      "end_line": 331,
       "title": "CI: cache Gauss-Legendre nodes in core tests and give each xdist worker one BLAS thread",
       "entry_sha256": "344a6e820548a5b64964aec219f9bdd9fc52f5768dcc1b2732bc2b3affafbc88",
       "stream": "operations",

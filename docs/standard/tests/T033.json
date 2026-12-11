@@ -1,7 +1,7 @@
 {
   "schema": "uet-test-card-v2",
   "test_id": "T033",
-  "status": "APPROVED",
+  "status": "CLOSED",
   "claim_id": "C_L3_OPENNESS_ORDER",
   "theory_card": {
     "card_id": "UET_PARENT",
@@ -35,7 +35,7 @@
   "pass_criterion": "PASS if the median |eta_obs/eta_CA - 1| <= 0.10.",
   "fail_criterion": "FAILED if the median |eta_obs/eta_CA - 1| >= 0.25. INCONCLUSIVE otherwise or with fewer than 8 plants.",
   "drafted_by": "claude",
-  "note": "Disclosure: to find the table the drafter read the paper's abstract and, with every digit masked, the table's caption, column heads and plant names; no temperature or efficiency was seen. The paper's text says the Curzon-Ahlborn efficiency describes actual plants very well (seen while locating the table), and the drafter recalls that from the literature; a PASS is plausible, but the median could land anywhere and gas turbines are known to differ. T_h, T_c are as reported (steam or combustion temperatures, cooling water), not the true reservoirs; plants are designed for cost, not only power. The step from D13's ceiling to 'real systems run near it' is an AI interpretation; a FAILED would remove that reading, not the D13 ceiling. Nearest theory: Curzon-Ahlborn, Novikov, low-dissipation engines. Not UET-distinct. Approved by the author in chat on 2026-11-25 as drafted (\"Approve and run\"); this approval is committed before the table's numbers are read.",
+  "note": "Disclosure: to find the table the drafter read the paper's abstract and, with every digit masked, the table's caption, column heads and plant names; no temperature or efficiency was seen. The paper's text says the Curzon-Ahlborn efficiency describes actual plants very well (seen while locating the table), and the drafter recalls that from the literature; a PASS is plausible, but the median could land anywhere and gas turbines are known to differ. T_h, T_c are as reported (steam or combustion temperatures, cooling water), not the true reservoirs; plants are designed for cost, not only power. The step from D13's ceiling to 'real systems run near it' is an AI interpretation; a FAILED would remove that reading, not the D13 ceiling. Nearest theory: Curzon-Ahlborn, Novikov, low-dissipation engines. Not UET-distinct. Approved by the author in chat on 2026-11-25 as drafted (\"Approve and run\"); this approval is committed before the table's numbers are read. Closed by the author in chat on 2026-12-11 ('Close all three'), result stays INCONCLUSIVE: the D13 ceiling needs separate hot- and cold-side conductances of real plants, which no public data give (STRESS_14 row 6).",
   "approval": {
     "approved_by": "santxkoz",
     "date": "2026-11-25",

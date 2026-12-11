@@ -1,5 +1,41 @@
 # Topic 0.23 update log
 
+## 2026-12-11 - Author closed T023, T025 and T033
+
+- Author in chat: "Close all three". Cards set to CLOSED with the reason in each note; results stay INCONCLUSIVE, claim levels unchanged.
+- T023/T025: two flying clades only, cannot grow. T033: no public hot/cold conductance data. STRESS_14 rows 3 and 6 updated.
+
+## 2026-12-11 - Lewin S1 data shape: no new species for T028
+
+- Author allowed the download. Europe PMC zip (1.53 MB, sha256 fbc582ca...) kept outside the repo; read with numbers masked, Ne values not seen.
+- Only Chlamydomonas, S. cerevisiae and S. pombe overlap the Lynch-Marinov cost table, all already in T028's five; the union stays 5 (< 8). My 6-8 estimate was too high. T028 stays INCONCLUSIVE; no card.
+
+## 2026-12-11 - T026 follow-up: a new yeast card would be decided by Monod saturation; none drafted
+
+- The card's threshold 0.457/h is about mu_max (0.46/h), which a Monod curve reaches only near 140 K_s: about 13 mM (K_s 0.09 mM) or 80 mM (K_s 0.55 mM, Verduyn 1990), both above the FAIL line 4.7 mM, whatever the trace mapping.
+- Also: invertase releases fructose too, and Dai's switch is a population threshold, not single-cell mu_max. Cause: question design. T026 stays INCONCLUSIVE; note `Doc/T026_FOLLOWUP_YEAST_2026-12-11.md`.
+
+## 2026-12-11 - Two remaining STRESS_14 items closed in words (T042 optomechanics; route-B methanol bound)
+
+- T042: at fixed input power the linear optomechanics damping change is exactly odd in the detuning (intracavity photon number is even in it), so R = 0 is the field's identity; a nonzero R points to photothermal force or blue-side self-oscillation, both known. A new card would test the field's model only; none drafted (AI decision, autonomous mode).
+- Route-B methanol bound on g_c (core log, 2026-12-10): it needs a psi history, and the only one on record is T040's dark-energy psi, which T052 failed and the author's constant Lambda removes. With no history there is no bound to draw from methanol; no card.
+
+## 2026-12-11 - T002/T014 follow-up: no independent R data yet; the line tests stellar models, not layer 3
+
+- Newest R data (Gontcharov 2026, 27 clusters) is T014's own source; TRGB and R2 papers set particle bounds. No independent HB/RGB count exists yet.
+- N = b tau is Little's law, already the field's R-method; the z ~ 2 gap tests stellar physics (He, core mixing, axion-like loss). No card; note `Doc/T002_T014_FOLLOWUP_2026-12-11.md`.
+
+## 2026-12-11 - T028 follow-up: Lewin & Eyre-Walker 2026 Ne data; no new card
+
+- Lewin 2026 has 120 eukaryote Ne (8 protists, 8 fungi, no bacteria); overlap with Lynch-Marinov costs likely 6-8 species with Sung's, at the card's edge (AI estimate; Table S1 not opened, needs a download).
+- Correction: the field gives two opposite signs (energy-cost drift barrier +, Lynch-Conery genome bloat -); "all genome bits are readable" is an AI_GUESS mapping, so STANDARD 16.2 A3 stops a new card. T028 stays INCONCLUSIVE; claim note corrected. Note `Doc/T028_FOLLOWUP_LEWIN_NE_2026-12-11.md`.
+
+## 2026-12-11 - "One law across scales" through route B: already tested by T052 (no new work)
+
+- Author chose Claude's pick ("Go with Claude's pick"): does route B's one psi drift reach cosmology without a refit? Records already answer it.
+- T052 (FAILED, 2026-12-10): one psi as both T040's dark energy and the matter coupling breaks methanol m_p/m_e (+3.61 sigma); T053 (L2) only shows two lab clocks agree on a null drift.
+- With g_c pushed toward 0 (author's reading) and Lambda from vacuum differences (author, 2026-12-09), psi carries no testable lab-to-cosmos drift; no rescue (STANDARD 16.4). Cause of the overlap: Claude proposed before reading R_T052.
+
 ## 2026-11-30 - Correction: stress test 17 asked the wrong question
 
 - "Differs from the field" does not judge a synthesis theory; the drag row used the author's analogy as a model; four values were AI guesses. Section 0 added; section 5 options withdrawn.

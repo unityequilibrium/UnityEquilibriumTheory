@@ -1,5 +1,10 @@
 # Topic 0.21 update log
 
+## 2026-12-11 Author: pause 0.21
+- Author chose 'Pause 0.21' (other option: the gap and Sigma in words).
+- State: gap's cost = one visible change (author); SM gauge as given (GS1, L1). Open: the Clay proof, which is mathematics UET adds no tool for.
+- Restart only on an author question; nothing removed.
+
 ## 2026-12-10 Field map of the mass gap (no claim)
 - Doc/LITERATURE_MAP_MASS_GAP_2026-12-10.md: Clay problem vs physics; lattice glueballs, trace anomaly, proton mass split, BESIII X(2370).
 - Already in UET: Card v2 decision 5 (Lambda_QCD proportional to phi; author 2026-11-29), dilaton loop map, T050 (L2), DC1.

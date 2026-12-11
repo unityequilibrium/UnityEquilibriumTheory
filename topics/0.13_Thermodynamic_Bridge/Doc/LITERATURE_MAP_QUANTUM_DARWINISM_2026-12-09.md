@@ -61,3 +61,21 @@ No code, data, card or claim. Sources: [abstract] = abstract read 2026-12-09; [s
    that is itself a result.
 2. Read the field's work on the energy cost of redundant records, to join quantum Darwinism to Sigma and D.
 3. Read Riedel & Zurek 2010 in full for the sunlight numbers.
+
+## ค้นเพิ่ม 2026-12-11 (โหมดทำงานเอง): มีระบบจริงที่วัดต้นทุนพลังงานของการคัดลอกบันทึกไหม
+
+ป้าย: [บทคัดย่อ] อ่านแล้ว · [ความจำ] ยังไม่ได้ตรวจกับต้นฉบับ
+- **การลบหนึ่งบิต (วัดแล้วหลายระบบ):**
+  - colloid ในหลุมคู่ (Bérut 2012 [ความจำ])
+  - micro-oscillator แบบ underdamped (Dago et al. 2021, 2022 [บทคัดย่อ]; Dago & Bellon 2026 ลดลงต่ำกว่า k T ln 2 ได้ราว 20% ด้วยแหล่งความร้อนที่ไม่สมดุล)
+  - quantum dot (Scandi et al. 2022)
+  - nanomagnet, trapped ion (Yan et al. 2022 review)
+  - ช่องไอออน MscS ของ E. coli (Çetiner et al. 2023) เข้าใกล้ k T ln 2 เมื่อสลับช้า
+- **การวัดหรือคัดลอกครั้งเดียว:** Maxwell demon ใน single-electron box (Koski et al. 2014 [ความจำ]) วัดงานเทียบกับ mutual information ของการวัดหนึ่งครั้ง และ Ribezzi-Crivellari & Ritort 2019 [ความจำ]
+- **การคัดลอกในชีวเคมี:** Ouldridge, Govern & ten Wolde 2017 PRX [ความจำ] เป็นทฤษฎี ส่วนบทคัดย่อของ Çetiner 2023 ระบุว่าการคัดลอก DNA การถอดรหัส และการแปลรหัสใช้พลังงานราว 10 เท่าของ Landauer
+- **การคัดลอกซ้ำหลายชุดแบบ quantum Darwinism:** การทดลองที่พบ (Unden 2019, Ciampini 2018, Chen 2019, Zhu 2025) วัด**ข้อมูล** (ที่ราบ I(S:F)) **ไม่ได้วัดพลังงาน**
+
+**ผลต่อ SD4 (AI):**
+- ข้อความของ SD4 ที่ว่าข้อมูลของสำเนาหนึ่งชุดน้อยกว่าครึ่งของต้นทุน ยังไม่มีข้อมูลจริงให้เทียบ เพราะยังไม่มีการทดลองไหนวัดทั้ง redundancy R และพลังงานที่จ่ายไปในระบบเดียวกัน
+- ระบบที่ใกล้ที่สุดคือ demon แบบวัดครั้งเดียว ซึ่งทดสอบได้แค่กรณี N = 1 ของ SD4 และวงการก็ทำนายเท่ากันอยู่แล้ว (Sagawa–Ueda [ความจำ])
+- **ตัดสิน:** ไม่มีการ์ด คำถามเปิดยังเป็น "ต้องมีการทดลองที่วัด R กับพลังงานพร้อมกัน" ซึ่งเป็นช่องว่างของวงการ ถ้ามีคนทำ จะเป็นที่แรกที่ SD4 เทียบข้อมูลได้

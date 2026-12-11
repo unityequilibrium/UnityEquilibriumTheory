@@ -1,0 +1,11 @@
+Source: R. Lange et al. 2021, Phys. Rev. Lett. 126, 011102, "Improved limits for violations of local position invariance from atomic clock comparisons", arXiv:2010.06620v2. Short excerpts on the 171Yb+ E3/E2 ratio, copied by hand for one comparison; cite the paper.
+
+[Text, Eq. 2 and below]
+Variations of a transition frequency F relate to alpha, mu = m_p/m_e and X_q = m_q/Lambda_QCD as
+(1/F) dF = A (1/alpha) dalpha + K_mu (1/mu) dmu + K_q (1/X_q) dX_q.
+The ratio R_E3,E2 of the two 171Yb+ transition frequencies is sensitive to variations of alpha only; its sensitivity is
+A(R_E3,E2) = A(E3) - A(E2) = -6.95 (calculated in the paper's ref. 19).
+
+[Text and Table II, this work]
+(1/R_E3,E2)(dR_E3,E2/dt) = -6.8(7.5) x 10^-18 /yr (fractional drift of the frequency ratio, 1 sigma).
+(1/alpha)(dalpha/dt) = 1.0(1.1) x 10^-18 /yr.

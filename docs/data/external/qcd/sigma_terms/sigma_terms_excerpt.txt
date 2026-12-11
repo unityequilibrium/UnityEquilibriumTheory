@@ -1,0 +1,14 @@
+Nucleon sigma terms, hand-copied excerpts (MeV). Retrieved 2026-12-10.
+
+Hoferichter, Ruiz de Elvira, Kubis, Meissner 2015, PRL 115, 092301 (arXiv 1506.04142v2), Roy-Steiner analysis of pion-nucleon scattering with pionic-atom scattering lengths:
+  sigma_piN = 59.1 +- 3.5   (eq. 21; 59.1 +- 1.9 +- 3.0)
+  scalar couplings m_N f_q^N = <N|m_q qbar q|N> (eq. 23, m_u/m_d = 0.46(3)):
+    f_u^p = 20.8(1.5)e-3, f_d^p = 41.1(2.8)e-3, f_u^n = 18.9(1.4)e-3, f_d^n = 45.1(2.7)e-3
+  sum over q=u..t of f_q^N = 2/9 + (7/9)(f_u + f_d + f_s) = 0.305 +- 0.009   (eq. 24, proton-neutron average, f_s from Junnarkar and Walker-Loud 2013)
+
+FLAG Review 2024 (arXiv 2411.04268v3), section on nucleon sigma terms, lattice averages:
+  sigma_piN  Nf=2+1+1 : 60.9(6.5)   (eq. 444)
+  sigma_piN  Nf=2+1   : 42.2(2.4)   (eq. 445)
+  sigma_s    Nf=2+1+1 : 41.0(8.8)   (eq. 446)
+  sigma_s    Nf=2+1   : 44.9(6.4)   (eq. 447)
+  FLAG notes a 2.7 sigma difference between the two sigma_piN averages and about 3 sigma tension between Nf=2+1 and the scattering value.

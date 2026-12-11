@@ -2,6 +2,106 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-11 - DW1: daily cycle (leaf-to-ecosystem step 2)
+
+- Author in chat: "ต่อๆ". Light only in daytime, afternoon-dry air, night water loss; slow (P-model) and instant (Medlyn form) stomata.
+- Factor 0.90 humid, 0.80 dry (0.81, 0.73 with 10% night loss); the two stomatal readings differ by under 0.5% (Claude's guess of 2x was wrong).
+- With PF1 and LA1: eta_water 0.037-0.042 humid, 0.022-0.024 dry, either side of Kleidon's fitted 0.034. AI example climates, not data.
+- C_DW1_DAILY_WUE -> L1; counts 209 (L1 169). Not UET-distinct. Next: step 3 in words, or a card on data no fit has used.
+
+## 2026-12-11 - LA1: canopy warmer than air (leaf-to-ecosystem step 1)
+
+- Author in chat: "ต่อๆ". Correction: maximum power fixes the sensible heat H, not the canopy-to-air gap; that needs g_a (position).
+- dT = H/(rho c_p g_a): 0.3-1.5 K humid, 1.1-5.4 K dry for g_a 0.05-0.01 m/s; WUE factor 0.89-0.98 humid, 0.76-0.95 dry.
+- Joined eta_water at g_a 0.02: 0.046 humid, 0.030 dry, against Kleidon's fitted 0.034. AI example climates, not data.
+- C_LA1_LEAF_AIR -> L1; counts 208 (L1 168). Not UET-distinct. Next: daytime weighting (step 2) in words.
+
+## 2026-12-11 - PF1: plant share f2 from maximum power (position) and least cost (selection)
+
+- Author in chat: research both paths together, "Yes, join them". Field map in topic 0.22.
+- Kleidon's maximum-power evaporation times the P-model least-cost water-use efficiency A/E = c_a (1 - chi)/(1.6 D): no fitted WUE.
+- Leaf-level eta_water 0.064 (D 1 kPa) and 0.041 (D 2 kPa) against Kleidon's ecosystem fit 0.034; example eta_light 1.3% humid, 0.28% dry.
+- C_PF1_PLANT_SHARE -> L1; counts 207 (L1 167). Not UET-distinct. Next: leaf-to-ecosystem step, then a card on gridded data unused by both fits.
+
+## 2026-12-11 - SC2: layer-3 supply S is a chain whose top the action sets
+
+- Author accepted the frame in chat ("ได้ ทำต่อแบบนี้"): S = top from the action times shares set by position and history.
+- Chain S_n = P0 prod f_k eta_k, books close exactly; top = hydrogen left by weak freeze-out under the GR-limit H: Y 0.250, fuel >= 0.53% of rest mass.
+- Faster expansion leaves less fuel (dY/dln H 0.17, matches the field's 0.013 per dN_eff); the guess "S = 0 at both H extremes" is not borne out.
+- C_SC2_SUPPLY_CHAIN -> L1; counts 206 (L1 166). Not UET-distinct (BBN + trophic bookkeeping). Next: shares f_k for a real chain (Sun -> Earth -> leaf).
+
+## 2026-12-11 - T053 PASS: two clocks give one psi drift in route B
+
+- Author approved T053 in chat ("Approve T053"); one run (bcd0ceec2), result R_T053_ROUTE_B_CLOCKS.
+- E3/E2 (alpha only) gives (7.9 +- 8.7)e-17 /yr, E3/Cs (mostly mu) (3.9 +- 4.3)e-17 /yr; chi2 0.17-0.25 over the light-quark range.
+- Combined present psi drift (4.7 +- 3.9)e-17 /yr, needing no outside X_q bound. Both data null; not UET-distinct.
+- L2: author raised C_T053_ROUTE_B_CLOCKS_ONE_DRIFT to L2 in chat ("Raise T053 to L2"); counts 205 (L0 1, L2 31).
+
+## 2026-12-10 - Route-B clock card T053 drafted (E3/E2 and E3/Cs, one psi drift)
+
+- Brief `core/PROPOSAL_T053_ROUTE_B_CLOCKS_2026-12-10.md`; card DRAFT; script refuses to run before approval; L0 claim C_T053_ROUTE_B_CLOCKS_ONE_DRIFT.
+- New data: LANGE2021_CLOCK_ALPHA_DRIFT (excerpt of the PDF already read) and FLAMBAUM_DZUBA_2009_SENSITIVITY (downloaded with the author's permission).
+- Disclosed forecast: chi2 about 0.17, expected PASS; combined d ln s/dt about (4.7 +- 3.9)e-17 /yr. Consistency check only, not UET-distinct.
+- Next: author approves, changes or rejects the card.
+
+## 2026-12-10 - Wave AR1: alpha in route B, next to mu and X_q (C_ALPHA_ROUTE_B, L1)
+
+- Code `core/03_lanes/scalar_tensor/uet_alpha_route_b.py`, 10 physics tests (324d8a005). Author chose 'alpha clocks in route B'.
+- q_alpha = (2 alpha/3pi)(6 + 2 w_light) = 0.0100-0.0124 (light-quark screening weight w is an AI range); mu moves 56-70 times more, opposite sign.
+- X_q = m_q/Lambda_3 moves by 7/9, so Lange's mu drift (which assumed X_q bounded apart) is not a clean route-B number; Yb+ E3/E2 sees alpha only (K = -6.95).
+- Not UET-distinct. Next: a CONSTRAINT card on d ln s/dt from the E3/E2 alpha drift (needs a new excerpt of the Lange paper already read).
+
+## 2026-12-10 - T051 PASS, T052 FAIL: route B meets MICROSCOPE and m_p/m_e
+
+- Author approved both cards in chat ("Approve both"); one run each (R_T051_ROUTE_B_MICROSCOPE, R_T052_ROUTE_B_MU).
+- T051 PASS: eta >= -6.99e-15 gives g_c <= 1.91e-15 eV (lambda >= 1e8 m), 1.65 times T016's; claim stays L0 until the author decides.
+- T052 FAIL: Delta mu/mu = +3.72e-7 at z = 0.886, methanol pull +3.61 sigma (clock -1.31); C_T052_ROUTE_B_MU_DRIFT is FAILED.
+- Cause: the added assumptions (one psi for both roles, g_c at its bound, T040 history); route B and the core stand; points to g_c = 0.
+- L2: author raised C_T051_ROUTE_B_MICROSCOPE_G_C to L2 in chat ("Raise T051 to L2"); counts 203 (L0 1, L2 30).
+- Next: a methanol-based bound on g_c in route B is possible as a new card, not a rescue.
+
+## 2026-12-10 - Route-B Test Cards drafted: T051 (MICROSCOPE), T052 (m_p/m_e)
+
+- Brief `core/PROPOSAL_T051_T052_ROUTE_B_2026-12-10.md`; cards DRAFT; scripts refuse to run before approval; L0 claims C_T051_ROUTE_B_MICROSCOPE_G_C, C_T052_ROUTE_B_MU_DRIFT.
+- Same data and criteria as T016 and T050; only the route-B physics changes.
+- Disclosed forecast: T051 PASS (g_c about 1.65 times T016's); T052 expected FAIL (methanol about +3.6 sigma, from the sign flip).
+- Next: author approves, changes or rejects the cards.
+
+## 2026-12-10 - Wave NP3: m_p/m_e in route B (C_MU_ROUTE_B, L1)
+
+- Code `core/03_lanes/scalar_tensor/uet_mu_route_b.py`, 43 physics tests (ad7efefcb).
+- Delta ln mu = (Q_p - 1) Delta ln s = -0.696 Delta ln s (old lane +1). MR1 best point: +2.26e-7 at z = 0.89 (old -3.25e-7), -3.3e-17/yr (old +4.8e-17).
+- T050 stays L2 for its lane; route-B numbers not compared with data (new card needed). Fermions scale together, mu still moves.
+- Next: author decides on route-B Test Cards (MICROSCOPE, methanol/clocks).
+
+## 2026-12-10 - Wave NP2 inputs: published binding sensitivity (C_MATERIAL_PSI_CHARGE, L1, restated)
+
+- Data DAMOUR_DONOGHUE_2010_BINDING (eq. 58); code 4d0f67398, 86 physics tests; alpha threshold running added (+0.0124, sign caught by a numeric test).
+- K_B = -3.7 (Ti) to -4.4 (Pt): binding dominates. Q per mass 0.33; Q(TA6V) - Q(PtRh10) = -2.1e-3 (-1.5e-3 to -2.7e-3).
+- Supersedes the K_B = 0 reading (-0.8e-5). Old lane +7.8e-4: same size of alpha bound, opposite sign; T016 one-sided bound does not carry over.
+- Next: NP3 (mu under route B); a route-B MICROSCOPE Test Card only if the author asks.
+
+## 2026-12-10 - Wave NP2: material psi charges in route B (C_MATERIAL_PSI_CHARGE, L1)
+
+- Code `core/03_lanes/scalar_tensor/uet_material_psi_charge.py`, 63 physics tests (84895b2a6); T016 composition rows reused.
+- Q per mass 0.306 for every element. TA6V - PtRh10: -0.8e-5 at K_B = 0 (pieces cancel; isospin input uncertainty 1.3e-4), slope -5.7e-4 K_B.
+- Old lane: 7.8e-4. Route-B reading of T016 is looser (alpha 18-330x) and of open sign; T016 stays true for its lane.
+- Next: K_B from Damour-Donoghue 2010 (ask before download); NP3 (mu).
+
+## 2026-12-10 - Wave NP1 inputs: published sigma terms (C_NUCLEON_PSI_CHARGE, L1)
+
+- Data SIGMA_TERMS_2015_2024 (Hoferichter 2015; FLAG 2024), excerpt registered; code c9e56f6bc, 54 physics tests.
+- Q_N = 0.305(8) scattering, 0.307(9) FLAG Nf=2+1+1, 0.294(6) FLAG Nf=2+1; Hoferichter eq. 24 quotes 0.305(9).
+- The sigma_piN dispute (59 vs 42 MeV) moves Q_N by 0.013 only. mu charge -0.69 to -0.71.
+- Next: NP2 (material charges, eta) and NP3 (mu drift under route B).
+
+## 2026-12-10 - Wave NP1: nucleon psi charge in route B (C_NUCLEON_PSI_CHARGE, L1)
+
+- Plan `core/NUCLEON_PSI_PLAN_2026-12-10.md`; code `core/03_lanes/scalar_tensor/uet_nucleon_psi_charge.py`, 53 physics tests (8761e4fb1).
+- Lambda_3 = Lambda_6^(7/9)(mc mb mt)^(2/27): psi reaches gluon energy with weight 2/9 (SVZ second route). Q_N = 2/9 + (7/9) sigma/m_N.
+- Recalled sigma gives Q_N 0.27-0.31; electron 1; mu charge Q_N - 1 about -0.7 (old lane +1). Old-lane L2 records need re-reading.
+- Narrows 'masses scale together'. Not UET-distinct. Next: sigma values from a source (ask), NP2 (materials, eta), NP3 (mu).
+
 ## 2026-12-10 - Wave MS3: atom force and gas viscosity in route B (C_ATOM_FORCE_VISCOSITY, L1)
 
 - Code `core/03_lanes/scalar_tensor/uet_atom_force.py`, 47 physics tests (af90f01a3); deflection exact against 1/r and 1/r^2 orbits.

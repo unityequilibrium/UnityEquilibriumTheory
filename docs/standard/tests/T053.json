@@ -1,0 +1,57 @@
+{
+  "schema": "uet-test-card-v2",
+  "status": "APPROVED",
+  "theory_card": {
+    "card_id": "UET_PARENT",
+    "version": 1
+  },
+  "test_kind": "CONSTRAINT",
+  "drafted_by": "claude",
+  "test_id": "T053",
+  "claim_id": "C_T053_ROUTE_B_CLOCKS_ONE_DRIFT",
+  "hypothesis": "In route B (Theory Card 1b) alpha, mu = m_p/m_e and X_q = m_q/Lambda_QCD move with fixed charges per unit d ln s (wave AR1: q_alpha = (2 alpha/3pi)(6 + 2w), q_mu = -0.696, q_Xq = 7/9). The Yb+ E3/E2 ratio (alpha only) and the Yb+ E3/Cs ratio (mainly mu) then measure one and the same present drift d ln s/dt.",
+  "observable": {
+    "quantity": "chi2 (1 dof) between the d ln s/dt inferred from E3/E2 and from E3/Cs; combined d ln s/dt and its 2 sigma interval",
+    "unit": "chi2 dimensionless; d ln s/dt in 1/yr",
+    "domain": "171Yb+ E3, E2 and 133Cs fountain clocks at PTB, 2010-2019 (Lange et al. 2021)"
+  },
+  "data_sources": [
+    {
+      "data_id": "LANGE2021_CLOCK_ALPHA_DRIFT",
+      "role": "COMPARISON",
+      "exposure": "SEEN_FULL"
+    },
+    {
+      "data_id": "LANGE2021_CLOCK_MU_DRIFT",
+      "role": "COMPARISON",
+      "exposure": "SEEN_FULL"
+    },
+    {
+      "data_id": "FLAMBAUM_DZUBA_2009_SENSITIVITY",
+      "role": "CALIBRATION",
+      "exposure": "SEEN_FULL"
+    }
+  ],
+  "prediction_method": {
+    "script": "core/03_lanes/observation/t053_route_b_clocks.py",
+    "description": "a1 = K(E3/E2) q_alpha with K(E3/E2) = -6.95; a2 = (K_E3 - 2 - K_rel(Cs)) q_alpha + q_mu - kappa(Cs) q_Xq with K_E3 = 2q/omega (Flambaum-Dzuba Table I), K_rel(Cs) = 0.83, kappa(Cs) = -0.016 (Table III); x_i = y_i/a_i, sigma_x,i = sigma_i/|a_i|; chi2 = (x1 - x2)^2/(sigma_x,1^2 + sigma_x,2^2); inverse-variance combined x; evaluated at w_light = 1, 11/18, 2/9."
+  },
+  "free_parameters": [
+    "d ln s/dt today"
+  ],
+  "fixed_parameters": [
+    "route-B charges from AR1, NP1, NP3 (author's route B; gauge couplings at a high scale is an AI reading)",
+    "light-quark screening weight w in {1, 11/18, 2/9} (AI range, AR1)",
+    "clock sensitivities from Flambaum-Dzuba 2009 and Lange 2021 (AI_FROM_FIELD)",
+    "E3/E2 and E3/Cs results treated as independent (AI assumption)",
+    "data: E3/E2 drift -6.8(7.5)e-18 /yr; E3/Cs drift -3.1(3.4)e-17 /yr (1 sigma, Lange 2021)"
+  ],
+  "pass_criterion": "PASS if chi2 <= 4 at all three w values; the Result reports chi2, x1, x2, the combined d ln s/dt and its 2 sigma interval for each w.",
+  "fail_criterion": "FAIL if chi2 > 9 at all three w values (the two clocks need different psi drifts, which route B's fixed charges cannot give). INCONCLUSIVE otherwise (chi2 between 4 and 9, or the verdict changes with w).",
+  "note": "Brief: core/PROPOSAL_T053_ROUTE_B_CLOCKS_2026-12-10.md. Not blind: Lange 2021 was read in full for T050. Hand estimate while drafting (w = 1): x1 = (7.9 +- 8.7)e-17, x2 = (3.9 +- 4.3)e-17 /yr, chi2 about 0.17, combined about (4.7 +- 3.9)e-17 /yr. Expected PASS. Consistency check only: both data are null, and a model with nothing moving passes too. Not UET-distinct.",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-11",
+    "role": "AUTHOR"
+  }
+}
