@@ -1,5 +1,10 @@
 # Topic 0.23 update log
 
+## 2026-12-11 - Lewin S1 data shape: no new species for T028
+
+- Author allowed the download. Europe PMC zip (1.53 MB, sha256 fbc582ca...) kept outside the repo; read with numbers masked, Ne values not seen.
+- Only Chlamydomonas, S. cerevisiae and S. pombe overlap the Lynch-Marinov cost table, all already in T028's five; the union stays 5 (< 8). My 6-8 estimate was too high. T028 stays INCONCLUSIVE; no card.
+
 ## 2026-12-11 - T026 follow-up: a new yeast card would be decided by Monod saturation; none drafted
 
 - The card's threshold 0.457/h is about mu_max (0.46/h), which a Monod curve reaches only near 140 K_s: about 13 mM (K_s 0.09 mM) or 80 mM (K_s 0.55 mM, Verduyn 1990), both above the FAIL line 4.7 mM, whatever the trace mapping.

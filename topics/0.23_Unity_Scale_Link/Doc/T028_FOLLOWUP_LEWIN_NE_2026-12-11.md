@@ -31,3 +31,14 @@ STRESS_14 แถว 5 บอกว่า Lewin & Eyre-Walker 2026 (Mol Ecol, doi
 - แก้ note ของ `C_L3_SELECTION_RAISES_R` ใน claims.json ให้บอกว่าวงการมีสองกลไกทิศตรงข้าม (ไม่แก้ผลหรือระดับ)
 
 **สาเหตุของข้อแก้ (§16.3):** ตอนร่าง T028 (2026-11-20) Claude อ้าง drift barrier แค่ฝั่งต้นทุน ไม่ได้ทำแผนที่สาขาของขนาด genome ก่อน
+
+## 6. ตรวจรูปร่างข้อมูลจริง (ผู้เขียนอนุญาตดาวน์โหลด "Allow Lewin S1 download", 2026-12-11)
+- ไฟล์: supplement ของ PMC12895298 ผ่าน Europe PMC REST (`.../PMC12895298/supplementaryFiles`) เป็น zip 1,534,433 ไบต์ sha256 `fbc582caa58427947c62fdf3733137f81108cde07eef676fed9bc5741742faef` ข้างในมี `MEC-35-e70265-s001.xlsx` (STable1–7) กับ `s002.docx`
+  - หน้า PMC โดยตรงเป็นหน้าตรวจบอต ไม่ได้พยายามผ่าน
+- เก็บไว้นอกรีโพ (scratchpad) ไม่ได้ลง data_manifest เพราะไม่ได้ใช้เปรียบเทียบอะไร
+- อ่านด้วยตัวอ่าน xlsx ที่ปิดตัวเลขทั้งหมด **ไม่ได้เห็นค่า Ne เลย** ดูแค่ชื่อชนิดและกลุ่ม
+- STable1 มี 131 แถว ชนิดที่ซ้อนกับตารางต้นทุนเซลล์ของ Lynch & Marinov **มีแค่ 3 ชนิด**: *Chlamydomonas reinhardtii*, *Saccharomyces cerevisiae*, *Schizosaccharomyces pombe*
+- ทั้งสามอยู่ใน 5 ชนิดของ Sung et al. 2012 ที่ T028 ใช้แล้ว รวมกันจึง**ยังเป็น 5 ชนิด** เท่าเดิม
+- ชนิดเซลล์เดียวอื่นใน Lewin (Paramecium, Dictyostelium, Ostreococcus, Hanseniaspora, ...) ไม่มีค่าต้นทุนการโตในตาราง Lynch & Marinov
+- **สรุป:** ข้อมูลของ Lewin ไม่เพิ่มจำนวนชนิดให้ T028 เลย การประมาณ 6 ถึง 8 ชนิดในข้อ 3 สูงเกินจริง สาเหตุคือผมเดาว่า Tetrahymena หรือ Leishmania จะมีในชุด แต่ไม่มี
+- ทางเดียวที่จะไปถึง 8 ชนิดคือหาต้นทุนการโตของเซลล์เดียวชนิดอื่นที่มี Ne อยู่แล้ว (เช่น Paramecium, Dictyostelium) ซึ่งเป็นการถอดข้อมูลชุดใหม่ และยังติดปัญหาการจับคู่ AI_GUESS ในข้อ 4

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1321,
+    "entries": 1322,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1068,
+      "research": 1069,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "719fd8665a8ef9f0d9a290c1cc243cbd405045d8a9b829d2175f844be19e1150",
-      "entries": 20
+      "sha256": "a6722e7795ac2cbc89be55ef7ec7bf939f9b3b5588caa340ac68a644c53ad10b",
+      "entries": 21
     },
     {
       "path": "2026-08-14.md",
@@ -26916,9 +26916,29 @@
       "source": "2026/2026-12-11.md",
       "anchor": "topic-023-t026-follow-up-no-new-card",
       "start_line": 212,
-      "end_line": 221,
+      "end_line": 222,
       "title": "Topic 0.23: T026 follow-up (no new card)",
-      "entry_sha256": "5e051e21ee0e460b233baa4c9b1076fdaaa2ab4996e4f4036de6037ec0e50f9a",
+      "entry_sha256": "276297db7cf6f967d601b7118788164e30c8aa4c0c08959fbb802c75ceb97b39",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-023-lewin--eyre-walker-2026-s1-data-shape-check-for-t028",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-023-lewin--eyre-walker-2026-s1-data-shape-check-for-t028",
+      "start_line": 223,
+      "end_line": 232,
+      "title": "Topic 0.23: Lewin & Eyre-Walker 2026 S1 data-shape check for T028",
+      "entry_sha256": "5fa83fcdca3b89cf8cb0507b506e24b2fc5e76140bd6bc1de373b6bd217db109",
       "stream": "research",
       "areas": [
         "research-core"
