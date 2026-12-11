@@ -1,6 +1,6 @@
 {
   "schema": "uet-test-card-v2",
-  "status": "DRAFT",
+  "status": "APPROVED",
   "theory_card": {
     "card_id": "UET_PARENT",
     "version": 1
@@ -48,5 +48,10 @@
   ],
   "pass_criterion": "PASS if chi2 <= 4 at all three w values; the Result reports chi2, x1, x2, the combined d ln s/dt and its 2 sigma interval for each w.",
   "fail_criterion": "FAIL if chi2 > 9 at all three w values (the two clocks need different psi drifts, which route B's fixed charges cannot give). INCONCLUSIVE otherwise (chi2 between 4 and 9, or the verdict changes with w).",
-  "note": "Brief: core/PROPOSAL_T053_ROUTE_B_CLOCKS_2026-12-10.md. Not blind: Lange 2021 was read in full for T050. Hand estimate while drafting (w = 1): x1 = (7.9 +- 8.7)e-17, x2 = (3.9 +- 4.3)e-17 /yr, chi2 about 0.17, combined about (4.7 +- 3.9)e-17 /yr. Expected PASS. Consistency check only: both data are null, and a model with nothing moving passes too. Not UET-distinct."
+  "note": "Brief: core/PROPOSAL_T053_ROUTE_B_CLOCKS_2026-12-10.md. Not blind: Lange 2021 was read in full for T050. Hand estimate while drafting (w = 1): x1 = (7.9 +- 8.7)e-17, x2 = (3.9 +- 4.3)e-17 /yr, chi2 about 0.17, combined about (4.7 +- 3.9)e-17 /yr. Expected PASS. Consistency check only: both data are null, and a model with nothing moving passes too. Not UET-distinct.",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-11",
+    "role": "AUTHOR"
+  }
 }
