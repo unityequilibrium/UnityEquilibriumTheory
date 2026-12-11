@@ -1,5 +1,10 @@
 # Topic 0.23 update log
 
+## 2026-12-11 - Author closed T023, T025 and T033
+
+- Author in chat: "Close all three". Cards set to CLOSED with the reason in each note; results stay INCONCLUSIVE, claim levels unchanged.
+- T023/T025: two flying clades only, cannot grow. T033: no public hot/cold conductance data. STRESS_14 rows 3 and 6 updated.
+
 ## 2026-12-11 - Lewin S1 data shape: no new species for T028
 
 - Author allowed the download. Europe PMC zip (1.53 MB, sha256 fbc582ca...) kept outside the repo; read with numbers masked, Ne values not seen.
