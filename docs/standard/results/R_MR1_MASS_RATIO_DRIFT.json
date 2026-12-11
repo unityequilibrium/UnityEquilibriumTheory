@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_MR1_MASS_RATIO_DRIFT",
+  "claim_id": "C_MASS_RATIOS_PORTAL_ONLY",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "Einstein-frame mass ratios under F",
+      "value": "unchanged (identity)",
+      "uncertainty": null,
+      "unit": "relation"
+    },
+    {
+      "name": "portal coefficient c = g_c M_Pl / m_N^2 at T016 bound",
+      "value": 3.21e-06,
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "|Delta mu/mu| at z = 0.89 over 200 runs",
+      "value": "1.3e-9 to 1.2e-6 (median 2.2e-7)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "|dmu/dt / mu| today over 200 runs",
+      "value": "6e-20 to 1.5e-16 (median 2.3e-17)",
+      "uncertainty": null,
+      "unit": "1/yr"
+    },
+    {
+      "name": "runs above the recalled methanol scale 1e-7",
+      "value": 137,
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "runs above the recalled clock scale 3.6e-17 per yr",
+      "value": 69,
+      "uncertainty": null,
+      "unit": "count"
+    },
+    {
+      "name": "T040 best point: Delta mu/mu at z = 0.89 / drift today",
+      "value": "3.3e-7 / 4.8e-17 per yr",
+      "uncertainty": null,
+      "unit": "mixed"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_mass_ratio_drift.py",
+    "commit": "0692e898e"
+  },
+  "artifacts": [],
+  "date": "2026-12-09",
+  "note": "Topics 0.26 and 0.20; author chose 'Masses scale together' (2026-12-09). One psi as both dark energy and nucleon portal is the AI lane of J1; g_c at the T016 MICROSCOPE bound (L2); psi histories from the CF1/T040 grid (AI grid). Bounds named for scale only, recalled, not confronted: Lange et al. 2021 (clocks), Kanekar et al. 2015 (methanol). A Test Card with the published values would be the confrontation. Mechanism not UET-distinct (varying-mass / coupled quintessence)."
+}

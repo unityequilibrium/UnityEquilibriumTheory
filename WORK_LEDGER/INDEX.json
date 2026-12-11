@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 103,
-    "entries": 1268,
+    "sources": 104,
+    "entries": 1276,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1013,
+      "research": 1021,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -525,8 +525,13 @@
     },
     {
       "path": "2026/2026-12-09.md",
-      "sha256": "f82c78fb45253884ebc220682dd13b9e90acd33167e7e35b102a3de7e3ec665d",
-      "entries": 27
+      "sha256": "ff0f135ccb5054fae73cfb6f7c1b5fab1aabcf8355a16fea95e4adfaf3625f7c",
+      "entries": 34
+    },
+    {
+      "path": "2026/2026-12-10.md",
+      "sha256": "97084bf63985dc6285ba4594c1a8d8c21dc194860fb56374861e9ad271e0e98e",
+      "entries": 1
     },
     {
       "path": "2026/2026-12-11.md",
@@ -25811,9 +25816,9 @@
       "source": "2026/2026-12-09.md",
       "anchor": "topic-026-wave-ph1-phantom-dark-energy-vs-phantom-behaviour",
       "start_line": 289,
-      "end_line": 298,
+      "end_line": 299,
       "title": "Topic 0.26: wave PH1, phantom dark energy vs phantom behaviour",
-      "entry_sha256": "a7d4af89aa5335fd2cbe53996cd2ce4bf1abffd11ba73260b94ff1e5a6faf689",
+      "entry_sha256": "ebc258d95c39e1fc125ba5195b6131fa3dedfae87257cbe01243810e662fc37c",
       "stream": "research",
       "areas": [
         "research-core"
@@ -25824,6 +25829,166 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-wave-wc1-why-the-capacity-never-shrinks",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-wave-wc1-why-the-capacity-never-shrinks",
+      "start_line": 300,
+      "end_line": 310,
+      "title": "Topic 0.26: wave WC1, why the capacity never shrinks",
+      "entry_sha256": "a9861c881fa9b299ca6662142c2318f7e077d936e438a8d055ccba2f2c1eb2ad",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-wave-lf1-which-frame-the-ledger-uses",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-wave-lf1-which-frame-the-ledger-uses",
+      "start_line": 311,
+      "end_line": 321,
+      "title": "Topic 0.26: wave LF1, which frame the ledger uses",
+      "entry_sha256": "29680c17a589bda25f191c05307f4123996ee42a0617f6267eebe53fce02263d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-author-decision-ledger-frame",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-author-decision-ledger-frame",
+      "start_line": 322,
+      "end_line": 332,
+      "title": "Topic 0.26: author decision, ledger frame",
+      "entry_sha256": "06b788b18cf24d250a0497958ab2370c3d6476fd2c3e6cc08f6fa4ae11a1469a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-wave-mr1-do-sm-masses-scale-together",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-wave-mr1-do-sm-masses-scale-together",
+      "start_line": 333,
+      "end_line": 343,
+      "title": "Topic 0.26: wave MR1, do SM masses scale together",
+      "entry_sha256": "f018ba4dc78c682bb033e2d8bd846bb017b23a3a37aca6656f6fbb9713a9cc3d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-question-brief-t050-m_pm_e-drift",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-question-brief-t050-m_pm_e-drift",
+      "start_line": 344,
+      "end_line": 354,
+      "title": "Topic 0.26: question brief T050 (m_p/m_e drift)",
+      "entry_sha256": "9888d100b81945f48194e286e438c3bf02cf0efa0d6286e68b6f5238b299fc41",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-data-intake-and-draft-test-card-t050-m_pm_e",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-data-intake-and-draft-test-card-t050-m_pm_e",
+      "start_line": 355,
+      "end_line": 365,
+      "title": "Topic 0.26: data intake and draft Test Card T050 (m_p/m_e)",
+      "entry_sha256": "3f90baddc7bd6e92272777182cd6fcb6704a69b206ee058cd825b70702dd5a31",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-09.md#topic-026-test-card-t050-approved-run-pass",
+      "source": "2026/2026-12-09.md",
+      "anchor": "topic-026-test-card-t050-approved-run-pass",
+      "start_line": 366,
+      "end_line": 375,
+      "title": "Topic 0.26: Test Card T050 approved, run, PASS",
+      "entry_sha256": "1f2bee6572afccb9c1815ea08609d92297d2dd874145e0db3ea3aba993cbce96",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-09",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-10.md#topic-026-c_mu_drift_one_psi-raised-to-l2",
+      "source": "2026/2026-12-10.md",
+      "anchor": "topic-026-c_mu_drift_one_psi-raised-to-l2",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Topic 0.26: C_MU_DRIFT_ONE_PSI raised to L2",
+      "entry_sha256": "386f305a1721c9a643b38524336e44a2dca662c1ae3ecbd5f9efef93872aee33",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-10",
       "legacy_root_path": false
     },
     {

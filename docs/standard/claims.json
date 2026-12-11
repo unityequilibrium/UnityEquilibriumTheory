@@ -1358,6 +1358,42 @@
       "note": "Topic 0.26; author asked 'Research phantom next' after HJ1 (2026-12-09). The horizon chain needs total w >= -1 (Hdot <= 0), not dark-energy w >= -1. DESI-like CPL (w0 = -0.75, wa = -0.8, Om = 0.30) is an AI choice as in CE1; UET runs are the CF1/T040 grid (AI grid). Nearest: scalar-tensor apparent phantom without ghosts (Boisseau et al. 2000). The future of the real universe is not seen by data. Not UET-distinct."
     },
     {
+      "claim_id": "C_CAPACITY_NEVER_SHRINKS",
+      "statement": "In the parent action the capacity never shrinks, by construction rather than by luck: counted with Wald entropy (proportional to F times the area), the future event horizon carries the same entropy in the observer's (Jordan) frame and in the Einstein frame, and there dH_E/dt_E = -(rho_m/F^2 + (2F + 3F'^2) pi^2/(2F^3))/2 <= 0 whenever gravity stays attractive (F > 0) and the field's kinetic energy is positive. The observer's H can still rise (89 of 2000 random admissible states), but the capacity's entropy cannot fall; all 200 grid runs allowed today confirm it. The ledger (apparent horizon) is frame-dependent (4e-4 today at T040's best point); the capacity is not.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_WC1_WALD_CAPACITY"
+      ],
+      "note": "Topic 0.26; author said 'ต่อเลย' after PH1 (2026-12-09), continuing 'why behaviour stays non-phantom'. Wald entropy (Wald 1993; Jacobson, Kang & Myers 1994) and Einstein-frame NEC for scalar-tensor theories are standard [recall]. Random-state ranges and the CF1/T040 grid are AI choices. Conditions: F > 0, scalar kinetic sign as in the action. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_LEDGER_EINSTEIN_FRAME",
+      "statement": "In the parent action the ledger (apparent horizon: heat recorded equals energy flowing through) balances exactly only in the Einstein frame, where gravity's strength is fixed. In the observer's (Jordan) frame, with Wald entropy and the real flux of matter and psi, the ledger is off by exactly Fddot/(rho_m + pi^2), the acceleration of gravity's strength: 0.932 to 1.080 over the 155 allowed grid runs with xi != 0 (0.987 to 1.041 today). Every run has Fddot < 0 for part of its history (59% of steps on average), so the mismatch cannot be read as entropy production. The capacity (C_CAPACITY_NEVER_SHRINKS) is frame-free; the ledger picks the Einstein frame.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_LF1_LEDGER_FRAME"
+      ],
+      "note": "Topic 0.26; author asked 'Research the frame' after WC1 (2026-12-09). Field: Eling, Guedens & Jacobson 2006 (gr-qc/0602001), Akbar & Cai 2006 (gr-qc/0612089), Cai & Cao 2007 on non-equilibrium horizon thermodynamics of f(R)/scalar-tensor gravity [recall]. CF1/T040 grid is an AI grid. Which booking the author means by behaviour is the author's choice. Not UET-distinct. Author chose in chat 2026-12-09 ('Gravity fixed'): behaviour is booked in the frame where gravity's strength is fixed (Einstein frame); recorded in core/AUTHOR_PROPOSITION.md section 4. The claim's level is unchanged."
+    },
+    {
+      "claim_id": "C_MASS_RATIOS_PORTAL_ONLY",
+      "statement": "In the parent action gravity's coupling F(psi) scales every Standard Model mass by the same factor in the frame where gravity is fixed, so mass ratios cannot move through gravity; only the nucleon portal (1/2) g_c psi |chi|^2 tells species apart, giving Delta ln(m_p/m_e) = (1/2) ln[(1 - c psi(z))/(1 - c psi(0))] with c = g_c M_Pl/m_N^2. If one psi is both the dark energy and the portal mediator, with g_c at the MICROSCOPE bound (c = 3.2e-6), the 200 runs allowed today give |Delta mu/mu| = 1.3e-9 to 1.2e-6 at z = 0.89 and |dmu/dt/mu| up to 1.5e-16 per yr today, the size that quasar and atomic-clock measurements reach.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_MR1_MASS_RATIO_DRIFT"
+      ],
+      "note": "Topics 0.26 and 0.20; author chose 'Masses scale together' (2026-12-09). One psi as both dark energy and nucleon portal is the AI lane of J1; g_c at the T016 MICROSCOPE bound (L2); psi histories from the CF1/T040 grid (AI grid). Bounds named for scale only, recalled, not confronted: Lange et al. 2021 (clocks), Kanekar et al. 2015 (methanol). A Test Card with the published values would be the confrontation. Mechanism not UET-distinct (varying-mass / coupled quintessence)."
+    },
+    {
+      "claim_id": "C_MU_DRIFT_ONE_PSI",
+      "statement": "With one psi as both the T040 dark energy (best point) and the nucleon portal, and g_c at the T016 MICROSCOPE bound, the proton-to-electron mass ratio at z = 0.886 differs from today's by Delta mu/mu = -3.25e-7 and drifts today by +4.8e-17 per yr; these values are consistent with the methanol constraint toward PKS 1830-211 and the Yb+/Cs clock limit.",
+      "level": "L2_CONFRONTED",
+      "evidence": [
+        "R_T050_MU_DRIFT"
+      ],
+      "note": "Topic 0.26 (and 0.20). Test Card T050 (CONSTRAINT on g_c, consistency check). Brief: topics/0.26_Cosmic_Dynamic_Frame/Doc/PROPOSAL_T050_MU_DRIFT_2026-12-09.md. g_c at its bound is an AI choice against the author's lean (space structure not a fifth force, g_c = 0, which gives zero drift like the field). Not UET-distinct as a mechanism. T050 PASS (methanol 3-line +0.13 sigma, clocks +1.56 sigma); L2 approved by the author in chat on 2026-12-10 ('ยก L สองเลย') with these limits stated (primary methanol value chosen after reading; 12 GHz value at -5.2 sigma; clock pull 1.56 sigma near the line; sign convention assumed; not UET-distinct)."
+    },
+    {
       "claim_id": "C_PSI_FUTURE_CEILING",
       "statement": "Run into the future with its own equations, UET's thawing psi (wave C1, the T040 grid allowed today) rolls to the bottom of its potential and leaves rho* as Lambda, so the future becomes Lambda without a chosen rate; under the author's horizon ceiling the area never falls, all 200 runs pass if psi's energy is not counted with the vacuum, and 93 of 200 pass if it is: an overdamped psi (m below 1.5 H_inf = 1.255 H0) overfills for ever after and a large displacement overfills today (T040's best point 1.013).",
       "level": "L1_CONSISTENT",

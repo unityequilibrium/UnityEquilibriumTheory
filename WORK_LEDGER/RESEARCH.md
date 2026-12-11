@@ -6,10 +6,18 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1013. Counts describe records, not accomplishments.
+Indexed entries: 1021. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-10 | [Topic 0.26: C_MU_DRIFT_ONE_PSI raised to L2](2026/2026-12-10.md#topic-026-c_mu_drift_one_psi-raised-to-l2) (L3) | research-standards | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.26: Test Card T050 approved, run, PASS](2026/2026-12-09.md#topic-026-test-card-t050-approved-run-pass) (L366) | research-standards | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.26: data intake and draft Test Card T050 (m_p/m_e)](2026/2026-12-09.md#topic-026-data-intake-and-draft-test-card-t050-m_pm_e) (L355) | research-standards | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.26: question brief T050 (m_p/m_e drift)](2026/2026-12-09.md#topic-026-question-brief-t050-m_pm_e-drift) (L344) | research-standards | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.26: wave MR1, do SM masses scale together](2026/2026-12-09.md#topic-026-wave-mr1-do-sm-masses-scale-together) (L333) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.26: author decision, ledger frame](2026/2026-12-09.md#topic-026-author-decision-ledger-frame) (L322) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.26: wave LF1, which frame the ledger uses](2026/2026-12-09.md#topic-026-wave-lf1-which-frame-the-ledger-uses) (L311) | research-core | explicit_stream_and_area |
+| 2026-12-09 | [Topic 0.26: wave WC1, why the capacity never shrinks](2026/2026-12-09.md#topic-026-wave-wc1-why-the-capacity-never-shrinks) (L300) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: wave PH1, phantom dark energy vs phantom behaviour](2026/2026-12-09.md#topic-026-wave-ph1-phantom-dark-energy-vs-phantom-behaviour) (L289) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: wave HJ1, how the two horizons join](2026/2026-12-09.md#topic-026-wave-hj1-how-the-two-horizons-join) (L278) | research-core | explicit_stream_and_area |
 | 2026-12-09 | [Topic 0.26: wave TH1, two horizons](2026/2026-12-09.md#topic-026-wave-th1-two-horizons) (L267) | research-core | explicit_stream_and_area |

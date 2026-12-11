@@ -150,3 +150,49 @@
 - The horizon chain needs total w >= -1; total w = Omega_DE w_DE, so dark energy may dip below -1.
 - DESI-like CPL: w_DE to -1.48, total w never below -0.535. UET psi: 40/200 runs apparent phantom (to -1.061), 0/200 total.
 - Breaks only for w_DE < -1/Omega_DE (-1.43 today) or a phantom future. Not UET-distinct.
+
+## 2026-12-09 Wave WC1: why the capacity never shrinks (C_CAPACITY_NEVER_SHRINKS, L1)
+- Code core/03_lanes/observation/uet_wald_capacity.py, 53 physics tests. Author: 'ต่อเลย' after PH1.
+- Wald entropy of the event horizon = Einstein-frame area; there dH_E/dt_E <= 0 if F > 0 and kinetic energy > 0.
+- Observer's H can rise (89 of 2000 random states) but the capacity's entropy cannot fall; 200/200 grid runs confirm.
+- The ledger (apparent horizon) is frame-dependent (4e-4 today); the capacity is not. Not UET-distinct.
+
+## 2026-12-09 Wave LF1: the ledger balances in the Einstein frame (C_LEDGER_EINSTEIN_FRAME, L1)
+- Code core/03_lanes/observation/uet_ledger_frame.py, 53 physics tests. Author: 'Research the frame'.
+- Observer's frame + Wald entropy: heat/flux = 1 + Fddot/(rho_m + pi^2); 0.93 to 1.08 on 155 grid runs.
+- Fddot < 0 in every run for part of the time, so the mismatch is not entropy production.
+- Einstein frame balances exactly (1e-15). Capacity is frame-free, ledger picks the Einstein frame. Not UET-distinct.
+
+## 2026-12-09 Author decision: behaviour is booked where gravity is fixed
+- Author chose 'Gravity fixed' (Einstein frame) after LF1; recorded in core/AUTHOR_PROPOSITION.md section 4.
+- There the ledger balances exactly; masses vary as F^-1/2 instead. Predictions unchanged (booking choice only).
+- Horizon line now: capacity frame-free and never shrinking (WC1); ledger exact in the chosen frame (LF1).
+
+## 2026-12-09 Wave MR1: mass ratios move only through the portal (C_MASS_RATIOS_PORTAL_ONLY, L1)
+- Code core/03_lanes/observation/uet_mass_ratio_drift.py, 44 physics tests. Author: 'Masses scale together'.
+- Gravity's coupling scales all SM masses alike; only the nucleon portal moves mu = m_p/m_e.
+- One psi + g_c at the MICROSCOPE bound: |Delta mu/mu| at z = 0.89 = 1e-9 to 1.2e-6; today up to 1.5e-16 per yr.
+- That is the size quasar and clock data reach: a Test Card candidate (not run). Mechanism not UET-distinct.
+
+## 2026-12-09 Brief T050: m_p/m_e with one psi as dark energy and portal (no card yet)
+- Doc/PROPOSAL_T050_MU_DRIFT_2026-12-09.md: CONSTRAINT card on g_c (consistency check), methanol z = 0.886 + clocks.
+- Forecast disclosed: best point -3.3e-7 vs about 1e-7 (methanol, ~3.3 sigma) and 4.8e-17 vs 36e-18 per yr (clocks).
+- Warning: tests g_c at its bound, against the author's 'not a fifth force' (g_c = 0); cannot separate UET from the field.
+- Awaiting author: approve the brief and two downloads (0.20 MB, 0.47 MB).
+
+## 2026-12-09 Card T050 drafted (C_MU_DRIFT_ONE_PSI, L0; DRAFT, not run)
+- Author approved brief + downloads ('Approve both'); excerpts of Kanekar 2015 and Lange 2021 registered (d397df475).
+- Kanekar 2015 has three values; the brief did not fix one. Primary proposed after reading: the 3-line fit (authors' "most reliable").
+- Disclosed pulls: methanol +0.1 / -0.4 / -5.2 sigma (12 GHz line, flagged by the authors); clocks +1.6 sigma.
+- Script t050_mu_drift.py refuses to run before approval and checks sha256. Awaiting author approval of the card.
+
+## 2026-12-09 T050 PASS (C_MU_DRIFT_ONE_PSI stays L0)
+- Author approved 'Approve, 3-line fit'; one run (23c18ab45): methanol 3-line pull +0.13 sigma, clocks +1.56 sigma.
+- Reported: 60/48 GHz -0.37 sigma; with the 12 GHz line -5.19 sigma (source flags that line for systematics).
+- g_c at the MICROSCOPE bound survives mu data in the one-psi lane; clocks ~1.3x better would test it.
+- Not UET-distinct: g_c = 0 (author) and the field also pass. Next: author decides on L2.
+
+## 2026-12-10 C_MU_DRIFT_ONE_PSI raised to L2 (author: 'ยก L สองเลย')
+- Evidence R_T050_MU_DRIFT (PASS: methanol 3-line +0.13 sigma, clocks +1.56 sigma).
+- Limits kept on the record: primary value chosen after reading; 12 GHz value -5.2 sigma; clock close to 2 sigma.
+- Not UET-distinct: g_c = 0 (author's reading) and the field also pass. Counts 187 (L0 1, L1 150, L2 29).

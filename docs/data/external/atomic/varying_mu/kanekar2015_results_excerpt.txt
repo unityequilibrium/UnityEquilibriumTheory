@@ -1,0 +1,15 @@
+Source: N. Kanekar et al. 2015, MNRAS 448, L104, "Constraints on changes in the proton-electron mass ratio using methanol lines", arXiv:1412.7757v1. Short excerpts of the results (section 3 and abstract), copied by hand for one comparison; cite the paper.
+
+Absorber: PKS1830-211, z = 0.88582 (methanol, VLA).
+
+[Section 3, joint Gaussian fit, 60.531 GHz line vs 48.372/48.377 GHz pair (the three high-frequency lines)]
+Delta V = (+0.66 +- 0.39) km/s, i.e. [Delta mu/mu] = (-3.5 +- 2.0) x 10^-7, with K_mu,A = -7.4 and K_mu,B = -1.
+
+[Section 3, cross-correlation, 60.531 GHz vs 48.372 GHz]
+[Delta mu/mu] = (-2.4 +- 2.3) x 10^-7.
+
+[Section 3, cross-correlation including the 12.179 GHz line, 12.179 GHz vs 60.531 GHz]
+[Delta mu/mu] = (-2.9 +- 5.7) x 10^-8, i.e. [Delta mu/mu] <= 1.1 x 10^-7 (2 sigma).
+
+[Abstract and section 4, the authors' recommendation]
+The 12.179 GHz line has a different shape from the other three lines (> 4 sigma); results that include it are "likely to be limited by unknown systematic errors". The most robust result combines the three lines at 48.372, 48.377 and 60.531 GHz: [Delta mu/mu] <~ 4 x 10^-7 (2 sigma), "the most reliable of the present constraints on changes in mu based on CH3OH spectroscopy".
