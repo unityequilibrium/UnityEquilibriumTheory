@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1073. Counts describe records, not accomplishments.
+Indexed entries: 1074. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-11 | [Topic 0.21: paused by the author](2026/2026-12-11.md#topic-021-paused-by-the-author) (L278) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Core: correction to the Sigma decision's consequence (horizon cap)](2026/2026-12-11.md#core-correction-to-the-sigma-decisions-consequence-horizon-cap) (L267) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Core: author decision, the universe's information counts Sigma](2026/2026-12-11.md#core-author-decision-the-universes-information-counts-sigma) (L256) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.13: reading page for SD1-SD4](2026/2026-12-11.md#topic-013-reading-page-for-sd1-sd4) (L245) | research-core | explicit_stream_and_area |

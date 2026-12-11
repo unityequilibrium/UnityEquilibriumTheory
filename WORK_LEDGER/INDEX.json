@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1326,
+    "entries": 1327,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1073,
+      "research": 1074,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "587128a38fd64687a316e51b2ed08217a528a8b6b1d45777facf5d651d62b49d",
-      "entries": 25
+      "sha256": "b53ee030b136c7ee057bb720a8ee3c6cf39b15bdc5ef1f02f25915fd47269474",
+      "entries": 26
     },
     {
       "path": "2026-08-14.md",
@@ -27016,9 +27016,29 @@
       "source": "2026/2026-12-11.md",
       "anchor": "core-correction-to-the-sigma-decisions-consequence-horizon-cap",
       "start_line": 267,
-      "end_line": 276,
+      "end_line": 277,
       "title": "Core: correction to the Sigma decision's consequence (horizon cap)",
-      "entry_sha256": "6d41d364bfe320cb1f5f9ed6e45595847732ac67d5e549a1d4c061b28605a429",
+      "entry_sha256": "e01cbd2cfa2510a3c575efe96aef367b6c51bde980d18711a46993112ad7d92b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-021-paused-by-the-author",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-021-paused-by-the-author",
+      "start_line": 278,
+      "end_line": 287,
+      "title": "Topic 0.21: paused by the author",
+      "entry_sha256": "3231a2ee308c7bb96bcfc009412090943b1aeff8848745b3a76406b6262ce09e",
       "stream": "research",
       "areas": [
         "research-core"
