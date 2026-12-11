@@ -1889,7 +1889,7 @@
       "evidence": [
         "R_T028_SELECTION_READABLE_FRACTION"
       ],
-      "note": "Confronted under Test Card T028: INCONCLUSIVE (only five species in both tables; slope +0.83, 95% CI -0.62 to 2.29). L2 approved by the author on 2026-11-20. Nearest theory: Lynch's drift-barrier hypothesis, which predicts the same sign; not UET-distinct unless the size of the effect is predicted."
+      "note": "Confronted under Test Card T028: INCONCLUSIVE (only five species in both tables; slope +0.83, 95% CI -0.62 to 2.29). L2 approved by the author on 2026-11-20. Nearest theory: Lynch's drift-barrier hypothesis on energy cost, which predicts the same sign (correction 2026-12-11: Lynch and Conery's mutational-hazard route predicts the opposite sign through genome size, and counting all genome bits as readable is an AI mapping; topics/0.23_Unity_Scale_Link/Doc/T028_FOLLOWUP_LEWIN_NE_2026-12-11.md); not UET-distinct unless the size of the effect is predicted."
     },
     {
       "claim_id": "C_T024_INNOVATION_INTERVAL",

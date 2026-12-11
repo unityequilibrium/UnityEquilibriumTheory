@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1315,
+    "entries": 1316,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1062,
+      "research": 1063,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "40b015ad71a1a43ce6fff03cc1b68bf9894599f89ed7335ce885ae3ee6760a48",
-      "entries": 14
+      "sha256": "da2e63a20ddcfed952c734e2aceea45731bea731914ffa7af164dc37d42b0f00",
+      "entries": 15
     },
     {
       "path": "2026-08-14.md",
@@ -26796,9 +26796,29 @@
       "source": "2026/2026-12-11.md",
       "anchor": "topic-023-claudes-cross-scale-pick-is-already-answered-by-t052",
       "start_line": 146,
-      "end_line": 155,
+      "end_line": 156,
       "title": "Topic 0.23: Claude's cross-scale pick is already answered by T052",
-      "entry_sha256": "3b4155ec7a1f4fe77f44d6ab5559158e4153fe9e1492f0fd75c0d239c73423e8",
+      "entry_sha256": "10e956c3cf95c0d9683cafe8b9698159c6deca44884e436bc2284de8ce76752e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-023-t028-follow-up-with-lewin--eyre-walker-2026-ne-data",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-023-t028-follow-up-with-lewin--eyre-walker-2026-ne-data",
+      "start_line": 157,
+      "end_line": 166,
+      "title": "Topic 0.23: T028 follow-up with Lewin & Eyre-Walker 2026 Ne data",
+      "entry_sha256": "cf3bd70d3005d03ba2a8c13d83d08441932d5c09b9df8d6ce03ba255ecdfd85e",
       "stream": "research",
       "areas": [
         "research-core"

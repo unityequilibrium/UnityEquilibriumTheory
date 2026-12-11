@@ -1,5 +1,10 @@
 # Topic 0.23 update log
 
+## 2026-12-11 - T028 follow-up: Lewin & Eyre-Walker 2026 Ne data; no new card
+
+- Lewin 2026 has 120 eukaryote Ne (8 protists, 8 fungi, no bacteria); overlap with Lynch-Marinov costs likely 6-8 species with Sung's, at the card's edge (AI estimate; Table S1 not opened, needs a download).
+- Correction: the field gives two opposite signs (energy-cost drift barrier +, Lynch-Conery genome bloat -); "all genome bits are readable" is an AI_GUESS mapping, so STANDARD 16.2 A3 stops a new card. T028 stays INCONCLUSIVE; claim note corrected. Note `Doc/T028_FOLLOWUP_LEWIN_NE_2026-12-11.md`.
+
 ## 2026-12-11 - "One law across scales" through route B: already tested by T052 (no new work)
 
 - Author chose Claude's pick ("Go with Claude's pick"): does route B's one psi drift reach cosmology without a refit? Records already answer it.

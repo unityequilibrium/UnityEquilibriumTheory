@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1062. Counts describe records, not accomplishments.
+Indexed entries: 1063. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-11 | [Topic 0.23: T028 follow-up with Lewin & Eyre-Walker 2026 Ne data](2026/2026-12-11.md#topic-023-t028-follow-up-with-lewin--eyre-walker-2026-ne-data) (L157) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.23: Claude's cross-scale pick is already answered by T052](2026/2026-12-11.md#topic-023-claudes-cross-scale-pick-is-already-answered-by-t052) (L146) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.22: search on one selection rule for both plant principles](2026/2026-12-11.md#topic-022-search-on-one-selection-rule-for-both-plant-principles) (L135) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.22: search shows plant C:N already predicted by optimality](2026/2026-12-11.md#topic-022-search-shows-plant-cn-already-predicted-by-optimality) (L124) | research-core | explicit_stream_and_area |
