@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1323,
+    "entries": 1324,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1070,
+      "research": 1071,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "38c1ba9a11c9ec58f6a72a722cf55c6ca467e514140178576eee8ff2fb61a1b5",
-      "entries": 22
+      "sha256": "43c7139f44129897fcac32670dfcab2dac4daf13325895b493c36ada40ba8e6a",
+      "entries": 23
     },
     {
       "path": "2026-08-14.md",
@@ -26956,12 +26956,32 @@
       "source": "2026/2026-12-11.md",
       "anchor": "topic-023-author-closed-t023-t025-and-t033",
       "start_line": 234,
-      "end_line": 243,
+      "end_line": 244,
       "title": "Topic 0.23: author closed T023, T025 and T033",
-      "entry_sha256": "ec45f4a01593bb0c8b9c75a6c7add3f7dbe6c99df58f157b966e9b92f70fcb67",
+      "entry_sha256": "427f438dd887351a149b969061ace142eea6272fe73a092c742de2784390b059",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-013-reading-page-for-sd1-sd4",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-013-reading-page-for-sd1-sd4",
+      "start_line": 245,
+      "end_line": 254,
+      "title": "Topic 0.13: reading page for SD1-SD4",
+      "entry_sha256": "f0378362da8dd938db0f7f76396d2c19c0c9cc052496d21ca51e715e3c3c95e9",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"

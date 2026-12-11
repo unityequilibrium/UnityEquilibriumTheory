@@ -1,3 +1,8 @@
+## 2026-12-11 - Reading page: SD1-SD4 together (no new numbers)
+
+- Author asked to read SD1-SD4 together. Page `Doc/READING_SD1_SD4_2026-12-11.md` in plain Thai: Sigma = I + D matches the author's three phrases; I is capped by the system's own entropy, Sigma is not.
+- Sun: almost all D; one bit: I about Sigma; qubit: quantum part transient; copies cost Sigma without raising I. Question left for the author: does UET's store count Sigma or I?
+
 ## 2026-12-11 - Search: is the energy cost of a copied record measured anywhere? (no card)
 
 - Erasure cost is measured in many systems (colloid, micro-oscillator, quantum dot, MscS channel); single-measurement demons (Koski 2014) test SD4's N = 1 case, which the field already gives.
