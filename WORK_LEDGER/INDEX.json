@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1325,
+    "entries": 1326,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1072,
+      "research": 1073,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "ed19db01ffb14821c36c58154d5cd819811b7c3e9332259646a03e74249dad2a",
-      "entries": 24
+      "sha256": "587128a38fd64687a316e51b2ed08217a528a8b6b1d45777facf5d651d62b49d",
+      "entries": 25
     },
     {
       "path": "2026-08-14.md",
@@ -26996,9 +26996,29 @@
       "source": "2026/2026-12-11.md",
       "anchor": "core-author-decision-the-universes-information-counts-sigma",
       "start_line": 256,
-      "end_line": 265,
+      "end_line": 266,
       "title": "Core: author decision, the universe's information counts Sigma",
-      "entry_sha256": "e27081151fe2924ce15a4b90df5855a1928e2725d7e291a7c98c5e08a20558d8",
+      "entry_sha256": "7aebe2050aab125a5817f250eff0fa81028538e9665475e1d75527ebaaa8f017",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#core-correction-to-the-sigma-decisions-consequence-horizon-cap",
+      "source": "2026/2026-12-11.md",
+      "anchor": "core-correction-to-the-sigma-decisions-consequence-horizon-cap",
+      "start_line": 267,
+      "end_line": 276,
+      "title": "Core: correction to the Sigma decision's consequence (horizon cap)",
+      "entry_sha256": "6d41d364bfe320cb1f5f9ed6e45595847732ac67d5e549a1d4c061b28605a429",
       "stream": "research",
       "areas": [
         "research-core"

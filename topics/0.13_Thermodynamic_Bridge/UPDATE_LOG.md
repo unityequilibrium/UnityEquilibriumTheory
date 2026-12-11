@@ -1,7 +1,7 @@
 ## 2026-12-11 - Author answer: the universe's information counts Sigma, not I
 
 - Author in chat: "Count Σ". Recorded in core/AUTHOR_PROPOSITION.md section 4 and the SD1-SD4 reading page.
-- Consequence (AI, words only): the trace is all entropy produced, unbounded and never lost; readable I is a capped subset; trace is not capital (TR1's T·D is only its potential part). No new claim.
+- Consequence (AI, words only): the trace is all entropy produced, never lost, capped by the horizon capacity (C_L3_COSMIC_DIVIDER), not by system size; readable I is a capped subset; trace is not capital T·D, and TR1 already bounds trace information by the flow's Sigma. No new claim.
 
 ## 2026-12-11 - Reading page: SD1-SD4 together (no new numbers)
 
