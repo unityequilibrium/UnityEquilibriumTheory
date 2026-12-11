@@ -3,7 +3,7 @@
   "result_id": "R_T053_ROUTE_B_CLOCKS",
   "claim_id": "C_T053_ROUTE_B_CLOCKS_ONE_DRIFT",
   "test_card_id": "T053",
-  "level": "L0_SPECULATIVE",
+  "level": "L2_CONFRONTED",
   "outcome": "PASS",
   "numbers": [
     {
@@ -63,5 +63,10 @@
     "core/07_artifacts/t053_route_b_clocks.json"
   ],
   "date": "2026-12-11",
-  "note": "PASS under Test Card T053 (approved by the author in chat 2026-12-11, 'Approve T053'; one run). In route B the Yb+ E3/E2 ratio (alpha only) and the E3/Cs ratio (mostly mu) give d ln s/dt = (7.9 +- 8.7)e-17 and (3.9 +- 4.3)e-17 per yr (w = 1); chi2 = 0.17 (0.20 and 0.25 at w = 11/18 and 2/9). Combined present psi drift (4.7 +- 3.9)e-17 per yr, 2 sigma interval -3.0e-17 to 1.24e-16 per yr; this bound needs no outside X_q constraint, unlike Lange's mu value. Expected outcome, disclosed in the brief (not blind). The two clock results are treated as independent (AI assumption). Consistency check only: both data are null, so the field's no-drift model passes too; not UET-distinct. The claim stays L0 until the author decides on L2. Cause analysis (STANDARD 16.3): not needed for a PASS."
+  "note": "PASS under Test Card T053 (approved by the author in chat 2026-12-11, 'Approve T053'; one run). In route B the Yb+ E3/E2 ratio (alpha only) and the E3/Cs ratio (mostly mu) give d ln s/dt = (7.9 +- 8.7)e-17 and (3.9 +- 4.3)e-17 per yr (w = 1); chi2 = 0.17 (0.20 and 0.25 at w = 11/18 and 2/9). Combined present psi drift (4.7 +- 3.9)e-17 per yr, 2 sigma interval -3.0e-17 to 1.24e-16 per yr; this bound needs no outside X_q constraint, unlike Lange's mu value. Expected outcome, disclosed in the brief (not blind). The two clock results are treated as independent (AI assumption). Consistency check only: both data are null, so the field's no-drift model passes too; not UET-distinct. L2 approved by the author in chat on 2026-12-11 ('Raise T053 to L2') with these limits stated (expected outcome, disclosed; clocks treated as independent; both data null; not UET-distinct). Cause analysis (STANDARD 16.3): not needed for a PASS.",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-11",
+    "role": "AUTHOR"
+  }
 }

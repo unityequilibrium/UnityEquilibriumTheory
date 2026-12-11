@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1302,
+    "entries": 1303,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1049,
+      "research": 1050,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "9e1d813b296d5cc4a2d4603df0826a4d91df0e65eb0041771c6f43000c65dc5e",
-      "entries": 1
+      "sha256": "73af845c39983d044f8da3a3dd595aa6da34da1767f6d81f9f356584e0047dac",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -26536,9 +26536,29 @@
       "source": "2026/2026-12-11.md",
       "anchor": "core-t053-pass-route-b-clocks-one-psi-drift",
       "start_line": 3,
-      "end_line": 12,
+      "end_line": 13,
       "title": "Core: T053 PASS (route-B clocks, one psi drift)",
-      "entry_sha256": "0f47dfac9044e20a78d34d24caace228224528033065c2afa9de5dada3296dbe",
+      "entry_sha256": "cc60ac31a6c7a9aef1c86d8ab6ebb353bf31abfe7bd51f3c26ae590f84763396",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#core-t053-raised-to-l2",
+      "source": "2026/2026-12-11.md",
+      "anchor": "core-t053-raised-to-l2",
+      "start_line": 14,
+      "end_line": 23,
+      "title": "Core: T053 raised to L2",
+      "entry_sha256": "8043364df21db15f2fa5ce6409ca690219a357fc88dcb08d32106f2f60d4cde8",
       "stream": "research",
       "areas": [
         "research-standards"

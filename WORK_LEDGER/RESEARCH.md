@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1049. Counts describe records, not accomplishments.
+Indexed entries: 1050. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-11 | [Core: T053 raised to L2](2026/2026-12-11.md#core-t053-raised-to-l2) (L14) | research-standards | explicit_stream_and_area |
 | 2026-12-11 | [Core: T053 PASS (route-B clocks, one psi drift)](2026/2026-12-11.md#core-t053-pass-route-b-clocks-one-psi-drift) (L3) | research-standards | explicit_stream_and_area |
 | 2026-12-10 | [Core: route-B clock card T053 drafted](2026/2026-12-10.md#core-route-b-clock-card-t053-drafted) (L300) | research-standards | explicit_stream_and_area |
 | 2026-12-10 | [Core: wave AR1, alpha in route B](2026/2026-12-10.md#core-wave-ar1-alpha-in-route-b) (L289) | research-core | explicit_stream_and_area |
