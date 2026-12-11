@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1327,
+    "entries": 1328,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1074,
+      "research": 1075,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "b53ee030b136c7ee057bb720a8ee3c6cf39b15bdc5ef1f02f25915fd47269474",
-      "entries": 26
+      "sha256": "8fd2bb3bce7f01317f46ca0984511b7feac908c3282a6618a0a8fcd088bbce56",
+      "entries": 27
     },
     {
       "path": "2026-08-14.md",
@@ -27036,9 +27036,29 @@
       "source": "2026/2026-12-11.md",
       "anchor": "topic-021-paused-by-the-author",
       "start_line": 278,
-      "end_line": 287,
+      "end_line": 288,
       "title": "Topic 0.21: paused by the author",
-      "entry_sha256": "3231a2ee308c7bb96bcfc009412090943b1aeff8848745b3a76406b6262ce09e",
+      "entry_sha256": "cff324591fb3b966b520b857e8f5786579e66ee61164088396731276b060a877",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-026-brief-t054-blind-prediction-of-r-from-the-4-pi-seed",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-026-brief-t054-blind-prediction-of-r-from-the-4-pi-seed",
+      "start_line": 289,
+      "end_line": 298,
+      "title": "Topic 0.26: brief T054, blind prediction of r from the 4 pi seed",
+      "entry_sha256": "e68a45cabc4d45e6f1c4400f727bb6844c1aa1b6e253d271661722d2ac674038",
       "stream": "research",
       "areas": [
         "research-core"

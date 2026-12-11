@@ -1701,6 +1701,13 @@
       "note": "Topic 0.26; to be confronted by Test Card T048 (brief PROPOSAL_T048_SEED_SPECTRAL_INDEX_2026-12-09.md). Attractor class is an AI choice declared before the data. Not UET-distinct. T048 PASS at the edge (z = -1.94 on P-ACT); with BAO and lensing z = -3.2 to -3.9 (reported). Raised to L2 by the author in chat ('ยกเป็น L2', 2026-12-09), edge PASS and BAO tension stated."
     },
     {
+      "claim_id": "C_SEED_TENSOR_RATIO",
+      "statement": "With one slot per Planck area on the seed (mu = 1), N_* = 53.68-54.83, so if inflation is Starobinsky or Higgs type (alpha-attractor with alpha = 1, an AI choice) the tensor-to-scalar ratio is r = 12/N_*^2 = 0.00399-0.00416 at k = 0.05/Mpc, with n_s = 0.96274-0.96353.",
+      "level": "L0_SPECULATIVE",
+      "evidence": [],
+      "note": "Topic 0.26. Blind prediction preregistered in topics/0.26_Cosmic_Dynamic_Frame/Doc/PROPOSAL_T054_SEED_TENSOR_RATIO_2026-12-11.md (criteria frozen at that commit; judged on the first release with sigma(r) <= 0.002). Card JSON T054 waits for the data to exist (manifest needs a file and hash). Against Starobinsky with N_* free (r 0.0033-0.0048) the difference is below 2 sigma, so a PASS is not UET-distinct; a FAIL hits mu = 1 or the alpha = 1 choice."
+    },
+    {
       "claim_id": "C_BURN_GRAVITY",
       "statement": "In general relativity with conserved energy-momentum, energy use moves gravity and adds none: trapped light and its walls have no net stress, escaping light lowers the mass. Streaming light gives a flat rotation curve (v^2 = M/r + 2L) but its share is twice the light-crossing time over the rest-mass burn time, 1.3e-8 for solar mass-to-light at 30 kpc, and no slower carrier helps. Burning lowers the late expansion for the same early universe, the wrong sign and at most 3e-6 against the needed 7e-2. Traces of conserved energy use therefore answer neither 0.1, 0.15 nor 0.3.",
       "level": "L1_CONSISTENT",
