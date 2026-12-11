@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1071. Counts describe records, not accomplishments.
+Indexed entries: 1072. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-11 | [Core: author decision, the universe's information counts Sigma](2026/2026-12-11.md#core-author-decision-the-universes-information-counts-sigma) (L256) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.13: reading page for SD1-SD4](2026/2026-12-11.md#topic-013-reading-page-for-sd1-sd4) (L245) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.23: author closed T023, T025 and T033](2026/2026-12-11.md#topic-023-author-closed-t023-t025-and-t033) (L234) | research-standards | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.23: Lewin & Eyre-Walker 2026 S1 data-shape check for T028](2026/2026-12-11.md#topic-023-lewin--eyre-walker-2026-s1-data-shape-check-for-t028) (L223) | research-core | explicit_stream_and_area |

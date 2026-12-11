@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1324,
+    "entries": 1325,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1071,
+      "research": 1072,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "43c7139f44129897fcac32670dfcab2dac4daf13325895b493c36ada40ba8e6a",
-      "entries": 23
+      "sha256": "ed19db01ffb14821c36c58154d5cd819811b7c3e9332259646a03e74249dad2a",
+      "entries": 24
     },
     {
       "path": "2026-08-14.md",
@@ -26976,9 +26976,29 @@
       "source": "2026/2026-12-11.md",
       "anchor": "topic-013-reading-page-for-sd1-sd4",
       "start_line": 245,
-      "end_line": 254,
+      "end_line": 255,
       "title": "Topic 0.13: reading page for SD1-SD4",
-      "entry_sha256": "f0378362da8dd938db0f7f76396d2c19c0c9cc052496d21ca51e715e3c3c95e9",
+      "entry_sha256": "ce1f621df9f1f7cf2658bea567604d8c43435eac4ae7ee2c750beb17660f42c9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#core-author-decision-the-universes-information-counts-sigma",
+      "source": "2026/2026-12-11.md",
+      "anchor": "core-author-decision-the-universes-information-counts-sigma",
+      "start_line": 256,
+      "end_line": 265,
+      "title": "Core: author decision, the universe's information counts Sigma",
+      "entry_sha256": "e27081151fe2924ce15a4b90df5855a1928e2725d7e291a7c98c5e08a20558d8",
       "stream": "research",
       "areas": [
         "research-core"

@@ -1,3 +1,8 @@
+## 2026-12-11 - Author answer: the universe's information counts Sigma, not I
+
+- Author in chat: "Count Σ". Recorded in core/AUTHOR_PROPOSITION.md section 4 and the SD1-SD4 reading page.
+- Consequence (AI, words only): the trace is all entropy produced, unbounded and never lost; readable I is a capped subset; trace is not capital (TR1's T·D is only its potential part). No new claim.
+
 ## 2026-12-11 - Reading page: SD1-SD4 together (no new numbers)
 
 - Author asked to read SD1-SD4 together. Page `Doc/READING_SD1_SD4_2026-12-11.md` in plain Thai: Sigma = I + D matches the author's three phrases; I is capped by the system's own entropy, Sigma is not.
