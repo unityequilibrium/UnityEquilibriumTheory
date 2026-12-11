@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-11 - SC2: layer-3 supply S is a chain whose top the action sets
+
+- Author accepted the frame in chat ("ได้ ทำต่อแบบนี้"): S = top from the action times shares set by position and history.
+- Chain S_n = P0 prod f_k eta_k, books close exactly; top = hydrogen left by weak freeze-out under the GR-limit H: Y 0.250, fuel >= 0.53% of rest mass.
+- Faster expansion leaves less fuel (dY/dln H 0.17, matches the field's 0.013 per dN_eff); the guess "S = 0 at both H extremes" is not borne out.
+- C_SC2_SUPPLY_CHAIN -> L1; counts 206 (L1 166). Not UET-distinct (BBN + trophic bookkeeping). Next: shares f_k for a real chain (Sun -> Earth -> leaf).
+
 ## 2026-12-11 - T053 PASS: two clocks give one psi drift in route B
 
 - Author approved T053 in chat ("Approve T053"); one run (bcd0ceec2), result R_T053_ROUTE_B_CLOCKS.

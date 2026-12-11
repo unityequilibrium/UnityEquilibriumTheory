@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 104,
-    "entries": 1303,
+    "entries": 1304,
     "by_stream": {
       "book-history": 94,
       "operations": 158,
-      "research": 1050,
+      "research": 1051,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,8 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "73af845c39983d044f8da3a3dd595aa6da34da1767f6d81f9f356584e0047dac",
-      "entries": 2
+      "sha256": "86c16d61d3bbbed616bb7da8851406b83a199083cdc76a00f1677cbc4dc51f71",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -26556,12 +26556,32 @@
       "source": "2026/2026-12-11.md",
       "anchor": "core-t053-raised-to-l2",
       "start_line": 14,
-      "end_line": 23,
+      "end_line": 24,
       "title": "Core: T053 raised to L2",
-      "entry_sha256": "8043364df21db15f2fa5ce6409ca690219a357fc88dcb08d32106f2f60d4cde8",
+      "entry_sha256": "60e3f9328bef9a2ebea8e06045be0ec85a41c3bb7488a1864c5c55ef4f6e0155",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#core-sc2-layer-3-supply-as-a-chain",
+      "source": "2026/2026-12-11.md",
+      "anchor": "core-sc2-layer-3-supply-as-a-chain",
+      "start_line": 25,
+      "end_line": 34,
+      "title": "Core: SC2 layer-3 supply as a chain",
+      "entry_sha256": "dfcc4932b9e7cac4973aa04452b72afc2abf1a2cd034cc5478c7ccf464d0fe6a",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"

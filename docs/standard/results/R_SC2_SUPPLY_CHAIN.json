@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SC2_SUPPLY_CHAIN",
+  "claim_id": "C_SC2_SUPPLY_CHAIN",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "helium_share_Y",
+      "value": 0.2503,
+      "uncertainty": "g_star 10.75 and T_nu = T throughout, BBF weak-rate fit, sudden deuterium point; good to a few hundredths (measured about 0.245 [recall], not compared here)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "hydrogen_share",
+      "value": 0.7497,
+      "uncertainty": "1 - Y, same approximations",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "q_hydrogen_to_helium",
+      "value": 0.007119,
+      "uncertainty": "1 - m(4He)/(4 m(1H)), atomic masses [recall]",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "top_store_per_rest_mass",
+      "value": 0.005337,
+      "uncertainty": "lower bound: burning to helium only",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "T_freeze_sudden",
+      "value": 0.642,
+      "uncertainty": "weak rate = H estimate",
+      "unit": "MeV"
+    },
+    {
+      "name": "T_deuterium",
+      "value": 0.068,
+      "uncertainty": "Saha point with eta_B = 6.1e-10 [recall]",
+      "unit": "MeV"
+    },
+    {
+      "name": "dY_dln_h",
+      "value": 0.172,
+      "uncertainty": "matches the field's dY = 0.013 dN_eff [recall] within 15% (test)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "dln_top_dln_h",
+      "value": -0.229,
+      "uncertainty": "faster expansion leaves less fuel",
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_supply_chain.py",
+    "commit": "22ec1221e"
+  },
+  "artifacts": [],
+  "date": "2026-12-11",
+  "note": "Wave SC2, layer 3 supply. Frame accepted by the author in chat 2026-12-11 ('ได้ ทำต่อแบบนี้'): S is a chain whose top the action sets and whose shares depend on position and history. Chain: S_n = P0 prod f_k eta_k with the energy books closing exactly; an inner level gets less than the outer one. Top: hydrogen left by weak freeze-out, H from the parent action's GR limit (h = F(psi)^-1/2 scales it), weak rates from route B as given. Not fixed by the action: the shares f_k and eta_B. Approximations in the module docstring. Nearest known theory: standard BBN plus trophic energy bookkeeping (Lindeman 1942). Not UET-distinct. The words-first guess that S vanishes at both extremes of H is not borne out by this model: slower expansion leaves more hydrogen, not less; the low-H end needs nuclear (pp) freeze-out, which is not computed."
+}
