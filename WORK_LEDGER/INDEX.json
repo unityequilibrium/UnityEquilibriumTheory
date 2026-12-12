@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1352,
+    "entries": 1353,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1096,
+      "research": 1097,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "ebed987ebb2ed61111f64ffcd35da613c6823eeb0aa1750129b520d6c24891de",
-      "entries": 9
+      "sha256": "e0e46f79b92c0ab33e260af11253435ddc3a5004a9ae309071a19b6103114c17",
+      "entries": 10
     },
     {
       "path": "2026-08-14.md",
@@ -27541,9 +27541,29 @@
       "source": "2026/2026-12-12.md",
       "anchor": "core-muon-threshold-for-the-growth-of-a-frozen-psi",
       "start_line": 91,
-      "end_line": 100,
+      "end_line": 101,
       "title": "Core: muon threshold for the growth of a frozen psi",
-      "entry_sha256": "e8d7c78307330d5e5de52a91b21180b986f428efbe0e2b081480a192ce46bc1c",
+      "entry_sha256": "30bf529fae6cb9da428cf70e7d45a491fa840e5f2aa27ca75bfee61f998d7f69",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-where-matter-can-make-psi-unstable-today-addendum-5",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-where-matter-can-make-psi-unstable-today-addendum-5",
+      "start_line": 102,
+      "end_line": 111,
+      "title": "Core: where matter can make psi unstable today (addendum 5)",
+      "entry_sha256": "485eb903ff92f4d0cfe12f9cadf4f5d0fcf1d3a9f1b57bc9877a74dd2ba8103d",
       "stream": "research",
       "areas": [
         "research-core"

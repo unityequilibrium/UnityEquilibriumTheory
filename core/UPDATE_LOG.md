@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-12 Addendum 5: matter makes psi unstable only in neutron stars at xi_c of order 1 (no claim)
+- Square-well onset sqrt(xi_c kappa rho) R > pi/2: xi_c needed is 1.8 (neutron star; DEF scalarization gives 2.17), 2.7e3 (white dwarf), 1.9e5 (Sun), 5.9e8 (Earth), 3e6 (halo, where m^2 also wins).
+- So 0 < xi_c <~ 2 costs only the early growth G (about x2 at xi_c 1), not a fine-tuning; both signs stay open for dark-matter psi at |xi_c| <~ 2.
+- Threshold line closed (QCD and heavier steps only rescale psi_i). Not UET-distinct. Arithmetic only, round densities [recall].
+
 ## 2026-12-12 Addendum 4: muon threshold doubles the growth of a frozen psi for xi_c > 0 (no claim)
 - Ideal gases from 150 MeV to 5 keV, neutrinos free below 2 MeV: muon trace share peaks at 0.054 (T 40 MeV; 0.084 with a crude pion gas).
 - Total growth at xi_c = 1: x1.61 (e+e-), x2.04 (+muons), x2.33 (+pions); growth x10 needs xi_c 6.9, 3.9, 3.2. Higher thresholds not included, so these are lower bounds.

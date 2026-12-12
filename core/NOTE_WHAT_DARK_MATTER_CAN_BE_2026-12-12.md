@@ -185,3 +185,36 @@ Code: `plasma_species` in `core/03_lanes/scalar_tensor/uet_xi_sign.py`; 8 physic
   - The QCD trace anomaly needs lattice data, which counts as data, so ask before using it.
 - **Route (A) at ξ_c ≈ 1** still only rescales the unobserved ψ_i, now by about 2. ξ_c < 0 stays the clean, stable branch.
 - **Not UET-distinct.**
+
+## Addendum 5 (2026-12-12): where can matter make ψ unstable today? (words plus arithmetic)
+
+### Question
+Addendum 3 left one point open: does the "extremely fine-tuned" warning of 2006.04820 for the tachyonic branch already apply at ξ_c ≈ 1?
+
+### Physics in words
+- With ξ_c > 0, matter lowers ψ's mass: m_eff² = m² − ξ_c κ(ρ − 3p).
+- A negative m_eff² inside a body is not enough on its own. The unstable mode must fit inside the body.
+- For a uniform ball of radius R this is the 3D square well. A growing mode exists when √(ξ_c κρ) R > π/2 and |m_eff²| > 0. This is a Newtonian estimate: no redshift, uniform density, and p neglected (AI choice).
+- So the measure is the **compactness κρR²**. ξ_c must exceed (π/2)²/(κρR²).
+- Outside bodies, in the cosmic background after ψ starts oscillating (H < m), m² beats ξ_c κρ ≈ 3ξ_c H² for ξ_c of order 1. So only the frozen era of addenda 3 and 4 matters there.
+
+### Numbers (κ = 8πG/c²; densities are round values [recall])
+
+| Body | ρ (kg/m³) | R (m) | κρR² | ξ_c needed for an unstable mode |
+|---|---|---|---|---|
+| Neutron star | 5×10¹⁷ | 1.2×10⁴ | 1.34 | **1.8** |
+| White dwarf | 10⁹ | 7×10⁶ | 9×10⁻⁴ | 2.7×10³ |
+| Sun (mean) | 1408 | 7.0×10⁸ | 1.3×10⁻⁵ | 1.9×10⁵ |
+| Earth (mean) | 5514 | 6.4×10⁶ | 4.2×10⁻⁹ | 5.9×10⁸ |
+| Galaxy halo (local DM, 8 kpc) | 7×10⁻²² | 2.5×10²⁰ | 8×10⁻⁷ | 3×10⁶; and m² ≫ ξ_c κρ there (2.6×10⁻³¹ against 1.3×10⁻⁴⁷ m⁻² at m = 10⁻²² eV) |
+
+- **Second route:** the neutron-star value 1.8 is close to the field's threshold for spontaneous scalarization, β₀ < −4.35, which is ξ_c > 2.17 through β₀ = −2ξ_c (DEF). The crude estimate is 15% low, as expected without GR.
+
+### What it means (AI reading)
+- At ξ_c ≈ 1, no body in nature carries an unstable ψ mode. Neutron stars start near ξ_c ≈ 2, the DEF scalarization range. Part of that range (2.0–2.4) is the window T001 already excludes for a light ψ.
+- So for 0 < ξ_c ≲ 2 the tachyonic branch costs only the early-universe growth G of addenda 3 and 4 (about ×2 at ξ_c = 1). That growth rescales the unseen ψ_i; it is not a fine-tuning. The "extremely fine-tuned" case of 2006.04820 corresponds here to large ξ_c, where G runs to 10²–10⁵ (ξ_c 12–100).
+- **Both signs of ξ_c stay open for dark-matter ψ at |ξ_c| ≲ 2.** The action does not fix the sign. It stays a research question, and the data that could decide it are neutron-star scalarization (ξ_c > 0) and BBN (ξ_c < 0).
+- **Not UET-distinct:** this is DEF scalarization and the standard square-well onset.
+
+### The threshold line stops here (AI choice)
+The QCD crossover and the heavier thresholds can only add growth for ξ_c > 0, and the QCD part needs lattice data. Growth only rescales ψ_i, so these steps cannot change the conclusion above. The line is closed until a question needs the exact G.
