@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-12 Sandbox: matter-driven psi is invisible after MICROSCOPE (no claim)
+- Question: how far does a potential-free psi move if matter alone drives it, with the coupling at T051's bound (alpha 1.4e-11, beta_s 8.8e-6)?
+- Klein-Gordon in LambdaCDM [recall values]: Delta ln s BBN to today <= 1.0e-9, last 1.8 Gyr <= 8.9e-12, today <= 4.3e-21 per yr; at least 1e7, 570 and 2.9e4 times below BBN, Oklo and T053.
+- Reading: with matter-only driving, MICROSCOPE is the limiting measurement; any detected drift needs psi's own potential. Not UET-distinct (dilaton runaway class). Note core/NOTE_MATTER_DRIVEN_PSI_2026-12-12.md.
+
 ## 2026-12-11 Theory Card amendment: every mass scale carries s(psi)
 - Author in chat: "Yes, carries psi" (M_R, topic 0.7; Higgs vev, topic 0.6), then "Amend card".
 - UET-PARENT-MATTER-B now names the Higgs vev (W, Z, H masses; G_F as s^-2) and M_R as carrying s(psi); route B = varying-Higgs-vev class with the strong coupling fixed high.

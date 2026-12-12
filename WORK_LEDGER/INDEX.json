@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1344,
+    "entries": 1345,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1088,
+      "research": 1089,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "a1fe212c30fbce56a4a6624a9dbd4fcb125edea563bf7c005500a25a2a83df43",
-      "entries": 1
+      "sha256": "49b3ab58c4fb76ee07fd28dffb09a357c902a7071457a92d079812371da74521",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -27381,9 +27381,29 @@
       "source": "2026/2026-12-12.md",
       "anchor": "topic-017-route-b-is-silent-on-the-mass-hierarchy-and-on-koide",
       "start_line": 3,
-      "end_line": 12,
+      "end_line": 13,
       "title": "Topic 0.17: route B is silent on the mass hierarchy and on Koide",
-      "entry_sha256": "fc6f825724b228017e37968fe91662c164a9b78416e5d2528eec983ef62ed011",
+      "entry_sha256": "7d8907adc23791957280b8d5e83cffb5f9582494aee2a52379028a78f5cdaa63",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-matter-driven-psi-is-invisible-after-microscope",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-matter-driven-psi-is-invisible-after-microscope",
+      "start_line": 14,
+      "end_line": 23,
+      "title": "Core: matter-driven psi is invisible after MICROSCOPE",
+      "entry_sha256": "cc106a3296593f7b3ec1a994d078225d80aa5ca925f808710e33e137e0df7471",
       "stream": "research",
       "areas": [
         "research-core"
