@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1364,
+    "entries": 1365,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1108,
+      "research": 1109,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "c25d09f106004f435cfe80090c7768d7e6a2a2e9438911288c0e4e637451baf4",
-      "entries": 21
+      "sha256": "d866bfb6ad1ac318e998706369a88e2cb0ef12d8a3a919d9f1a2ee1c182bc246",
+      "entries": 22
     },
     {
       "path": "2026-08-14.md",
@@ -27781,9 +27781,29 @@
       "source": "2026/2026-12-12.md",
       "anchor": "core-neutron-star-scalarization-bounds-read-combined-xi_c-window",
       "start_line": 223,
-      "end_line": 232,
+      "end_line": 233,
       "title": "Core: neutron-star scalarization bounds read; combined xi_c window",
-      "entry_sha256": "6f1c4e1924eabf25465ddb26cdd835d324432eaa16ec82296ecc25d3172b34f7",
+      "entry_sha256": "ad696cd09c727bf54658be129e70d56bafa281245e1ae64d00eb9e4b9c9c3843",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#topic-03-route-b-hubble-channels-note",
+      "source": "2026/2026-12-12.md",
+      "anchor": "topic-03-route-b-hubble-channels-note",
+      "start_line": 234,
+      "end_line": 243,
+      "title": "Topic 0.3: route-B Hubble channels note",
+      "entry_sha256": "676c04da77ab339599ffa880eb7498f8b2b622a7ba3c4542b3a041a585d3f925",
       "stream": "research",
       "areas": [
         "research-core"
