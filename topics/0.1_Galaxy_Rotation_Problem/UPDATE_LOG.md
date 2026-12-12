@@ -1,5 +1,10 @@
 # Update log: topic 0.1 (Research Standard v2)
 
+## 2026-12-12 Field map: ultralight dilaton-like scalar dark matter (no claim)
+- For route (A) "dark matter = oscillating psi": the field uses five free DD charges; clocks bound d_e (Yb+ E3/E2, BACON) and d_me - d_g (cavities, masers); BBN and MICROSCOPE are strongest for universal couplings (2006.04820).
+- Route B fixes the ratios d_me = d_s, d_g = (2/9) d_s, d_e = 0.011 d_s; unlike strictly universal coupling, clock ratios move, with optical-vs-microwave about 10 times optical-vs-optical (AI, from T053 responses).
+- Null data give one combined bound on d_s(m); a future detection in one clock type would fix the other (possible blind prediction). Doc/LITERATURE_MAP_DILATON_DARK_MATTER_2026-12-12.md.
+
 ## 2026-11-30 — Field map of galaxy rotation
 ทำ: แผนที่สาขา (Doc/LITERATURE_MAP_GALAXY_ROTATION_2026-11-30.md) จากบทคัดย่อ; ตรวจไฟล์ข้อมูลเดิม
 ผล: แรง portal ของ Card v1 เล็กเกินตาม T016; ψ แบบ FDM แยกจาก CDM ด้วย SPARC ไม่ได้; ใกล้โจทย์ผู้เขียนสุดคือ Verlinde ซึ่งผลทดสอบยังขัดกัน; ไฟล์ SPARC เดิมไม่ใช่ค่าจริง

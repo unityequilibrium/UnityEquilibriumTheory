@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1346,
+    "entries": 1347,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1090,
+      "research": 1091,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "5f2a288d5c57b259f90c9c98f0b4667ac6eac87b5e4485989d3ab043ff9b1236",
-      "entries": 3
+      "sha256": "3db4ec9e06b4eb9e2e31bb5e1efde819d6dd4780d26280724d5c3d6740b88609",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -27421,9 +27421,29 @@
       "source": "2026/2026-12-12.md",
       "anchor": "core-what-the-parent-action-allows-dark-matter-to-be",
       "start_line": 25,
-      "end_line": 34,
+      "end_line": 35,
       "title": "Core: what the parent action allows dark matter to be",
-      "entry_sha256": "198c44760ef3f49408a61b338d5ebb0f93a5beed0ba33886ea46cd06aae283d6",
+      "entry_sha256": "3c20772305d32cbdffa08028ff2efedda8bc48b1452a5162e6be37a1c2fc328d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#topic-01-field-map-of-ultralight-dilaton-like-dark-matter",
+      "source": "2026/2026-12-12.md",
+      "anchor": "topic-01-field-map-of-ultralight-dilaton-like-dark-matter",
+      "start_line": 36,
+      "end_line": 45,
+      "title": "Topic 0.1: field map of ultralight dilaton-like dark matter",
+      "entry_sha256": "1a9067ec3bde8ae2f17975e61bee1a352e7ec1cbb7a513132b3afac63c1e28ed",
       "stream": "research",
       "areas": [
         "research-core"

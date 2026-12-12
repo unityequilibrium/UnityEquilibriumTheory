@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1090. Counts describe records, not accomplishments.
+Indexed entries: 1091. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-12 | [Topic 0.1: field map of ultralight dilaton-like dark matter](2026/2026-12-12.md#topic-01-field-map-of-ultralight-dilaton-like-dark-matter) (L36) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Core: what the parent action allows dark matter to be](2026/2026-12-12.md#core-what-the-parent-action-allows-dark-matter-to-be) (L25) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Core: matter-driven psi is invisible after MICROSCOPE](2026/2026-12-12.md#core-matter-driven-psi-is-invisible-after-microscope) (L14) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Topic 0.17: route B is silent on the mass hierarchy and on Koide](2026/2026-12-12.md#topic-017-route-b-is-silent-on-the-mass-hierarchy-and-on-koide) (L3) | research-core | explicit_stream_and_area |
