@@ -461,3 +461,42 @@ The BBN window on ξ_c for ψ as all of the dark matter (2σ band of Alvey et al
   - At deuterium time ψ is moving fast and the rate term matters more. The edge stays near −2.3 to −2.4.
 - **Agreement with the field:** the text of 2006.04820 says that including the induced mass "strengthens" its bound at m ≲ 10⁻²² eV and weakens it at m ≳ 10⁻¹⁸ eV. BG2 agrees in direction at the low masses. Their numbers are only in figures, which were not read, so agreement in size is not checked.
 - **Window for ψ as all of the dark matter:** still about −2.0 ≤ ξ_c ≲ +2.0. The sign of ξ_c is still undecided. Not UET-distinct.
+
+## Addendum 13 (2026-12-13): the masses the field allows, mass term and e⁺e⁻ kick together (BG3)
+
+Code: `core/03_lanes/scalar_tensor/uet_bbn_g_massive.py`; 10 physics tests pass:
+- H from the plasma's w against Friedmann with directly summed ρ (60 MeV to 20 keV) and against BG1's background
+- the ξ_c = 0 limit (BG1's ψ_i)
+- the light-mass limit (BG2 at 10⁻²³ eV)
+- independence from the hand-over temperature
+- grid convergence
+
+### Why
+- BG2 stops at 10⁻²¹ eV. Above that mass, ψ starts oscillating while the pairs are still annihilating.
+- The field's lower limit for ψ as all of the dark matter is near 2×10⁻²⁰ eV (Lyman-α, Rogers & Peiris 2021 [recall]). So the masses that matter are exactly the ones BG2 did not reach.
+- BG3 solves the mass term and the kick in one equation from 150 MeV to 2 keV. It then hands over to BG1's background to compute the dark-matter amount.
+
+### Numbers
+- Setup: BBN at 0.67 MeV, rate term of 2006.04820 eq. 54 included, 2σ band as before.
+
+| m (eV) | 10⁻²² | 10⁻²¹ | 10⁻²⁰ | 2×10⁻²⁰ | 10⁻¹⁹ | 2×10⁻¹⁹ | 3×10⁻¹⁹ | 10⁻¹⁸ |
+|---|---|---|---|---|---|---|---|---|
+| negative edge of ξ_c | −1.60 | −1.97 | −2.26 | −2.34 | −2.58 | −2.85 | ≈ −14 | ≈ −31 |
+
+- Checks against the earlier solves:
+  - At 10⁻²² eV BG3 agrees with BG2 (−1.59). The two differ by 0.3% in s, because m/H is already 0.1 at 2 keV.
+  - At ξ_c = 0, ψ_pre matches BG1 to 2×10⁻⁴.
+- Between 2×10⁻¹⁹ and 3×10⁻¹⁹ eV the edge jumps:
+  - The mass term at onset damps the node of ψ near ξ_c ≈ −2.3.
+  - So s stays inside the band (for example −0.026 at ξ_c = −3 at 3×10⁻¹⁹ eV) until |ξ_c| is past 12.
+  - The integer values beyond the jump are coarse (step 1, AI choice).
+
+### Agreement with the field (text only)
+- The text of 2006.04820 says the induced mass "strengthens" the bound at m ≲ 10⁻²² eV, weakens it "by up to two orders of magnitude" at m ≳ 10⁻¹⁸ eV, and shows "non-trivial features" in between.
+- BG3 has the same three regimes. Sizes are not checked, because their figure was not read.
+
+### Window for ψ as all of the dark matter (AI reading)
+- From 2×10⁻²⁰ to 2×10⁻¹⁹ eV: about −2.3 to −2.9 (BBN) up to about +2.0 (neutron stars, addendum 10). That is still |ξ_c| ≲ 3 on both sides.
+- From 3×10⁻¹⁹ eV up: BBN weakens to |ξ_c| ≳ 12–30 on the negative side. There the stable branch is bounded only weakly.
+- The positive side stays capped by the neutron stars (about +2.0, for m ≤ 2.5×10⁻¹⁸ eV).
+- The sign of ξ_c is still not decided. Not UET-distinct.

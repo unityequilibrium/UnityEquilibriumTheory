@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1368,
+    "entries": 1369,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1112,
+      "research": 1113,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "7afb074f4d6a30226c1e839471f3b0a98b6fdd6bfe71b5c56b1906e4fcf4e5ed",
-      "entries": 3
+      "sha256": "dd88caf78f012f53cf82669b7fe2b84073d20eee33a3da20ddb7e7e6b7737cce",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -27866,9 +27866,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "core-bg2-rate-term-from-200604820-eq-54-addendum-12b",
       "start_line": 24,
-      "end_line": 32,
+      "end_line": 33,
       "title": "Core: BG2 rate term from 2006.04820 eq. 54 (addendum 12b)",
-      "entry_sha256": "17f800e912c817c21ff8087e95e8a2e28d1f0fb97161389ce5a6791634f7cb8a",
+      "entry_sha256": "893f01ec0b5580b6424270d2846cba7ba90c2aa3a6ad1656b1038349366f6c8d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#core-bg3-bbn-window-on-xi_c-at-the-field-allowed-dark-matter-masses-addendum-13",
+      "source": "2026/2026-12-13.md",
+      "anchor": "core-bg3-bbn-window-on-xi_c-at-the-field-allowed-dark-matter-masses-addendum-13",
+      "start_line": 34,
+      "end_line": 42,
+      "title": "Core: BG3, BBN window on xi_c at the field-allowed dark-matter masses (addendum 13)",
+      "entry_sha256": "e6da732c5d2440c6aabab073c1deb6a322838578e7049ea81af9732949df16d0",
       "stream": "research",
       "areas": [
         "research-core"

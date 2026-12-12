@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-13 BG3: field-allowed masses, mass term and e+e- kick together (no card)
+- One solve from 150 MeV with (m/H)^2 and 3 xi_c Sigma, hand-over to BG1 at 2 keV; 10 physics tests (H two routes, BG1 and BG2 limits, hand-over, grid).
+- Negative BBN edge: -2.26 (1e-20 eV), -2.34 (2e-20), -2.58 (1e-19), -2.85 (2e-19); jumps past -12 at 3e-19 (about -14) and 1e-18 (about -31) as the mass term damps the psi node.
+- Same three regimes as 2006.04820's text (sizes unchecked). All-DM window 2e-20..2e-19 eV: about -2.5 to +2.0; sign undecided. Note addendum 13. Not UET-distinct.
+
 ## 2026-12-13 BG2 rate term: 2006.04820 eq. 54 included (no card)
 - The field feeds BBN 6 M^2 H^2 alpha (1 + d ln alpha/d ln a); BG2 now carries the psi-motion term c (1 + 2 psi_N/psi); 13 physics tests pass.
 - 0.67 MeV edge: -1.56 -> -1.59 (1e-22 eV), -1.92 -> -1.96 (1e-21 eV); 0.07 MeV edge -2.31, -2.44. BG2's window holds (about -2.0..+2.0 for all-DM psi).
