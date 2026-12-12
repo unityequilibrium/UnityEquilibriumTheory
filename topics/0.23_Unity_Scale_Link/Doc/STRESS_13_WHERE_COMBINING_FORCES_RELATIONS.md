@@ -113,3 +113,24 @@ UET derive ชั้น 2 และ 3 ออกมาจาก action เดี�
   - Only the seed (Λ) gives a fixed number that other fields leave free.
   - The next link in its chain is the T_rh it needs: (β, ξ) of Higgs–R² first, and then the Higgs self-coupling at the inflation scale, which the measured m_h and m_t fix.
   - Whether that region of the mixed model keeps the electroweak vacuum safe is a field question. It is unanswered in the papers read so far.
+
+## Addendum 2026-12-12: junction 12 followed up, and junction 13 (Claude, autonomous mode)
+
+**Junction 12, the chain followed (topic 0.26 note, addenda of 2026-12-12).**
+- The electroweak vacuum question above now has a partial answer from the field. No tree-level threshold rescue exists, and the RG window in ξ²/α keeps λ > 0 above m_σ (2008.01096).
+- The thermal stage passes: the bound is M_t < 174.7–175.2 GeV over the seed's T_rh band, against 172.57 GeV measured.
+- Preheating is open but not pressing: no lattice run with a running, metastable λ exists. By the order of scales the condensate is gone about 6 e-folds before the Higgs valley would reach m_σ.
+- No failure shown. Junction 12 stays as stated.
+
+**13. MICROSCOPE × recombination (electron mass).** In route B every fermion mass carries s(ψ) through one linear coupling β_s, and MICROSCOPE bounds it at β_s ≤ 8.8×10⁻⁶ (T051).
+- With V ≥ 0 the field moves at most √(6Ω) M per e-fold. So the electron mass can change by no more than |Δln m_e| ≤ 1.5×10⁻⁴ between z = 1090 and today, and m_e/m_p by no more than 1.0×10⁻⁴ (`core/03_lanes/scalar_tensor/uet_me_recombination.py`, ME1).
+- **Type:** value. A lab bound gives a number in cosmology that CMB + BAO fits leave free: they allow, and some prefer, a shift of about 1%.
+- **Testable:** yes, by the CMB fits' Δm_e/m_e. Current values:
+  - DESI DR2: +0.0101 ± 0.0046 (2504.09136).
+  - ACT DR6 + DESI DR2: +0.0081 ± 0.0046 (2508.09025).
+  - Planck NPIPE / HiLLiPoP: −0.0063 to −0.0095 (2508.19081).
+  - The data do not agree yet.
+- **Is the null a pass?** Yes. A null result does not discriminate: the field's ΛCDM also gives Δm_e = 0.
+- **What can fail:** a confirmed shift above 1.5×10⁻⁴ (in practice a > 3σ detection at the percent level) rules out route B as its source. The ξ_c coupling cannot stand in, because it is universal: it changes G, not m_e/m_p.
+- **Why it differs from 12:** junction 12 can FAIL on a number the theory gives (r). Junction 13 can only FAIL on a detection. A detection would also need a mechanism that is not route B (a quadratic coupling, 2405.10358). That would be a rescue: STANDARD §16.4 would then require a new L0 claim with a prediction of its own.
+- **Card:** none for now. A CONSTRAINT card is possible once a CMB m_e analysis is chosen in advance. The forecast is a consistency check only, because route B's prediction equals the ΛCDM null.

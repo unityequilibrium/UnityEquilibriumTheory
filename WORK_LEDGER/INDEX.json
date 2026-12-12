@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1360,
+    "entries": 1361,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1104,
+      "research": 1105,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "0c3fd96dd0b1213bd3a84e040f07d10ce81a7523546624c54e5c22e44d789a53",
-      "entries": 17
+      "sha256": "5f5d732b91945dad1133add6750c42d556f1bda1ccab4505ed908e9898e3c4ab",
+      "entries": 18
     },
     {
       "path": "2026-08-14.md",
@@ -27701,9 +27701,29 @@
       "source": "2026/2026-12-12.md",
       "anchor": "core-me1-route-b-electron-mass-at-recombination",
       "start_line": 179,
-      "end_line": 188,
+      "end_line": 189,
       "title": "Core ME1: route-B electron mass at recombination",
-      "entry_sha256": "521af01a3fc438d8e9e04ecfadf105787d416849507cbf5f0ee1b4825eda703b",
+      "entry_sha256": "5d48ce9cf0c9e71e51b4095911244c3c40e6b1df227d47e21862eb2c66faef3e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#topic-023-junction-13-added-to-stress_13",
+      "source": "2026/2026-12-12.md",
+      "anchor": "topic-023-junction-13-added-to-stress_13",
+      "start_line": 190,
+      "end_line": 199,
+      "title": "Topic 0.23: junction 13 added to STRESS_13",
+      "entry_sha256": "c248dbbbde005ab7b49e31c0229e8b03736fce6da8017174add2e899abd03bfb",
       "stream": "research",
       "areas": [
         "research-core"

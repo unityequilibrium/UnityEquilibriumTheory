@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1104. Counts describe records, not accomplishments.
+Indexed entries: 1105. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-12 | [Topic 0.23: junction 13 added to STRESS_13](2026/2026-12-12.md#topic-023-junction-13-added-to-stress_13) (L190) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Core ME1: route-B electron mass at recombination](2026/2026-12-12.md#core-me1-route-b-electron-mass-at-recombination) (L179) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Topic 0.26: preheating searched for junction 12](2026/2026-12-12.md#topic-026-preheating-searched-for-junction-12) (L168) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Topic 0.26: junction 12 narrowed, thermal vacuum stability passes](2026/2026-12-12.md#topic-026-junction-12-narrowed-thermal-vacuum-stability-passes) (L157) | research-core | explicit_stream_and_area |
