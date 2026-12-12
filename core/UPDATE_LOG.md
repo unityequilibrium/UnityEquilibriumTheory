@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-13 Dark-matter line: updated summary and a correction (no card)
+- Correction: "T046 (CMB + BAO)" in the 2026-12-12/13 ledger was a brief only (topic 0.3, never drafted; T046 is the 0.2 spin-pair card), for massless psi; dark-matter psi has G_rec = G0, so CMB + BAO cannot test its xi_c sign.
+- Halos: xi_c kappa rho / m^2 <= 3e-19 for |xi_c| <~ 3 at 2e-20..1e-19 eV; blind to the sign.
+- All-DM window: -2.3..-2.9 (BBN) to +2.0 (neutron stars) below 2e-19 eV; no handle within reach decides the sign. Note addendum 14. Not UET-distinct.
+
 ## 2026-12-13 BG3: field-allowed masses, mass term and e+e- kick together (no card)
 - One solve from 150 MeV with (m/H)^2 and 3 xi_c Sigma, hand-over to BG1 at 2 keV; 10 physics tests (H two routes, BG1 and BG2 limits, hand-over, grid).
 - Negative BBN edge: -2.26 (1e-20 eV), -2.34 (2e-20), -2.58 (1e-19), -2.85 (2e-19); jumps past -12 at 3e-19 (about -14) and 1e-18 (about -31) as the mass term damps the psi node.

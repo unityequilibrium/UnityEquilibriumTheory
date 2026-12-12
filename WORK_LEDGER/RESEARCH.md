@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1113. Counts describe records, not accomplishments.
+Indexed entries: 1114. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-13 | [Core: dark-matter line updated summary; correction of the "T046 (CMB + BAO)" next-step (addendum 14)](2026/2026-12-13.md#core-dark-matter-line-updated-summary-correction-of-the-t046-cmb--bao-next-step-addendum-14) (L44) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Core: BG3, BBN window on xi_c at the field-allowed dark-matter masses (addendum 13)](2026/2026-12-13.md#core-bg3-bbn-window-on-xi_c-at-the-field-allowed-dark-matter-masses-addendum-13) (L34) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Core: BG2 rate term from 2006.04820 eq. 54 (addendum 12b)](2026/2026-12-13.md#core-bg2-rate-term-from-200604820-eq-54-addendum-12b) (L24) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Core: BG2, the e+e- kick after BBN corrects the BBN window on xi_c (addendum 12)](2026/2026-12-13.md#core-bg2-the-ee--kick-after-bbn-corrects-the-bbn-window-on-xi_c-addendum-12) (L14) | research-core | explicit_stream_and_area |

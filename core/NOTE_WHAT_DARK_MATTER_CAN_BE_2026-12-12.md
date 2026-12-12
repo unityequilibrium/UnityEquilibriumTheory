@@ -500,3 +500,37 @@ Code: `core/03_lanes/scalar_tensor/uet_bbn_g_massive.py`; 10 physics tests pass:
 - From 3×10⁻¹⁹ eV up: BBN weakens to |ξ_c| ≳ 12–30 on the negative side. There the stable branch is bounded only weakly.
 - The positive side stays capped by the neutron stars (about +2.0, for m ≤ 2.5×10⁻¹⁸ eV).
 - The sign of ξ_c is still not decided. Not UET-distinct.
+
+## Addendum 14 (2026-12-13): updated closing summary of the dark-matter line, and a correction
+
+### Correction: there is no CMB + BAO card "T046" that could decide the sign
+- Ledger entries of 2026-12-12 and 2026-12-13 said the sign of ξ_c "needs T046 (CMB + BAO)". Two things in that are wrong:
+  - **The name.** The CMB + BAO question was a brief only: `topics/0.3_Cosmology_Hubble_Tension/Doc/PROPOSAL_T046_NEGATIVE_XI_CMB_BAO_2026-12-03.md`. It stopped at B1/B3, and no card was drafted. The number T046 was later used for the topic 0.2 card on the spin-pair nuclei (run 2026-12-07, INCONCLUSIVE).
+  - **The substance.** That brief is for a massless ψ (m = 0, QH3), and its own forecast is a few units of Δχ², below the difference threshold. For ψ as dark matter, the field oscillates long before recombination, so G_rec = G0 (topic 0.3 note). A CMB + BAO comparison would not test the sign of ξ_c for route (A) at all.
+- The earlier ledger entries are left as written; this addendum corrects them.
+
+### One more place checked: the sign in halos today (arithmetic)
+- In a halo, ψ gets m_eff² = m² − ξ_c κ ρ. With ρ from 0.4 GeV/cm³ (solar neighbourhood) to 100 GeV/cm³ (dense dwarf core) [recall], κρ/m² runs from 5×10⁻²³ to 3×10⁻¹⁹ for m = 2×10⁻²⁰ to 10⁻¹⁹ eV.
+- So with |ξ_c| ≲ 3, halos see the sign at the 10⁻¹⁸ level at most. They are blind to it.
+
+### Updated window for ψ as all of the dark matter (BG2, BG3, addenda 10–13)
+
+| m (eV) | lower edge (BBN, ⁴He time) | upper edge |
+|---|---|---|
+| 2×10⁻²⁰ (near the Lyman-α floor [recall]) | −2.34 | about +2.0 (neutron stars) |
+| 10⁻¹⁹ | −2.58 | about +2.0 |
+| 2×10⁻¹⁹ | −2.85 | about +2.0 |
+| 3×10⁻¹⁹ to 10⁻¹⁸ | about −14 to −31 | about +2.0 |
+
+- Pulsar timing (addendum 11) applies only below the masses allowed for all of the dark matter.
+- Clocks see only β_s, which T051 caps at 8.8×10⁻⁶.
+- The early-universe growth for ξ_c > 0 (addenda 3–4) only rescales an unobserved primordial ψ.
+
+### What this leaves (AI reading)
+- **Neither sign of ξ_c is excluded by any handle within reach** for ψ as all of the dark matter, inside |ξ_c| ≲ 2–3 below about 2×10⁻¹⁹ eV.
+- The remaining discriminators are not reachable now. Each would need data not yet in the repository, so ask first:
+  - figures of 2006.04820 (to check sizes);
+  - scalarized neutron-star bounds that include a ψ mass between 10⁻¹⁹ and 10⁻¹⁸ eV.
+- **Theory route that could settle it without data:** a law in the action that fixes ξ_c, or that relates it to something measured. None exists now. It is a research question, not one for the author.
+- **Author question still open:** whether route (A) should be the working choice at all.
+- Not UET-distinct.

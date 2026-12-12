@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1369,
+    "entries": 1370,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1113,
+      "research": 1114,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "dd88caf78f012f53cf82669b7fe2b84073d20eee33a3da20ddb7e7e6b7737cce",
-      "entries": 4
+      "sha256": "cb1ac18be467545dc050bd3fe398968289e262d7589e933c060e5f808ee4d405",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -27886,9 +27886,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "core-bg3-bbn-window-on-xi_c-at-the-field-allowed-dark-matter-masses-addendum-13",
       "start_line": 34,
-      "end_line": 42,
+      "end_line": 43,
       "title": "Core: BG3, BBN window on xi_c at the field-allowed dark-matter masses (addendum 13)",
-      "entry_sha256": "e6da732c5d2440c6aabab073c1deb6a322838578e7049ea81af9732949df16d0",
+      "entry_sha256": "537024e53e1f8af3761f78e1bbf5aa0f4d27ff9879a887770207f6869685a9c7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#core-dark-matter-line-updated-summary-correction-of-the-t046-cmb--bao-next-step-addendum-14",
+      "source": "2026/2026-12-13.md",
+      "anchor": "core-dark-matter-line-updated-summary-correction-of-the-t046-cmb--bao-next-step-addendum-14",
+      "start_line": 44,
+      "end_line": 52,
+      "title": "Core: dark-matter line updated summary; correction of the \"T046 (CMB + BAO)\" next-step (addendum 14)",
+      "entry_sha256": "0fd065c5bab8475a61b03631c8a955b5ec78c9d4399b11b597b9fa1149a52be2",
       "stream": "research",
       "areas": [
         "research-core"
