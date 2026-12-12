@@ -374,3 +374,31 @@ Every mechanism here is a known field model: dilaton dark matter, quadratic coup
 - So the sign of ξ_c is still not decided. What the data do say is that **a positive ξ_c, if it exists, sits below the onset of scalarization**. Addendum 5's open interval |ξ_c| ≲ 2 is exactly what survives on the positive side.
 - **What would decide the sign:** a negative ξ_c is limited only by BBN, so a tighter BBN G measurement (Y_p, D/H) or the CMB G_rec would be needed. Neither is in reach at |ξ_c| ≲ 2: |G_BBN/G₀ − 1| ≈ |ξ_c| ψ_i² ≈ 2 × 1.0×10⁻³ ≈ 0.2% at 10⁻²¹ eV, against today's ±5%.
 - Not UET-distinct. The closing summary stands. No card: T001 already holds the registered interval.
+
+## Addendum 11 (2026-12-13): pulsar-timing bounds on the quadratic coupling, set against BBN
+### What the field says (Smarra et al. 2024, EPTA DR2, 2405.01633; read as HTML text, figures not read)
+- **Model:** a universal conformal coupling, so the Jordan metric is A²(φ) g, with the DEF quadratic form A = exp(βφ²/2). The weak equivalence principle holds. The field oscillates and changes the neutron star's moment of inertia. Angular momentum is conserved, so the spin frequency is modulated at 2m (their Eq. 23).
+- **Their field normalization is the DEF one:** ρ = m² M_P² A². So β is the DEF β₀, and **β₀ = −2ξ_c** (C_UET_DEF_MAPPING; uet_xi_sign.beta0_def gives −2.000 at ξ_c = 1).
+- **Stated bounds** (95%, ρ = ρ_DM):
+  - β < 0: |β| ≲ 2.2 for 10⁻²⁴ ≲ m ≲ 10^−23.5 eV.
+  - Conclusion: "−2 ≲ β ≲ 20" in the low-mass range.
+  - At higher masses the bound is prior-dominated: the prior edge is 150, so the data say nothing there.
+- **Their own caveat:** the Khmelnitsky–Rubakov search with the same data already excludes ρ ≳ 0.3 ρ_DM for 10⁻²⁴–10^−23.7 eV, and ρ ≳ 0.7 ρ_DM up to 10^−23.4 eV. Masses below about 10⁻²¹–10⁻²² eV are also disfavoured as all of the dark matter.
+
+### Mapped to UET (AI reading; BBN window from BG1, 2σ)
+| m_ψ (eV) | BBN window on ξ_c | EPTA on ξ_c (β₀ = −2ξ_c) |
+|---|---|---|
+| 10⁻²⁴ | −1.57 to +2.10 | −10 to +1.0 (+1.1 from \|β\| ≲ 2.2) |
+| 10^−23.5 | −2.78 to +3.72 | the same |
+| 10⁻²³ | −4.93 to +6.60 | not quoted in the text |
+| 10⁻²² | −15.5 to +20.8 | prior-dominated |
+| 10⁻²¹ | −49 to +66 | prior-dominated |
+
+- **Where both apply,** pulsar timing caps the positive side at ξ_c ≲ 1. That is tighter than BBN (2.1–3.7) and below the scalarization edge of about 2.0 from addendum 10. BBN is still tighter on the negative side (−1.6 to −2.8, against −10).
+- **For ψ as all of the dark matter, the handle does not apply:**
+  - The masses where EPTA bounds β are the masses where the pure-gravity pulsar-timing signal already rules out ρ = ρ_DM.
+  - At the masses where ψ can be all of the dark matter (m ≳ 10⁻²¹ eV [recall]), the EPTA bound is set by the prior.
+  - So the combined window of addendum 10 is unchanged: BBN below, about +2.0 above (neutron stars).
+- **A light ψ that is only part of the dark matter** would face both bounds with ρ < ρ_DM. Those bounds are only in the paper's figures (ρ = 0.5 and 0.3 ρ_DM), which were not read. Its ψ_i would also be smaller (∝ √f), which widens the BBN window. Not worked out.
+- Not UET-distinct. The field already ties BBN and pulsar timing through one quadratic coupling (Sibiryakov et al.). This is the same model with Λ set by ξ_c.
+- **The pulsar-timing item of the closing summary is now read:** it gives nothing for an all-dark-matter ψ. Every gravity-side handle within reach (BBN G, neutron stars, pulsar timing) has now been read. Together they leave ξ_c between the BBN edge and about +2, with the sign undecided.

@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-13 Pulsar timing read: EPTA quadratic-coupling bounds against BBN (no card)
+- EPTA DR2 (2405.01633) bounds the DEF quadratic conformal coupling of ultralight dark matter: -2 <~ beta <~ 20 (|beta| <~ 2.2 at 1e-24..1e-23.5 eV) for rho = rho_DM; prior-dominated at higher masses. With beta0 = -2 xi_c: xi_c in -10..+1.0.
+- BG1 at the same masses: -1.57..2.10 (1e-24 eV), -2.78..3.72 (1e-23.5 eV); pulsar timing is tighter on the positive side, BBN on the negative side.
+- For psi as all dark matter the handle does not apply: those masses are already excluded by the pure-gravity PTA signal, and at m >~ 1e-21 eV the bound is prior-dominated. Addendum 10's window stands. Dark-matter note addendum 11. Not UET-distinct.
+
 ## 2026-12-12 Neutron-star side read: combined xi_c window for dark-matter psi (no card)
 - ZFKSW22 (2201.03771, T001's source) rule out scalarization "by extension in the whole parameter space of DEF gravity" for massless scalars; T001 registered only xi_c in [2.0, 2.4] (unchanged).
 - Read with BG1: for psi as all dark matter and m <= 2.5e-18 eV, xi_c sits between the BBN edge (-49 at 1e-21 eV, -155 at 1e-20) and about +2.0 (pulsars); one-sided window.

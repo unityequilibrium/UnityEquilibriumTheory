@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1109. Counts describe records, not accomplishments.
+Indexed entries: 1110. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-13 | [Core: pulsar-timing bounds on xi_c read against BBN (addendum 11)](2026/2026-12-13.md#core-pulsar-timing-bounds-on-xi_c-read-against-bbn-addendum-11) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Topic 0.3: route-B Hubble channels note](2026/2026-12-12.md#topic-03-route-b-hubble-channels-note) (L234) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Core: neutron-star scalarization bounds read; combined xi_c window](2026/2026-12-12.md#core-neutron-star-scalarization-bounds-read-combined-xi_c-window) (L223) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Core BG1: BBN shift of G with computed misalignment psi_i](2026/2026-12-12.md#core-bg1-bbn-shift-of-g-with-computed-misalignment-psi_i) (L212) | research-core | explicit_stream_and_area |

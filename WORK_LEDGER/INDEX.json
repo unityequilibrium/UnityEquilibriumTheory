@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 105,
-    "entries": 1365,
+    "sources": 106,
+    "entries": 1366,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1109,
+      "research": 1110,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -542,6 +542,11 @@
       "path": "2026/2026-12-12.md",
       "sha256": "d866bfb6ad1ac318e998706369a88e2cb0ef12d8a3a919d9f1a2ee1c182bc246",
       "entries": 22
+    },
+    {
+      "path": "2026/2026-12-13.md",
+      "sha256": "0cceb89fef679eefbd09ce9b8e79422f6b35e1d949aff3b59f64f07b223ded98",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -27814,6 +27819,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#core-pulsar-timing-bounds-on-xi_c-read-against-bbn-addendum-11",
+      "source": "2026/2026-12-13.md",
+      "anchor": "core-pulsar-timing-bounds-on-xi_c-read-against-bbn-addendum-11",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Core: pulsar-timing bounds on xi_c read against BBN (addendum 11)",
+      "entry_sha256": "5eaf715d01660ba5045f60e937d4692e9f9318138281e13b3a3986a9a34977b7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
       "legacy_root_path": false
     },
     {
