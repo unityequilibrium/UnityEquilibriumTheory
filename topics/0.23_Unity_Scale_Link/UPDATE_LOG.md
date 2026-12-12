@@ -1,5 +1,9 @@
 # Topic 0.23 update log
 
+## 2026-12-13 STRESS_13 junction 14 follow-up: merger dynamical scalarization does not reach the hidden branch
+- Palenzuela et al. 2014 (1310.4481, text): GR departures in binary neutron-star waveforms for beta~ <~ -4.0 (from about 800 Hz); with beta0 = -2 xi_c that is xi_c >~ 2.0 against the static onset 2.17.
+- So 0 < xi_c < 1.8 stays hidden from BBN, isolated stars and mergers: within route A a small positive xi_c is unfalsifiable by every handle read. A weakness of the AI's route choice, not a failure.
+
 ## 2026-12-13 STRESS_13 addendum: junction 14 (dark-matter psi x xi_c x BBN x neutron stars)
 - Relation-type: Omega_c fixes psi, xi_c moves G at BBN, the neutron-star onset caps xi_c > 0; window about -2.3..-2.9 to +2.0 at 2e-20..2e-19 eV (BG3).
 - New: for 0 < xi_c < 1.8 the BBN shift saturates at <= 9e-5 (the kick shrinks psi at BBN), so the positive branch hides from every handle read; the negative branch shows at 1% (xi_c ~ -2) and 0.07% (-1).

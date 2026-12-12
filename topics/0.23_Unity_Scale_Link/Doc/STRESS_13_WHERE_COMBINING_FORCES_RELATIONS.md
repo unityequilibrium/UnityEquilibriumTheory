@@ -164,3 +164,14 @@ UET derive ชั้น 2 และ 3 ออกมาจาก action เดี�
   - ψ self-scattering in clusters: 10⁻¹⁰⁵ cm²/g (SI1, topic 0.15).
   - Muon g-2: 3×10⁻⁵¹ (MG1, topic 0.8).
   - Halos: ξ_c κρ/m² ≤ 3×10⁻¹⁹.
+
+### Junction 14 follow-up (2026-12-13): can binary mergers see the hidden branch?
+- **Source:** Palenzuela, Barausse, Ponce & Lehner 2014 (1310.4481), text read (figures not).
+  - Neutron stars that do not scalarize alone can scalarize dynamically in a binary, once the binary's effective compactness reaches a threshold.
+  - The threshold rises as |β̃| falls.
+  - Clear departures from GR in the waveform appear "for β̃ ≲ −4.0". For β̃ = −4.0 they start near 800 Hz; for −4.2, near 600 Hz.
+- **Mapping:** this assumes their β̃ is DEF's β₀. Their isolated-star onset near −4.5 for their equation of state is consistent with that. Then β₀ = −2ξ_c (C_UET_DEF_MAPPING) puts dynamical scalarization at ξ_c ≳ 2.0, against the static onset at about 2.17.
+- **Reading (AI):** mergers lower the reach only slightly. The branch 0 < ξ_c < 1.8 stays hidden from BBN (shift ≤ 9×10⁻⁵), from isolated neutron stars, and from merger waveforms.
+  - Within route (A), a positive ξ_c below about 2 is currently unfalsifiable by any handle read.
+  - That is a weakness of route (A) as a scientific choice, not a failure.
+  - Not UET-distinct.

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1374,
+    "entries": 1375,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1118,
+      "research": 1119,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "8c1c4be2fbf91693c4962ec4c25096f1adc3adc4ef8c5b0f9ad8a43f3ff8e212",
-      "entries": 9
+      "sha256": "ea6d3dbd3a8403d0381e098d75f4288fec234d79b58e5dbad94ab80849958353",
+      "entries": 10
     },
     {
       "path": "2026-08-14.md",
@@ -27986,9 +27986,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "topic-023-stress_13-junction-14-dark-matter-psi-with-xi_c-at-bbn-and-neutron-stars",
       "start_line": 84,
-      "end_line": 92,
+      "end_line": 93,
       "title": "Topic 0.23: STRESS_13 junction 14, dark-matter psi with xi_c at BBN and neutron stars",
-      "entry_sha256": "315b7948be69c2dda37533db9d3d5af86efebe1b82541cef801f291ed9df3392",
+      "entry_sha256": "b96dde2a3323486d576a164a5530fd08371e851c5c5765cdd62ca0dafdea1e28",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-023-junction-14-follow-up-binary-merger-dynamical-scalarization-13104481",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-023-junction-14-follow-up-binary-merger-dynamical-scalarization-13104481",
+      "start_line": 94,
+      "end_line": 102,
+      "title": "Topic 0.23: junction 14 follow-up, binary-merger dynamical scalarization (1310.4481)",
+      "entry_sha256": "210d7a84a05eafe9bb271b9859ad0d5c90fd9b39582a4763b357728db55e8f05",
       "stream": "research",
       "areas": [
         "research-core"
