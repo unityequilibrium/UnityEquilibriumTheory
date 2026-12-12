@@ -77,3 +77,16 @@ def test_cumulative_route_agrees_with_ode_at_small_xi(hist):
     pick = np.linspace(1000, 100000, 20).astype(int)
     got = sol.sol(fine[pick])[0] - 1.0
     assert np.allclose(got, approx[pick], rtol=2e-3, atol=1e-15)
+
+
+@pytest.mark.parametrize("xi", [-2.0, -0.7, 1.0])
+def test_rate_factor_equals_c_times_log_derivative(hist, xi):
+    """Independent route for the 2006.04820 eq. 54 factor: c (1 + d ln psi^2 / d ln a) with the derivative taken by a
+    central finite difference of the dense solution equals the closed form (g^2 + 2 g g_N) / g_inf^2."""
+    sol = b2.kick(xi, hist)
+    n_b = b2.n_at_t(hist, b2.T_WEAK)
+    h = 1e-4
+    lp, lm = (np.log(sol.sol(n_b + d)[0] ** 2) for d in (h, -h))
+    c = b2.bbn_factor(xi, b2.T_WEAK, hist)
+    assert b2.rate_factor(xi, b2.T_WEAK, hist) == pytest.approx(c * (1.0 + (lp - lm) / (2 * h)), rel=1e-6)
+    assert b2.rate_factor(0.0, b2.T_WEAK, hist) == pytest.approx(1.0, abs=1e-12)

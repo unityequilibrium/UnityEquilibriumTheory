@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-13 BG2 rate term: 2006.04820 eq. 54 included (no card)
+- The field feeds BBN 6 M^2 H^2 alpha (1 + d ln alpha/d ln a); BG2 now carries the psi-motion term c (1 + 2 psi_N/psi); 13 physics tests pass.
+- 0.67 MeV edge: -1.56 -> -1.59 (1e-22 eV), -1.92 -> -1.96 (1e-21 eV); 0.07 MeV edge -2.31, -2.44. BG2's window holds (about -2.0..+2.0 for all-DM psi).
+- Field text: induced mass strengthens its bound at m <~ 1e-22 eV (same direction); its numbers are in figures, not read. Note addendum 12b. Not UET-distinct.
+
 ## 2026-12-13 BG2: e+e- kick after BBN corrects BG1's window (no card)
 - BG1 took psi at BBN = psi_i; e+e- annihilation after BBN kicks psi through xi_c R psi (2006.04820 includes this, BG1 did not). c = (psi_BBN/psi_i)^2 = 33.0 at xi_c = -2, 3.58 at -1, 0.39 at +1 (0.67 MeV).
 - Negative BBN edge: -15.5 -> -1.56 (1e-22 eV), -49.1 -> -1.92 (1e-21 eV); nearly mass-independent (psi node near -2.3). Positive side widens past +80; neutron stars (+2.0) stay tighter.

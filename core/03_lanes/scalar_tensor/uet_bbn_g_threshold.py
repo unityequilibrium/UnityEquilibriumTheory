@@ -34,6 +34,10 @@ at 1e-21 eV; it hardly depends on m, because psi passes through zero after BBN n
 further out (near -5.4 and -31.8) need psi at a node during BBN: fine-tuned. The positive side widens past +80 at
 0.67 MeV, so neutron stars (about +2.0) and pulsar timing stay the tighter handles there. BG1's statement that BBN
 reproduces 2006.04820's |xi_c| ~ 12 at 1e-22 eV rested on a recalled number and on omitting this kick.
+Rate term (added 2026-12-13): 2006.04820 eq. 54 feeds BBN the Jordan-frame dark density 6 M^2 H^2 alpha (1 + d ln alpha
+/ d ln a); the derivative is the psi motion. With it the 0.67 MeV edge moves only from -1.56 to -1.59 (1e-22 eV) and
+-1.92 to -1.96 (1e-21 eV); at 0.07 MeV it moves to -2.31 and -2.44. The field states (text) that including the induced
+mass strengthens its bound at m <~ 1e-22 eV; its numbers are in figures not read.
 What the action does not fix: xi_c, m_psi and psi_i (route A is an AI working choice, not the author's).
 """
 
@@ -93,19 +97,34 @@ def bbn_factor(xi_c, t_bbn=T_WEAK, hist=None, t_stop=0.005):
 
 @functools.lru_cache(maxsize=None)
 def factors_default(xi_c):
-    """(c at T_WEAK, c at T_DEUTERIUM) on the default history, cached (c does not depend on m_psi)."""
+    """(c_weak, c_D, cd_weak, cd_D) on the default history, cached (none depends on m_psi). c = (psi/psi_i)^2;
+    cd = c (1 + d ln psi^2 / d ln a) = (g^2 + 2 g g_N) / g_inf^2, the factor of 2006.04820 eq. 54 (Jordan-frame dark
+    density 6 M^2 H^2 alpha (1 + d ln alpha / d ln a), alpha = -xi_c psi^2 / 2), finite at nodes of psi."""
     hist = history()
     sol = kick(xi_c, hist)
     gi = g_inf(sol, n_at_t(hist, 0.005))
-    return tuple((sol.sol(n_at_t(hist, t))[0] / gi) ** 2 for t in (T_WEAK, T_DEUTERIUM))
+    out_c, out_cd = [], []
+    for t in (T_WEAK, T_DEUTERIUM):
+        g, gn = sol.sol(n_at_t(hist, t))
+        out_c.append((g / gi) ** 2)
+        out_cd.append((g * g + 2.0 * g * gn) / gi ** 2)
+    return out_c[0], out_c[1], out_cd[0], out_cd[1]
 
 
-def _c(xi_c, t_bbn):
-    return factors_default(float(xi_c))[0 if t_bbn == T_WEAK else 1]
+def rate_factor(xi_c, t_bbn=T_WEAK, hist=None, t_stop=0.005):
+    """cd = c (1 + 2 psi_N / psi) at T_BBN on any history (general path used by the tests)."""
+    hist = history() if hist is None else hist
+    sol = kick(xi_c, hist)
+    g, gn = sol.sol(n_at_t(hist, t_bbn))
+    return (g * g + 2.0 * g * gn) / g_inf(sol, n_at_t(hist, t_stop)) ** 2
 
 
-def _allowed(xi_c, p2, t_bbn):
-    s = xi_c * p2 * _c(xi_c, t_bbn)
+def _c(xi_c, t_bbn, dark=False):
+    return factors_default(float(xi_c))[(0 if t_bbn == T_WEAK else 1) + (2 if dark else 0)]
+
+
+def _allowed(xi_c, p2, t_bbn, dark=False):
+    s = xi_c * p2 * _c(xi_c, t_bbn, dark)
     return S_LO <= s <= S_HI
 
 
@@ -113,7 +132,7 @@ NEG_GRID = tuple(np.round(np.arange(-0.05, -60.0001, -0.05), 4))
 POS_GRID = tuple(np.round(np.arange(0.25, 80.0001, 0.25), 4))
 
 
-def window_around_zero(m_ev, t_bbn=T_WEAK):
+def window_around_zero(m_ev, t_bbn=T_WEAK, dark=False):
     """Connected allowed interval of xi_c containing 0, on the default history (grid, then bisection to 1e-4).
     An edge at the grid end (-60 or +80) means the interval reaches past it."""
     p2 = bg.psi_i(m_ev) ** 2
@@ -121,11 +140,11 @@ def window_around_zero(m_ev, t_bbn=T_WEAK):
     for grid in (NEG_GRID, POS_GRID):
         prev = 0.0
         for x in grid:
-            if not _allowed(x, p2, t_bbn):
+            if not _allowed(x, p2, t_bbn, dark):
                 lo, hi = prev, x
                 while abs(hi - lo) > 1e-4:
                     mid = 0.5 * (lo + hi)
-                    lo, hi = (mid, hi) if _allowed(mid, p2, t_bbn) else (lo, mid)
+                    lo, hi = (mid, hi) if _allowed(mid, p2, t_bbn, dark) else (lo, mid)
                 edges.append(lo)
                 break
             prev = x
@@ -134,15 +153,15 @@ def window_around_zero(m_ev, t_bbn=T_WEAK):
     return edges[0], edges[1]
 
 
-def islands(m_ev, t_bbn=T_WEAK):
+def islands(m_ev, t_bbn=T_WEAK, dark=False):
     """Allowed runs of grid points on the negative side beyond the central interval (psi near a node at BBN)."""
     p2 = bg.psi_i(m_ev) ** 2
-    c_lo, _ = window_around_zero(m_ev, t_bbn)
+    c_lo, _ = window_around_zero(m_ev, t_bbn, dark)
     runs, cur = [], None
     for x in NEG_GRID:
         if x >= c_lo:
             continue
-        if _allowed(x, p2, t_bbn):
+        if _allowed(x, p2, t_bbn, dark):
             cur = [x, x] if cur is None else [cur[0], x]
         elif cur is not None:
             runs.append((cur[1], cur[0])); cur = None
@@ -157,7 +176,9 @@ def summary() -> dict:
         row = {"m_eV": m, "bg1_window": bg.xi_c_bbn_window(m)}
         for name, t in (("T_weak", T_WEAK), ("T_D", T_DEUTERIUM)):
             row[name + "_window"] = window_around_zero(m, t)
+            row[name + "_rate_window"] = window_around_zero(m, t, dark=True)
         row["islands_T_weak"] = islands(m, T_WEAK)
+        row["islands_T_weak_rate"] = islands(m, T_WEAK, dark=True)
         rows.append(row)
     factors = {xi: factors_default(xi)
                for xi in (-5.0, -2.0, -1.0, -0.5, 0.5, 1.0, 2.0)}
@@ -166,9 +187,12 @@ def summary() -> dict:
 
 if __name__ == "__main__":
     out = summary()
-    for k, (a, b) in out["c(xi_c) at (T_weak, T_D)"].items():
-        print("c(xi_c=%g) = %.4g (0.67 MeV), %.4g (0.07 MeV)" % (k, a, b))
+    for k, (a, b, ad, bd) in out["c(xi_c) at (T_weak, T_D)"].items():
+        print("c(xi_c=%g) = %.4g (0.67 MeV), %.4g (0.07 MeV); with rate term %.4g, %.4g" % (k, a, b, ad, bd))
     for r in out["rows"]:
         print("m=%.3g eV BG1 %.2f..%.2f | T_weak %.3f..%.2f | T_D %.3f..%.2f | islands %s" % (
             r["m_eV"], *r["bg1_window"], *r["T_weak_window"], *r["T_D_window"],
             [("%.2f" % a, "%.2f" % b) for a, b in r["islands_T_weak"]]))
+        print("    with rate term: T_weak %.3f..%.2f | T_D %.3f..%.2f | islands %s" % (
+            *r["T_weak_rate_window"], *r["T_D_rate_window"],
+            [("%.2f" % a, "%.2f" % b) for a, b in r["islands_T_weak_rate"]]))

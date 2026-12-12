@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1367,
+    "entries": 1368,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1111,
+      "research": 1112,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "517930835aebd412795f79bd1ff780278a74ccd9e7721ee8847b3997f988967d",
-      "entries": 2
+      "sha256": "7afb074f4d6a30226c1e839471f3b0a98b6fdd6bfe71b5c56b1906e4fcf4e5ed",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -27846,9 +27846,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "core-bg2-the-ee--kick-after-bbn-corrects-the-bbn-window-on-xi_c-addendum-12",
       "start_line": 14,
-      "end_line": 22,
+      "end_line": 23,
       "title": "Core: BG2, the e+e- kick after BBN corrects the BBN window on xi_c (addendum 12)",
-      "entry_sha256": "19bb7a0a78a83c98b1d7ac8d79ab57dc64d77940c93c4350d6711231f938a710",
+      "entry_sha256": "4f3f8eec0ceabc4d658e91bf33f9201e89a4552ac5a43d6851f4c6197bb3f51b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#core-bg2-rate-term-from-200604820-eq-54-addendum-12b",
+      "source": "2026/2026-12-13.md",
+      "anchor": "core-bg2-rate-term-from-200604820-eq-54-addendum-12b",
+      "start_line": 24,
+      "end_line": 32,
+      "title": "Core: BG2 rate term from 2006.04820 eq. 54 (addendum 12b)",
+      "entry_sha256": "17f800e912c817c21ff8087e95e8a2e28d1f0fb97161389ce5a6791634f7cb8a",
       "stream": "research",
       "areas": [
         "research-core"

@@ -445,3 +445,19 @@ The BBN window on ξ_c for ψ as all of the dark matter (2σ band of Alvey et al
 - The BBN column of addendum 11's table is superseded. At those masses BBN on the negative side (−0.7 to −1.3) is now tighter than pulsar timing's −10.
 - BG1's log line said BBN "matches 2006.04820's ~12 in order". That rested on a recalled number and on omitting this kick. The old entry is left as written; this addendum corrects it.
 - Not UET-distinct.
+
+### Addendum 12b (2026-12-13): the expansion-rate term of 2006.04820 eq. 54
+- **The term.** 2006.04820 does not use a constant G. It feeds AlterBBN the Jordan-frame dark density 6 M² H² α (1 + d ln α/d ln a), with α = −ξ_c ψ²/2 here. The derivative term is the change of ψ itself, and it is the "cancellation between competing effects" their text mentions. BG2 now carries it as c·(1 + 2ψ_N/ψ), and 3 more physics tests pass (13 in all).
+- **Results (edge on the negative side):**
+
+| m (eV) | 0.67 MeV, no rate term | 0.67 MeV, with rate term | 0.07 MeV, with rate term |
+|---|---|---|---|
+| 10⁻²⁴ | −0.69 | −0.70 | −2.01 |
+| 10⁻²² | −1.56 | −1.59 | −2.31 |
+| 10⁻²¹ | −1.92 | −1.96 | −2.44 |
+
+- **Reading (AI):**
+  - At ⁴He time, the edge that sets the bound, the rate term changes it by about 2%. BG2's conclusion holds.
+  - At deuterium time ψ is moving fast and the rate term matters more. The edge stays near −2.3 to −2.4.
+- **Agreement with the field:** the text of 2006.04820 says that including the induced mass "strengthens" its bound at m ≲ 10⁻²² eV and weakens it at m ≳ 10⁻¹⁸ eV. BG2 agrees in direction at the low masses. Their numbers are only in figures, which were not read, so agreement in size is not checked.
+- **Window for ψ as all of the dark matter:** still about −2.0 ≤ ξ_c ≲ +2.0. The sign of ξ_c is still undecided. Not UET-distinct.
