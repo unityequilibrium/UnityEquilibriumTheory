@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1354,
+    "entries": 1355,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1098,
+      "research": 1099,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "d74a914ba316ab14b989e766a94a1d19639eb1c4b7841c663e78d8f940b5ca94",
-      "entries": 11
+      "sha256": "887f600c0c9e71ca950496ab1ed2576b8d13c08e18d70751c62e74525e2a7a5e",
+      "entries": 12
     },
     {
       "path": "2026-08-14.md",
@@ -27581,9 +27581,29 @@
       "source": "2026/2026-12-12.md",
       "anchor": "core-the-action-leaves-m_psi-free-loop-floor-from-route-b-and-xi_c-addendum-6",
       "start_line": 113,
-      "end_line": 122,
+      "end_line": 123,
       "title": "Core: the action leaves m_psi free; loop floor from route B and xi_c (addendum 6)",
-      "entry_sha256": "4147bd2b601018fc0e9d5c358e85c64aff4f03a6c2fa9d48e60c7beac6da2cee",
+      "entry_sha256": "e4eab27df6bf572e65b1adbd2587ecdc6efea6495d45e6b85968629d811383b8",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-unimodular-form-removes-the-xi-floor-of-m_psi-addendum-7",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-unimodular-form-removes-the-xi-floor-of-m_psi-addendum-7",
+      "start_line": 124,
+      "end_line": 133,
+      "title": "Core: unimodular form removes the xi floor of m_psi (addendum 7)",
+      "entry_sha256": "5151b199b0971c4d23adaa125416b99a8f4ff92ff5e70415313209e2856c2a32",
       "stream": "research",
       "areas": [
         "research-core"

@@ -253,3 +253,26 @@ Code: `core/03_lanes/scalar_tensor/uet_psi_loop_mass.py`; 5 physics tests in `co
 ### How this joins the rest
 - The dark-matter line now has a clear fork: tuning for visibility, or naturalness and invisibility.
 - Neither branch has a card. The data are null, and the natural branch predicts nothing within reach.
+
+## Addendum 7 (2026-12-12): "only differences of vacuum energy act" removes the ξ floor and keeps the route-B floor
+
+Code: `core/03_lanes/scalar_tensor/uet_psi_loop_vacuum.py`. It uses the UM1 Lagrangian (`uet_unimodular_parent.py`). It has 8 physics tests in `core/05_tests/physics/test_uet_psi_loop_vacuum.py`, and contract `psi_loop_vacuum_formal`.
+
+### In words
+- **Where addendum 6's ξ floor came from:** the term F(ψ)R/2 in the ψ equation, with the top quark's zero-point energy ρ_v feeding R. In the action's metric the top mass is m_t s(ψ), which has no ξ. So at ψ = 0, ρ_v is just a constant added to W.
+- **In GR,** R = ρ_m + 4W(0). So the constant shifts m_eff² by −4ξ c₀. Through the Lagrangian, the test reproduces m_eff² = m² − ξ(ρ_m + 4W(0)) exactly.
+- **In the core's form of the author's choice** (UM1, unimodular with the action's metric fixed), the N equation fixes Λ_HT from the initial data. A constant c₀ shifts Λ_HT by −c₀, so H, R and m_eff² do not move (test). Only the measured vacuum energy enters R.
+- **The route-B part survives:** it is the ψ dependence CW(m_t² s(ψ)²) − CW(m_t²). That is a difference between values of ψ, and it enters through W′.
+
+### Numbers (top quark, μ = m_t)
+- ρ_v(top) = 9N_c m_t⁴/(96π²) = 2.5×10⁴³ eV⁴.
+- ξ floor in GR: 4.1×10⁻⁶ eV × √|ξ_c|. This is the same order as addendum 6's 3.4×10⁻⁶; the difference is the frame in which μ is held fixed.
+- ξ floor in UM1: 4.1×10⁻³³ eV × √|ξ_c|. **That is the size of H₀: in practice it is gone.**
+- β_s floor: unchanged at 4.8×10⁻⁶ eV × β_s (4.2×10⁻¹¹ eV at T051).
+
+### What it changes (AI reading)
+- **Under the author's choice, a light dark-matter ψ costs naturalness only through β_s.** For fuzzy ψ (10⁻²⁰ eV), β_s must be ≲ 2×10⁻¹⁵. ξ_c of order 1 is then natural.
+- **This revives the ξ handles of addenda 1–5:** the BBN shift of G, the threshold growth, the neutron-star onset near ξ_c ≈ 2, and pulsar timing. These no longer conflict with a light ψ. The route-B clock handles still need β_s too small to see if m_ψ is to stay natural.
+- **So the fork of addendum 6 becomes, for a natural fuzzy ψ:** gravity-side signals (ξ_c) are possible, and clock-side signals (β_s) are not.
+- **Frame caveat (AI):** UM1 fixes √−g of the metric that matter couples to. If the Einstein-frame determinant were fixed instead, ρ_v/F² would depend on ψ and the ξ floor would return. The core's existing form is UM1. Which determinant is fixed has not been asked of the action; it is a research question.
+- **Not UET-distinct:** unimodular gravity and the vacuum-energy sequester decouple constant vacuum energy, not field-dependent loops (Weinberg 1989; Kaloper and Padilla 2014 [recall]). What is UET-specific is that the author's choice was made for Λ, and it carries over to the ψ mass.

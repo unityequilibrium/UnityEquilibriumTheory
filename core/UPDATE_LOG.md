@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-12 Addendum 7: only differences of vacuum energy remove the xi floor of m_psi, keep the route-B floor (no claim)
+- Through the UM1 Lagrangian: in GR a vacuum constant c0 shifts m_eff^2 by -4 xi c0; in unimodular UM1 it is absorbed by Lambda_HT and m_eff^2 does not move.
+- xi floor 4.1e-6 eV sqrt|xi_c| (GR) -> 4.1e-33 eV sqrt|xi_c| (UM1); route-B floor 4.8e-6 eV x beta_s unchanged. A natural fuzzy psi needs only beta_s <~ 2e-15; xi_c ~ 1 is natural, reviving the gravity-side handles.
+- Frame caveat: UM1 fixes the matter metric's determinant (Einstein-frame choice would restore the floor). Code uet_psi_loop_vacuum.py, 8 physics tests. Not UET-distinct.
+
 ## 2026-12-12 Addendum 6: the action leaves m_psi free; route B and xi_c give it a natural floor (no claim)
 - Tree level: m_psi2 = mu2/k is independent on the Theory Card. One top-quark loop: |dm| = 4.8e-6 eV x beta_s (4.2e-11 eV at T051) and 3.4e-6 eV x sqrt|xi_c|.
 - Fuzzy-DM psi at 1e-20 eV is natural only for beta_s <~ 2e-15 and |xi_c| <~ 1e-29; then no clock, BBN or pulsar handle is in reach. Route (A) splits: tuned and visible, or natural and invisible.
