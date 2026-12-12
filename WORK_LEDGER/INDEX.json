@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1357,
+    "entries": 1358,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1101,
+      "research": 1102,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "c1e7f944c5a3768361ccdeee76e662fd7669674dcca32d7913f5f53aada2e20f",
-      "entries": 14
+      "sha256": "d2fa3ead8c3f0597684f0df56f2a3aa4b42c079b6e0e332c7931b18fcd664b72",
+      "entries": 15
     },
     {
       "path": "2026-08-14.md",
@@ -27641,9 +27641,29 @@
       "source": "2026/2026-12-12.md",
       "anchor": "core-dark-matter-line-closed-with-a-summary",
       "start_line": 146,
-      "end_line": 155,
+      "end_line": 156,
       "title": "Core: dark-matter line closed with a summary",
-      "entry_sha256": "ce7161b7ef2513fd3dd0e6e1d3ce33cdd34d8818211f1a2ea5b2365fb90fed3e",
+      "entry_sha256": "e77b405ca87f9a44e4f7a76851fcf0e2d05ee10a0f5711a114c8babf48d8c138",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#topic-026-junction-12-narrowed-thermal-vacuum-stability-passes",
+      "source": "2026/2026-12-12.md",
+      "anchor": "topic-026-junction-12-narrowed-thermal-vacuum-stability-passes",
+      "start_line": 157,
+      "end_line": 166,
+      "title": "Topic 0.26: junction 12 narrowed, thermal vacuum stability passes",
+      "entry_sha256": "c2508db4e18331d2a49c59e68ae84e8abd3c77608494b607c34a016467d2c7b6",
       "stream": "research",
       "areas": [
         "research-core"

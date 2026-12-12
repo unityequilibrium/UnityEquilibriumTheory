@@ -1,5 +1,10 @@
 # 0.26 update log
 
+## 2026-12-12 Addendum 4: junction 12 narrowed, thermal stage passes (no card)
+- 2008.01096 §4: m_sigma >~ 3e13 GeV, lambda < 0 from 1e9-1e10 GeV below it, no tree-level threshold rescue; RG above m_sigma can make lambda > 0 for xi^2/alpha of order 1 (demonstration).
+- 1507.06912 eq. 15 (reproduced 173.65 GeV): thermal bound M_t < 174.7-175.2 GeV over the seed's T_reh band; measured 172.57 [recall] passes by about 2 GeV (instant reheating; dynamics stricter, figure unread).
+- Open: whether Higgs-like preheating drives the Higgs through the lambda < 0 window (lattice calculation not found). T054 unchanged. Doc/NOTE_T054_WHICH_ALPHA1_MODEL_2026-12-11.md.
+
 ## 2026-12-11 Addendum 3: vacuum stability in R2 and Higgs-R2 (no card)
 - 2206.05926: lambda < 0 above 3.3e10 GeV (m_t 172.76); pure R2 survives preheating for xi <~ 1.6-1.7 [summary]. 2008.01096: scalaron lifts lambda at high energy only in a xi^2/alpha window; no T_reh bound given.
 - R2-like corner is stable but too slow for the seed's T_reh; Higgs-like corner is fast enough, its stability uncomputed in the sources read.

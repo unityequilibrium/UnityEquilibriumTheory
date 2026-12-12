@@ -137,3 +137,34 @@ Sources:
 
 - **Result: the stability question does not close junction 12.** It moves the question to one open field calculation: does the Higgs-like part of Higgs–R², at T_reh ≈ 10¹³ GeV, keep the metastable vacuum?
 - This is not a test: no number from the seed is compared with data here. No card; T054 unchanged.
+
+## Addendum (2026-12-12): junction 12 narrowed: the thermal stage passes, preheating is still open
+
+Sources: 2008.01096 §4 and 1507.06912 §IV, read as text through the research tool. No figure was read, and nothing was downloaded.
+
+### What the papers state
+- **Ema et al. 2020 (2008.01096) §4:**
+  - The CMB normalisation, ξ²/λ + 4α ≈ 2×10⁹, bounds the scalaron mass from below: m_σ = M_P/(2√(3α)) ≳ 3×10¹³ GeV (eq. 4.2).
+  - Below m_σ the running is the SM's, and **λ < 0 already from μ ≈ 10⁹–10¹⁰ GeV** for the central m_t. So the scalaron cannot make λ positive at every scale.
+  - "There is no tree-level threshold correction that makes λ positive" (§4.1). λ_UV = λ + (ξ + 1/6)²/α, but the low-energy λ is unchanged.
+  - Above m_σ the RG running can turn λ positive if ξ²/α is large enough (their demonstration: ξ = 10⁴ and ξ²/α = 1/2–3, tree matching only). If the ratio is too large, there is a Landau pole below M_P. The potential may then have a local minimum near m_σ. Its cosmology is "interesting" and not studied there.
+- **Delle Rose, Marzo & Urbano 2015 (1507.06912) eq. 15:** a fit to the thermal-tunnelling bound with instantaneous reheating:
+  M_t < 0.283(α_s − 0.1184)/0.0007 + c₁M_h + c₂ log₁₀T_RH + c₃/(c₄ log₁₀T_RH + c₅).
+  - My evaluation reproduces their worked example exactly (173.65 GeV at 10¹⁶ GeV, M_h 125.09, α_s 0.1163).
+
+### Numbers for the seed (AI arithmetic; M_h 125.20 and α_s 0.1180 are [recall])
+| T_reh (GeV) | M_t bound (GeV) | with α_s 0.1171 |
+|---|---|---|
+| 7×10¹² | 175.19 | 174.83 |
+| 1.9×10¹³ (seed) | 175.02 | 174.66 |
+| 2×10¹⁴ | 174.69 | 174.33 |
+
+- Measured m_t ≈ 172.57 ± 0.29 GeV [recall], so the thermal bound holds with **about 2.1–2.6 GeV to spare** across the seed band.
+- Including the slower cooling of a dynamical reheating makes the bound stricter (the paper's figures 10–11, not read). The size of that shift is not quoted.
+
+### What it does to junction 12 (AI reading)
+- The seed's T_reh (about 1.9×10¹³ GeV) lies below m_σ ≳ 3×10¹³ GeV. **During the hot phase the potential is the SM one, with λ < 0 above about 10¹⁰ GeV.** So the SM thermal analysis applies, and it passes with instantaneous reheating.
+- The scalaron does not rescue λ by a threshold correction. The Higgs-like corner needs the RG window of ξ²/α (order 1 at ξ = 10⁴ in the demonstration) to have λ > 0 where the Higgs inflates.
+- **What is still open:** whether violent or tachyonic preheating in the Higgs-like corner (1812.10099, 2007.10369) drives the Higgs through the λ < 0 window between 10¹⁰ GeV and m_σ. No source read computes this. It is a field calculation (a lattice simulation), not something to guess.
+- **Junction 12 therefore narrows from "stability uncomputed" to "preheating uncomputed".** The thermal stage passes. T054 is unchanged and stays L0 until data are judged.
+- Not UET-distinct: the field's own metastability analyses.
