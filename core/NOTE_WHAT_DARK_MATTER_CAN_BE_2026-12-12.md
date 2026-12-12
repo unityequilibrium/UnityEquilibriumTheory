@@ -402,3 +402,47 @@ Every mechanism here is a known field model: dilaton dark matter, quadratic coup
 - **A light ψ that is only part of the dark matter** would face both bounds with ρ < ρ_DM. Those bounds are only in the paper's figures (ρ = 0.5 and 0.3 ρ_DM), which were not read. Its ψ_i would also be smaller (∝ √f), which widens the BBN window. Not worked out.
 - Not UET-distinct. The field already ties BBN and pulsar timing through one quadratic coupling (Sibiryakov et al.). This is the same model with Λ set by ξ_c.
 - **The pulsar-timing item of the closing summary is now read:** it gives nothing for an all-dark-matter ψ. Every gravity-side handle within reach (BBN G, neutron stars, pulsar timing) has now been read. Together they leave ξ_c between the BBN edge and about +2, with the sign undecided.
+
+## Addendum 12 (2026-12-13): the e⁺e⁻ kick after BBN corrects BG1's window (BG2)
+
+Code: `core/03_lanes/scalar_tensor/uet_bbn_g_threshold.py`; 10 physics tests pass (first-order Green's function, asymptote identity, ξ_c = 0 limit, sign, grid convergence, independent cumulative route).
+
+### In words
+- BG1 set ψ at BBN equal to ψ_i, the late frozen value that fixes the dark-matter amount.
+- But e⁺e⁻ pairs annihilate during and after BBN (about 0.5 MeV to 20 keV). While they do, ρ − 3p ≠ 0, so the ξ_c R ψ term moves the frozen ψ.
+  - For ξ_c > 0 the kick is tachyonic. ψ grows after BBN, so it was smaller at BBN than ψ_i, and the window widens.
+  - For ξ_c < 0 the kick restores ψ toward zero, and ψ can pass through zero. So ψ was larger at BBN than ψ_i, and the window shrinks.
+- **The field already includes this.** Sibiryakov, Sørensen & Yu (2006.04820, text read, figures not) evolve φ with the SM trace Θ_b + Θ_e (their eqs. 18–19). They say an analysis that neglects the induced mass gives a different bound. BG1 omitted it, so this addendum reproduces their mechanism. Not UET-distinct.
+
+### Numbers
+c = (ψ(T_BBN)/ψ_i)²:
+
+| ξ_c | −2 | −1 | −0.5 | +0.5 | +1 | +2 |
+|---|---|---|---|---|---|---|
+| c at 0.67 MeV (weak freeze-out, ⁴He) | 33.0 | 3.58 | 1.79 | 0.60 | 0.39 | 0.18 |
+| c at 0.07 MeV (deuterium) | 6.15 | 1.70 | 1.25 | 0.84 | 0.73 | 0.59 |
+
+The BBN window on ξ_c for ψ as all of the dark matter (2σ band of Alvey et al. 2020, as in BG1):
+
+| m (eV) | BG1 (no kick) | with kick, 0.67 MeV | with kick, 0.07 MeV |
+|---|---|---|---|
+| 10⁻²⁴ | −1.57 to 2.10 | −0.69 to > 80 | −0.96 to 6.1 |
+| 10^−23.5 | −2.78 to 3.72 | −0.90 to > 80 | −1.29 to > 80 |
+| 10⁻²³ | −4.93 to 6.60 | −1.13 to > 80 | −1.61 to > 80 |
+| 10⁻²² | −15.5 to 20.8 | −1.56 to > 80 | −2.08 to > 80 |
+| 10⁻²¹ | −49.1 to 65.8 | −1.92 to > 80 | −2.34 to > 80 |
+
+- Beyond the edge on the negative side there are narrow allowed islands, near −5.4 and −31.8 (and −8.4 to −5.4 at 10⁻²¹ eV). They need ψ to sit at a node during BBN, so they are fine-tuned. They are not counted as windows (AI choice).
+- AI choices:
+  - Ideal e± and μ± gases from 150 MeV; no QCD trace and no baryon trace.
+  - Two BBN times are shown. A constant-G bound is only approximate when ψ moves during BBN.
+  - The ψ energy-momentum effect that 2006.04820 includes is left out. Their text says it can weaken the bound in places through cancellations. Their final bound is in a figure that was not read.
+
+### What it changes (AI reading)
+- **The negative edge no longer scales with m.** ψ passes through zero after BBN near ξ_c ≈ −2.3 for every mass, so the edge stays near −1.6 to −2.3 instead of growing as ψ_i⁻².
+- **Combined window for ψ as all of the dark matter** (m ≳ 10⁻²¹ eV [recall]): about −1.9 (BBN at ⁴He time; −2.3 at deuterium time) up to about +2.0 (neutron stars, addendum 10). So |ξ_c| ≲ 2 on both sides. Addendum 10's "one-sided window" from −49 is replaced.
+- **The sign of ξ_c is still not decided,** but both signs are now bounded at order one.
+- The BBN column of addendum 11's table is superseded. At those masses BBN on the negative side (−0.7 to −1.3) is now tighter than pulsar timing's −10.
+- BG1's log line said BBN "matches 2006.04820's ~12 in order". That rested on a recalled number and on omitting this kick. The old entry is left as written; this addendum corrects it.
+- Not UET-distinct.
+

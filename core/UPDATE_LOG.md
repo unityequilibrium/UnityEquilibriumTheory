@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-13 BG2: e+e- kick after BBN corrects BG1's window (no card)
+- BG1 took psi at BBN = psi_i; e+e- annihilation after BBN kicks psi through xi_c R psi (2006.04820 includes this, BG1 did not). c = (psi_BBN/psi_i)^2 = 33.0 at xi_c = -2, 3.58 at -1, 0.39 at +1 (0.67 MeV).
+- Negative BBN edge: -15.5 -> -1.56 (1e-22 eV), -49.1 -> -1.92 (1e-21 eV); nearly mass-independent (psi node near -2.3). Positive side widens past +80; neutron stars (+2.0) stay tighter.
+- Combined window for all-DM psi: about -1.9 to +2.0; sign of xi_c undecided. Dark-matter note addendum 12. Not UET-distinct.
+
 ## 2026-12-13 Pulsar timing read: EPTA quadratic-coupling bounds against BBN (no card)
 - EPTA DR2 (2405.01633) bounds the DEF quadratic conformal coupling of ultralight dark matter: -2 <~ beta <~ 20 (|beta| <~ 2.2 at 1e-24..1e-23.5 eV) for rho = rho_DM; prior-dominated at higher masses. With beta0 = -2 xi_c: xi_c in -10..+1.0.
 - BG1 at the same masses: -1.57..2.10 (1e-24 eV), -2.78..3.72 (1e-23.5 eV); pulsar timing is tighter on the positive side, BBN on the negative side.

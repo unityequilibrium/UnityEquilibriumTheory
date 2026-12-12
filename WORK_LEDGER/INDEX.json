@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1366,
+    "entries": 1367,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1110,
+      "research": 1111,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "0cceb89fef679eefbd09ce9b8e79422f6b35e1d949aff3b59f64f07b223ded98",
-      "entries": 1
+      "sha256": "046bb4257e31e4c52cbb1c0b517114d0d6954388904978b14ebed79ab17e345e",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -27826,9 +27826,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "core-pulsar-timing-bounds-on-xi_c-read-against-bbn-addendum-11",
       "start_line": 3,
-      "end_line": 12,
+      "end_line": 13,
       "title": "Core: pulsar-timing bounds on xi_c read against BBN (addendum 11)",
-      "entry_sha256": "5eaf715d01660ba5045f60e937d4692e9f9318138281e13b3a3986a9a34977b7",
+      "entry_sha256": "f85798b478ac4ab6ca41e75a4ac078c774fb2b3e4be8c01f07538d72ae063e2d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#core-bg2-the-ee--kick-after-bbn-corrects-the-bbn-window-on-xi_c-addendum-12",
+      "source": "2026/2026-12-13.md",
+      "anchor": "core-bg2-the-ee--kick-after-bbn-corrects-the-bbn-window-on-xi_c-addendum-12",
+      "start_line": 14,
+      "end_line": 23,
+      "title": "Core: BG2, the e+e- kick after BBN corrects the BBN window on xi_c (addendum 12)",
+      "entry_sha256": "4f3f8eec0ceabc4d658e91bf33f9201e89a4552ac5a43d6851f4c6197bb3f51b",
       "stream": "research",
       "areas": [
         "research-core"
