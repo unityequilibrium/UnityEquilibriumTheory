@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1358,
+    "entries": 1359,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1102,
+      "research": 1103,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "d2fa3ead8c3f0597684f0df56f2a3aa4b42c079b6e0e332c7931b18fcd664b72",
-      "entries": 15
+      "sha256": "bbf2296ba8aa13dcb67c344e8e62e7421ad65ef398fea3331e0122243e54d395",
+      "entries": 16
     },
     {
       "path": "2026-08-14.md",
@@ -27661,9 +27661,29 @@
       "source": "2026/2026-12-12.md",
       "anchor": "topic-026-junction-12-narrowed-thermal-vacuum-stability-passes",
       "start_line": 157,
-      "end_line": 166,
+      "end_line": 167,
       "title": "Topic 0.26: junction 12 narrowed, thermal vacuum stability passes",
-      "entry_sha256": "c2508db4e18331d2a49c59e68ae84e8abd3c77608494b607c34a016467d2c7b6",
+      "entry_sha256": "d880d159857fa07e6f9383eae669c71e0719a0fa3fe32fede9caec7733524a4b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#topic-026-preheating-searched-for-junction-12",
+      "source": "2026/2026-12-12.md",
+      "anchor": "topic-026-preheating-searched-for-junction-12",
+      "start_line": 168,
+      "end_line": 177,
+      "title": "Topic 0.26: preheating searched for junction 12",
+      "entry_sha256": "516e84b37c9a37b1941d8592150514bafff00409129840bb1560e43912b6dbbf",
       "stream": "research",
       "areas": [
         "research-core"

@@ -1,5 +1,10 @@
 # 0.26 update log
 
+## 2026-12-12 Addendum 5: preheating searched; order of scales favours vacuum survival (no card)
+- No lattice study with running, metastable lambda in Higgs-R2 found; 2007.10978 holds lambda = 0.01 and extrapolates to the Higgs-like side (needs 2PI); preheating there lasts 1-2 e-folds.
+- AI estimate (their eqs. 15-16): the Higgs valley h_min ~ a^-3/4 starts at 0.7-2.2e16 GeV and needs 7-9 e-folds to reach m_sigma 3e13 GeV; preheating ends about 6 e-folds earlier, then the thermal bound passes.
+- Junction 12 open, not pressing: no failure shown; deciding 2PI/lattice calculation not available. T054 unchanged.
+
 ## 2026-12-12 Addendum 4: junction 12 narrowed, thermal stage passes (no card)
 - 2008.01096 §4: m_sigma >~ 3e13 GeV, lambda < 0 from 1e9-1e10 GeV below it, no tree-level threshold rescue; RG above m_sigma can make lambda > 0 for xi^2/alpha of order 1 (demonstration).
 - 1507.06912 eq. 15 (reproduced 173.65 GeV): thermal bound M_t < 174.7-175.2 GeV over the seed's T_reh band; measured 172.57 [recall] passes by about 2 GeV (instant reheating; dynamics stricter, figure unread).

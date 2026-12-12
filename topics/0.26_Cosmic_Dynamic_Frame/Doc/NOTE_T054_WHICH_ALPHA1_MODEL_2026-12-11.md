@@ -168,3 +168,33 @@ Sources: 2008.01096 §4 and 1507.06912 §IV, read as text through the research t
 - **What is still open:** whether violent or tachyonic preheating in the Higgs-like corner (1812.10099, 2007.10369) drives the Higgs through the λ < 0 window between 10¹⁰ GeV and m_σ. No source read computes this. It is a field calculation (a lattice simulation), not something to guess.
 - **Junction 12 therefore narrows from "stability uncomputed" to "preheating uncomputed".** The thermal stage passes. T054 is unchanged and stays L0 until data are judged.
 - Not UET-distinct: the field's own metastability analyses.
+
+## Addendum (2026-12-12, later): preheating searched; no metastable lattice study, the order of scales points to survival
+
+### Search result
+- No study found simulates preheating in Higgs–R² with a **running, metastable** λ. The search covered 2019 and later; read: 2007.10978, 2007.10369, 2503.16907, 2206.05926 and 2105.06939 (abstracts).
+- Bezrukov & Shepherd 2020 (2007.10978) use "a value of 0.01 for λ throughout". They simulate only the R²-like side (β > 10⁹). They generalise to the Higgs-like side without simulating it, because that side needs 2PI methods. There, preheating is "cosmologically near-instantaneous", and the tachyonic stage lasts one to two e-folds.
+- 2206.05926 (pure Starobinsky with ξ) is the only lattice study read that tracks vacuum decay; it is the R²-like corner.
+
+### Order of scales (AI estimate from 2007.10978 eqs. 15–16; Higgs-like, ξ² ≫ λβ; φ_e ≈ 0.1 M_P)
+- During preheating the homogeneous Higgs sits in the valley h_min² ≈ √(2/3) M_P φ/ξ. The scalaron amplitude falls as a^(−3/2), so h_min falls as a^(−3/4).
+
+| ξ | h_min at the end of inflation (GeV) | e-folds until h_min reaches m_σ ≈ 3×10¹³ GeV | until Λ_I ≈ 3.3×10¹⁰ GeV |
+|---|---|---|---|
+| 10³ | 2.2×10¹⁶ | 8.8 | 17.9 |
+| 4×10³ | 1.1×10¹⁶ | 7.9 | 17.0 |
+| 10⁴ | 7.0×10¹⁵ | 7.3 | 16.3 |
+
+- Preheating ends within about 1–2 e-folds (2007.10978). **The condensate is destroyed about 6 e-folds before the valley would descend to m_σ.** It never reaches the λ < 0 window between Λ_I and m_σ.
+- After that the Higgs is thermal. At the seed's T_reh (about 1.9×10¹³ GeV) the thermal tunnelling bound passes, M_t < 175.0 against 172.57 GeV (previous addendum).
+
+### What it means for junction 12 (AI reading)
+- **A consistent path exists:**
+  1. λ > 0 above m_σ through the RG window ξ²/α (2008.01096).
+  2. Preheating is instant, while the Higgs is still at h ≫ m_σ.
+  3. A thermal phase then follows, with the SM bound passing by about 2 GeV.
+- **Not shown:**
+  - The valley estimate assumes constant λ and the semiclassical picture. In the Higgs-like corner the field says the semiclassical picture is not valid (2PI needed).
+  - Large fluctuations produced during the tachyonic stage could still reach the λ < 0 band. Their size relative to the barrier is not computed in any source read.
+- **Junction 12 stays open but is no longer pressing:** no source shows a failure, and the order of scales favours survival. The deciding calculation (2PI or lattice with running λ) is beyond what can be done here without inventing inputs.
+- T054 unchanged. Not UET-distinct.
