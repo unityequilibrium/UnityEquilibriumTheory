@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-12 Note: what the parent action allows dark matter to be (no claim)
+- Author did not know whether dark matter carries psi, so it became a research question. The action holds only gravity, phi (= psi) and Standard Model matter (chi = bosonic composites); no separate dark-matter field.
+- Options: (A) dark matter = oscillations of psi about phi* (misalignment; field class 1405.2925), (B) a new field outside the action, (C) no particle (topic 0.1: trouble with clusters, CMB).
+- AI working choice (A): psi gets a history set by rho_DM; at the T051 coupling the mass oscillation is at most 9e-14 (m 1e-22 eV) to 9e-20 (1e-16 eV). Fixed route-B charge ratios across clocks are a possible UET-distinct handle. Next: field map of dilaton-DM bounds. Note core/NOTE_WHAT_DARK_MATTER_CAN_BE_2026-12-12.md.
+
 ## 2026-12-12 Sandbox: matter-driven psi is invisible after MICROSCOPE (no claim)
 - Question: how far does a potential-free psi move if matter alone drives it, with the coupling at T051's bound (alpha 1.4e-11, beta_s 8.8e-6)?
 - Klein-Gordon in LambdaCDM [recall values]: Delta ln s BBN to today <= 1.0e-9, last 1.8 Gyr <= 8.9e-12, today <= 4.3e-21 per yr; at least 1e7, 570 and 2.9e4 times below BBN, Oklo and T053.

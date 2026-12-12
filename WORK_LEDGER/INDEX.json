@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1345,
+    "entries": 1346,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1089,
+      "research": 1090,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "49b3ab58c4fb76ee07fd28dffb09a357c902a7071457a92d079812371da74521",
-      "entries": 2
+      "sha256": "5f2a288d5c57b259f90c9c98f0b4667ac6eac87b5e4485989d3ab043ff9b1236",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -27401,9 +27401,29 @@
       "source": "2026/2026-12-12.md",
       "anchor": "core-matter-driven-psi-is-invisible-after-microscope",
       "start_line": 14,
-      "end_line": 23,
+      "end_line": 24,
       "title": "Core: matter-driven psi is invisible after MICROSCOPE",
-      "entry_sha256": "cc106a3296593f7b3ec1a994d078225d80aa5ca925f808710e33e137e0df7471",
+      "entry_sha256": "a1f5352fc2284b1101b79d4d7553709cb5ade7964843fee0623aa3925293f838",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-what-the-parent-action-allows-dark-matter-to-be",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-what-the-parent-action-allows-dark-matter-to-be",
+      "start_line": 25,
+      "end_line": 34,
+      "title": "Core: what the parent action allows dark matter to be",
+      "entry_sha256": "198c44760ef3f49408a61b338d5ebb0f93a5beed0ba33886ea46cd06aae283d6",
       "stream": "research",
       "areas": [
         "research-core"
