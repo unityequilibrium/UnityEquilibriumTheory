@@ -1,5 +1,10 @@
 # Update log: topic 0.1 (Research Standard v2)
 
+## 2026-12-12 Addendum: the three dilaton-DM papers read; Yb+ clocks and MICROSCOPE cross near 1e-20 eV in route B (no claim)
+- Correction: Sibiryakov et al. 2020 is quadratic and scales Lambda_QCD with the masses, so its BBN bound does not carry over to route B; nearest field model is the linear free-charge dilaton.
+- Normalisation checked (kappa phi0 matches Kennedy 2020 to 3%). Route-B responses: E3/E2 0.076, H/Si 0.73 per unit d_s, ratio 9.6.
+- From the E3/E2 amplitude limit 2e-17 (x3): d_s <= 1.1e-7 at 1e-22 eV, 1.1e-5 at 1e-20, 1.1e-3 at 1e-18; MICROSCOPE 1.2e-5 wins above about 1e-20 eV, where fuzzy-DM bounds [recall] also start allowing all-DM psi.
+
 ## 2026-12-12 Field map: ultralight dilaton-like scalar dark matter (no claim)
 - For route (A) "dark matter = oscillating psi": the field uses five free DD charges; clocks bound d_e (Yb+ E3/E2, BACON) and d_me - d_g (cavities, masers); BBN and MICROSCOPE are strongest for universal couplings (2006.04820).
 - Route B fixes the ratios d_me = d_s, d_g = (2/9) d_s, d_e = 0.011 d_s; unlike strictly universal coupling, clock ratios move, with optical-vs-microwave about 10 times optical-vs-optical (AI, from T053 responses).
