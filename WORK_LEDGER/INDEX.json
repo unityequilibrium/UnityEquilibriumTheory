@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1370,
+    "entries": 1371,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1114,
+      "research": 1115,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "cb1ac18be467545dc050bd3fe398968289e262d7589e933c060e5f808ee4d405",
-      "entries": 5
+      "sha256": "6879ac05a47db3f28b48b2fc245979423bd7c15b89632143e5d16bb155a1ff18",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -27906,9 +27906,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "core-dark-matter-line-updated-summary-correction-of-the-t046-cmb--bao-next-step-addendum-14",
       "start_line": 44,
-      "end_line": 52,
+      "end_line": 53,
       "title": "Core: dark-matter line updated summary; correction of the \"T046 (CMB + BAO)\" next-step (addendum 14)",
-      "entry_sha256": "0fd065c5bab8475a61b03631c8a955b5ec78c9d4399b11b597b9fa1149a52be2",
+      "entry_sha256": "9157db4c1447fe0658f2a9baa6d1ba659c2c59bcc0cfb7c8d3edd04282db1b09",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-022-kleidons-fitted-wue-basis-checked-gpp-over-transpiration-plant-line-stays-paused",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-022-kleidons-fitted-wue-basis-checked-gpp-over-transpiration-plant-line-stays-paused",
+      "start_line": 54,
+      "end_line": 62,
+      "title": "Topic 0.22: Kleidon's fitted WUE basis checked (GPP over transpiration); plant line stays paused",
+      "entry_sha256": "a35991feea53d497bc0f459b895b1ee7e177fed47760931f54d856fac637e1df",
       "stream": "research",
       "areas": [
         "research-core"
