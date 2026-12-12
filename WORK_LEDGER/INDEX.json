@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1371,
+    "entries": 1372,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1115,
+      "research": 1116,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "6879ac05a47db3f28b48b2fc245979423bd7c15b89632143e5d16bb155a1ff18",
-      "entries": 6
+      "sha256": "919d21c6c11f284ad9e87c812404a0184ca6ac3e15bf9399b23dcd178cb0f074",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -27926,9 +27926,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "topic-022-kleidons-fitted-wue-basis-checked-gpp-over-transpiration-plant-line-stays-paused",
       "start_line": 54,
-      "end_line": 62,
+      "end_line": 63,
       "title": "Topic 0.22: Kleidon's fitted WUE basis checked (GPP over transpiration); plant line stays paused",
-      "entry_sha256": "a35991feea53d497bc0f459b895b1ee7e177fed47760931f54d856fac637e1df",
+      "entry_sha256": "48a255843bedb6cfe55ab90dd81815ba165b7169c45f8866c763adda5b6c863b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#core--topic-015-si1-psi-self-interaction-and-the-bullet-cluster-in-route-a",
+      "source": "2026/2026-12-13.md",
+      "anchor": "core--topic-015-si1-psi-self-interaction-and-the-bullet-cluster-in-route-a",
+      "start_line": 64,
+      "end_line": 72,
+      "title": "Core + topic 0.15: SI1, psi self-interaction and the Bullet Cluster in route A",
+      "entry_sha256": "025fd3781afcfbe38efc661831f709d0ce6c4178559b5b607558abfe6711059f",
       "stream": "research",
       "areas": [
         "research-core"
