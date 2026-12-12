@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1361,
+    "entries": 1362,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1105,
+      "research": 1106,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "5f5d732b91945dad1133add6750c42d556f1bda1ccab4505ed908e9898e3c4ab",
-      "entries": 18
+      "sha256": "c99f336a61188c9b0bf2a3cf0d443ae3cd7c2a9231bd9f1ac2f67e488258884f",
+      "entries": 19
     },
     {
       "path": "2026-08-14.md",
@@ -27721,9 +27721,29 @@
       "source": "2026/2026-12-12.md",
       "anchor": "topic-023-junction-13-added-to-stress_13",
       "start_line": 190,
-      "end_line": 199,
+      "end_line": 200,
       "title": "Topic 0.23: junction 13 added to STRESS_13",
-      "entry_sha256": "c248dbbbde005ab7b49e31c0229e8b03736fce6da8017174add2e899abd03bfb",
+      "entry_sha256": "9ddbac49735a44d4716236be0def6ddf056b3e22be7c8a6923dbd9ac90fd66c7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-bv1-route-b-higgs-vev-at-bbn-and-the-lithium-problem",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-bv1-route-b-higgs-vev-at-bbn-and-the-lithium-problem",
+      "start_line": 201,
+      "end_line": 210,
+      "title": "Core BV1: route-B Higgs vev at BBN and the lithium problem",
+      "entry_sha256": "d76207e05e24f72497f264bc0237433f8234ddaf0366a1b645406c7b0f8422cf",
       "stream": "research",
       "areas": [
         "research-core"

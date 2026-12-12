@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-12 BV1: route B cannot give the BBN vev uplift used for the lithium problem (no card)
+- Field: a full BBN network with v free (fixed strong scale and G) finds 0.2% uplift partly eases Li, 1.58% joins 4He, D and Li (2609.18168); axi-Higgs uses ~1% (2102.11257).
+- Route B: the field's "v at fixed strong scale" is Delta ln(v/Lambda_QCD) = (7/9) beta_s Delta psi/M (Lambda_QCD ~ s^(2/9), NP3); 19.5 e-folds since T = 0.07 MeV cap it at 3.3e-4 (beta_s <= 8.8e-6, Omega <= 1), 6 times below 0.2%.
+- Route B leaves the lithium problem to the field's other answers (stellar depletion). Not UET-distinct. core/03_lanes/scalar_tensor/uet_bbn_vev.py, 5 physics tests.
+
 ## 2026-12-12 ME1: route B cannot give the percent-level electron-mass shift at recombination (no card)
 - Field: CMB+BAO fits prefer m_e(rec)/m_e(0) = 1.0101 +- 0.0046 (DESI DR2, 2504.09136); the field's working models need quadratic couplings d^(2) ~ 1.45 with a near-Planckian field (2405.10358).
 - Route B: one linear coupling beta_s <= 8.8e-6 (T051); with V >= 0 the field moves at most sqrt(6 Omega) M per e-fold, so |Delta psi| <= 17.1 M since z = 1090 and |Delta ln m_e| <= 1.5e-4, 67 times below the hint (m_e/m_p: 1.0e-4).

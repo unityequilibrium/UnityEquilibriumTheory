@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1105. Counts describe records, not accomplishments.
+Indexed entries: 1106. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-12 | [Core BV1: route-B Higgs vev at BBN and the lithium problem](2026/2026-12-12.md#core-bv1-route-b-higgs-vev-at-bbn-and-the-lithium-problem) (L201) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Topic 0.23: junction 13 added to STRESS_13](2026/2026-12-12.md#topic-023-junction-13-added-to-stress_13) (L190) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Core ME1: route-B electron mass at recombination](2026/2026-12-12.md#core-me1-route-b-electron-mass-at-recombination) (L179) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Topic 0.26: preheating searched for junction 12](2026/2026-12-12.md#topic-026-preheating-searched-for-junction-12) (L168) | research-core | explicit_stream_and_area |
