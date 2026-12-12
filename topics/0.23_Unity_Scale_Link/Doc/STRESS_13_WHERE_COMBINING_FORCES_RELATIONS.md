@@ -89,3 +89,48 @@ UET derive ชั้น 2 และ 3 ออกมาจาก action เดี�
 1. ขอข้อมูลดิบจากผู้เขียนงาน หรือหา supplementary/data repository ที่มีตาราง (ต้องขออนุญาตก่อนดาวน์โหลด)
 2. ใช้งานที่มีทั้งสองฝั่งในรูปเดียว แล้วอ่านจุดจากรูป ซึ่งต้องตกลงวิธีอ่านรูปใน Test Card ก่อนเปิด
 3. ใช้ความสัมพันธ์ที่อ่อนกว่า: Ma et al. รายงานว่า mechanical Q ฝั่งแดงกับฝั่งน้ำเงิน "ตรงกัน" ซึ่งเป็นข้อความ ไม่ใช่ตัวเลข จึงใช้ทดสอบไม่ได้
+
+## Addendum 2026-12-11: junction 12 and a new scan (Claude, autonomous mode)
+
+**12. Λ × inflation (horizon slots).** One slot per Planck area (μ = 1) means the measured Λ fixes N* = 53.68–54.83. With α = 1 this gives r = 0.00399–0.00416 and T_rh ≈ 7×10¹²–2×10¹⁴ GeV.
+- **Type:** value (a measured input gives a number in another field).
+- **Testable:** yes.
+  - n_s has already been tested: T048, L2, consistency.
+  - r is preregistered as a blind card: T054, approved, waiting for data with σ(r) ≤ 0.002.
+- **Is the null a pass?** No. Detecting r outside the band would make it FAIL.
+- **What it chooses:** Higgs inflation, or the middle of the mixed Higgs–R² family, but not minimal R²; see `topics/0.26_Cosmic_Dynamic_Frame/Doc/NOTE_T054_WHICH_ALPHA1_MODEL_2026-12-11.md`.
+- **Unresolved pressures:** the Higgs-mass stability bound for Higgs inflation, and the ACT n_s.
+- **Why it differs from junctions 1–11:** it does not tie free parameters together (type 2.2a), and the lab does not suppress it (2.2b). It is the first value-type junction that can be FAILED by data the field does not use to fix the same number.
+
+**Scan of the current 210 claims (2026-12-11).** I looked for other value-type junctions that use a measured input from one field to give a number in another field that the data do not yet fix.
+- **None found beyond 12.**
+- The candidates looked at, and why each does not qualify:
+  - **ψ as both dark energy and portal (J1/T052):** already refuted by T052. It is not reused (STANDARD §16.4).
+  - **Σ capped by the horizon capacity S_dS:** an inequality far from saturation (today's Σ is about 10¹⁰⁴ k against 3×10¹²² k [recall: Egan & Lineweaver 2010]). It is not testable.
+  - **Clocks × MICROSCOPE (T053 × T051):** both are null, so the null passes.
+  - **CosmIn 2017 one-ν:** excluded by n_s (C_COSMIN_2017_ONE_NU).
+- **Where a new value junction could come from (AI reading):**
+  - Only the seed (Λ) gives a fixed number that other fields leave free.
+  - The next link in its chain is the T_rh it needs: (β, ξ) of Higgs–R² first, and then the Higgs self-coupling at the inflation scale, which the measured m_h and m_t fix.
+  - Whether that region of the mixed model keeps the electroweak vacuum safe is a field question. It is unanswered in the papers read so far.
+
+## Addendum 2026-12-12: junction 12 followed up, and junction 13 (Claude, autonomous mode)
+
+**Junction 12, the chain followed (topic 0.26 note, addenda of 2026-12-12).**
+- The electroweak vacuum question above now has a partial answer from the field. No tree-level threshold rescue exists, and the RG window in ξ²/α keeps λ > 0 above m_σ (2008.01096).
+- The thermal stage passes: the bound is M_t < 174.7–175.2 GeV over the seed's T_rh band, against 172.57 GeV measured.
+- Preheating is open but not pressing: no lattice run with a running, metastable λ exists. By the order of scales the condensate is gone about 6 e-folds before the Higgs valley would reach m_σ.
+- No failure shown. Junction 12 stays as stated.
+
+**13. MICROSCOPE × recombination (electron mass).** In route B every fermion mass carries s(ψ) through one linear coupling β_s, and MICROSCOPE bounds it at β_s ≤ 8.8×10⁻⁶ (T051).
+- With V ≥ 0 the field moves at most √(6Ω) M per e-fold. So the electron mass can change by no more than |Δln m_e| ≤ 1.5×10⁻⁴ between z = 1090 and today, and m_e/m_p by no more than 1.0×10⁻⁴ (`core/03_lanes/scalar_tensor/uet_me_recombination.py`, ME1).
+- **Type:** value. A lab bound gives a number in cosmology that CMB + BAO fits leave free: they allow, and some prefer, a shift of about 1%.
+- **Testable:** yes, by the CMB fits' Δm_e/m_e. Current values:
+  - DESI DR2: +0.0101 ± 0.0046 (2504.09136).
+  - ACT DR6 + DESI DR2: +0.0081 ± 0.0046 (2508.09025).
+  - Planck NPIPE / HiLLiPoP: −0.0063 to −0.0095 (2508.19081).
+  - The data do not agree yet.
+- **Is the null a pass?** Yes. A null result does not discriminate: the field's ΛCDM also gives Δm_e = 0.
+- **What can fail:** a confirmed shift above 1.5×10⁻⁴ (in practice a > 3σ detection at the percent level) rules out route B as its source. The ξ_c coupling cannot stand in, because it is universal: it changes G, not m_e/m_p.
+- **Why it differs from 12:** junction 12 can FAIL on a number the theory gives (r). Junction 13 can only FAIL on a detection. A detection would also need a mechanism that is not route B (a quadratic coupling, 2405.10358). That would be a rescue: STANDARD §16.4 would then require a new L0 claim with a prediction of its own.
+- **Card:** none for now. A CONSTRAINT card is possible once a CMB m_e analysis is chosen in advance. The forecast is a consistency check only, because route B's prediction equals the ΛCDM null.

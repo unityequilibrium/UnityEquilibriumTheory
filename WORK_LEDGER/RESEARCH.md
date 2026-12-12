@@ -6,10 +6,43 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1076. Counts describe records, not accomplishments.
+Indexed entries: 1109. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-12 | [Topic 0.3: route-B Hubble channels note](2026/2026-12-12.md#topic-03-route-b-hubble-channels-note) (L234) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Core: neutron-star scalarization bounds read; combined xi_c window](2026/2026-12-12.md#core-neutron-star-scalarization-bounds-read-combined-xi_c-window) (L223) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Core BG1: BBN shift of G with computed misalignment psi_i](2026/2026-12-12.md#core-bg1-bbn-shift-of-g-with-computed-misalignment-psi_i) (L212) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Core BV1: route-B Higgs vev at BBN and the lithium problem](2026/2026-12-12.md#core-bv1-route-b-higgs-vev-at-bbn-and-the-lithium-problem) (L201) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Topic 0.23: junction 13 added to STRESS_13](2026/2026-12-12.md#topic-023-junction-13-added-to-stress_13) (L190) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Core ME1: route-B electron mass at recombination](2026/2026-12-12.md#core-me1-route-b-electron-mass-at-recombination) (L179) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Topic 0.26: preheating searched for junction 12](2026/2026-12-12.md#topic-026-preheating-searched-for-junction-12) (L168) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Topic 0.26: junction 12 narrowed, thermal vacuum stability passes](2026/2026-12-12.md#topic-026-junction-12-narrowed-thermal-vacuum-stability-passes) (L157) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Core: dark-matter line closed with a summary](2026/2026-12-12.md#core-dark-matter-line-closed-with-a-summary) (L146) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Core: the unimodular constraint must fix the matter metric's volume (addendum 8)](2026/2026-12-12.md#core-the-unimodular-constraint-must-fix-the-matter-metrics-volume-addendum-8) (L135) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Core: unimodular form removes the xi floor of m_psi (addendum 7)](2026/2026-12-12.md#core-unimodular-form-removes-the-xi-floor-of-m_psi-addendum-7) (L124) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Core: the action leaves m_psi free; loop floor from route B and xi_c (addendum 6)](2026/2026-12-12.md#core-the-action-leaves-m_psi-free-loop-floor-from-route-b-and-xi_c-addendum-6) (L113) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Core: where matter can make psi unstable today (addendum 5)](2026/2026-12-12.md#core-where-matter-can-make-psi-unstable-today-addendum-5) (L102) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Core: muon threshold for the growth of a frozen psi](2026/2026-12-12.md#core-muon-threshold-for-the-growth-of-a-frozen-psi) (L91) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Core: sign of xi_c derived; e+e- growth of a frozen psi](2026/2026-12-12.md#core-sign-of-xi_c-derived-ee--growth-of-a-frozen-psi) (L80) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Core: pulsar-timing and BBN papers read; xi is a quadratic universal coupling](2026/2026-12-12.md#core-pulsar-timing-and-bbn-papers-read-xi-is-a-quadratic-universal-coupling) (L69) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Core: route (A) dark-matter psi and the rest of the action](2026/2026-12-12.md#core-route-a-dark-matter-psi-and-the-rest-of-the-action) (L58) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Topic 0.1: dilaton dark-matter papers read, route-B bound on d_s(m)](2026/2026-12-12.md#topic-01-dilaton-dark-matter-papers-read-route-b-bound-on-d_sm) (L47) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Topic 0.1: field map of ultralight dilaton-like dark matter](2026/2026-12-12.md#topic-01-field-map-of-ultralight-dilaton-like-dark-matter) (L36) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Core: what the parent action allows dark matter to be](2026/2026-12-12.md#core-what-the-parent-action-allows-dark-matter-to-be) (L25) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Core: matter-driven psi is invisible after MICROSCOPE](2026/2026-12-12.md#core-matter-driven-psi-is-invisible-after-microscope) (L14) | research-core | explicit_stream_and_area |
+| 2026-12-12 | [Topic 0.17: route B is silent on the mass hierarchy and on Koide](2026/2026-12-12.md#topic-017-route-b-is-silent-on-the-mass-hierarchy-and-on-koide) (L3) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Core: Theory Card amended, every mass scale carries s(psi)](2026/2026-12-11.md#core-theory-card-amended-every-mass-scale-carries-spsi) (L454) | research-standards | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.6: author decision, the Higgs vev carries psi](2026/2026-12-11.md#topic-06-author-decision-the-higgs-vev-carries-psi) (L443) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.16: Oklo bound on psi through route B](2026/2026-12-11.md#topic-016-oklo-bound-on-psi-through-route-b) (L432) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.6: electroweak field map and the Higgs-vev question](2026/2026-12-11.md#topic-06-electroweak-field-map-and-the-higgs-vev-question) (L421) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.7: author decision, M_R carries psi](2026/2026-12-11.md#topic-07-author-decision-m_r-carries-psi) (L410) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.7: neutrino-mass field map and the route-B link to m_e](2026/2026-12-11.md#topic-07-neutrino-mass-field-map-and-the-route-b-link-to-m_e) (L399) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.26: electroweak vacuum stability along junction 12](2026/2026-12-11.md#topic-026-electroweak-vacuum-stability-along-junction-12) (L377) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.23: STRESS_13 junction 12 and scan for more value junctions](2026/2026-12-11.md#topic-023-stress_13-junction-12-and-scan-for-more-value-junctions) (L366) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.26: mixed Higgs-R2 model against the seed's N*](2026/2026-12-11.md#topic-026-mixed-higgs-r2-model-against-the-seeds-n) (L355) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.26: markers separating R2 from Higgs inflation](2026/2026-12-11.md#topic-026-markers-separating-r2-from-higgs-inflation) (L344) | research-core | explicit_stream_and_area |
+| 2026-12-11 | [Topic 0.26: which alpha = 1 model fits the seed's N*](2026/2026-12-11.md#topic-026-which-alpha--1-model-fits-the-seeds-n) (L333) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.26: brief T054 approved](2026/2026-12-11.md#topic-026-brief-t054-approved) (L300) | research-standards | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.26: brief T054, blind prediction of r from the 4 pi seed](2026/2026-12-11.md#topic-026-brief-t054-blind-prediction-of-r-from-the-4-pi-seed) (L289) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.21: paused by the author](2026/2026-12-11.md#topic-021-paused-by-the-author) (L278) | research-core | explicit_stream_and_area |

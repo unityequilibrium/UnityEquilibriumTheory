@@ -2,6 +2,86 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-12 Neutron-star side read: combined xi_c window for dark-matter psi (no card)
+- ZFKSW22 (2201.03771, T001's source) rule out scalarization "by extension in the whole parameter space of DEF gravity" for massless scalars; T001 registered only xi_c in [2.0, 2.4] (unchanged).
+- Read with BG1: for psi as all dark matter and m <= 2.5e-18 eV, xi_c sits between the BBN edge (-49 at 1e-21 eV, -155 at 1e-20) and about +2.0 (pulsars); one-sided window.
+- Sign of xi_c undecided; a positive xi_c must sit below scalarization onset. Deciding negative xi_c needs G_BBN to ~0.2% (today +-5%). Dark-matter note addendum 10.
+
+## 2026-12-12 BG1: BBN shift of G for dark-matter psi, psi_i computed (no card)
+- psi_i from oscillation onset (radiation + matter, checked against the exact Bessel solution and its closed form): 1.35e17 GeV (m/1e-22 eV)^(-1/4), 35% above the recalled value.
+- G_BBN/G_0 = 1/(1 + xi_c psi_i^2) in the 2-sigma band [0.94, 1.05] (Alvey et al. 2020) allows xi_c in -15.5..20.8 at 1e-22 eV, -155..208 at 1e-20 eV; matches 2006.04820's ~12 in order.
+- BBN does not decide the sign of xi_c at allowed masses (window wider than |xi_c| <~ 2); neutron stars stay the tighter handle. Not UET-distinct. Dark-matter note addendum 9.
+
+## 2026-12-12 BV1: route B cannot give the BBN vev uplift used for the lithium problem (no card)
+- Field: a full BBN network with v free (fixed strong scale and G) finds 0.2% uplift partly eases Li, 1.58% joins 4He, D and Li (2609.18168); axi-Higgs uses ~1% (2102.11257).
+- Route B: the field's "v at fixed strong scale" is Delta ln(v/Lambda_QCD) = (7/9) beta_s Delta psi/M (Lambda_QCD ~ s^(2/9), NP3); 19.5 e-folds since T = 0.07 MeV cap it at 3.3e-4 (beta_s <= 8.8e-6, Omega <= 1), 6 times below 0.2%.
+- Route B leaves the lithium problem to the field's other answers (stellar depletion). Not UET-distinct. core/03_lanes/scalar_tensor/uet_bbn_vev.py, 5 physics tests.
+
+## 2026-12-12 ME1: route B cannot give the percent-level electron-mass shift at recombination (no card)
+- Field: CMB+BAO fits prefer m_e(rec)/m_e(0) = 1.0101 +- 0.0046 (DESI DR2, 2504.09136); the field's working models need quadratic couplings d^(2) ~ 1.45 with a near-Planckian field (2405.10358).
+- Route B: one linear coupling beta_s <= 8.8e-6 (T051); with V >= 0 the field moves at most sqrt(6 Omega) M per e-fold, so |Delta psi| <= 17.1 M since z = 1090 and |Delta ln m_e| <= 1.5e-4, 67 times below the hint (m_e/m_p: 1.0e-4).
+- So a confirmed ~1% shift would FAIL route B as the source (the xi_c coupling is universal and changes G, not m_e/m_p). Not UET-distinct as a mechanism. core/03_lanes/scalar_tensor/uet_me_recombination.py, 7 physics tests.
+
+## 2026-12-12 Dark-matter line closed with a summary (no claim)
+- Settled: no separate DM field in the action; xi_c sign branches; threshold growth; neutron-star onset near xi_c 1.8; m_psi free at tree level; natural floor 4.8e-6 eV x beta_s only (xi part removed by the author's vacuum principle, matter-metric volume).
+- Reading: a natural fuzzy psi is invisible to clocks but may show on the gravity side (BBN G, scalarized neutron stars, pulsar timing). Route (A) stays an AI choice. Not UET-distinct.
+- Reopens on: published xi_c bounds for light DM scalars (ask before download), a law for m_psi, or an author decision on route (A).
+
+## 2026-12-12 Addendum 8: the author's vacuum principle fixes the unimodular volume to the matter metric's (no claim)
+- A constant rho_v multiplies sqrt(-g_J); fixing sqrt(-g_E) = F^2 sqrt(-g_J) would turn it into rho_v/F^2 and let it push on psi, against "the constant part is not real".
+- sympy on the UM1 Lagrangian: d m_eff^2/d c0 = 0 (matter-metric volume) and -4 xi (Einstein volume, exactly the GR trace formula). Addendum 7's frame caveat closed: the xi floor of m_psi is gone.
+- Code uet_unimodular_frame.py, 4 physics tests, contract unimodular_frame_formal. Needs one matter metric (route B has one). Not UET-distinct.
+
+## 2026-12-12 Addendum 7: only differences of vacuum energy remove the xi floor of m_psi, keep the route-B floor (no claim)
+- Through the UM1 Lagrangian: in GR a vacuum constant c0 shifts m_eff^2 by -4 xi c0; in unimodular UM1 it is absorbed by Lambda_HT and m_eff^2 does not move.
+- xi floor 4.1e-6 eV sqrt|xi_c| (GR) -> 4.1e-33 eV sqrt|xi_c| (UM1); route-B floor 4.8e-6 eV x beta_s unchanged. A natural fuzzy psi needs only beta_s <~ 2e-15; xi_c ~ 1 is natural, reviving the gravity-side handles.
+- Frame caveat: UM1 fixes the matter metric's determinant (Einstein-frame choice would restore the floor). Code uet_psi_loop_vacuum.py, 8 physics tests. Not UET-distinct.
+
+## 2026-12-12 Addendum 6: the action leaves m_psi free; route B and xi_c give it a natural floor (no claim)
+- Tree level: m_psi2 = mu2/k is independent on the Theory Card. One top-quark loop: |dm| = 4.8e-6 eV x beta_s (4.2e-11 eV at T051) and 3.4e-6 eV x sqrt|xi_c|.
+- Fuzzy-DM psi at 1e-20 eV is natural only for beta_s <~ 2e-15 and |xi_c| <~ 1e-29; then no clock, BBN or pulsar handle is in reach. Route (A) splits: tuned and visible, or natural and invisible.
+- Code core/03_lanes/scalar_tensor/uet_psi_loop_mass.py, 5 physics tests, contract psi_loop_mass_formal. Field's known naturalness problem; not UET-distinct.
+
+## 2026-12-12 Addendum 5: matter makes psi unstable only in neutron stars at xi_c of order 1 (no claim)
+- Square-well onset sqrt(xi_c kappa rho) R > pi/2: xi_c needed is 1.8 (neutron star; DEF scalarization gives 2.17), 2.7e3 (white dwarf), 1.9e5 (Sun), 5.9e8 (Earth), 3e6 (halo, where m^2 also wins).
+- So 0 < xi_c <~ 2 costs only the early growth G (about x2 at xi_c 1), not a fine-tuning; both signs stay open for dark-matter psi at |xi_c| <~ 2.
+- Threshold line closed (QCD and heavier steps only rescale psi_i). Not UET-distinct. Arithmetic only, round densities [recall].
+
+## 2026-12-12 Addendum 4: muon threshold doubles the growth of a frozen psi for xi_c > 0 (no claim)
+- Ideal gases from 150 MeV to 5 keV, neutrinos free below 2 MeV: muon trace share peaks at 0.054 (T 40 MeV; 0.084 with a crude pion gas).
+- Total growth at xi_c = 1: x1.61 (e+e-), x2.04 (+muons), x2.33 (+pions); growth x10 needs xi_c 6.9, 3.9, 3.2. Higher thresholds not included, so these are lower bounds.
+- Tests caught a Fermi/Bose sign swap before any number was recorded; 8 physics tests pass, including T_nu/T = (4/11)^(1/3). Next: QCD trace anomaly (lattice data, ask first).
+
+## 2026-12-12 Addendum 3: sign of xi_c derived; e+e- annihilation grows a frozen psi when xi_c > 0 (no claim)
+- Jordan and Einstein frames agree (physics test): m_eff^2 = m^2 - xi_c [kappa (rho - 3p) + 2 Lambda]; xi_c > 0 is the DEF scalarization and tachyonic (alpha < 0) branch, xi_c < 0 the stable one with the BBN bound (C_SY1 sign).
+- Fermi-Dirac e+e-: trace share peaks at 0.101 at T = 0.158 MeV; frozen psi grows x1.61 (xi_c 1), x2 (1.53), x10 (6.9), x29 (12); muon and QCD thresholds not computed.
+- Route (A) survives either sign at xi_c of order 1 (growth only rescales the unseen psi_i); xi_c < 0 is the clean branch. Code core/03_lanes/scalar_tensor/uet_xi_sign.py, 5 physics tests, contract xi_sign_formal.
+
+## 2026-12-12 Addendum 2: xi is the field's quadratic universal coupling; pulsar-timing papers read (no claim)
+- Einstein frame (where the author books the ledger): masses times F^(-1/2), so xi_c is Sibiryakov et al.'s alpha = phi^2/Lambda^2 with Lambda = M_P sqrt(2/xi_c); their BBN analysis applies to the xi part.
+- Stated numbers: BBN sensitive to m Lambda, transition near 1/Lambda = 1e-18 GeV^-1 (xi_c about 12); negative alpha is tachyonic unless fine-tuned. NANOGrav 11-yr Psi_c < 1.14e-15; KR signal 4.9e-16 at 1e-23 eV.
+- If xi_c > 0, dark-matter psi sits on the tachyonic branch; sign convention to be derived next. One psi ties rho_DM, d_s and Lambda(xi_c).
+
+## 2026-12-12 Addendum: route (A) and the rest of the action (no claim)
+- Misalignment [recall] needs psi_i ~ 0.045, 0.014, 0.004 reduced Planck masses at m = 1e-22, 1e-20, 1e-18 eV; frozen during BBN.
+- Masses at BBN shift by at most 4e-7 (no conflict); G shifts by xi_c psi_i^2, so BBN gives xi_c <~ 50, 500, 5000: a new dark-matter link to the non-minimal coupling, alongside T001.
+- Today G would oscillate at 2m with about 8 xi_c times the standard pulsar-timing signal; a possible second handle, not computed. Next: read Khmelnitsky-Rubakov and the NANOGrav ULDM search.
+
+## 2026-12-12 Note: what the parent action allows dark matter to be (no claim)
+- Author did not know whether dark matter carries psi, so it became a research question. The action holds only gravity, phi (= psi) and Standard Model matter (chi = bosonic composites); no separate dark-matter field.
+- Options: (A) dark matter = oscillations of psi about phi* (misalignment; field class 1405.2925), (B) a new field outside the action, (C) no particle (topic 0.1: trouble with clusters, CMB).
+- AI working choice (A): psi gets a history set by rho_DM; at the T051 coupling the mass oscillation is at most 9e-14 (m 1e-22 eV) to 9e-20 (1e-16 eV). Fixed route-B charge ratios across clocks are a possible UET-distinct handle. Next: field map of dilaton-DM bounds. Note core/NOTE_WHAT_DARK_MATTER_CAN_BE_2026-12-12.md.
+
+## 2026-12-12 Sandbox: matter-driven psi is invisible after MICROSCOPE (no claim)
+- Question: how far does a potential-free psi move if matter alone drives it, with the coupling at T051's bound (alpha 1.4e-11, beta_s 8.8e-6)?
+- Klein-Gordon in LambdaCDM [recall values]: Delta ln s BBN to today <= 1.0e-9, last 1.8 Gyr <= 8.9e-12, today <= 4.3e-21 per yr; at least 1e7, 570 and 2.9e4 times below BBN, Oklo and T053.
+- Reading: with matter-only driving, MICROSCOPE is the limiting measurement; any detected drift needs psi's own potential. Not UET-distinct (dilaton runaway class). Note core/NOTE_MATTER_DRIVEN_PSI_2026-12-12.md.
+
+## 2026-12-11 Theory Card amendment: every mass scale carries s(psi)
+- Author in chat: "Yes, carries psi" (M_R, topic 0.7; Higgs vev, topic 0.6), then "Amend card".
+- UET-PARENT-MATTER-B now names the Higgs vev (W, Z, H masses; G_F as s^-2) and M_R as carrying s(psi); route B = varying-Higgs-vev class with the strong coupling fixed high.
+- Fermion-mass results unchanged (v s times a fixed Yukawa = m_f s). Version kept at 1. Checks: schema, preregistration, standard tests, calculation audit 0 errors.
+
 ## 2026-12-11 - DW1: daily cycle (leaf-to-ecosystem step 2)
 
 - Author in chat: "ต่อๆ". Light only in daytime, afternoon-dry air, night water loss; slow (P-model) and instant (Medlyn form) stomata.

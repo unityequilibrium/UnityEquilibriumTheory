@@ -524,6 +524,12 @@ def topic_suite(topic: Path, root: Path = REPO_ROOT) -> tuple[list[Suite], list[
     return [_pytest_suite(f"topic:{topic.name}", relative, topic.name)], gaps
 
 
+TOPIC_RECORD_CHECKS = (
+    ("research-schema", "docs/scripts/standard/check_schema.py", r"^check_schema: 0 error\(s\)$"),
+    ("test-preregistration", "docs/scripts/standard/check_preregistration.py", r"^check_preregistration: 0 error\(s\)$"),
+)
+
+
 def changed_suites(base: str, root: Path = REPO_ROOT) -> tuple[list[Suite], list[dict[str, Any]], list[str]]:
     proc = subprocess.run(
         ["git", "-C", str(root), "diff", "--name-only", base, "--"],
@@ -573,6 +579,16 @@ def changed_suites(base: str, root: Path = REPO_ROOT) -> tuple[list[Suite], list
         missing.extend(gaps)
     if profile_shared:
         suites["runner-tests"] = _pytest_suite("runner-tests", ["topics/tests"])
+    if changed_topic_names and not suites:
+        # Only topics without a suite changed (for example notes or logs). Their gaps
+        # are advisory, but an empty run cannot pass, so check the research records
+        # that topic work writes to.
+        for suite_id, script, success_pattern in TOPIC_RECORD_CHECKS:
+            if (root / script).is_file():
+                suites[suite_id] = Suite(suite_id, "check", [sys.executable, script], [script],
+                                         success_pattern=success_pattern)
+            else:
+                missing.append(f"{script}: required checker missing")
     if not changed_topic_names:
         missing.append("changed files do not map to a Core/shared test suite or numbered Topic")
     inventory = [topic_inventory_record(topic, root, "affected topic")

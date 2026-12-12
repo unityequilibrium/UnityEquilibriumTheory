@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 104,
-    "entries": 1331,
+    "sources": 105,
+    "entries": 1365,
     "by_stream": {
       "book-history": 94,
-      "operations": 160,
-      "research": 1076,
+      "operations": 161,
+      "research": 1109,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -535,8 +535,13 @@
     },
     {
       "path": "2026/2026-12-11.md",
-      "sha256": "d3ccdd83b60fbfd98f25298ccb0f54c8d7e9c957cf5ef442fda9b0cda5a99d61",
-      "entries": 30
+      "sha256": "f1782be04c909cae0223cf95dd7fc7d662b92e80887a9e2ed3cc84e237dcb889",
+      "entries": 42
+    },
+    {
+      "path": "2026/2026-12-12.md",
+      "sha256": "d866bfb6ad1ac318e998706369a88e2cb0ef12d8a3a919d9f1a2ee1c182bc246",
+      "entries": 22
     },
     {
       "path": "2026-08-14.md",
@@ -27116,9 +27121,9 @@
       "source": "2026/2026-12-11.md",
       "anchor": "ci-cache-gauss-legendre-nodes-in-core-tests-and-give-each-xdist-worker-one-blas-thread",
       "start_line": 322,
-      "end_line": 331,
+      "end_line": 332,
       "title": "CI: cache Gauss-Legendre nodes in core tests and give each xdist worker one BLAS thread",
-      "entry_sha256": "344a6e820548a5b64964aec219f9bdd9fc52f5768dcc1b2732bc2b3affafbc88",
+      "entry_sha256": "3ab0e320c8db652dbd783a1b5a162c57e8a40eb5cef4e2a6b3c40242e82f30f0",
       "stream": "operations",
       "areas": [
         "repo-ops"
@@ -27129,6 +27134,686 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-026-which-alpha--1-model-fits-the-seeds-n",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-026-which-alpha--1-model-fits-the-seeds-n",
+      "start_line": 333,
+      "end_line": 343,
+      "title": "Topic 0.26: which alpha = 1 model fits the seed's N*",
+      "entry_sha256": "d28cb102019dd510d72341eebe7d65215aee805fea0f6d2528df15e2aab0ef10",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-026-markers-separating-r2-from-higgs-inflation",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-026-markers-separating-r2-from-higgs-inflation",
+      "start_line": 344,
+      "end_line": 354,
+      "title": "Topic 0.26: markers separating R2 from Higgs inflation",
+      "entry_sha256": "595d619656ae84605fbaaa1106aadfcf86bb5a3bdd5838bfe25b104eb34b42c9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-026-mixed-higgs-r2-model-against-the-seeds-n",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-026-mixed-higgs-r2-model-against-the-seeds-n",
+      "start_line": 355,
+      "end_line": 365,
+      "title": "Topic 0.26: mixed Higgs-R2 model against the seed's N*",
+      "entry_sha256": "558c898b863e84ca1f9ebdcaf7a0b37a663adeb6a80af66b60e9e00aa3434efd",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-023-stress_13-junction-12-and-scan-for-more-value-junctions",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-023-stress_13-junction-12-and-scan-for-more-value-junctions",
+      "start_line": 366,
+      "end_line": 376,
+      "title": "Topic 0.23: STRESS_13 junction 12 and scan for more value junctions",
+      "entry_sha256": "9e11c78627d8e892fe1ae58fe9b0541e883da389ab8661c8bfb628940bf0f041",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-026-electroweak-vacuum-stability-along-junction-12",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-026-electroweak-vacuum-stability-along-junction-12",
+      "start_line": 377,
+      "end_line": 387,
+      "title": "Topic 0.26: electroweak vacuum stability along junction 12",
+      "entry_sha256": "79f34a4c3bb6ecfdaecd706589b29519fddc058159a233eaa64a7c83ad4dfe8e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#ci-topic-only-changes-ran-zero-suites-and-failed-pr-120",
+      "source": "2026/2026-12-11.md",
+      "anchor": "ci-topic-only-changes-ran-zero-suites-and-failed-pr-120",
+      "start_line": 388,
+      "end_line": 398,
+      "title": "CI: topic-only changes ran zero suites and failed (PR #120)",
+      "entry_sha256": "45b6420eaa7f64c102b838193264ee0194845e3aacb19d4b5cc2e39abbe80dee",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-07-neutrino-mass-field-map-and-the-route-b-link-to-m_e",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-07-neutrino-mass-field-map-and-the-route-b-link-to-m_e",
+      "start_line": 399,
+      "end_line": 409,
+      "title": "Topic 0.7: neutrino-mass field map and the route-B link to m_e",
+      "entry_sha256": "d80ed3f37625adbc7c435e27151dc50368d97f56bd40a9805acf4c0c646366db",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-07-author-decision-m_r-carries-psi",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-07-author-decision-m_r-carries-psi",
+      "start_line": 410,
+      "end_line": 420,
+      "title": "Topic 0.7: author decision, M_R carries psi",
+      "entry_sha256": "e40ec147d72eeebed2fbab998c6795599b5372a801a1593c1900aea6195c07f7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-06-electroweak-field-map-and-the-higgs-vev-question",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-06-electroweak-field-map-and-the-higgs-vev-question",
+      "start_line": 421,
+      "end_line": 431,
+      "title": "Topic 0.6: electroweak field map and the Higgs-vev question",
+      "entry_sha256": "76f2ff937439bc99fecdf5b26c6a27b5fe46829bb81b3ba721ddd2042a046ff0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-016-oklo-bound-on-psi-through-route-b",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-016-oklo-bound-on-psi-through-route-b",
+      "start_line": 432,
+      "end_line": 442,
+      "title": "Topic 0.16: Oklo bound on psi through route B",
+      "entry_sha256": "4247c2f5c49aa975bd12ad24e3d32e8f069d307880cca597458e0399a90700c5",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#topic-06-author-decision-the-higgs-vev-carries-psi",
+      "source": "2026/2026-12-11.md",
+      "anchor": "topic-06-author-decision-the-higgs-vev-carries-psi",
+      "start_line": 443,
+      "end_line": 453,
+      "title": "Topic 0.6: author decision, the Higgs vev carries psi",
+      "entry_sha256": "ca3ea5e3e92eb4011292f6c571a884d62378783046980f6fc370fd314604dd46",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-11.md#core-theory-card-amended-every-mass-scale-carries-spsi",
+      "source": "2026/2026-12-11.md",
+      "anchor": "core-theory-card-amended-every-mass-scale-carries-spsi",
+      "start_line": 454,
+      "end_line": 463,
+      "title": "Core: Theory Card amended, every mass scale carries s(psi)",
+      "entry_sha256": "2d4cf1cf581a36ca22143481872f60459bdc8a0f96b92143c6858fe7643dabb1",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#topic-017-route-b-is-silent-on-the-mass-hierarchy-and-on-koide",
+      "source": "2026/2026-12-12.md",
+      "anchor": "topic-017-route-b-is-silent-on-the-mass-hierarchy-and-on-koide",
+      "start_line": 3,
+      "end_line": 13,
+      "title": "Topic 0.17: route B is silent on the mass hierarchy and on Koide",
+      "entry_sha256": "7d8907adc23791957280b8d5e83cffb5f9582494aee2a52379028a78f5cdaa63",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-matter-driven-psi-is-invisible-after-microscope",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-matter-driven-psi-is-invisible-after-microscope",
+      "start_line": 14,
+      "end_line": 24,
+      "title": "Core: matter-driven psi is invisible after MICROSCOPE",
+      "entry_sha256": "a1f5352fc2284b1101b79d4d7553709cb5ade7964843fee0623aa3925293f838",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-what-the-parent-action-allows-dark-matter-to-be",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-what-the-parent-action-allows-dark-matter-to-be",
+      "start_line": 25,
+      "end_line": 35,
+      "title": "Core: what the parent action allows dark matter to be",
+      "entry_sha256": "3c20772305d32cbdffa08028ff2efedda8bc48b1452a5162e6be37a1c2fc328d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#topic-01-field-map-of-ultralight-dilaton-like-dark-matter",
+      "source": "2026/2026-12-12.md",
+      "anchor": "topic-01-field-map-of-ultralight-dilaton-like-dark-matter",
+      "start_line": 36,
+      "end_line": 46,
+      "title": "Topic 0.1: field map of ultralight dilaton-like dark matter",
+      "entry_sha256": "22a5167318c7ffc137689311582b9e3cd99c75d25c15530cb61d55e8fe5b595c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#topic-01-dilaton-dark-matter-papers-read-route-b-bound-on-d_sm",
+      "source": "2026/2026-12-12.md",
+      "anchor": "topic-01-dilaton-dark-matter-papers-read-route-b-bound-on-d_sm",
+      "start_line": 47,
+      "end_line": 57,
+      "title": "Topic 0.1: dilaton dark-matter papers read, route-B bound on d_s(m)",
+      "entry_sha256": "0f066fdc741e53f60e52b32c7956e1fd87eb521e3c2fe1d1a7f041dae6aba199",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-route-a-dark-matter-psi-and-the-rest-of-the-action",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-route-a-dark-matter-psi-and-the-rest-of-the-action",
+      "start_line": 58,
+      "end_line": 68,
+      "title": "Core: route (A) dark-matter psi and the rest of the action",
+      "entry_sha256": "d4c96001f76e62bd935804f6b5eb5ab4900b5dbb6aa7a893675faaa36c12e167",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-pulsar-timing-and-bbn-papers-read-xi-is-a-quadratic-universal-coupling",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-pulsar-timing-and-bbn-papers-read-xi-is-a-quadratic-universal-coupling",
+      "start_line": 69,
+      "end_line": 79,
+      "title": "Core: pulsar-timing and BBN papers read; xi is a quadratic universal coupling",
+      "entry_sha256": "249fbeaed5c15f61cccb042af1dc61d04170130a3464d3de54894df90676f7a1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-sign-of-xi_c-derived-ee--growth-of-a-frozen-psi",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-sign-of-xi_c-derived-ee--growth-of-a-frozen-psi",
+      "start_line": 80,
+      "end_line": 90,
+      "title": "Core: sign of xi_c derived; e+e- growth of a frozen psi",
+      "entry_sha256": "863301357b46aa5a0ddeec67b3e972db224455c96e8981126382085afed0f7b0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-muon-threshold-for-the-growth-of-a-frozen-psi",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-muon-threshold-for-the-growth-of-a-frozen-psi",
+      "start_line": 91,
+      "end_line": 101,
+      "title": "Core: muon threshold for the growth of a frozen psi",
+      "entry_sha256": "30bf529fae6cb9da428cf70e7d45a491fa840e5f2aa27ca75bfee61f998d7f69",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-where-matter-can-make-psi-unstable-today-addendum-5",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-where-matter-can-make-psi-unstable-today-addendum-5",
+      "start_line": 102,
+      "end_line": 112,
+      "title": "Core: where matter can make psi unstable today (addendum 5)",
+      "entry_sha256": "51f5bb62ce2caaf2aac83e24205a08b8fbc16387811240dd657fb532520b5202",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-the-action-leaves-m_psi-free-loop-floor-from-route-b-and-xi_c-addendum-6",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-the-action-leaves-m_psi-free-loop-floor-from-route-b-and-xi_c-addendum-6",
+      "start_line": 113,
+      "end_line": 123,
+      "title": "Core: the action leaves m_psi free; loop floor from route B and xi_c (addendum 6)",
+      "entry_sha256": "e4eab27df6bf572e65b1adbd2587ecdc6efea6495d45e6b85968629d811383b8",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-unimodular-form-removes-the-xi-floor-of-m_psi-addendum-7",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-unimodular-form-removes-the-xi-floor-of-m_psi-addendum-7",
+      "start_line": 124,
+      "end_line": 134,
+      "title": "Core: unimodular form removes the xi floor of m_psi (addendum 7)",
+      "entry_sha256": "8ea9ee127616c93e10d224269f4a1a2ebdc4e81a0ae63761c23a2e6edaa27041",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-the-unimodular-constraint-must-fix-the-matter-metrics-volume-addendum-8",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-the-unimodular-constraint-must-fix-the-matter-metrics-volume-addendum-8",
+      "start_line": 135,
+      "end_line": 145,
+      "title": "Core: the unimodular constraint must fix the matter metric's volume (addendum 8)",
+      "entry_sha256": "fb534aae3b78e2dc5a312c3b28576d0c9dc4963f74068a9e4fa3fa1197af3192",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-dark-matter-line-closed-with-a-summary",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-dark-matter-line-closed-with-a-summary",
+      "start_line": 146,
+      "end_line": 156,
+      "title": "Core: dark-matter line closed with a summary",
+      "entry_sha256": "e77b405ca87f9a44e4f7a76851fcf0e2d05ee10a0f5711a114c8babf48d8c138",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#topic-026-junction-12-narrowed-thermal-vacuum-stability-passes",
+      "source": "2026/2026-12-12.md",
+      "anchor": "topic-026-junction-12-narrowed-thermal-vacuum-stability-passes",
+      "start_line": 157,
+      "end_line": 167,
+      "title": "Topic 0.26: junction 12 narrowed, thermal vacuum stability passes",
+      "entry_sha256": "d880d159857fa07e6f9383eae669c71e0719a0fa3fe32fede9caec7733524a4b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#topic-026-preheating-searched-for-junction-12",
+      "source": "2026/2026-12-12.md",
+      "anchor": "topic-026-preheating-searched-for-junction-12",
+      "start_line": 168,
+      "end_line": 178,
+      "title": "Topic 0.26: preheating searched for junction 12",
+      "entry_sha256": "c5492cef09b233f84275ca6a4522e3a0cec48afdb0475209f6251e25f23f41cf",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-me1-route-b-electron-mass-at-recombination",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-me1-route-b-electron-mass-at-recombination",
+      "start_line": 179,
+      "end_line": 189,
+      "title": "Core ME1: route-B electron mass at recombination",
+      "entry_sha256": "5d48ce9cf0c9e71e51b4095911244c3c40e6b1df227d47e21862eb2c66faef3e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#topic-023-junction-13-added-to-stress_13",
+      "source": "2026/2026-12-12.md",
+      "anchor": "topic-023-junction-13-added-to-stress_13",
+      "start_line": 190,
+      "end_line": 200,
+      "title": "Topic 0.23: junction 13 added to STRESS_13",
+      "entry_sha256": "9ddbac49735a44d4716236be0def6ddf056b3e22be7c8a6923dbd9ac90fd66c7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-bv1-route-b-higgs-vev-at-bbn-and-the-lithium-problem",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-bv1-route-b-higgs-vev-at-bbn-and-the-lithium-problem",
+      "start_line": 201,
+      "end_line": 211,
+      "title": "Core BV1: route-B Higgs vev at BBN and the lithium problem",
+      "entry_sha256": "c49f46825ca67ec185021ea9eb4a0e89cd8941d66d08e41f9437ba8191d14f02",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-bg1-bbn-shift-of-g-with-computed-misalignment-psi_i",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-bg1-bbn-shift-of-g-with-computed-misalignment-psi_i",
+      "start_line": 212,
+      "end_line": 222,
+      "title": "Core BG1: BBN shift of G with computed misalignment psi_i",
+      "entry_sha256": "cb5f134c98f9b728bdbedc35908793a396e996c3f94b2317d38a59b7e127c4a3",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-neutron-star-scalarization-bounds-read-combined-xi_c-window",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-neutron-star-scalarization-bounds-read-combined-xi_c-window",
+      "start_line": 223,
+      "end_line": 233,
+      "title": "Core: neutron-star scalarization bounds read; combined xi_c window",
+      "entry_sha256": "ad696cd09c727bf54658be129e70d56bafa281245e1ae64d00eb9e4b9c9c3843",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#topic-03-route-b-hubble-channels-note",
+      "source": "2026/2026-12-12.md",
+      "anchor": "topic-03-route-b-hubble-channels-note",
+      "start_line": 234,
+      "end_line": 243,
+      "title": "Topic 0.3: route-B Hubble channels note",
+      "entry_sha256": "676c04da77ab339599ffa880eb7498f8b2b622a7ba3c4542b3a041a585d3f925",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
       "legacy_root_path": false
     },
     {

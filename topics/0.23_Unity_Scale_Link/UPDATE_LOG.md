@@ -1,5 +1,15 @@
 # Topic 0.23 update log
 
+## 2026-12-12 STRESS_13 addendum: junction 12 followed up, junction 13 (MICROSCOPE x recombination m_e)
+- Junction 12: no failure shown; thermal bound passes (M_t < 174.7-175.2 GeV), preheating open but the order of scales favours survival (topic 0.26 note).
+- Junction 13: route B with beta_s <= 8.8e-6 caps Delta ln m_e since z = 1090 at 1.5e-4 (ME1); CMB fits range from -0.9% to +1.0% and disagree. Null passes; a confirmed percent shift would rule out route B as its source.
+- No card; a CONSTRAINT card needs a CMB m_e analysis chosen in advance.
+
+## 2026-12-11 STRESS_13 addendum: junction 12 (Lambda x inflation) and a scan for more
+- Added junction 12: the measured Lambda fixes N* (53.68-54.83), hence r (T054, blind) and T_rh; the first value-type junction that data can FAIL.
+- Scanned the 210 claims: no other value-type junction (J1 refuted by T052; Sigma <= S_dS far from saturation; clocks x MICROSCOPE null; CosmIn 2017 excluded).
+- Next link of the chain: Higgs-R2 region needed by T_rh -> electroweak vacuum stability with measured m_h, m_t (field question, unread).
+
 ## 2026-12-11 - Author closed T023, T025 and T033
 
 - Author in chat: "Close all three". Cards set to CLOSED with the reason in each note; results stay INCONCLUSIVE, claim levels unchanged.
