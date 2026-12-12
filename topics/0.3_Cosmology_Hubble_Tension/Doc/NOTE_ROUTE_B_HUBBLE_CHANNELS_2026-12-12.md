@@ -3,7 +3,7 @@
 Question: the field's best early-universe fix for H₀ is a larger electron mass at recombination. Does route B, in which every SM mass carries s(ψ), give UET that fix? And what other channel does the parent action have?
 
 ## Field (B1)
-- Seto & Toda 2025 (2504.09136), Table 1, using Planck NPIPE CamSpec + Pantheon+ + DESI DR2:
+- 2504.09136 (2025), Table 1, using Planck NPIPE CamSpec + Pantheon+ + DESI DR2:
   - ΛCDM gives H₀ = 68.11 ± 0.28 km/s/Mpc, 4.82σ from SH0ES' 73.30.
   - With a varying m_e: m_e/m_e0 = 1.0101 ± 0.0046 and H₀ = 69.44 ± 0.67, 3.12σ from SH0ES. It is "the most effective solution among the four models".
 - Other Planck likelihoods give the opposite sign, −0.6% to −0.95% (2508.19081). The hint is not settled.
