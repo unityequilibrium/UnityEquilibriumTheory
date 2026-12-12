@@ -218,3 +218,38 @@ Addendum 3 left one point open: does the "extremely fine-tuned" warning of 2006.
 
 ### The threshold line stops here (AI choice)
 The QCD crossover and the heavier thresholds can only add growth for ξ_c > 0, and the QCD part needs lattice data. Growth only rescales ψ_i, so these steps cannot change the conclusion above. The line is closed until a question needs the exact G.
+
+## Addendum 6 (2026-12-12): does the action fix m_ψ? (loop size from route B and ξ_c)
+
+Code: `core/03_lanes/scalar_tensor/uet_psi_loop_mass.py`; 5 physics tests in `core/05_tests/physics/test_uet_psi_loop_mass.py` (symbolic check at 25 points, second-order finite differences, μ running identity, sign, inversion); contract `psi_loop_mass_formal`.
+
+### Answer in words
+- **At tree level, no.** The Theory Card lists m_psi2 = μ2/k as an independent parameter. The action leaves m_ψ free, as the Standard Model leaves the Yukawas free.
+- **Loops still set a floor.** In route B every mass carries ψ, the top quark's included (author 2026-12-11: the vev carries ψ). In the Einstein frame the ξ coupling also makes masses carry ψ². A top-quark loop then feeds ψ a mass whatever μ2 is. Making m_ψ much smaller than that loop needs a cancellation, which is the field's criterion of technical naturalness. Using that criterion is an AI choice; it is not a law of the action.
+- The W, Z and H loops (the vev carries ψ) are the same order with the opposite sign. Only the top is computed, and a cancellation among them would itself be a tuning.
+
+### Numbers (top quark, one loop, MS-bar at μ = m_t)
+- Linear route-B coupling: |δm_ψ| = √(3/2π²) β_s m_t²/M̄_P = **4.8×10⁻⁶ eV × β_s**. At the T051 bound (β_s = 8.8×10⁻⁶) this is **4.2×10⁻¹¹ eV**.
+- Quadratic ξ coupling: |δm_ψ| = √(3/4π²) √|ξ_c| m_t²/M̄_P = **3.4×10⁻⁶ eV × √|ξ_c|**. For ξ_c > 0 it lowers m_ψ², the same sign as the classical matter term.
+- **Largest couplings that keep m_ψ natural:**
+
+| m_ψ (eV) | β_s at most | \|ξ_c\| at most |
+|---|---|---|
+| 10⁻²² | 2×10⁻¹⁷ | 9×10⁻³⁴ |
+| 10⁻²⁰ | 2×10⁻¹⁵ | 9×10⁻³⁰ |
+| 10⁻¹⁸ | 2×10⁻¹³ | 9×10⁻²⁶ |
+| 10⁻¹⁶ | 2×10⁻¹¹ | 9×10⁻²² |
+| 10⁻¹⁰ | 2×10⁻⁵ | 9×10⁻¹⁰ |
+
+### What it means (AI reading)
+- **Fuzzy-dark-matter ψ (m ≈ 10⁻²⁰ eV) is natural only if both couplings are tiny:** β_s ≲ 2×10⁻¹⁵, 10¹⁰ below MICROSCOPE, and |ξ_c| ≲ 10⁻²⁹. Then every handle of addenda 1–5 (clocks, the fixed clock ratio, BBN through ξ_c, pulsar timing) is far out of reach.
+- **Read the other way:** if ξ_c is of order 1, as the threshold addenda assumed, the natural mass is about 3×10⁻⁶ eV. ψ could still be dark matter there by misalignment (ψ_i ≈ 10¹³ GeV by the [recall] formula), but it would be a heavy, invisible field for clocks, not a fuzzy one.
+- **So route (A) splits in two:**
+  - **(A-light)** m_ψ ≲ 10⁻¹⁸ eV with fine-tuned μ2: the clock handles live there, at the price of a tuning of 10¹⁰ or more against the top loop.
+  - **(A-natural)** m_ψ ≳ 4.8×10⁻⁶ β_s eV and ≳ 3.4×10⁻⁶ √|ξ_c| eV: no tuning, but the couplings that matter are too weak to see.
+- **This is the field's known problem** of light dilaton dark matter (2507.12514 notes bounds sit about 10⁶ above "natural" values). It is not UET-distinct. What is specific is that route B fixes the ratios, so the top loop cannot be switched off by setting one charge to zero.
+- **An open question in the author's frame:** the author chose that only differences of zero-point energy gravitate (2026-12-09). The ξ loop is a ψ-dependent zero-point energy, so it is a difference and should count, but this has not been derived. If it does not count, only the β_s floor remains. That is a research question, not a question for the author.
+
+### How this joins the rest
+- The dark-matter line now has a clear fork: tuning for visibility, or naturalness and invisibility.
+- Neither branch has a card. The data are null, and the natural branch predicts nothing within reach.

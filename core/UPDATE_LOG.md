@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-12 Addendum 6: the action leaves m_psi free; route B and xi_c give it a natural floor (no claim)
+- Tree level: m_psi2 = mu2/k is independent on the Theory Card. One top-quark loop: |dm| = 4.8e-6 eV x beta_s (4.2e-11 eV at T051) and 3.4e-6 eV x sqrt|xi_c|.
+- Fuzzy-DM psi at 1e-20 eV is natural only for beta_s <~ 2e-15 and |xi_c| <~ 1e-29; then no clock, BBN or pulsar handle is in reach. Route (A) splits: tuned and visible, or natural and invisible.
+- Code core/03_lanes/scalar_tensor/uet_psi_loop_mass.py, 5 physics tests, contract psi_loop_mass_formal. Field's known naturalness problem; not UET-distinct.
+
 ## 2026-12-12 Addendum 5: matter makes psi unstable only in neutron stars at xi_c of order 1 (no claim)
 - Square-well onset sqrt(xi_c kappa rho) R > pi/2: xi_c needed is 1.8 (neutron star; DEF scalarization gives 2.17), 2.7e3 (white dwarf), 1.9e5 (Sun), 5.9e8 (Earth), 3e6 (halo, where m^2 also wins).
 - So 0 < xi_c <~ 2 costs only the early growth G (about x2 at xi_c 1), not a fine-tuning; both signs stay open for dark-matter psi at |xi_c| <~ 2.

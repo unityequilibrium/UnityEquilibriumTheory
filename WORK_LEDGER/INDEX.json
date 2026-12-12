@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1353,
+    "entries": 1354,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1097,
+      "research": 1098,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "e0e46f79b92c0ab33e260af11253435ddc3a5004a9ae309071a19b6103114c17",
-      "entries": 10
+      "sha256": "d74a914ba316ab14b989e766a94a1d19639eb1c4b7841c663e78d8f940b5ca94",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -27561,9 +27561,29 @@
       "source": "2026/2026-12-12.md",
       "anchor": "core-where-matter-can-make-psi-unstable-today-addendum-5",
       "start_line": 102,
-      "end_line": 111,
+      "end_line": 112,
       "title": "Core: where matter can make psi unstable today (addendum 5)",
-      "entry_sha256": "485eb903ff92f4d0cfe12f9cadf4f5d0fcf1d3a9f1b57bc9877a74dd2ba8103d",
+      "entry_sha256": "51f5bb62ce2caaf2aac83e24205a08b8fbc16387811240dd657fb532520b5202",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-the-action-leaves-m_psi-free-loop-floor-from-route-b-and-xi_c-addendum-6",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-the-action-leaves-m_psi-free-loop-floor-from-route-b-and-xi_c-addendum-6",
+      "start_line": 113,
+      "end_line": 122,
+      "title": "Core: the action leaves m_psi free; loop floor from route B and xi_c (addendum 6)",
+      "entry_sha256": "4147bd2b601018fc0e9d5c358e85c64aff4f03a6c2fa9d48e60c7beac6da2cee",
       "stream": "research",
       "areas": [
         "research-core"
