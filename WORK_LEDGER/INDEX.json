@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1348,
+    "entries": 1349,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1092,
+      "research": 1093,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "d7cb922505c2747c672263b2c91d54a5bf9e5e8992f5c905eee096d26f914c0c",
-      "entries": 5
+      "sha256": "959fd2b847f12d127db562304083221a13fd0c22c8dfc23de323675e030079b8",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -27461,9 +27461,29 @@
       "source": "2026/2026-12-12.md",
       "anchor": "topic-01-dilaton-dark-matter-papers-read-route-b-bound-on-d_sm",
       "start_line": 47,
-      "end_line": 56,
+      "end_line": 57,
       "title": "Topic 0.1: dilaton dark-matter papers read, route-B bound on d_s(m)",
-      "entry_sha256": "e3de0690b2f4aef2cb2ef752698526a831befbacc3064a2a5f7812b7bf5a88a8",
+      "entry_sha256": "0f066fdc741e53f60e52b32c7956e1fd87eb521e3c2fe1d1a7f041dae6aba199",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-route-a-dark-matter-psi-and-the-rest-of-the-action",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-route-a-dark-matter-psi-and-the-rest-of-the-action",
+      "start_line": 58,
+      "end_line": 67,
+      "title": "Core: route (A) dark-matter psi and the rest of the action",
+      "entry_sha256": "5c89ff11cd0f63f21a72b96d0c4fb2ecd14f83b347e065dc16ea3557d2a58a1f",
       "stream": "research",
       "areas": [
         "research-core"

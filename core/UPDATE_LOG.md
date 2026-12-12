@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-12 Addendum: route (A) and the rest of the action (no claim)
+- Misalignment [recall] needs psi_i ~ 0.045, 0.014, 0.004 reduced Planck masses at m = 1e-22, 1e-20, 1e-18 eV; frozen during BBN.
+- Masses at BBN shift by at most 4e-7 (no conflict); G shifts by xi_c psi_i^2, so BBN gives xi_c <~ 50, 500, 5000: a new dark-matter link to the non-minimal coupling, alongside T001.
+- Today G would oscillate at 2m with about 8 xi_c times the standard pulsar-timing signal; a possible second handle, not computed. Next: read Khmelnitsky-Rubakov and the NANOGrav ULDM search.
+
 ## 2026-12-12 Note: what the parent action allows dark matter to be (no claim)
 - Author did not know whether dark matter carries psi, so it became a research question. The action holds only gravity, phi (= psi) and Standard Model matter (chi = bosonic composites); no separate dark-matter field.
 - Options: (A) dark matter = oscillations of psi about phi* (misalignment; field class 1405.2925), (B) a new field outside the action, (C) no particle (topic 0.1: trouble with clusters, CMB).

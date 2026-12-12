@@ -53,3 +53,21 @@ Sources: Arvanitaki, Huang & Van Tilburg 2015, arXiv 1405.2925; clock searches 2
 - **Line:** route B → T051 (coupling) → T052 FAIL (ψ as dark energy with g_c at the bound) → T053 clocks → Oklo → BBN → matter-driven ψ (too small to see).
 - **Next:** (A) dark-matter ψ (oscillating). Its fixed charge ratios across clock types are the first thing in this line that could separate UET from the field's free-coupling model.
 - **Next wave:** a field map of the dilaton dark-matter bounds with their charge combinations. Read the clock papers above; ask before any download.
+
+## Addendum (2026-12-12): what route (A) does to the rest of the action (words; rough sizes from recalled formulas)
+- **The starting displacement:**
+  - For the oscillation to make all the dark matter, ψ must start displaced by ψ_i ≈ 1×10¹⁷ GeV × (m/10⁻²² eV)^(−1/4). In units of the reduced Planck mass this is 0.045, 0.014 and 0.004 at m = 10⁻²², 10⁻²⁰ and 10⁻¹⁸ eV. These values use the misalignment formula of Hui et al. 2017 [recall].
+  - Until H falls to about m, ψ stays frozen at ψ_i. So BBN happens while ψ is still frozen.
+- **Masses during BBN, through the coupling β_s:**
+  - Δln s = β_s ψ_i/M̄_P, which is at most 4×10⁻⁷, 1.3×10⁻⁷ and 4×10⁻⁸ at those three masses.
+  - The BBN bound is about 10⁻². **No conflict.**
+- **Gravity during BBN, through F = 1 + ξ ψ² (ξ_c in canonical units; AI normalisation, factors of order 1 unchecked):**
+  - ΔG/G ≈ ξ_c (ψ_i/M̄_P)².
+  - The BBN bound |ΔG/G| ≲ 0.1 [recall] gives ξ_c ≲ 50, 500 and 5000 at the three masses.
+  - So route (A) adds a **new link between dark matter and the non-minimal coupling ξ_c**. T001 (binary pulsars, L2) excludes only one interval of ξ_c, so the two together narrow it.
+- **Gravity today:**
+  - The oscillating ψ makes G oscillate at frequency 2m with δG/G ~ ξ_c (ψ₀/M̄_P)²/2.
+  - Locally this is about ξ_c × 5×10⁻¹⁷ at m = 10⁻²² eV, which is about 8 ξ_c times the field's standard pulsar-timing signal Ψ_c = πGρ_DM/m² (Khmelnitsky & Rubakov 2014 [recall]).
+  - **If ξ_c ≳ 1, UET's signal in pulsar-timing arrays would be larger than the standard fuzzy-dark-matter signal.** This is a second fixed-relation handle. It is not computed: the effect of a varying G on the pulsars and on Earth's clocks has not been worked out.
+- **Status:** AI sketch, recalled formulas, no claim.
+- **Next wave:** read Khmelnitsky–Rubakov and the NANOGrav ultralight-dark-matter search. Then work out, in words, how an oscillating G enters pulsar timing before computing anything.
