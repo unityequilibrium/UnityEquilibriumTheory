@@ -349,3 +349,28 @@ Every mechanism here is a known field model: dilaton dark matter, quadratic coup
 - This tightens the rough "ξ_c ≲ 50" at 10⁻²² eV to about 16–21. It matches 2006.04820's |ξ_c| ~ 12 in order.
 - **For the open sign question:** the BBN window is wide compared with the |ξ_c| ≲ 2 that addendum 5 left open. So at the masses the field allows (m ≳ 10⁻²¹ eV for all of the dark matter [recall]), BBN does not decide the sign. Neutron-star scalarization (ξ_c > 0, onset near 1.8–2.2) stays the tighter handle.
 - The closing summary is unchanged. Not UET-distinct.
+
+## Addendum 10 (2026-12-12): the neutron-star side read; combined window on ξ_c for dark-matter ψ
+### What the field says (Zhao, Freire, Kramer, Shao & Wex 2022, 2201.03771; the source of T001)
+- Seven binary pulsars give |α_A| ≲ 0.006 at 90% CL for β₀ between −4.8 and −4.0. The authors add "and by extension in the whole parameter space of DEF gravity": spontaneous scalarization is ruled out for every observed neutron-star mass and every equation of state in use.
+- The limit holds for massless scalars only. "Binary pulsar experiments are naturally insensitive to sufficiently short-range/massive fields". In T001 this is the domain m_ψ ≤ 2.5×10⁻¹⁸ eV.
+
+### Mapped to UET (C_UET_DEF_MAPPING, β₀ = −2ξ_c; AI reading)
+- **What T001 registered:** only ξ_c ∈ [2.0, 2.4], the analysed range (L2, unchanged here).
+- **What the field reads beyond that:** a more negative β₀ (ξ_c > 2.4) scalarizes lighter stars, with larger charges, so it is excluded too. This is the authors' "by extension" claim. It was not registered as a separate test.
+- **Below ξ_c ≈ 2.0 (β₀ > −4.0):** no star scalarizes, so pulsars give no bound. The square-well onset estimate of addendum 2 (ξ_c ≈ 1.8) sits at this edge.
+- **Dark-matter ψ does not change the map.** The local background is ψ₀ ≈ √(2ρ_DM)/m ≈ 9×10⁻¹⁰ M̄ at 10⁻²¹ eV (ρ_DM = 0.3 GeV cm⁻³ [recall]). So α₀ = −2ξ_c ψ₀ is negligible, and the expansion around ψ₀ = 0 holds.
+
+### Combined window for ψ as all of the dark matter (BBN from BG1, 2σ; pulsars as read above)
+| m_ψ (eV) | BBN lower edge | upper edge | upper edge set by |
+|---|---|---|---|
+| 10⁻²¹ | −49 | ≈ 2.0 | pulsars (BBN alone: 66) |
+| 10⁻²⁰ | −155 | ≈ 2.0 | pulsars (BBN: 208) |
+| 10⁻¹⁹ | −491 | ≈ 2.0 | pulsars (BBN: 658) |
+| ≤ 2.5×10⁻¹⁸ | −2450 | ≈ 2.0 | pulsars (BBN: 3290) |
+| > 2.5×10⁻¹⁸ | BBN only | BBN only | pulsars do not apply |
+
+- **The window is one-sided.** ξ_c > 0 is capped near 2 by neutron stars, and ξ_c < 0 only by BBN, tens to thousands times wider.
+- So the sign of ξ_c is still not decided. What the data do say is that **a positive ξ_c, if it exists, sits below the onset of scalarization**. Addendum 5's open interval |ξ_c| ≲ 2 is exactly what survives on the positive side.
+- **What would decide the sign:** a negative ξ_c is limited only by BBN, so a tighter BBN G measurement (Y_p, D/H) or the CMB G_rec would be needed. Neither is in reach at |ξ_c| ≲ 2: G_BBN/G₀ − 1 ≈ 2ξ_c × 0.003 ≈ 0.6% at 10⁻²¹ eV, against today's ±5%.
+- Not UET-distinct. The closing summary stands. No card: T001 already holds the registered interval.

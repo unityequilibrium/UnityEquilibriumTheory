@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1363,
+    "entries": 1364,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1107,
+      "research": 1108,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "ac5b7ae917fd882a40af2d428706c188dd46d8a4052b6c998d0c0f15b552eee4",
-      "entries": 20
+      "sha256": "f789a4d52224d894ddc3a1a81647640cfdb5897c8ae98167864626abb6e30e68",
+      "entries": 21
     },
     {
       "path": "2026-08-14.md",
@@ -27761,9 +27761,29 @@
       "source": "2026/2026-12-12.md",
       "anchor": "core-bg1-bbn-shift-of-g-with-computed-misalignment-psi_i",
       "start_line": 212,
-      "end_line": 221,
+      "end_line": 222,
       "title": "Core BG1: BBN shift of G with computed misalignment psi_i",
-      "entry_sha256": "b195756a89277bc5c180bb07c0ed9aa4849f1f63975b277406a5a9d4292e8138",
+      "entry_sha256": "cb5f134c98f9b728bdbedc35908793a396e996c3f94b2317d38a59b7e127c4a3",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-neutron-star-scalarization-bounds-read-combined-xi_c-window",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-neutron-star-scalarization-bounds-read-combined-xi_c-window",
+      "start_line": 223,
+      "end_line": 232,
+      "title": "Core: neutron-star scalarization bounds read; combined xi_c window",
+      "entry_sha256": "796f123c122bfc31e88807fb22124c9d0ad11b00aeeba3ea1cb7b4de20171416",
       "stream": "research",
       "areas": [
         "research-core"

@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-12 Neutron-star side read: combined xi_c window for dark-matter psi (no card)
+- ZFKSW22 (2201.03771, T001's source) rule out scalarization "by extension in the whole parameter space of DEF gravity" for massless scalars; T001 registered only xi_c in [2.0, 2.4] (unchanged).
+- Read with BG1: for psi as all dark matter and m <= 2.5e-18 eV, xi_c sits between the BBN edge (-49 at 1e-21 eV, -155 at 1e-20) and about +2.0 (pulsars); one-sided window.
+- Sign of xi_c undecided; a positive xi_c must sit below scalarization onset. Deciding negative xi_c needs G_BBN to ~0.6% (today +-5%). Dark-matter note addendum 10.
+
 ## 2026-12-12 BG1: BBN shift of G for dark-matter psi, psi_i computed (no card)
 - psi_i from oscillation onset (radiation + matter, checked against the exact Bessel solution and its closed form): 1.35e17 GeV (m/1e-22 eV)^(-1/4), 35% above the recalled value.
 - G_BBN/G_0 = 1/(1 + xi_c psi_i^2) in the 2-sigma band [0.94, 1.05] (Alvey et al. 2020) allows xi_c in -15.5..20.8 at 1e-22 eV, -155..208 at 1e-20 eV; matches 2006.04820's ~12 in order.

@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1107. Counts describe records, not accomplishments.
+Indexed entries: 1108. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-12 | [Core: neutron-star scalarization bounds read; combined xi_c window](2026/2026-12-12.md#core-neutron-star-scalarization-bounds-read-combined-xi_c-window) (L223) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Core BG1: BBN shift of G with computed misalignment psi_i](2026/2026-12-12.md#core-bg1-bbn-shift-of-g-with-computed-misalignment-psi_i) (L212) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Core BV1: route-B Higgs vev at BBN and the lithium problem](2026/2026-12-12.md#core-bv1-route-b-higgs-vev-at-bbn-and-the-lithium-problem) (L201) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Topic 0.23: junction 13 added to STRESS_13](2026/2026-12-12.md#topic-023-junction-13-added-to-stress_13) (L190) | research-core | explicit_stream_and_area |
