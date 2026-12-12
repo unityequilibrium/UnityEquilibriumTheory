@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-12 Addendum 3: sign of xi_c derived; e+e- annihilation grows a frozen psi when xi_c > 0 (no claim)
+- Jordan and Einstein frames agree (physics test): m_eff^2 = m^2 - xi_c [kappa (rho - 3p) + 2 Lambda]; xi_c > 0 is the DEF scalarization and tachyonic (alpha < 0) branch, xi_c < 0 the stable one with the BBN bound (C_SY1 sign).
+- Fermi-Dirac e+e-: trace share peaks at 0.101 at T = 0.158 MeV; frozen psi grows x1.61 (xi_c 1), x2 (1.53), x10 (6.9), x29 (12); muon and QCD thresholds not computed.
+- Route (A) survives either sign at xi_c of order 1 (growth only rescales the unseen psi_i); xi_c < 0 is the clean branch. Code core/03_lanes/scalar_tensor/uet_xi_sign.py, 5 physics tests, contract xi_sign_formal.
+
 ## 2026-12-12 Addendum 2: xi is the field's quadratic universal coupling; pulsar-timing papers read (no claim)
 - Einstein frame (where the author books the ledger): masses times F^(-1/2), so xi_c is Sibiryakov et al.'s alpha = phi^2/Lambda^2 with Lambda = M_P sqrt(2/xi_c); their BBN analysis applies to the xi part.
 - Stated numbers: BBN sensitive to m Lambda, transition near 1/Lambda = 1e-18 GeV^-1 (xi_c about 12); negative alpha is tachyonic unless fine-tuned. NANOGrav 11-yr Psi_c < 1.14e-15; KR signal 4.9e-16 at 1e-23 eV.

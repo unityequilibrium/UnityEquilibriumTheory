@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1350,
+    "entries": 1351,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1094,
+      "research": 1095,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "06214fa76d17be5445e1a0efd0b8893c35cd10eadaf466ce8af76bfcdecef731",
-      "entries": 7
+      "sha256": "0aecef4dcfa24b8b529c85d3221d76e52955377c14b2e7bb4ff829d2c2c4a76a",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -27501,9 +27501,29 @@
       "source": "2026/2026-12-12.md",
       "anchor": "core-pulsar-timing-and-bbn-papers-read-xi-is-a-quadratic-universal-coupling",
       "start_line": 69,
-      "end_line": 78,
+      "end_line": 79,
       "title": "Core: pulsar-timing and BBN papers read; xi is a quadratic universal coupling",
-      "entry_sha256": "9c6655e8814b1c03b38485e4529a7081715738b4c83ca37e3fd3aec3c886b764",
+      "entry_sha256": "249fbeaed5c15f61cccb042af1dc61d04170130a3464d3de54894df90676f7a1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-sign-of-xi_c-derived-ee--growth-of-a-frozen-psi",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-sign-of-xi_c-derived-ee--growth-of-a-frozen-psi",
+      "start_line": 80,
+      "end_line": 89,
+      "title": "Core: sign of xi_c derived; e+e- growth of a frozen psi",
+      "entry_sha256": "aa21e7d1a40e5991d9b7f3e3437338fd068cc8f828afcddfa6620f6f33a61d12",
       "stream": "research",
       "areas": [
         "research-core"

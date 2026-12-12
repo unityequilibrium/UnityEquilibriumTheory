@@ -115,3 +115,48 @@ Papers were read as HTML text through the web-fetch agent, and their figures cou
 
 ### Next wave
 Check the sign carefully in a short derivation. Take the Jordan-frame F = 1 + ξ_c ψ²/M̄² to the Einstein frame, find the sign of α, and find the sign of the effective-mass term in matter. Then decide whether route (A) needs ξ_c < 0. This is a derivation, so it gets physics tests.
+
+## Addendum 3 (2026-12-12): the sign of ξ_c, derived
+
+Code: `core/03_lanes/scalar_tensor/uet_xi_sign.py`; physics tests `core/05_tests/physics/test_uet_xi_sign.py` (5 passed).
+
+### In words
+- The Theory Card fixes the convention: F = 1 + κ ξ_c ψ², signature (−,+,+,+), and +F(R − 2Λ)/(2κ) in L.
+- **Jordan frame:** the term ξ_c (R − 2Λ) ψ in the ψ equation acts as a negative mass². In a background,
+  m_eff² = m² − ξ_c [κ(ρ − 3p) + 2Λ].
+- **Einstein frame:** matter sees A = F^(−1/2). The matter term (ρ − 3p)·A, together with Λ/(κF), gives the same m_eff². This is a second, independent route, and it agrees at 25 random points to better than 1e-10.
+- The same A gives DEF β₀ = −2ξ_c, the value already on the Theory Card.
+- **Result (AI derivation):**
+  - **ξ_c > 0:** masses shrink in the Einstein frame (α < 0), matter lowers m_eff², and the field is on the DEF scalarization branch. **This is the tachyonic branch of 2006.04820.** Addendum 2 had it right.
+  - **ξ_c < 0:** matter adds mass to ψ, so ψ is stable. Masses grow with ψ² (α > 0), the branch that has the BBN bound (Λ ≳ 10¹⁸ GeV, |ξ_c| ≲ about 12, mass dependent). It is the same sign as the symmetron of C_SY1.
+
+### How much it matters: growth of a frozen ψ during e⁺e⁻ annihilation
+- While H ≫ m, ψ is frozen. In the radiation era the matter term exists only where a particle species stops being relativistic.
+- Σ = (ρ − 3p)/ρ_total, computed from ideal Fermi–Dirac e⁺e⁻, peaks at **Σ_max = 0.101 at T = 0.158 MeV**.
+- Growth factor G of ψ from T = 10 MeV to T = 5 keV:
+
+| ξ_c | −12 | 1 | 1.53 | 2.2 | 6.9 | 12 | 100 |
+|---|---|---|---|---|---|---|---|
+| G | −0.12 (oscillates, stable) | 1.61 | 2 | 2.57 | 10 | 29 | 2.6×10⁵ |
+
+- The muon, QCD and heavier thresholds are not computed (AI choice). They would add more growth for ξ_c > 0.
+
+### What this means for route (A) (AI reading)
+- **ξ_c > 0 does not kill route (A) automatically:**
+  - ψ_i before the thresholds is not observed. A growth of order G only means the initial value was smaller by a factor G.
+  - At ξ_c ≳ 7 the growth is large (G ≥ 10) and happens during BBN itself (T ≈ 0.5–0.05 MeV). The BBN-era value of ψ is then set by the thresholds, not by ψ_i.
+  - Whether 2006.04820's "extremely fine-tuned" applies already at ξ_c ≈ 1 is not settled by its text; this is open.
+- **ξ_c < 0 is the clean branch:**
+  - ψ is stable.
+  - The BBN bound of 2006.04820 applies directly.
+  - T001 says nothing on this branch: its excluded window is ξ_c ∈ [2.0, 2.4] for a light ψ.
+- **Combined picture for dark-matter ψ:**
+  - ξ_c ∈ [2.0, 2.4] is already excluded (T001, L2) for m ≲ 2.5×10⁻¹⁸ eV, which covers the dark-matter masses here.
+  - The rest of ξ_c > 0 grows ψ through the thresholds.
+  - ξ_c < 0 is bounded by BBN to roughly |ξ_c| ≲ 12.
+- **Not UET-distinct:** this is the standard frame change and the standard threshold effect.
+- **Distinct:** the ψ that would be dark matter also has the route-B linear charge d_s. That charge does not depend on the sign of ξ_c.
+
+### Next
+- Muon and QCD thresholds: QCD needs lattice trace-anomaly data, which counts as data, so ask first.
+- Or turn to which sign the author means. The action does not fix it, so it is a research question, not a question for the author.
