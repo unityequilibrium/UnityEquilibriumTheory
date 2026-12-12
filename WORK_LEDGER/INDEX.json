@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1373,
+    "entries": 1374,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1117,
+      "research": 1118,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "664bf99190bf9d92a958c9e1702e3f018553f5272a5c297023224dc8cccd987d",
-      "entries": 8
+      "sha256": "8c1c4be2fbf91693c4962ec4c25096f1adc3adc4ef8c5b0f9ad8a43f3ff8e212",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -27966,9 +27966,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "core--topic-08-mg1-route-b-psi-in-the-muon-g-2",
       "start_line": 74,
-      "end_line": 82,
+      "end_line": 83,
       "title": "Core + topic 0.8: MG1, route-B psi in the muon g-2",
-      "entry_sha256": "b833fe1832d93ffe7e9cac88ef2abed168923875f162e4b9185dc4afdded6828",
+      "entry_sha256": "c0440e08935f1c79028a9ce2986b2e24a4254ea9b5bb6681470d23006f632ecb",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-023-stress_13-junction-14-dark-matter-psi-with-xi_c-at-bbn-and-neutron-stars",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-023-stress_13-junction-14-dark-matter-psi-with-xi_c-at-bbn-and-neutron-stars",
+      "start_line": 84,
+      "end_line": 92,
+      "title": "Topic 0.23: STRESS_13 junction 14, dark-matter psi with xi_c at BBN and neutron stars",
+      "entry_sha256": "315b7948be69c2dda37533db9d3d5af86efebe1b82541cef801f291ed9df3392",
       "stream": "research",
       "areas": [
         "research-core"

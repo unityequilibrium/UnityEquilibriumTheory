@@ -134,3 +134,33 @@ UET derive ชั้น 2 และ 3 ออกมาจาก action เดี�
 - **What can fail:** a confirmed shift above 1.5×10⁻⁴ (in practice a > 3σ detection at the percent level) rules out route B as its source. The ξ_c coupling cannot stand in, because it is universal: it changes G, not m_e/m_p.
 - **Why it differs from 12:** junction 12 can FAIL on a number the theory gives (r). Junction 13 can only FAIL on a detection. A detection would also need a mechanism that is not route B (a quadratic coupling, 2405.10358). That would be a rescue: STANDARD §16.4 would then require a new L0 claim with a prediction of its own.
 - **Card:** none for now. A CONSTRAINT card is possible once a CMB m_e analysis is chosen in advance. The forecast is a consistency check only, because route B's prediction equals the ΛCDM null.
+
+## Addendum 2026-12-13: junction 14, one ψ is both the dark matter and the ξ_c scalar (route A, AI choice)
+
+**Junction.** If ψ is all of the dark matter, its amount (Ω_c) fixes ψ before oscillation. Its curvature coupling ξ_c then moves G at BBN. The neutron-star onset caps ξ_c > 0.
+- Sources: BG1–BG3 in `core/03_lanes/scalar_tensor/`, and addenda 9–14 of `core/NOTE_WHAT_DARK_MATTER_CAN_BE_2026-12-12.md`.
+- **Kind:** relation, since ρ_DM, ξ_c and G_BBN are tied together.
+- **Size:** the window is about −2.3 to −2.9 up to +2.0 at 2×10⁻²⁰ to 2×10⁻¹⁹ eV.
+
+**New number (BG3, 0.67 MeV, rate term included):** the BBN shift s = ΔG/G (sign aside) inside the window.
+
+| ξ_c | −2 | −1 | −0.5 | −0.1 | +0.1 | +0.5 | +1 | +1.8 |
+|---|---|---|---|---|---|---|---|---|
+| s at 2×10⁻²⁰ eV | −1.05×10⁻² | −7.1×10⁻⁴ | −1.9×10⁻⁴ | −2.4×10⁻⁵ | 2.0×10⁻⁵ | 6.8×10⁻⁵ | 9.0×10⁻⁵ | 9.0×10⁻⁵ |
+| s at 10⁻¹⁹ eV | −3.8×10⁻³ | −3.0×10⁻⁴ | −8.2×10⁻⁵ | −1.1×10⁻⁵ | 8.8×10⁻⁶ | 3.1×10⁻⁵ | 4.1×10⁻⁵ | 4.2×10⁻⁵ |
+
+**Reading (AI):**
+- **The positive branch hides.** For 0 < ξ_c < 1.8, below the neutron-star onset, s saturates at ≤ 9×10⁻⁵. The tachyonic kick after BBN makes ψ smaller at BBN the larger ξ_c is.
+  - BBN would need G to about 10⁻⁴. Today's 2σ band is about ±5%.
+  - The neutron stars see nothing below the onset.
+  - So a positive ξ_c below about 1.8 is not reachable by any handle read so far.
+- **The negative branch shows.** A BBN measurement of G at 1% reaches ξ_c ≈ −2, and at about 0.07% reaches −1.
+- **Null passes:** yes, at today's precision.
+- **What would fail route A here:**
+  - a BBN G shift of more than about 1% in either direction at these masses;
+  - scalarization seen with a light dark-matter scalar, which would place ξ_c ≳ 1.8 inside the excluded T001 band.
+- **Not UET-distinct:** the field's quadratic-coupling dark matter (2006.04820) has the same structure. What is UET-specific is that the same ψ also carries the route-B charge β_s (≤ 8.8×10⁻⁶).
+- **Null junctions found in the same pass** (no relation forced, recorded so they are not reopened):
+  - ψ self-scattering in clusters: 10⁻¹⁰⁵ cm²/g (SI1, topic 0.15).
+  - Muon g-2: 3×10⁻⁵¹ (MG1, topic 0.8).
+  - Halos: ξ_c κρ/m² ≤ 3×10⁻¹⁹.

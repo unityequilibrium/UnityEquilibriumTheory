@@ -1,5 +1,10 @@
 # Topic 0.23 update log
 
+## 2026-12-13 STRESS_13 addendum: junction 14 (dark-matter psi x xi_c x BBN x neutron stars)
+- Relation-type: Omega_c fixes psi, xi_c moves G at BBN, the neutron-star onset caps xi_c > 0; window about -2.3..-2.9 to +2.0 at 2e-20..2e-19 eV (BG3).
+- New: for 0 < xi_c < 1.8 the BBN shift saturates at <= 9e-5 (the kick shrinks psi at BBN), so the positive branch hides from every handle read; the negative branch shows at 1% (xi_c ~ -2) and 0.07% (-1).
+- Route A fails if BBN G moves by more than about 1% at these masses. Null junctions recorded: self-scattering 1e-105 cm^2/g, g-2 3e-51, halos 3e-19.
+
 ## 2026-12-12 STRESS_13 addendum: junction 12 followed up, junction 13 (MICROSCOPE x recombination m_e)
 - Junction 12: no failure shown; thermal bound passes (M_t < 174.7-175.2 GeV), preheating open but the order of scales favours survival (topic 0.26 note).
 - Junction 13: route B with beta_s <= 8.8e-6 caps Delta ln m_e since z = 1090 at 1.5e-4 (ME1); CMB fits range from -0.9% to +1.0% and disagree. Null passes; a confirmed percent shift would rule out route B as its source.
