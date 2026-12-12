@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1093. Counts describe records, not accomplishments.
+Indexed entries: 1094. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-12 | [Core: pulsar-timing and BBN papers read; xi is a quadratic universal coupling](2026/2026-12-12.md#core-pulsar-timing-and-bbn-papers-read-xi-is-a-quadratic-universal-coupling) (L69) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Core: route (A) dark-matter psi and the rest of the action](2026/2026-12-12.md#core-route-a-dark-matter-psi-and-the-rest-of-the-action) (L58) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Topic 0.1: dilaton dark-matter papers read, route-B bound on d_s(m)](2026/2026-12-12.md#topic-01-dilaton-dark-matter-papers-read-route-b-bound-on-d_sm) (L47) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Topic 0.1: field map of ultralight dilaton-like dark matter](2026/2026-12-12.md#topic-01-field-map-of-ultralight-dilaton-like-dark-matter) (L36) | research-core | explicit_stream_and_area |

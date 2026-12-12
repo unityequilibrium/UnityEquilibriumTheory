@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-12 Addendum 2: xi is the field's quadratic universal coupling; pulsar-timing papers read (no claim)
+- Einstein frame (where the author books the ledger): masses times F^(-1/2), so xi_c is Sibiryakov et al.'s alpha = phi^2/Lambda^2 with Lambda = M_P sqrt(2/xi_c); their BBN analysis applies to the xi part.
+- Stated numbers: BBN sensitive to m Lambda, transition near 1/Lambda = 1e-18 GeV^-1 (xi_c about 12); negative alpha is tachyonic unless fine-tuned. NANOGrav 11-yr Psi_c < 1.14e-15; KR signal 4.9e-16 at 1e-23 eV.
+- If xi_c > 0, dark-matter psi sits on the tachyonic branch; sign convention to be derived next. One psi ties rho_DM, d_s and Lambda(xi_c).
+
 ## 2026-12-12 Addendum: route (A) and the rest of the action (no claim)
 - Misalignment [recall] needs psi_i ~ 0.045, 0.014, 0.004 reduced Planck masses at m = 1e-22, 1e-20, 1e-18 eV; frozen during BBN.
 - Masses at BBN shift by at most 4e-7 (no conflict); G shifts by xi_c psi_i^2, so BBN gives xi_c <~ 50, 500, 5000: a new dark-matter link to the non-minimal coupling, alongside T001.

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1349,
+    "entries": 1350,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1093,
+      "research": 1094,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "959fd2b847f12d127db562304083221a13fd0c22c8dfc23de323675e030079b8",
-      "entries": 6
+      "sha256": "06214fa76d17be5445e1a0efd0b8893c35cd10eadaf466ce8af76bfcdecef731",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -27481,9 +27481,29 @@
       "source": "2026/2026-12-12.md",
       "anchor": "core-route-a-dark-matter-psi-and-the-rest-of-the-action",
       "start_line": 58,
-      "end_line": 67,
+      "end_line": 68,
       "title": "Core: route (A) dark-matter psi and the rest of the action",
-      "entry_sha256": "5c89ff11cd0f63f21a72b96d0c4fb2ecd14f83b347e065dc16ea3557d2a58a1f",
+      "entry_sha256": "d4c96001f76e62bd935804f6b5eb5ab4900b5dbb6aa7a893675faaa36c12e167",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-pulsar-timing-and-bbn-papers-read-xi-is-a-quadratic-universal-coupling",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-pulsar-timing-and-bbn-papers-read-xi-is-a-quadratic-universal-coupling",
+      "start_line": 69,
+      "end_line": 78,
+      "title": "Core: pulsar-timing and BBN papers read; xi is a quadratic universal coupling",
+      "entry_sha256": "9c6655e8814b1c03b38485e4529a7081715738b4c83ca37e3fd3aec3c886b764",
       "stream": "research",
       "areas": [
         "research-core"

@@ -71,3 +71,47 @@ Sources: Arvanitaki, Huang & Van Tilburg 2015, arXiv 1405.2925; clock searches 2
   - **If ξ_c ≳ 1, UET's signal in pulsar-timing arrays would be larger than the standard fuzzy-dark-matter signal.** This is a second fixed-relation handle. It is not computed: the effect of a varying G on the pulsars and on Earth's clocks has not been worked out.
 - **Status:** AI sketch, recalled formulas, no claim.
 - **Next wave:** read Khmelnitsky–Rubakov and the NANOGrav ultralight-dark-matter search. Then work out, in words, how an oscillating G enters pulsar timing before computing anything.
+
+## Addendum 2 (2026-12-12): pulsar-timing papers read; ξ is the field's "quadratic universal coupling"
+Papers were read as HTML text through the web-fetch agent, and their figures could not be read:
+- Khmelnitsky & Rubakov 2014 (1309.5888)
+- Porayko & Postnov 2014 (1408.4670)
+- the NANOGrav 15-year binary-pulsar paper (2611.30487)
+- Sibiryakov et al. 2020 (2006.04820), sections 4.1.3–5
+
+### Physics in words
+- **The idea:** move from the frame where gravity has F(ψ)R to the frame where gravity is fixed. The author already chose to book the ledger in that fixed-gravity (Einstein) frame. In that frame every mass is multiplied by F^(−1/2) ≈ 1 − ξ_c ψ²/(2M̄_P²) (standard result [AI derivation, textbook frame change]).
+- **That is exactly the field's "universal quadratic coupling":**
+  - It acts on every mass, Λ_QCD included, and leaves α alone. The equivalence principle holds, because it is a metric coupling.
+  - Sibiryakov et al. write the same thing as α(φ) = ±φ²/Λ². So **Λ = M̄_P √(2/ξ_c)**: 3.4×10¹⁸ GeV at ξ_c = 1, 1.1×10¹⁸ GeV at ξ_c = 10.
+- **This corrects the first addendum:**
+  - The "oscillating G" is not a new signal. It is the field's quadratic universal coupling model, with Λ set by ξ_c.
+  - Sibiryakov et al.'s BBN analysis does apply to UET, **for the ξ part** (the quadratic coupling). It does not apply to the route-B linear charges, as the topic-0.1 addendum said.
+- **What is UET-specific:** one ψ carries both couplings, the linear route-B charges (d_s at fixed ratios) and the quadratic universal coupling (ξ_c). The field treats the two as independent models.
+
+### Numbers stated in the papers
+- **BBN** (2006.04820 §4.1.3):
+  - "BBN is sensitive to the combination m_φΛ".
+  - Over- and under-production switch "along the horizontal line Λ⁻¹ ≈ 10⁻¹⁸ GeV⁻¹".
+  - Non-linear terms can shift the bound by about 2×.
+  - **Sign matters:**
+    - The numbers are for α > 0 (masses grow).
+    - For α < 0 the region is tachyonic and "excluded unless the initial conditions for dark matter are extremely fine-tuned"; outside it, BBN sees nothing.
+  - Other bounds on Λ (§5): supernova cooling Λ ≳ 14.5 TeV; fifth-force searches Λ ≳ 2 TeV. Both are far weaker.
+- **Pulsar timing:**
+  - KR signal: Ψ_c = πGρ_DM/m² at frequency 2m. That is 4.9×10⁻¹⁶ at m = 10⁻²³ eV with 0.3 GeV/cm³ (my arithmetic).
+  - NANOGrav 11-year limit: Ψ_c < 1.14×10⁻¹⁵ (95%) near 10⁻²³–2.3×10⁻²³ eV.
+  - Binary pulsars (2611.30487) give "the best current constraints on a universal quadratic coupling in the range 2×10⁻²² to 2×10⁻²¹ eV", but the values are only in a figure (β in GeV⁻²; not read).
+
+### What this means for route (A) (AI reading)
+- **BBN-sensitive scale:** Λ ≈ 10¹⁸ GeV corresponds to **ξ_c ≈ 12**. This agrees in order with the rough ξ_c ≲ 50 of the first addendum at m = 10⁻²² eV. The real bound depends on m through m_φΛ and is only in the figure.
+- **The sign decides whether route (A) survives at all:**
+  - ξ_c > 0 makes F > 1, so masses in the Einstein frame shrink. That is α < 0, the tachyonic branch.
+  - ξ_c < 0 is α > 0, the branch with a BBN bound.
+  - So **if ξ_c > 0, dark-matter ψ needs fine-tuned initial conditions.** The sign convention for F, Θ and the metric must be checked in a wave before this is relied on (AI flag).
+  - The symmetron claim C_SY1 already uses ξ_c < 0.
+- **Not UET-distinct as mechanisms:** both couplings are field models.
+- **What is distinct:** the single ψ ties three things together, ρ_DM, d_s and Λ(ξ_c). For example, the same ψ_i fixes both the dark-matter amount and the BBN size of the ξ effect.
+
+### Next wave
+Check the sign carefully in a short derivation. Take the Jordan-frame F = 1 + ξ_c ψ²/M̄² to the Einstein frame, find the sign of α, and find the sign of the effective-mass term in matter. Then decide whether route (A) needs ξ_c < 0. This is a derivation, so it gets physics tests.
