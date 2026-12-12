@@ -160,3 +160,28 @@ Code: `core/03_lanes/scalar_tensor/uet_xi_sign.py`; physics tests `core/05_tests
 ### Next
 - Muon and QCD thresholds: QCD needs lattice trace-anomaly data, which counts as data, so ask first.
 - Or turn to which sign the author means. The action does not fix it, so it is a research question, not a question for the author.
+
+## Addendum 4 (2026-12-12): the muon threshold (and a crude pion gas)
+
+Code: `plasma_species` in `core/03_lanes/scalar_tensor/uet_xi_sign.py`; 8 physics tests pass. The three new tests are: the ideal-gas limits, T_ν/T = (4/11)^(1/3) after annihilation, and muons adding growth only for ξ_c > 0.
+
+- **Start and end:** T = 150 MeV, just below the QCD crossover [recall], down to 5 keV.
+- **Neutrinos:** share T above 2 MeV [recall] and stream freely below.
+- **Ideal gases:** e±, μ±, and optionally π±, π⁰. With electrons alone the run reproduces addendum 3 (G = 1.608 at ξ_c = 1).
+- **Peaks of Σ:**
+  - Muons: 0.054 at T = 40 MeV.
+  - Muons plus pions: 0.084 at 44 MeV.
+- **Total growth of a frozen ψ from 150 MeV to 5 keV:**
+
+| plasma | G at ξ_c = 1 | ξ_c for G = 2 | ξ_c for G = 10 | G at ξ_c = 2.2 | G at ξ_c = 12 |
+|---|---|---|---|---|---|
+| e± only | 1.61 | 1.53 | 6.9 | 2.6 | 29 |
+| e± + μ± | 2.04 | 0.97 | 3.9 | 4.2 | 195 |
+| e± + μ± + π (crude) | 2.33 | 0.80 | 3.2 | 5.4 | 417 |
+
+- **What it means (AI reading):**
+  - The muon threshold about doubles the growth exponent. For ξ_c > 0, growth by 10 now starts near ξ_c ≈ 4 instead of 7.
+  - Thresholds above 150 MeV are not included: the QCD crossover itself, then c, τ, b, W, Z, H, t. They can only add growth for ξ_c > 0. So these G values are **lower bounds on the growth since 150 MeV**, under the ideal-gas choice.
+  - The QCD trace anomaly needs lattice data, which counts as data, so ask before using it.
+- **Route (A) at ξ_c ≈ 1** still only rescales the unobserved ψ_i, now by about 2. ξ_c < 0 stays the clean, stable branch.
+- **Not UET-distinct.**

@@ -7,7 +7,7 @@
     "reviewer": "tool:new_formal_contract",
     "rationale": "Formal coverage generated from Standard v2 records; evidence level is set in docs/standard, not here."
   },
-  "question": "Which sign of xi_c makes psi tachyonic in matter, and how much does a frozen psi grow through e+e- annihilation?",
+  "question": "Which sign of xi_c makes psi tachyonic in matter, and how much does a frozen psi grow through the e+e-, muon and pion thresholds?",
   "output": {
     "quantity": "psi mass squared in matter; growth factor G(xi_c)",
     "unit": "natural",
@@ -117,14 +117,14 @@
       "path": "core/03_lanes/scalar_tensor/uet_xi_sign.py",
       "kind": "working_file",
       "role": "code",
-      "sha256": "4c361ef693f9f18ee33898bdd28c59656a4865adad753a8dbfa822c337a63bf6",
+      "sha256": "16e6b7de6f431123d9f8209ac1452f9343df418e68418fa7e8f53a1df46aed9a",
       "availability": "REQUIRED"
     },
     {
       "path": "core/05_tests/physics/test_uet_xi_sign.py",
       "kind": "working_file",
       "role": "code",
-      "sha256": "655279f31eadf28dc0a77bdf528fc473c78ba63e7a9be8ccc60d07812d1efcb5",
+      "sha256": "05c2f0b545f63937a6d50b19e3be6c20b516981af8363ee009e055f9ad37c409",
       "availability": "REQUIRED"
     }
   ],

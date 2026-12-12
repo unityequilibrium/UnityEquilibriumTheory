@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-12 Addendum 4: muon threshold doubles the growth of a frozen psi for xi_c > 0 (no claim)
+- Ideal gases from 150 MeV to 5 keV, neutrinos free below 2 MeV: muon trace share peaks at 0.054 (T 40 MeV; 0.084 with a crude pion gas).
+- Total growth at xi_c = 1: x1.61 (e+e-), x2.04 (+muons), x2.33 (+pions); growth x10 needs xi_c 6.9, 3.9, 3.2. Higher thresholds not included, so these are lower bounds.
+- Tests caught a Fermi/Bose sign swap before any number was recorded; 8 physics tests pass, including T_nu/T = (4/11)^(1/3). Next: QCD trace anomaly (lattice data, ask first).
+
 ## 2026-12-12 Addendum 3: sign of xi_c derived; e+e- annihilation grows a frozen psi when xi_c > 0 (no claim)
 - Jordan and Einstein frames agree (physics test): m_eff^2 = m^2 - xi_c [kappa (rho - 3p) + 2 Lambda]; xi_c > 0 is the DEF scalarization and tachyonic (alpha < 0) branch, xi_c < 0 the stable one with the BBN bound (C_SY1 sign).
 - Fermi-Dirac e+e-: trace share peaks at 0.101 at T = 0.158 MeV; frozen psi grows x1.61 (xi_c 1), x2 (1.53), x10 (6.9), x29 (12); muon and QCD thresholds not computed.

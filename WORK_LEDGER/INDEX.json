@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1351,
+    "entries": 1352,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1095,
+      "research": 1096,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "0aecef4dcfa24b8b529c85d3221d76e52955377c14b2e7bb4ff829d2c2c4a76a",
-      "entries": 8
+      "sha256": "ebed987ebb2ed61111f64ffcd35da613c6823eeb0aa1750129b520d6c24891de",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -27521,9 +27521,29 @@
       "source": "2026/2026-12-12.md",
       "anchor": "core-sign-of-xi_c-derived-ee--growth-of-a-frozen-psi",
       "start_line": 80,
-      "end_line": 89,
+      "end_line": 90,
       "title": "Core: sign of xi_c derived; e+e- growth of a frozen psi",
-      "entry_sha256": "aa21e7d1a40e5991d9b7f3e3437338fd068cc8f828afcddfa6620f6f33a61d12",
+      "entry_sha256": "863301357b46aa5a0ddeec67b3e972db224455c96e8981126382085afed0f7b0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-muon-threshold-for-the-growth-of-a-frozen-psi",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-muon-threshold-for-the-growth-of-a-frozen-psi",
+      "start_line": 91,
+      "end_line": 100,
+      "title": "Core: muon threshold for the growth of a frozen psi",
+      "entry_sha256": "e8d7c78307330d5e5de52a91b21180b986f428efbe0e2b081480a192ce46bc1c",
       "stream": "research",
       "areas": [
         "research-core"
