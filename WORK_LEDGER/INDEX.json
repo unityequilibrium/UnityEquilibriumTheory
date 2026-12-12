@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1355,
+    "entries": 1356,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1099,
+      "research": 1100,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "887f600c0c9e71ca950496ab1ed2576b8d13c08e18d70751c62e74525e2a7a5e",
-      "entries": 12
+      "sha256": "3ffd8466441430a11b509ef2e4bcbfcb53a11d74285d6f671684ea827a14e164",
+      "entries": 13
     },
     {
       "path": "2026-08-14.md",
@@ -27601,9 +27601,29 @@
       "source": "2026/2026-12-12.md",
       "anchor": "core-unimodular-form-removes-the-xi-floor-of-m_psi-addendum-7",
       "start_line": 124,
-      "end_line": 133,
+      "end_line": 134,
       "title": "Core: unimodular form removes the xi floor of m_psi (addendum 7)",
-      "entry_sha256": "5151b199b0971c4d23adaa125416b99a8f4ff92ff5e70415313209e2856c2a32",
+      "entry_sha256": "8ea9ee127616c93e10d224269f4a1a2ebdc4e81a0ae63761c23a2e6edaa27041",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-the-unimodular-constraint-must-fix-the-matter-metrics-volume-addendum-8",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-the-unimodular-constraint-must-fix-the-matter-metrics-volume-addendum-8",
+      "start_line": 135,
+      "end_line": 144,
+      "title": "Core: the unimodular constraint must fix the matter metric's volume (addendum 8)",
+      "entry_sha256": "233b16b9a50e97254005ad203ac0fbfe433960e7e0fe8f314bed190cf13c89d8",
       "stream": "research",
       "areas": [
         "research-core"

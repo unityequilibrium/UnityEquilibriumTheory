@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-12 Addendum 8: the author's vacuum principle fixes the unimodular volume to the matter metric's (no claim)
+- A constant rho_v multiplies sqrt(-g_J); fixing sqrt(-g_E) = F^2 sqrt(-g_J) would turn it into rho_v/F^2 and let it push on psi, against "the constant part is not real".
+- sympy on the UM1 Lagrangian: d m_eff^2/d c0 = 0 (matter-metric volume) and -4 xi (Einstein volume, exactly the GR trace formula). Addendum 7's frame caveat closed: the xi floor of m_psi is gone.
+- Code uet_unimodular_frame.py, 4 physics tests, contract unimodular_frame_formal. Needs one matter metric (route B has one). Not UET-distinct.
+
 ## 2026-12-12 Addendum 7: only differences of vacuum energy remove the xi floor of m_psi, keep the route-B floor (no claim)
 - Through the UM1 Lagrangian: in GR a vacuum constant c0 shifts m_eff^2 by -4 xi c0; in unimodular UM1 it is absorbed by Lambda_HT and m_eff^2 does not move.
 - xi floor 4.1e-6 eV sqrt|xi_c| (GR) -> 4.1e-33 eV sqrt|xi_c| (UM1); route-B floor 4.8e-6 eV x beta_s unchanged. A natural fuzzy psi needs only beta_s <~ 2e-15; xi_c ~ 1 is natural, reviving the gravity-side handles.

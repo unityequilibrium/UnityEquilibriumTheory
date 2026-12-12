@@ -276,3 +276,32 @@ Code: `core/03_lanes/scalar_tensor/uet_psi_loop_vacuum.py`. It uses the UM1 Lagr
 - **So the fork of addendum 6 becomes, for a natural fuzzy ψ:** gravity-side signals (ξ_c) are possible, and clock-side signals (β_s) are not.
 - **Frame caveat (AI):** UM1 fixes √−g of the metric that matter couples to. If the Einstein-frame determinant were fixed instead, ρ_v/F² would depend on ψ and the ξ floor would return. The core's existing form is UM1. Which determinant is fixed has not been asked of the action; it is a research question.
 - **Not UET-distinct:** unimodular gravity and the vacuum-energy sequester decouple constant vacuum energy, not field-dependent loops (Weinberg 1989; Kaloper and Padilla 2014 [recall]). What is UET-specific is that the author's choice was made for Λ, and it carries over to the ψ mass.
+
+## Addendum 8 (2026-12-12): the author's principle fixes the frame of the unimodular constraint
+
+Code: `core/03_lanes/scalar_tensor/uet_unimodular_frame.py`; 4 physics tests in `core/05_tests/physics/test_uet_unimodular_frame.py`; contract `unimodular_frame_formal`.
+
+### In words
+- A constant vacuum energy of matter fields appears in the matter action as ρ_v√−g_J. That is a constant per unit volume of the metric matter couples to. Route B has one such metric for every species.
+- The unimodular term fixes one volume. A constant drops out only if it multiplies **that same volume**.
+- **Fixing the Einstein volume** (√−g_E = F²√−g_J): ρ_v√−g_J becomes ρ_v F⁻²√−g_E, which depends on ψ. The constant then pushes on ψ. That would contradict the principle "the constant part is not real", because the constant would show up in an observable, the ψ mass.
+- **So the author's principle by itself chooses the matter metric's volume**, which is the form UM1 already has.
+
+### Derivation (sympy, UM1 Lagrangian, ψ = 0, given a and H)
+- Matter-metric volume (UM1): m_eff² = m² − ξ(12H² − 3ρ_m − 4ρ_r) = m² − ξ(ρ_m + 4 × measured vacuum energy), and **dm_eff²/dc₀ = 0**.
+- Einstein-metric volume: m_eff² = m² − ξ(ρ_m + 4c₀). This is exactly the GR trace formula, and **dm_eff²/dc₀ = −4ξ**.
+- Second route: the symbolic UM1 result equals the finite differences of addendum 7 at 20 random points. At ξ = 0 the two variants agree, as they must when F = 1.
+
+### What it means (AI reading)
+- **The frame caveat of addendum 7 is closed:** the author's choice requires the matter-metric volume, so the ξ floor of m_ψ is gone (4×10⁻³³ eV √|ξ_c|), and the route-B floor 4.8×10⁻⁶ eV × β_s stays.
+- **Bookkeeping frame and constraint frame are different questions.** The ledger may be kept in the Einstein frame (author, 2026-12-09). In Einstein variables the same constraint reads √−g_E = F² × (fixed density).
+- **Limits:**
+  - The argument needs one matter metric. With species on different metrics, no single fixed volume would remove every constant; route B has one.
+  - The graviton's own zero-point energy is not treated.
+- **Not UET-distinct:** the field knows that the frame of a unimodular condition is physical in scalar-tensor theories [recall]. What is specific is that the choice follows from the author's principle, not from a new assumption.
+
+### How the dark-matter line now stands
+- The action leaves m_ψ free.
+- Under the author's vacuum principle, a natural light ψ needs small β_s but allows ξ_c of order 1.
+- Signals on the gravity side (BBN G shift, neutron-star onset near ξ_c ≈ 2, pulsar timing) are the ones that remain open. Clock signals need β_s too small to see.
+- No card: all the relevant data are null or unread.
