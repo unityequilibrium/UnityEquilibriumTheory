@@ -372,5 +372,5 @@ Every mechanism here is a known field model: dilaton dark matter, quadratic coup
 
 - **The window is one-sided.** ξ_c > 0 is capped near 2 by neutron stars, and ξ_c < 0 only by BBN, tens to thousands times wider.
 - So the sign of ξ_c is still not decided. What the data do say is that **a positive ξ_c, if it exists, sits below the onset of scalarization**. Addendum 5's open interval |ξ_c| ≲ 2 is exactly what survives on the positive side.
-- **What would decide the sign:** a negative ξ_c is limited only by BBN, so a tighter BBN G measurement (Y_p, D/H) or the CMB G_rec would be needed. Neither is in reach at |ξ_c| ≲ 2: G_BBN/G₀ − 1 ≈ 2ξ_c × 0.003 ≈ 0.6% at 10⁻²¹ eV, against today's ±5%.
+- **What would decide the sign:** a negative ξ_c is limited only by BBN, so a tighter BBN G measurement (Y_p, D/H) or the CMB G_rec would be needed. Neither is in reach at |ξ_c| ≲ 2: |G_BBN/G₀ − 1| ≈ |ξ_c| ψ_i² ≈ 2 × 1.0×10⁻³ ≈ 0.2% at 10⁻²¹ eV, against today's ±5%.
 - Not UET-distinct. The closing summary stands. No card: T001 already holds the registered interval.

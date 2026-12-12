@@ -540,7 +540,7 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "f789a4d52224d894ddc3a1a81647640cfdb5897c8ae98167864626abb6e30e68",
+      "sha256": "c25d09f106004f435cfe80090c7768d7e6a2a2e9438911288c0e4e637451baf4",
       "entries": 21
     },
     {
@@ -27783,7 +27783,7 @@
       "start_line": 223,
       "end_line": 232,
       "title": "Core: neutron-star scalarization bounds read; combined xi_c window",
-      "entry_sha256": "796f123c122bfc31e88807fb22124c9d0ad11b00aeeba3ea1cb7b4de20171416",
+      "entry_sha256": "6f1c4e1924eabf25465ddb26cdd835d324432eaa16ec82296ecc25d3172b34f7",
       "stream": "research",
       "areas": [
         "research-core"
