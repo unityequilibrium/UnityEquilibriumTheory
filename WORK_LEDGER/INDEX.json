@@ -545,7 +545,7 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "046bb4257e31e4c52cbb1c0b517114d0d6954388904978b14ebed79ab17e345e",
+      "sha256": "517930835aebd412795f79bd1ff780278a74ccd9e7721ee8847b3997f988967d",
       "entries": 2
     },
     {
@@ -27846,9 +27846,9 @@
       "source": "2026/2026-12-13.md",
       "anchor": "core-bg2-the-ee--kick-after-bbn-corrects-the-bbn-window-on-xi_c-addendum-12",
       "start_line": 14,
-      "end_line": 23,
+      "end_line": 22,
       "title": "Core: BG2, the e+e- kick after BBN corrects the BBN window on xi_c (addendum 12)",
-      "entry_sha256": "4f3f8eec0ceabc4d658e91bf33f9201e89a4552ac5a43d6851f4c6197bb3f51b",
+      "entry_sha256": "19bb7a0a78a83c98b1d7ac8d79ab57dc64d77940c93c4350d6711231f938a710",
       "stream": "research",
       "areas": [
         "research-core"

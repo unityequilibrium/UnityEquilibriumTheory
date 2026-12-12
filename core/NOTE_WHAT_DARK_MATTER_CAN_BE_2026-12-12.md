@@ -445,4 +445,3 @@ The BBN window on ξ_c for ψ as all of the dark matter (2σ band of Alvey et al
 - The BBN column of addendum 11's table is superseded. At those masses BBN on the negative side (−0.7 to −1.3) is now tighter than pulsar timing's −10.
 - BG1's log line said BBN "matches 2006.04820's ~12 in order". That rested on a recalled number and on omitting this kick. The old entry is left as written; this addendum corrects it.
 - Not UET-distinct.
-
