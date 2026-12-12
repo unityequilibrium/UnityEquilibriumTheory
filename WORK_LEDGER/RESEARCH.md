@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1116. Counts describe records, not accomplishments.
+Indexed entries: 1117. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-13 | [Core + topic 0.8: MG1, route-B psi in the muon g-2](2026/2026-12-13.md#core--topic-08-mg1-route-b-psi-in-the-muon-g-2) (L74) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Core + topic 0.15: SI1, psi self-interaction and the Bullet Cluster in route A](2026/2026-12-13.md#core--topic-015-si1-psi-self-interaction-and-the-bullet-cluster-in-route-a) (L64) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.22: Kleidon's fitted WUE basis checked (GPP over transpiration); plant line stays paused](2026/2026-12-13.md#topic-022-kleidons-fitted-wue-basis-checked-gpp-over-transpiration-plant-line-stays-paused) (L54) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Core: dark-matter line updated summary; correction of the "T046 (CMB + BAO)" next-step (addendum 14)](2026/2026-12-13.md#core-dark-matter-line-updated-summary-correction-of-the-t046-cmb--bao-next-step-addendum-14) (L44) | research-core | explicit_stream_and_area |
