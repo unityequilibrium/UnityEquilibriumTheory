@@ -2,6 +2,7 @@
 
 > Core · Claude, 2026-12-12 (autonomous mode; author: "ลองวิจัยดูไม่รู้อ่ะ") · words plus a few arithmetic lines · no claim
 > This is an AI interpretation of the action. It is not an author decision.
+> **Line closed 2026-12-12; read the closing summary at the end first.**
 
 ## Question
 Does dark matter carry ψ? The author does not know, so it becomes a research question. The first step is to ask what the action allows dark matter to be at all.
@@ -305,3 +306,31 @@ Code: `core/03_lanes/scalar_tensor/uet_unimodular_frame.py`; 4 physics tests in 
 - Under the author's vacuum principle, a natural light ψ needs small β_s but allows ξ_c of order 1.
 - Signals on the gravity side (BBN G shift, neutron-star onset near ξ_c ≈ 2, pulsar timing) are the ones that remain open. Clock signals need β_s too small to see.
 - No card: all the relevant data are null or unread.
+
+## Closing summary (2026-12-12): the dark-matter line, closed for now
+
+Everything below is an AI interpretation, and no claim is registered. Route (A), dark matter as oscillations of ψ, is an AI working choice. The author has not decided it.
+
+### What is settled (derived or read)
+| Point | Result | Where |
+|---|---|---|
+| What dark matter can be in the action | No separate field. (A) ψ oscillations, (B) a new field added, (C) no particle | note, first part |
+| What ξ_c is in the field's language | the quadratic universal coupling, Λ = M̄_P√(2/ξ_c) | addendum 2 |
+| Sign of ξ_c | ξ_c > 0 is the tachyonic / DEF scalarization branch; ξ_c < 0 is the stable branch with the BBN bound | addendum 3 (tests) |
+| Early-universe growth of a frozen ψ (ξ_c > 0) | about ×2 at ξ_c = 1; ×10 at ξ_c ≈ 3–4 (lower bounds) | addenda 3–4 (tests) |
+| Where matter makes ψ unstable today | only neutron stars, from ξ_c ≈ 1.8 (DEF: 2.17) | addendum 5 |
+| Does the action fix m_ψ | no: m_psi2 is an independent Theory Card parameter | addendum 6 |
+| Natural floor for m_ψ | 4.8×10⁻⁶ eV × β_s from route B; the ξ part is removed by the author's vacuum principle | addenda 6–7 (tests) |
+| Which volume the unimodular constraint fixes | the matter metric's; the author's principle chooses it | addendum 8 (tests) |
+| Clock handle (fixed charge ratios) | real, but MICROSCOPE limits ψ over the allowed masses; a natural light ψ is far below clock reach | topic 0.1 field map |
+
+### What it means in one paragraph (AI reading)
+The parent action allows dark matter to be ψ itself without adding anything. It does not say how heavy ψ is. If ψ is light (fuzzy) and natural, its route-B link to masses (β_s) must be tiny, so clocks will not see it. Its link to gravity (ξ_c) can be of order 1, because the author's choice that only differences of vacuum energy act removes the loop that would otherwise forbid it. The places left to look are on the gravity side: the BBN value of G, scalarized neutron stars near ξ_c ≈ 2, and pulsar timing.
+
+### Not UET-distinct
+Every mechanism here is a known field model: dilaton dark matter, quadratic couplings, DEF scalarization, unimodular gravity. What is specific to UET is that one ψ carries all of them, with fixed route-B ratios, and that the author's vacuum choice carries over from Λ to the ψ mass.
+
+### What would reopen the line
+- **Data (reading or download; ask first):** published neutron-star and pulsar-timing bounds on ξ_c for a light dark-matter scalar; the 2611.30487 figure (β in GeV⁻²); the 2006.04820 BBN figure.
+- **Theory:** a law for m_ψ (μ2/k). None is in the action now. It is a research question, not a question for the author.
+- **Author:** whether route (A) should be the working choice at all. It is an AI choice and stays one until the author says otherwise.

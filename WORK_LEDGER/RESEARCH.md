@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1100. Counts describe records, not accomplishments.
+Indexed entries: 1101. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-12 | [Core: dark-matter line closed with a summary](2026/2026-12-12.md#core-dark-matter-line-closed-with-a-summary) (L146) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Core: the unimodular constraint must fix the matter metric's volume (addendum 8)](2026/2026-12-12.md#core-the-unimodular-constraint-must-fix-the-matter-metrics-volume-addendum-8) (L135) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Core: unimodular form removes the xi floor of m_psi (addendum 7)](2026/2026-12-12.md#core-unimodular-form-removes-the-xi-floor-of-m_psi-addendum-7) (L124) | research-core | explicit_stream_and_area |
 | 2026-12-12 | [Core: the action leaves m_psi free; loop floor from route B and xi_c (addendum 6)](2026/2026-12-12.md#core-the-action-leaves-m_psi-free-loop-floor-from-route-b-and-xi_c-addendum-6) (L113) | research-core | explicit_stream_and_area |

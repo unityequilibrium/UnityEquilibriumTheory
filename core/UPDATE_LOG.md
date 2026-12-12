@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-12 Dark-matter line closed with a summary (no claim)
+- Settled: no separate DM field in the action; xi_c sign branches; threshold growth; neutron-star onset near xi_c 1.8; m_psi free at tree level; natural floor 4.8e-6 eV x beta_s only (xi part removed by the author's vacuum principle, matter-metric volume).
+- Reading: a natural fuzzy psi is invisible to clocks but may show on the gravity side (BBN G, scalarized neutron stars, pulsar timing). Route (A) stays an AI choice. Not UET-distinct.
+- Reopens on: published xi_c bounds for light DM scalars (ask before download), a law for m_psi, or an author decision on route (A).
+
 ## 2026-12-12 Addendum 8: the author's vacuum principle fixes the unimodular volume to the matter metric's (no claim)
 - A constant rho_v multiplies sqrt(-g_J); fixing sqrt(-g_E) = F^2 sqrt(-g_J) would turn it into rho_v/F^2 and let it push on psi, against "the constant part is not real".
 - sympy on the UM1 Lagrangian: d m_eff^2/d c0 = 0 (matter-metric volume) and -4 xi (Einstein volume, exactly the GR trace formula). Addendum 7's frame caveat closed: the xi floor of m_psi is gone.

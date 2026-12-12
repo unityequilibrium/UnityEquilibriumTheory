@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1356,
+    "entries": 1357,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1100,
+      "research": 1101,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "3ffd8466441430a11b509ef2e4bcbfcb53a11d74285d6f671684ea827a14e164",
-      "entries": 13
+      "sha256": "c1e7f944c5a3768361ccdeee76e662fd7669674dcca32d7913f5f53aada2e20f",
+      "entries": 14
     },
     {
       "path": "2026-08-14.md",
@@ -27621,9 +27621,29 @@
       "source": "2026/2026-12-12.md",
       "anchor": "core-the-unimodular-constraint-must-fix-the-matter-metrics-volume-addendum-8",
       "start_line": 135,
-      "end_line": 144,
+      "end_line": 145,
       "title": "Core: the unimodular constraint must fix the matter metric's volume (addendum 8)",
-      "entry_sha256": "233b16b9a50e97254005ad203ac0fbfe433960e7e0fe8f314bed190cf13c89d8",
+      "entry_sha256": "fb534aae3b78e2dc5a312c3b28576d0c9dc4963f74068a9e4fa3fa1197af3192",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-dark-matter-line-closed-with-a-summary",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-dark-matter-line-closed-with-a-summary",
+      "start_line": 146,
+      "end_line": 155,
+      "title": "Core: dark-matter line closed with a summary",
+      "entry_sha256": "ce7161b7ef2513fd3dd0e6e1d3ce33cdd34d8818211f1a2ea5b2365fb90fed3e",
       "stream": "research",
       "areas": [
         "research-core"
