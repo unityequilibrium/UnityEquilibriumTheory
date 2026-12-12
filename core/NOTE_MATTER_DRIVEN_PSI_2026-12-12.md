@@ -43,7 +43,7 @@ The calculation is the Klein–Gordon equation in N = ln a, with no potential fo
   - Whether dark matter carries the s charge. This changes the result by about 20 times, but every case stays far below the bounds.
   - Whether ψ has a potential.
   - The starting velocity of ψ (taken as 0 at BBN).
-- **No claim and no card:** comparing a bound with a bound has no PASS or FAIL. The physics tests and the FORMAL contract are not written. The note stays L0.
+- **No claim and no card:** comparing a bound with a bound has no PASS or FAIL. Three physics tests (the matter-era attractor phi' = -2 beta through the general code path, linearity in beta, and radiation-era stillness) and a FORMAL contract (matter_driven_psi_formal) are written. The note stays L0.
 
 ## How this joins the rest
 - **Line:** route B → T051 MICROSCOPE → T052 FAIL (dark-energy role) → T053 clocks → Oklo → BBN.

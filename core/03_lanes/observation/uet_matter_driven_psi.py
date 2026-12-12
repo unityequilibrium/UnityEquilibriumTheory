@@ -9,24 +9,52 @@ Two AI cases for what drives psi: baryons only, or dark matter with the full s c
 """
 import numpy as np
 from scipy.integrate import solve_ivp
-Om,Ob,Or,H0=0.315,0.049,9.1e-5,67.4
-OL=1-Om-Or; Oc=Om-Ob
-alpha=(1.911e-15/5.1198e-10)**2        # T051 strength at lambda>=1e8 m (nucleon-nucleon)
-bN=np.sqrt(alpha/2); bs=bN/0.30         # route B: nucleon mass moves 0.30 as fast as s
-def E2(N): a=np.exp(N); return Om/a**3+Or/a**4+OL
-def dlnE(N):
-    a=np.exp(N); return 0.5*(-3*Om/a**3-4*Or/a**4)/E2(N)
-def run(beff):
-    def f(N,y):
-        a=np.exp(N); om=Om/a**3/E2(N)
-        return [y[1], -(3+dlnE(N))*y[1]-3*om*beff]
-    N0=np.log(1/(1+4e8)); s=solve_ivp(f,[N0,0],[0,0],rtol=1e-10,atol=1e-16,dense_output=True)
-    phi=s.sol
-    dls_bbn=bs*(phi(0)[0]-phi(N0)[0])
-    dls_oklo=bs*(phi(0)[0]-phi(np.log(1/(1+0.14)))[0])  # z~0.14 for 1.8 Gyr [recall]
-    H0yr=H0/3.0857e19*3.156e7
-    drift=bs*phi(0)[1]*H0yr
-    return dls_bbn,dls_oklo,drift
-print('alpha',alpha,'beta_N',bN,'beta_s',bs)
-for name,beff in [('baryons only',bN*Ob/Om),('DM full + baryons',(Oc*bs+Ob*bN)/Om)]:
-    print(name, ['%.2e'%x for x in run(beff)])
+
+OM, OB, OR, H0 = 0.315, 0.049, 9.1e-5, 67.4  # [recall] Planck 2018-like
+ALPHA_T051 = (1.911e-15 / 5.1198e-10) ** 2  # T051 strength at lambda >= 1e8 m
+Q_NUCLEON = 0.30  # route B: nucleon mass moves 0.30 as fast as s (NP3)
+Z_BBN, Z_OKLO = 4e8, 0.14  # z of BBN; z ~ 0.14 for 1.8 Gyr ago [recall]
+
+
+def couplings(alpha=ALPHA_T051, q_n=Q_NUCLEON):
+    """beta_N = sqrt(alpha/2) for nucleons; beta_s = beta_N / q_n for ln s."""
+    b_n = (alpha / 2.0) ** 0.5
+    return b_n, b_n / q_n
+
+
+def solve(beta_eff, om=OM, orad=OR, z_start=Z_BBN):
+    """Potential-free Klein-Gordon phi'' + (3 + dlnH/dN) phi' = -3 Omega_m(N) beta_eff, phi = phi' = 0 at z_start."""
+    ol = 1.0 - om - orad
+
+    def e2(n):
+        a = np.exp(n)
+        return om / a**3 + orad / a**4 + ol
+
+    def rhs(n, y):
+        a = np.exp(n)
+        dlnh = 0.5 * (-3.0 * om / a**3 - 4.0 * orad / a**4) / e2(n)
+        return [y[1], -(3.0 + dlnh) * y[1] - 3.0 * (om / a**3 / e2(n)) * beta_eff]
+
+    n0 = -np.log1p(z_start)
+    return solve_ivp(rhs, [n0, 0.0], [0.0, 0.0], rtol=1e-10, atol=1e-16, dense_output=True).sol, n0
+
+
+def drift(beta_eff, beta_s, h0=H0):
+    """Delta ln s since BBN, over the last 1.8 Gyr, and d ln s/dt today (per yr)."""
+    sol, n0 = solve(beta_eff)
+    h0_per_yr = h0 / 3.0857e19 * 3.156e7
+    return (beta_s * (sol(0.0)[0] - sol(n0)[0]), beta_s * (sol(0.0)[0] - sol(-np.log1p(Z_OKLO))[0]),
+            beta_s * sol(0.0)[1] * h0_per_yr)
+
+
+def cases():
+    b_n, b_s = couplings()
+    oc = OM - OB
+    return {"baryons_only": drift(b_n * OB / OM, b_s), "dm_full_plus_baryons": drift((oc * b_s + OB * b_n) / OM, b_s)}
+
+
+if __name__ == "__main__":
+    b_n, b_s = couplings()
+    print("alpha", ALPHA_T051, "beta_N", b_n, "beta_s", b_s)
+    for k, v in cases().items():
+        print(k, ["%.2e" % x for x in v])
