@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1087. Counts describe records, not accomplishments.
+Indexed entries: 1088. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-12 | [Topic 0.17: route B is silent on the mass hierarchy and on Koide](2026/2026-12-12.md#topic-017-route-b-is-silent-on-the-mass-hierarchy-and-on-koide) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Core: Theory Card amended, every mass scale carries s(psi)](2026/2026-12-11.md#core-theory-card-amended-every-mass-scale-carries-spsi) (L454) | research-standards | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.6: author decision, the Higgs vev carries psi](2026/2026-12-11.md#topic-06-author-decision-the-higgs-vev-carries-psi) (L443) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.16: Oklo bound on psi through route B](2026/2026-12-11.md#topic-016-oklo-bound-on-psi-through-route-b) (L432) | research-core | explicit_stream_and_area |
