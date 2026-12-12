@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1359,
+    "entries": 1360,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1103,
+      "research": 1104,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "bbf2296ba8aa13dcb67c344e8e62e7421ad65ef398fea3331e0122243e54d395",
-      "entries": 16
+      "sha256": "0c3fd96dd0b1213bd3a84e040f07d10ce81a7523546624c54e5c22e44d789a53",
+      "entries": 17
     },
     {
       "path": "2026-08-14.md",
@@ -27681,9 +27681,29 @@
       "source": "2026/2026-12-12.md",
       "anchor": "topic-026-preheating-searched-for-junction-12",
       "start_line": 168,
-      "end_line": 177,
+      "end_line": 178,
       "title": "Topic 0.26: preheating searched for junction 12",
-      "entry_sha256": "516e84b37c9a37b1941d8592150514bafff00409129840bb1560e43912b6dbbf",
+      "entry_sha256": "c5492cef09b233f84275ca6a4522e3a0cec48afdb0475209f6251e25f23f41cf",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-me1-route-b-electron-mass-at-recombination",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-me1-route-b-electron-mass-at-recombination",
+      "start_line": 179,
+      "end_line": 188,
+      "title": "Core ME1: route-B electron mass at recombination",
+      "entry_sha256": "521af01a3fc438d8e9e04ecfadf105787d416849507cbf5f0ee1b4825eda703b",
       "stream": "research",
       "areas": [
         "research-core"

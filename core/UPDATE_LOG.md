@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-12 ME1: route B cannot give the percent-level electron-mass shift at recombination (no card)
+- Field: CMB+BAO fits prefer m_e(rec)/m_e(0) = 1.0101 +- 0.0046 (DESI DR2, 2504.09136); the field's working models need quadratic couplings d^(2) ~ 1.45 with a near-Planckian field (2405.10358).
+- Route B: one linear coupling beta_s <= 8.8e-6 (T051); with V >= 0 the field moves at most sqrt(6 Omega) M per e-fold, so |Delta psi| <= 17.1 M since z = 1090 and |Delta ln m_e| <= 1.5e-4, 67 times below the hint (m_e/m_p: 1.0e-4).
+- So a confirmed ~1% shift would FAIL route B as the source (the xi_c coupling is universal and changes G, not m_e/m_p). Not UET-distinct as a mechanism. core/03_lanes/scalar_tensor/uet_me_recombination.py, 7 physics tests.
+
 ## 2026-12-12 Dark-matter line closed with a summary (no claim)
 - Settled: no separate DM field in the action; xi_c sign branches; threshold growth; neutron-star onset near xi_c 1.8; m_psi free at tree level; natural floor 4.8e-6 eV x beta_s only (xi part removed by the author's vacuum principle, matter-metric volume).
 - Reading: a natural fuzzy psi is invisible to clocks but may show on the gravity side (BBN G, scalarized neutron stars, pulsar timing). Route (A) stays an AI choice. Not UET-distinct.
