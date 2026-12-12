@@ -334,3 +334,18 @@ Every mechanism here is a known field model: dilaton dark matter, quadratic coup
 - **Data (reading or download; ask first):** published neutron-star and pulsar-timing bounds on ξ_c for a light dark-matter scalar; the 2611.30487 figure (β in GeV⁻²); the 2006.04820 BBN figure.
 - **Theory:** a law for m_ψ (μ2/k). None is in the action now. It is a research question, not a question for the author.
 - **Author:** whether route (A) should be the working choice at all. It is an AI choice and stays one until the author says otherwise.
+
+## Addendum 9 (2026-12-12, after the closing summary): the BBN shift of G computed (BG1)
+- The first addendum's ψ_i used a recalled formula with order-one factors unchecked. BG1 (`core/03_lanes/scalar_tensor/uet_bbn_g_misalignment.py`) now computes it from the onset of oscillation in a radiation + matter background. Two checks agree with it: the exact Bessel solution and its closed form.
+- ψ_i = 1.35×10¹⁷ GeV × (m/10⁻²² eV)^(−1/4). This is 35% above the recalled 10¹⁷ GeV.
+- With G_BBN/G_0 = 1/(1 + ξ_c ψ_i²) inside Alvey et al.'s 2σ band [0.94, 1.05]:
+
+| m_ψ (eV) | ψ_i (GeV) | allowed ξ_c |
+|---|---|---|
+| 10⁻²² | 1.35×10¹⁷ | −15.5 to +20.8 |
+| 10⁻²⁰ | 4.27×10¹⁶ | −155 to +208 |
+| 10⁻¹⁸ | 1.35×10¹⁶ | −1550 to +2080 |
+
+- This tightens the rough "ξ_c ≲ 50" at 10⁻²² eV to about 16–21. It matches 2006.04820's |ξ_c| ~ 12 in order.
+- **For the open sign question:** the BBN window is wide compared with the |ξ_c| ≲ 2 that addendum 5 left open. So at the masses the field allows (m ≳ 10⁻²¹ eV for all of the dark matter [recall]), BBN does not decide the sign. Neutron-star scalarization (ξ_c > 0, onset near 1.8–2.2) stays the tighter handle.
+- The closing summary is unchanged. Not UET-distinct.

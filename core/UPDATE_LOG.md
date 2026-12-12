@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-12 BG1: BBN shift of G for dark-matter psi, psi_i computed (no card)
+- psi_i from oscillation onset (radiation + matter, checked against the exact Bessel solution and its closed form): 1.35e17 GeV (m/1e-22 eV)^(-1/4), 35% above the recalled value.
+- G_BBN/G_0 = 1/(1 + xi_c psi_i^2) in the 2-sigma band [0.94, 1.05] (Alvey et al. 2020) allows xi_c in -15.5..20.8 at 1e-22 eV, -155..208 at 1e-20 eV; matches 2006.04820's ~12 in order.
+- BBN does not decide the sign of xi_c at allowed masses (window wider than |xi_c| <~ 2); neutron stars stay the tighter handle. Not UET-distinct. Dark-matter note addendum 9.
+
 ## 2026-12-12 BV1: route B cannot give the BBN vev uplift used for the lithium problem (no card)
 - Field: a full BBN network with v free (fixed strong scale and G) finds 0.2% uplift partly eases Li, 1.58% joins 4He, D and Li (2609.18168); axi-Higgs uses ~1% (2102.11257).
 - Route B: the field's "v at fixed strong scale" is Delta ln(v/Lambda_QCD) = (7/9) beta_s Delta psi/M (Lambda_QCD ~ s^(2/9), NP3); 19.5 e-folds since T = 0.07 MeV cap it at 3.3e-4 (beta_s <= 8.8e-6, Omega <= 1), 6 times below 0.2%.

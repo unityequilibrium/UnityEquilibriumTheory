@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1362,
+    "entries": 1363,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1106,
+      "research": 1107,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-12.md",
-      "sha256": "c99f336a61188c9b0bf2a3cf0d443ae3cd7c2a9231bd9f1ac2f67e488258884f",
-      "entries": 19
+      "sha256": "ac5b7ae917fd882a40af2d428706c188dd46d8a4052b6c998d0c0f15b552eee4",
+      "entries": 20
     },
     {
       "path": "2026-08-14.md",
@@ -27741,9 +27741,29 @@
       "source": "2026/2026-12-12.md",
       "anchor": "core-bv1-route-b-higgs-vev-at-bbn-and-the-lithium-problem",
       "start_line": 201,
-      "end_line": 210,
+      "end_line": 211,
       "title": "Core BV1: route-B Higgs vev at BBN and the lithium problem",
-      "entry_sha256": "d76207e05e24f72497f264bc0237433f8234ddaf0366a1b645406c7b0f8422cf",
+      "entry_sha256": "c49f46825ca67ec185021ea9eb4a0e89cd8941d66d08e41f9437ba8191d14f02",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-12",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-12.md#core-bg1-bbn-shift-of-g-with-computed-misalignment-psi_i",
+      "source": "2026/2026-12-12.md",
+      "anchor": "core-bg1-bbn-shift-of-g-with-computed-misalignment-psi_i",
+      "start_line": 212,
+      "end_line": 221,
+      "title": "Core BG1: BBN shift of G with computed misalignment psi_i",
+      "entry_sha256": "b195756a89277bc5c180bb07c0ed9aa4849f1f63975b277406a5a9d4292e8138",
       "stream": "research",
       "areas": [
         "research-core"
