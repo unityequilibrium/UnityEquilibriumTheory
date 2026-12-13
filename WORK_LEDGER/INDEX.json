@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1382,
+    "entries": 1383,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1126,
+      "research": 1127,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "a85290e7f2a9de376788892885d1efd2a9b68ad34cd134c4fa3c3cb349cd07c1",
-      "entries": 17
+      "sha256": "d713a3697d6a3f9b4ecdbf49df20905e69d6155f1cc08daaa3d86e2a8b5fba51",
+      "entries": 18
     },
     {
       "path": "2026-08-14.md",
@@ -28146,9 +28146,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "topic-027-power-needed-to-feel-a-light-field-first-v2-record",
       "start_line": 164,
-      "end_line": 172,
+      "end_line": 173,
       "title": "Topic 0.27: power needed to feel a light field (first v2 record)",
-      "entry_sha256": "33a4d0ac4d37bab5eae3433ac68fbae1ec564fbf666cb0e05155478ee64cfefb",
+      "entry_sha256": "041566daa77ba1e60f398060bcd9ff9753ac7d79788e2d59b190119e43d1a03c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-032-lattice-screening-cannot-carry-p-b11-fusion",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-032-lattice-screening-cannot-carry-p-b11-fusion",
+      "start_line": 174,
+      "end_line": 182,
+      "title": "Topic 0.32: lattice screening cannot carry p-B11 fusion",
+      "entry_sha256": "b7085c7e63ac38cf4f2274898b1ea0ed7cd3f951e43e11e5c9da10aa10f7955e",
       "stream": "research",
       "areas": [
         "research-core"
