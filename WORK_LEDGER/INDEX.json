@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1394,
+    "entries": 1395,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1138,
+      "research": 1139,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "d6090efd34b1ecb9ae3044b44d8c123c46ae9d35acdcbbd5e1a7f50b6e45f573",
-      "entries": 29
+      "sha256": "9271a43c9970df97627c8fab698e4842f3d98dc79c95134b039113295dc9f221",
+      "entries": 30
     },
     {
       "path": "2026-08-14.md",
@@ -28386,9 +28386,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "topic-039-sizing-living-tree-trunks-as-second-floor-columns",
       "start_line": 284,
-      "end_line": 292,
+      "end_line": 293,
       "title": "Topic 0.39: sizing living tree trunks as second-floor columns",
-      "entry_sha256": "775a9825f553aeb7a6b65bade46707955590d3d9ab17d8c55f5cdd2bab22fa55",
+      "entry_sha256": "8c4c4de585a4707b538ecc991a82354b17f0016340faff61e4d09ef6eb09a000",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-036-passive-radiator-floor-at-l2-against-the-specs-3-k-base",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-036-passive-radiator-floor-at-l2-against-the-specs-3-k-base",
+      "start_line": 294,
+      "end_line": 302,
+      "title": "Topic 0.36: passive radiator floor at L2 against the spec's 3 K base",
+      "entry_sha256": "a70c9f9612b606a6dd0c6c00d0e9ec7bcab1635565161843fc17676839cc3401",
       "stream": "research",
       "areas": [
         "research-core"

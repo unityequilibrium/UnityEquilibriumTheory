@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1138. Counts describe records, not accomplishments.
+Indexed entries: 1139. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-13 | [Topic 0.36: passive radiator floor at L2 against the spec's 3 K base](2026/2026-12-13.md#topic-036-passive-radiator-floor-at-l2-against-the-specs-3-k-base) (L294) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.39: sizing living tree trunks as second-floor columns](2026/2026-12-13.md#topic-039-sizing-living-tree-trunks-as-second-floor-columns) (L284) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.38: thermal bond lifetime of a vitrified protein at 1500 K](2026/2026-12-13.md#topic-038-thermal-bond-lifetime-of-a-vitrified-protein-at-1500-k) (L274) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.36: atom-count throughput of a million-nozzle orbital printer](2026/2026-12-13.md#topic-036-atom-count-throughput-of-a-million-nozzle-orbital-printer) (L264) | research-core | explicit_stream_and_area |

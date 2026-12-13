@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.36_Orbital_Manufacturing
 
+## 2026-12-13 — How cold can a passive radiator at L2 get while rejecting a heat load?
+ทำ: งบการแผ่รังสีความร้อนใน Code/03_Research/passive_radiator_floor.py และ Doc/NOTE_PASSIVE_RADIATOR_FLOOR_2026-12-13.md
+ผล: ไม่มีพื้นผิวใดเย็นแบบ passive ได้ต่ำกว่า 2.725 K (CMB); ที่ 3 K การระบายความร้อน 1 W ต้องใช้แผ่นกว้าง 6.8e5 m² (ด้านละ 827 m); ที่ 40 K ใช้แค่ 6.9 m²; ฐาน 3 K ใน spec เป็นเป้าที่พิมพ์ใส่ (LEGACY_UNREVIEWED)
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct
+ถัดไป: ประเมินความร้อนที่หัวพิมพ์ 1e6 หัวปล่อยออกมา และพลังงานที่ cryocooler ต้องใช้ในแต่ละขั้น
+
 ## 2026-12-13 — Can a million-nozzle atomic printer reach 3500 wafers per hour?
 ทำ: นับอะตอมใน Code/03_Research/atomic_print_throughput.py และ Doc/NOTE_ATOMIC_PRINT_THROUGHPUT_2026-12-13.md
 ผล: wafer 300 mm หนึ่งชั้นอะตอมมี 4.8e17 อะตอม; ถ้าจะได้ 3500 WPH แต่ละหัวต้องวาง 4.7e11 อะตอม/s และขยับปลายด้วยความเร็ว 687 m/s; ถ้าวางได้เท่าปลายเข็ม scanning probe (1-100 อะตอม/s) ชั้นเดียวใช้เวลา 150-15000 ปี
