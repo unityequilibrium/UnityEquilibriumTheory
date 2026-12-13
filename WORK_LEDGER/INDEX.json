@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1377,
+    "entries": 1378,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1121,
+      "research": 1122,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "98da16052288c638e07e68067b5a82e06133a66559bfe569cdc15ce56d6bdb26",
-      "entries": 12
+      "sha256": "c69b3ce39c337028db43916212ad921c5606372e490d366f6c1826d7288f1b13",
+      "entries": 13
     },
     {
       "path": "2026-08-14.md",
@@ -28046,9 +28046,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "core-dark-matter-note-addendum-15-clock-limits-against-route-b",
       "start_line": 114,
-      "end_line": 122,
+      "end_line": 123,
       "title": "Core: dark-matter note addendum 15, clock limits against route B",
-      "entry_sha256": "d4fcdb8a35768ac2a2cc1a748f3eefdf81aaa5983c9a98fb01f4b6aa507cd286",
+      "entry_sha256": "f955010bdb67e3330a9131528bf8b8dacd066f5d4f7b0bdda2f7920d358dc60d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-020-field-map-of-atomic-precision-tests-reading-only",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-020-field-map-of-atomic-precision-tests-reading-only",
+      "start_line": 124,
+      "end_line": 132,
+      "title": "Topic 0.20: field map of atomic precision tests (reading only)",
+      "entry_sha256": "aaea8035e4e274bac68da117df8291444ac1df9bc638bd05fe4a9ef226bdc282",
       "stream": "research",
       "areas": [
         "research-core"
