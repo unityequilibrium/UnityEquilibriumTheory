@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1391,
+    "entries": 1392,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1135,
+      "research": 1136,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "f9105f61d7f0ffa507b3066dc7a742579208ceac2501b48edd60d50be39d1006",
-      "entries": 26
+      "sha256": "afd73ca5d4b134b5554ca59836f6757a27a3c152b8b17ae600cb5e4efa977397",
+      "entries": 27
     },
     {
       "path": "2026-08-14.md",
@@ -28326,9 +28326,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "topic-035-signal-delay-budget-of-a-central-solar-system-traffic-controller",
       "start_line": 254,
-      "end_line": 262,
+      "end_line": 263,
       "title": "Topic 0.35: signal-delay budget of a central solar-system traffic controller",
-      "entry_sha256": "f8b77ad803618e3137bb2e46d546cacff1e1935ef8e308aad9abfcd237e0da4d",
+      "entry_sha256": "79e173a84f68538f74443ea54f6b5c9616f2f3420db8bb5c3a886bbdbf22d159",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-036-atom-count-throughput-of-a-million-nozzle-orbital-printer",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-036-atom-count-throughput-of-a-million-nozzle-orbital-printer",
+      "start_line": 264,
+      "end_line": 272,
+      "title": "Topic 0.36: atom-count throughput of a million-nozzle orbital printer",
+      "entry_sha256": "042e5c0c399c844adc584baeffee682e8a7c4af74f958618500fd11e397fff27",
       "stream": "research",
       "areas": [
         "research-core"
