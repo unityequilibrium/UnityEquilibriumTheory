@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1130. Counts describe records, not accomplishments.
+Indexed entries: 1131. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-13 | [Topic 0.29: energy budget of radiative cooling on the sea](2026/2026-12-13.md#topic-029-energy-budget-of-radiative-cooling-on-the-sea) (L214) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.31: energy budget of geodesic motion without propellant](2026/2026-12-13.md#topic-031-energy-budget-of-geodesic-motion-without-propellant) (L204) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.37: detailed-balance limit of one absorbing layer](2026/2026-12-13.md#topic-037-detailed-balance-limit-of-one-absorbing-layer) (L194) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.33: chemical energy ceiling; 525 Wh/kg is not derived](2026/2026-12-13.md#topic-033-chemical-energy-ceiling-525-whkg-is-not-derived) (L184) | research-core | explicit_stream_and_area |

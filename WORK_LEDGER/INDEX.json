@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1386,
+    "entries": 1387,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1130,
+      "research": 1131,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "a4a970b1f1cd3674804bed967ed837da0c3729fb2898e81bb29d3baeaf0be004",
-      "entries": 21
+      "sha256": "5f067b8aaac9932df1c6c24611bba2fcb16a8d3ee6856e28b49d766cfad85459",
+      "entries": 22
     },
     {
       "path": "2026-08-14.md",
@@ -28226,9 +28226,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "topic-031-energy-budget-of-geodesic-motion-without-propellant",
       "start_line": 204,
-      "end_line": 212,
+      "end_line": 213,
       "title": "Topic 0.31: energy budget of geodesic motion without propellant",
-      "entry_sha256": "13930363b47f896bc69635e7f7416aa8c659b0d93a82109316d55853b2406836",
+      "entry_sha256": "87619bc6ca13ab35a07108b1952c882079eaaf2e28cd58c88c5cee21a390687c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-029-energy-budget-of-radiative-cooling-on-the-sea",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-029-energy-budget-of-radiative-cooling-on-the-sea",
+      "start_line": 214,
+      "end_line": 222,
+      "title": "Topic 0.29: energy budget of radiative cooling on the sea",
+      "entry_sha256": "d35e250ca85d47fc9035a56ab102fda6729b85cc22dff9b3656bcdcc83b2f46e",
       "stream": "research",
       "areas": [
         "research-core"
