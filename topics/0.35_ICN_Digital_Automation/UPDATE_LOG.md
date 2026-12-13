@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.35_ICN_Digital_Automation
 
+## 2026-12-14 — What does dust do to a pod at 0.01 c, and how far ahead must it see?
+ทำ: งบพลังงานการชนฝุ่นและระยะเบรกใน Code/03_Research/dust_hits_and_stopping.py และ Doc/NOTE_DUST_HITS_AND_STOPPING_2026-12-14.md (flux ฝุ่นจากแบบจำลอง Grün 1985 ตามหน้า SPENVIS)
+ผล: ที่ 0.01 c ฝุ่น 1 กรัมชนด้วยพลังงาน 4.5 GJ; ทุก 1 AU ด้านหน้าขนาด 10 m² โดนฝุ่น ≥1e-6 g ราว 14 ครั้ง ครั้งละเท่า TNT 1 กรัม; ระยะเบรกคือ 3.1 AU ที่ 1 g และ 0.31 AU ที่ 10 g; ใน 1 ms pod เคลื่อนที่ไป 3 km
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; การหลบหลีกต้องใช้ช่องทางที่กำหนดไว้ก่อนปล่อย ไม่ใช่การตอบสนองบนยาน (AI อนุมาน)
+ถัดไป: หาความหนาของ shield ที่ต้องใช้ต่อ AU จากงาน Starshot / Whipple shield
+
 ## 2026-12-13 — Can one controller steer pods across the solar system with 5-15 ms latency?
 ทำ: งบเวลาที่สัญญาณใช้เดินทางใน Code/03_Research/light_time_control.py และ Doc/NOTE_LIGHT_TIME_CONTROL_2026-12-13.md
 ผล: แสงไปถึงดวงจันทร์ใน 1.28 s, ดาวอังคาร 4.4-21.0 นาที, ดาวพฤหัส 35-52 นาที; ระหว่างส่งคำสั่งไปกลับหนึ่งรอบถึงดาวอังคาร pod ที่วิ่ง 0.01 c เคลื่อนไปได้ 1.6-7.6 ล้าน km; ที่ 0.01 c พลังงานจลน์เท่ากับระเบิด 1.1 kt TNT ต่อมวล 1 kg
