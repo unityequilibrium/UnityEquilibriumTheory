@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1125. Counts describe records, not accomplishments.
+Indexed entries: 1126. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-13 | [Topic 0.27: power needed to feel a light field (first v2 record)](2026/2026-12-13.md#topic-027-power-needed-to-feel-a-light-field-first-v2-record) (L164) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.4: chi is the superfluid class; psi and T_c (first v2 record)](2026/2026-12-13.md#topic-04-chi-is-the-superfluid-class-psi-and-t_c-first-v2-record) (L154) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.0: one parameter set across roles (first v2 record)](2026/2026-12-13.md#topic-00-one-parameter-set-across-roles-first-v2-record) (L144) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Core and topic 0.5: route B's mass shift at BBN (dark-matter note addendum 16)](2026/2026-12-13.md#core-and-topic-05-route-bs-mass-shift-at-bbn-dark-matter-note-addendum-16) (L134) | research-core | explicit_stream_and_area |

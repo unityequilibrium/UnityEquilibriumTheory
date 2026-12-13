@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1381,
+    "entries": 1382,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1125,
+      "research": 1126,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "10e276eaa64ba7629e4c8835dc67f00109f4d6597defa931cde619bfd941b28b",
-      "entries": 16
+      "sha256": "a85290e7f2a9de376788892885d1efd2a9b68ad34cd134c4fa3c3cb349cd07c1",
+      "entries": 17
     },
     {
       "path": "2026-08-14.md",
@@ -28126,9 +28126,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "topic-04-chi-is-the-superfluid-class-psi-and-t_c-first-v2-record",
       "start_line": 154,
-      "end_line": 162,
+      "end_line": 163,
       "title": "Topic 0.4: chi is the superfluid class; psi and T_c (first v2 record)",
-      "entry_sha256": "041f01548402f287c8eec24d24708c4f1a5950b3846f1b610c8fb103901c3893",
+      "entry_sha256": "0951fe544bc62395fc63e9e45de0cf9743a84cf36fdf02600bad4dc4e6182e5c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-027-power-needed-to-feel-a-light-field-first-v2-record",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-027-power-needed-to-feel-a-light-field-first-v2-record",
+      "start_line": 164,
+      "end_line": 172,
+      "title": "Topic 0.27: power needed to feel a light field (first v2 record)",
+      "entry_sha256": "33a4d0ac4d37bab5eae3433ac68fbae1ec564fbf666cb0e05155478ee64cfefb",
       "stream": "research",
       "areas": [
         "research-core"
