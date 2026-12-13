@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1127. Counts describe records, not accomplishments.
+Indexed entries: 1128. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-13 | [Topic 0.33: chemical energy ceiling; 525 Wh/kg is not derived](2026/2026-12-13.md#topic-033-chemical-energy-ceiling-525-whkg-is-not-derived) (L184) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.32: lattice screening cannot carry p-B11 fusion](2026/2026-12-13.md#topic-032-lattice-screening-cannot-carry-p-b11-fusion) (L174) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.27: power needed to feel a light field (first v2 record)](2026/2026-12-13.md#topic-027-power-needed-to-feel-a-light-field-first-v2-record) (L164) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.4: chi is the superfluid class; psi and T_c (first v2 record)](2026/2026-12-13.md#topic-04-chi-is-the-superfluid-class-psi-and-t_c-first-v2-record) (L154) | research-core | explicit_stream_and_area |

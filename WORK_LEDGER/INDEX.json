@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1383,
+    "entries": 1384,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1127,
+      "research": 1128,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "d713a3697d6a3f9b4ecdbf49df20905e69d6155f1cc08daaa3d86e2a8b5fba51",
-      "entries": 18
+      "sha256": "c47bb2380837f89ff00b0947fa645a6949c9638fb3151fd0b8f539e95dc90a1f",
+      "entries": 19
     },
     {
       "path": "2026-08-14.md",
@@ -28166,9 +28166,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "topic-032-lattice-screening-cannot-carry-p-b11-fusion",
       "start_line": 174,
-      "end_line": 182,
+      "end_line": 183,
       "title": "Topic 0.32: lattice screening cannot carry p-B11 fusion",
-      "entry_sha256": "b7085c7e63ac38cf4f2274898b1ea0ed7cd3f951e43e11e5c9da10aa10f7955e",
+      "entry_sha256": "6281d21aab76a5c9df2983cfcae0b6bb91381c7a69c772bd696d2640396f59a2",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-033-chemical-energy-ceiling-525-whkg-is-not-derived",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-033-chemical-energy-ceiling-525-whkg-is-not-derived",
+      "start_line": 184,
+      "end_line": 192,
+      "title": "Topic 0.33: chemical energy ceiling; 525 Wh/kg is not derived",
+      "entry_sha256": "0f2b6ad479d91e17266da58b1e646510df8c4362678ea7ece4a1a72dbd943ef4",
       "stream": "research",
       "areas": [
         "research-core"
