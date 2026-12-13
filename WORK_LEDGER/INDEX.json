@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1384,
+    "entries": 1385,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1128,
+      "research": 1129,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "c47bb2380837f89ff00b0947fa645a6949c9638fb3151fd0b8f539e95dc90a1f",
-      "entries": 19
+      "sha256": "f689f1aaf917f76b9b6bae96cfd1a96f044af86bb27cdb2642bbc229792ff936",
+      "entries": 20
     },
     {
       "path": "2026-08-14.md",
@@ -28186,9 +28186,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "topic-033-chemical-energy-ceiling-525-whkg-is-not-derived",
       "start_line": 184,
-      "end_line": 192,
+      "end_line": 193,
       "title": "Topic 0.33: chemical energy ceiling; 525 Wh/kg is not derived",
-      "entry_sha256": "0f2b6ad479d91e17266da58b1e646510df8c4362678ea7ece4a1a72dbd943ef4",
+      "entry_sha256": "4467628ae3e780795c25eef12e9c9bf7f35bd7c183e48021176a05dca6d7af60",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-037-detailed-balance-limit-of-one-absorbing-layer",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-037-detailed-balance-limit-of-one-absorbing-layer",
+      "start_line": 194,
+      "end_line": 202,
+      "title": "Topic 0.37: detailed-balance limit of one absorbing layer",
+      "entry_sha256": "490df01538e0c1f6221de828d0fc65447bfdc8ed5b02925277758f36adb22ba2",
       "stream": "research",
       "areas": [
         "research-core"
