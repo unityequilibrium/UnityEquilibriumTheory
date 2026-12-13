@@ -534,3 +534,21 @@ Code: `core/03_lanes/scalar_tensor/uet_bbn_g_massive.py`; 10 physics tests pass:
 - **Theory route that could settle it without data:** a law in the action that fixes ξ_c, or that relates it to something measured. None exists now. It is a research question, not one for the author.
 - **Author question still open:** whether route (A) should be the working choice at all.
 - Not UET-distinct.
+
+## Addendum 15 (2026-12-13): the clock handle checked against a real search; the "~10⁻¹⁷" guess is withdrawn
+- **Unit conversion [AI derivation]:**
+  - The field writes δln X = d_X κφ with κ = √(4π)/M_Pl = 1/(√2 M̄). Route B writes δln s = β_s ψ/M̄.
+  - Both use the same amplitude √(2ρ_DM)/m and the same ρ_DM = 0.4 GeV/cm³.
+  - So a quantity with route-B charge q_X has the field coupling **d_X = √2 q_X β_s**.
+- **At the T051 cap** (β_s ≤ 8.8×10⁻⁶):
+  - μ = m_p/m_e (charge −0.696, NP3) gives |d_μ| ≤ 8.7×10⁻⁶ (log₁₀ −5.06).
+  - α (charge 0.0143–0.0178 of μ's, AR1) gives |d_e| ≤ 1.2–1.5×10⁻⁷ (log₁₀ −6.9 to −6.8).
+- **Field limits** (Sherrill et al. 2023, arXiv 2312.13723, Fig. 2):
+  - Read by eye from the 573×183 px figure, so uncertain by about ±0.5 dex. Their curves already include the stochastic factor ≈ 1/3 for the field amplitude.
+  - The Yb⁺/Cs combination (sensitive to d_me − d_g, i.e. μ) is near log₁₀|d_eff| ≈ −4 at 10⁻²⁰ eV and weaker at higher mass. Their own d_me-only bounds start at 10⁻¹⁹ eV and sit near log₁₀ ≈ +2 or above.
+- **Result:**
+  - In the window 2×10⁻²⁰–10⁻¹⁸ eV that BG3 left open, the best clock limit is about 10× weaker than what T051 already implies for route B's μ.
+  - Clocks do not tighten β_s there. Addendum 1's AI guess ("clock sensitivity ~10⁻¹⁷, so clocks would bound β_s more tightly below ~10⁻¹⁸ eV") is **withdrawn**.
+  - Reason: in UET the charges are fixed, so MICROSCOPE's limit on the total charge already caps the μ coupling. In the field, d_me − d_g is free and MICROSCOPE caps it less.
+- **What stays open:** the fixed ratio d_e/d_μ ≈ −0.014 to −0.018 is still UET's one clock-side signature. It would matter only if a clock signal were found above the T051 level, and the current data are about 10× short of that.
+- **Not UET-distinct** as a bound. The conversion is standard; the charges are route B's.

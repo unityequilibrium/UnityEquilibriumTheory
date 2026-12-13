@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1376,
+    "entries": 1377,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1120,
+      "research": 1121,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "766edc08ea479cd68c7b0afacecc3de8d0d5af3d2cab793b072e323783d61556",
-      "entries": 11
+      "sha256": "98da16052288c638e07e68067b5a82e06133a66559bfe569cdc15ce56d6bdb26",
+      "entries": 12
     },
     {
       "path": "2026-08-14.md",
@@ -28026,9 +28026,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "topic-023-junction-14-follow-up-2-does-any-principle-pick-xi_c",
       "start_line": 104,
-      "end_line": 112,
+      "end_line": 113,
       "title": "Topic 0.23: junction 14 follow-up 2, does any principle pick xi_c?",
-      "entry_sha256": "20be2828cc6c4ac1e85c39f5f864accf4a2111dbaf5824896a1b52ff60f2a684",
+      "entry_sha256": "ff469e5272ab542eea661a029aa661082c7fe6e00fad3ccb35417226583c579f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#core-dark-matter-note-addendum-15-clock-limits-against-route-b",
+      "source": "2026/2026-12-13.md",
+      "anchor": "core-dark-matter-note-addendum-15-clock-limits-against-route-b",
+      "start_line": 114,
+      "end_line": 122,
+      "title": "Core: dark-matter note addendum 15, clock limits against route B",
+      "entry_sha256": "d4fcdb8a35768ac2a2cc1a748f3eefdf81aaa5983c9a98fb01f4b6aa507cd286",
       "stream": "research",
       "areas": [
         "research-core"

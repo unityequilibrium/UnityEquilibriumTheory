@@ -1550,3 +1550,7 @@ commit: this commit
 ระดับ: C_C1_FRW_DARK_ENERGY → L1_CONSISTENT; ไม่ UET-distinct (thawing/extended quintessence); ยังไม่เทียบ BAO/SN
 ถัดไป: ร่าง Test Card เทียบ w(a) กับข้อมูล BAO + supernova (ต้องให้ผู้เขียนอนุมัติก่อนเปิดข้อมูล)
 commit: d07d30813 (code) + this commit (records)
+
+## 2026-12-13 Dark-matter note addendum 15: clocks do not beat T051 for route B in the open window
+- Conversion d_X = sqrt(2) q_X beta_s (kappa = 1/(sqrt2 Mbar)); at beta_s <= 8.8e-6: |d_mu| <= 8.7e-6, |d_e| <= 1.2-1.5e-7.
+- 2312.13723 Fig. 2 (by eye, +-0.5 dex): Yb+/Cs near |d_eff| ~ 1e-4 at 1e-20 eV, weaker above; about 10x above route B's cap. Addendum 1's "~1e-17, clocks win below 1e-18 eV" guess withdrawn. Not UET-distinct.
