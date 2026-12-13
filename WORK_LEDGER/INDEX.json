@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1396,
+    "entries": 1397,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1140,
+      "research": 1141,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "f5fae9e42c04bb39201baacc20b7bae5fb8d23d5bd6a7cd6d967926b6f063cf1",
-      "entries": 1
+      "sha256": "3f0c810efc30bad6ba56c94e4a1716c9d0c580b71cba4d9359866859d50bb185",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -28431,9 +28431,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-036-bonding-heat-of-printed-atoms-against-a-10-mk-stage",
       "start_line": 3,
-      "end_line": 11,
+      "end_line": 12,
       "title": "Topic 0.36: bonding heat of printed atoms against a 10 mK stage",
-      "entry_sha256": "d5e8ea27cf2e652e1b29250411bc4f620a3ecb503e456caf06ea5aec65cd48e3",
+      "entry_sha256": "b14fb4041b65783adab35bcee34fa913a50882076cea2e530529f3a30d2b1bb1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-036-source-check-of-the-bonding-heat-notes-recalled-values",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-036-source-check-of-the-bonding-heat-notes-recalled-values",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "Topic 0.36: source check of the bonding-heat note's recalled values",
+      "entry_sha256": "18edeab8618b42bfd379b1a18148cd1d7ee816c192ebe80ac72e438c78605e22",
       "stream": "research",
       "areas": [
         "research-core"

@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.36_Orbital_Manufacturing
 
+## 2026-12-14 — Do the recalled values of the bonding-heat note hold against sources?
+ทำ: ตรวจค่า [recall] ด้วยผลค้นหา (ไม่ดาวน์โหลด) แล้วเพิ่มตารางแหล่งอ้างอิงใน Doc/NOTE_DEPOSITION_HEAT_CRYO_POWER_2026-12-14.md
+ผล: Si 4.63 eV และ C 7.37 eV ตรงกับแหล่ง; Bluefors XLDsl ทำได้ >30 µW ที่ 20 mK (ราว 8 µW ที่ 10 mK เป็นการอนุมานของ AI); เครื่องทำความเย็นที่ 4 K ได้ราว 1 % ของ Carnot (Radebaugh, NIST) ดังนั้นกำลังจริงคือ 140-220 kW ไปถึง 40 K และ 1-1.7 MW ไปถึง 300 K
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; ข้อสรุปเดิมแข็งขึ้น
+ถัดไป: กลับไปที่รายการหัวข้อ (0.27-0.39) แล้วเลือกตัวเลขหลักตัวถัดไปที่ยังไม่ได้ตรวจ
+
 ## 2026-12-14 — How much heat does laying atoms release, and what does a 10 mK stage need to remove it?
 ทำ: งบความร้อนจากการยึดเกาะของอะตอมและงานของตู้เย็นแบบ Carnot ใน Code/03_Research/deposition_heat_cryo_power.py และ Doc/NOTE_DEPOSITION_HEAT_CRYO_POWER_2026-12-14.md
 ผล: ที่อัตรา 3500 WPH พลังงานยึดเกาะปล่อยความร้อน 0.35 W (Si) ถึง 0.56 W (C) ที่ 10 mK มากกว่าที่ dilution stage ถอนได้ (~10 µW) 3.5e4-5.5e4 เท่า; งานขั้นต่ำแบบ Carnot ไปถึง 40 K คือ 1.4-2.2 kW และต้องใช้แผ่นระบายความร้อน 1e4 m²; ที่ 10 mK พิมพ์ได้เพียง ~3e-5 ของอัตรานั้น
