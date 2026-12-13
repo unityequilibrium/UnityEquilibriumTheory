@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1134. Counts describe records, not accomplishments.
+Indexed entries: 1135. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-13 | [Topic 0.35: signal-delay budget of a central solar-system traffic controller](2026/2026-12-13.md#topic-035-signal-delay-budget-of-a-central-solar-system-traffic-controller) (L254) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.34: can a 5 GHz SAW standing wave hold one atom to 0.1 nm](2026/2026-12-13.md#topic-034-can-a-5-ghz-saw-standing-wave-hold-one-atom-to-01-nm) (L244) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.30: energy budget of 57.5 % faster plant growth](2026/2026-12-13.md#topic-030-energy-budget-of-575--faster-plant-growth) (L234) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.28: can 432 MHz sound set the bilayer graphene twist angle](2026/2026-12-13.md#topic-028-can-432-mhz-sound-set-the-bilayer-graphene-twist-angle) (L224) | research-core | explicit_stream_and_area |

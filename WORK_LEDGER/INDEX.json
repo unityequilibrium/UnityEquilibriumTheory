@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1390,
+    "entries": 1391,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1134,
+      "research": 1135,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "a6a539cbe496f8fc566c832f3bcc28696f90f615ffbb6602d087b7dc020ad720",
-      "entries": 25
+      "sha256": "f9105f61d7f0ffa507b3066dc7a742579208ceac2501b48edd60d50be39d1006",
+      "entries": 26
     },
     {
       "path": "2026-08-14.md",
@@ -28306,9 +28306,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "topic-034-can-a-5-ghz-saw-standing-wave-hold-one-atom-to-01-nm",
       "start_line": 244,
-      "end_line": 252,
+      "end_line": 253,
       "title": "Topic 0.34: can a 5 GHz SAW standing wave hold one atom to 0.1 nm",
-      "entry_sha256": "bb23e5bda56cb4c7d6849d81d71c6e9c7370d945d4cc2d9f6d2756ad69737e5d",
+      "entry_sha256": "cb65b63684e1d97a1289afec2b863e64bd6eec087893f8d3965396d4881ce9fb",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-035-signal-delay-budget-of-a-central-solar-system-traffic-controller",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-035-signal-delay-budget-of-a-central-solar-system-traffic-controller",
+      "start_line": 254,
+      "end_line": 262,
+      "title": "Topic 0.35: signal-delay budget of a central solar-system traffic controller",
+      "entry_sha256": "f8b77ad803618e3137bb2e46d546cacff1e1935ef8e308aad9abfcd237e0da4d",
       "stream": "research",
       "areas": [
         "research-core"
