@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.36_Orbital_Manufacturing
 
+## 2026-12-14 — How much heat does laying atoms release, and what does a 10 mK stage need to remove it?
+ทำ: งบความร้อนจากการยึดเกาะของอะตอมและงานของตู้เย็นแบบ Carnot ใน Code/03_Research/deposition_heat_cryo_power.py และ Doc/NOTE_DEPOSITION_HEAT_CRYO_POWER_2026-12-14.md
+ผล: ที่อัตรา 3500 WPH พลังงานยึดเกาะปล่อยความร้อน 0.35 W (Si) ถึง 0.56 W (C) ที่ 10 mK มากกว่าที่ dilution stage ถอนได้ (~10 µW) 3.5e4-5.5e4 เท่า; งานขั้นต่ำแบบ Carnot ไปถึง 40 K คือ 1.4-2.2 kW และต้องใช้แผ่นระบายความร้อน 1e4 m²; ที่ 10 mK พิมพ์ได้เพียง ~3e-5 ของอัตรานั้น
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; 10 mK และ 3500 WPH เป็นค่าที่พิมพ์ใส่ (LEGACY_UNREVIEWED)
+ถัดไป: ตรวจค่า [recall] (cohesive energy, กำลังของ dilution fridge, ประสิทธิภาพเทียบ Carnot) กับแหล่งอ้างอิง
+
 ## 2026-12-13 — How cold can a passive radiator at L2 get while rejecting a heat load?
 ทำ: งบการแผ่รังสีความร้อนใน Code/03_Research/passive_radiator_floor.py และ Doc/NOTE_PASSIVE_RADIATOR_FLOOR_2026-12-13.md
 ผล: ไม่มีพื้นผิวใดเย็นแบบ passive ได้ต่ำกว่า 2.725 K (CMB); ที่ 3 K การระบายความร้อน 1 W ต้องใช้แผ่นกว้าง 6.8e5 m² (ด้านละ 827 m); ที่ 40 K ใช้แค่ 6.9 m²; ฐาน 3 K ใน spec เป็นเป้าที่พิมพ์ใส่ (LEGACY_UNREVIEWED)

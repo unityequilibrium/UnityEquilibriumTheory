@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 106,
-    "entries": 1395,
+    "sources": 107,
+    "entries": 1396,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1139,
+      "research": 1140,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -547,6 +547,11 @@
       "path": "2026/2026-12-13.md",
       "sha256": "9271a43c9970df97627c8fab698e4842f3d98dc79c95134b039113295dc9f221",
       "entries": 30
+    },
+    {
+      "path": "2026/2026-12-14.md",
+      "sha256": "f5fae9e42c04bb39201baacc20b7bae5fb8d23d5bd6a7cd6d967926b6f063cf1",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -28419,6 +28424,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-036-bonding-heat-of-printed-atoms-against-a-10-mk-stage",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-036-bonding-heat-of-printed-atoms-against-a-10-mk-stage",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "Topic 0.36: bonding heat of printed atoms against a 10 mK stage",
+      "entry_sha256": "d5e8ea27cf2e652e1b29250411bc4f620a3ecb503e456caf06ea5aec65cd48e3",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
       "legacy_root_path": false
     },
     {
