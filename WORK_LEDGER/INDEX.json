@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1389,
+    "entries": 1390,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1133,
+      "research": 1134,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "ac8b6899fdf7da2c3186f594a2fb42172734be9d8c99be7988df5611db822430",
-      "entries": 24
+      "sha256": "a6a539cbe496f8fc566c832f3bcc28696f90f615ffbb6602d087b7dc020ad720",
+      "entries": 25
     },
     {
       "path": "2026-08-14.md",
@@ -28286,9 +28286,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "topic-030-energy-budget-of-575--faster-plant-growth",
       "start_line": 234,
-      "end_line": 242,
+      "end_line": 243,
       "title": "Topic 0.30: energy budget of 57.5 % faster plant growth",
-      "entry_sha256": "5265aa6cdbcb85155712706ba02ea1cf6099b4f6d010af0a45607f47c8352348",
+      "entry_sha256": "600b5437d73c5a2a4f8b604b4746e82db78de1dc00f0233d9407d10a26724b83",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-034-can-a-5-ghz-saw-standing-wave-hold-one-atom-to-01-nm",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-034-can-a-5-ghz-saw-standing-wave-hold-one-atom-to-01-nm",
+      "start_line": 244,
+      "end_line": 252,
+      "title": "Topic 0.34: can a 5 GHz SAW standing wave hold one atom to 0.1 nm",
+      "entry_sha256": "bb23e5bda56cb4c7d6849d81d71c6e9c7370d945d4cc2d9f6d2756ad69737e5d",
       "stream": "research",
       "areas": [
         "research-core"
