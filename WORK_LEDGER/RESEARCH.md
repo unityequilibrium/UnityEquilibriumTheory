@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1119. Counts describe records, not accomplishments.
+Indexed entries: 1120. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-13 | [Topic 0.23: junction 14 follow-up 2, does any principle pick xi_c?](2026/2026-12-13.md#topic-023-junction-14-follow-up-2-does-any-principle-pick-xi_c) (L104) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.23: junction 14 follow-up, binary-merger dynamical scalarization (1310.4481)](2026/2026-12-13.md#topic-023-junction-14-follow-up-binary-merger-dynamical-scalarization-13104481) (L94) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.23: STRESS_13 junction 14, dark-matter psi with xi_c at BBN and neutron stars](2026/2026-12-13.md#topic-023-stress_13-junction-14-dark-matter-psi-with-xi_c-at-bbn-and-neutron-stars) (L84) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Core + topic 0.8: MG1, route-B psi in the muon g-2](2026/2026-12-13.md#core--topic-08-mg1-route-b-psi-in-the-muon-g-2) (L74) | research-core | explicit_stream_and_area |

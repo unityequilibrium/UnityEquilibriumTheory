@@ -175,3 +175,21 @@ UET derive ชั้น 2 และ 3 ออกมาจาก action เดี�
   - Within route (A), a positive ξ_c below about 2 is currently unfalsifiable by any handle read.
   - That is a weakness of route (A) as a scientific choice, not a failure.
   - Not UET-distinct.
+
+### Junction 14 follow-up 2 (2026-12-13): does any principle pick the value of ξ_c?
+- **Asymptotic safety** (Eichhorn, Pauly et al. 2020, 2009.13543; text read, figures not):
+  - At the UV fixed point the non-minimal coupling vanishes.
+  - The text finds "no indication" of a fixed point with finite ξ, so any finite value has to be generated along the flow.
+  - Depending on the gravitational fixed-point values, ξ is either irrelevant (it stays near 0) or overlaps with a relevant direction (it stays free).
+  - Neither case fixes the sign.
+- **One-loop running** (B1, `uet_rg_closure.py`): β_ξ = 3λ_ψ(ξ − 1/6)/(8π²) (field sign convention). The quartic of ψ is λ_ψ = 0 (C1–C3 choice) or tiny (SI1: −24ξ_c m²/M̄² ≈ 10⁻¹¹⁰), so matter loops barely move ξ_c.
+- **The two special values both sit inside the hidden region** (BG3, rate term on):
+  - ξ_c = 0 (the asymptotic-safety value) gives s = 0.
+  - The conformal value in UET's sign (ξ_c = −1/6): s = −4.3×10⁻⁵ at 2×10⁻²⁰ eV and −1.9×10⁻⁵ at 10⁻¹⁹ eV.
+  - For comparison, +1/6 gives +3.1×10⁻⁵ and +1.4×10⁻⁵.
+  - All four are far below BBN's ±5 % reach.
+- **Reading (AI):**
+  - No principle read so far picks ξ_c.
+  - If a theory principle chose either special value, route (A) would sit where present data cannot see it.
+  - The visible region |ξ_c| ≳ 1 needs ξ_c generated far from both values, which neither framework explains.
+  - Not UET-distinct.

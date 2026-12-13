@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1375,
+    "entries": 1376,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1119,
+      "research": 1120,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "ea6d3dbd3a8403d0381e098d75f4288fec234d79b58e5dbad94ab80849958353",
-      "entries": 10
+      "sha256": "766edc08ea479cd68c7b0afacecc3de8d0d5af3d2cab793b072e323783d61556",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -28006,9 +28006,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "topic-023-junction-14-follow-up-binary-merger-dynamical-scalarization-13104481",
       "start_line": 94,
-      "end_line": 102,
+      "end_line": 103,
       "title": "Topic 0.23: junction 14 follow-up, binary-merger dynamical scalarization (1310.4481)",
-      "entry_sha256": "210d7a84a05eafe9bb271b9859ad0d5c90fd9b39582a4763b357728db55e8f05",
+      "entry_sha256": "724ef3fefd837ed99a1452a08ac09dc824010c0f9a3d0ea3ee5deb09f5f358a5",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-023-junction-14-follow-up-2-does-any-principle-pick-xi_c",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-023-junction-14-follow-up-2-does-any-principle-pick-xi_c",
+      "start_line": 104,
+      "end_line": 112,
+      "title": "Topic 0.23: junction 14 follow-up 2, does any principle pick xi_c?",
+      "entry_sha256": "20be2828cc6c4ac1e85c39f5f864accf4a2111dbaf5824896a1b52ff60f2a684",
       "stream": "research",
       "areas": [
         "research-core"

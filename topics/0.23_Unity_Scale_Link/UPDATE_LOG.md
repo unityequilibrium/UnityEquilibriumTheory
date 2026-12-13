@@ -1,5 +1,9 @@
 # Topic 0.23 update log
 
+## 2026-12-13 STRESS_13 junction 14 follow-up 2: no principle picks xi_c, and both special values are hidden
+- Asymptotic safety (2009.13543, text): xi = 0 at the UV fixed point; a finite xi must come from the flow, so the sign is not fixed. One loop: lambda_psi ~ 0, so xi_c barely runs.
+- BG3: conformal xi_c = -1/6 gives s = -4.3e-5 (2e-20 eV), -1.9e-5 (1e-19 eV); +1/6 gives +3.1e-5, +1.4e-5. Both special values sit far below BBN's 5 % reach.
+
 ## 2026-12-13 STRESS_13 junction 14 follow-up: merger dynamical scalarization does not reach the hidden branch
 - Palenzuela et al. 2014 (1310.4481, text): GR departures in binary neutron-star waveforms for beta~ <~ -4.0 (from about 800 Hz); with beta0 = -2 xi_c that is xi_c >~ 2.0 against the static onset 2.17.
 - So 0 < xi_c < 1.8 stays hidden from BBN, isolated stars and mergers: within route A a small positive xi_c is unfalsifiable by every handle read. A weakness of the AI's route choice, not a failure.
