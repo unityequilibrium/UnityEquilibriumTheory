@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1142. Counts describe records, not accomplishments.
+Indexed entries: 1143. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Topic 0.35: front-shield wear per AU of dust at 0.01 c](2026/2026-12-14.md#topic-035-front-shield-wear-per-au-of-dust-at-001-c) (L33) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.35: dust hits and stopping distance of a 0.01 c pod](2026/2026-12-14.md#topic-035-dust-hits-and-stopping-distance-of-a-001-c-pod) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.36: source check of the bonding-heat note's recalled values](2026/2026-12-14.md#topic-036-source-check-of-the-bonding-heat-notes-recalled-values) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.36: bonding heat of printed atoms against a 10 mK stage](2026/2026-12-14.md#topic-036-bonding-heat-of-printed-atoms-against-a-10-mk-stage) (L3) | research-core | explicit_stream_and_area |

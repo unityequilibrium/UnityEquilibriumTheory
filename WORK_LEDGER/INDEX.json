@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1398,
+    "entries": 1399,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1142,
+      "research": 1143,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "03b371521aeb85e3f499b5698f6b2560dd8464e993b13e0b3a454a9628c436d8",
-      "entries": 3
+      "sha256": "e369b1d4d1db1f73a0e3b8cd6e36dba70ef23dd04a3c311253b3065aff85bc1b",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -28471,9 +28471,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-035-dust-hits-and-stopping-distance-of-a-001-c-pod",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "Topic 0.35: dust hits and stopping distance of a 0.01 c pod",
-      "entry_sha256": "dd374a62fd1c89c9aa9e4bb87b787783ee821b53f8a64a333c7c687491ea03ea",
+      "entry_sha256": "43f64195d0d3cd112d5be8fd2bdec75aeb0439a659b1927a9660f0325f44afba",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-035-front-shield-wear-per-au-of-dust-at-001-c",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-035-front-shield-wear-per-au-of-dust-at-001-c",
+      "start_line": 33,
+      "end_line": 41,
+      "title": "Topic 0.35: front-shield wear per AU of dust at 0.01 c",
+      "entry_sha256": "a0d5728270c5ae97b66c8e89ef5eae1659c75920a2e03ab4918b59c2c9b44b12",
       "stream": "research",
       "areas": [
         "research-core"
