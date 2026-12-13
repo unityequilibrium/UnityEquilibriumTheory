@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1387,
+    "entries": 1388,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1131,
+      "research": 1132,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "5f067b8aaac9932df1c6c24611bba2fcb16a8d3ee6856e28b49d766cfad85459",
-      "entries": 22
+      "sha256": "c59128afc50f260dae74785c13e58adca5e55a9f42f7a7af819ebb146cd82893",
+      "entries": 23
     },
     {
       "path": "2026-08-14.md",
@@ -28246,9 +28246,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "topic-029-energy-budget-of-radiative-cooling-on-the-sea",
       "start_line": 214,
-      "end_line": 222,
+      "end_line": 223,
       "title": "Topic 0.29: energy budget of radiative cooling on the sea",
-      "entry_sha256": "d35e250ca85d47fc9035a56ab102fda6729b85cc22dff9b3656bcdcc83b2f46e",
+      "entry_sha256": "9f76733818a70d6f2c82f01ec0a5f4d358cd230b42a78856e2a940a49a009211",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-028-can-432-mhz-sound-set-the-bilayer-graphene-twist-angle",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-028-can-432-mhz-sound-set-the-bilayer-graphene-twist-angle",
+      "start_line": 224,
+      "end_line": 232,
+      "title": "Topic 0.28: can 432 MHz sound set the bilayer graphene twist angle",
+      "entry_sha256": "b790a61f2cc9f793bf871bd197644084f6ff7e4d48edfb0540a6e588a7d17fe7",
       "stream": "research",
       "areas": [
         "research-core"
