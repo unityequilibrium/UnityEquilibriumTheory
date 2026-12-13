@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1379,
+    "entries": 1380,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1123,
+      "research": 1124,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "e5badf216c1fcbd5f8bac9a4e91b90ec3c7cd2e72c13e7ca4eb4a91346c3cd0e",
-      "entries": 14
+      "sha256": "bf3b2efab3c816ea6d3b21df085e73b30b2d9ef39c4389bcd384bd7e9fa2b542",
+      "entries": 15
     },
     {
       "path": "2026-08-14.md",
@@ -28086,9 +28086,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "core-and-topic-05-route-bs-mass-shift-at-bbn-dark-matter-note-addendum-16",
       "start_line": 134,
-      "end_line": 142,
+      "end_line": 143,
       "title": "Core and topic 0.5: route B's mass shift at BBN (dark-matter note addendum 16)",
-      "entry_sha256": "b4ad099de3e21b19031b0a8c9166af9bfc5613cea91cf88b43c218ebab82aaf6",
+      "entry_sha256": "56caa3aecee0217583c013fa4fe85e2785aebf1473ced39345c45c80f7d62ad7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-00-one-parameter-set-across-roles-first-v2-record",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-00-one-parameter-set-across-roles-first-v2-record",
+      "start_line": 144,
+      "end_line": 152,
+      "title": "Topic 0.0: one parameter set across roles (first v2 record)",
+      "entry_sha256": "66dfcae6bc37780d734acee10b10ea7464a914408a2dc52aea3f7d3340cabba2",
       "stream": "research",
       "areas": [
         "research-core"
