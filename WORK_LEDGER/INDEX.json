@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1393,
+    "entries": 1394,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1137,
+      "research": 1138,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "ca78f9980dd22fb770463df72ce5e9db1c76f1c6cf4d7e83251b6cf7c104e825",
-      "entries": 28
+      "sha256": "d6090efd34b1ecb9ae3044b44d8c123c46ae9d35acdcbbd5e1a7f50b6e45f573",
+      "entries": 29
     },
     {
       "path": "2026-08-14.md",
@@ -28366,9 +28366,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "topic-038-thermal-bond-lifetime-of-a-vitrified-protein-at-1500-k",
       "start_line": 274,
-      "end_line": 282,
+      "end_line": 283,
       "title": "Topic 0.38: thermal bond lifetime of a vitrified protein at 1500 K",
-      "entry_sha256": "08b69c56e64c4861cdd2462d783b5cb7f4ee3a598a49f7065c225d099b8b7e04",
+      "entry_sha256": "7510a44ab9557801ec3973c2f170f068cf9b0c256246eb873f404c17251a056f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-039-sizing-living-tree-trunks-as-second-floor-columns",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-039-sizing-living-tree-trunks-as-second-floor-columns",
+      "start_line": 284,
+      "end_line": 292,
+      "title": "Topic 0.39: sizing living tree trunks as second-floor columns",
+      "entry_sha256": "775a9825f553aeb7a6b65bade46707955590d3d9ab17d8c55f5cdd2bab22fa55",
       "stream": "research",
       "areas": [
         "research-core"
