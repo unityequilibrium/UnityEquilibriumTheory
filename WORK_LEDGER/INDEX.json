@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1380,
+    "entries": 1381,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1124,
+      "research": 1125,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "bf3b2efab3c816ea6d3b21df085e73b30b2d9ef39c4389bcd384bd7e9fa2b542",
-      "entries": 15
+      "sha256": "10e276eaa64ba7629e4c8835dc67f00109f4d6597defa931cde619bfd941b28b",
+      "entries": 16
     },
     {
       "path": "2026-08-14.md",
@@ -28106,9 +28106,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "topic-00-one-parameter-set-across-roles-first-v2-record",
       "start_line": 144,
-      "end_line": 152,
+      "end_line": 153,
       "title": "Topic 0.0: one parameter set across roles (first v2 record)",
-      "entry_sha256": "66dfcae6bc37780d734acee10b10ea7464a914408a2dc52aea3f7d3340cabba2",
+      "entry_sha256": "b28244932c7be0e326fa9b1d4f5d91dcd28b2ce949fada3bbfa97dc3362ede3e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-04-chi-is-the-superfluid-class-psi-and-t_c-first-v2-record",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-04-chi-is-the-superfluid-class-psi-and-t_c-first-v2-record",
+      "start_line": 154,
+      "end_line": 162,
+      "title": "Topic 0.4: chi is the superfluid class; psi and T_c (first v2 record)",
+      "entry_sha256": "041f01548402f287c8eec24d24708c4f1a5950b3846f1b610c8fb103901c3893",
       "stream": "research",
       "areas": [
         "research-core"
