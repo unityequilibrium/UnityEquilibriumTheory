@@ -543,7 +543,7 @@ Code: `core/03_lanes/scalar_tensor/uet_bbn_g_massive.py`; 10 physics tests pass:
 - **At the T051 cap** (β_s ≤ 8.8×10⁻⁶):
   - μ = m_p/m_e (charge −0.696, NP3) gives |d_μ| ≤ 8.7×10⁻⁶ (log₁₀ −5.06).
   - α (charge 0.0143–0.0178 of μ's, AR1) gives |d_e| ≤ 1.2–1.5×10⁻⁷ (log₁₀ −6.9 to −6.8).
-- **Field limits** (Sherrill et al. 2023, arXiv 2312.13723, Fig. 2):
+- **Field limits** ("Ultralight Dark Matter Search with Space-Time Separated Atomic Clocks and Cavities", arXiv 2312.13723, Fig. 2; author list not checked):
   - Read by eye from the 573×183 px figure, so uncertain by about ±0.5 dex. Their curves already include the stochastic factor ≈ 1/3 for the field amplitude.
   - The Yb⁺/Cs combination (sensitive to d_me − d_g, i.e. μ) is near log₁₀|d_eff| ≈ −4 at 10⁻²⁰ eV and weaker at higher mass. Their own d_me-only bounds start at 10⁻¹⁹ eV and sit near log₁₀ ≈ +2 or above.
 - **Result:**
