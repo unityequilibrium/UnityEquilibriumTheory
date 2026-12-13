@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1385,
+    "entries": 1386,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1129,
+      "research": 1130,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "f689f1aaf917f76b9b6bae96cfd1a96f044af86bb27cdb2642bbc229792ff936",
-      "entries": 20
+      "sha256": "a4a970b1f1cd3674804bed967ed837da0c3729fb2898e81bb29d3baeaf0be004",
+      "entries": 21
     },
     {
       "path": "2026-08-14.md",
@@ -28206,9 +28206,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "topic-037-detailed-balance-limit-of-one-absorbing-layer",
       "start_line": 194,
-      "end_line": 202,
+      "end_line": 203,
       "title": "Topic 0.37: detailed-balance limit of one absorbing layer",
-      "entry_sha256": "490df01538e0c1f6221de828d0fc65447bfdc8ed5b02925277758f36adb22ba2",
+      "entry_sha256": "d6c056a3c214effd6477fd3cde4766fa512f67ec0b549e61a2ec00985462c8b3",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-031-energy-budget-of-geodesic-motion-without-propellant",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-031-energy-budget-of-geodesic-motion-without-propellant",
+      "start_line": 204,
+      "end_line": 212,
+      "title": "Topic 0.31: energy budget of geodesic motion without propellant",
+      "entry_sha256": "13930363b47f896bc69635e7f7416aa8c659b0d93a82109316d55853b2406836",
       "stream": "research",
       "areas": [
         "research-core"
