@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1392,
+    "entries": 1393,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1136,
+      "research": 1137,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "afd73ca5d4b134b5554ca59836f6757a27a3c152b8b17ae600cb5e4efa977397",
-      "entries": 27
+      "sha256": "ca78f9980dd22fb770463df72ce5e9db1c76f1c6cf4d7e83251b6cf7c104e825",
+      "entries": 28
     },
     {
       "path": "2026-08-14.md",
@@ -28346,9 +28346,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "topic-036-atom-count-throughput-of-a-million-nozzle-orbital-printer",
       "start_line": 264,
-      "end_line": 272,
+      "end_line": 273,
       "title": "Topic 0.36: atom-count throughput of a million-nozzle orbital printer",
-      "entry_sha256": "042e5c0c399c844adc584baeffee682e8a7c4af74f958618500fd11e397fff27",
+      "entry_sha256": "23149d001d0125166989a1616f0a3103826b00d006031b2a9671263015097913",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-038-thermal-bond-lifetime-of-a-vitrified-protein-at-1500-k",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-038-thermal-bond-lifetime-of-a-vitrified-protein-at-1500-k",
+      "start_line": 274,
+      "end_line": 282,
+      "title": "Topic 0.38: thermal bond lifetime of a vitrified protein at 1500 K",
+      "entry_sha256": "08b69c56e64c4861cdd2462d783b5cb7f4ee3a598a49f7065c225d099b8b7e04",
       "stream": "research",
       "areas": [
         "research-core"
