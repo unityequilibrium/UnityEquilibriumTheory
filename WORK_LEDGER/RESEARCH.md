@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1132. Counts describe records, not accomplishments.
+Indexed entries: 1133. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-13 | [Topic 0.30: energy budget of 57.5 % faster plant growth](2026/2026-12-13.md#topic-030-energy-budget-of-575--faster-plant-growth) (L234) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.28: can 432 MHz sound set the bilayer graphene twist angle](2026/2026-12-13.md#topic-028-can-432-mhz-sound-set-the-bilayer-graphene-twist-angle) (L224) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.29: energy budget of radiative cooling on the sea](2026/2026-12-13.md#topic-029-energy-budget-of-radiative-cooling-on-the-sea) (L214) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.31: energy budget of geodesic motion without propellant](2026/2026-12-13.md#topic-031-energy-budget-of-geodesic-motion-without-propellant) (L204) | research-core | explicit_stream_and_area |

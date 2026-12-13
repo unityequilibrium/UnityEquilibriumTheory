@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1388,
+    "entries": 1389,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1132,
+      "research": 1133,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "c59128afc50f260dae74785c13e58adca5e55a9f42f7a7af819ebb146cd82893",
-      "entries": 23
+      "sha256": "ac8b6899fdf7da2c3186f594a2fb42172734be9d8c99be7988df5611db822430",
+      "entries": 24
     },
     {
       "path": "2026-08-14.md",
@@ -28266,9 +28266,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "topic-028-can-432-mhz-sound-set-the-bilayer-graphene-twist-angle",
       "start_line": 224,
-      "end_line": 232,
+      "end_line": 233,
       "title": "Topic 0.28: can 432 MHz sound set the bilayer graphene twist angle",
-      "entry_sha256": "b790a61f2cc9f793bf871bd197644084f6ff7e4d48edfb0540a6e588a7d17fe7",
+      "entry_sha256": "dff0df3f83f4db930449cafabdfaa9a08822dee95f3e4793c7018fc43ebfb70a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#topic-030-energy-budget-of-575--faster-plant-growth",
+      "source": "2026/2026-12-13.md",
+      "anchor": "topic-030-energy-budget-of-575--faster-plant-growth",
+      "start_line": 234,
+      "end_line": 242,
+      "title": "Topic 0.30: energy budget of 57.5 % faster plant growth",
+      "entry_sha256": "5265aa6cdbcb85155712706ba02ea1cf6099b4f6d010af0a45607f47c8352348",
       "stream": "research",
       "areas": [
         "research-core"
