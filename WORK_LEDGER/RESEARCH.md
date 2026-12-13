@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1122. Counts describe records, not accomplishments.
+Indexed entries: 1123. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-13 | [Core and topic 0.5: route B's mass shift at BBN (dark-matter note addendum 16)](2026/2026-12-13.md#core-and-topic-05-route-bs-mass-shift-at-bbn-dark-matter-note-addendum-16) (L134) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.20: field map of atomic precision tests (reading only)](2026/2026-12-13.md#topic-020-field-map-of-atomic-precision-tests-reading-only) (L124) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Core: dark-matter note addendum 15, clock limits against route B](2026/2026-12-13.md#core-dark-matter-note-addendum-15-clock-limits-against-route-b) (L114) | research-core | explicit_stream_and_area |
 | 2026-12-13 | [Topic 0.23: junction 14 follow-up 2, does any principle pick xi_c?](2026/2026-12-13.md#topic-023-junction-14-follow-up-2-does-any-principle-pick-xi_c) (L104) | research-core | explicit_stream_and_area |

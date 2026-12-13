@@ -552,3 +552,25 @@ Code: `core/03_lanes/scalar_tensor/uet_bbn_g_massive.py`; 10 physics tests pass:
   - Reason: in UET the charges are fixed, so MICROSCOPE's limit on the total charge already caps the μ coupling. In the field, d_me − d_g is free and MICROSCOPE caps it less.
 - **What stays open:** the fixed ratio d_e/d_μ ≈ −0.014 to −0.018 is still UET's one clock-side signature. It would matter only if a clock signal were found above the T051 level, and the current data are about 10× short of that.
 - **Not UET-distinct** as a bound. The conversion is standard; the charges are route B's.
+
+## Addendum 16 (2026-12-13): route B at BBN, where every mass moves, not only G
+- **Field:** Burns, Keus, Sher & Tait 2024 (arXiv 2402.08626, text read)
+  - They vary the Higgs vev at BBN and let Λ_QCD follow through quark thresholds.
+  - Their one-loop estimate is Λ ∝ v^(2/9), the same 2/9 as route B's NP1; two loops give 0.25.
+  - The pion mass, deuteron binding and n–p rates move with it; abundances come from PRyMordial.
+  - Bounds: |δv/v| ≲ 0.01. With the PDG helium value at 2σ, −0.001 < δv/v < 0.008. The deuterium value alone allows a negative shift down to −0.025.
+- **Mapping:** route B makes every mass scale move with s (author, 2026-12-11), so δv/v = δln s. This is the field's class with the same threshold exponent, so the field's bound applies directly (AI_FROM_FIELD).
+- **Route A + B number (BG3, committed code, ξ_c = 0):**
+  - Dark-matter ψ is frozen at BBN (H ≫ m) at ψ_pre/M̄:
+    - 0.055 at 10⁻²² eV
+    - 0.031 at 10⁻²¹ eV
+    - 0.015 at 2×10⁻²⁰ eV
+    - 0.0099 at 10⁻¹⁹ eV
+    - 0.0055 at 10⁻¹⁸ eV
+  - At the T051 cap: δln s_BBN = β_s ψ_pre/M̄ ≤ 4.9×10⁻⁷, 2.7×10⁻⁷, 1.3×10⁻⁷, 8.7×10⁻⁸ and 4.9×10⁻⁸ respectively.
+  - The nearest edge (−0.001) is at least 2000 times farther away.
+- **Reading:**
+  - Route B's mass shift at BBN is invisible for dark-matter ψ.
+  - BBN therefore sees route A only through ξ_c (G), as in BG2/BG3, not through β_s.
+  - The EMPRESS-motivated window 0.008–0.02 is out of reach for route B at the MICROSCOPE cap.
+- Not UET-distinct; the 2/9 agreement is a consistency check of NP1 against the field's own estimate.

@@ -1554,3 +1554,7 @@ commit: d07d30813 (code) + this commit (records)
 ## 2026-12-13 Dark-matter note addendum 15: clocks do not beat T051 for route B in the open window
 - Conversion d_X = sqrt(2) q_X beta_s (kappa = 1/(sqrt2 Mbar)); at beta_s <= 8.8e-6: |d_mu| <= 8.7e-6, |d_e| <= 1.2-1.5e-7.
 - 2312.13723 Fig. 2 (by eye, +-0.5 dex): Yb+/Cs near |d_eff| ~ 1e-4 at 1e-20 eV, weaker above; about 10x above route B's cap. Addendum 1's "~1e-17, clocks win below 1e-18 eV" guess withdrawn. Not UET-distinct.
+
+## 2026-12-13 Dark-matter note addendum 16: route B's mass shift at BBN is invisible for dark-matter psi
+- Field: 2402.08626 bounds dv/v at BBN to ~0.01 (PDG helium 2 sigma: -0.001 to 0.008), with Lambda_QCD ~ v^(2/9) as in NP1.
+- BG3 psi_pre/Mbar 0.055-0.0055 (1e-22 to 1e-18 eV) times the T051 cap gives dln s_BBN <= 4.9e-7 to 4.9e-8, at least 2000x inside. BBN sees route A only through xi_c. Not UET-distinct.

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 106,
-    "entries": 1378,
+    "entries": 1379,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1122,
+      "research": 1123,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -545,8 +545,8 @@
     },
     {
       "path": "2026/2026-12-13.md",
-      "sha256": "c69b3ce39c337028db43916212ad921c5606372e490d366f6c1826d7288f1b13",
-      "entries": 13
+      "sha256": "e5badf216c1fcbd5f8bac9a4e91b90ec3c7cd2e72c13e7ca4eb4a91346c3cd0e",
+      "entries": 14
     },
     {
       "path": "2026-08-14.md",
@@ -28066,9 +28066,29 @@
       "source": "2026/2026-12-13.md",
       "anchor": "topic-020-field-map-of-atomic-precision-tests-reading-only",
       "start_line": 124,
-      "end_line": 132,
+      "end_line": 133,
       "title": "Topic 0.20: field map of atomic precision tests (reading only)",
-      "entry_sha256": "aaea8035e4e274bac68da117df8291444ac1df9bc638bd05fe4a9ef226bdc282",
+      "entry_sha256": "c3f5cba742509fd0ebb360b16eca5d2abdc71eb538e38f26bd6cc9fb409447d5",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-13",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-13.md#core-and-topic-05-route-bs-mass-shift-at-bbn-dark-matter-note-addendum-16",
+      "source": "2026/2026-12-13.md",
+      "anchor": "core-and-topic-05-route-bs-mass-shift-at-bbn-dark-matter-note-addendum-16",
+      "start_line": 134,
+      "end_line": 142,
+      "title": "Core and topic 0.5: route B's mass shift at BBN (dark-matter note addendum 16)",
+      "entry_sha256": "b4ad099de3e21b19031b0a8c9166af9bfc5613cea91cf88b43c218ebab82aaf6",
       "stream": "research",
       "areas": [
         "research-core"
