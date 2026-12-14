@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1335,
+    "entries": 1336,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1080,
+      "research": 1081,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "bcf240c4ea24ceda28ddbc49b16168ad036c11d6ddf72e01d93ab5bafea9014e",
-      "entries": 4
+      "sha256": "8547a328411157ea159aad42779d984558495c5cb4461cd00895ae8547a4f262",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -27201,9 +27201,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-02-question-brief-q03-bh2-spin-store-against-jet-power-and-spin",
       "start_line": 36,
-      "end_line": 45,
+      "end_line": 46,
       "title": "Topic 0.2: question brief Q03, BH2 spin store against jet power and spin",
-      "entry_sha256": "c87a08b1c618b5aaa12336abd1875a711ad33f9821a4dc24021d439e8d23c224",
+      "entry_sha256": "20011cad0a50ecbe138835c8141b69dd689374ede5ef3a42a0f933762e322b61",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-010-question-brief-q04-ag1-decay-exponent-against-saffman-decay",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-010-question-brief-q04-ag1-decay-exponent-against-saffman-decay",
+      "start_line": 47,
+      "end_line": 56,
+      "title": "Topic 0.10: question brief Q04, AG1 decay exponent against Saffman decay",
+      "entry_sha256": "d577a7df869cffde4b545fcde387346b6f7a73ea5d60eead984b2a4ac30c6f72",
       "stream": "research",
       "areas": [
         "research-core"
