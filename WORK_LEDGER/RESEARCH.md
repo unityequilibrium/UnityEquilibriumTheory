@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1162. Counts describe records, not accomplishments.
+Indexed entries: 1163. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Topic 0.32: cyclotron radiation forces high beta on a small D-He3 plasma](2026/2026-12-14.md#topic-032-cyclotron-radiation-forces-high-beta-on-a-small-d-he3-plasma) (L233) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: author counts D-He3 as clean; igniting D-He3 size is set by heat confinement](2026/2026-12-14.md#topic-032-author-counts-d-he3-as-clean-igniting-d-he3-size-is-set-by-heat-confinement) (L223) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: D-He3 clears the X-ray wall that closes p-B11, at a 1-6 % neutron cost](2026/2026-12-14.md#topic-032-d-he3-clears-the-x-ray-wall-that-closes-p-b11-at-a-1-6--neutron-cost) (L213) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: electron X-rays cut the best colliding-beam p-B11 gain to 0.78](2026/2026-12-14.md#topic-032-electron-x-rays-cut-the-best-colliding-beam-p-b11-gain-to-078) (L203) | research-core | explicit_stream_and_area |

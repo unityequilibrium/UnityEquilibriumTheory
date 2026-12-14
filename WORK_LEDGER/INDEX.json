@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1418,
+    "entries": 1419,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1162,
+      "research": 1163,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "ea21de7a32258eecf835e30df015082fd30f08fed8eae72917ada02d364c969b",
-      "entries": 23
+      "sha256": "4c7fa87a1f3e9ecc3aa5f9709b6e2306874ddb943e71e3078bae190fcea0cf26",
+      "entries": 24
     },
     {
       "path": "2026-08-14.md",
@@ -28871,9 +28871,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-author-counts-d-he3-as-clean-igniting-d-he3-size-is-set-by-heat-confinement",
       "start_line": 223,
-      "end_line": 231,
+      "end_line": 232,
       "title": "Topic 0.32: author counts D-He3 as clean; igniting D-He3 size is set by heat confinement",
-      "entry_sha256": "a861ceb9e4887fc71534a1a668bcaaf468e103437b6155b1e90dd67b4bf3cdf8",
+      "entry_sha256": "bc054823e67f10e03d1fbac828e3e2be92682d17da70e7157bef481064027fc7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-cyclotron-radiation-forces-high-beta-on-a-small-d-he3-plasma",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-cyclotron-radiation-forces-high-beta-on-a-small-d-he3-plasma",
+      "start_line": 233,
+      "end_line": 241,
+      "title": "Topic 0.32: cyclotron radiation forces high beta on a small D-He3 plasma",
+      "entry_sha256": "355dc601a0a07af40587048e2afef55acb7b38d2a73bae9454d125a38339799f",
       "stream": "research",
       "areas": [
         "research-core"

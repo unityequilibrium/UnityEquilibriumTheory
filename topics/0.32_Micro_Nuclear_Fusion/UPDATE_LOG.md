@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — Does cyclotron radiation stop a small igniting D-He3 plasma?
+ทำ: ใส่รังสี cyclotron จากสูตรที่มีแหล่งอ้างอิง (Cai, Xie et al. 2022 สมการ 30 ซึ่งขยายสูตร Trubnikov; opacity จาก Mlodik 2023) ลงในสมดุล Lawson ของ D-He3 ใน Code/03_Research/dhe3_cyclotron.py และ Doc/NOTE_DHE3_CYCLOTRON_2026-12-14.md
+ผล: ที่ beta 0.1 จุดติดไม่ได้เลย (ผนังต้องสะท้อน 97-99.8 %); ที่ beta 0.5 จุดติดได้ถ้าผนังสะท้อนอย่างน้อย 73 %; ที่ R 0.9 เครื่องขนาดต่ำสุดต้องการ n tau_E 1.5e21 (เพิ่ม 2.2 เท่า, ดีที่สุดที่ 60 keV) และ chi ไม่เกิน 0.015 m²/s; ผลนี้ไม่ขึ้นกับ B
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; ใช้สูตรนอกช่วงที่ fit ไว้ (สูตร fit ถึง T_e ราว 30-40 keV)
+ถัดไป: ดูว่า T_e ต่ำกว่า T_i (อิเล็กตรอนเย็นกว่าไอออน) ลดทั้งรังสี X และ cyclotron ได้เท่าไร และต้องแลกด้วยอะไร
+
 ## 2026-12-14 — How small can an igniting D-He3 plasma be?
 ทำ: ผู้เขียนเลือกในแชตว่า D-He3 (นิวตรอน 1-6 %) นับเป็นสะอาด; คำนวณ Lawson n tau_E ของ D-He3 แล้วหารัศมีเล็กที่สุดจากการรั่วของความร้อน (Bohm กับ classical) และวงโคจรของ proton 14.7 MeV ใน Code/03_Research/dhe3_lawson_size.py และ Doc/NOTE_DHE3_LAWSON_SIZE_2026-12-14.md
 ผล: ต้องการ n tau_E 7e20 m^-3 s ที่ 70 keV; ถ้ารั่วแบบ Bohm ต้องใหญ่ 7-130 m แต่ถ้ารั่วใกล้ classical เล็กได้ถึง 8-17 cm (10-20 T, beta 0.5, พลังงาน plasma 0.3-0.6 MJ); ต้องการ chi ไม่เกิน 0.028 m²/s ซึ่งดีกว่า tokamak ที่ดีที่สุดราว 20-40 เท่า [recall]
