@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — Do the recalled S-factor and screening values of the lattice-barrier note hold?
+ทำ: ตรวจค่า [recall] ด้วยผลค้นหา (ไม่ดาวน์โหลด) แล้วเพิ่มตารางแหล่งอ้างอิงใน Doc/NOTE_LATTICE_BARRIER_P_B11_2026-12-13.md
+ผล: S-factor ของ p-B11 ใช้ C0 = 197 MeV b (Nevins-Swain) ตรงกับค่าที่ใช้; screening ที่วัดในโลหะอยู่ราว 15-800 eV (Raiola 2004 สูงสุด ~800 eV) สูงกว่าที่เขียนไว้ว่า "ไม่กี่ร้อย eV"; แต่ค่าที่ต้องใช้ 9.0 keV ยังสูงกว่าค่าที่วัดได้มากที่สุด 11 เท่า และที่ 0.8 keV ได้กำลัง 2.6e-51 W/cm³; S ของ D-D ยังไม่ได้ยืนยัน
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; ข้อสรุปเดิมไม่เปลี่ยน
+ถัดไป: muon-catalysed fusion ทำได้ถึงแค่ไหน (จำนวน fusion ต่อ muon เทียบกับพลังงานที่ใช้สร้าง muon)
+
 ## 2026-12-13 — Can a solid lattice lower the Coulomb barrier enough for p-B11?
 ทำ: คำนวณ Gamow factor และกำลังฟิวชันต่อ cm³ แบบให้เปรียบที่สุด (ทุกโปรตอนชนที่ E = U_e ตลอด) ใน Doc/NOTE_LATTICE_BARRIER_P_B11_2026-12-13.md
 ผล: p-B11 ต้องการพลังงานยังผล 9.0 keV ต่อคู่เพื่อให้ได้ 1 W/cm³; screening ในโลหะที่วัดได้ราว 0.3 keV [recall] ให้อัตรา 1e-97 W/cm³

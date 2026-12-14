@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1400,
+    "entries": 1401,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1144,
+      "research": 1145,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "229cfa2ffc9fa094533d6d4d56196a183379151d80830b79b52085c8c58d51e7",
-      "entries": 5
+      "sha256": "a24e7011359da857001be05bdb8e0a18514aea99de0763007914f6b62ea6e8cc",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -28511,9 +28511,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-035-whipple-sheet-spacing-for-a-001-c-pod",
       "start_line": 43,
-      "end_line": 51,
+      "end_line": 52,
       "title": "Topic 0.35: Whipple sheet spacing for a 0.01 c pod",
-      "entry_sha256": "06d6730b75d7f53bce9188f844595d5e44c8a6c36a16a69472a45e40e12386c3",
+      "entry_sha256": "a147598cf58306e407a60589de12e29116f77a64be1218acbbfa6de6bdcf1937",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-source-check-of-the-lattice-barrier-notes-recalled-values",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-source-check-of-the-lattice-barrier-notes-recalled-values",
+      "start_line": 53,
+      "end_line": 61,
+      "title": "Topic 0.32: source check of the lattice-barrier note's recalled values",
+      "entry_sha256": "f34e96f2f46217056dbc3457322f8741003742f49de785a297f460645fedc914",
       "stream": "research",
       "areas": [
         "research-core"

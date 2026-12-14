@@ -56,3 +56,15 @@ Script: `Code/03_Research/gamow_lattice_bound.py`, formulas as above (sigma = S/
 - Check the recalled S-factor and screening values against sources before any card.
 - Does the parent action's portal shift nuclear rates at all? Route B (T051) bounds any such shift to about 1e-5
   of a scale, far below what barrier lowering would need.
+
+## Source check of the [recall] values (2026-12-14, search excerpts, no download)
+
+| Value used | Source found | Result |
+| --- | --- | --- |
+| p-B11 S-factor 2e5 keV b | Nevins and Swain 2000 parameterisation, C0 = 197 MeV b, as quoted in "Revisiting p-11B fusion: updated cross-sections, reactivity, and energy balance" (arXiv 2601.00241) and Nucl. Fusion 63 086001 (2023) | confirmed (1.97e5 keV b) |
+| Screening in metals "a few hundred eV" | Raiola et al. (Bochum, d(d,p)t in deuterated metals, 2004): U_e up to about 800 eV, as quoted by later papers; Yuki et al. (Ti): 19 +- 12 eV; Vesic 2024 review lists values from about 15 eV upward | range is about 15-800 eV; the upper end is higher than "a few hundred" |
+| D-D S-factor 55 keV b | Bosch-Hale reactivity tables found, but not the S-factor value itself | not confirmed; stays [recall] |
+
+Using the largest measured screening, 0.8 keV, the generous bound gives 2.6e-51 W/cm^3 for p-B11 (D-D: 1e3 W/cm^3
+under the same all-pairs-at-E assumption, which is not a real D-D rate). The 9.0 keV needed is still 11 times the
+largest measured screening. The conclusion does not change.
