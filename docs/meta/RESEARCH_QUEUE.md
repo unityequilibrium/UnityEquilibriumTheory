@@ -1,0 +1,37 @@
+# Research queue (autopilot)
+
+> Started by Claude 2026-12-14 from `topics/RESEARCH_AGENDA.md`, `docs/meta/FIELD_MAPS_2026-11-30.md` and the last `Next:` lines in `WORK_LEDGER/`.
+> The questions are the author's; order and playbooks are AI choices. The owner can reorder, add or strike rows at any time.
+> `uet-autopilot` takes the first runnable `todo` row, updates its status, and adds new rows for questions the work raises.
+> Evidence levels live in `docs/standard/claims.json`, not here. Owner-only steps (approve a card, L2/L3) are listed in `REVIEW_DIGEST.md`, never here as blockers.
+
+Playbooks: `field-map`, `question-brief`, `wave`, `formula-check`, `card-draft`, `card-run`, `wording` (see `.claude/skills/uet-autopilot/SKILL.md`).
+
+| id | topic | question | playbook | status | note |
+|---|---|---|---|---|---|
+| Q01 | 0.1/0.15 | Galaxy rotation and cluster mass: can the psi field (candidate A) reproduce the RAR with published a0, without refitting? | question-brief | todo | field map exists: docs/meta/FIELD_MAPS_2026-11-30.md |
+| Q02 | 0.3 | Hubble tension: sign and size of the UET late-time correction against SH0ES - Planck | question-brief | todo | field map exists; map says NM1 has wrong sign |
+| Q03 | 0.2 | Black holes: spin bookkeeping (BH2) against jet power - spin relation | question-brief | todo | field map exists |
+| Q04 | 0.10 | Turbulence: m = 3/2 + 1/s against Saffman decay data | question-brief | todo | field map exists |
+| Q05 | 0.14 | One equilibrium measure for many systems: distance vs maintenance cost (EQ1) | question-brief | todo | field map exists |
+| Q06 | 0.25 | R* = P/c outside biology (firms, cities): map the field first | field-map | todo | field map says animals already measured |
+| Q07 | 0.24 | AI as a resource-using system: energy per training run paired with loss | question-brief | todo | field map exists |
+| Q08 | 0.9 | Bell correlations: what NL1 can and cannot say | question-brief | todo | field map exists; author explanation pending |
+| Q09 | 0.11 | Phase transitions: matter-space pilot from the core equations | question-brief | todo | field map says the field already answers exponents |
+| Q10 | 0.22 | Origin of life: plant light share f2 (layer 3) | wave | todo | ledger 2026-12-11 literature map exists |
+| Q11 | core SC2 | Supply chain: shares f_k for a real chain | wave | todo | ledger 2026-12-11 Next |
+| Q12 | core NP | Nucleon psi: NP3 (mu under route B) | wave | todo | ledger 2026-12 Next |
+| Q13 | core NP | NP1/NP2 with published sigma terms and Damour-Donoghue K_B | wave | todo | needs public data download: allowed, record hash in data_manifest |
+| Q14 | 0.4 | Superconductivity: O(2) chi and high-Tc mechanism | field-map | todo |  |
+| Q15 | 0.5/0.16 | Nuclear binding, hadron mass, heavy nuclei: Lambda_QCD mass condition of Card v2 | field-map | todo |  |
+| Q16 | 0.6 | Electroweak: Weinberg angle, m_W, m_H from UET? | field-map | todo | depends on the gauge-sector decision |
+| Q17 | 0.7 | Neutrino masses and mixing | field-map | todo |  |
+| Q18 | 0.8 | Muon g-2: use as a bound only (anomaly largely gone, 2025) | field-map | todo |  |
+| Q19 | 0.12 | Vacuum energy and Casimir: candidate C item 9 | field-map | todo |  |
+| Q20 | 0.17 | Mass generation: masses as coupling ratios (Card v2) | field-map | todo |  |
+| Q21 | 0.19 | Gravity and GR: where UET differs measurably (T001, T005, T031, T032) | field-map | todo |  |
+| Q22 | 0.20 | Atomic physics as a portal bound | field-map | todo |  |
+| Q23 | 0.21 | Yang-Mills mass gap | field-map | todo | after the gauge-sector decision |
+| Q24 | 0.23 | Stress tests STRESS_01-14: rerun any that core changes touched | formula-check | todo |  |
+| Q25 | 0.26 | Cosmic dynamic frame: drag bound | question-brief | blocked: paused by owner (Lambda line) |  |
+| Q26 | 0.0 | Grand unification: one parameter set across scales | question-brief | todo | last, after the others report their mappings |

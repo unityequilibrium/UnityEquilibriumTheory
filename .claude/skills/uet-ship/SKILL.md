@@ -8,7 +8,8 @@ description: Finish UET work so the next agent can pick it up from the repositor
 ## 1. Ledger
 - Append to `WORK_LEDGER/YYYY/YYYY-MM-DD.md` (12 lines or fewer): heading, Stream (`research` for research-core / research-standards, `operations` for repo-ops), Area, Paths, Work, Verification actually run, Public-safety, Commit status, Next.
 - Rebuild and check: `.venv/Scripts/python.exe docs/scripts/maintenance/build_work_ledger_index.py` then the same with `--check`.
-- Never rewrite earlier entries. At 10 unpushed entries, stop and ask the owner about pushing.
+- Never rewrite earlier entries. At 10 unpushed entries, stop and ask the owner about pushing (under `uet-autopilot`: push its branch after each item instead).
+- Under `uet-autopilot`, also add the digest entry in `docs/meta/REVIEW_DIGEST.md` (commit sha and `git revert` line).
 
 ## 2. Checks (what "Research contract validation" runs)
 ```
@@ -32,7 +33,7 @@ git diff --check origin/main HEAD
 - `git status` first. Stage only your files by path. Name other people's changes in the report; never stage, revert or delete them.
 - Message: what changed, plainly (`research(core): ...`, `research(standard): ...`, `repo(...): ...`). No `Co-Authored-By: Claude` trailer.
 
-## 5. Push and PR (only when the owner asks)
+## 5. Push and PR (only when the owner asks; `uet-autopilot` pushes its own branch, see its skill)
 - Branch `claude/<area>/<task>`, area one of research, repo, services, book, history, policy.
 - PRs target `main` (CI runs only there). If stacked on another PR, say so in the body.
 - Body follows `.github/pull_request_template.md`. Then bind the PR and offer Auto-fix; never merge unless the owner says so.

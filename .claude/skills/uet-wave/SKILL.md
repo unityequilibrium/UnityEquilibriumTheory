@@ -31,10 +31,10 @@ External data is not part of a wave: that is `uet-test-card`.
 7. Update the counts wherever they appear: `README.md` badge and registry line, `README.th.md`, `core/CORE_MAP.md`. Add the 6-line entry to `core/UPDATE_LOG.md` (or the topic's `UPDATE_LOG.md`).
 8. Finish with `uet-ship` (ledger, checks, commit `research(standard): register <claim> at L1`).
 
-## Stop and ask the owner when
-- the next step needs data from outside the repo (downloads need permission);
-- a choice is the author's: what a symbol means, which interpretation to adopt, approving anything;
-- the work would change a hash-locked shared script or create a new audit script or gate.
+## Owner decisions (do not wait; owner, 2026-12-14)
+- Public data from outside the repo: download it, register its hash in `docs/standard/data_manifest.json`, and name the source in the digest.
+- A choice that is the author's (what a symbol means, which interpretation): make an `AI_FROM_FIELD` choice, label it as an AI choice, and list it in `docs/meta/REVIEW_DIGEST.md`.
+- Approving anything, changing a hash-locked shared script, or creating a new audit script or gate: never do it; write it in the digest's "waiting for the owner" table and move on.
 Do not ask the author for parameter values or physics answers: turn those into the next wave.
 
 ## Report

@@ -41,10 +41,11 @@ Its old status vocabularies and workflow ladders are replaced.
    **Stay inside the author's frame** (author, 2026-11-30; background: `docs/meta/AUTHOR_METHOD_REPORT_2026-11-30.md`):
    - UET is a synthesis physics theory built from cited principles, and it is judged as physics. Never reduce it to "just a tool" or "just mathematics", and never offer "tool or new physics" as a choice. The goal is the author's: do not change it when stuck.
    - Do not use "already exists" or "not different from the field" as the verdict. Check that each principle fits its source's conditions, that they fit together, and where the result holds or fails. Still report honestly that agreement with the field is not evidence for UET over it.
-   - **Physics before mathematics** (author, 2026-11-30): before any calculation or code, say in plain words what acts on what and where the energy goes, the expected sign and rough size (marked as a guess, never used as a result), what happens in extreme cases, a real situation to check the understanding against (not a model), and where you are unsure. Show the author and wait for an answer. If the words already settle it, do not calculate. Passing tests show that the mathematics is right, not that the physics means something. One question at a time.
+   - **Physics before mathematics** (author, 2026-11-30): before any calculation or code, say in plain words what acts on what and where the energy goes, the expected sign and rough size (marked as a guess, never used as a result), what happens in extreme cases, a real situation to check the understanding against (not a model), and where you are unsure. Commit it with the work and continue without waiting (owner, 2026-12-14: "do not wait, but everything must be checkable afterwards"); mark the result `AUTHOR_UNREVIEWED: physics brief` until the author reads it, and list it in `docs/meta/REVIEW_DIGEST.md`. If the words already settle it, do not calculate. Passing tests show that the mathematics is right, not that the physics means something. One question per wave.
    - Before work: which of the author's questions is this, and what is gained if the result only matches the field (faster, simpler, wider use, common language)? No answer, no work. A claimed gain must be measured.
    - Analogies only explain; never model them. Unknown values are research questions: do not guess them (STANDARD §16.6) and do not ask the author for them. Newer author words correct older ones.
-   - If a proposal drops one of the author's ideas, say so before asking for approval.
+   - If a proposal drops one of the author's ideas, say so in the digest entry.
+   - **Do not wait, review afterwards** (owner, 2026-12-14): agents keep working through `docs/meta/RESEARCH_QUEUE.md` with `uet-autopilot` instead of stopping for answers. Every step must be reviewable and revertible later: one commit per item, a digest entry with its sha and revert line, AI choices labelled. Only author approval of a Test Card before its run and promotion to L2/L3 still wait for the author; they never block other items.
    - End with four lines: what was done / good or bad / gain over existing methods / what blocks it (theory, mapping, question or data).
 1. **Evidence levels** (§1): `L0_SPECULATIVE`, `L1_CONSISTENT`, `L2_CONFRONTED`, `L3_REPLICATED`, `FAILED`.
    Do not invent any other status value in new records.
@@ -87,7 +88,7 @@ Its old status vocabularies and workflow ladders are replaced.
   Never delete a checkout or folder that holds uncommitted work.
 - Leave the working tree clean at the end of each day. Do not carry unrelated dirty files across waves.
 - **Commit often, open PRs rarely** (owner, 2026-11-30): commits are cheap and make work reversible. Open a PR only when one subject is closed: it answers a question or really connects something, and the owner can read what it is good for. Passing checks or a pile of waves is not enough. Do not ask about pushing or a PR after every step.
-- Push, open PRs or merge only when the owner asks. `main` changes only through a PR with its checks.
+- Push, open PRs or merge only when the owner asks, except `uet-autopilot`, which pushes its own branch `claude/research/autopilot` after each item and may keep one draft PR open for it (owner, 2026-12-14). Merging is always the owner's. `main` changes only through a PR with its checks.
   Direct pushes are an emergency exception and must be recorded in `WORK_LEDGER/`.
 - GitHub Actions validate and deploy Pages. They must never commit or push source changes.
   Required checks must fail visibly; do not use `continue-on-error`.
@@ -129,7 +130,7 @@ Its old status vocabularies and workflow ladders are replaced.
 - Use `Stream: research` for areas `research-core` and `research-standards`, and `Stream: operations` for `repo-ops`.
 - Regenerate the views with `docs/scripts/maintenance/build_work_ledger_index.py`, then run it with `--check`.
 - Never rewrite or delete earlier daily entries to improve counts.
-- Checkpoint rule: once 10 unpushed ledger entries have accumulated, stop expanding scope and ask the owner about committing, pushing or opening a draft PR.
+- Checkpoint rule: once 10 unpushed ledger entries have accumulated, stop expanding scope and ask the owner about committing, pushing or opening a draft PR. `uet-autopilot` pushes after each item instead and stops at 25 unreviewed digest items.
 
 ## 8. CI checks for research changes
 

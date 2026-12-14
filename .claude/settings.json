@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/Scripts/python.exe -m pytest *)",
+      "Bash(.venv/Scripts/python.exe docs/scripts/*)",
+      "Bash(.venv/Scripts/python.exe topics/run_all_tests.py *)",
+      "Bash(git status*)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git fetch *)",
+      "Bash(git push -u origin claude/research/autopilot)",
+      "Bash(git push origin claude/research/autopilot)"
+    ],
+    "deny": [
+      "Edit(topics/For Work/**)",
+      "Write(topics/For Work/**)",
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "Bash(gh pr merge*)"
+    ]
+  }
+}
