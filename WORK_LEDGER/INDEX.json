@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1345,
+    "entries": 1346,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1090,
+      "research": 1091,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "db377fc717a589d29b036dc33f1b6b11c09e7c469d1d44bc2d2c2fea08d542e0",
-      "entries": 14
+      "sha256": "7ce7f7d3e68bd8127a86d5e7cb05606e58ed0eeb5bb27c7b2d0ded743d0360c2",
+      "entries": 15
     },
     {
       "path": "2026-08-14.md",
@@ -27401,9 +27401,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topics-05-06-017-one-brief-for-q15-q16-and-q20-under-the-sm-as-given-decision",
       "start_line": 146,
-      "end_line": 155,
+      "end_line": 156,
       "title": "Topics 0.5, 0.6, 0.17: one brief for Q15, Q16 and Q20 under the SM-as-given decision",
-      "entry_sha256": "6c7bb74329de1b2000683f8b25742d9e7f8b748f84d4e88927e12460baf97855",
+      "entry_sha256": "912e55bebf162b817e47302f0b9080871baaaf57c77503b4d5aea40c917bddbe",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-08-question-brief-q18-muon-g-2-as-a-bound-only",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-08-question-brief-q18-muon-g-2-as-a-bound-only",
+      "start_line": 157,
+      "end_line": 166,
+      "title": "Topic 0.8: question brief Q18, muon g-2 as a bound only",
+      "entry_sha256": "03278d64756b983b433edadc25a6fc9e51a34e8cb3bac5ba0b5105120b84a914",
       "stream": "research",
       "areas": [
         "research-core"

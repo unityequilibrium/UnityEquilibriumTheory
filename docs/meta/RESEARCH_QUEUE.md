@@ -26,7 +26,7 @@ Playbooks: `field-map`, `question-brief`, `wave`, `formula-check`, `card-draft`,
 | Q15 | 0.5/0.16 | Nuclear binding, hadron mass, heavy nuclei: Lambda_QCD mass condition of Card v2 | field-map | done | brief: topics/0.17_Mass_Generation/Doc/PROPOSAL_Q15_Q16_Q20_SM_AS_GIVEN_2026-12-14.md; SM values are inputs under GS1 (C_GAUGE_SECTOR_AS_GIVEN) |
 | Q16 | 0.6 | Electroweak: Weinberg angle, m_W, m_H from UET? | field-map | done | brief: topics/0.17_Mass_Generation/Doc/PROPOSAL_Q15_Q16_Q20_SM_AS_GIVEN_2026-12-14.md; SM values are inputs under GS1 (C_GAUGE_SECTOR_AS_GIVEN) |
 | Q17 | 0.7 | Neutrino masses and mixing | field-map | todo |  |
-| Q18 | 0.8 | Muon g-2: use as a bound only (anomaly largely gone, 2025) | field-map | todo |  |
+| Q18 | 0.8 | Muon g-2: use as a bound only (anomaly largely gone, 2025) | field-map | done | brief: topics/0.8_Muon_g2_Anomaly/Doc/PROPOSAL_Q18_G2_AS_BOUND_2026-12-14.md; g-2 is a bound only; Q31 added |
 | Q19 | 0.12 | Vacuum energy and Casimir: candidate C item 9 | field-map | todo |  |
 | Q20 | 0.17 | Mass generation: masses as coupling ratios (Card v2) | field-map | done | brief: topics/0.17_Mass_Generation/Doc/PROPOSAL_Q15_Q16_Q20_SM_AS_GIVEN_2026-12-14.md; SM values are inputs under GS1 (C_GAUGE_SECTOR_AS_GIVEN) |
 | Q21 | 0.19 | Gravity and GR: where UET differs measurably (T001, T005, T031, T032) | field-map | todo |  |
@@ -39,3 +39,4 @@ Playbooks: `field-map`, `question-brief`, `wave`, `formula-check`, `card-draft`,
 | Q28 | 0.10 | H1 of the author-ordered redesign: does Navier-Stokes with force f = (1/2) eps h n grad psi follow from the parent action at long scales? | wave | todo | topics/0.10_Fluid_Dynamics_Chaos/Doc/RESEARCH_DESIGN_2026-12-10.md section 4; raised by Q04 |
 | Q29 | 0.25 | Write the Bettencourt 2007 city growth equation as a layer-3 case: what does beta > 1 mean for store and burn? | wave | todo | low priority; raised by Q06 map section 5 |
 | Q30 | 0.9 | Does the NL1 shared-store bookkeeping, in a no-signalling box, force Information Causality (Pawlowski et al. 2009)? | wave | todo | theory only; raised by Q08 brief section C |
+| Q31 | 0.8 | Bound on the psi-muon coupling y_mu from the final g-2 values, compared with fifth-force bounds through C_FERMION_MATTER_PORTAL | wave | todo | low priority; open the final measured and theory a_mu first; raised by Q18 |

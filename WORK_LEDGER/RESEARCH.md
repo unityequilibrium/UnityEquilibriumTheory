@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1090. Counts describe records, not accomplishments.
+Indexed entries: 1091. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Topic 0.8: question brief Q18, muon g-2 as a bound only](2026/2026-12-14.md#topic-08-question-brief-q18-muon-g-2-as-a-bound-only) (L157) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topics 0.5, 0.6, 0.17: one brief for Q15, Q16 and Q20 under the SM-as-given decision](2026/2026-12-14.md#topics-05-06-017-one-brief-for-q15-q16-and-q20-under-the-sm-as-given-decision) (L146) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.4: field map Q14, high-Tc superconductivity and the O(2) chi](2026/2026-12-14.md#topic-04-field-map-q14-high-tc-superconductivity-and-the-o2-chi) (L135) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Research queue: Q11 and Q23 wait on the author](2026/2026-12-14.md#research-queue-q11-and-q23-wait-on-the-author) (L124) | research-standards | explicit_stream_and_area |
