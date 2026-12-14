@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — Can a small D-He3 plasma run with electrons colder than ions?
+ทำ: สมดุลสองอุณหภูมิ (ส่วนแบ่งพลังงานของผลผลิต fusion ให้ไอออนตาม Stix 1972 และการแลกความร้อน e-i ตาม NRL) สำหรับเครื่องขนาดต่ำสุด 10 T, beta 0.5, R 0.9 ใน Code/03_Research/dhe3_two_temperature.py และ Doc/NOTE_DHE3_TWO_TEMPERATURE_2026-12-14.md
+ผล: พลังงานของผลผลิตไปถึงไอออนตรงๆ แค่ 20-26 % ถ้าปล่อยตามธรรมชาติ T_e ต่ำกว่า T_i แค่ 1-20 % และ n tau_E ดีขึ้นแค่ 14 % (1.3e21 ที่ 70 keV); ถ้าส่งพลังงานของผลผลิตทั้งหมดให้ไอออน T_e จะเหลือราวครึ่งของ T_i และ n tau_E ลดเหลือ 4.7e20 ที่ 100 keV (ง่ายขึ้น 3.3 เท่า, chi ไม่เกิน 0.040 m²/s)
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; 100 % เป็นขอบบนที่ AI เลือก ไม่ใช่การออกแบบ
+ถัดไป: แผนที่ของวงการเรื่องการส่งพลังงานผลผลิตให้ไอออนโดยตรง (alpha channeling) ว่าทำได้กี่ % และใน plasma แบบไหน
+
 ## 2026-12-14 — Does cyclotron radiation stop a small igniting D-He3 plasma?
 ทำ: ใส่รังสี cyclotron จากสูตรที่มีแหล่งอ้างอิง (Cai, Xie et al. 2022 สมการ 30 ซึ่งขยายสูตร Trubnikov; opacity จาก Mlodik 2023) ลงในสมดุล Lawson ของ D-He3 ใน Code/03_Research/dhe3_cyclotron.py และ Doc/NOTE_DHE3_CYCLOTRON_2026-12-14.md
 ผล: ที่ beta 0.1 จุดติดไม่ได้เลย (ผนังต้องสะท้อน 97-99.8 %); ที่ beta 0.5 จุดติดได้ถ้าผนังสะท้อนอย่างน้อย 73 %; ที่ R 0.9 เครื่องขนาดต่ำสุดต้องการ n tau_E 1.5e21 (เพิ่ม 2.2 เท่า, ดีที่สุดที่ 60 keV) และ chi ไม่เกิน 0.015 m²/s; ผลนี้ไม่ขึ้นกับ B

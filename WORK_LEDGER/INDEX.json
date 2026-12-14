@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1419,
+    "entries": 1420,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1163,
+      "research": 1164,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "4c7fa87a1f3e9ecc3aa5f9709b6e2306874ddb943e71e3078bae190fcea0cf26",
-      "entries": 24
+      "sha256": "8ebe85af72c99e6d0f770fbd7b4dac2c1fa7cd15374eaf1d017608b8b7f2f324",
+      "entries": 25
     },
     {
       "path": "2026-08-14.md",
@@ -28891,9 +28891,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-cyclotron-radiation-forces-high-beta-on-a-small-d-he3-plasma",
       "start_line": 233,
-      "end_line": 241,
+      "end_line": 242,
       "title": "Topic 0.32: cyclotron radiation forces high beta on a small D-He3 plasma",
-      "entry_sha256": "355dc601a0a07af40587048e2afef55acb7b38d2a73bae9454d125a38339799f",
+      "entry_sha256": "df5369c145e64cc8994fe4cbadf7034ea75c47650390ad3e20e89971f212ab69",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-d-he3-electrons-stay-hot-sending-product-energy-to-ions-is-worth-about-3x",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-d-he3-electrons-stay-hot-sending-product-energy-to-ions-is-worth-about-3x",
+      "start_line": 243,
+      "end_line": 251,
+      "title": "Topic 0.32: D-He3 electrons stay hot; sending product energy to ions is worth about 3x",
+      "entry_sha256": "5d881892026dfef677db4244df27a224456a8e11e12ac4d5555ad25ddac28c08",
       "stream": "research",
       "areas": [
         "research-core"
