@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1333,
+    "entries": 1334,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1078,
+      "research": 1079,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "739cb03e7ea4cc3ae110684369f80b98ee5efa4acc881501624c2286beb043a1",
-      "entries": 2
+      "sha256": "7759e0a5cc6514db06a9ccb9168f6d3a2d867ac3fd712fbe61610b5d2cd099d6",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -27161,9 +27161,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-01-question-brief-q01-psi-as-wave-dark-matter-against-the-rar",
       "start_line": 14,
-      "end_line": 23,
+      "end_line": 24,
       "title": "Topic 0.1: question brief Q01, psi as wave dark matter against the RAR",
-      "entry_sha256": "07eae800a2fd0694f865226b8e0ee04213c8a7590c8755f5e90243e21a023f58",
+      "entry_sha256": "1026e9cd6570c4c3c5cda00413f343739de6cff2e3752f41a2cbcfbd24302f78",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-03-question-brief-q02-sign-of-a-late-time-uet-correction",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-03-question-brief-q02-sign-of-a-late-time-uet-correction",
+      "start_line": 25,
+      "end_line": 34,
+      "title": "Topic 0.3: question brief Q02, sign of a late-time UET correction",
+      "entry_sha256": "8f8f97182c4519f4cff594fcab5a42bf64d37065ce522672695a00f3d07afcdf",
       "stream": "research",
       "areas": [
         "research-core"

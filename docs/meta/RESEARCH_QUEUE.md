@@ -10,7 +10,7 @@ Playbooks: `field-map`, `question-brief`, `wave`, `formula-check`, `card-draft`,
 | id | topic | question | playbook | status | note |
 |---|---|---|---|---|---|
 | Q01 | 0.1/0.15 | Galaxy rotation and cluster mass: can the psi field (candidate A) reproduce the RAR with published a0, without refitting? | question-brief | done | brief: topics/0.1_Galaxy_Rotation_Problem/Doc/PROPOSAL_Q01_PSI_RAR_2026-12-14.md; uncoupled psi = FDM, no distinct prediction |
-| Q02 | 0.3 | Hubble tension: sign and size of the UET late-time correction against SH0ES - Planck | question-brief | todo | field map exists; map says NM1 has wrong sign |
+| Q02 | 0.3 | Hubble tension: sign and size of the UET late-time correction against SH0ES - Planck | question-brief | done | brief: topics/0.3_Cosmology_Hubble_Tension/Doc/PROPOSAL_Q02_LATE_TIME_SIGN_2026-12-14.md; late-time route closed |
 | Q03 | 0.2 | Black holes: spin bookkeeping (BH2) against jet power - spin relation | question-brief | todo | field map exists |
 | Q04 | 0.10 | Turbulence: m = 3/2 + 1/s against Saffman decay data | question-brief | todo | field map exists |
 | Q05 | 0.14 | One equilibrium measure for many systems: distance vs maintenance cost (EQ1) | question-brief | todo | field map exists |
@@ -35,4 +35,4 @@ Playbooks: `field-map`, `question-brief`, `wave`, `formula-check`, `card-draft`,
 | Q24 | 0.23 | Stress tests STRESS_01-14: rerun any that core changes touched | formula-check | todo |  |
 | Q25 | 0.26 | Cosmic dynamic frame: drag bound | question-brief | blocked: paused by owner (Lambda line) |  |
 | Q26 | 0.0 | Grand unification: one parameter set across scales | question-brief | todo | last, after the others report their mappings |
-| Q27 | 0.1/0.15 | Can a psi-matter coupling other than a direct portal force tie a0 to core values, given the MICROSCOPE bound? | field-map | todo | raised by Q01 brief section C |
+| Q27 | 0.1/0.15 | Can a psi-matter coupling other than a direct portal force tie a0 to core values, given the MICROSCOPE bound? | field-map | todo | raised by Q01 brief section C; psi is archived in core/MAIN_LOGIC_DRAFT.md section 2 (2026-11-30), see REVIEW_DIGEST waiting table |
