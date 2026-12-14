@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1174. Counts describe records, not accomplishments.
+Indexed entries: 1175. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Topic 0.33: structural battery break-even; stiffness decides, not Wh/kg](2026/2026-12-14.md#topic-033-structural-battery-break-even-stiffness-decides-not-whkg) (L353) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.37: limits against measured records, and series summary](2026/2026-12-14.md#topic-037-limits-against-measured-records-and-series-summary) (L343) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.37: passive cooling balance; airflow beats emissivity](2026/2026-12-14.md#topic-037-passive-cooling-balance-airflow-beats-emissivity) (L333) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.37: temperature dependence of the tandem limits](2026/2026-12-14.md#topic-037-temperature-dependence-of-the-tandem-limits) (L323) | research-core | explicit_stream_and_area |
