@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1151. Counts describe records, not accomplishments.
+Indexed entries: 1152. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Topic 0.32: proton beam gain in a hot boron target](2026/2026-12-14.md#topic-032-proton-beam-gain-in-a-hot-boron-target) (L123) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: author goal small clean fusion; gain of the record laser p-B11 shot](2026/2026-12-14.md#topic-032-author-goal-small-clean-fusion-gain-of-the-record-laser-p-b11-shot) (L113) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: summary of the cold p-B11 routes for the author](2026/2026-12-14.md#topic-032-summary-of-the-cold-p-b11-routes-for-the-author) (L103) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: beam-target p-B11 energy gain](2026/2026-12-14.md#topic-032-beam-target-p-b11-energy-gain) (L93) | research-core | explicit_stream_and_area |

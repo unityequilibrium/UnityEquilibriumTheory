@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1407,
+    "entries": 1408,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1151,
+      "research": 1152,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "6c390a3495a5fa919b6f53dbd8d5dc09cd45a0ac73c2eaba941b0d65118f98ab",
-      "entries": 12
+      "sha256": "dd62358cf9f4a6dd8f14ee2718287030908e7b0cb15a3cbe61996c83ea3cd55f",
+      "entries": 13
     },
     {
       "path": "2026-08-14.md",
@@ -28651,9 +28651,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-author-goal-small-clean-fusion-gain-of-the-record-laser-p-b11-shot",
       "start_line": 113,
-      "end_line": 121,
+      "end_line": 122,
       "title": "Topic 0.32: author goal small clean fusion; gain of the record laser p-B11 shot",
-      "entry_sha256": "d82ccdc8d73b34b19e9c4142b74962d794de1fd0bdccfd898b5890aec0d39766",
+      "entry_sha256": "c5b71fd6fdfc9fec857249fbd02b4e124d1d0eca24ecae441adb7c3517ff9fab",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-proton-beam-gain-in-a-hot-boron-target",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-proton-beam-gain-in-a-hot-boron-target",
+      "start_line": 123,
+      "end_line": 131,
+      "title": "Topic 0.32: proton beam gain in a hot boron target",
+      "entry_sha256": "b850867fdff57cac3e7928c4abb13817341fc35df4c125073247a236584d5d2f",
       "stream": "research",
       "areas": [
         "research-core"

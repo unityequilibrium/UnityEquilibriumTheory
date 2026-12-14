@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — How hot must the boron target be before electrons stop draining a fast proton?
+ทำ: คำนวณการเบรกของ proton ใน plasma โบรอนที่ความหนาแน่นของแข็งแบบคลาสสิก (Sivukhin/NRL, lnL = 10) ใน Code/03_Research/hot_target_beam_gain.py และ Doc/NOTE_HOT_TARGET_BEAM_GAIN_2026-12-14.md
+ผล: gain ของลำอนุภาคเองเพิ่มจาก 8.7e-5 (เป้าเย็น) เป็น 2.2e-2 ที่ 10 keV และ 0.23 ที่ 100 keV ซึ่งยังไม่ถึง 1 ทั้งที่ยังไม่ได้หักค่าทำให้ร้อน; การทำให้ plasma ร้อนใช้ 1.8e9 J/cm³ ที่ 10 keV; เลเซอร์ 600 J ทำให้ร้อนถึง 1 keV ได้แค่ราว 3e-6 cm³
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct
+ถัดไป: เทียบ bremsstrahlung กับกำลัง fusion ของ p-B11 ที่ 10-300 keV และหาขนาด hot spot เล็กที่สุดที่ทำให้การเผาไหม้ลามต่อได้
+
 ## 2026-12-14 — What energy gain does the record laser-driven p-B11 shot reach?
 ทำ: ผู้เขียนเลือกในแชตว่าเป้าหมายของ 0.32 คือ fusion ขนาดเล็กที่สะอาด; คำนวณ gain ของ shot สถิติที่ PALS (Giuffrida 2020, 1e11 alpha จากเลเซอร์ 600 J) ใน Code/03_Research/laser_pb11_shot_gain.py และ Doc/NOTE_LASER_PB11_SHOT_GAIN_2026-12-14.md
 ผล: 3.3e10 ปฏิกิริยาให้พลังงาน 46 mJ ต่อ shot คิดเป็น gain 7.7e-5; ถ้าปรับเป้าได้อีก 10 เท่าตามที่ ELI ระบุ ก็ได้ 7.7e-4 ยังขาด 1300 เท่า; ผลนี้อธิบายได้ด้วยขีดจำกัดแบบ beam-target (1e-3) ถ้าพลังงานเลเซอร์กลายเป็น proton ราว 8 %
