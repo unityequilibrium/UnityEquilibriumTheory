@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1413,
+    "entries": 1414,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1157,
+      "research": 1158,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "8cfbea05682df71bd5e7dab7693ff982ef117df86db3591ebe621e988a490185",
-      "entries": 18
+      "sha256": "3bc0a1fb7bf72b1e63ee32b5fafae7735ee6d8c4e2a5b442920a32296271265d",
+      "entries": 19
     },
     {
       "path": "2026-08-14.md",
@@ -28771,9 +28771,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-the-alpha-proton-avalanche-cannot-reach-k--1-below-about-100-kev",
       "start_line": 173,
-      "end_line": 181,
+      "end_line": 182,
       "title": "Topic 0.32: the alpha-proton avalanche cannot reach k = 1 below about 100 keV",
-      "entry_sha256": "4e7ede75722040d03ad417c9bc2c678fc1e5f93fe3e66f2af0d7b99e20c86990",
+      "entry_sha256": "299d4a1ce264d88615e0336523fcdc8bf43a4a229f60b2cfb5b4f0421b2708ad",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-colliding-p-b11-beams-lose-to-coulomb-scattering-and-electron-drag",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-colliding-p-b11-beams-lose-to-coulomb-scattering-and-electron-drag",
+      "start_line": 183,
+      "end_line": 191,
+      "title": "Topic 0.32: colliding p-B11 beams lose to Coulomb scattering and electron drag",
+      "entry_sha256": "a4972d1731d9a1dcc51b6ffff9e928ba0751d7ff07939e0a6cf6c40a7819141c",
       "stream": "research",
       "areas": [
         "research-core"
