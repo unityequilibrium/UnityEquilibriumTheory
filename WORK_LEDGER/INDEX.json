@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1399,
+    "entries": 1400,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1143,
+      "research": 1144,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "e369b1d4d1db1f73a0e3b8cd6e36dba70ef23dd04a3c311253b3065aff85bc1b",
-      "entries": 4
+      "sha256": "229cfa2ffc9fa094533d6d4d56196a183379151d80830b79b52085c8c58d51e7",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -28491,9 +28491,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-035-front-shield-wear-per-au-of-dust-at-001-c",
       "start_line": 33,
-      "end_line": 41,
+      "end_line": 42,
       "title": "Topic 0.35: front-shield wear per AU of dust at 0.01 c",
-      "entry_sha256": "a0d5728270c5ae97b66c8e89ef5eae1659c75920a2e03ab4918b59c2c9b44b12",
+      "entry_sha256": "e18cf1be3790ac4b56073d219d9fa102f20cbf1e65d215bad04ee7264ef802d9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-035-whipple-sheet-spacing-for-a-001-c-pod",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-035-whipple-sheet-spacing-for-a-001-c-pod",
+      "start_line": 43,
+      "end_line": 51,
+      "title": "Topic 0.35: Whipple sheet spacing for a 0.01 c pod",
+      "entry_sha256": "06d6730b75d7f53bce9188f844595d5e44c8a6c36a16a69472a45e40e12386c3",
       "stream": "research",
       "areas": [
         "research-core"

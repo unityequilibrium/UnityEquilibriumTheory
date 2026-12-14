@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.35_ICN_Digital_Automation
 
+## 2026-12-14 — How far apart must the sheets of a Whipple-type front be at 0.01 c?
+ทำ: ใช้การอนุรักษ์โมเมนตัมและพลังงานคำนวณกลุ่มพลาสมาที่เกิดหลังชนแผ่นแรก ใน Code/03_Research/whipple_spacing_at_001c.py และ Doc/NOTE_WHIPPLE_SPACING_AT_001C_2026-12-14.md
+ผล: อะตอมคาร์บอนแต่ละตัวมีพลังงาน 560 keV จึงกลายเป็นพลาสมาทั้งหมด; กลุ่มพลาสมาขยายเป็นกรวยราว 45° เหมือนที่ 7 km/s; ถ้ายอมให้ผนังหลังระเหิดไม่เกิน 1 mm ต่อครั้ง ฝุ่น 1e-3 g ต้องเว้นช่องห่าง 5-10 cm และฝุ่น 0.1 g ต้องเว้น 0.5-1 m
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; ยังไม่มีผลทดลองที่ 3000 km/s ไว้เทียบ
+ถัดไป: ส่วนของพลังงานที่กลายเป็นรังสี X และการชนซ้ำที่จุดเดิม; หรือกลับไปตรวจค่าในหัวข้ออื่น
+
 ## 2026-12-14 — How thick a front shield does a 0.01 c pod burn through per AU of dust?
 ทำ: อินทิเกรต flux ของ Grün 1985 เป็นความหนาแน่นมวลฝุ่น แล้วทำงบพลังงานการระเหิดใน Code/03_Research/shield_erosion_per_au.py และ Doc/NOTE_SHIELD_EROSION_PER_AU_2026-12-14.md
 ผล: ฝุ่นหนาแน่น 9.5e-20 kg/m³ (ตรงกับค่าเมฆ zodiacal ~1e-19 [recall]); ทุก 1 AU ฝุ่นชนแผ่นด้านหน้า 14 µg/m² พาพลังงาน 6.4e4 J และกัดกร่อน graphite ราว 0.5 µm; เดินทางไปถึง Pluto กร่อนแค่ราว 20 µm; อันตรายจริงอยู่ที่เม็ดฝุ่นใหญ่ซึ่งเจอไม่บ่อย (≥1e-3 g ราว 1 ครั้งต่อ 170 AU ต่อ pod)
