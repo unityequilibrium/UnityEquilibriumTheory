@@ -68,13 +68,13 @@ def nu_exchange(t_i, t_e, n_i):
         tot += 1.8e-19 * math.sqrt(M_E_G * m_j) * z * z * fr * n_i * 1e-6 * LNL / (M_E_G * t_i * 1e3 + m_j * t_e * 1e3) ** 1.5
     return tot
 
-def powers(t_i, t_e, b, beta, r, a, gi=None, eta=0.0):
+def powers(t_i, t_e, b, beta, r, a, gi=None, eta=0.0, capture=1.0):
     n_i = beta * b * b / (2 * MU0) / ((t_i + (1 + F) * t_e) * KEV_J)
     n_e = (1 + F) * n_i
     n = 1e20
     ratio, nsh = dh.dhe3(t_i, F, n_ion=n)
     ions_ref = [(1, (1 - F) * n), (2, F * n)]
-    p_ch = ratio * dh.brems(t_i, ions_ref) * (1 - nsh) * (n_i / n) ** 2
+    p_ch = ratio * dh.brems(t_i, ions_ref) * (1 - nsh) * (n_i / n) ** 2 * capture   # capture: share of product energy kept
     p_x = dh.brems(t_e, [(1, (1 - F) * n_i), (2, F * n_i)])
     p_c = cy.cyclotron_per_m3(t_e, n_e, b, r, a)
     p_ie = 1.5 * n_e * (t_i - t_e) * KEV_J * nu_exchange(t_i, t_e, n_i)
@@ -83,10 +83,10 @@ def powers(t_i, t_e, b, beta, r, a, gi=None, eta=0.0):
         gi = g0 + eta * (1 - g0)   # channeled share eta (Parisi et al. 2026 eq. 14)
     return n_i, n_e, p_ch, p_x, p_c, p_ie, gi
 
-def solve(t_i, b, beta, r, a, gi=None, eta=0.0):
+def solve(t_i, b, beta, r, a, gi=None, eta=0.0, capture=1.0):
     """Return (T_e, n_i tau_E, ion share) for the steady two-temperature balance, or None if it cannot ignite."""
     def resid(t_e):
-        n_i, n_e, p_ch, p_x, p_c, p_ie, g = powers(t_i, t_e, b, beta, r, a, gi, eta)
+        n_i, n_e, p_ch, p_x, p_c, p_ie, g = powers(t_i, t_e, b, beta, r, a, gi, eta, capture)
         ion = (g * p_ch - p_ie) / (1.5 * n_i * t_i)
         ele = ((1 - g) * p_ch + p_ie - p_x - p_c) / (1.5 * n_e * t_e)
         return ion - ele
@@ -101,7 +101,7 @@ def solve(t_i, b, beta, r, a, gi=None, eta=0.0):
                 else:
                     t0 = tm
             t_e = 0.5 * (t0 + t1)
-            n_i, n_e, p_ch, p_x, p_c, p_ie, g = powers(t_i, t_e, b, beta, r, a, gi, eta)
+            n_i, n_e, p_ch, p_x, p_c, p_ie, g = powers(t_i, t_e, b, beta, r, a, gi, eta, capture)
             net = p_ch - p_x - p_c
             if net <= 0:
                 return None

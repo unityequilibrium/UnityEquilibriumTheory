@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — Can the small D-He3 device hold and channel its 14.7 MeV protons?
+ทำ: คำนวณความถี่ ความยาวคลื่น เวลาชะลอตัว และสัดส่วนของ proton กับ alpha ที่ไม่ชนผนังในวงโคจรแรก แล้วใส่ผลนั้นลงในสมดุลสองอุณหภูมิ ใน Code/03_Research/proton_orbit_channeling_dhe3.py และ Doc/NOTE_PROTON_ORBIT_CHANNELING_2026-12-14.md (dhe3_two_temperature.py เพิ่ม capture)
+ผล: ความถี่ของ proton เป็น 2 เท่าของ D และของ alpha เท่ากับ D; ขนาดคลื่นที่ต้องใช้ใส่ในเครื่องได้; ที่รัศมี 3 วงโคจรพลังงานผลผลิตหายไป 17 % ในรอบแรก ทำให้ยากขึ้น 1.6 เท่า; ถ้ารัศมี 12 วงโคจร (66 cm ที่ 10 T, 33 cm ที่ 20 T) chi ที่ยอมได้คือ 0.3-0.5 m²/s ซึ่งอยู่ในระดับที่ tokamak ที่ดีที่สุดทำได้แล้ว [recall]
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; ใช้สนามในสุญญากาศ ทรงกระบอก และ profile ที่ AI เลือก
+ถัดไป: สรุปเส้นทาง D-He3 ทั้งชุดเป็นตารางเดียว (ขนาด, B, beta, R, eta, chi) แล้วดูว่าเครื่องแบบไหนในวงการ (FRC, mirror) ใกล้ที่สุด
+
 ## 2026-12-14 — Field map: alpha channeling, and how much the small D-He3 device needs
 ทำ: ทำแผนที่ของวงการเรื่อง alpha channeling ใน Doc/LITERATURE_MAP_ALPHA_CHANNELING_2026-12-14.md แล้วใส่ส่วนแบ่งที่ส่งผ่านคลื่น eta ลงในสมดุลสองอุณหภูมิ ใน Code/03_Research/channeling_share_dhe3.py (dhe3_two_temperature.py เพิ่มพารามิเตอร์ eta)
 ผล: วงการทำนาย eta ราว 0.09 ถ้าใช้คลื่นเดียว และ 0.5-0.7 ถ้าใช้สองคลื่นหรือเครื่องแบบ mirror แต่ยังไม่มีการทดลองไหนแสดงผล; ทุกงานศึกษา alpha ไม่ใช่ proton 14.7 MeV; ที่ eta 0.5 เครื่องขนาดต่ำสุดกลับมาต้องการ n tau_E 6.6e20 และ chi 0.028 m²/s ซึ่งชดเชยผลของรังสี cyclotron ได้พอดี
