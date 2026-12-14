@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — The small clean D-He3 route against what the field has achieved
+ทำ: รวมทุก wave ของ D-He3 วันนี้เป็นตารางเดียว แล้วเทียบกับค่าที่วัดได้จริงในวงการ (Wurzel-Hsu 2022, Anikeev 2015) ใน Code/03_Research/dhe3_route_gap.py และ Doc/SUMMARY_DHE3_ROUTE_GAP_2026-12-14.md
+ผล: เครื่องรัศมี 66 cm (33 cm ที่ 20 T) กับ eta 0.5 ต้องการ T_i 100 keV, n tau_E 5.7e20, chi 0.47; tokamak ที่ดีที่สุดยังขาด n tau_E 17 เท่าและ chi 2.5 เท่า แต่ beta ต่ำเกินไป; FRC และ mirror มี beta แล้ว แต่ยังขาด n tau_E 9,000-87,000 เท่าและ chi 70 เท่า; ขั้นที่ยากที่สุดคือ beta สูงพร้อมกับกักความร้อนได้ระดับ tokamak
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; รัศมีของ tokamak และ C-2W มาจาก [recall]
+ถัดไป: ถามว่าสมการหลักของ UET พูดอะไรได้บ้างเรื่องการกักความร้อนที่ beta สูง ซึ่งเป็นขั้นที่ยากที่สุด หรือไม่ได้พูดเลย
+
 ## 2026-12-14 — Can the small D-He3 device hold and channel its 14.7 MeV protons?
 ทำ: คำนวณความถี่ ความยาวคลื่น เวลาชะลอตัว และสัดส่วนของ proton กับ alpha ที่ไม่ชนผนังในวงโคจรแรก แล้วใส่ผลนั้นลงในสมดุลสองอุณหภูมิ ใน Code/03_Research/proton_orbit_channeling_dhe3.py และ Doc/NOTE_PROTON_ORBIT_CHANNELING_2026-12-14.md (dhe3_two_temperature.py เพิ่ม capture)
 ผล: ความถี่ของ proton เป็น 2 เท่าของ D และของ alpha เท่ากับ D; ขนาดคลื่นที่ต้องใช้ใส่ในเครื่องได้; ที่รัศมี 3 วงโคจรพลังงานผลผลิตหายไป 17 % ในรอบแรก ทำให้ยากขึ้น 1.6 เท่า; ถ้ารัศมี 12 วงโคจร (66 cm ที่ 10 T, 33 cm ที่ 20 T) chi ที่ยอมได้คือ 0.3-0.5 m²/s ซึ่งอยู่ในระดับที่ tokamak ที่ดีที่สุดทำได้แล้ว [recall]

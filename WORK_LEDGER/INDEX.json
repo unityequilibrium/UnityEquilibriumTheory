@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1422,
+    "entries": 1423,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1166,
+      "research": 1167,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "f200ccf694b3e1d66db14a342d95717d93f598578f5b058e28da7a56bfc86f23",
-      "entries": 27
+      "sha256": "3da547b7122d38aa3854e4dfd4a84d59975236a5119144d2f62dd489e7612550",
+      "entries": 28
     },
     {
       "path": "2026-08-14.md",
@@ -28951,9 +28951,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-d-he3-proton-orbits-and-channeling-scales-size-trades-steeply-against-confinement",
       "start_line": 263,
-      "end_line": 271,
+      "end_line": 272,
       "title": "Topic 0.32: D-He3 proton orbits and channeling scales; size trades steeply against confinement",
-      "entry_sha256": "be5c9502f8f04544f8b9baf85a64bdd1c28022ef44ce76cfc3691d1fb1385649",
+      "entry_sha256": "8d1b83f07d746538b6afeee9b579b7d738dba878f4eb297cc4bcfdf0c62c7fe0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-d-he3-route-summary-and-gap-to-achieved-devices",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-d-he3-route-summary-and-gap-to-achieved-devices",
+      "start_line": 273,
+      "end_line": 281,
+      "title": "Topic 0.32: D-He3 route summary and gap to achieved devices",
+      "entry_sha256": "81bd96a1e024acc1ceb4de3c0edc690159733e970379484fa144de4561a3b1bc",
       "stream": "research",
       "areas": [
         "research-core"
