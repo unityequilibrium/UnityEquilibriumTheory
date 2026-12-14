@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1338,
+    "entries": 1339,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1083,
+      "research": 1084,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "34362344c648945edd224a8214cfd07f8a655d1b188f9f5e28cf148a7b1e9dfd",
-      "entries": 7
+      "sha256": "fa3739b63ad9dd3acc9e8e2c62137cd70041ce02fbd68573dc5d498aaf2a99de",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -27261,9 +27261,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-025-field-map-q06-r-outside-biology-firms-and-cities",
       "start_line": 69,
-      "end_line": 78,
+      "end_line": 79,
       "title": "Topic 0.25: field map Q06, R* outside biology (firms and cities)",
-      "entry_sha256": "e6d913e8557b4a490b29402de1a6c185a0810304066299faa1b52bd7798a4085",
+      "entry_sha256": "bf5e4e7e8de99356202286013f3634868aab6b8c5c6f31dd9b401ab5a533d156",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-024-question-brief-q07-training-energy-paired-with-loss",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-024-question-brief-q07-training-energy-paired-with-loss",
+      "start_line": 80,
+      "end_line": 89,
+      "title": "Topic 0.24: question brief Q07, training energy paired with loss",
+      "entry_sha256": "d89b0b145229768eb4819d8ab1dfe5bf2ac0b57fd4069a929cde48137f4eeacb",
       "stream": "research",
       "areas": [
         "research-core"

@@ -15,7 +15,7 @@ Playbooks: `field-map`, `question-brief`, `wave`, `formula-check`, `card-draft`,
 | Q04 | 0.10 | Turbulence: m = 3/2 + 1/s against Saffman decay data | question-brief | done | brief: topics/0.10_Fluid_Dynamics_Chaos/Doc/PROPOSAL_Q04_SAFFMAN_DECAY_2026-12-14.md; AG1 = Saffman/Loitsyansky |
 | Q05 | 0.14 | One equilibrium measure for many systems: distance vs maintenance cost (EQ1) | question-brief | done | brief: topics/0.14_Complex_Systems/Doc/PROPOSAL_Q05_DISTANCE_AND_UPKEEP_2026-12-14.md; = housekeeping/excess split |
 | Q06 | 0.25 | R* = P/c outside biology (firms, cities): map the field first | field-map | done | map: topics/0.25_Strategy_Power_Economics/Doc/LITERATURE_MAP_RSTAR_FIRMS_CITIES_2026-12-14.md; cities have the threshold (Bettencourt 2007), firms die at constant rate |
-| Q07 | 0.24 | AI as a resource-using system: energy per training run paired with loss | question-brief | todo | field map exists |
+| Q07 | 0.24 | AI as a resource-using system: energy per training run paired with loss | question-brief | done | brief: topics/0.24_Artificial_Intelligence/Doc/PROPOSAL_Q07_TRAINING_ENERGY_LOSS_2026-12-14.md; energy = compute x hardware, no learning content |
 | Q08 | 0.9 | Bell correlations: what NL1 can and cannot say | question-brief | todo | field map exists; author explanation pending |
 | Q09 | 0.11 | Phase transitions: matter-space pilot from the core equations | question-brief | todo | field map says the field already answers exponents |
 | Q10 | 0.22 | Origin of life: plant light share f2 (layer 3) | wave | todo | ledger 2026-12-11 literature map exists |
