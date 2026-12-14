@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1347,
+    "entries": 1348,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1092,
+      "research": 1093,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "1d20bfef7885d96af69e9f7045a3fffaf63d7ddcea705cd8c7d1288121f4e8cc",
-      "entries": 16
+      "sha256": "398d5b6715e6d2f820bd03d1597a8ce9719caf172406e4477393e55cb46abf9e",
+      "entries": 17
     },
     {
       "path": "2026-08-14.md",
@@ -27441,9 +27441,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "research-queue-q21-and-q22-already-run-q17-and-q19-wait-on-the-author",
       "start_line": 168,
-      "end_line": 177,
+      "end_line": 178,
       "title": "Research queue: Q21 and Q22 already run, Q17 and Q19 wait on the author",
-      "entry_sha256": "3f2e5399c578914917a2fa4bd1ec4c70c319465aeff4517274d11f6cb45c11bb",
+      "entry_sha256": "cfbd87f3d8fed597021a4703cb8b4ebd1478ad32bcd16503d0496743a66bd4cb",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-023-q24-recheck-of-the-stress-tests-against-the-december-core-changes",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-023-q24-recheck-of-the-stress-tests-against-the-december-core-changes",
+      "start_line": 179,
+      "end_line": 188,
+      "title": "Topic 0.23: Q24 recheck of the stress tests against the December core changes",
+      "entry_sha256": "916b963b53f11845488c05310cf033162862cf9d172c3666b1c23eb3ff4599a4",
       "stream": "research",
       "areas": [
         "research-standards"

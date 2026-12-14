@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1092. Counts describe records, not accomplishments.
+Indexed entries: 1093. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Topic 0.23: Q24 recheck of the stress tests against the December core changes](2026/2026-12-14.md#topic-023-q24-recheck-of-the-stress-tests-against-the-december-core-changes) (L179) | research-standards | explicit_stream_and_area |
 | 2026-12-14 | [Research queue: Q21 and Q22 already run, Q17 and Q19 wait on the author](2026/2026-12-14.md#research-queue-q21-and-q22-already-run-q17-and-q19-wait-on-the-author) (L168) | research-standards | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.8: question brief Q18, muon g-2 as a bound only](2026/2026-12-14.md#topic-08-question-brief-q18-muon-g-2-as-a-bound-only) (L157) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topics 0.5, 0.6, 0.17: one brief for Q15, Q16 and Q20 under the SM-as-given decision](2026/2026-12-14.md#topics-05-06-017-one-brief-for-q15-q16-and-q20-under-the-sm-as-given-decision) (L146) | research-core | explicit_stream_and_area |

@@ -32,7 +32,7 @@ Playbooks: `field-map`, `question-brief`, `wave`, `formula-check`, `card-draft`,
 | Q21 | 0.19 | Gravity and GR: where UET differs measurably (T001, T005, T031, T032) | field-map | done | already run: T001 binary pulsar, T005 fifth force, T031 GP-B, T032 SB9 (results in docs/standard/results, L2) |
 | Q22 | 0.20 | Atomic physics as a portal bound | field-map | done | already run as route-B bounds: T052 (methanol mu) and T053 (clocks, L2), results in docs/standard/results |
 | Q23 | 0.21 | Yang-Mills mass gap | field-map | blocked: topic 0.21 paused by the author 2026-12-11 | ledger 2026-12-11 Topic 0.21 paused |
-| Q24 | 0.23 | Stress tests STRESS_01-14: rerun any that core changes touched | formula-check | todo |  |
+| Q24 | 0.23 | Stress tests STRESS_01-14: rerun any that core changes touched | formula-check | done | report: topics/0.23_Unity_Scale_Link/Doc/STRESS_RECHECK_Q24_2026-12-14.md; name clash 'route kho' vs route B, 7 papers may need rereading |
 | Q25 | 0.26 | Cosmic dynamic frame: drag bound | question-brief | blocked: paused by owner (Lambda line) |  |
 | Q26 | 0.0 | Grand unification: one parameter set across scales | question-brief | todo | last, after the others report their mappings |
 | Q27 | 0.1/0.15 | Can a psi-matter coupling other than a direct portal force tie a0 to core values, given the MICROSCOPE bound? | field-map | todo | raised by Q01 brief section C; psi is archived in core/MAIN_LOGIC_DRAFT.md section 2 (2026-11-30), see REVIEW_DIGEST waiting table |
