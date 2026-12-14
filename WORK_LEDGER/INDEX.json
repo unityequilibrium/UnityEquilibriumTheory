@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1420,
+    "entries": 1421,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1164,
+      "research": 1165,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "8ebe85af72c99e6d0f770fbd7b4dac2c1fa7cd15374eaf1d017608b8b7f2f324",
-      "entries": 25
+      "sha256": "0444575cccfc781a8ac02a9d21af2ac819b95992cc5dd4aa3069e6239c3c91d4",
+      "entries": 26
     },
     {
       "path": "2026-08-14.md",
@@ -28911,9 +28911,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-d-he3-electrons-stay-hot-sending-product-energy-to-ions-is-worth-about-3x",
       "start_line": 243,
-      "end_line": 251,
+      "end_line": 252,
       "title": "Topic 0.32: D-He3 electrons stay hot; sending product energy to ions is worth about 3x",
-      "entry_sha256": "5d881892026dfef677db4244df27a224456a8e11e12ac4d5555ad25ddac28c08",
+      "entry_sha256": "39821f16927e31c171c69631a941ef1283501cabceedac66b5a25d9d6cef1a7f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-alpha-channeling-field-map-field-level-share-of-05-cancels-the-cyclotron-penalty",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-alpha-channeling-field-map-field-level-share-of-05-cancels-the-cyclotron-penalty",
+      "start_line": 253,
+      "end_line": 261,
+      "title": "Topic 0.32: alpha channeling field map; field-level share of 0.5 cancels the cyclotron penalty",
+      "entry_sha256": "ee32eb9ead53ebd7a17982d9d63253ffe820e769462db232001789e88bb29616",
       "stream": "research",
       "areas": [
         "research-core"

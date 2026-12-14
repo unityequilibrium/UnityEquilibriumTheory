@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1164. Counts describe records, not accomplishments.
+Indexed entries: 1165. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Topic 0.32: alpha channeling field map; field-level share of 0.5 cancels the cyclotron penalty](2026/2026-12-14.md#topic-032-alpha-channeling-field-map-field-level-share-of-05-cancels-the-cyclotron-penalty) (L253) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: D-He3 electrons stay hot; sending product energy to ions is worth about 3x](2026/2026-12-14.md#topic-032-d-he3-electrons-stay-hot-sending-product-energy-to-ions-is-worth-about-3x) (L243) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: cyclotron radiation forces high beta on a small D-He3 plasma](2026/2026-12-14.md#topic-032-cyclotron-radiation-forces-high-beta-on-a-small-d-he3-plasma) (L233) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: author counts D-He3 as clean; igniting D-He3 size is set by heat confinement](2026/2026-12-14.md#topic-032-author-counts-d-he3-as-clean-igniting-d-he3-size-is-set-by-heat-confinement) (L223) | research-core | explicit_stream_and_area |

@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — Field map: alpha channeling, and how much the small D-He3 device needs
+ทำ: ทำแผนที่ของวงการเรื่อง alpha channeling ใน Doc/LITERATURE_MAP_ALPHA_CHANNELING_2026-12-14.md แล้วใส่ส่วนแบ่งที่ส่งผ่านคลื่น eta ลงในสมดุลสองอุณหภูมิ ใน Code/03_Research/channeling_share_dhe3.py (dhe3_two_temperature.py เพิ่มพารามิเตอร์ eta)
+ผล: วงการทำนาย eta ราว 0.09 ถ้าใช้คลื่นเดียว และ 0.5-0.7 ถ้าใช้สองคลื่นหรือเครื่องแบบ mirror แต่ยังไม่มีการทดลองไหนแสดงผล; ทุกงานศึกษา alpha ไม่ใช่ proton 14.7 MeV; ที่ eta 0.5 เครื่องขนาดต่ำสุดกลับมาต้องการ n tau_E 6.6e20 และ chi 0.028 m²/s ซึ่งชดเชยผลของรังสี cyclotron ได้พอดี
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; การใช้ eta ของ alpha กับ proton เป็นการต่อยอดของ AI
+ถัดไป: ดูว่าคลื่นที่ใช้กับ proton 14.7 MeV ในเครื่องเล็ก 10-20 T ต้องมีความถี่และความยาวคลื่นเท่าไร และ proton ทำครบวงโคจรได้ก่อนชะลอตัวไหม
+
 ## 2026-12-14 — Can a small D-He3 plasma run with electrons colder than ions?
 ทำ: สมดุลสองอุณหภูมิ (ส่วนแบ่งพลังงานของผลผลิต fusion ให้ไอออนตาม Stix 1972 และการแลกความร้อน e-i ตาม NRL) สำหรับเครื่องขนาดต่ำสุด 10 T, beta 0.5, R 0.9 ใน Code/03_Research/dhe3_two_temperature.py และ Doc/NOTE_DHE3_TWO_TEMPERATURE_2026-12-14.md
 ผล: พลังงานของผลผลิตไปถึงไอออนตรงๆ แค่ 20-26 % ถ้าปล่อยตามธรรมชาติ T_e ต่ำกว่า T_i แค่ 1-20 % และ n tau_E ดีขึ้นแค่ 14 % (1.3e21 ที่ 70 keV); ถ้าส่งพลังงานของผลผลิตทั้งหมดให้ไอออน T_e จะเหลือราวครึ่งของ T_i และ n tau_E ลดเหลือ 4.7e20 ที่ 100 keV (ง่ายขึ้น 3.3 เท่า, chi ไม่เกิน 0.040 m²/s)
