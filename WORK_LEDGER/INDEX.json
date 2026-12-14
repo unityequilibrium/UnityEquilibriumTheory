@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1423,
+    "entries": 1424,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1167,
+      "research": 1168,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "3da547b7122d38aa3854e4dfd4a84d59975236a5119144d2f62dd489e7612550",
-      "entries": 28
+      "sha256": "3891dcd3624ed08ddfc10dc9923e5d8d1b5ac0e2fd0429b3c285d00f27823d72",
+      "entries": 29
     },
     {
       "path": "2026-08-14.md",
@@ -28971,9 +28971,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-d-he3-route-summary-and-gap-to-achieved-devices",
       "start_line": 273,
-      "end_line": 281,
+      "end_line": 282,
       "title": "Topic 0.32: D-He3 route summary and gap to achieved devices",
-      "entry_sha256": "81bd96a1e024acc1ceb4de3c0edc690159733e970379484fa144de4561a3b1bc",
+      "entry_sha256": "4325184696160a64d04c48a7ebdb92bdc7506ab1b7150b5f110816bc1c74b2a1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-uet-store-view-of-the-d-he3-plasma-core-fixes-no-heat-leak-rate",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-uet-store-view-of-the-d-he3-plasma-core-fixes-no-heat-leak-rate",
+      "start_line": 283,
+      "end_line": 291,
+      "title": "Topic 0.32: UET store view of the D-He3 plasma; core fixes no heat-leak rate",
+      "entry_sha256": "81bce214c20e1b2e2d1a0414e6cf39a3e8bd6b3d6ee082e0759323c9af68953b",
       "stream": "research",
       "areas": [
         "research-core"
