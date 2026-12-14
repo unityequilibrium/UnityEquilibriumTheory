@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — Can a hot p-B11 plasma out-produce its own bremsstrahlung?
+ทำ: เทียบกำลัง fusion ของ p-B11 กับการแผ่รังสี X จากอิเล็กตรอน (bremsstrahlung แบบไม่สัมพัทธภาพ) ใน Code/03_Research/bremsstrahlung_vs_pb11_power.py และ Doc/NOTE_BREMSSTRAHLUNG_VS_PB11_POWER_2026-12-14.md
+ผล: อัตราส่วนไม่ขึ้นกับความหนาแน่นหรือขนาด; สัดส่วน p:B ที่ดีที่สุดคือ 11.2; อัตราส่วนสูงสุดได้ 1.04 ที่ 270-500 keV ทั้งที่ทุกสมมติฐานเข้าข้าง fusion; ถ้าอิเล็กตรอนเย็นกว่าไอออนครึ่งหนึ่งจะได้ 1.47
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; สอดคล้องกับผลที่รู้กันในวงการ (Putvinski 2019) [recall]
+ถัดไป: อิเล็กตรอนจะเย็นกว่าไอออนได้แค่ไหน เมื่อไอออนส่งพลังงานให้อิเล็กตรอนตลอดเวลา (ion-electron exchange กับ bremsstrahlung)
+
 ## 2026-12-14 — How hot must the boron target be before electrons stop draining a fast proton?
 ทำ: คำนวณการเบรกของ proton ใน plasma โบรอนที่ความหนาแน่นของแข็งแบบคลาสสิก (Sivukhin/NRL, lnL = 10) ใน Code/03_Research/hot_target_beam_gain.py และ Doc/NOTE_HOT_TARGET_BEAM_GAIN_2026-12-14.md
 ผล: gain ของลำอนุภาคเองเพิ่มจาก 8.7e-5 (เป้าเย็น) เป็น 2.2e-2 ที่ 10 keV และ 0.23 ที่ 100 keV ซึ่งยังไม่ถึง 1 ทั้งที่ยังไม่ได้หักค่าทำให้ร้อน; การทำให้ plasma ร้อนใช้ 1.8e9 J/cm³ ที่ 10 keV; เลเซอร์ 600 J ทำให้ร้อนถึง 1 keV ได้แค่ราว 3e-6 cm³

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1408,
+    "entries": 1409,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1152,
+      "research": 1153,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "dd62358cf9f4a6dd8f14ee2718287030908e7b0cb15a3cbe61996c83ea3cd55f",
-      "entries": 13
+      "sha256": "e05bafdcb846cd68dc5950533e941d9ceb3f9be90618470272fd03b074a24a65",
+      "entries": 14
     },
     {
       "path": "2026-08-14.md",
@@ -28671,9 +28671,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-proton-beam-gain-in-a-hot-boron-target",
       "start_line": 123,
-      "end_line": 131,
+      "end_line": 132,
       "title": "Topic 0.32: proton beam gain in a hot boron target",
-      "entry_sha256": "b850867fdff57cac3e7928c4abb13817341fc35df4c125073247a236584d5d2f",
+      "entry_sha256": "154b0187cfb6eac0d2c69f4c0c3803f242fea02e52bb8595138e8ce2f6406ad9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-bremsstrahlung-against-p-b11-fusion-power",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-bremsstrahlung-against-p-b11-fusion-power",
+      "start_line": 133,
+      "end_line": 141,
+      "title": "Topic 0.32: bremsstrahlung against p-B11 fusion power",
+      "entry_sha256": "fe444019aecb1c72401a3e8b4e56a1d6b0b58c8697052c553d595e267e143bed",
       "stream": "research",
       "areas": [
         "research-core"
