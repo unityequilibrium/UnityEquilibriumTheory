@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — How much cooler than the ions can the electrons stay in burning p-B11?
+ทำ: แก้สมดุลพลังงานของอิเล็กตรอน (รับจากไอออนผ่านการชน + ส่วนแบ่งจาก alpha = รังสี X ที่เสียไป) ใน Code/03_Research/hot_ion_electron_balance.py และ Doc/NOTE_HOT_ION_ELECTRON_BALANCE_2026-12-14.md
+ผล: alpha ส่งพลังงานให้ไอออนมากกว่า 90 % อิเล็กตรอนจึงเย็นกว่าไอออนเองที่ 0.5-0.7 เท่า; ที่ T_i 272-500 keV อัตราส่วนกำลัง fusion ต่อรังสี X ขึ้นเป็น 1.3-1.45; อัตราส่วนนี้ยังไม่ขึ้นกับขนาด
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; ยังไม่ได้คิด bremsstrahlung แบบสัมพัทธภาพที่ T_e 170-280 keV
+ถัดไป: หาสูตรแก้ bremsstrahlung แบบสัมพัทธภาพ (e-i และ e-e) จากแหล่งอ้างอิง แล้วดูว่าส่วนเกิน 30-45 % เหลืออยู่หรือไม่
+
 ## 2026-12-14 — Can a hot p-B11 plasma out-produce its own bremsstrahlung?
 ทำ: เทียบกำลัง fusion ของ p-B11 กับการแผ่รังสี X จากอิเล็กตรอน (bremsstrahlung แบบไม่สัมพัทธภาพ) ใน Code/03_Research/bremsstrahlung_vs_pb11_power.py และ Doc/NOTE_BREMSSTRAHLUNG_VS_PB11_POWER_2026-12-14.md
 ผล: อัตราส่วนไม่ขึ้นกับความหนาแน่นหรือขนาด; สัดส่วน p:B ที่ดีที่สุดคือ 11.2; อัตราส่วนสูงสุดได้ 1.04 ที่ 270-500 keV ทั้งที่ทุกสมมติฐานเข้าข้าง fusion; ถ้าอิเล็กตรอนเย็นกว่าไอออนครึ่งหนึ่งจะได้ 1.47

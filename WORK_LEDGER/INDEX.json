@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1409,
+    "entries": 1410,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1153,
+      "research": 1154,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "e05bafdcb846cd68dc5950533e941d9ceb3f9be90618470272fd03b074a24a65",
-      "entries": 14
+      "sha256": "8a4abd0b426c0f3841f149a5d934a2da4521e9c0191749d84d79db9a3a2cbcb5",
+      "entries": 15
     },
     {
       "path": "2026-08-14.md",
@@ -28691,9 +28691,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-bremsstrahlung-against-p-b11-fusion-power",
       "start_line": 133,
-      "end_line": 141,
+      "end_line": 142,
       "title": "Topic 0.32: bremsstrahlung against p-B11 fusion power",
-      "entry_sha256": "fe444019aecb1c72401a3e8b4e56a1d6b0b58c8697052c553d595e267e143bed",
+      "entry_sha256": "7441b0bd6396eeb80d34609a6f7d492dc3a3dce44e696cbf1a52b9084037773a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-electron-temperature-below-ion-temperature-in-burning-p-b11",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-electron-temperature-below-ion-temperature-in-burning-p-b11",
+      "start_line": 143,
+      "end_line": 151,
+      "title": "Topic 0.32: electron temperature below ion temperature in burning p-B11",
+      "entry_sha256": "56d51f6e9204024754d0da5da068addefc69ffba070d74b6ac9711b7404d7569",
       "stream": "research",
       "areas": [
         "research-core"
