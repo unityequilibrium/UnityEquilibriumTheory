@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — What energy gain does the record laser-driven p-B11 shot reach?
+ทำ: ผู้เขียนเลือกในแชตว่าเป้าหมายของ 0.32 คือ fusion ขนาดเล็กที่สะอาด; คำนวณ gain ของ shot สถิติที่ PALS (Giuffrida 2020, 1e11 alpha จากเลเซอร์ 600 J) ใน Code/03_Research/laser_pb11_shot_gain.py และ Doc/NOTE_LASER_PB11_SHOT_GAIN_2026-12-14.md
+ผล: 3.3e10 ปฏิกิริยาให้พลังงาน 46 mJ ต่อ shot คิดเป็น gain 7.7e-5; ถ้าปรับเป้าได้อีก 10 เท่าตามที่ ELI ระบุ ก็ได้ 7.7e-4 ยังขาด 1300 เท่า; ผลนี้อธิบายได้ด้วยขีดจำกัดแบบ beam-target (1e-3) ถ้าพลังงานเลเซอร์กลายเป็น proton ราว 8 %
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; ใช้เป็นแหล่ง alpha ที่ไม่มีนิวตรอนได้ก่อนจะใช้เป็นแหล่งพลังงาน
+ถัดไป: ต้องร้อนหรือหนาแน่นแค่ไหนถึงเลี่ยงการที่อิเล็กตรอนดึงพลังงานไปได้ (ion-electron energy exchange ใน plasma ของ p-B11)
+
 ## 2026-12-14 — Can p-B11 fusion run without a hot plasma? (summary of topic 0.32)
 ทำ: รวมบันทึก 0.32 ทั้งสี่ฉบับไว้ใน Doc/SUMMARY_COLD_PB11_ROUTES_2026-12-14.md สำหรับผู้เขียน
 ผล: เส้นทางแบบเย็นทั้งสามไม่ถึงจุดคุ้ม และแต่ละทางขาดเพราะสาเหตุที่รู้กันอยู่แล้ว: screening ในของแข็งได้ 0.8 keV แต่ต้องการ 9 keV; muon ทำได้มากสุด 83 ครั้งแต่ต้องได้ 691 ครั้ง; ยิงลำอนุภาคได้ gain แค่ ~1e-3; ส่วน UET ไม่ได้เพิ่มอะไรให้ตัวเลขเหล่านี้

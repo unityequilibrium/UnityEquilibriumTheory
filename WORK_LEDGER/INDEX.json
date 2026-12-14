@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1406,
+    "entries": 1407,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1150,
+      "research": 1151,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "310b6f4a060052f9163e3c526e5c4eb3d50a46e8355ccc894abd615cbbf209f0",
-      "entries": 11
+      "sha256": "6c390a3495a5fa919b6f53dbd8d5dc09cd45a0ac73c2eaba941b0d65118f98ab",
+      "entries": 12
     },
     {
       "path": "2026-08-14.md",
@@ -28631,9 +28631,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-summary-of-the-cold-p-b11-routes-for-the-author",
       "start_line": 103,
-      "end_line": 111,
+      "end_line": 112,
       "title": "Topic 0.32: summary of the cold p-B11 routes for the author",
-      "entry_sha256": "0b7db248f529819420154f037f28817e130b088a9cf9eac0a9107cfeac434718",
+      "entry_sha256": "c1b17e4b776274e3518004814dbb2d4e635f9622d8ab45eada5eebc03115ca23",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-author-goal-small-clean-fusion-gain-of-the-record-laser-p-b11-shot",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-author-goal-small-clean-fusion-gain-of-the-record-laser-p-b11-shot",
+      "start_line": 113,
+      "end_line": 121,
+      "title": "Topic 0.32: author goal small clean fusion; gain of the record laser p-B11 shot",
+      "entry_sha256": "d82ccdc8d73b34b19e9c4142b74962d794de1fd0bdccfd898b5890aec0d39766",
       "stream": "research",
       "areas": [
         "research-core"
