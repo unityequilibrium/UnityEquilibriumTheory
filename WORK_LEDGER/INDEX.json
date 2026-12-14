@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1425,
+    "entries": 1426,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1169,
+      "research": 1170,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "b443ebed3c076adbc54cfed32e648f2e7383419c4dbb7c518846d8204550bd18",
-      "entries": 30
+      "sha256": "771391f4eccfa676fa3bf28afaad5875f37f93b38bf9834f508e71f390b4459e",
+      "entries": 31
     },
     {
       "path": "2026-08-14.md",
@@ -29011,9 +29011,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-author-closes-the-topic",
       "start_line": 293,
-      "end_line": 301,
+      "end_line": 302,
       "title": "Topic 0.32: author closes the topic",
-      "entry_sha256": "185dc69c671a53a67d4c805931b79c3043b9cce35560d7c25f6ac14326811027",
+      "entry_sha256": "e751fc66fca94bd4c00eb5d515340bad4313b8a4e524fd81daec5dc0d9f90b1b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-037-two-layer-tandem-detailed-balance-limit",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-037-two-layer-tandem-detailed-balance-limit",
+      "start_line": 303,
+      "end_line": 311,
+      "title": "Topic 0.37: two-layer tandem detailed-balance limit",
+      "entry_sha256": "d7454d6e184febe6a8f9ffaad22fdf1bfdae7952eac79ba13c2536cd13655a96",
       "stream": "research",
       "areas": [
         "research-core"

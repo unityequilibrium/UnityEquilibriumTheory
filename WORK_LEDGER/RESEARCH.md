@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1169. Counts describe records, not accomplishments.
+Indexed entries: 1170. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Topic 0.37: two-layer tandem detailed-balance limit](2026/2026-12-14.md#topic-037-two-layer-tandem-detailed-balance-limit) (L303) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: author closes the topic](2026/2026-12-14.md#topic-032-author-closes-the-topic) (L293) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: UET store view of the D-He3 plasma; core fixes no heat-leak rate](2026/2026-12-14.md#topic-032-uet-store-view-of-the-d-he3-plasma-core-fixes-no-heat-leak-rate) (L283) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: D-He3 route summary and gap to achieved devices](2026/2026-12-14.md#topic-032-d-he3-route-summary-and-gap-to-achieved-devices) (L273) | research-core | explicit_stream_and_area |

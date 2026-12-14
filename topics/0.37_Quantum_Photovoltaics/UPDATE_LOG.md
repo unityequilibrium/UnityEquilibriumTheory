@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.37_Quantum_Photovoltaics
 
+## 2026-12-14 — What can a two-layer tandem reach?
+ทำ: คำนวณขีดจำกัด detailed balance ของ tandem สองชั้น ทั้งแบบต่ออนุกรม (2 ขั้ว) และแยกสาย (4 ขั้ว) ด้วยสมมติฐานเดียวกับ wave ก่อน ใน Code/tandem_detailed_balance.py และ Doc/NOTE_TANDEM_DETAILED_BALANCE_2026-12-14.md
+ผล: สองชั้นได้สูงสุด 41.9 % (อนุกรม, 1.64/0.94 eV) และ 42.2 % (แยกสาย, 1.80/0.94 eV) เทียบกับชั้นเดียว 30.5 %; ค่า 45-48 % ของ engine ยังเกินที่สองชั้นทำได้ ต้องสามชั้นขึ้นไปหรือรวมแสง; perovskite บน silicon (1.68/1.12 eV) เสีย 4.2 จุดจากการต่ออนุกรม (36.5 เทียบ 40.7 %)
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct (Shockley-Queisser 1961, De Vos 1980)
+ถัดไป: คำนวณสามชั้น และดูว่าต้องรวมแสงกี่เท่าถึงจะถึง 45-48 % ด้วยสองชั้น
+
 ## 2026-12-13 — Can a one-layer solar paint reach 45-48 %?
 ทำ: คำนวณขีดจำกัด detailed balance (Shockley-Queisser) ด้วยดวงอาทิตย์ blackbody 5778 K ใน Code/detailed_balance_limit.py และ Doc/NOTE_DETAILED_BALANCE_2026-12-13.md
 ผล: ชั้นเดียวได้สูงสุด 30.5 % ที่ 1.26 eV; perovskite 1.55 eV ได้ 29.0 %; ค่า 45-48 % ใน engine ต้องใช้หลายชั้น (tandem)
