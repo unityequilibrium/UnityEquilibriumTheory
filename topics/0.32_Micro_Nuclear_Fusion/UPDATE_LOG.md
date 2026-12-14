@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — How small can an igniting D-He3 plasma be?
+ทำ: ผู้เขียนเลือกในแชตว่า D-He3 (นิวตรอน 1-6 %) นับเป็นสะอาด; คำนวณ Lawson n tau_E ของ D-He3 แล้วหารัศมีเล็กที่สุดจากการรั่วของความร้อน (Bohm กับ classical) และวงโคจรของ proton 14.7 MeV ใน Code/03_Research/dhe3_lawson_size.py และ Doc/NOTE_DHE3_LAWSON_SIZE_2026-12-14.md
+ผล: ต้องการ n tau_E 7e20 m^-3 s ที่ 70 keV; ถ้ารั่วแบบ Bohm ต้องใหญ่ 7-130 m แต่ถ้ารั่วใกล้ classical เล็กได้ถึง 8-17 cm (10-20 T, beta 0.5, พลังงาน plasma 0.3-0.6 MJ); ต้องการ chi ไม่เกิน 0.028 m²/s ซึ่งดีกว่า tokamak ที่ดีที่สุดราว 20-40 เท่า [recall]
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; ยังไม่คิดรังสี cyclotron
+ถัดไป: หาสูตรรังสี cyclotron ที่มีแหล่งอ้างอิง (opacity และการสะท้อนที่ผนัง) แล้วดูว่า n tau_E และขนาดเปลี่ยนเท่าไรที่ 10-20 T
+
 ## 2026-12-14 — Is D-He3 a better small, clean fuel than p-B11 against X-ray loss?
 ทำ: คำนวณอัตราส่วนกำลัง fusion ต่อรังสี X ของ D-He3 (Bosch-Hale 1992 ผ่าน UWFDM-1268 ตาราง 5) ด้วยสูตรรังสีเดียวกับ p-B11 พร้อมสัดส่วนพลังงานที่ออกไปเป็นนิวตรอนจาก D-D ใน Code/03_Research/dhe3_vs_pb11_margin.py และ Doc/NOTE_DHE3_VS_PB11_MARGIN_2026-12-14.md
 ผล: D-He3 ชนะรังสี X 2.6-4.6 เท่าที่ 50-100 keV (p-B11 ได้แค่ 0.41) แต่มีพลังงานออกเป็นนิวตรอน 1-6 % (0.4-2.5 % ถ้าใช้ He3 มาก) ซึ่งน้อยกว่า D-T 15-200 เท่าแต่ไม่เป็นศูนย์
