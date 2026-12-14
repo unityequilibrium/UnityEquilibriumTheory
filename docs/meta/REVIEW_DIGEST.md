@@ -19,7 +19,7 @@
 ### D5 · 2026-12-14 · Q05 · ระยะถึงสมดุลกับค่าบำรุงรักษา (EQ1)
 - ทำอะไร: บันทึกคำถามจากแผนที่สาขา + บทคัดย่อ Hatano & Sasa 2001, Kolchinsky et al. 2022
 - ผล: EQ1 คือการแยก housekeeping/excess ของวงการ ไม่ร่างการ์ด
-- AI เลือกเอง: ไม่แก้ note ของ `C_L3_DISTANCE`/EQ1 เอง เสนอให้เพิ่มสองแหล่งนี้เป็น nearest theory
+- AI เลือกเอง: ไม่แก้ note ของ `C_ONE_MEASURE` (EQ1) เอง เสนอให้เพิ่มสองแหล่งนี้เป็น nearest theory
 - ป้าย: AUTHOR_UNREVIEWED (physics brief)
 - commit: 25b049c24 · ย้อนกลับ: `git revert 25b049c24`
 - ควรตรวจ: ให้เพิ่ม nearest theory ใน claim ไหม
