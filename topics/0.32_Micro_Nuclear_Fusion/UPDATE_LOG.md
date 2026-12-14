@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — Is D-He3 a better small, clean fuel than p-B11 against X-ray loss?
+ทำ: คำนวณอัตราส่วนกำลัง fusion ต่อรังสี X ของ D-He3 (Bosch-Hale 1992 ผ่าน UWFDM-1268 ตาราง 5) ด้วยสูตรรังสีเดียวกับ p-B11 พร้อมสัดส่วนพลังงานที่ออกไปเป็นนิวตรอนจาก D-D ใน Code/03_Research/dhe3_vs_pb11_margin.py และ Doc/NOTE_DHE3_VS_PB11_MARGIN_2026-12-14.md
+ผล: D-He3 ชนะรังสี X 2.6-4.6 เท่าที่ 50-100 keV (p-B11 ได้แค่ 0.41) แต่มีพลังงานออกเป็นนิวตรอน 1-6 % (0.4-2.5 % ถ้าใช้ He3 มาก) ซึ่งน้อยกว่า D-T 15-200 เท่าแต่ไม่เป็นศูนย์
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; จะนับว่า "สะอาด" หรือไม่เป็นทางเลือกของผู้เขียน
+ถัดไป: ถ้า D-He3 อยู่ในขอบเขต: ขนาดเล็กที่สุดจาก Lawson triple product และรังสี cyclotron; ถ้าไม่: กลับไปหาวิธีลดผลของอิเล็กตรอนใน p-B11
+
 ## 2026-12-14 — Do the neutralising electrons' X-rays close the colliding-beam p-B11 route?
 ทำ: เพิ่มรังสี X แบบสัมพัทธภาพ (Xie 2024) ของอิเล็กตรอนเข้าไปในบัญชีพลังงานของ colliding beam ใน Code/03_Research/colliding_beam_electron_xrays.py และ Doc/NOTE_COLLIDING_BEAM_ELECTRON_XRAYS_2026-12-14.md
 ผล: ถ้าไม่นับรังสี X อิเล็กตรอน 300 keV จะให้ gain 1.50 แต่เมื่อนับแล้ว gain ดีที่สุดเหลือ 0.78 (E_cm 3 MeV, T_e 180 keV); ทางนี้ขาดเพิ่มจาก 1.14 เป็นราว 1.3 เท่า ทั้งที่ยังใช้ 1.2 b และไม่คิด cyclotron
