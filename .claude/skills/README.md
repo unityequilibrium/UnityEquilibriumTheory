@@ -13,6 +13,7 @@ Each skill has one job; pick by the question you are answering.
 | `uet-formula-check` | reviewing an equation, its units, its nearest known theory, or a legacy result before it can become a claim | proposes edits |
 | `uet-ship` | finishing work: ledger entry, checks CI runs, line endings, commit, push, PR | yes |
 | `uet-health-check` | monthly check of the AI working setup (rules, memory, skills, branches, worktrees, CI) | report only |
+| `uet-autopilot` | "keep researching", scheduled or overnight runs: works through `docs/meta/RESEARCH_QUEUE.md` without waiting, one commit and one `REVIEW_DIGEST.md` entry per item | yes |
 
 Shared rules for every skill:
 - Work only in `C:\Users\santa\Desktop\uet_harness`. No extra worktrees or sibling folders.

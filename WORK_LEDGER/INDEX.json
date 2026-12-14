@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 104,
-    "entries": 1331,
+    "sources": 105,
+    "entries": 1332,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1076,
+      "research": 1077,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -537,6 +537,11 @@
       "path": "2026/2026-12-11.md",
       "sha256": "d3ccdd83b60fbfd98f25298ccb0f54c8d7e9c957cf5ef442fda9b0cda5a99d61",
       "entries": 30
+    },
+    {
+      "path": "2026/2026-12-14.md",
+      "sha256": "1d71cfb77bcf6fadb393ccf13ebecea654bd3023ea159dc68f149d588471fbbb",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -27129,6 +27134,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#policy-autopilot-do-not-wait-and-review-afterwards",
+      "source": "2026/2026-12-14.md",
+      "anchor": "policy-autopilot-do-not-wait-and-review-afterwards",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Policy: autopilot, do not wait and review afterwards",
+      "entry_sha256": "500934022bdc731ba71921f436a7036f9ce1eb62aff500461c4a4a9b1332ccfc",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
       "legacy_root_path": false
     },
     {
