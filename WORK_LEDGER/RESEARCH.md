@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1145. Counts describe records, not accomplishments.
+Indexed entries: 1146. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Topic 0.32: energy balance of muon-catalysed d-t fusion](2026/2026-12-14.md#topic-032-energy-balance-of-muon-catalysed-d-t-fusion) (L63) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: source check of the lattice-barrier note's recalled values](2026/2026-12-14.md#topic-032-source-check-of-the-lattice-barrier-notes-recalled-values) (L53) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.35: Whipple sheet spacing for a 0.01 c pod](2026/2026-12-14.md#topic-035-whipple-sheet-spacing-for-a-001-c-pod) (L43) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.35: front-shield wear per AU of dust at 0.01 c](2026/2026-12-14.md#topic-035-front-shield-wear-per-au-of-dust-at-001-c) (L33) | research-core | explicit_stream_and_area |

@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — Can muon-catalysed d-t fusion pay for its muons?
+ทำ: งบจำนวน fusion ต่อ muon และพลังงานที่ใช้สร้าง muon ใน Code/03_Research/muon_catalysis_balance.py และ Doc/NOTE_MUON_CATALYSIS_BALANCE_2026-12-14.md (ค่าจากผลค้นหา: Wikipedia, วิทยานิพนธ์ Oxford และ Missouri S&T)
+ผล: ถ้า sticking อยู่ที่ 0.3-0.9 % muon หนึ่งตัวจะทำ fusion ได้ราว 74-289 ครั้ง (วัดได้ดีที่สุด 150 ครั้ง ได้ความร้อน 2.6 GeV); แต่ต้องได้ 341 ครั้งจึงคุ้มค่าความร้อน และ 852 ครั้งจึงคุ้มค่าไฟฟ้า เมื่อคิดต้นทุนไฟฟ้า 6 GeV ต่อ muon; ที่ 150 ครั้งได้ gain ไฟฟ้าแค่ 0.18
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; วิธีนี้ช่วย p-B11 ไม่ได้เพราะ muon ไปติดค้างกับโบรอน (AI สังเกต ยังไม่ได้ตรวจกับแหล่ง)
+ถัดไป: ตรวจว่า muon ที่ติดกับโบรอนจะกลับมาทำงานต่อได้หรือไม่ จากงานด้าน muon transfer
+
 ## 2026-12-14 — Do the recalled S-factor and screening values of the lattice-barrier note hold?
 ทำ: ตรวจค่า [recall] ด้วยผลค้นหา (ไม่ดาวน์โหลด) แล้วเพิ่มตารางแหล่งอ้างอิงใน Doc/NOTE_LATTICE_BARRIER_P_B11_2026-12-13.md
 ผล: S-factor ของ p-B11 ใช้ C0 = 197 MeV b (Nevins-Swain) ตรงกับค่าที่ใช้; screening ที่วัดในโลหะอยู่ราว 15-800 eV (Raiola 2004 สูงสุด ~800 eV) สูงกว่าที่เขียนไว้ว่า "ไม่กี่ร้อย eV"; แต่ค่าที่ต้องใช้ 9.0 keV ยังสูงกว่าค่าที่วัดได้มากที่สุด 11 เท่า และที่ 0.8 keV ได้กำลัง 2.6e-51 W/cm³; S ของ D-D ยังไม่ได้ยืนยัน
