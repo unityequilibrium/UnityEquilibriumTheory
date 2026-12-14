@@ -17,7 +17,7 @@ Playbooks: `field-map`, `question-brief`, `wave`, `formula-check`, `card-draft`,
 | Q06 | 0.25 | R* = P/c outside biology (firms, cities): map the field first | field-map | done | map: topics/0.25_Strategy_Power_Economics/Doc/LITERATURE_MAP_RSTAR_FIRMS_CITIES_2026-12-14.md; cities have the threshold (Bettencourt 2007), firms die at constant rate |
 | Q07 | 0.24 | AI as a resource-using system: energy per training run paired with loss | question-brief | done | brief: topics/0.24_Artificial_Intelligence/Doc/PROPOSAL_Q07_TRAINING_ENERGY_LOSS_2026-12-14.md; energy = compute x hardware, no learning content |
 | Q08 | 0.9 | Bell correlations: what NL1 can and cannot say | question-brief | done | brief: topics/0.9_Quantum_Nonlocality/Doc/PROPOSAL_Q08_NL1_BELL_LIMITS_2026-12-14.md; NL1 does not fix 2 sqrt 2; Q30 added |
-| Q09 | 0.11 | Phase transitions: matter-space pilot from the core equations | question-brief | todo | field map says the field already answers exponents |
+| Q09 | 0.11 | Phase transitions: matter-space pilot from the core equations | question-brief | done | brief: topics/0.11_Phase_Transitions/Doc/PROPOSAL_Q09_MATTER_SPACE_PILOT_2026-12-14.md; old pilot on retired equation, no new exponent |
 | Q10 | 0.22 | Origin of life: plant light share f2 (layer 3) | wave | todo | ledger 2026-12-11 literature map exists |
 | Q11 | core SC2 | Supply chain: shares f_k for a real chain | wave | todo | ledger 2026-12-11 Next |
 | Q12 | core NP | Nucleon psi: NP3 (mu under route B) | wave | todo | ledger 2026-12 Next |

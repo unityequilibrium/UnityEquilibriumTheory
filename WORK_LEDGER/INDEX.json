@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1340,
+    "entries": 1341,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1085,
+      "research": 1086,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "3488945c558fb1f56d371baeeeed1c43125cde006838049e73cf579f68b55c29",
-      "entries": 9
+      "sha256": "59a90b3585d78937e1ca3c38bfea084e4afea4da091b72f6f838ad5b0d3ebd0e",
+      "entries": 10
     },
     {
       "path": "2026-08-14.md",
@@ -27301,9 +27301,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-09-question-brief-q08-what-nl1-can-and-cannot-say-about-bell-correlations",
       "start_line": 91,
-      "end_line": 100,
+      "end_line": 101,
       "title": "Topic 0.9: question brief Q08, what NL1 can and cannot say about Bell correlations",
-      "entry_sha256": "414fb3d4c52932bfb76b556173540911dd1c58a90bef36745f3f60ba0242da8c",
+      "entry_sha256": "e69e72f3c15bcf0147ed590bd90ca0634006b468eb05220ab4535f7089b5765f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-011-question-brief-q09-matter-space-phase-pilot",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-011-question-brief-q09-matter-space-phase-pilot",
+      "start_line": 102,
+      "end_line": 111,
+      "title": "Topic 0.11: question brief Q09, matter-space phase pilot",
+      "entry_sha256": "3419b950172340cd0d6c84de398fbeb320be97c2d1db2f4e6624e79926961dd8",
       "stream": "research",
       "areas": [
         "research-core"
