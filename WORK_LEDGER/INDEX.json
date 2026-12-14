@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1342,
+    "entries": 1343,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1087,
+      "research": 1088,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "3ff6849e7d95d160b8cb182b458be760f98cc9cc1dbafec92d059e4f6de236f6",
-      "entries": 11
+      "sha256": "d6629f81a8359fef928e6d96291e3dad94206c537167425cad95880ba142fec4",
+      "entries": 12
     },
     {
       "path": "2026-08-14.md",
@@ -27341,9 +27341,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "research-queue-rows-q10-q12-and-q13-were-already-done",
       "start_line": 113,
-      "end_line": 122,
+      "end_line": 123,
       "title": "Research queue: rows Q10, Q12 and Q13 were already done",
-      "entry_sha256": "840040a1d845c7a67e60f3bda0ed293bb2f231d521a7c2d7c794cc1af64b68a7",
+      "entry_sha256": "6700a7fb501ed0182a1acbd252bd9260e27fa739ac42aa937773cd2718322a57",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#research-queue-q11-and-q23-wait-on-the-author",
+      "source": "2026/2026-12-14.md",
+      "anchor": "research-queue-q11-and-q23-wait-on-the-author",
+      "start_line": 124,
+      "end_line": 133,
+      "title": "Research queue: Q11 and Q23 wait on the author",
+      "entry_sha256": "4dca0946cb7e9e2c0ce0feef69216cd19268ce7603291646f1a3625fcc8f23ee",
       "stream": "research",
       "areas": [
         "research-standards"

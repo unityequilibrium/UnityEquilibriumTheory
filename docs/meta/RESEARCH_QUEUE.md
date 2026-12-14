@@ -19,7 +19,7 @@ Playbooks: `field-map`, `question-brief`, `wave`, `formula-check`, `card-draft`,
 | Q08 | 0.9 | Bell correlations: what NL1 can and cannot say | question-brief | done | brief: topics/0.9_Quantum_Nonlocality/Doc/PROPOSAL_Q08_NL1_BELL_LIMITS_2026-12-14.md; NL1 does not fix 2 sqrt 2; Q30 added |
 | Q09 | 0.11 | Phase transitions: matter-space pilot from the core equations | question-brief | done | brief: topics/0.11_Phase_Transitions/Doc/PROPOSAL_Q09_MATTER_SPACE_PILOT_2026-12-14.md; old pilot on retired equation, no new exponent |
 | Q10 | 0.22 | Origin of life: plant light share f2 (layer 3) | wave | done | already done 2026-12-11: C_PF1_PLANT_SHARE L1 (PF1), then LA1, DW1; plant card line closed by the author |
-| Q11 | core SC2 | Supply chain: shares f_k for a real chain | wave | todo | ledger 2026-12-11 Next |
+| Q11 | core SC2 | Supply chain: shares f_k for a real chain | wave | blocked: plant line paused by the author 2026-12-11 | SC2 frame done; links f2 (PF1) and f3 (field maps 2026-12-11) done; ledger 2026-12-11 says layer 3 reproduces the field at every link |
 | Q12 | core NP | Nucleon psi: NP3 (mu under route B) | wave | done | already done 2026-12-10: C_MU_ROUTE_B L1 (NP3); route-B cards T051, T052 drafted |
 | Q13 | core NP | NP1/NP2 with published sigma terms and Damour-Donoghue K_B | wave | done | already done 2026-12-10: NP1 and NP2 with SIGMA_TERMS_2015_2024 and Damour-Donoghue 2010 excerpts registered |
 | Q14 | 0.4 | Superconductivity: O(2) chi and high-Tc mechanism | field-map | todo |  |
@@ -31,7 +31,7 @@ Playbooks: `field-map`, `question-brief`, `wave`, `formula-check`, `card-draft`,
 | Q20 | 0.17 | Mass generation: masses as coupling ratios (Card v2) | field-map | todo |  |
 | Q21 | 0.19 | Gravity and GR: where UET differs measurably (T001, T005, T031, T032) | field-map | todo |  |
 | Q22 | 0.20 | Atomic physics as a portal bound | field-map | todo |  |
-| Q23 | 0.21 | Yang-Mills mass gap | field-map | todo | after the gauge-sector decision |
+| Q23 | 0.21 | Yang-Mills mass gap | field-map | blocked: topic 0.21 paused by the author 2026-12-11 | ledger 2026-12-11 Topic 0.21 paused |
 | Q24 | 0.23 | Stress tests STRESS_01-14: rerun any that core changes touched | formula-check | todo |  |
 | Q25 | 0.26 | Cosmic dynamic frame: drag bound | question-brief | blocked: paused by owner (Lambda line) |  |
 | Q26 | 0.0 | Grand unification: one parameter set across scales | question-brief | todo | last, after the others report their mappings |
