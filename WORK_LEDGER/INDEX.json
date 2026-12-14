@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1424,
+    "entries": 1425,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1168,
+      "research": 1169,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "3891dcd3624ed08ddfc10dc9923e5d8d1b5ac0e2fd0429b3c285d00f27823d72",
-      "entries": 29
+      "sha256": "b443ebed3c076adbc54cfed32e648f2e7383419c4dbb7c518846d8204550bd18",
+      "entries": 30
     },
     {
       "path": "2026-08-14.md",
@@ -28991,9 +28991,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-uet-store-view-of-the-d-he3-plasma-core-fixes-no-heat-leak-rate",
       "start_line": 283,
-      "end_line": 291,
+      "end_line": 292,
       "title": "Topic 0.32: UET store view of the D-He3 plasma; core fixes no heat-leak rate",
-      "entry_sha256": "81bce214c20e1b2e2d1a0414e6cf39a3e8bd6b3d6ee082e0759323c9af68953b",
+      "entry_sha256": "60b8ef84b1b5830d008187cc5135cc0b2b7a51e13ee347827c2a58a26f7c8f8b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-author-closes-the-topic",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-author-closes-the-topic",
+      "start_line": 293,
+      "end_line": 301,
+      "title": "Topic 0.32: author closes the topic",
+      "entry_sha256": "185dc69c671a53a67d4c805931b79c3043b9cce35560d7c25f6ac14326811027",
       "stream": "research",
       "areas": [
         "research-core"
