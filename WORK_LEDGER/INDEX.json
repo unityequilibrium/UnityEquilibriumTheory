@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1431,
+    "entries": 1432,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1175,
+      "research": 1176,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "343dce6def04a0372aacc1c0896cb979cd2e0e5a677012cda3d38725354d80bc",
-      "entries": 36
+      "sha256": "46e5da2795d060bd239f99d98e91a9856a462dd026245f8e39dd1e23d873fec3",
+      "entries": 37
     },
     {
       "path": "2026-08-14.md",
@@ -29131,9 +29131,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-033-structural-battery-break-even-stiffness-decides-not-whkg",
       "start_line": 353,
-      "end_line": 361,
+      "end_line": 362,
       "title": "Topic 0.33: structural battery break-even; stiffness decides, not Wh/kg",
-      "entry_sha256": "6d083b9cdf30840158f74467098cb5999ac2458c6f5cdbf89d6f2b0857b079f3",
+      "entry_sha256": "a94a867dc5c176ecaa4c12cbb79070fce8e8994a8ee86d81f4614722778dfbc8",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-033-correction-the-measured-structural-battery-is-stiff-after-all",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-033-correction-the-measured-structural-battery-is-stiff-after-all",
+      "start_line": 363,
+      "end_line": 371,
+      "title": "Topic 0.33: correction, the measured structural battery is stiff after all",
+      "entry_sha256": "2e910160df08723262b7deade916fc4912cc485e1c43de7143cf7fa6f53a586f",
       "stream": "research",
       "areas": [
         "research-core"
