@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1432,
+    "entries": 1433,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1176,
+      "research": 1177,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "46e5da2795d060bd239f99d98e91a9856a462dd026245f8e39dd1e23d873fec3",
-      "entries": 37
+      "sha256": "87f6475156562625aee21f7a3b8ab53584fe4ffdc3070d48d246888f0bca837c",
+      "entries": 38
     },
     {
       "path": "2026-08-14.md",
@@ -29151,9 +29151,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-033-correction-the-measured-structural-battery-is-stiff-after-all",
       "start_line": 363,
-      "end_line": 371,
+      "end_line": 372,
       "title": "Topic 0.33: correction, the measured structural battery is stiff after all",
-      "entry_sha256": "2e910160df08723262b7deade916fc4912cc485e1c43de7143cf7fa6f53a586f",
+      "entry_sha256": "d5df8d7c1bfe7a66a9c08ae896998c77683cc1d453d13e7981fe63b6dea39db4",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-033-the-layup-not-the-fibre-direction-decides",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-033-the-layup-not-the-fibre-direction-decides",
+      "start_line": 373,
+      "end_line": 381,
+      "title": "Topic 0.33: the layup, not the fibre direction, decides",
+      "entry_sha256": "941087a8356d54fb6c530e63ad12191dbc7c294388d090a9bfa76e36044e9962",
       "stream": "research",
       "areas": [
         "research-core"
