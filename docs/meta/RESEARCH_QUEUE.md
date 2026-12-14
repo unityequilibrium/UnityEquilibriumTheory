@@ -14,7 +14,7 @@ Playbooks: `field-map`, `question-brief`, `wave`, `formula-check`, `card-draft`,
 | Q03 | 0.2 | Black holes: spin bookkeeping (BH2) against jet power - spin relation | question-brief | done | brief: topics/0.2_Black_Hole_Physics/Doc/PROPOSAL_Q03_JET_POWER_SPIN_2026-12-14.md; same P(a) as Blandford-Znajek |
 | Q04 | 0.10 | Turbulence: m = 3/2 + 1/s against Saffman decay data | question-brief | done | brief: topics/0.10_Fluid_Dynamics_Chaos/Doc/PROPOSAL_Q04_SAFFMAN_DECAY_2026-12-14.md; AG1 = Saffman/Loitsyansky |
 | Q05 | 0.14 | One equilibrium measure for many systems: distance vs maintenance cost (EQ1) | question-brief | done | brief: topics/0.14_Complex_Systems/Doc/PROPOSAL_Q05_DISTANCE_AND_UPKEEP_2026-12-14.md; = housekeeping/excess split |
-| Q06 | 0.25 | R* = P/c outside biology (firms, cities): map the field first | field-map | todo | field map says animals already measured |
+| Q06 | 0.25 | R* = P/c outside biology (firms, cities): map the field first | field-map | done | map: topics/0.25_Strategy_Power_Economics/Doc/LITERATURE_MAP_RSTAR_FIRMS_CITIES_2026-12-14.md; cities have the threshold (Bettencourt 2007), firms die at constant rate |
 | Q07 | 0.24 | AI as a resource-using system: energy per training run paired with loss | question-brief | todo | field map exists |
 | Q08 | 0.9 | Bell correlations: what NL1 can and cannot say | question-brief | todo | field map exists; author explanation pending |
 | Q09 | 0.11 | Phase transitions: matter-space pilot from the core equations | question-brief | todo | field map says the field already answers exponents |
@@ -37,3 +37,4 @@ Playbooks: `field-map`, `question-brief`, `wave`, `formula-check`, `card-draft`,
 | Q26 | 0.0 | Grand unification: one parameter set across scales | question-brief | todo | last, after the others report their mappings |
 | Q27 | 0.1/0.15 | Can a psi-matter coupling other than a direct portal force tie a0 to core values, given the MICROSCOPE bound? | field-map | todo | raised by Q01 brief section C; psi is archived in core/MAIN_LOGIC_DRAFT.md section 2 (2026-11-30), see REVIEW_DIGEST waiting table |
 | Q28 | 0.10 | H1 of the author-ordered redesign: does Navier-Stokes with force f = (1/2) eps h n grad psi follow from the parent action at long scales? | wave | todo | topics/0.10_Fluid_Dynamics_Chaos/Doc/RESEARCH_DESIGN_2026-12-10.md section 4; raised by Q04 |
+| Q29 | 0.25 | Write the Bettencourt 2007 city growth equation as a layer-3 case: what does beta > 1 mean for store and burn? | wave | todo | low priority; raised by Q06 map section 5 |

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1337,
+    "entries": 1338,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1082,
+      "research": 1083,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "ad789a854bf20fc0b2bc92c7d8e5f93521181f2430682a1cd7623a9052237afd",
-      "entries": 6
+      "sha256": "34362344c648945edd224a8214cfd07f8a655d1b188f9f5e28cf148a7b1e9dfd",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -27241,9 +27241,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-014-question-brief-q05-eq1-distance-and-upkeep",
       "start_line": 58,
-      "end_line": 67,
+      "end_line": 68,
       "title": "Topic 0.14: question brief Q05, EQ1 distance and upkeep",
-      "entry_sha256": "10acee9ed2c90d7cc873f297f8a3f9c5ad3c70e9e2e3b418617f78a70a51f0f4",
+      "entry_sha256": "30d6fb547b269d8c0601db3b0c3caeefd5bbb399730a98035d96d904a77736d2",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-025-field-map-q06-r-outside-biology-firms-and-cities",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-025-field-map-q06-r-outside-biology-firms-and-cities",
+      "start_line": 69,
+      "end_line": 78,
+      "title": "Topic 0.25: field map Q06, R* outside biology (firms and cities)",
+      "entry_sha256": "e6d913e8557b4a490b29402de1a6c185a0810304066299faa1b52bd7798a4085",
       "stream": "research",
       "areas": [
         "research-core"
