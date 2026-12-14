@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1147. Counts describe records, not accomplishments.
+Indexed entries: 1148. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Topic 0.32: p-B11 reactions per muon from a published muon-enhanced reactivity](2026/2026-12-14.md#topic-032-p-b11-reactions-per-muon-from-a-published-muon-enhanced-reactivity) (L83) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: correction, a muon route to p-B11 exists in recent theory](2026/2026-12-14.md#topic-032-correction-a-muon-route-to-p-b11-exists-in-recent-theory) (L73) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: energy balance of muon-catalysed d-t fusion](2026/2026-12-14.md#topic-032-energy-balance-of-muon-catalysed-d-t-fusion) (L63) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: source check of the lattice-barrier note's recalled values](2026/2026-12-14.md#topic-032-source-check-of-the-lattice-barrier-notes-recalled-values) (L53) | research-core | explicit_stream_and_area |

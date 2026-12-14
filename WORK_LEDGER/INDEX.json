@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1403,
+    "entries": 1404,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1147,
+      "research": 1148,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "6582fbbb4789079231fcd2aabdc0ed8e338799fcc3f9d65e769e767f21bdd983",
-      "entries": 8
+      "sha256": "d24f3b0d3e2084ca17eb69eec4ac52c76f7e008045ab28551e16158bd9457758",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -28571,9 +28571,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-correction-a-muon-route-to-p-b11-exists-in-recent-theory",
       "start_line": 73,
-      "end_line": 81,
+      "end_line": 82,
       "title": "Topic 0.32: correction, a muon route to p-B11 exists in recent theory",
-      "entry_sha256": "8cf792b6fc8af1bee611d6323d0758bd9ac964ada6b6b6e98d41086937f47ad2",
+      "entry_sha256": "76cefb72ed68ba7cda9d8c4d520daac141723bcc4ac26cd905fa9267fbde49c9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-p-b11-reactions-per-muon-from-a-published-muon-enhanced-reactivity",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-p-b11-reactions-per-muon-from-a-published-muon-enhanced-reactivity",
+      "start_line": 83,
+      "end_line": 91,
+      "title": "Topic 0.32: p-B11 reactions per muon from a published muon-enhanced reactivity",
+      "entry_sha256": "2d1af909dcf13097c49f25c0a35e69a89fc98469e362f9c7926c51d93c8fb3d5",
       "stream": "research",
       "areas": [
         "research-core"

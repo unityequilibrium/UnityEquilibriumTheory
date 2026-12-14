@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — How many p-B11 reactions can one muon make in its lifetime?
+ทำ: นับจำนวน fusion ต่อ muon จาก reactivity ในตารางที่ 1 ของ arXiv 2606.01551 (อ่านจากหน้า HTML ไม่ได้ดาวน์โหลด) ใน Code/03_Research/muon_pb11_yield_per_muon.py และ Doc/NOTE_MUON_PB11_YIELD_2026-12-14.md
+ผล: ช่วงที่ muon ช่วยได้มาก (ต่ำกว่าไม่กี่ keV เพิ่มได้ 1e2-1e23 เท่า) muon หนึ่งตัวทำ fusion ได้ไม่ถึงหนึ่งครั้ง; ช่วงหลายร้อย keV ค่าเมื่อมี muon กลับต่ำกว่าแบบไม่มี muon (0.3-0.65 เท่า); แม้คิดแบบเอื้อทุกทางก็ได้มากสุด 83 ครั้งต่อ muon ขาดจากจุดคุ้มค่าความร้อน (691) อยู่ 8 เท่า
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; เส้นทาง muon ไปสู่ p-B11 แบบเย็นที่ใช้เป็นแหล่งพลังงาน ปิดลงด้วยตัวเลขที่ตีพิมพ์แล้ว
+ถัดไป: หัวข้อ 0.32 ยังเหลือเส้นทาง beam-target แบบ p-B11 ที่ ~100 keV; หรือกลับไปที่หัวข้ออื่น
+
 ## 2026-12-14 — Can a muon help p-B11, contrary to the first muon note?
 ทำ: ค้นงานวิจัยแล้วเจอ arXiv 2606.01551 (อ่านแค่บทคัดย่อ ไม่ได้ดาวน์โหลด): ให้ muon จับกับ proton ก่อนเป็นอะตอม pμ แล้วยิง 11B เข้าไป; เพิ่มขั้นที่ 4 ใน Code/03_Research/muon_catalysis_balance.py และส่วนแก้ไขใน Doc/NOTE_MUON_CATALYSIS_BALANCE_2026-12-14.md
 ผล: ข้อสังเกตของ AI ที่ว่า "ช่วย p-B11 ไม่ได้" ไม่มีแหล่งรองรับและไม่ครบ จึงแก้แล้ว; อะตอม pμ มีรัศมี 285 fm ให้ screening ต่อโบรอนราว 25 keV สูงกว่า 9.0 keV ที่ต้องใช้; แต่ fusion p-B11 แต่ละครั้งให้แค่ 8.68 MeV จึงต้องได้ 691 ครั้งต่อ muon (คุ้มค่าความร้อน) หรือ 1728 ครั้ง (คุ้มค่าไฟฟ้า)
