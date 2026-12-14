@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1079. Counts describe records, not accomplishments.
+Indexed entries: 1080. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Topic 0.2: question brief Q03, BH2 spin store against jet power and spin](2026/2026-12-14.md#topic-02-question-brief-q03-bh2-spin-store-against-jet-power-and-spin) (L36) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.3: question brief Q02, sign of a late-time UET correction](2026/2026-12-14.md#topic-03-question-brief-q02-sign-of-a-late-time-uet-correction) (L25) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.1: question brief Q01, psi as wave dark matter against the RAR](2026/2026-12-14.md#topic-01-question-brief-q01-psi-as-wave-dark-matter-against-the-rar) (L14) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Policy: autopilot, do not wait and review afterwards](2026/2026-12-14.md#policy-autopilot-do-not-wait-and-review-afterwards) (L3) | research-standards | explicit_stream_and_area |

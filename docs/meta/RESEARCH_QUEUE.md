@@ -11,7 +11,7 @@ Playbooks: `field-map`, `question-brief`, `wave`, `formula-check`, `card-draft`,
 |---|---|---|---|---|---|
 | Q01 | 0.1/0.15 | Galaxy rotation and cluster mass: can the psi field (candidate A) reproduce the RAR with published a0, without refitting? | question-brief | done | brief: topics/0.1_Galaxy_Rotation_Problem/Doc/PROPOSAL_Q01_PSI_RAR_2026-12-14.md; uncoupled psi = FDM, no distinct prediction |
 | Q02 | 0.3 | Hubble tension: sign and size of the UET late-time correction against SH0ES - Planck | question-brief | done | brief: topics/0.3_Cosmology_Hubble_Tension/Doc/PROPOSAL_Q02_LATE_TIME_SIGN_2026-12-14.md; late-time route closed |
-| Q03 | 0.2 | Black holes: spin bookkeeping (BH2) against jet power - spin relation | question-brief | todo | field map exists |
+| Q03 | 0.2 | Black holes: spin bookkeeping (BH2) against jet power - spin relation | question-brief | done | brief: topics/0.2_Black_Hole_Physics/Doc/PROPOSAL_Q03_JET_POWER_SPIN_2026-12-14.md; same P(a) as Blandford-Znajek |
 | Q04 | 0.10 | Turbulence: m = 3/2 + 1/s against Saffman decay data | question-brief | todo | field map exists |
 | Q05 | 0.14 | One equilibrium measure for many systems: distance vs maintenance cost (EQ1) | question-brief | todo | field map exists |
 | Q06 | 0.25 | R* = P/c outside biology (firms, cities): map the field first | field-map | todo | field map says animals already measured |

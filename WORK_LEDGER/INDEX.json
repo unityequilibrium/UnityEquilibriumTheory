@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1334,
+    "entries": 1335,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1079,
+      "research": 1080,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "7759e0a5cc6514db06a9ccb9168f6d3a2d867ac3fd712fbe61610b5d2cd099d6",
-      "entries": 3
+      "sha256": "bcf240c4ea24ceda28ddbc49b16168ad036c11d6ddf72e01d93ab5bafea9014e",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -27181,9 +27181,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-03-question-brief-q02-sign-of-a-late-time-uet-correction",
       "start_line": 25,
-      "end_line": 34,
+      "end_line": 35,
       "title": "Topic 0.3: question brief Q02, sign of a late-time UET correction",
-      "entry_sha256": "8f8f97182c4519f4cff594fcab5a42bf64d37065ce522672695a00f3d07afcdf",
+      "entry_sha256": "e9289503f3b9f3b4557dde764b83ea68e4b3ab2ab06615aa6c812ba96feda481",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-02-question-brief-q03-bh2-spin-store-against-jet-power-and-spin",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-02-question-brief-q03-bh2-spin-store-against-jet-power-and-spin",
+      "start_line": 36,
+      "end_line": 45,
+      "title": "Topic 0.2: question brief Q03, BH2 spin store against jet power and spin",
+      "entry_sha256": "c87a08b1c618b5aaa12336abd1875a711ad33f9821a4dc24021d439e8d23c224",
       "stream": "research",
       "areas": [
         "research-core"
