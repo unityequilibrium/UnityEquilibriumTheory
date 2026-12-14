@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1427,
+    "entries": 1428,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1171,
+      "research": 1172,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "f52319852a1f134d25dc6eb82e35971aafe8c960f8c4eb9bad5dfbbf087d5ae8",
-      "entries": 32
+      "sha256": "bbea40ec8917aea8d4b9686fca7b903671f74dfb2f43f5e31fd542226a0a9222",
+      "entries": 33
     },
     {
       "path": "2026-08-14.md",
@@ -29051,9 +29051,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-037-three-layer-limit-and-the-concentration-two-layers-need",
       "start_line": 313,
-      "end_line": 321,
+      "end_line": 322,
       "title": "Topic 0.37: three-layer limit and the concentration two layers need",
-      "entry_sha256": "fd7595ed2d754e4a2282e554f33d4df00069e8ca10cdd6a617186b587722b041",
+      "entry_sha256": "49ff4101d41cd074ff7b24caf8279938257dc43767e79b14c9eb8c674af3e51e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-037-temperature-dependence-of-the-tandem-limits",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-037-temperature-dependence-of-the-tandem-limits",
+      "start_line": 323,
+      "end_line": 331,
+      "title": "Topic 0.37: temperature dependence of the tandem limits",
+      "entry_sha256": "d11cf8ca35edd66943b0d6ab8d2a7891a7cde8fd87fe2661b85902e5614df64b",
       "stream": "research",
       "areas": [
         "research-core"
