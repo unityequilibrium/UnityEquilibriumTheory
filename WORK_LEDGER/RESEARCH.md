@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1177. Counts describe records, not accomplishments.
+Indexed entries: 1178. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Topic 0.33: strength is the binding constraint](2026/2026-12-14.md#topic-033-strength-is-the-binding-constraint) (L383) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.33: the layup, not the fibre direction, decides](2026/2026-12-14.md#topic-033-the-layup-not-the-fibre-direction-decides) (L373) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.33: correction, the measured structural battery is stiff after all](2026/2026-12-14.md#topic-033-correction-the-measured-structural-battery-is-stiff-after-all) (L363) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.33: structural battery break-even; stiffness decides, not Wh/kg](2026/2026-12-14.md#topic-033-structural-battery-break-even-stiffness-decides-not-whkg) (L353) | research-core | explicit_stream_and_area |

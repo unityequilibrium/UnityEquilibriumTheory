@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1433,
+    "entries": 1434,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1177,
+      "research": 1178,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "87f6475156562625aee21f7a3b8ab53584fe4ffdc3070d48d246888f0bca837c",
-      "entries": 38
+      "sha256": "33b9b2ad8e87f1852d64a474cfa80eff0b97c9ba1e348c3e9fb96b04b4509231",
+      "entries": 39
     },
     {
       "path": "2026-08-14.md",
@@ -29171,9 +29171,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-033-the-layup-not-the-fibre-direction-decides",
       "start_line": 373,
-      "end_line": 381,
+      "end_line": 382,
       "title": "Topic 0.33: the layup, not the fibre direction, decides",
-      "entry_sha256": "941087a8356d54fb6c530e63ad12191dbc7c294388d090a9bfa76e36044e9962",
+      "entry_sha256": "f706fab99cc9c0f54cc45958dbe65677ef98f1b74caf40ce5186a3e5bba53d41",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-033-strength-is-the-binding-constraint",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-033-strength-is-the-binding-constraint",
+      "start_line": 383,
+      "end_line": 391,
+      "title": "Topic 0.33: strength is the binding constraint",
+      "entry_sha256": "a4662a069b17e2461149258bd5314327caccf11b0398a3f381cc6d7799d20966",
       "stream": "research",
       "areas": [
         "research-core"
