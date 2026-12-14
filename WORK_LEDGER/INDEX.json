@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1402,
+    "entries": 1403,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1146,
+      "research": 1147,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "3096200c91d0d5f8fdd6325a41f1771cd0837840fb872d9e31b800c71b792e9d",
-      "entries": 7
+      "sha256": "6582fbbb4789079231fcd2aabdc0ed8e338799fcc3f9d65e769e767f21bdd983",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -28551,9 +28551,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-energy-balance-of-muon-catalysed-d-t-fusion",
       "start_line": 63,
-      "end_line": 71,
+      "end_line": 72,
       "title": "Topic 0.32: energy balance of muon-catalysed d-t fusion",
-      "entry_sha256": "aa2e059d83f0f7c967d39fdfbd0c14ad082ae25bfd5cfeab281541e319535b91",
+      "entry_sha256": "b8709dad6d0410172c75488219efdfc0acdb4a012141c7553a9b97e6f9f1362c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-correction-a-muon-route-to-p-b11-exists-in-recent-theory",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-correction-a-muon-route-to-p-b11-exists-in-recent-theory",
+      "start_line": 73,
+      "end_line": 81,
+      "title": "Topic 0.32: correction, a muon route to p-B11 exists in recent theory",
+      "entry_sha256": "8cf792b6fc8af1bee611d6323d0758bd9ac964ada6b6b6e98d41086937f47ad2",
       "stream": "research",
       "areas": [
         "research-core"

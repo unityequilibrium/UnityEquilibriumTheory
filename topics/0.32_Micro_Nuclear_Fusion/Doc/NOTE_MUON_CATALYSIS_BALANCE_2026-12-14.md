@@ -40,9 +40,25 @@ Sources read as search excerpts, 2026-12-14, no download: Wikipedia "Muon-cataly
 - Even with no sticking at all, the muon's 2.2 us life caps X unless cycles run near 1e9 per second; with the
   measured sticking the count stays at 100-300, below the 341 needed for thermal breakeven and far below the 852
   for electrical breakeven. Muon-catalysed fusion is real cold fusion but not yet an energy source.
-- For the author's p-B11 goal it does not help directly: a muon brought to boron binds to it and stays (the
-  charge-5 nucleus holds it far more tightly than a proton does), so catalysis does not cycle [AI observation;
-  standard muon-transfer physics, not checked against a source here].
+- For the author's p-B11 goal, see the correction below (2026-12-14): the field has a recent proposal.
 - What would change the count: lower sticking (stripping the muon from the alpha), faster cycles (hot dense
   d-t), or cheaper muons. These are the field's open questions.
 - Not UET-distinct: standard muon-catalysed fusion kinetics.
+
+## Correction: muons and p-B11 (2026-12-14, same day)
+
+The first version of this note said muons do not help p-B11 because a muon reaching boron stays there. That was
+an AI observation without a source, and it was incomplete. A search found a recent theory paper:
+Wang, Chen, Ma and Cui, "A semi-classical study of muon-enhanced proton-boron-11 fusion", arXiv 2606.01551
+(June 2026; abstract read, no download). In their scheme the muon first binds to a proton (a p-mu atom), and a
+11B nucleus then hits that small neutral atom. They find the low-energy cross-section raised by several orders of
+magnitude over bare nuclei, following an earlier theory study.
+
+Numbers (script, step 4): the p-mu atom has radius 285 fm (reduced mass 186 m_e). The screening scale it offers
+boron is Z_B e^2 / a = 25 keV, above the 9.0 keV the lattice note's generous bound needs. So on screening alone
+the muon route reaches the right scale, which electrons in a solid (at most about 0.8 keV) cannot.
+
+What stays open: each p-B11 reaction gives only 8.68 MeV, so a muon must catalyse 691 reactions to repay 6 GeV
+as heat and 1728 as electricity, twice the d-t counts. Whether the muon is freed after each reaction (three
+alphas are made, so sticking can happen) and whether it transfers to boron (p-mu + B -> B-mu + p) before the
+reaction are not given in the abstract. These are the questions that decide the route.

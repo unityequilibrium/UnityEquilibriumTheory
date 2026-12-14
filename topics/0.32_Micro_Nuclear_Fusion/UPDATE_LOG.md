@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — Can a muon help p-B11, contrary to the first muon note?
+ทำ: ค้นงานวิจัยแล้วเจอ arXiv 2606.01551 (อ่านแค่บทคัดย่อ ไม่ได้ดาวน์โหลด): ให้ muon จับกับ proton ก่อนเป็นอะตอม pμ แล้วยิง 11B เข้าไป; เพิ่มขั้นที่ 4 ใน Code/03_Research/muon_catalysis_balance.py และส่วนแก้ไขใน Doc/NOTE_MUON_CATALYSIS_BALANCE_2026-12-14.md
+ผล: ข้อสังเกตของ AI ที่ว่า "ช่วย p-B11 ไม่ได้" ไม่มีแหล่งรองรับและไม่ครบ จึงแก้แล้ว; อะตอม pμ มีรัศมี 285 fm ให้ screening ต่อโบรอนราว 25 keV สูงกว่า 9.0 keV ที่ต้องใช้; แต่ fusion p-B11 แต่ละครั้งให้แค่ 8.68 MeV จึงต้องได้ 691 ครั้งต่อ muon (คุ้มค่าความร้อน) หรือ 1728 ครั้ง (คุ้มค่าไฟฟ้า)
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; ยังไม่รู้ว่า muon หลุดกลับมาใช้ใหม่ได้หรือไม่ และย้ายไปติดโบรอนหรือไม่
+ถัดไป: อ่านเนื้อหาเต็มของ arXiv 2606.01551 (ต้องขออนุญาตก่อนดาวน์โหลด PDF) เพื่อดูเรื่อง sticking และ muon transfer
+
 ## 2026-12-14 — Can muon-catalysed d-t fusion pay for its muons?
 ทำ: งบจำนวน fusion ต่อ muon และพลังงานที่ใช้สร้าง muon ใน Code/03_Research/muon_catalysis_balance.py และ Doc/NOTE_MUON_CATALYSIS_BALANCE_2026-12-14.md (ค่าจากผลค้นหา: Wikipedia, วิทยานิพนธ์ Oxford และ Missouri S&T)
 ผล: ถ้า sticking อยู่ที่ 0.3-0.9 % muon หนึ่งตัวจะทำ fusion ได้ราว 74-289 ครั้ง (วัดได้ดีที่สุด 150 ครั้ง ได้ความร้อน 2.6 GeV); แต่ต้องได้ 341 ครั้งจึงคุ้มค่าความร้อน และ 852 ครั้งจึงคุ้มค่าไฟฟ้า เมื่อคิดต้นทุนไฟฟ้า 6 GeV ต่อ muon; ที่ 150 ครั้งได้ gain ไฟฟ้าแค่ 0.18
