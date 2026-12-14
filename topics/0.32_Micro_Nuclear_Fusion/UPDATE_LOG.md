@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — Which p-B11 route is nearest the line, and what closes each? (route map)
+ทำ: รวมทุกทางของ p-B11 ใน 0.32 (ทั้งเย็นและร้อน) เป็นตารางเดียว คำนวณตัวเลขหลักซ้ำจากสคริปต์ของแต่ละทาง ใน Code/03_Research/pb11_route_map.py และ Doc/SUMMARY_PB11_ROUTE_MAP_2026-12-14.md
+ผล: ทางที่ใกล้เส้นที่สุดคือ colliding beam (ขาด 1.14 เท่า) และ plasma ความร้อน (ขาด 1.19 เท่า) ซึ่งต้องมีอิเล็กตรอนร้อน 100 keV ขึ้นไปทั้งคู่; ทางที่เหมาะกับเครื่องเล็กขาด 10-4000 เท่า; อิเล็กตรอนเป็นตัวปิด 6 ใน 9 ทาง
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; ตัวเลขขาดของแต่ละทางวัดคนละหน่วย จึงเรียงลำดับได้แค่คร่าวๆ
+ถัดไป: ตรวจสองทางที่ใกล้ที่สุดด้วยการสูญเสียที่ยังไม่ได้นับ (cyclotron ใน plasma ความร้อน, รังสี X ของอิเล็กตรอนใน colliding beam)
+
 ## 2026-12-14 — Can p-B11 beams fuse faster than Coulomb scattering spoils them?
 ทำ: เทียบ cross-section ของ fusion กับ cross-section ของการกระเจิง Coulomb ที่ทำให้ลำไอออนเสียทิศ และแรงต้านจากอิเล็กตรอนที่ใช้ทำให้ประจุเป็นกลาง ใน Code/03_Research/colliding_beam_pb11_gain.py และ Doc/NOTE_COLLIDING_BEAM_PB11_GAIN_2026-12-14.md
 ผล: ที่ resonance (E_cm 0.6 MeV) ต้องใช้ 3.1 b จึงจะชนะ แต่ได้จริงราว 1.2 b (gain 0.38); ไอออนอย่างเดียวผ่าน 1 ได้ที่ E_cm 2 MeV ขึ้นไปถ้า cross-section ยังเกิน 0.6-0.9 b; เมื่อรวมอิเล็กตรอน gain ไม่เกิน 0.88 ในทุกกรณี (0.004 ถ้าอิเล็กตรอนเย็น 1 keV)

@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1158. Counts describe records, not accomplishments.
+Indexed entries: 1159. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Topic 0.32: one map of all p-B11 routes and their shortfalls](2026/2026-12-14.md#topic-032-one-map-of-all-p-b11-routes-and-their-shortfalls) (L193) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: colliding p-B11 beams lose to Coulomb scattering and electron drag](2026/2026-12-14.md#topic-032-colliding-p-b11-beams-lose-to-coulomb-scattering-and-electron-drag) (L183) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: the alpha-proton avalanche cannot reach k = 1 below about 100 keV](2026/2026-12-14.md#topic-032-the-alpha-proton-avalanche-cannot-reach-k--1-below-about-100-kev) (L173) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: X-ray trapping makes size matter but needs stellar densities](2026/2026-12-14.md#topic-032-x-ray-trapping-makes-size-matter-but-needs-stellar-densities) (L163) | research-core | explicit_stream_and_area |

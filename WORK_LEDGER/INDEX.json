@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1414,
+    "entries": 1415,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1158,
+      "research": 1159,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "3bc0a1fb7bf72b1e63ee32b5fafae7735ee6d8c4e2a5b442920a32296271265d",
-      "entries": 19
+      "sha256": "eb3f679a991af748d1b7963c95efa0718ea51208785162b8f09a8281a854fa77",
+      "entries": 20
     },
     {
       "path": "2026-08-14.md",
@@ -28791,9 +28791,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-colliding-p-b11-beams-lose-to-coulomb-scattering-and-electron-drag",
       "start_line": 183,
-      "end_line": 191,
+      "end_line": 192,
       "title": "Topic 0.32: colliding p-B11 beams lose to Coulomb scattering and electron drag",
-      "entry_sha256": "a4972d1731d9a1dcc51b6ffff9e928ba0751d7ff07939e0a6cf6c40a7819141c",
+      "entry_sha256": "d482ab2cac1d2f54ceb28000767ee292fe2f2bcfe2810b793b28c051c3ef7210",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-one-map-of-all-p-b11-routes-and-their-shortfalls",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-one-map-of-all-p-b11-routes-and-their-shortfalls",
+      "start_line": 193,
+      "end_line": 201,
+      "title": "Topic 0.32: one map of all p-B11 routes and their shortfalls",
+      "entry_sha256": "3bee984a0f4f827e4e4eb15c9cae80b19b69356f647707f8a2c057074614d8a0",
       "stream": "research",
       "areas": [
         "research-core"
