@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.34_Information_Centric_Nanofabrication
 
+## 2026-12-13 — Can a 5 GHz surface-acoustic standing wave hold one silicon atom to 0.1 nm?
+ทำ: ตรวจความลึกและความแคบของบ่อดักใน Code/03_Research/saw_trap_precision.py และ Doc/NOTE_SAW_TRAP_PRECISION_2026-12-13.md
+ผล: node ห่างกัน 390 nm; บ่อ Kapitza ลึกได้ไม่เกิน 7.2e-7 eV (2.8e-5 ของ kT) ทำให้อะตอมกระจายไป 17 um; ถ้าจะคุมให้อยู่ใน 0.1 nm ต้องใช้บ่อลึก 2.0e4 eV
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; ค่า pm ในโค้ดเดิมเป็นระยะที่ node เลื่อน ไม่ใช่ตำแหน่งของอะตอม (LEGACY_UNREVIEWED)
+ถัดไป: ตรวจอัตราการวางอะตอมด้วยปลายเข็ม (scanning probe) และเวลาที่ต้องใช้ทำชิปทั้งตัว
+
 ## 2026-11-15 — Is the current profile checker covered without claiming a physical simulation?
 ทำ: ใช้ตัวเปรียบเทียบกลางและ 23 software regression cases พร้อม output isolation, input rejection และ CLI ผลลบ
 ผล: 23/23 ผ่าน; โปรไฟล์และ artifact เก่าไม่เปลี่ยน เป็นเพียงการเทียบค่าที่ให้มากับ min/max

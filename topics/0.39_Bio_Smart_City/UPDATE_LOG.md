@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.39_Bio_Smart_City
 
+## 2026-12-13 — How thick must living tree trunks be to carry the second floor of a house?
+ทำ: คำนวณขนาดเสาจากแรงกดและการโก่งเดาะ (Euler) ใน Code/03_Research/living_column_sizing.py และ Doc/NOTE_LIVING_COLUMN_SIZING_2026-12-13.md
+ผล: พื้น 100 m² รับน้ำหนัก 4.5 kPa ใช้ safety factor 3 และเสา 4 ต้น แต่ละต้นรับ 338 kN; ต้องใช้ลำต้นหนา 16.7-20.7 cm ซึ่งต้นไม้โตถึงขนาดนี้ในราว 8-21 ปี; ในเชิงกลศาสตร์ทำได้
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; ค่าวัสดุเป็น [recall]; ขนาดบ้านและ safety factor เป็นค่าที่ AI เลือก
+ถัดไป: อ่านงาน Baubotanik และสะพานรากไม้มีชีวิต; ปัญหาที่เหลือคือข้อต่อที่ต้องรับการเคลื่อนไหวของต้นไม้ ปลวก และรากกับท่อ
+
 ## 2026-11-15 — Is the current profile checker covered without claiming a physical simulation?
 ทำ: ใช้ตัวเปรียบเทียบกลางและ 23 software regression cases พร้อม output isolation, input rejection และ CLI ผลลบ
 ผล: 23/23 ผ่าน; โปรไฟล์และ artifact เก่าไม่เปลี่ยน เป็นเพียงการเทียบค่าที่ให้มากับ min/max

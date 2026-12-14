@@ -1,5 +1,11 @@
 # Topic 0.3 update log
 
+## 2026-12-12 - Note: route B and the Hubble tension channels (no card)
+
+- Field: varying m_e is the most effective of four models with DESI DR2 (2504.09136): m_e +1.01%, H0 68.11 -> 69.44 (4.82 -> 3.12 sigma from SH0ES); other Planck likelihoods give the opposite sign.
+- Route B (ME1) caps Delta ln m_e at 1.5e-4, so H0 moves by at most 0.02 km/s/Mpc (AI linear reading, slope 132 km/s/Mpc); the field's quadratic route is not in route B.
+- Only xi_c < 0 early gravity (QH3, h <= 0.707) has a percent effect; dark-matter psi leaves G_rec = G0. Doc/NOTE_ROUTE_B_HUBBLE_CHANNELS_2026-12-12.md.
+
 ## 2026-12-03 - Wave SY1: UET's potential as a symmetron
 
 - Question: with mu2 < 0, can psi screen the Sun as a symmetron and still change cosmological G? Code `core/03_lanes/scalar_tensor/uet_symmetron_screening.py`, claim `C_SY1_SYMMETRON_SCREENING` (L1).

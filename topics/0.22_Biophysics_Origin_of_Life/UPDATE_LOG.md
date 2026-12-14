@@ -1,5 +1,11 @@
 # Topic 0.22 update log
 
+## 2026-12-13 - Unchecked item settled: Kleidon's 0.034 is GPP over transpiration (line stays paused)
+
+- The dataset is cited as "GEOS-Carb CASA-GFED 3-hrly GPP Re Fluxes" (doi:10.5067/5MQJ64JTBQ40), so A is gross; Kleidon 2021 divides it by GLEAM transpiration E_t, not total E. PF1's "soil evaporation" and "night respiration" gap items do not apply; GLEAM has no night loss.
+- Same basis, AI climates, no fit: LA1 x DW1 gives 2.66 (2.51-2.76) gC/kg humid, 1.57 (1.37-1.70) dry; Kleidon's histograms (text) peak near 2.3 and 1.85, median 2.0. These data fed his fit and are now SEEN_FULL: consistency only, not a test.
+- No new work; plant line stays paused (2026-12-11). PROPOSAL_LEAF_DEFICIT_WUE_FLUXNET_2026-12-11.md A2 "[unchecked] GPP or NPP" is answered: GPP.
+
 ## 2026-12-11 - Search: one selection rule for maximum power and least cost (overlaps closed Q1)
 
 - Dewar 2010 already unifies plant optimisation theories via MEP (contested); Wolf et al. 2016 give the stomatal ESS under competition for water; beta is estimated from d13C against soils (Cheaib 2025), not derived.

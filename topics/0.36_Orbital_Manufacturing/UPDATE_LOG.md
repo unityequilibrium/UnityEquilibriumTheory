@@ -1,5 +1,29 @@
 # Hardening Update Log: 0.36_Orbital_Manufacturing
 
+## 2026-12-14 — Do the recalled values of the bonding-heat note hold against sources?
+ทำ: ตรวจค่า [recall] ด้วยผลค้นหา (ไม่ดาวน์โหลด) แล้วเพิ่มตารางแหล่งอ้างอิงใน Doc/NOTE_DEPOSITION_HEAT_CRYO_POWER_2026-12-14.md
+ผล: Si 4.63 eV และ C 7.37 eV ตรงกับแหล่ง; Bluefors XLDsl ทำได้ >30 µW ที่ 20 mK (ราว 8 µW ที่ 10 mK เป็นการอนุมานของ AI); เครื่องทำความเย็นที่ 4 K ได้ราว 1 % ของ Carnot (Radebaugh, NIST) ดังนั้นกำลังจริงคือ 140-220 kW ไปถึง 40 K และ 1-1.7 MW ไปถึง 300 K
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; ข้อสรุปเดิมแข็งขึ้น
+ถัดไป: กลับไปที่รายการหัวข้อ (0.27-0.39) แล้วเลือกตัวเลขหลักตัวถัดไปที่ยังไม่ได้ตรวจ
+
+## 2026-12-14 — How much heat does laying atoms release, and what does a 10 mK stage need to remove it?
+ทำ: งบความร้อนจากการยึดเกาะของอะตอมและงานของตู้เย็นแบบ Carnot ใน Code/03_Research/deposition_heat_cryo_power.py และ Doc/NOTE_DEPOSITION_HEAT_CRYO_POWER_2026-12-14.md
+ผล: ที่อัตรา 3500 WPH พลังงานยึดเกาะปล่อยความร้อน 0.35 W (Si) ถึง 0.56 W (C) ที่ 10 mK มากกว่าที่ dilution stage ถอนได้ (~10 µW) 3.5e4-5.5e4 เท่า; งานขั้นต่ำแบบ Carnot ไปถึง 40 K คือ 1.4-2.2 kW และต้องใช้แผ่นระบายความร้อน 1e4 m²; ที่ 10 mK พิมพ์ได้เพียง ~3e-5 ของอัตรานั้น
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; 10 mK และ 3500 WPH เป็นค่าที่พิมพ์ใส่ (LEGACY_UNREVIEWED)
+ถัดไป: ตรวจค่า [recall] (cohesive energy, กำลังของ dilution fridge, ประสิทธิภาพเทียบ Carnot) กับแหล่งอ้างอิง
+
+## 2026-12-13 — How cold can a passive radiator at L2 get while rejecting a heat load?
+ทำ: งบการแผ่รังสีความร้อนใน Code/03_Research/passive_radiator_floor.py และ Doc/NOTE_PASSIVE_RADIATOR_FLOOR_2026-12-13.md
+ผล: ไม่มีพื้นผิวใดเย็นแบบ passive ได้ต่ำกว่า 2.725 K (CMB); ที่ 3 K การระบายความร้อน 1 W ต้องใช้แผ่นกว้าง 6.8e5 m² (ด้านละ 827 m); ที่ 40 K ใช้แค่ 6.9 m²; ฐาน 3 K ใน spec เป็นเป้าที่พิมพ์ใส่ (LEGACY_UNREVIEWED)
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct
+ถัดไป: ประเมินความร้อนที่หัวพิมพ์ 1e6 หัวปล่อยออกมา และพลังงานที่ cryocooler ต้องใช้ในแต่ละขั้น
+
+## 2026-12-13 — Can a million-nozzle atomic printer reach 3500 wafers per hour?
+ทำ: นับอะตอมใน Code/03_Research/atomic_print_throughput.py และ Doc/NOTE_ATOMIC_PRINT_THROUGHPUT_2026-12-13.md
+ผล: wafer 300 mm หนึ่งชั้นอะตอมมี 4.8e17 อะตอม; ถ้าจะได้ 3500 WPH แต่ละหัวต้องวาง 4.7e11 อะตอม/s และขยับปลายด้วยความเร็ว 687 m/s; ถ้าวางได้เท่าปลายเข็ม scanning probe (1-100 อะตอม/s) ชั้นเดียวใช้เวลา 150-15000 ปี
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; 3500 WPH เป็นเป้าที่พิมพ์ใส่ (LEGACY_UNREVIEWED)
+ถัดไป: ตรวจว่าการทำความเย็นแบบ passive ที่จุด L2 ลงไปได้ต่ำแค่ไหน (spec เขียนไว้ 3 K) จากแหล่งอ้างอิง
+
 ## 2026-11-15 — Is the current profile checker covered without claiming a physical simulation?
 ทำ: ใช้ตัวเปรียบเทียบกลางและ 23 software regression cases พร้อม output isolation, input rejection และ CLI ผลลบ
 ผล: 23/23 ผ่าน; โปรไฟล์และ artifact เก่าไม่เปลี่ยน เป็นเพียงการเทียบค่าที่ให้มากับ min/max

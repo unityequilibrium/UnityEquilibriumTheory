@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.30_Mega_Flora_Biotech
 
+## 2026-12-13 — Where would 57.5 % faster plant growth get its energy, and can sound supply it?
+ทำ: งบพลังงานใน Code/03_Research/growth_energy_budget.py และ Doc/NOTE_GROWTH_ENERGY_BUDGET_2026-12-13.md
+ผล: 57.5 % ในโค้ดเดิมคืออัตราส่วนเพดานที่พิมพ์ใส่ (150/100); ถ้าเพิ่มจริงจะต้องเก็บพลังงานแสง 1.57 % (ยังต่ำกว่าเพดาน 4.6-6.0 %); เสียง 100 dB ให้พลังงานแค่ 0.87 % ของส่วนที่เพิ่ม
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; 57.5 % เป็น LEGACY_UNREVIEWED
+ถัดไป: ตรวจค่าประสิทธิภาพและงานทดลองเรื่องเสียงกับพืชที่มีกลุ่มควบคุมจากแหล่งอ้างอิง
+
 ## 2026-11-15 — Can the profile checker reject invalid inputs without overwriting evidence?
 ทำ: เชื่อมตัวเปรียบเทียบ min/max กลางและตัวรันเดิม; เพิ่ม output isolation และเทส input/ขอบเขต/ผลลบ/CLI
 ผล: 23 software tests ผ่าน; โปรไฟล์เดิมและ artifact เดิมไม่เปลี่ยน ไม่ใช่ simulation หรือ physical validation

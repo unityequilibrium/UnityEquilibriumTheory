@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 160. Counts describe records, not accomplishments.
+Indexed entries: 161. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-11 | [CI: topic-only changes ran zero suites and failed (PR #120)](2026/2026-12-11.md#ci-topic-only-changes-ran-zero-suites-and-failed-pr-120) (L388) | repo-ops | explicit_stream_and_area |
 | 2026-12-11 | [CI: cache Gauss-Legendre nodes in core tests and give each xdist worker one BLAS thread](2026/2026-12-11.md#ci-cache-gauss-legendre-nodes-in-core-tests-and-give-each-xdist-worker-one-blas-thread) (L322) | repo-ops | explicit_stream_and_area |
 | 2026-12-11 | [CI: core tests run once, in parallel (fix for runner shutdowns on PRs #115-#118)](2026/2026-12-11.md#ci-core-tests-run-once-in-parallel-fix-for-runner-shutdowns-on-prs-115-118) (L311) | repo-ops | explicit_stream_and_area |
 | 2026-12-07 | [PR #107 CI: core test suite hit its time limit](2026/2026-12-07.md#pr-107-ci-core-test-suite-hit-its-time-limit) (L289) | repo-ops | explicit_stream_and_area |

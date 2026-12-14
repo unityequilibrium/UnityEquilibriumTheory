@@ -35,7 +35,7 @@
     },
     {
       "formula_id": "UET-PARENT-MATTER-B",
-      "expression": "S_matter = int d^4x sqrt(-g) [ sum_f psibar_f (i gamma^mu D_mu - m_f s(psi)) psi_f ] + S_gauge(SU(3)xSU(2)xU(1), as given), s(psi) = sqrt(1 - g_c psi/m_chi2): every Standard Model fermion mass carries the same psi factor as chi's mass (m_eff,f = m_f - y_f psi + O(psi^2), y_f = g_c m_f/(2 m_chi2)); chi_A is kept as the low-energy limit of bosonic composites",
+      "expression": "S_matter = int d^4x sqrt(-g) [ sum_f psibar_f (i gamma^mu D_mu - m_f s(psi)) psi_f ] + S_gauge(SU(3)xSU(2)xU(1), as given), s(psi) = sqrt(1 - g_c psi/m_chi2): every Standard Model fermion mass carries the same psi factor as chi's mass (m_eff,f = m_f - y_f psi + O(psi^2), y_f = g_c m_f/(2 m_chi2)); chi_A is kept as the low-energy limit of bosonic composites. Every mass scale carries s(psi): the Higgs vev v (so m_W, m_Z, m_H scale with s and G_F with s^-2; fermion masses follow from fixed Yukawas) and the heavy Majorana mass M_R of a seesaw (neutrino psi charge 1)",
       "code_path": "core/03_lanes/scalar_tensor/uet_fermion_matter.py::source_fermion",
       "level": "L1_CONSISTENT"
     }
@@ -196,7 +196,7 @@
     },
     {
       "symbol": "m_f",
-      "meaning": "Standard Model fermion masses (measured, not fixed by the action); scaled together by s(psi)",
+      "meaning": "Standard Model fermion masses (measured, not fixed by the action); scaled together by s(psi) through the Higgs vev, with fixed Yukawas",
       "mass_dimension": 1,
       "independent": false
     }
@@ -281,5 +281,5 @@
       "standard_quantity": "ordinary matter = Standard Model fermions with QED/QCD; chi_A = effective low-energy field of a bosonic composite (nucleon-number, gas-atom lanes); atom sizes and atom-atom forces come from QED and Pauli, not from lambda_chi"
     }
   ],
-  "note": "Drafted by Claude in W3 from the existing code; pending author approval. All core equations stay L0 until the W4 sympy derivation check passes. Author decision 2026-11-08: the W5-W6 pilot is binary-pulsar scalarization bounds; Cassini is a sanity check only. Amendment 2026-12-10 (author in chat: 'Route B', then 'Yes, edit the card'): matter sector route B added (UET-PARENT-MATTER-B, fermions psi_f, gauge fields A_mu^a as given, masses m_f), with chi kept as the low-energy limit of bosonic composites; see core/MATTER_SECTOR_PLAN_2026-12-10.md and C_FERMION_MATTER_PORTAL, C_GAUGE_SECTOR_AS_GIVEN. Card version kept at 1 so earlier Test Cards keep their reference; the original four equations are unchanged. T015 stays FAILED."
+  "note": "Drafted by Claude in W3 from the existing code; pending author approval. All core equations stay L0 until the W4 sympy derivation check passes. Author decision 2026-11-08: the W5-W6 pilot is binary-pulsar scalarization bounds; Cassini is a sanity check only. Amendment 2026-12-10 (author in chat: 'Route B', then 'Yes, edit the card'): matter sector route B added (UET-PARENT-MATTER-B, fermions psi_f, gauge fields A_mu^a as given, masses m_f), with chi kept as the low-energy limit of bosonic composites; see core/MATTER_SECTOR_PLAN_2026-12-10.md and C_FERMION_MATTER_PORTAL, C_GAUGE_SECTOR_AS_GIVEN. Card version kept at 1 so earlier Test Cards keep their reference; the original four equations are unchanged. T015 stays FAILED. Amendment 2026-12-11 (author in chat: 'Yes, carries psi' for M_R in topic 0.7 and for the Higgs vev in topic 0.6, then 'Amend card'): UET-PARENT-MATTER-B now states that every mass scale carries s(psi), the Higgs vev (W, Z, Higgs masses; G_F as s^-2) and M_R included; route B is the field's varying-Higgs-vev class with the strong coupling fixed at a high scale. Fermion-mass results (NP1-NP3, AR1, T051, T053) are unchanged because v s(psi) times a fixed Yukawa is m_f s(psi). Card version kept at 1."
 }
