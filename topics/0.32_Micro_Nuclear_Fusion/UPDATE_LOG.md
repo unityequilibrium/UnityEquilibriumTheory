@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — Can a p-B11 plasma trap its own X-rays, and what does trapping cost?
+ทำ: ใช้กฎของ Kirchhoff หาขนาดที่ plasma ดูดรังสี X ของตัวเองกลับ แล้วหาขนาดที่ fusion ชนะการแผ่รังสีจากผิว (blackbody) ใน Code/03_Research/xray_trapping_pb11.py และ Doc/NOTE_XRAY_TRAPPING_PB11_2026-12-14.md
+ผล: เมื่อขังรังสีได้ ขนาดเริ่มมีผล (ทรงกลมต้องหนาราว 1.8 เท่าของระยะดูดกลืนที่ 148 keV); แต่ที่ความหนาแน่นต่ำกว่า 1e35 m^-3 สนามรังสีเก็บพลังงานมากกว่าเชื้อเพลิง 10-1000 เท่า; ที่ 1.6e4 เท่าของแข็ง ต้องใช้ 9e13 J; พลังงานลดถึงระดับห้องแล็บที่ 2e5-2e6 g/cm³ ซึ่งอิเล็กตรอนเริ่ม degenerate และสูตรใช้ไม่ได้
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; ยังไม่คิด Compton, การขยายตัว และเวลาเผาไหม้
+ถัดไป: ไอออนที่ไม่เป็น Maxwellian หรือ avalanche ของไอออนเร็ว (ทางที่ไม่ต้องอัดแน่นระดับดาว)
+
 ## 2026-12-14 — Does the p-B11 margin survive relativistic bremsstrahlung?
 ทำ: แทนสูตร bremsstrahlung แบบอิเล็กตรอนช้าด้วยสูตร Gaunt factor แบบสัมพัทธภาพ (e-i และ e-e) ของ Xie 2024 PPCF 66 125005 ใน Code/03_Research/relativistic_brems_pb11_margin.py และ Doc/NOTE_RELATIVISTIC_BREMS_PB11_MARGIN_2026-12-14.md
 ผล: ที่ T_e 170-280 keV รังสี X มากกว่าสูตรเดิม 1.9-2.6 เท่า ส่วนเกิน 1.3-1.45 หายไป; อัตราส่วนสูงสุดเหลือ 0.84 ที่ T_i ราว 270 keV; plasma p-B11 แบบความร้อนสมดุลจึงร้อนอยู่เองไม่ได้ไม่ว่าขนาดเท่าไร

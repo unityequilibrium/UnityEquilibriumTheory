@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1411,
+    "entries": 1412,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1155,
+      "research": 1156,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "67c6f3a7d85a14cd2cb6e547bf960032337e397ab933e9ba8dd01ba2c00f80f5",
-      "entries": 16
+      "sha256": "fb96c3a428ecfc38840246951bc572ceb5815acc430a8fe6a5bcca9e5e91aeac",
+      "entries": 17
     },
     {
       "path": "2026-08-14.md",
@@ -28731,9 +28731,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-relativistic-bremsstrahlung-closes-the-thermal-p-b11-margin",
       "start_line": 153,
-      "end_line": 161,
+      "end_line": 162,
       "title": "Topic 0.32: relativistic bremsstrahlung closes the thermal p-B11 margin",
-      "entry_sha256": "1f7249fc827eaf2942be633fe8c57fb6452e3634f3aad7624d302e0ac7c2f884",
+      "entry_sha256": "7bbfe6d0b0ab69f927dc0ba60dd1ea603a6d8067cc678ce71af346044b14a2cc",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-x-ray-trapping-makes-size-matter-but-needs-stellar-densities",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-x-ray-trapping-makes-size-matter-but-needs-stellar-densities",
+      "start_line": 163,
+      "end_line": 171,
+      "title": "Topic 0.32: X-ray trapping makes size matter but needs stellar densities",
+      "entry_sha256": "4c3f0b7216d19b2a192180704c2f7bdbda03116b1b0ee6b73a990d8251926a59",
       "stream": "research",
       "areas": [
         "research-core"
