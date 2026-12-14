@@ -16,7 +16,7 @@ Playbooks: `field-map`, `question-brief`, `wave`, `formula-check`, `card-draft`,
 | Q05 | 0.14 | One equilibrium measure for many systems: distance vs maintenance cost (EQ1) | question-brief | done | brief: topics/0.14_Complex_Systems/Doc/PROPOSAL_Q05_DISTANCE_AND_UPKEEP_2026-12-14.md; = housekeeping/excess split |
 | Q06 | 0.25 | R* = P/c outside biology (firms, cities): map the field first | field-map | done | map: topics/0.25_Strategy_Power_Economics/Doc/LITERATURE_MAP_RSTAR_FIRMS_CITIES_2026-12-14.md; cities have the threshold (Bettencourt 2007), firms die at constant rate |
 | Q07 | 0.24 | AI as a resource-using system: energy per training run paired with loss | question-brief | done | brief: topics/0.24_Artificial_Intelligence/Doc/PROPOSAL_Q07_TRAINING_ENERGY_LOSS_2026-12-14.md; energy = compute x hardware, no learning content |
-| Q08 | 0.9 | Bell correlations: what NL1 can and cannot say | question-brief | todo | field map exists; author explanation pending |
+| Q08 | 0.9 | Bell correlations: what NL1 can and cannot say | question-brief | done | brief: topics/0.9_Quantum_Nonlocality/Doc/PROPOSAL_Q08_NL1_BELL_LIMITS_2026-12-14.md; NL1 does not fix 2 sqrt 2; Q30 added |
 | Q09 | 0.11 | Phase transitions: matter-space pilot from the core equations | question-brief | todo | field map says the field already answers exponents |
 | Q10 | 0.22 | Origin of life: plant light share f2 (layer 3) | wave | todo | ledger 2026-12-11 literature map exists |
 | Q11 | core SC2 | Supply chain: shares f_k for a real chain | wave | todo | ledger 2026-12-11 Next |
@@ -38,3 +38,4 @@ Playbooks: `field-map`, `question-brief`, `wave`, `formula-check`, `card-draft`,
 | Q27 | 0.1/0.15 | Can a psi-matter coupling other than a direct portal force tie a0 to core values, given the MICROSCOPE bound? | field-map | todo | raised by Q01 brief section C; psi is archived in core/MAIN_LOGIC_DRAFT.md section 2 (2026-11-30), see REVIEW_DIGEST waiting table |
 | Q28 | 0.10 | H1 of the author-ordered redesign: does Navier-Stokes with force f = (1/2) eps h n grad psi follow from the parent action at long scales? | wave | todo | topics/0.10_Fluid_Dynamics_Chaos/Doc/RESEARCH_DESIGN_2026-12-10.md section 4; raised by Q04 |
 | Q29 | 0.25 | Write the Bettencourt 2007 city growth equation as a layer-3 case: what does beta > 1 mean for store and burn? | wave | todo | low priority; raised by Q06 map section 5 |
+| Q30 | 0.9 | Does the NL1 shared-store bookkeeping, in a no-signalling box, force Information Causality (Pawlowski et al. 2009)? | wave | todo | theory only; raised by Q08 brief section C |

@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1084. Counts describe records, not accomplishments.
+Indexed entries: 1085. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Topic 0.9: question brief Q08, what NL1 can and cannot say about Bell correlations](2026/2026-12-14.md#topic-09-question-brief-q08-what-nl1-can-and-cannot-say-about-bell-correlations) (L91) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.24: question brief Q07, training energy paired with loss](2026/2026-12-14.md#topic-024-question-brief-q07-training-energy-paired-with-loss) (L80) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.25: field map Q06, R* outside biology (firms and cities)](2026/2026-12-14.md#topic-025-field-map-q06-r-outside-biology-firms-and-cities) (L69) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.14: question brief Q05, EQ1 distance and upkeep](2026/2026-12-14.md#topic-014-question-brief-q05-eq1-distance-and-upkeep) (L58) | research-core | explicit_stream_and_area |

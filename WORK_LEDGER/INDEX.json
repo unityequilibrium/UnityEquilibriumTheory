@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1339,
+    "entries": 1340,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1084,
+      "research": 1085,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "fa3739b63ad9dd3acc9e8e2c62137cd70041ce02fbd68573dc5d498aaf2a99de",
-      "entries": 8
+      "sha256": "3488945c558fb1f56d371baeeeed1c43125cde006838049e73cf579f68b55c29",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -27281,9 +27281,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-024-question-brief-q07-training-energy-paired-with-loss",
       "start_line": 80,
-      "end_line": 89,
+      "end_line": 90,
       "title": "Topic 0.24: question brief Q07, training energy paired with loss",
-      "entry_sha256": "d89b0b145229768eb4819d8ab1dfe5bf2ac0b57fd4069a929cde48137f4eeacb",
+      "entry_sha256": "26ceee50fbbf6b3df11b942992366dde079b8676dac511eab011b22d5dbd5f77",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-09-question-brief-q08-what-nl1-can-and-cannot-say-about-bell-correlations",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-09-question-brief-q08-what-nl1-can-and-cannot-say-about-bell-correlations",
+      "start_line": 91,
+      "end_line": 100,
+      "title": "Topic 0.9: question brief Q08, what NL1 can and cannot say about Bell correlations",
+      "entry_sha256": "414fb3d4c52932bfb76b556173540911dd1c58a90bef36745f3f60ba0242da8c",
       "stream": "research",
       "areas": [
         "research-core"
