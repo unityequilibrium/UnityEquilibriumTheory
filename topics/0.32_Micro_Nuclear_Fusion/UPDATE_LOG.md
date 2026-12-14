@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — Can a proton beam fired into solid boron make more fusion energy than the beam carries?
+ทำ: คำนวณ thick-target yield ของ proton ในโบรอน (ใช้ Bethe stopping และ S = 197 MeV b หรือ σ คงที่ 1.2 b) ใน Code/03_Research/beam_target_pb11_gain.py และ Doc/NOTE_BEAM_TARGET_PB11_GAIN_2026-12-14.md
+ผล: ที่พลังงาน 0.1-2 MeV proton หยุดภายใน 1-38 µm; ได้ yield 1e-5 ถึง 8e-4 ต่อ proton; gain ราว 1e-3 ทุกพลังงาน คือลำอนุภาคทำให้เป้าร้อนมากกว่าพลังงานที่ fusion คืนกลับมาราวพันเท่า
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; ทั้งสามเส้นทางแบบเย็น (lattice, muon, beam) ยังไม่ถึงจุดคุ้มทั้งหมด
+ถัดไป: สรุปหัวข้อ 0.32 ให้ผู้เขียนดู: ทางที่เหลือคือ plasma ร้อน และสิ่งที่ UET จะต้องเพิ่มเข้ามา
+
 ## 2026-12-14 — How many p-B11 reactions can one muon make in its lifetime?
 ทำ: นับจำนวน fusion ต่อ muon จาก reactivity ในตารางที่ 1 ของ arXiv 2606.01551 (อ่านจากหน้า HTML ไม่ได้ดาวน์โหลด) ใน Code/03_Research/muon_pb11_yield_per_muon.py และ Doc/NOTE_MUON_PB11_YIELD_2026-12-14.md
 ผล: ช่วงที่ muon ช่วยได้มาก (ต่ำกว่าไม่กี่ keV เพิ่มได้ 1e2-1e23 เท่า) muon หนึ่งตัวทำ fusion ได้ไม่ถึงหนึ่งครั้ง; ช่วงหลายร้อย keV ค่าเมื่อมี muon กลับต่ำกว่าแบบไม่มี muon (0.3-0.65 เท่า); แม้คิดแบบเอื้อทุกทางก็ได้มากสุด 83 ครั้งต่อ muon ขาดจากจุดคุ้มค่าความร้อน (691) อยู่ 8 เท่า

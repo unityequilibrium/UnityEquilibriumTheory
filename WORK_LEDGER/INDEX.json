@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1404,
+    "entries": 1405,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1148,
+      "research": 1149,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "d24f3b0d3e2084ca17eb69eec4ac52c76f7e008045ab28551e16158bd9457758",
-      "entries": 9
+      "sha256": "d7ac647067dbba07ec10eb1cae07d479f3ba8c4ba960e68da3bca0adf570f4fd",
+      "entries": 10
     },
     {
       "path": "2026-08-14.md",
@@ -28591,9 +28591,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-p-b11-reactions-per-muon-from-a-published-muon-enhanced-reactivity",
       "start_line": 83,
-      "end_line": 91,
+      "end_line": 92,
       "title": "Topic 0.32: p-B11 reactions per muon from a published muon-enhanced reactivity",
-      "entry_sha256": "2d1af909dcf13097c49f25c0a35e69a89fc98469e362f9c7926c51d93c8fb3d5",
+      "entry_sha256": "5ced37472d73c4ebcb23f68ed67d8e714e16332934242f410a491b6077662407",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-beam-target-p-b11-energy-gain",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-beam-target-p-b11-energy-gain",
+      "start_line": 93,
+      "end_line": 101,
+      "title": "Topic 0.32: beam-target p-B11 energy gain",
+      "entry_sha256": "9362be7138f8a6b84d8579752663f0dd745bedb58cdc408c0456f3904e4f7229",
       "stream": "research",
       "areas": [
         "research-core"
