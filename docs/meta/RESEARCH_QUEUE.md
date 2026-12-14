@@ -18,10 +18,10 @@ Playbooks: `field-map`, `question-brief`, `wave`, `formula-check`, `card-draft`,
 | Q07 | 0.24 | AI as a resource-using system: energy per training run paired with loss | question-brief | done | brief: topics/0.24_Artificial_Intelligence/Doc/PROPOSAL_Q07_TRAINING_ENERGY_LOSS_2026-12-14.md; energy = compute x hardware, no learning content |
 | Q08 | 0.9 | Bell correlations: what NL1 can and cannot say | question-brief | done | brief: topics/0.9_Quantum_Nonlocality/Doc/PROPOSAL_Q08_NL1_BELL_LIMITS_2026-12-14.md; NL1 does not fix 2 sqrt 2; Q30 added |
 | Q09 | 0.11 | Phase transitions: matter-space pilot from the core equations | question-brief | done | brief: topics/0.11_Phase_Transitions/Doc/PROPOSAL_Q09_MATTER_SPACE_PILOT_2026-12-14.md; old pilot on retired equation, no new exponent |
-| Q10 | 0.22 | Origin of life: plant light share f2 (layer 3) | wave | todo | ledger 2026-12-11 literature map exists |
+| Q10 | 0.22 | Origin of life: plant light share f2 (layer 3) | wave | done | already done 2026-12-11: C_PF1_PLANT_SHARE L1 (PF1), then LA1, DW1; plant card line closed by the author |
 | Q11 | core SC2 | Supply chain: shares f_k for a real chain | wave | todo | ledger 2026-12-11 Next |
-| Q12 | core NP | Nucleon psi: NP3 (mu under route B) | wave | todo | ledger 2026-12 Next |
-| Q13 | core NP | NP1/NP2 with published sigma terms and Damour-Donoghue K_B | wave | todo | needs public data download: allowed, record hash in data_manifest |
+| Q12 | core NP | Nucleon psi: NP3 (mu under route B) | wave | done | already done 2026-12-10: C_MU_ROUTE_B L1 (NP3); route-B cards T051, T052 drafted |
+| Q13 | core NP | NP1/NP2 with published sigma terms and Damour-Donoghue K_B | wave | done | already done 2026-12-10: NP1 and NP2 with SIGMA_TERMS_2015_2024 and Damour-Donoghue 2010 excerpts registered |
 | Q14 | 0.4 | Superconductivity: O(2) chi and high-Tc mechanism | field-map | todo |  |
 | Q15 | 0.5/0.16 | Nuclear binding, hadron mass, heavy nuclei: Lambda_QCD mass condition of Card v2 | field-map | todo |  |
 | Q16 | 0.6 | Electroweak: Weinberg angle, m_W, m_H from UET? | field-map | todo | depends on the gauge-sector decision |

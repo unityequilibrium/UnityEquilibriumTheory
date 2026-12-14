@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1341,
+    "entries": 1342,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1086,
+      "research": 1087,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "59a90b3585d78937e1ca3c38bfea084e4afea4da091b72f6f838ad5b0d3ebd0e",
-      "entries": 10
+      "sha256": "3ff6849e7d95d160b8cb182b458be760f98cc9cc1dbafec92d059e4f6de236f6",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -27321,12 +27321,32 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-011-question-brief-q09-matter-space-phase-pilot",
       "start_line": 102,
-      "end_line": 111,
+      "end_line": 112,
       "title": "Topic 0.11: question brief Q09, matter-space phase pilot",
-      "entry_sha256": "3419b950172340cd0d6c84de398fbeb320be97c2d1db2f4e6624e79926961dd8",
+      "entry_sha256": "0020e4833bad0163b1dd6fe6ea872eaaa9f2f2fab9f35eb51cd7c8afeff854b6",
       "stream": "research",
       "areas": [
         "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#research-queue-rows-q10-q12-and-q13-were-already-done",
+      "source": "2026/2026-12-14.md",
+      "anchor": "research-queue-rows-q10-q12-and-q13-were-already-done",
+      "start_line": 113,
+      "end_line": 122,
+      "title": "Research queue: rows Q10, Q12 and Q13 were already done",
+      "entry_sha256": "840040a1d845c7a67e60f3bda0ed293bb2f231d521a7c2d7c794cc1af64b68a7",
+      "stream": "research",
+      "areas": [
+        "research-standards"
       ],
       "related_streams": [
         "research"
