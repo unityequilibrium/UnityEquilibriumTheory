@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1332,
+    "entries": 1333,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1077,
+      "research": 1078,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "1d71cfb77bcf6fadb393ccf13ebecea654bd3023ea159dc68f149d588471fbbb",
-      "entries": 1
+      "sha256": "739cb03e7ea4cc3ae110684369f80b98ee5efa4acc881501624c2286beb043a1",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -27141,12 +27141,32 @@
       "source": "2026/2026-12-14.md",
       "anchor": "policy-autopilot-do-not-wait-and-review-afterwards",
       "start_line": 3,
-      "end_line": 12,
+      "end_line": 13,
       "title": "Policy: autopilot, do not wait and review afterwards",
-      "entry_sha256": "500934022bdc731ba71921f436a7036f9ce1eb62aff500461c4a4a9b1332ccfc",
+      "entry_sha256": "2b8462d818eb5ddf63f65c7cdde7d1127d58a7d6f59afdead22c4488ad28ac27",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-01-question-brief-q01-psi-as-wave-dark-matter-against-the-rar",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-01-question-brief-q01-psi-as-wave-dark-matter-against-the-rar",
+      "start_line": 14,
+      "end_line": 23,
+      "title": "Topic 0.1: question brief Q01, psi as wave dark matter against the RAR",
+      "entry_sha256": "07eae800a2fd0694f865226b8e0ee04213c8a7590c8755f5e90243e21a023f58",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"
