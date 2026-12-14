@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1426,
+    "entries": 1427,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1170,
+      "research": 1171,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "771391f4eccfa676fa3bf28afaad5875f37f93b38bf9834f508e71f390b4459e",
-      "entries": 31
+      "sha256": "f52319852a1f134d25dc6eb82e35971aafe8c960f8c4eb9bad5dfbbf087d5ae8",
+      "entries": 32
     },
     {
       "path": "2026-08-14.md",
@@ -29031,9 +29031,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-037-two-layer-tandem-detailed-balance-limit",
       "start_line": 303,
-      "end_line": 311,
+      "end_line": 312,
       "title": "Topic 0.37: two-layer tandem detailed-balance limit",
-      "entry_sha256": "d7454d6e184febe6a8f9ffaad22fdf1bfdae7952eac79ba13c2536cd13655a96",
+      "entry_sha256": "ad0975b5d3f7a6210332da8021ee6679ba705c7d3353f89d0167e27405803d88",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-037-three-layer-limit-and-the-concentration-two-layers-need",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-037-three-layer-limit-and-the-concentration-two-layers-need",
+      "start_line": 313,
+      "end_line": 321,
+      "title": "Topic 0.37: three-layer limit and the concentration two layers need",
+      "entry_sha256": "fd7595ed2d754e4a2282e554f33d4df00069e8ca10cdd6a617186b587722b041",
       "stream": "research",
       "areas": [
         "research-core"
