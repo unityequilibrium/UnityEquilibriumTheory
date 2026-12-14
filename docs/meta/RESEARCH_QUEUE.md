@@ -23,12 +23,12 @@ Playbooks: `field-map`, `question-brief`, `wave`, `formula-check`, `card-draft`,
 | Q12 | core NP | Nucleon psi: NP3 (mu under route B) | wave | done | already done 2026-12-10: C_MU_ROUTE_B L1 (NP3); route-B cards T051, T052 drafted |
 | Q13 | core NP | NP1/NP2 with published sigma terms and Damour-Donoghue K_B | wave | done | already done 2026-12-10: NP1 and NP2 with SIGMA_TERMS_2015_2024 and Damour-Donoghue 2010 excerpts registered |
 | Q14 | 0.4 | Superconductivity: O(2) chi and high-Tc mechanism | field-map | done | map: topics/0.4_Superconductivity_Superfluids/Doc/LITERATURE_MAP_HIGH_TC_2026-12-14.md; chi O(2) = Ginzburg-Landau, pairing mechanism not in the action |
-| Q15 | 0.5/0.16 | Nuclear binding, hadron mass, heavy nuclei: Lambda_QCD mass condition of Card v2 | field-map | todo |  |
-| Q16 | 0.6 | Electroweak: Weinberg angle, m_W, m_H from UET? | field-map | todo | depends on the gauge-sector decision |
+| Q15 | 0.5/0.16 | Nuclear binding, hadron mass, heavy nuclei: Lambda_QCD mass condition of Card v2 | field-map | done | brief: topics/0.17_Mass_Generation/Doc/PROPOSAL_Q15_Q16_Q20_SM_AS_GIVEN_2026-12-14.md; SM values are inputs under GS1 (C_GAUGE_SECTOR_AS_GIVEN) |
+| Q16 | 0.6 | Electroweak: Weinberg angle, m_W, m_H from UET? | field-map | done | brief: topics/0.17_Mass_Generation/Doc/PROPOSAL_Q15_Q16_Q20_SM_AS_GIVEN_2026-12-14.md; SM values are inputs under GS1 (C_GAUGE_SECTOR_AS_GIVEN) |
 | Q17 | 0.7 | Neutrino masses and mixing | field-map | todo |  |
 | Q18 | 0.8 | Muon g-2: use as a bound only (anomaly largely gone, 2025) | field-map | todo |  |
 | Q19 | 0.12 | Vacuum energy and Casimir: candidate C item 9 | field-map | todo |  |
-| Q20 | 0.17 | Mass generation: masses as coupling ratios (Card v2) | field-map | todo |  |
+| Q20 | 0.17 | Mass generation: masses as coupling ratios (Card v2) | field-map | done | brief: topics/0.17_Mass_Generation/Doc/PROPOSAL_Q15_Q16_Q20_SM_AS_GIVEN_2026-12-14.md; SM values are inputs under GS1 (C_GAUGE_SECTOR_AS_GIVEN) |
 | Q21 | 0.19 | Gravity and GR: where UET differs measurably (T001, T005, T031, T032) | field-map | todo |  |
 | Q22 | 0.20 | Atomic physics as a portal bound | field-map | todo |  |
 | Q23 | 0.21 | Yang-Mills mass gap | field-map | blocked: topic 0.21 paused by the author 2026-12-11 | ledger 2026-12-11 Topic 0.21 paused |

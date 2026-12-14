@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1344,
+    "entries": 1345,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1089,
+      "research": 1090,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "979beeb681e7c150a6aa2fd5fc344d8663d5b573c397e2f8446c082ba061c525",
-      "entries": 13
+      "sha256": "db377fc717a589d29b036dc33f1b6b11c09e7c469d1d44bc2d2c2fea08d542e0",
+      "entries": 14
     },
     {
       "path": "2026-08-14.md",
@@ -27381,9 +27381,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-04-field-map-q14-high-tc-superconductivity-and-the-o2-chi",
       "start_line": 135,
-      "end_line": 144,
+      "end_line": 145,
       "title": "Topic 0.4: field map Q14, high-Tc superconductivity and the O(2) chi",
-      "entry_sha256": "b6c3f93e076a676d516534ef154799953147c429d5997553893a2e04d4337763",
+      "entry_sha256": "a7cdc4e6af3fbed2319e1987c06763e8462cb71a1e4e07f7e31a9a9ede25def0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topics-05-06-017-one-brief-for-q15-q16-and-q20-under-the-sm-as-given-decision",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topics-05-06-017-one-brief-for-q15-q16-and-q20-under-the-sm-as-given-decision",
+      "start_line": 146,
+      "end_line": 155,
+      "title": "Topics 0.5, 0.6, 0.17: one brief for Q15, Q16 and Q20 under the SM-as-given decision",
+      "entry_sha256": "6c7bb74329de1b2000683f8b25742d9e7f8b748f84d4e88927e12460baf97855",
       "stream": "research",
       "areas": [
         "research-core"
