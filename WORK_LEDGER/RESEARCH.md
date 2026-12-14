@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1156. Counts describe records, not accomplishments.
+Indexed entries: 1157. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Topic 0.32: the alpha-proton avalanche cannot reach k = 1 below about 100 keV](2026/2026-12-14.md#topic-032-the-alpha-proton-avalanche-cannot-reach-k--1-below-about-100-kev) (L173) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: X-ray trapping makes size matter but needs stellar densities](2026/2026-12-14.md#topic-032-x-ray-trapping-makes-size-matter-but-needs-stellar-densities) (L163) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: relativistic bremsstrahlung closes the thermal p-B11 margin](2026/2026-12-14.md#topic-032-relativistic-bremsstrahlung-closes-the-thermal-p-b11-margin) (L153) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: electron temperature below ion temperature in burning p-B11](2026/2026-12-14.md#topic-032-electron-temperature-below-ion-temperature-in-burning-p-b11) (L143) | research-core | explicit_stream_and_area |

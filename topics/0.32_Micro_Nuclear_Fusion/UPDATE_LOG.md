@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — Can alphas kick protons hard enough to start a p-B11 chain (avalanche)?
+ทำ: คำนวณจำนวน proton ที่ alpha เตะ (Rutherford) และโอกาสที่ proton แต่ละตัวจะ fusion ก่อนช้าลง ใน Code/03_Research/alpha_proton_avalanche.py และ Doc/NOTE_ALPHA_PROTON_AVALANCHE_2026-12-14.md; เพิ่มขอบเขตจากการอนุรักษ์พลังงานที่ใช้ได้กับการกระเจิงทุกแบบ
+ผล: ตัวคูณ k สูงสุดราว 1e-2 (ต้องการการเตะแรงกว่า Rutherford 90-3e5 เท่า); ต่อให้การกระเจิงแบบนิวเคลียร์แรงแค่ไหน พลังงานก็ไม่พอให้ k ถึง 1 ที่ plasma ต่ำกว่าราว 100 keV ซึ่งเป็นช่วงที่ bremsstrahlung ปิดไปแล้ว
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; ตรงกับ Belloni 2018, Putvinski 2019 [recall]
+ถัดไป: ไอออนที่ไม่เป็น Maxwellian ในเครื่องเล็ก (ลำไอออนชนกันเอง เช่น colliding beam หรือ IEC) เทียบพลังงานที่เสียไปกับการกระเจิงแบบ Coulomb
+
 ## 2026-12-14 — Can a p-B11 plasma trap its own X-rays, and what does trapping cost?
 ทำ: ใช้กฎของ Kirchhoff หาขนาดที่ plasma ดูดรังสี X ของตัวเองกลับ แล้วหาขนาดที่ fusion ชนะการแผ่รังสีจากผิว (blackbody) ใน Code/03_Research/xray_trapping_pb11.py และ Doc/NOTE_XRAY_TRAPPING_PB11_2026-12-14.md
 ผล: เมื่อขังรังสีได้ ขนาดเริ่มมีผล (ทรงกลมต้องหนาราว 1.8 เท่าของระยะดูดกลืนที่ 148 keV); แต่ที่ความหนาแน่นต่ำกว่า 1e35 m^-3 สนามรังสีเก็บพลังงานมากกว่าเชื้อเพลิง 10-1000 เท่า; ที่ 1.6e4 เท่าของแข็ง ต้องใช้ 9e13 J; พลังงานลดถึงระดับห้องแล็บที่ 2e5-2e6 g/cm³ ซึ่งอิเล็กตรอนเริ่ม degenerate และสูตรใช้ไม่ได้

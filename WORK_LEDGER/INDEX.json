@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1412,
+    "entries": 1413,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1156,
+      "research": 1157,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "fb96c3a428ecfc38840246951bc572ceb5815acc430a8fe6a5bcca9e5e91aeac",
-      "entries": 17
+      "sha256": "8cfbea05682df71bd5e7dab7693ff982ef117df86db3591ebe621e988a490185",
+      "entries": 18
     },
     {
       "path": "2026-08-14.md",
@@ -28751,9 +28751,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-x-ray-trapping-makes-size-matter-but-needs-stellar-densities",
       "start_line": 163,
-      "end_line": 171,
+      "end_line": 172,
       "title": "Topic 0.32: X-ray trapping makes size matter but needs stellar densities",
-      "entry_sha256": "4c3f0b7216d19b2a192180704c2f7bdbda03116b1b0ee6b73a990d8251926a59",
+      "entry_sha256": "e451692b4c469f01dd8dc796ed1e14e1a93cbc7b45cb27c7df0d7a4743a94edd",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-the-alpha-proton-avalanche-cannot-reach-k--1-below-about-100-kev",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-the-alpha-proton-avalanche-cannot-reach-k--1-below-about-100-kev",
+      "start_line": 173,
+      "end_line": 181,
+      "title": "Topic 0.32: the alpha-proton avalanche cannot reach k = 1 below about 100 keV",
+      "entry_sha256": "4e7ede75722040d03ad417c9bc2c678fc1e5f93fe3e66f2af0d7b99e20c86990",
       "stream": "research",
       "areas": [
         "research-core"
