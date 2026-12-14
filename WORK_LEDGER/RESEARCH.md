@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1088. Counts describe records, not accomplishments.
+Indexed entries: 1089. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Topic 0.4: field map Q14, high-Tc superconductivity and the O(2) chi](2026/2026-12-14.md#topic-04-field-map-q14-high-tc-superconductivity-and-the-o2-chi) (L135) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Research queue: Q11 and Q23 wait on the author](2026/2026-12-14.md#research-queue-q11-and-q23-wait-on-the-author) (L124) | research-standards | explicit_stream_and_area |
 | 2026-12-14 | [Research queue: rows Q10, Q12 and Q13 were already done](2026/2026-12-14.md#research-queue-rows-q10-q12-and-q13-were-already-done) (L113) | research-standards | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.11: question brief Q09, matter-space phase pilot](2026/2026-12-14.md#topic-011-question-brief-q09-matter-space-phase-pilot) (L102) | research-core | explicit_stream_and_area |

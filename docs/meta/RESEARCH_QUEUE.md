@@ -22,7 +22,7 @@ Playbooks: `field-map`, `question-brief`, `wave`, `formula-check`, `card-draft`,
 | Q11 | core SC2 | Supply chain: shares f_k for a real chain | wave | blocked: plant line paused by the author 2026-12-11 | SC2 frame done; links f2 (PF1) and f3 (field maps 2026-12-11) done; ledger 2026-12-11 says layer 3 reproduces the field at every link |
 | Q12 | core NP | Nucleon psi: NP3 (mu under route B) | wave | done | already done 2026-12-10: C_MU_ROUTE_B L1 (NP3); route-B cards T051, T052 drafted |
 | Q13 | core NP | NP1/NP2 with published sigma terms and Damour-Donoghue K_B | wave | done | already done 2026-12-10: NP1 and NP2 with SIGMA_TERMS_2015_2024 and Damour-Donoghue 2010 excerpts registered |
-| Q14 | 0.4 | Superconductivity: O(2) chi and high-Tc mechanism | field-map | todo |  |
+| Q14 | 0.4 | Superconductivity: O(2) chi and high-Tc mechanism | field-map | done | map: topics/0.4_Superconductivity_Superfluids/Doc/LITERATURE_MAP_HIGH_TC_2026-12-14.md; chi O(2) = Ginzburg-Landau, pairing mechanism not in the action |
 | Q15 | 0.5/0.16 | Nuclear binding, hadron mass, heavy nuclei: Lambda_QCD mass condition of Card v2 | field-map | todo |  |
 | Q16 | 0.6 | Electroweak: Weinberg angle, m_W, m_H from UET? | field-map | todo | depends on the gauge-sector decision |
 | Q17 | 0.7 | Neutrino masses and mixing | field-map | todo |  |

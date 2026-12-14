@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1343,
+    "entries": 1344,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1088,
+      "research": 1089,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "d6629f81a8359fef928e6d96291e3dad94206c537167425cad95880ba142fec4",
-      "entries": 12
+      "sha256": "979beeb681e7c150a6aa2fd5fc344d8663d5b573c397e2f8446c082ba061c525",
+      "entries": 13
     },
     {
       "path": "2026-08-14.md",
@@ -27361,12 +27361,32 @@
       "source": "2026/2026-12-14.md",
       "anchor": "research-queue-q11-and-q23-wait-on-the-author",
       "start_line": 124,
-      "end_line": 133,
+      "end_line": 134,
       "title": "Research queue: Q11 and Q23 wait on the author",
-      "entry_sha256": "4dca0946cb7e9e2c0ce0feef69216cd19268ce7603291646f1a3625fcc8f23ee",
+      "entry_sha256": "4a8789924bf22a220e9dc897c1e296a8256db67cd0853c5492ac2538dac35ed5",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-04-field-map-q14-high-tc-superconductivity-and-the-o2-chi",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-04-field-map-q14-high-tc-superconductivity-and-the-o2-chi",
+      "start_line": 135,
+      "end_line": 144,
+      "title": "Topic 0.4: field map Q14, high-Tc superconductivity and the O(2) chi",
+      "entry_sha256": "b6c3f93e076a676d516534ef154799953147c429d5997553893a2e04d4337763",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"
