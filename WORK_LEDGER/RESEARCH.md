@@ -6,10 +6,27 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1076. Counts describe records, not accomplishments.
+Indexed entries: 1093. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Topic 0.23: Q24 recheck of the stress tests against the December core changes](2026/2026-12-14.md#topic-023-q24-recheck-of-the-stress-tests-against-the-december-core-changes) (L179) | research-standards | explicit_stream_and_area |
+| 2026-12-14 | [Research queue: Q21 and Q22 already run, Q17 and Q19 wait on the author](2026/2026-12-14.md#research-queue-q21-and-q22-already-run-q17-and-q19-wait-on-the-author) (L168) | research-standards | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.8: question brief Q18, muon g-2 as a bound only](2026/2026-12-14.md#topic-08-question-brief-q18-muon-g-2-as-a-bound-only) (L157) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Topics 0.5, 0.6, 0.17: one brief for Q15, Q16 and Q20 under the SM-as-given decision](2026/2026-12-14.md#topics-05-06-017-one-brief-for-q15-q16-and-q20-under-the-sm-as-given-decision) (L146) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.4: field map Q14, high-Tc superconductivity and the O(2) chi](2026/2026-12-14.md#topic-04-field-map-q14-high-tc-superconductivity-and-the-o2-chi) (L135) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Research queue: Q11 and Q23 wait on the author](2026/2026-12-14.md#research-queue-q11-and-q23-wait-on-the-author) (L124) | research-standards | explicit_stream_and_area |
+| 2026-12-14 | [Research queue: rows Q10, Q12 and Q13 were already done](2026/2026-12-14.md#research-queue-rows-q10-q12-and-q13-were-already-done) (L113) | research-standards | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.11: question brief Q09, matter-space phase pilot](2026/2026-12-14.md#topic-011-question-brief-q09-matter-space-phase-pilot) (L102) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.9: question brief Q08, what NL1 can and cannot say about Bell correlations](2026/2026-12-14.md#topic-09-question-brief-q08-what-nl1-can-and-cannot-say-about-bell-correlations) (L91) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.24: question brief Q07, training energy paired with loss](2026/2026-12-14.md#topic-024-question-brief-q07-training-energy-paired-with-loss) (L80) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.25: field map Q06, R* outside biology (firms and cities)](2026/2026-12-14.md#topic-025-field-map-q06-r-outside-biology-firms-and-cities) (L69) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.14: question brief Q05, EQ1 distance and upkeep](2026/2026-12-14.md#topic-014-question-brief-q05-eq1-distance-and-upkeep) (L58) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.10: question brief Q04, AG1 decay exponent against Saffman decay](2026/2026-12-14.md#topic-010-question-brief-q04-ag1-decay-exponent-against-saffman-decay) (L47) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.2: question brief Q03, BH2 spin store against jet power and spin](2026/2026-12-14.md#topic-02-question-brief-q03-bh2-spin-store-against-jet-power-and-spin) (L36) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.3: question brief Q02, sign of a late-time UET correction](2026/2026-12-14.md#topic-03-question-brief-q02-sign-of-a-late-time-uet-correction) (L25) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.1: question brief Q01, psi as wave dark matter against the RAR](2026/2026-12-14.md#topic-01-question-brief-q01-psi-as-wave-dark-matter-against-the-rar) (L14) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Policy: autopilot, do not wait and review afterwards](2026/2026-12-14.md#policy-autopilot-do-not-wait-and-review-afterwards) (L3) | research-standards | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.26: brief T054 approved](2026/2026-12-11.md#topic-026-brief-t054-approved) (L300) | research-standards | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.26: brief T054, blind prediction of r from the 4 pi seed](2026/2026-12-11.md#topic-026-brief-t054-blind-prediction-of-r-from-the-4-pi-seed) (L289) | research-core | explicit_stream_and_area |
 | 2026-12-11 | [Topic 0.21: paused by the author](2026/2026-12-11.md#topic-021-paused-by-the-author) (L278) | research-core | explicit_stream_and_area |

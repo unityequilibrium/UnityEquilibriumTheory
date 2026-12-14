@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 104,
-    "entries": 1331,
+    "sources": 105,
+    "entries": 1348,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1076,
+      "research": 1093,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -537,6 +537,11 @@
       "path": "2026/2026-12-11.md",
       "sha256": "d3ccdd83b60fbfd98f25298ccb0f54c8d7e9c957cf5ef442fda9b0cda5a99d61",
       "entries": 30
+    },
+    {
+      "path": "2026/2026-12-14.md",
+      "sha256": "398d5b6715e6d2f820bd03d1597a8ce9719caf172406e4477393e55cb46abf9e",
+      "entries": 17
     },
     {
       "path": "2026-08-14.md",
@@ -27129,6 +27134,346 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-11",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#policy-autopilot-do-not-wait-and-review-afterwards",
+      "source": "2026/2026-12-14.md",
+      "anchor": "policy-autopilot-do-not-wait-and-review-afterwards",
+      "start_line": 3,
+      "end_line": 13,
+      "title": "Policy: autopilot, do not wait and review afterwards",
+      "entry_sha256": "2b8462d818eb5ddf63f65c7cdde7d1127d58a7d6f59afdead22c4488ad28ac27",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-01-question-brief-q01-psi-as-wave-dark-matter-against-the-rar",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-01-question-brief-q01-psi-as-wave-dark-matter-against-the-rar",
+      "start_line": 14,
+      "end_line": 24,
+      "title": "Topic 0.1: question brief Q01, psi as wave dark matter against the RAR",
+      "entry_sha256": "1026e9cd6570c4c3c5cda00413f343739de6cff2e3752f41a2cbcfbd24302f78",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-03-question-brief-q02-sign-of-a-late-time-uet-correction",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-03-question-brief-q02-sign-of-a-late-time-uet-correction",
+      "start_line": 25,
+      "end_line": 35,
+      "title": "Topic 0.3: question brief Q02, sign of a late-time UET correction",
+      "entry_sha256": "e9289503f3b9f3b4557dde764b83ea68e4b3ab2ab06615aa6c812ba96feda481",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-02-question-brief-q03-bh2-spin-store-against-jet-power-and-spin",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-02-question-brief-q03-bh2-spin-store-against-jet-power-and-spin",
+      "start_line": 36,
+      "end_line": 46,
+      "title": "Topic 0.2: question brief Q03, BH2 spin store against jet power and spin",
+      "entry_sha256": "20011cad0a50ecbe138835c8141b69dd689374ede5ef3a42a0f933762e322b61",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-010-question-brief-q04-ag1-decay-exponent-against-saffman-decay",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-010-question-brief-q04-ag1-decay-exponent-against-saffman-decay",
+      "start_line": 47,
+      "end_line": 57,
+      "title": "Topic 0.10: question brief Q04, AG1 decay exponent against Saffman decay",
+      "entry_sha256": "4789b9ad373d07cbd3ecb13f3e6d3e8a3f15b7891ed867c631a7c91e6b5ed603",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-014-question-brief-q05-eq1-distance-and-upkeep",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-014-question-brief-q05-eq1-distance-and-upkeep",
+      "start_line": 58,
+      "end_line": 68,
+      "title": "Topic 0.14: question brief Q05, EQ1 distance and upkeep",
+      "entry_sha256": "30d6fb547b269d8c0601db3b0c3caeefd5bbb399730a98035d96d904a77736d2",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-025-field-map-q06-r-outside-biology-firms-and-cities",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-025-field-map-q06-r-outside-biology-firms-and-cities",
+      "start_line": 69,
+      "end_line": 79,
+      "title": "Topic 0.25: field map Q06, R* outside biology (firms and cities)",
+      "entry_sha256": "bf5e4e7e8de99356202286013f3634868aab6b8c5c6f31dd9b401ab5a533d156",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-024-question-brief-q07-training-energy-paired-with-loss",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-024-question-brief-q07-training-energy-paired-with-loss",
+      "start_line": 80,
+      "end_line": 90,
+      "title": "Topic 0.24: question brief Q07, training energy paired with loss",
+      "entry_sha256": "26ceee50fbbf6b3df11b942992366dde079b8676dac511eab011b22d5dbd5f77",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-09-question-brief-q08-what-nl1-can-and-cannot-say-about-bell-correlations",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-09-question-brief-q08-what-nl1-can-and-cannot-say-about-bell-correlations",
+      "start_line": 91,
+      "end_line": 101,
+      "title": "Topic 0.9: question brief Q08, what NL1 can and cannot say about Bell correlations",
+      "entry_sha256": "e69e72f3c15bcf0147ed590bd90ca0634006b468eb05220ab4535f7089b5765f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-011-question-brief-q09-matter-space-phase-pilot",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-011-question-brief-q09-matter-space-phase-pilot",
+      "start_line": 102,
+      "end_line": 112,
+      "title": "Topic 0.11: question brief Q09, matter-space phase pilot",
+      "entry_sha256": "0020e4833bad0163b1dd6fe6ea872eaaa9f2f2fab9f35eb51cd7c8afeff854b6",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#research-queue-rows-q10-q12-and-q13-were-already-done",
+      "source": "2026/2026-12-14.md",
+      "anchor": "research-queue-rows-q10-q12-and-q13-were-already-done",
+      "start_line": 113,
+      "end_line": 123,
+      "title": "Research queue: rows Q10, Q12 and Q13 were already done",
+      "entry_sha256": "6700a7fb501ed0182a1acbd252bd9260e27fa739ac42aa937773cd2718322a57",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#research-queue-q11-and-q23-wait-on-the-author",
+      "source": "2026/2026-12-14.md",
+      "anchor": "research-queue-q11-and-q23-wait-on-the-author",
+      "start_line": 124,
+      "end_line": 134,
+      "title": "Research queue: Q11 and Q23 wait on the author",
+      "entry_sha256": "4a8789924bf22a220e9dc897c1e296a8256db67cd0853c5492ac2538dac35ed5",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-04-field-map-q14-high-tc-superconductivity-and-the-o2-chi",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-04-field-map-q14-high-tc-superconductivity-and-the-o2-chi",
+      "start_line": 135,
+      "end_line": 145,
+      "title": "Topic 0.4: field map Q14, high-Tc superconductivity and the O(2) chi",
+      "entry_sha256": "a7cdc4e6af3fbed2319e1987c06763e8462cb71a1e4e07f7e31a9a9ede25def0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topics-05-06-017-one-brief-for-q15-q16-and-q20-under-the-sm-as-given-decision",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topics-05-06-017-one-brief-for-q15-q16-and-q20-under-the-sm-as-given-decision",
+      "start_line": 146,
+      "end_line": 156,
+      "title": "Topics 0.5, 0.6, 0.17: one brief for Q15, Q16 and Q20 under the SM-as-given decision",
+      "entry_sha256": "912e55bebf162b817e47302f0b9080871baaaf57c77503b4d5aea40c917bddbe",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-08-question-brief-q18-muon-g-2-as-a-bound-only",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-08-question-brief-q18-muon-g-2-as-a-bound-only",
+      "start_line": 157,
+      "end_line": 167,
+      "title": "Topic 0.8: question brief Q18, muon g-2 as a bound only",
+      "entry_sha256": "6271a8127ba9cd8cde995db54171c0cb57db3f9a0b836e404f6954e4c8a914ce",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#research-queue-q21-and-q22-already-run-q17-and-q19-wait-on-the-author",
+      "source": "2026/2026-12-14.md",
+      "anchor": "research-queue-q21-and-q22-already-run-q17-and-q19-wait-on-the-author",
+      "start_line": 168,
+      "end_line": 178,
+      "title": "Research queue: Q21 and Q22 already run, Q17 and Q19 wait on the author",
+      "entry_sha256": "cfbd87f3d8fed597021a4703cb8b4ebd1478ad32bcd16503d0496743a66bd4cb",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-023-q24-recheck-of-the-stress-tests-against-the-december-core-changes",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-023-q24-recheck-of-the-stress-tests-against-the-december-core-changes",
+      "start_line": 179,
+      "end_line": 188,
+      "title": "Topic 0.23: Q24 recheck of the stress tests against the December core changes",
+      "entry_sha256": "916b963b53f11845488c05310cf033162862cf9d172c3666b1c23eb3ff4599a4",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
       "legacy_root_path": false
     },
     {
