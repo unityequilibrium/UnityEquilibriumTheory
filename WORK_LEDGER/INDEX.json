@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1415,
+    "entries": 1416,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1159,
+      "research": 1160,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "eb3f679a991af748d1b7963c95efa0718ea51208785162b8f09a8281a854fa77",
-      "entries": 20
+      "sha256": "ee380d3b3501b8001cb5d71f266c0a9980242b82e97cf79e5b4534f7db4e05eb",
+      "entries": 21
     },
     {
       "path": "2026-08-14.md",
@@ -28811,9 +28811,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-one-map-of-all-p-b11-routes-and-their-shortfalls",
       "start_line": 193,
-      "end_line": 201,
+      "end_line": 202,
       "title": "Topic 0.32: one map of all p-B11 routes and their shortfalls",
-      "entry_sha256": "3bee984a0f4f827e4e4eb15c9cae80b19b69356f647707f8a2c057074614d8a0",
+      "entry_sha256": "c79eb0dbfc8862664bf027c46546e39330e69d748504720c175cafdcec3015fe",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-electron-x-rays-cut-the-best-colliding-beam-p-b11-gain-to-078",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-electron-x-rays-cut-the-best-colliding-beam-p-b11-gain-to-078",
+      "start_line": 203,
+      "end_line": 211,
+      "title": "Topic 0.32: electron X-rays cut the best colliding-beam p-B11 gain to 0.78",
+      "entry_sha256": "33385bec6f949b195b8682f6c7c47155921ca89f9bc2d88c07a399762c9888a2",
       "stream": "research",
       "areas": [
         "research-core"

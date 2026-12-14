@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — Do the neutralising electrons' X-rays close the colliding-beam p-B11 route?
+ทำ: เพิ่มรังสี X แบบสัมพัทธภาพ (Xie 2024) ของอิเล็กตรอนเข้าไปในบัญชีพลังงานของ colliding beam ใน Code/03_Research/colliding_beam_electron_xrays.py และ Doc/NOTE_COLLIDING_BEAM_ELECTRON_XRAYS_2026-12-14.md
+ผล: ถ้าไม่นับรังสี X อิเล็กตรอน 300 keV จะให้ gain 1.50 แต่เมื่อนับแล้ว gain ดีที่สุดเหลือ 0.78 (E_cm 3 MeV, T_e 180 keV); ทางนี้ขาดเพิ่มจาก 1.14 เป็นราว 1.3 เท่า ทั้งที่ยังใช้ 1.2 b และไม่คิด cyclotron
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; ตรงกับ Rider 1995 [recall]
+ถัดไป: ตรวจ plasma ความร้อนด้วยรังสี cyclotron (ต้องเลือกสนามแม่เหล็กและขนาดเครื่อง จึงเป็นทางที่ขึ้นกับอุปกรณ์)
+
 ## 2026-12-14 — Which p-B11 route is nearest the line, and what closes each? (route map)
 ทำ: รวมทุกทางของ p-B11 ใน 0.32 (ทั้งเย็นและร้อน) เป็นตารางเดียว คำนวณตัวเลขหลักซ้ำจากสคริปต์ของแต่ละทาง ใน Code/03_Research/pb11_route_map.py และ Doc/SUMMARY_PB11_ROUTE_MAP_2026-12-14.md
 ผล: ทางที่ใกล้เส้นที่สุดคือ colliding beam (ขาด 1.14 เท่า) และ plasma ความร้อน (ขาด 1.19 เท่า) ซึ่งต้องมีอิเล็กตรอนร้อน 100 keV ขึ้นไปทั้งคู่; ทางที่เหมาะกับเครื่องเล็กขาด 10-4000 เท่า; อิเล็กตรอนเป็นตัวปิด 6 ใน 9 ทาง
