@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1429,
+    "entries": 1430,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1173,
+      "research": 1174,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "f0cbae3ca30dee6f070f1370050cfcd989fbf096362c7f7c98c9bd644189d8ee",
-      "entries": 34
+      "sha256": "6898cb05d0660059d7387db98e5e86da7f4ee1919cc479e2ec785675c4065bee",
+      "entries": 35
     },
     {
       "path": "2026-08-14.md",
@@ -29091,9 +29091,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-037-passive-cooling-balance-airflow-beats-emissivity",
       "start_line": 333,
-      "end_line": 341,
+      "end_line": 342,
       "title": "Topic 0.37: passive cooling balance; airflow beats emissivity",
-      "entry_sha256": "2232d765c400c862082a997c1f2d8e3b49d57ecd2073b2f89144bef8675b48eb",
+      "entry_sha256": "e6e6be91eebd12d40f4a0599cf9a96e800ba69dff0ac347d05f3c38dbf87176a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-037-limits-against-measured-records-and-series-summary",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-037-limits-against-measured-records-and-series-summary",
+      "start_line": 343,
+      "end_line": 351,
+      "title": "Topic 0.37: limits against measured records, and series summary",
+      "entry_sha256": "b83fbbbcdcb916c1bea2e65c6dedd5ed7bee1ab284bf02b522b7d048d2c48533",
       "stream": "research",
       "areas": [
         "research-core"
