@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1434,
+    "entries": 1435,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1178,
+      "research": 1179,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "33b9b2ad8e87f1852d64a474cfa80eff0b97c9ba1e348c3e9fb96b04b4509231",
-      "entries": 39
+      "sha256": "145b5923919343562bb803b493e5cffd4ad404fad7440d20c171f40649b3aa3b",
+      "entries": 40
     },
     {
       "path": "2026-08-14.md",
@@ -29191,9 +29191,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-033-strength-is-the-binding-constraint",
       "start_line": 383,
-      "end_line": 391,
+      "end_line": 392,
       "title": "Topic 0.33: strength is the binding constraint",
-      "entry_sha256": "a4662a069b17e2461149258bd5314327caccf11b0398a3f381cc6d7799d20966",
+      "entry_sha256": "7571663b153f9e82d93ef69a6fb7b6a1499db0ffd4796558355f98dfd1b63725",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-029-reef-cooling-against-tidal-flushing",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-029-reef-cooling-against-tidal-flushing",
+      "start_line": 393,
+      "end_line": 401,
+      "title": "Topic 0.29: reef cooling against tidal flushing",
+      "entry_sha256": "c30186a5f9ce5b76e09237a46c9b0e15be2623c6de7b21b050ceeb821248b309",
       "stream": "research",
       "areas": [
         "research-core"
