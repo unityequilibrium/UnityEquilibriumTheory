@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1081. Counts describe records, not accomplishments.
+Indexed entries: 1082. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Topic 0.14: question brief Q05, EQ1 distance and upkeep](2026/2026-12-14.md#topic-014-question-brief-q05-eq1-distance-and-upkeep) (L58) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.10: question brief Q04, AG1 decay exponent against Saffman decay](2026/2026-12-14.md#topic-010-question-brief-q04-ag1-decay-exponent-against-saffman-decay) (L47) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.2: question brief Q03, BH2 spin store against jet power and spin](2026/2026-12-14.md#topic-02-question-brief-q03-bh2-spin-store-against-jet-power-and-spin) (L36) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.3: question brief Q02, sign of a late-time UET correction](2026/2026-12-14.md#topic-03-question-brief-q02-sign-of-a-late-time-uet-correction) (L25) | research-core | explicit_stream_and_area |

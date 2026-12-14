@@ -13,7 +13,7 @@ Playbooks: `field-map`, `question-brief`, `wave`, `formula-check`, `card-draft`,
 | Q02 | 0.3 | Hubble tension: sign and size of the UET late-time correction against SH0ES - Planck | question-brief | done | brief: topics/0.3_Cosmology_Hubble_Tension/Doc/PROPOSAL_Q02_LATE_TIME_SIGN_2026-12-14.md; late-time route closed |
 | Q03 | 0.2 | Black holes: spin bookkeeping (BH2) against jet power - spin relation | question-brief | done | brief: topics/0.2_Black_Hole_Physics/Doc/PROPOSAL_Q03_JET_POWER_SPIN_2026-12-14.md; same P(a) as Blandford-Znajek |
 | Q04 | 0.10 | Turbulence: m = 3/2 + 1/s against Saffman decay data | question-brief | done | brief: topics/0.10_Fluid_Dynamics_Chaos/Doc/PROPOSAL_Q04_SAFFMAN_DECAY_2026-12-14.md; AG1 = Saffman/Loitsyansky |
-| Q05 | 0.14 | One equilibrium measure for many systems: distance vs maintenance cost (EQ1) | question-brief | todo | field map exists |
+| Q05 | 0.14 | One equilibrium measure for many systems: distance vs maintenance cost (EQ1) | question-brief | done | brief: topics/0.14_Complex_Systems/Doc/PROPOSAL_Q05_DISTANCE_AND_UPKEEP_2026-12-14.md; = housekeeping/excess split |
 | Q06 | 0.25 | R* = P/c outside biology (firms, cities): map the field first | field-map | todo | field map says animals already measured |
 | Q07 | 0.24 | AI as a resource-using system: energy per training run paired with loss | question-brief | todo | field map exists |
 | Q08 | 0.9 | Bell correlations: what NL1 can and cannot say | question-brief | todo | field map exists; author explanation pending |

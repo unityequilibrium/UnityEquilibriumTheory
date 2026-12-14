@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1336,
+    "entries": 1337,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1081,
+      "research": 1082,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "8547a328411157ea159aad42779d984558495c5cb4461cd00895ae8547a4f262",
-      "entries": 5
+      "sha256": "ad789a854bf20fc0b2bc92c7d8e5f93521181f2430682a1cd7623a9052237afd",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -27221,9 +27221,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-010-question-brief-q04-ag1-decay-exponent-against-saffman-decay",
       "start_line": 47,
-      "end_line": 56,
+      "end_line": 57,
       "title": "Topic 0.10: question brief Q04, AG1 decay exponent against Saffman decay",
-      "entry_sha256": "d577a7df869cffde4b545fcde387346b6f7a73ea5d60eead984b2a4ac30c6f72",
+      "entry_sha256": "4789b9ad373d07cbd3ecb13f3e6d3e8a3f15b7891ed867c631a7c91e6b5ed603",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-014-question-brief-q05-eq1-distance-and-upkeep",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-014-question-brief-q05-eq1-distance-and-upkeep",
+      "start_line": 58,
+      "end_line": 67,
+      "title": "Topic 0.14: question brief Q05, EQ1 distance and upkeep",
+      "entry_sha256": "10acee9ed2c90d7cc873f297f8a3f9c5ad3c70e9e2e3b418617f78a70a51f0f4",
       "stream": "research",
       "areas": [
         "research-core"
