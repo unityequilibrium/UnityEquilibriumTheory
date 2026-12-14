@@ -25,12 +25,12 @@ Playbooks: `field-map`, `question-brief`, `wave`, `formula-check`, `card-draft`,
 | Q14 | 0.4 | Superconductivity: O(2) chi and high-Tc mechanism | field-map | done | map: topics/0.4_Superconductivity_Superfluids/Doc/LITERATURE_MAP_HIGH_TC_2026-12-14.md; chi O(2) = Ginzburg-Landau, pairing mechanism not in the action |
 | Q15 | 0.5/0.16 | Nuclear binding, hadron mass, heavy nuclei: Lambda_QCD mass condition of Card v2 | field-map | done | brief: topics/0.17_Mass_Generation/Doc/PROPOSAL_Q15_Q16_Q20_SM_AS_GIVEN_2026-12-14.md; SM values are inputs under GS1 (C_GAUGE_SECTOR_AS_GIVEN) |
 | Q16 | 0.6 | Electroweak: Weinberg angle, m_W, m_H from UET? | field-map | done | brief: topics/0.17_Mass_Generation/Doc/PROPOSAL_Q15_Q16_Q20_SM_AS_GIVEN_2026-12-14.md; SM values are inputs under GS1 (C_GAUGE_SECTOR_AS_GIVEN) |
-| Q17 | 0.7 | Neutrino masses and mixing | field-map | todo |  |
+| Q17 | 0.7 | Neutrino masses and mixing | field-map | blocked: needs the owner | neutrino masses lie outside the SM taken as given (GS1); UET would need a new choice for the neutrino sector, see REVIEW_DIGEST waiting table |
 | Q18 | 0.8 | Muon g-2: use as a bound only (anomaly largely gone, 2025) | field-map | done | brief: topics/0.8_Muon_g2_Anomaly/Doc/PROPOSAL_Q18_G2_AS_BOUND_2026-12-14.md; g-2 is a bound only; Q31 added |
-| Q19 | 0.12 | Vacuum energy and Casimir: candidate C item 9 | field-map | todo |  |
+| Q19 | 0.12 | Vacuum energy and Casimir: candidate C item 9 | field-map | blocked: Lambda line closed by the author 2026-12-04 | Casimir is QED, which is SM as given under GS1; vacuum-energy part is the closed Lambda line (core/MAIN_LOGIC_DRAFT.md section 3 item 4) |
 | Q20 | 0.17 | Mass generation: masses as coupling ratios (Card v2) | field-map | done | brief: topics/0.17_Mass_Generation/Doc/PROPOSAL_Q15_Q16_Q20_SM_AS_GIVEN_2026-12-14.md; SM values are inputs under GS1 (C_GAUGE_SECTOR_AS_GIVEN) |
-| Q21 | 0.19 | Gravity and GR: where UET differs measurably (T001, T005, T031, T032) | field-map | todo |  |
-| Q22 | 0.20 | Atomic physics as a portal bound | field-map | todo |  |
+| Q21 | 0.19 | Gravity and GR: where UET differs measurably (T001, T005, T031, T032) | field-map | done | already run: T001 binary pulsar, T005 fifth force, T031 GP-B, T032 SB9 (results in docs/standard/results, L2) |
+| Q22 | 0.20 | Atomic physics as a portal bound | field-map | done | already run as route-B bounds: T052 (methanol mu) and T053 (clocks, L2), results in docs/standard/results |
 | Q23 | 0.21 | Yang-Mills mass gap | field-map | blocked: topic 0.21 paused by the author 2026-12-11 | ledger 2026-12-11 Topic 0.21 paused |
 | Q24 | 0.23 | Stress tests STRESS_01-14: rerun any that core changes touched | formula-check | todo |  |
 | Q25 | 0.26 | Cosmic dynamic frame: drag bound | question-brief | blocked: paused by owner (Lambda line) |  |

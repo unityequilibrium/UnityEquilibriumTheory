@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 105,
-    "entries": 1346,
+    "entries": 1347,
     "by_stream": {
       "book-history": 94,
       "operations": 160,
-      "research": 1091,
+      "research": 1092,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -540,8 +540,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "7ce7f7d3e68bd8127a86d5e7cb05606e58ed0eeb5bb27c7b2d0ded743d0360c2",
-      "entries": 15
+      "sha256": "1d20bfef7885d96af69e9f7045a3fffaf63d7ddcea705cd8c7d1288121f4e8cc",
+      "entries": 16
     },
     {
       "path": "2026-08-14.md",
@@ -27421,12 +27421,32 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-08-question-brief-q18-muon-g-2-as-a-bound-only",
       "start_line": 157,
-      "end_line": 166,
+      "end_line": 167,
       "title": "Topic 0.8: question brief Q18, muon g-2 as a bound only",
-      "entry_sha256": "03278d64756b983b433edadc25a6fc9e51a34e8cb3bac5ba0b5105120b84a914",
+      "entry_sha256": "6271a8127ba9cd8cde995db54171c0cb57db3f9a0b836e404f6954e4c8a914ce",
       "stream": "research",
       "areas": [
         "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#research-queue-q21-and-q22-already-run-q17-and-q19-wait-on-the-author",
+      "source": "2026/2026-12-14.md",
+      "anchor": "research-queue-q21-and-q22-already-run-q17-and-q19-wait-on-the-author",
+      "start_line": 168,
+      "end_line": 177,
+      "title": "Research queue: Q21 and Q22 already run, Q17 and Q19 wait on the author",
+      "entry_sha256": "3f2e5399c578914917a2fa4bd1ec4c70c319465aeff4517274d11f6cb45c11bb",
+      "stream": "research",
+      "areas": [
+        "research-standards"
       ],
       "related_streams": [
         "research"
