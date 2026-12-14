@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1410,
+    "entries": 1411,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1154,
+      "research": 1155,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "8a4abd0b426c0f3841f149a5d934a2da4521e9c0191749d84d79db9a3a2cbcb5",
-      "entries": 15
+      "sha256": "67c6f3a7d85a14cd2cb6e547bf960032337e397ab933e9ba8dd01ba2c00f80f5",
+      "entries": 16
     },
     {
       "path": "2026-08-14.md",
@@ -28711,9 +28711,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-electron-temperature-below-ion-temperature-in-burning-p-b11",
       "start_line": 143,
-      "end_line": 151,
+      "end_line": 152,
       "title": "Topic 0.32: electron temperature below ion temperature in burning p-B11",
-      "entry_sha256": "56d51f6e9204024754d0da5da068addefc69ffba070d74b6ac9711b7404d7569",
+      "entry_sha256": "b1389fc943fb2f3bc3692fd4f6d47ef64bd642dd4ebb468c5b768a4b95979c52",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-relativistic-bremsstrahlung-closes-the-thermal-p-b11-margin",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-relativistic-bremsstrahlung-closes-the-thermal-p-b11-margin",
+      "start_line": 153,
+      "end_line": 161,
+      "title": "Topic 0.32: relativistic bremsstrahlung closes the thermal p-B11 margin",
+      "entry_sha256": "1f7249fc827eaf2942be633fe8c57fb6452e3634f3aad7624d302e0ac7c2f884",
       "stream": "research",
       "areas": [
         "research-core"

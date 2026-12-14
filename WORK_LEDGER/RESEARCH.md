@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1154. Counts describe records, not accomplishments.
+Indexed entries: 1155. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Topic 0.32: relativistic bremsstrahlung closes the thermal p-B11 margin](2026/2026-12-14.md#topic-032-relativistic-bremsstrahlung-closes-the-thermal-p-b11-margin) (L153) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: electron temperature below ion temperature in burning p-B11](2026/2026-12-14.md#topic-032-electron-temperature-below-ion-temperature-in-burning-p-b11) (L143) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: bremsstrahlung against p-B11 fusion power](2026/2026-12-14.md#topic-032-bremsstrahlung-against-p-b11-fusion-power) (L133) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: proton beam gain in a hot boron target](2026/2026-12-14.md#topic-032-proton-beam-gain-in-a-hot-boron-target) (L123) | research-core | explicit_stream_and_area |

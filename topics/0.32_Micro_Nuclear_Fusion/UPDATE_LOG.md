@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — Does the p-B11 margin survive relativistic bremsstrahlung?
+ทำ: แทนสูตร bremsstrahlung แบบอิเล็กตรอนช้าด้วยสูตร Gaunt factor แบบสัมพัทธภาพ (e-i และ e-e) ของ Xie 2024 PPCF 66 125005 ใน Code/03_Research/relativistic_brems_pb11_margin.py และ Doc/NOTE_RELATIVISTIC_BREMS_PB11_MARGIN_2026-12-14.md
+ผล: ที่ T_e 170-280 keV รังสี X มากกว่าสูตรเดิม 1.9-2.6 เท่า ส่วนเกิน 1.3-1.45 หายไป; อัตราส่วนสูงสุดเหลือ 0.84 ที่ T_i ราว 270 keV; plasma p-B11 แบบความร้อนสมดุลจึงร้อนอยู่เองไม่ได้ไม่ว่าขนาดเท่าไร
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; ตรงกับข้อสรุปของวงการ (Rider 1995, Putvinski 2019) [recall]
+ถัดไป: ทางที่เหลือคือทางที่ไม่อยู่ในสมดุลความร้อน: ไอออนไม่เป็น Maxwellian, นำรังสี X กลับมาใช้, หรือ avalanche ของไอออนเร็ว
+
 ## 2026-12-14 — How much cooler than the ions can the electrons stay in burning p-B11?
 ทำ: แก้สมดุลพลังงานของอิเล็กตรอน (รับจากไอออนผ่านการชน + ส่วนแบ่งจาก alpha = รังสี X ที่เสียไป) ใน Code/03_Research/hot_ion_electron_balance.py และ Doc/NOTE_HOT_ION_ELECTRON_BALANCE_2026-12-14.md
 ผล: alpha ส่งพลังงานให้ไอออนมากกว่า 90 % อิเล็กตรอนจึงเย็นกว่าไอออนเองที่ 0.5-0.7 เท่า; ที่ T_i 272-500 keV อัตราส่วนกำลัง fusion ต่อรังสี X ขึ้นเป็น 1.3-1.45; อัตราส่วนนี้ยังไม่ขึ้นกับขนาด
