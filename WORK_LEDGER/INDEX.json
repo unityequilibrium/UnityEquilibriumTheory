@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1428,
+    "entries": 1429,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1172,
+      "research": 1173,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "bbea40ec8917aea8d4b9686fca7b903671f74dfb2f43f5e31fd542226a0a9222",
-      "entries": 33
+      "sha256": "f0cbae3ca30dee6f070f1370050cfcd989fbf096362c7f7c98c9bd644189d8ee",
+      "entries": 34
     },
     {
       "path": "2026-08-14.md",
@@ -29071,9 +29071,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-037-temperature-dependence-of-the-tandem-limits",
       "start_line": 323,
-      "end_line": 331,
+      "end_line": 332,
       "title": "Topic 0.37: temperature dependence of the tandem limits",
-      "entry_sha256": "d11cf8ca35edd66943b0d6ab8d2a7891a7cde8fd87fe2661b85902e5614df64b",
+      "entry_sha256": "2915951a3d4eda130eb113e9ffc1dbf655de862846a5e2434bea7a35dd18dd6f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-037-passive-cooling-balance-airflow-beats-emissivity",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-037-passive-cooling-balance-airflow-beats-emissivity",
+      "start_line": 333,
+      "end_line": 341,
+      "title": "Topic 0.37: passive cooling balance; airflow beats emissivity",
+      "entry_sha256": "2232d765c400c862082a997c1f2d8e3b49d57ecd2073b2f89144bef8675b48eb",
       "stream": "research",
       "areas": [
         "research-core"

@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1172. Counts describe records, not accomplishments.
+Indexed entries: 1173. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Topic 0.37: passive cooling balance; airflow beats emissivity](2026/2026-12-14.md#topic-037-passive-cooling-balance-airflow-beats-emissivity) (L333) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.37: temperature dependence of the tandem limits](2026/2026-12-14.md#topic-037-temperature-dependence-of-the-tandem-limits) (L323) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.37: three-layer limit and the concentration two layers need](2026/2026-12-14.md#topic-037-three-layer-limit-and-the-concentration-two-layers-need) (L313) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.37: two-layer tandem detailed-balance limit](2026/2026-12-14.md#topic-037-two-layer-tandem-detailed-balance-limit) (L303) | research-core | explicit_stream_and_area |
