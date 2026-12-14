@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 107,
-    "entries": 1405,
+    "entries": 1406,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1149,
+      "research": 1150,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,8 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "d7ac647067dbba07ec10eb1cae07d479f3ba8c4ba960e68da3bca0adf570f4fd",
-      "entries": 10
+      "sha256": "310b6f4a060052f9163e3c526e5c4eb3d50a46e8355ccc894abd615cbbf209f0",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -28611,9 +28611,29 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-beam-target-p-b11-energy-gain",
       "start_line": 93,
-      "end_line": 101,
+      "end_line": 102,
       "title": "Topic 0.32: beam-target p-B11 energy gain",
-      "entry_sha256": "9362be7138f8a6b84d8579752663f0dd745bedb58cdc408c0456f3904e4f7229",
+      "entry_sha256": "303d00d815f7426c077db22cea3f658b51b36315839ae078708b1949525faa0f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-032-summary-of-the-cold-p-b11-routes-for-the-author",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-032-summary-of-the-cold-p-b11-routes-for-the-author",
+      "start_line": 103,
+      "end_line": 111,
+      "title": "Topic 0.32: summary of the cold p-B11 routes for the author",
+      "entry_sha256": "0b7db248f529819420154f037f28817e130b088a9cf9eac0a9107cfeac434718",
       "stream": "research",
       "areas": [
         "research-core"

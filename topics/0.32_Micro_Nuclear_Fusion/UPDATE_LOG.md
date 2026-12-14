@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.32_Micro_Nuclear_Fusion
 
+## 2026-12-14 — Can p-B11 fusion run without a hot plasma? (summary of topic 0.32)
+ทำ: รวมบันทึก 0.32 ทั้งสี่ฉบับไว้ใน Doc/SUMMARY_COLD_PB11_ROUTES_2026-12-14.md สำหรับผู้เขียน
+ผล: เส้นทางแบบเย็นทั้งสามไม่ถึงจุดคุ้ม และแต่ละทางขาดเพราะสาเหตุที่รู้กันอยู่แล้ว: screening ในของแข็งได้ 0.8 keV แต่ต้องการ 9 keV; muon ทำได้มากสุด 83 ครั้งแต่ต้องได้ 691 ครั้ง; ยิงลำอนุภาคได้ gain แค่ ~1e-3; ส่วน UET ไม่ได้เพิ่มอะไรให้ตัวเลขเหล่านี้
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct
+ถัดไป: รอผู้เขียนตอบว่าเป้าหมายคือ "fusion ที่อุณหภูมิห้อง" หรือ "fusion ขนาดเล็กที่สะอาด" (ถ้าเป็นข้อหลัง อุปกรณ์ plasma ร้อนขนาดเล็กก็ยังเปิดอยู่)
+
 ## 2026-12-14 — Can a proton beam fired into solid boron make more fusion energy than the beam carries?
 ทำ: คำนวณ thick-target yield ของ proton ในโบรอน (ใช้ Bethe stopping และ S = 197 MeV b หรือ σ คงที่ 1.2 b) ใน Code/03_Research/beam_target_pb11_gain.py และ Doc/NOTE_BEAM_TARGET_PB11_GAIN_2026-12-14.md
 ผล: ที่พลังงาน 0.1-2 MeV proton หยุดภายใน 1-38 µm; ได้ yield 1e-5 ถึง 8e-4 ต่อ proton; gain ราว 1e-3 ทุกพลังงาน คือลำอนุภาคทำให้เป้าร้อนมากกว่าพลังงานที่ fusion คืนกลับมาราวพันเท่า
