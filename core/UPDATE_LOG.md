@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-15 Author decision: g_c = 0 exactly (no card, no calculation)
+- Owner chose "Exactly 0" in chat among three AI-offered readings (exactly 0 / small but nonzero / only through gravity). Recorded in AUTHOR_PROPOSITION.md section 4.
+- Consistent with 2026-11-17 (space structure is not a fifth force) and with route B (2026-12-10/11): route B gives where psi enters each mass; g_c = 0 gives s(psi) = 1, so no mass moves.
+- Consequence: every fifth-force and drifting-clock search reads zero at any precision (MICROSCOPE, Yb+, methanol). A fixed prediction, but the same as GR plus dark energy; not UET-distinct.
+- What can still separate UET from the field in layer 1: the sign of xi_c and m_psi. Theory Card unchanged (g_c stays a listed parameter; its value is the author's).
+
 ## 2026-12-13 Dark-matter line: updated summary and a correction (no card)
 - Correction: "T046 (CMB + BAO)" in the 2026-12-12/13 ledger was a brief only (topic 0.3, never drafted; T046 is the 0.2 spin-pair card), for massless psi; dark-matter psi has G_rec = G0, so CMB + BAO cannot test its xi_c sign.
 - Halos: xi_c kappa rho / m^2 <= 3e-19 for |xi_c| <~ 3 at 2e-20..1e-19 eV; blind to the sign.
