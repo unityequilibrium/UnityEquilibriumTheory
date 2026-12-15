@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1460,
+    "entries": 1461,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1204,
+      "research": 1205,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "fc2aa66187bb9b0dca41198f41e06115d22a74633a5766d6da984cb197bead95",
-      "entries": 25
+      "sha256": "30149a2ad212ad3a1fa49ec7fbd76d0d1e1fdbf0a67ee12d0034d125193f8cc3",
+      "entries": 26
     },
     {
       "path": "2026-08-14.md",
@@ -29716,9 +29716,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-036-ground-detached-growth-as-the-rival-to-orbit",
       "start_line": 243,
-      "end_line": 251,
+      "end_line": 252,
       "title": "Topic 0.36: ground detached growth as the rival to orbit",
-      "entry_sha256": "29767cd6730645ab7258ec1b24e6c851e003f8cd02a2aa89a076801ab0528c67",
+      "entry_sha256": "05d34649c54713cb29a25a6b870fa43618d468025aca5d69b45b2eb6921d40de",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-031-jupiter-flyby-against-the-solar-dive",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-031-jupiter-flyby-against-the-solar-dive",
+      "start_line": 253,
+      "end_line": 261,
+      "title": "Topic 0.31: Jupiter flyby against the solar dive",
+      "entry_sha256": "95511208cbb595fe0afbafbf938e16919ec7cfb6ce3e5fd21fe9e8f40c5497c2",
       "stream": "research",
       "areas": [
         "research-core"
