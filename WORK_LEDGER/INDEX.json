@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 107,
-    "entries": 1435,
+    "sources": 108,
+    "entries": 1436,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1179,
+      "research": 1180,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -552,6 +552,11 @@
       "path": "2026/2026-12-14.md",
       "sha256": "145b5923919343562bb803b493e5cffd4ad404fad7440d20c171f40649b3aa3b",
       "entries": 40
+    },
+    {
+      "path": "2026/2026-12-15.md",
+      "sha256": "108fa775162dae72034d03619d3e73da4e28b166e49f5f7f08e6499f8367273c",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -29224,6 +29229,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-029-shade-fraction-against-coral-light-needs",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-029-shade-fraction-against-coral-light-needs",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "Topic 0.29: shade fraction against coral light needs",
+      "entry_sha256": "4f6fcf85b36daa6ca381cbe75abb4127c1ff0904a36bfc8f5d8c81d283244bb3",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
       "legacy_root_path": false
     },
     {
