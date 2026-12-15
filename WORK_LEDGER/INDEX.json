@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1442,
+    "entries": 1443,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1186,
+      "research": 1187,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "e3948fa14bc241112bc559a70593eb88363cf53d66e5c661dc8c6524f0993ec0",
-      "entries": 7
+      "sha256": "3df3d5f621a94d8211924cbed1077c81f3ff5751ef1c6307d2d9e9f6d54e47de",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -29356,9 +29356,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-029-energy-per-kilogram-of-microplastic-filtered-from-the-open-ocean",
       "start_line": 63,
-      "end_line": 71,
+      "end_line": 72,
       "title": "Topic 0.29: energy per kilogram of microplastic filtered from the open ocean",
-      "entry_sha256": "58026f048097779cbb91bb64f88ec2361f8a6da8f9b446222cc709710b5a4588",
+      "entry_sha256": "cbecd4a6f90df4c26f7395fb72c32098fa2fb5886ca8d2797f2dc734e0897860",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-029-correction-upstream-microplastic-mass-is-not-much-higher",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-029-correction-upstream-microplastic-mass-is-not-much-higher",
+      "start_line": 73,
+      "end_line": 81,
+      "title": "Topic 0.29: correction, upstream microplastic mass is not much higher",
+      "entry_sha256": "2e3244ab4831d9245d4a44ed14e0c3900be98b8e85ef5d2d13b97ac1a64edd51",
       "stream": "research",
       "areas": [
         "research-core"
