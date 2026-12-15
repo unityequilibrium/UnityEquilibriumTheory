@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1467,
+    "entries": 1468,
     "by_stream": {
       "book-history": 94,
       "operations": 162,
-      "research": 1210,
+      "research": 1211,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "c432deb04f010025d857409c4816287194c76247d8e4254b0bd9ef1e1d18da0d",
-      "entries": 32
+      "sha256": "63df23bae31d4af4f0dc928e05ea02f71d8a136f75a3c8a8dc290f50b943ce75",
+      "entries": 33
     },
     {
       "path": "2026-08-14.md",
@@ -29856,12 +29856,32 @@
       "source": "2026/2026-12-15.md",
       "anchor": "review-sheet-brought-up-to-date",
       "start_line": 313,
-      "end_line": 321,
+      "end_line": 322,
       "title": "Review sheet brought up to date",
-      "entry_sha256": "181bd4eecc74b0d1e1cd97df9c1c96d397be4a40a06b4804b10ad206086a9e71",
+      "entry_sha256": "02a663e42d22c2956aebea794356d49137b5d26285800eeb78d8560fd73c07c6",
       "stream": "research",
       "areas": [
         "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#tier-b-pilot-topic-029-documents-completed-against-the-six-item-checklist",
+      "source": "2026/2026-12-15.md",
+      "anchor": "tier-b-pilot-topic-029-documents-completed-against-the-six-item-checklist",
+      "start_line": 323,
+      "end_line": 331,
+      "title": "Tier B pilot: topic 0.29 documents completed against the six-item checklist",
+      "entry_sha256": "5e6ec952fb68531894f2920d990b9a55b8129700c619c2e95bfa54a1567627fe",
+      "stream": "research",
+      "areas": [
+        "research-standards"
       ],
       "related_streams": [
         "research"

@@ -14,6 +14,15 @@ description: "Research module for Ocean Recovery within the Unity Equilibrium Th
 - Do not interpret proposal metrics as production readiness or theory-core evidence.
 - 2026-12-15 check against the physics: the ~12 degC cooling, the 1000 W/m^2 blue energy and the 99 % microplastic capture below are LEGACY_UNREVIEWED and are not supported. The budgets give about 1 K, 7-11 W/m^2 and filtering costs of 3-700x the plastic's energy. See `Doc/SUMMARY_OCEAN_RECOVERY_2026-12-15.md`.
 
+## Research questions
+
+Drafted by the AI on 2026-12-15 from this README's own "Problem & Solution" section. These are not the author's words, and the author may reword them.
+1. Can a passive, low-cost measure cool a reef zone enough to stay under the roughly 1 degC bleaching margin?
+2. How much electrical power per square metre can the salinity gradient of a river mouth give?
+3. Can microplastic be removed from the sea at an energy cost below the plastic's own energy, and where is the best place to intercept it?
+
+Current answers are in `Doc/SUMMARY_OCEAN_RECOVERY_2026-12-15.md`. The field's models behind them are in `Doc/FIELD_MAP.md`.
+
 
 <!-- 
 {
@@ -83,6 +92,8 @@ graph TB
 ---
 
 ## 📊 Test Results
+
+> LEGACY_UNREVIEWED (labelled 2026-12-15): the PASS marks below were typed into legacy code and never tested. The physics budgets do not support the 99 %, about 12 degC and 1,000 W/m² figures; see the summary.
 
 | Category | Test | Result | Status |
 | :--- | :--- | :--- | :--- |

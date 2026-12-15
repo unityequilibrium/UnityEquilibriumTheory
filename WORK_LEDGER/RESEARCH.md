@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1210. Counts describe records, not accomplishments.
+Indexed entries: 1211. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-15 | [Tier B pilot: topic 0.29 documents completed against the six-item checklist](2026/2026-12-15.md#tier-b-pilot-topic-029-documents-completed-against-the-six-item-checklist) (L323) | research-standards | explicit_stream_and_area |
 | 2026-12-15 | [Review sheet brought up to date](2026/2026-12-15.md#review-sheet-brought-up-to-date) (L313) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.37: legacy 0.35 %/yr degradation against field rates](2026/2026-12-15.md#topic-037-legacy-035-yr-degradation-against-field-rates) (L293) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.39: Carnot ceiling on waste-to-electricity](2026/2026-12-15.md#topic-039-carnot-ceiling-on-waste-to-electricity) (L283) | research-core | explicit_stream_and_area |
