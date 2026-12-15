@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1202. Counts describe records, not accomplishments.
+Indexed entries: 1203. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-15 | [Topic 0.36: microgravity melt convection against wall contact](2026/2026-12-15.md#topic-036-microgravity-melt-convection-against-wall-contact) (L233) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Review sheet for the applied-topic waves](2026/2026-12-15.md#review-sheet-for-the-applied-topic-waves) (L223) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.35: front temperature against blistering](2026/2026-12-15.md#topic-035-front-temperature-against-blistering) (L213) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.35: whole-trip wear of the front at 0.01 c](2026/2026-12-15.md#topic-035-whole-trip-wear-of-the-front-at-001-c) (L203) | research-core | explicit_stream_and_area |

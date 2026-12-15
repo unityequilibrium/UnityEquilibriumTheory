@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1458,
+    "entries": 1459,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1202,
+      "research": 1203,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "854fd50c6e6f668edaa3fe0d7eb67c9bc60297ef4b6609c66ba3fe96626bd2f4",
-      "entries": 23
+      "sha256": "8e6e48e50e1d1b7d228df49ec7009fa2094bc4d851dee9cd72be0f05b0793f80",
+      "entries": 24
     },
     {
       "path": "2026-08-14.md",
@@ -29676,9 +29676,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "review-sheet-for-the-applied-topic-waves",
       "start_line": 223,
-      "end_line": 231,
+      "end_line": 232,
       "title": "Review sheet for the applied-topic waves",
-      "entry_sha256": "f6e638e2917a9af5ce025a1ac198be0dc16964f5ea35437b5603544761a0d798",
+      "entry_sha256": "8f9ef3f57d4c75b143efa9dad29b71960645ac7f74dd11b7d92e2a00653f1449",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-036-microgravity-melt-convection-against-wall-contact",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-036-microgravity-melt-convection-against-wall-contact",
+      "start_line": 233,
+      "end_line": 241,
+      "title": "Topic 0.36: microgravity melt convection against wall contact",
+      "entry_sha256": "23eff79752e01aaf528e41cffd2da08a0c9e5858e5638371d565a34f2347b7b0",
       "stream": "research",
       "areas": [
         "research-core"
