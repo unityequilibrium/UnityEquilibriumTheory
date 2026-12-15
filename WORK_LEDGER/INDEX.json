@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1462,
+    "entries": 1463,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1206,
+      "research": 1207,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "1912044e738ce8892ed1d2eb115fd7123a117c41e4ce46b9140c63241fce4284",
-      "entries": 27
+      "sha256": "f7c5c05b78a43af98c8d1fbfa2dfee2ecf9547d41f82a5d8e10c71e6355433be",
+      "entries": 28
     },
     {
       "path": "2026-08-14.md",
@@ -29756,9 +29756,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-030-power-analysis-for-a-sound-on-plant-trial",
       "start_line": 263,
-      "end_line": 271,
+      "end_line": 272,
       "title": "Topic 0.30: power analysis for a sound-on-plant trial",
-      "entry_sha256": "785f396b93c58c5b189a999ab276ab17dfed9a6dccc6ca046307dc7fef501ddb",
+      "entry_sha256": "191b4b39351921e6f24654de5f049653354e610bdfcaf90f82c7c7940e0d365c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-039-canopy-needed-for-the-legacy-28-degc-urban-cooling",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-039-canopy-needed-for-the-legacy-28-degc-urban-cooling",
+      "start_line": 273,
+      "end_line": 281,
+      "title": "Topic 0.39: canopy needed for the legacy 2.8 degC urban cooling",
+      "entry_sha256": "c212d6e5c69ed8405b67ad700381e763efe508d5443013667602cea4f8c43657",
       "stream": "research",
       "areas": [
         "research-core"
