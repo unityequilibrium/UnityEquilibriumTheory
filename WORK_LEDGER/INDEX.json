@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1437,
+    "entries": 1438,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1181,
+      "research": 1182,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "e1b9c4a2eb033d36fab8cfbcc26320120a91e9a5669280e376c07e129349090a",
-      "entries": 2
+      "sha256": "30bbdfb791f46fe5d990bd58dddd854c48a2c63812c9d0acb36db168ada414e6",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -29256,9 +29256,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-029-shade-cloth-heat-path-reflective-against-dark",
       "start_line": 13,
-      "end_line": 21,
+      "end_line": 22,
       "title": "Topic 0.29: shade cloth heat path, reflective against dark",
-      "entry_sha256": "937a4c4e537b4580ed4543c5b5a03ab86eedf068b6e270437a21b6ac80d500f3",
+      "entry_sha256": "b373872aba190caa6b92df38fed75ccaeba6f434da26c33fb169d00a3bcba58e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-029-evaporation-penalty-of-a-shade-cover",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-029-evaporation-penalty-of-a-shade-cover",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "Topic 0.29: evaporation penalty of a shade cover",
+      "entry_sha256": "326d276c9993e5dadd5e65e10330e2e73ec4c20e0f85ab694f4af878c88b1930",
       "stream": "research",
       "areas": [
         "research-core"
