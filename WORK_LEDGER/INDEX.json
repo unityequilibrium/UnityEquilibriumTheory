@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1457,
+    "entries": 1458,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1201,
+      "research": 1202,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "4bb5fe4947334edb1bd53bba0a1f3f5d66b7e04c89b9d342f6f74157089bb7cc",
-      "entries": 22
+      "sha256": "854fd50c6e6f668edaa3fe0d7eb67c9bc60297ef4b6609c66ba3fe96626bd2f4",
+      "entries": 23
     },
     {
       "path": "2026-08-14.md",
@@ -29656,9 +29656,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-035-front-temperature-against-blistering",
       "start_line": 213,
-      "end_line": 221,
+      "end_line": 222,
       "title": "Topic 0.35: front temperature against blistering",
-      "entry_sha256": "750efcd647192caca52cebdf545bef091f9c3a2ebf6224d7bca9cd28d7274c63",
+      "entry_sha256": "00d8f34e7aac7161445a54c6a5efc4b205763d6b3d033326ac1cd32ea39fa87d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#review-sheet-for-the-applied-topic-waves",
+      "source": "2026/2026-12-15.md",
+      "anchor": "review-sheet-for-the-applied-topic-waves",
+      "start_line": 223,
+      "end_line": 231,
+      "title": "Review sheet for the applied-topic waves",
+      "entry_sha256": "f6e638e2917a9af5ce025a1ac198be0dc16964f5ea35437b5603544761a0d798",
       "stream": "research",
       "areas": [
         "research-core"
