@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1449,
+    "entries": 1450,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1193,
+      "research": 1194,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "44b21d8371cfa99d595194d73f91ed69aef8fbb8492ec52a6b4eff93c5573ed8",
-      "entries": 14
+      "sha256": "4241f32776c3e5d7f17c83d175785d5600131ccf2f2e205edafba57640b8cd0b",
+      "entries": 15
     },
     {
       "path": "2026-08-14.md",
@@ -29496,9 +29496,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-039-living-columns-with-established-tree-mortality",
       "start_line": 133,
-      "end_line": 141,
+      "end_line": 142,
       "title": "Topic 0.39: living columns with established-tree mortality",
-      "entry_sha256": "844a33fb46ba5882ad84adb4b29d4cadc65fec28d7ec7d186cc1233e0d0ee9d7",
+      "entry_sha256": "fd649fc61a364cfabe686aa25829e6872854139a79b6ae6078c896ce8b29a947",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-039-common-cause-deaths-and-species-diversity",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-039-common-cause-deaths-and-species-diversity",
+      "start_line": 143,
+      "end_line": 151,
+      "title": "Topic 0.39: common-cause deaths and species diversity",
+      "entry_sha256": "04e5bfa39dc2a541533acfb06c1c97519c6f883e3679d616e1aba3e78914a25d",
       "stream": "research",
       "areas": [
         "research-core"
