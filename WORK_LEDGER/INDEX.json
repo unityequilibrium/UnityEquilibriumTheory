@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1452,
+    "entries": 1453,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1196,
+      "research": 1197,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "806ca7bf5dbeaed7303da2c307f1d1b1e7778f4291cbdae9fe3564c583927514",
-      "entries": 17
+      "sha256": "1472d562206d074caf781ad395d693743f84f5c44a75d88df6d362e134e03aa2",
+      "entries": 18
     },
     {
       "path": "2026-08-14.md",
@@ -29556,9 +29556,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-031-solar-dive-budget-from-earth-jupiter-and-pluto",
       "start_line": 163,
-      "end_line": 171,
+      "end_line": 172,
       "title": "Topic 0.31: solar dive budget from Earth, Jupiter and Pluto",
-      "entry_sha256": "2832deb7150f78b86705876635e99e8c10d8fac3b08dfd8527b57c85f4957350",
+      "entry_sha256": "2e213075cd4224e55a3a3e34f38fcb79c96a52504653bbbfc81874d0ec4c79e1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-034-atom-by-atom-building-time-with-a-scanning-probe",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-034-atom-by-atom-building-time-with-a-scanning-probe",
+      "start_line": 173,
+      "end_line": 181,
+      "title": "Topic 0.34: atom-by-atom building time with a scanning probe",
+      "entry_sha256": "a1bf7563c1dcbfbaf32ea1d9fd33fcaad6ac5645d7c471f59926b52dbbc0c4b8",
       "stream": "research",
       "areas": [
         "research-core"
