@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1459,
+    "entries": 1460,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1203,
+      "research": 1204,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "8e6e48e50e1d1b7d228df49ec7009fa2094bc4d851dee9cd72be0f05b0793f80",
-      "entries": 24
+      "sha256": "fc2aa66187bb9b0dca41198f41e06115d22a74633a5766d6da984cb197bead95",
+      "entries": 25
     },
     {
       "path": "2026-08-14.md",
@@ -29696,9 +29696,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-036-microgravity-melt-convection-against-wall-contact",
       "start_line": 233,
-      "end_line": 241,
+      "end_line": 242,
       "title": "Topic 0.36: microgravity melt convection against wall contact",
-      "entry_sha256": "23eff79752e01aaf528e41cffd2da08a0c9e5858e5638371d565a34f2347b7b0",
+      "entry_sha256": "e9f52568f6f2ca0121e52fd21583e951b5ec0d594d72131b0f1496697c977aab",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-036-ground-detached-growth-as-the-rival-to-orbit",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-036-ground-detached-growth-as-the-rival-to-orbit",
+      "start_line": 243,
+      "end_line": 251,
+      "title": "Topic 0.36: ground detached growth as the rival to orbit",
+      "entry_sha256": "29767cd6730645ab7258ec1b24e6c851e003f8cd02a2aa89a076801ab0528c67",
       "stream": "research",
       "areas": [
         "research-core"
