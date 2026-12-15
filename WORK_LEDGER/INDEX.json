@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1445,
+    "entries": 1446,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1189,
+      "research": 1190,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "0e4e4148153959aed7da4059902a5538e733e436d93166118d426cd11fe4cf6b",
-      "entries": 10
+      "sha256": "30201168ce51d9320a1da96535222769b8408c42d506b1f8996a73753f3e0f6a",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -29416,9 +29416,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-029-topic-summary",
       "start_line": 93,
-      "end_line": 101,
+      "end_line": 102,
       "title": "Topic 0.29: topic summary",
-      "entry_sha256": "8645846e37764ff26c0573d7f1af2969e38f0cacfed606e787a568a27b4d0bfb",
+      "entry_sha256": "43f27fc3f9d0c55601a01493216087eb7d06937be85487040b55fe39c58b2667",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-030-sound-is-a-trigger-not-a-fuel",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-030-sound-is-a-trigger-not-a-fuel",
+      "start_line": 103,
+      "end_line": 111,
+      "title": "Topic 0.30: sound is a trigger, not a fuel",
+      "entry_sha256": "04deba25ecf00dcb1f1a87b10036308743701055b30f80ccf7d0a62914a88cfe",
       "stream": "research",
       "areas": [
         "research-core"
