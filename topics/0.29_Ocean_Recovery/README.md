@@ -12,6 +12,7 @@ description: "Research module for Ocean Recovery within the Unity Equilibrium Th
 - This README is an exploratory overview; internal simulation outputs are not external validation.
 - The control files are `FORMULA_AUDIT.md`, `LIMITATIONS.md`, `VERIFICATION_SPEC.md`, `Data/DATA_MANIFEST.md`, `Result/artifacts/`, and `UPDATE_LOG.md`.
 - Do not interpret proposal metrics as production readiness or theory-core evidence.
+- 2026-12-15 check against the physics: the ~12 degC cooling, the 1000 W/m^2 blue energy and the 99 % microplastic capture below are LEGACY_UNREVIEWED and are not supported. The budgets give about 1 K, 7-11 W/m^2 and filtering costs of 3-700x the plastic's energy. See `Doc/SUMMARY_OCEAN_RECOVERY_2026-12-15.md`.
 
 
 <!-- 

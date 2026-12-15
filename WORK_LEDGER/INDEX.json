@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1444,
+    "entries": 1445,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1188,
+      "research": 1189,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "6f07b436e9e3d6e7969a15e18fecff39a16b600e677f8bb2ee24721245cdba97",
-      "entries": 9
+      "sha256": "0e4e4148153959aed7da4059902a5538e733e436d93166118d426cd11fe4cf6b",
+      "entries": 10
     },
     {
       "path": "2026-08-14.md",
@@ -29396,9 +29396,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-029-river-booms-before-fragmentation",
       "start_line": 83,
-      "end_line": 91,
+      "end_line": 92,
       "title": "Topic 0.29: river booms before fragmentation",
-      "entry_sha256": "df46717e8eb49cc0215588bb4d5f9b5c9cde8a8d2049c8d423d554130c6a4ebc",
+      "entry_sha256": "2d79182e22df7511f3cc39bead1dc954245343cf35eec336b1668877dd186447",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-029-topic-summary",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-029-topic-summary",
+      "start_line": 93,
+      "end_line": 101,
+      "title": "Topic 0.29: topic summary",
+      "entry_sha256": "8645846e37764ff26c0573d7f1af2969e38f0cacfed606e787a568a27b4d0bfb",
       "stream": "research",
       "areas": [
         "research-core"
