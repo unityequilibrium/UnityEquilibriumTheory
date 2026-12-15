@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1447,
+    "entries": 1448,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1191,
+      "research": 1192,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "a4d224a313d644ddfea87a52f77c06f5616a5cce178a2a0d28a61345becb4d2f",
-      "entries": 12
+      "sha256": "c54ee2f0f8abd3fb5fc3175ede8ec0696cd483b33d690d000c730f76043607bd",
+      "entries": 13
     },
     {
       "path": "2026-08-14.md",
@@ -29456,9 +29456,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-038-measured-tun-survival-against-1500-k",
       "start_line": 113,
-      "end_line": 121,
+      "end_line": 122,
       "title": "Topic 0.38: measured tun survival against 1500 K",
-      "entry_sha256": "d02db1665929e5391dd23acdabd679d087c260f80e0e118da9dc20d7e2565d8d",
+      "entry_sha256": "a984de9ab6d91998022e3193d6d8adae43d7606c0ce4badf67add16ac81cc7e8",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-039-living-columns-against-tree-mortality",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-039-living-columns-against-tree-mortality",
+      "start_line": 123,
+      "end_line": 131,
+      "title": "Topic 0.39: living columns against tree mortality",
+      "entry_sha256": "c1ae6a66174d085a657899f39cb18a83ed5b5f4c049973bd0baf3bdd563c92d8",
       "stream": "research",
       "areas": [
         "research-core"
