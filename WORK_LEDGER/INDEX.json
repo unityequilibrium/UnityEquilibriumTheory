@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1443,
+    "entries": 1444,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1187,
+      "research": 1188,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "3df3d5f621a94d8211924cbed1077c81f3ff5751ef1c6307d2d9e9f6d54e47de",
-      "entries": 8
+      "sha256": "6f07b436e9e3d6e7969a15e18fecff39a16b600e677f8bb2ee24721245cdba97",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -29376,9 +29376,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-029-correction-upstream-microplastic-mass-is-not-much-higher",
       "start_line": 73,
-      "end_line": 81,
+      "end_line": 82,
       "title": "Topic 0.29: correction, upstream microplastic mass is not much higher",
-      "entry_sha256": "2e3244ab4831d9245d4a44ed14e0c3900be98b8e85ef5d2d13b97ac1a64edd51",
+      "entry_sha256": "1d0dc2691cf68fc4e5f4eb7d90e7abbc8d2bb6b5b7cbb9917a8a29db7f65d729",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-029-river-booms-before-fragmentation",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-029-river-booms-before-fragmentation",
+      "start_line": 83,
+      "end_line": 91,
+      "title": "Topic 0.29: river booms before fragmentation",
+      "entry_sha256": "df46717e8eb49cc0215588bb4d5f9b5c9cde8a8d2049c8d423d554130c6a4ebc",
       "stream": "research",
       "areas": [
         "research-core"
