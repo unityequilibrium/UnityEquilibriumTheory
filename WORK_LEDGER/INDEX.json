@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1448,
+    "entries": 1449,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1192,
+      "research": 1193,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "c54ee2f0f8abd3fb5fc3175ede8ec0696cd483b33d690d000c730f76043607bd",
-      "entries": 13
+      "sha256": "44b21d8371cfa99d595194d73f91ed69aef8fbb8492ec52a6b4eff93c5573ed8",
+      "entries": 14
     },
     {
       "path": "2026-08-14.md",
@@ -29476,9 +29476,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-039-living-columns-against-tree-mortality",
       "start_line": 123,
-      "end_line": 131,
+      "end_line": 132,
       "title": "Topic 0.39: living columns against tree mortality",
-      "entry_sha256": "c1ae6a66174d085a657899f39cb18a83ed5b5f4c049973bd0baf3bdd563c92d8",
+      "entry_sha256": "72c9eadb3e5e5a4edeea189c7711c67896953190db2664a9ced8e55628484bc7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-039-living-columns-with-established-tree-mortality",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-039-living-columns-with-established-tree-mortality",
+      "start_line": 133,
+      "end_line": 141,
+      "title": "Topic 0.39: living columns with established-tree mortality",
+      "entry_sha256": "844a33fb46ba5882ad84adb4b29d4cadc65fec28d7ec7d186cc1233e0d0ee9d7",
       "stream": "research",
       "areas": [
         "research-core"
