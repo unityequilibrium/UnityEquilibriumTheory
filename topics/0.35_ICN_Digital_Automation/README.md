@@ -12,6 +12,16 @@ description: "Research module for ICN Digital Automation within the Unity Equili
 - This README is an exploratory overview; internal simulation outputs are not external validation.
 - The control files are `FORMULA_AUDIT.md`, `LIMITATIONS.md`, `VERIFICATION_SPEC.md`, `Data/DATA_MANIFEST.md`, `Result/artifacts/`, and `UPDATE_LOG.md`.
 - Do not interpret proposal metrics as production readiness or theory-core evidence.
+- 2026-12-15 check against the physics: the 3.1 ms latency, 5-15 ms control loop and 97.2 % optimisation yield in `Data/05_Simulation/empirical_automation_profile.json` are LEGACY_UNREVIEWED. Their answers are in the notes under `Doc/`.
+
+## Research questions
+
+Drafted by the AI on 2026-12-15 from this README and the topic's research waves. These are not the author's words, and the author may reword them.
+1. Can a controller with a 5-15 ms loop steer a craft across interplanetary distances?
+2. What does interstellar and interplanetary dust do to a craft at 0.01 c, and how must its front be built?
+3. What wears out or fails at the front over a whole trip to alpha Centauri?
+
+The field's models behind the answers are in `Doc/FIELD_MAP.md`.
 
 
 <!-- 

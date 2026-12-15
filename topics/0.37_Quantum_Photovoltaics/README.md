@@ -12,6 +12,16 @@ description: "Research module for Quantum Photovoltaics Solar Paint within the U
 - This README is an exploratory overview; internal simulation outputs are not external validation.
 - The control files are `FORMULA_AUDIT.md`, `LIMITATIONS.md`, `VERIFICATION_SPEC.md`, `Data/DATA_MANIFEST.md`, `Result/artifacts/`, and `UPDATE_LOG.md`.
 - Do not interpret proposal metrics as production readiness or theory-core evidence.
+- 2026-12-15 check against the physics: the 45-48 % one-layer paint, 29.8 % efficiency and 0.35 %/yr "UV degradation" in `Data/05_Simulation/empirical_solar_profile.json` are LEGACY_UNREVIEWED. Their answers are in the notes under `Doc/`.
+
+## Research questions
+
+Drafted by the AI on 2026-12-15 from this README and the topic's research waves. These are not the author's words, and the author may reword them.
+1. Can a single-layer photovoltaic paint reach the legacy 45-48 %, and what do one, two or three layers allow?
+2. How much do temperature and cooling change the real output?
+3. How close do record cells come to their limits, and how fast do modules degrade in the field?
+
+The field's models behind the answers are in `Doc/FIELD_MAP.md`.
 
 
 <!-- 

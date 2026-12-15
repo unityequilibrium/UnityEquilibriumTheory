@@ -6,6 +6,16 @@
 - This README is an exploratory overview; internal simulation outputs are not external validation.
 - The control files are `FORMULA_AUDIT.md`, `LIMITATIONS.md`, `VERIFICATION_SPEC.md`, `Data/DATA_MANIFEST.md`, `Result/artifacts/`, and `UPDATE_LOG.md`.
 - Do not interpret proposal metrics as production readiness or theory-core evidence.
+- 2026-12-15 check against the physics: the 2.8 degC urban cooling and 68 % waste-to-energy conversion in `Data/05_Simulation/empirical_city_profile.json` are LEGACY_UNREVIEWED. Their answers are in the notes under `Doc/`.
+
+## Research questions
+
+Drafted by the AI on 2026-12-15 from this README and the topic's research waves. These are not the author's words, and the author may reword them.
+1. Can living trees serve as the columns of a house, and how reliably over decades?
+2. Can urban greenery cool a city by the legacy 2.8 degC?
+3. Can city waste be turned into electricity at the legacy 68 %?
+
+The field's models behind the answers are in `Doc/FIELD_MAP.md`.
 
 
 ## Purpose
