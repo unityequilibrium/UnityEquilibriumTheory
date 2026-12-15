@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1463,
+    "entries": 1464,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1207,
+      "research": 1208,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "f7c5c05b78a43af98c8d1fbfa2dfee2ecf9547d41f82a5d8e10c71e6355433be",
-      "entries": 28
+      "sha256": "fecba272405854d77ab09c75ddd6384dbce4c034a2162e75b1a29f70abeb0c7c",
+      "entries": 29
     },
     {
       "path": "2026-08-14.md",
@@ -29776,9 +29776,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-039-canopy-needed-for-the-legacy-28-degc-urban-cooling",
       "start_line": 273,
-      "end_line": 281,
+      "end_line": 282,
       "title": "Topic 0.39: canopy needed for the legacy 2.8 degC urban cooling",
-      "entry_sha256": "c212d6e5c69ed8405b67ad700381e763efe508d5443013667602cea4f8c43657",
+      "entry_sha256": "d60b2dbb4a5184e05325f32d81ce29785ff8140b84f95de979773d3eb4755e28",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-039-carnot-ceiling-on-waste-to-electricity",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-039-carnot-ceiling-on-waste-to-electricity",
+      "start_line": 283,
+      "end_line": 291,
+      "title": "Topic 0.39: Carnot ceiling on waste-to-electricity",
+      "entry_sha256": "a7ea65a76f322f85fe8028e931f0e3b19620e1a3c5b305d3e80e2362746ce502",
       "stream": "research",
       "areas": [
         "research-core"

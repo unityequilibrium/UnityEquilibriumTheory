@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1207. Counts describe records, not accomplishments.
+Indexed entries: 1208. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-15 | [Topic 0.39: Carnot ceiling on waste-to-electricity](2026/2026-12-15.md#topic-039-carnot-ceiling-on-waste-to-electricity) (L283) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.39: canopy needed for the legacy 2.8 degC urban cooling](2026/2026-12-15.md#topic-039-canopy-needed-for-the-legacy-28-degc-urban-cooling) (L273) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.30: power analysis for a sound-on-plant trial](2026/2026-12-15.md#topic-030-power-analysis-for-a-sound-on-plant-trial) (L263) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.31: Jupiter flyby against the solar dive](2026/2026-12-15.md#topic-031-jupiter-flyby-against-the-solar-dive) (L253) | research-core | explicit_stream_and_area |
