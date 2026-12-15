@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1205. Counts describe records, not accomplishments.
+Indexed entries: 1206. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-15 | [Topic 0.30: power analysis for a sound-on-plant trial](2026/2026-12-15.md#topic-030-power-analysis-for-a-sound-on-plant-trial) (L263) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.31: Jupiter flyby against the solar dive](2026/2026-12-15.md#topic-031-jupiter-flyby-against-the-solar-dive) (L253) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.36: ground detached growth as the rival to orbit](2026/2026-12-15.md#topic-036-ground-detached-growth-as-the-rival-to-orbit) (L243) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.36: microgravity melt convection against wall contact](2026/2026-12-15.md#topic-036-microgravity-melt-convection-against-wall-contact) (L233) | research-core | explicit_stream_and_area |
