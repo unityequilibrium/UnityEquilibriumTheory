@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1451,
+    "entries": 1452,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1195,
+      "research": 1196,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "e2a32414ac12483f6b23c8e0d26f6f80fd3193063c76df733c0b6ec09c777581",
-      "entries": 16
+      "sha256": "806ca7bf5dbeaed7303da2c307f1d1b1e7778f4291cbdae9fe3564c583927514",
+      "entries": 17
     },
     {
       "path": "2026-08-14.md",
@@ -29536,9 +29536,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-031-perihelion-heat-shield-limit-for-the-oberth-burn",
       "start_line": 153,
-      "end_line": 161,
+      "end_line": 162,
       "title": "Topic 0.31: perihelion heat-shield limit for the Oberth burn",
-      "entry_sha256": "bbd868c23c5f6784a43c123a0760dcec291008ec2a728fa82d31a1158a49c776",
+      "entry_sha256": "6b5a77695c16d057bed88aa643a529d5543256e80a8415399d557aff74bc11ad",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-031-solar-dive-budget-from-earth-jupiter-and-pluto",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-031-solar-dive-budget-from-earth-jupiter-and-pluto",
+      "start_line": 163,
+      "end_line": 171,
+      "title": "Topic 0.31: solar dive budget from Earth, Jupiter and Pluto",
+      "entry_sha256": "2832deb7150f78b86705876635e99e8c10d8fac3b08dfd8527b57c85f4957350",
       "stream": "research",
       "areas": [
         "research-core"
