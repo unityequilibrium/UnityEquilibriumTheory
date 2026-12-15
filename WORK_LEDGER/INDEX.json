@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1470,
+    "entries": 1471,
     "by_stream": {
       "book-history": 94,
       "operations": 162,
-      "research": 1213,
+      "research": 1214,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "424db8ff33bc7cb7822244e282bc48ce11126d6c6c151b88f0acc64d1b63cb32",
-      "entries": 35
+      "sha256": "d8ce413daaca2bf17b56d7a4353a6dc1e09cabf9ea94e67cb24fec5ac1d577cb",
+      "entries": 36
     },
     {
       "path": "2026-08-14.md",
@@ -29916,9 +29916,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "tier-b-rollout-part-2-topics-035-036-037-038-and-039",
       "start_line": 343,
-      "end_line": 351,
+      "end_line": 352,
       "title": "Tier B rollout, part 2: topics 0.35, 0.36, 0.37, 0.38 and 0.39",
-      "entry_sha256": "b11e4f7d47bb44d823e2f8274e8630e484384d94ccf5327ca216481e42686682",
+      "entry_sha256": "e66dac6d936412582e079750acd7a5631707145e62fcee986cef72d59014d9d8",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#tier-b-set-for-eleven-applied-topics-owner-decision-on-the-old-tier-d-rule",
+      "source": "2026/2026-12-15.md",
+      "anchor": "tier-b-set-for-eleven-applied-topics-owner-decision-on-the-old-tier-d-rule",
+      "start_line": 353,
+      "end_line": 361,
+      "title": "Tier B set for eleven applied topics (owner decision on the old Tier D rule)",
+      "entry_sha256": "2073b2748cbd44825886e1e72a14097a7648fef71c1e0eaccd27c55ead1ac9c6",
       "stream": "research",
       "areas": [
         "research-standards"

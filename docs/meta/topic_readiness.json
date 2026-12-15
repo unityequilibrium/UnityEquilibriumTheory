@@ -12,7 +12,8 @@
     "foundation_layer": "0.0_Grand_Unification is treated as the foundation and integration layer.",
     "primary_hardening_range": "0.1 through 0.26",
     "future_concept_range": "0.27 onward",
-    "future_concept_rule": "Future-concept topics remain Draft/Tier D unless a separate standards pass promotes them with real data, verification, formula audit, and limitations."
+    "future_concept_rule": "Future-concept topics remain Draft/Tier D unless a separate standards pass promotes them with real data, verification, formula audit, and limitations.",
+    "future_concept_rule_note_2026_12_15": "Owner decision 2026-12-15: future-concept topics that meet the six-item tier B document checklist may carry Tier B. This supersedes the 'remain Tier D in this phase' rule in docs/scripts/audit/audit_topic_standards.py, which was not edited (gate changes need separate approval) and is not run in CI."
   },
   "statuses": [
     "Archived",
@@ -491,7 +492,7 @@
       "kind": "numbered_topic",
       "scope_class": "future_concept",
       "status": "Draft",
-      "audit_tier": "D",
+      "audit_tier": "B",
       "structure_score": 2,
       "data_reality_score": 2,
       "data_reality_status": "real source referenced",
@@ -499,14 +500,14 @@
       "mathematical_rigor_score": 1,
       "physical_rigor_score": 1,
       "claim_integrity_score": 1,
-      "recommended_next_action": "Keep this topic explicitly exploratory until real datasets, standards docs, and verification outputs exist."
+      "recommended_next_action": "Tier B set 2026-12-15 by owner decision in chat: the six-item document checklist is met (research questions, Doc/FIELD_MAP.md, physics-checked waves, LEGACY_UNREVIEWED labels, LIMITATIONS section 3, DATA_MANIFEST correction). Tier is document metadata, not evidence (STANDARD section 13); no claim level changed. The scores above are the earlier hand-set values and were not re-scored. Previous action: Keep this topic explicitly exploratory until real datasets, standards docs, and verification outputs exist."
     },
     {
       "name": "0.29_Ocean_Recovery",
       "kind": "numbered_topic",
       "scope_class": "future_concept",
       "status": "Draft",
-      "audit_tier": "D",
+      "audit_tier": "B",
       "structure_score": 2,
       "data_reality_score": 1,
       "data_reality_status": "embedded local only",
@@ -514,14 +515,14 @@
       "mathematical_rigor_score": 1,
       "physical_rigor_score": 1,
       "claim_integrity_score": 1,
-      "recommended_next_action": "Keep this topic explicitly exploratory until real datasets, standards docs, and verification outputs exist."
+      "recommended_next_action": "Tier B set 2026-12-15 by owner decision in chat: the six-item document checklist is met (research questions, Doc/FIELD_MAP.md, physics-checked waves, LEGACY_UNREVIEWED labels, LIMITATIONS section 3, DATA_MANIFEST correction). Tier is document metadata, not evidence (STANDARD section 13); no claim level changed. The scores above are the earlier hand-set values and were not re-scored. Previous action: Keep this topic explicitly exploratory until real datasets, standards docs, and verification outputs exist."
     },
     {
       "name": "0.30_Mega_Flora_Biotech",
       "kind": "numbered_topic",
       "scope_class": "future_concept",
       "status": "Draft",
-      "audit_tier": "D",
+      "audit_tier": "B",
       "structure_score": 1,
       "data_reality_score": 0,
       "data_reality_status": "no data path",
@@ -529,14 +530,14 @@
       "mathematical_rigor_score": 1,
       "physical_rigor_score": 1,
       "claim_integrity_score": 1,
-      "recommended_next_action": "Keep this topic explicitly exploratory until real datasets, standards docs, and verification outputs exist."
+      "recommended_next_action": "Tier B set 2026-12-15 by owner decision in chat: the six-item document checklist is met (research questions, Doc/FIELD_MAP.md, physics-checked waves, LEGACY_UNREVIEWED labels, LIMITATIONS section 3, DATA_MANIFEST correction). Tier is document metadata, not evidence (STANDARD section 13); no claim level changed. The scores above are the earlier hand-set values and were not re-scored. Previous action: Keep this topic explicitly exploratory until real datasets, standards docs, and verification outputs exist."
     },
     {
       "name": "0.31_SpaceTime_Propulsion",
       "kind": "numbered_topic",
       "scope_class": "future_concept",
       "status": "Draft",
-      "audit_tier": "D",
+      "audit_tier": "B",
       "structure_score": 2,
       "data_reality_score": 1,
       "data_reality_status": "embedded local only",
@@ -544,7 +545,7 @@
       "mathematical_rigor_score": 1,
       "physical_rigor_score": 1,
       "claim_integrity_score": 1,
-      "recommended_next_action": "Keep this topic explicitly exploratory until real datasets, standards docs, and verification outputs exist."
+      "recommended_next_action": "Tier B set 2026-12-15 by owner decision in chat: the six-item document checklist is met (research questions, Doc/FIELD_MAP.md, physics-checked waves, LEGACY_UNREVIEWED labels, LIMITATIONS section 3, DATA_MANIFEST correction). Tier is document metadata, not evidence (STANDARD section 13); no claim level changed. The scores above are the earlier hand-set values and were not re-scored. Previous action: Keep this topic explicitly exploratory until real datasets, standards docs, and verification outputs exist."
     },
     {
       "name": "0.32_Micro_Nuclear_Fusion",
@@ -566,7 +567,7 @@
       "kind": "numbered_topic",
       "scope_class": "future_concept",
       "status": "Draft",
-      "audit_tier": "D",
+      "audit_tier": "B",
       "structure_score": 2,
       "data_reality_score": 0,
       "data_reality_status": "synthetic/local baseline",
@@ -574,14 +575,14 @@
       "mathematical_rigor_score": 1,
       "physical_rigor_score": 1,
       "claim_integrity_score": 1,
-      "recommended_next_action": "Keep this topic explicitly exploratory; distinguish synthetic/local baselines from empirical data and do not use it as theory-core evidence."
+      "recommended_next_action": "Tier B set 2026-12-15 by owner decision in chat: the six-item document checklist is met (research questions, Doc/FIELD_MAP.md, physics-checked waves, LEGACY_UNREVIEWED labels, LIMITATIONS section 3, DATA_MANIFEST correction). Tier is document metadata, not evidence (STANDARD section 13); no claim level changed. The scores above are the earlier hand-set values and were not re-scored. Previous action: Keep this topic explicitly exploratory; distinguish synthetic/local baselines from empirical data and do not use it as theory-core evidence."
     },
     {
       "name": "0.34_Information_Centric_Nanofabrication",
       "kind": "numbered_topic",
       "scope_class": "future_concept",
       "status": "Draft",
-      "audit_tier": "D",
+      "audit_tier": "B",
       "structure_score": 1,
       "data_reality_score": 1,
       "data_reality_status": "embedded local only",
@@ -589,14 +590,14 @@
       "mathematical_rigor_score": 1,
       "physical_rigor_score": 1,
       "claim_integrity_score": 1,
-      "recommended_next_action": "Keep this topic explicitly exploratory until real datasets, standards docs, and verification outputs exist."
+      "recommended_next_action": "Tier B set 2026-12-15 by owner decision in chat: the six-item document checklist is met (research questions, Doc/FIELD_MAP.md, physics-checked waves, LEGACY_UNREVIEWED labels, LIMITATIONS section 3, DATA_MANIFEST correction). Tier is document metadata, not evidence (STANDARD section 13); no claim level changed. The scores above are the earlier hand-set values and were not re-scored. Previous action: Keep this topic explicitly exploratory until real datasets, standards docs, and verification outputs exist."
     },
     {
       "name": "0.35_ICN_Digital_Automation",
       "kind": "numbered_topic",
       "scope_class": "future_concept",
       "status": "Draft",
-      "audit_tier": "D",
+      "audit_tier": "B",
       "structure_score": 1,
       "data_reality_score": 0,
       "data_reality_status": "no data path",
@@ -604,14 +605,14 @@
       "mathematical_rigor_score": 0,
       "physical_rigor_score": 1,
       "claim_integrity_score": 3,
-      "recommended_next_action": "Keep this topic explicitly exploratory until real datasets, standards docs, and verification outputs exist."
+      "recommended_next_action": "Tier B set 2026-12-15 by owner decision in chat: the six-item document checklist is met (research questions, Doc/FIELD_MAP.md, physics-checked waves, LEGACY_UNREVIEWED labels, LIMITATIONS section 3, DATA_MANIFEST correction). Tier is document metadata, not evidence (STANDARD section 13); no claim level changed. The scores above are the earlier hand-set values and were not re-scored. Previous action: Keep this topic explicitly exploratory until real datasets, standards docs, and verification outputs exist."
     },
     {
       "name": "0.36_Orbital_Manufacturing",
       "kind": "numbered_topic",
       "scope_class": "future_concept",
       "status": "Draft",
-      "audit_tier": "D",
+      "audit_tier": "B",
       "structure_score": 1,
       "data_reality_score": 0,
       "data_reality_status": "no data path",
@@ -619,14 +620,14 @@
       "mathematical_rigor_score": 1,
       "physical_rigor_score": 1,
       "claim_integrity_score": 1,
-      "recommended_next_action": "Keep this topic explicitly exploratory until real datasets, standards docs, and verification outputs exist."
+      "recommended_next_action": "Tier B set 2026-12-15 by owner decision in chat: the six-item document checklist is met (research questions, Doc/FIELD_MAP.md, physics-checked waves, LEGACY_UNREVIEWED labels, LIMITATIONS section 3, DATA_MANIFEST correction). Tier is document metadata, not evidence (STANDARD section 13); no claim level changed. The scores above are the earlier hand-set values and were not re-scored. Previous action: Keep this topic explicitly exploratory until real datasets, standards docs, and verification outputs exist."
     },
     {
       "name": "0.37_Quantum_Photovoltaics",
       "kind": "numbered_topic",
       "scope_class": "future_concept",
       "status": "Draft",
-      "audit_tier": "D",
+      "audit_tier": "B",
       "structure_score": 1,
       "data_reality_score": 0,
       "data_reality_status": "synthetic/local baseline",
@@ -634,14 +635,14 @@
       "mathematical_rigor_score": 0,
       "physical_rigor_score": 1,
       "claim_integrity_score": 3,
-      "recommended_next_action": "Keep this topic explicitly exploratory; distinguish synthetic/local baselines from empirical data and do not use it as theory-core evidence."
+      "recommended_next_action": "Tier B set 2026-12-15 by owner decision in chat: the six-item document checklist is met (research questions, Doc/FIELD_MAP.md, physics-checked waves, LEGACY_UNREVIEWED labels, LIMITATIONS section 3, DATA_MANIFEST correction). Tier is document metadata, not evidence (STANDARD section 13); no claim level changed. The scores above are the earlier hand-set values and were not re-scored. Previous action: Keep this topic explicitly exploratory; distinguish synthetic/local baselines from empirical data and do not use it as theory-core evidence."
     },
     {
       "name": "0.38_Bio_Synthetic_Integration",
       "kind": "numbered_topic",
       "scope_class": "future_concept",
       "status": "Draft",
-      "audit_tier": "D",
+      "audit_tier": "B",
       "structure_score": 2,
       "data_reality_score": 0,
       "data_reality_status": "no data path",
@@ -649,14 +650,14 @@
       "mathematical_rigor_score": 1,
       "physical_rigor_score": 1,
       "claim_integrity_score": 2,
-      "recommended_next_action": "Keep this topic explicitly exploratory until real datasets, standards docs, and verification outputs exist."
+      "recommended_next_action": "Tier B set 2026-12-15 by owner decision in chat: the six-item document checklist is met (research questions, Doc/FIELD_MAP.md, physics-checked waves, LEGACY_UNREVIEWED labels, LIMITATIONS section 3, DATA_MANIFEST correction). Tier is document metadata, not evidence (STANDARD section 13); no claim level changed. The scores above are the earlier hand-set values and were not re-scored. Previous action: Keep this topic explicitly exploratory until real datasets, standards docs, and verification outputs exist."
     },
     {
       "name": "0.39_Bio_Smart_City",
       "kind": "numbered_topic",
       "scope_class": "future_concept",
       "status": "Draft",
-      "audit_tier": "D",
+      "audit_tier": "B",
       "structure_score": 2,
       "data_reality_score": 0,
       "data_reality_status": "no data path",
@@ -664,7 +665,7 @@
       "mathematical_rigor_score": 0,
       "physical_rigor_score": 1,
       "claim_integrity_score": 1,
-      "recommended_next_action": "Keep this topic explicitly exploratory; do not let its city-scale proposal claims support core theory claims until upstream data, verifier artifacts, and formula audits exist."
+      "recommended_next_action": "Tier B set 2026-12-15 by owner decision in chat: the six-item document checklist is met (research questions, Doc/FIELD_MAP.md, physics-checked waves, LEGACY_UNREVIEWED labels, LIMITATIONS section 3, DATA_MANIFEST correction). Tier is document metadata, not evidence (STANDARD section 13); no claim level changed. The scores above are the earlier hand-set values and were not re-scored. Previous action: Keep this topic explicitly exploratory; do not let its city-scale proposal claims support core theory claims until upstream data, verifier artifacts, and formula audits exist."
     },
     {
       "name": "For Work",
