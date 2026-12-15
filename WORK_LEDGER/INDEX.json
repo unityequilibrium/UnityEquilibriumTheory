@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1446,
+    "entries": 1447,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1190,
+      "research": 1191,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "30201168ce51d9320a1da96535222769b8408c42d506b1f8996a73753f3e0f6a",
-      "entries": 11
+      "sha256": "a4d224a313d644ddfea87a52f77c06f5616a5cce178a2a0d28a61345becb4d2f",
+      "entries": 12
     },
     {
       "path": "2026-08-14.md",
@@ -29436,9 +29436,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-030-sound-is-a-trigger-not-a-fuel",
       "start_line": 103,
-      "end_line": 111,
+      "end_line": 112,
       "title": "Topic 0.30: sound is a trigger, not a fuel",
-      "entry_sha256": "04deba25ecf00dcb1f1a87b10036308743701055b30f80ccf7d0a62914a88cfe",
+      "entry_sha256": "b5f137b2051f258e742641443f5e39bfe1c7fc5384a0b099d55e980911435fbd",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-038-measured-tun-survival-against-1500-k",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-038-measured-tun-survival-against-1500-k",
+      "start_line": 113,
+      "end_line": 121,
+      "title": "Topic 0.38: measured tun survival against 1500 K",
+      "entry_sha256": "d02db1665929e5391dd23acdabd679d087c260f80e0e118da9dc20d7e2565d8d",
       "stream": "research",
       "areas": [
         "research-core"

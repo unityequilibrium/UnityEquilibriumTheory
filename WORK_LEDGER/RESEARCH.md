@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1190. Counts describe records, not accomplishments.
+Indexed entries: 1191. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-15 | [Topic 0.38: measured tun survival against 1500 K](2026/2026-12-15.md#topic-038-measured-tun-survival-against-1500-k) (L113) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.30: sound is a trigger, not a fuel](2026/2026-12-15.md#topic-030-sound-is-a-trigger-not-a-fuel) (L103) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.29: topic summary](2026/2026-12-15.md#topic-029-topic-summary) (L93) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.29: river booms before fragmentation](2026/2026-12-15.md#topic-029-river-booms-before-fragmentation) (L83) | research-core | explicit_stream_and_area |
