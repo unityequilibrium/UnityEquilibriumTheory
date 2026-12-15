@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1439,
+    "entries": 1440,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1183,
+      "research": 1184,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "7c8aab852bba70b3074db21cd3a03d60c5723047e110d079a042b8d03fec89b3",
-      "entries": 4
+      "sha256": "98b3fb62cec58286f786fd4e2a45dc30fd66bd39a3ae1cc75ea48fb1e345c0e3",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -29296,9 +29296,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-029-wind-under-a-raised-screen-sets-the-evaporation-share",
       "start_line": 33,
-      "end_line": 41,
+      "end_line": 42,
       "title": "Topic 0.29: wind under a raised screen sets the evaporation share",
-      "entry_sha256": "243b570d9ad8731405228acf93c82de3b962e13519f74394f173870791a5190e",
+      "entry_sha256": "c7e75dfe7b9869ecc744e9b799b5d30bd2296ecf40410211a28d285410bf3bf7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-029-blue-energy-membrane-power-limit",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-029-blue-energy-membrane-power-limit",
+      "start_line": 43,
+      "end_line": 51,
+      "title": "Topic 0.29: blue energy membrane power limit",
+      "entry_sha256": "04d758d76c96a85a3eb1a7da2e69303fa3038d9789ca00814db2b5fb72bf7513",
       "stream": "research",
       "areas": [
         "research-core"
