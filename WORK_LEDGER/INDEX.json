@@ -5,10 +5,10 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1465,
+    "entries": 1466,
     "by_stream": {
       "book-history": 94,
-      "operations": 161,
+      "operations": 162,
       "research": 1209,
       "review": 1
     },
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "19942b884cb7b4373db76e97bbdb34686dc319594b1823afcc7406c89bf490d9",
-      "entries": 30
+      "sha256": "b6eb27497b1b86bd12335dce323329141aaf160bcd472a9d94b134b46af1b766",
+      "entries": 31
     },
     {
       "path": "2026-08-14.md",
@@ -29816,15 +29816,35 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-037-legacy-035-yr-degradation-against-field-rates",
       "start_line": 293,
-      "end_line": 301,
+      "end_line": 302,
       "title": "Topic 0.37: legacy 0.35 %/yr degradation against field rates",
-      "entry_sha256": "f2c6eb2a6af0289512488a48d55b9a62b0b92436aea219adc62e2333c4ed73e0",
+      "entry_sha256": "451c9cc35af80807874080f7a6d871ee1d76461ea4a2b5ace50f8c98b2dc1311",
       "stream": "research",
       "areas": [
         "research-core"
       ],
       "related_streams": [
         "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#checkpoint-push-of-30-unpushed-waves-ledger-limit-exceeded",
+      "source": "2026/2026-12-15.md",
+      "anchor": "checkpoint-push-of-30-unpushed-waves-ledger-limit-exceeded",
+      "start_line": 303,
+      "end_line": 311,
+      "title": "Checkpoint: push of 30 unpushed waves (ledger limit exceeded)",
+      "entry_sha256": "c50bb8b940b81901569a519d208c447950e40968da5046b33e4bed29bda4d31e",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],
