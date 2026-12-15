@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1454,
+    "entries": 1455,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1198,
+      "research": 1199,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "c83354949ad4bd7cfde9849840330affee5d039d47f4b2518b3646c65f267a31",
-      "entries": 19
+      "sha256": "1cb8e01eb55e9ff6c67723e5c73fdab2c0d85ec023870e5951392e9c57fc43c8",
+      "entries": 20
     },
     {
       "path": "2026-08-14.md",
@@ -29596,9 +29596,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-034-hydrogen-depassivation-lithography-throughput",
       "start_line": 183,
-      "end_line": 191,
+      "end_line": 192,
       "title": "Topic 0.34: hydrogen depassivation lithography throughput",
-      "entry_sha256": "c0d916cbc158e8bbfe17625983ecd8db4f88ed6fed6c3372355cb3afb2b99ab0",
+      "entry_sha256": "6722a972815429984bbb0655ce54425f4436368fe1eddbdd64036925082c89e3",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-028-magic-angle-tolerance-against-measured-twist-disorder",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-028-magic-angle-tolerance-against-measured-twist-disorder",
+      "start_line": 193,
+      "end_line": 201,
+      "title": "Topic 0.28: magic-angle tolerance against measured twist disorder",
+      "entry_sha256": "da34b09416d059142f7a96292faeb895d596d53fb386aca98d2595de1dc25dc9",
       "stream": "research",
       "areas": [
         "research-core"
