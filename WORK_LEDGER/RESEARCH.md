@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1182. Counts describe records, not accomplishments.
+Indexed entries: 1183. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-15 | [Topic 0.29: wind under a raised screen sets the evaporation share](2026/2026-12-15.md#topic-029-wind-under-a-raised-screen-sets-the-evaporation-share) (L33) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.29: evaporation penalty of a shade cover](2026/2026-12-15.md#topic-029-evaporation-penalty-of-a-shade-cover) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.29: shade cloth heat path, reflective against dark](2026/2026-12-15.md#topic-029-shade-cloth-heat-path-reflective-against-dark) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.29: shade fraction against coral light needs](2026/2026-12-15.md#topic-029-shade-fraction-against-coral-light-needs) (L3) | research-core | explicit_stream_and_area |

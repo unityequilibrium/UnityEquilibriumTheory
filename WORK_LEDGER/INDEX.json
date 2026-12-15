@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1438,
+    "entries": 1439,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1182,
+      "research": 1183,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "30bbdfb791f46fe5d990bd58dddd854c48a2c63812c9d0acb36db168ada414e6",
-      "entries": 3
+      "sha256": "7c8aab852bba70b3074db21cd3a03d60c5723047e110d079a042b8d03fec89b3",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -29276,9 +29276,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-029-evaporation-penalty-of-a-shade-cover",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "Topic 0.29: evaporation penalty of a shade cover",
-      "entry_sha256": "326d276c9993e5dadd5e65e10330e2e73ec4c20e0f85ab694f4af878c88b1930",
+      "entry_sha256": "8fd45575a130f06629b3dce588edb387e251eb233ed43265009cb32722d5d8e1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-029-wind-under-a-raised-screen-sets-the-evaporation-share",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-029-wind-under-a-raised-screen-sets-the-evaporation-share",
+      "start_line": 33,
+      "end_line": 41,
+      "title": "Topic 0.29: wind under a raised screen sets the evaporation share",
+      "entry_sha256": "243b570d9ad8731405228acf93c82de3b962e13519f74394f173870791a5190e",
       "stream": "research",
       "areas": [
         "research-core"
