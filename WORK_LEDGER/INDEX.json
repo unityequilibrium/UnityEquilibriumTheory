@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1466,
+    "entries": 1467,
     "by_stream": {
       "book-history": 94,
       "operations": 162,
-      "research": 1209,
+      "research": 1210,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "b6eb27497b1b86bd12335dce323329141aaf160bcd472a9d94b134b46af1b766",
-      "entries": 31
+      "sha256": "c432deb04f010025d857409c4816287194c76247d8e4254b0bd9ef1e1d18da0d",
+      "entries": 32
     },
     {
       "path": "2026-08-14.md",
@@ -29836,15 +29836,35 @@
       "source": "2026/2026-12-15.md",
       "anchor": "checkpoint-push-of-30-unpushed-waves-ledger-limit-exceeded",
       "start_line": 303,
-      "end_line": 311,
+      "end_line": 312,
       "title": "Checkpoint: push of 30 unpushed waves (ledger limit exceeded)",
-      "entry_sha256": "c50bb8b940b81901569a519d208c447950e40968da5046b33e4bed29bda4d31e",
+      "entry_sha256": "96947a34997256619955a32676044e296e6a25f7a5d9beaeba6104f176da864c",
       "stream": "operations",
       "areas": [
         "repo-ops"
       ],
       "related_streams": [
         "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#review-sheet-brought-up-to-date",
+      "source": "2026/2026-12-15.md",
+      "anchor": "review-sheet-brought-up-to-date",
+      "start_line": 313,
+      "end_line": 321,
+      "title": "Review sheet brought up to date",
+      "entry_sha256": "181bd4eecc74b0d1e1cd97df9c1c96d397be4a40a06b4804b10ad206086a9e71",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],
