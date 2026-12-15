@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1180. Counts describe records, not accomplishments.
+Indexed entries: 1181. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-15 | [Topic 0.29: shade cloth heat path, reflective against dark](2026/2026-12-15.md#topic-029-shade-cloth-heat-path-reflective-against-dark) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.29: shade fraction against coral light needs](2026/2026-12-15.md#topic-029-shade-fraction-against-coral-light-needs) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.29: reef cooling against tidal flushing](2026/2026-12-14.md#topic-029-reef-cooling-against-tidal-flushing) (L393) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.33: strength is the binding constraint](2026/2026-12-14.md#topic-033-strength-is-the-binding-constraint) (L383) | research-core | explicit_stream_and_area |
