@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1450,
+    "entries": 1451,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1194,
+      "research": 1195,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "4241f32776c3e5d7f17c83d175785d5600131ccf2f2e205edafba57640b8cd0b",
-      "entries": 15
+      "sha256": "e2a32414ac12483f6b23c8e0d26f6f80fd3193063c76df733c0b6ec09c777581",
+      "entries": 16
     },
     {
       "path": "2026-08-14.md",
@@ -29516,9 +29516,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-039-common-cause-deaths-and-species-diversity",
       "start_line": 143,
-      "end_line": 151,
+      "end_line": 152,
       "title": "Topic 0.39: common-cause deaths and species diversity",
-      "entry_sha256": "04e5bfa39dc2a541533acfb06c1c97519c6f883e3679d616e1aba3e78914a25d",
+      "entry_sha256": "d6404db56cc6c84a32cb6e30fbc2f11bf0aeceb079bc2d73624cee917d4e712a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-031-perihelion-heat-shield-limit-for-the-oberth-burn",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-031-perihelion-heat-shield-limit-for-the-oberth-burn",
+      "start_line": 153,
+      "end_line": 161,
+      "title": "Topic 0.31: perihelion heat-shield limit for the Oberth burn",
+      "entry_sha256": "bbd868c23c5f6784a43c123a0760dcec291008ec2a728fa82d31a1158a49c776",
       "stream": "research",
       "areas": [
         "research-core"

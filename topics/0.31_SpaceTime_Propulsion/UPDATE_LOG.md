@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.31_SpaceTime_Propulsion
 
+## 2026-12-15 — การจุดเครื่องยนต์ใกล้ดวงอาทิตย์ (Oberth) ทำได้ใกล้แค่ไหนก่อนแผ่นกันความร้อนจะทนไม่ไหว
+ทำ: คำนวณอุณหภูมิสมดุลการแผ่รังสีของแผ่นกันความร้อน โดยเทียบสัดส่วน alpha/epsilon จากจุดของ Parker Solar Probe ใน Code/03_Research/perihelion_heat_limit.py และ Doc/NOTE_PERIHELION_HEAT_LIMIT_2026-12-15.md
+ผล: ที่ 3 R_sun ผิวแผ่นกันความร้อนจะร้อนถึง 2706 degC; ถ้าไม่ให้เกิน 1650 degC ที่แผ่นเคยผ่านการทดสอบ เข้าใกล้ได้สุดที่ 7.20 R_sun; การจุดเครื่อง 1 km/s ที่ระยะนั้นได้ความเร็ว 21.5 km/s ซึ่งเป็น 80% ของ 26.7 km/s ที่ได้ใน wave ก่อน
+ระดับ: sandbox ไม่มี claim; ไม่ใช่ UET-distinct; ที่ AI คาดไว้ก่อนรันตรงกับผล; ระยะ 9.86 R_sun ของ Parker เป็น [recall]
+ถัดไป: การจะเข้ามาถึง 7 R_sun ได้ต้องหักความเร็วในแนวสัมผัสวงโคจรออกก่อน (Parker ต้องใช้การโฉบผ่านดาวศุกร์ 7 ครั้ง) ยังไม่ได้คำนวณงบส่วนนี้
+
 ## 2026-12-13 — What can a gravity well give a spacecraft without propellant?
 ทำ: งบพลังงานของ free fall, gravity assist และ Oberth ใน Code/03_Research/geodesic_energy_budget.py และ Doc/NOTE_GEODESIC_ENERGY_BUDGET_2026-12-13.md
 ผล: บ่อที่ไม่เคลื่อนที่คืนความเร็วเท่าเดิม (5.000000 km/s); flyby หนึ่งครั้งให้ได้สูงสุดเท่าความเร็ววงโคจรที่ผิว (Jupiter 42.6 km/s); burn 1 km/s ที่ 3 R_sun ได้ 26.7 km/s
