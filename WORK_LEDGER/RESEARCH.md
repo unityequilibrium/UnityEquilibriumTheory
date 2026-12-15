@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1185. Counts describe records, not accomplishments.
+Indexed entries: 1186. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-15 | [Topic 0.29: energy per kilogram of microplastic filtered from the open ocean](2026/2026-12-15.md#topic-029-energy-per-kilogram-of-microplastic-filtered-from-the-open-ocean) (L63) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.29: blue energy net power after pumping](2026/2026-12-15.md#topic-029-blue-energy-net-power-after-pumping) (L53) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.29: blue energy membrane power limit](2026/2026-12-15.md#topic-029-blue-energy-membrane-power-limit) (L43) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.29: wind under a raised screen sets the evaporation share](2026/2026-12-15.md#topic-029-wind-under-a-raised-screen-sets-the-evaporation-share) (L33) | research-core | explicit_stream_and_area |

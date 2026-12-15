@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1441,
+    "entries": 1442,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1185,
+      "research": 1186,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "6a71ce84296145df79c945a8c55a05cc094c266400b6ed5c870a33ba7f4979e9",
-      "entries": 6
+      "sha256": "e3948fa14bc241112bc559a70593eb88363cf53d66e5c661dc8c6524f0993ec0",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -29336,9 +29336,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-029-blue-energy-net-power-after-pumping",
       "start_line": 53,
-      "end_line": 61,
+      "end_line": 62,
       "title": "Topic 0.29: blue energy net power after pumping",
-      "entry_sha256": "8fd088ef03ccd5d3c83887543299bc534709f984b8234554f2187b8446539b3f",
+      "entry_sha256": "3c52fee2a3c0a8d1dd21d101beeb11368b23b3edd31aa263fb9efea03aac5368",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-029-energy-per-kilogram-of-microplastic-filtered-from-the-open-ocean",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-029-energy-per-kilogram-of-microplastic-filtered-from-the-open-ocean",
+      "start_line": 63,
+      "end_line": 71,
+      "title": "Topic 0.29: energy per kilogram of microplastic filtered from the open ocean",
+      "entry_sha256": "58026f048097779cbb91bb64f88ec2361f8a6da8f9b446222cc709710b5a4588",
       "stream": "research",
       "areas": [
         "research-core"
