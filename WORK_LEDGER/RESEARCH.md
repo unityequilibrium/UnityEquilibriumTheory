@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1211. Counts describe records, not accomplishments.
+Indexed entries: 1212. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-15 | [Tier B rollout, part 1: topics 0.28, 0.30, 0.31, 0.33 and 0.34](2026/2026-12-15.md#tier-b-rollout-part-1-topics-028-030-031-033-and-034) (L333) | research-standards | explicit_stream_and_area |
 | 2026-12-15 | [Tier B pilot: topic 0.29 documents completed against the six-item checklist](2026/2026-12-15.md#tier-b-pilot-topic-029-documents-completed-against-the-six-item-checklist) (L323) | research-standards | explicit_stream_and_area |
 | 2026-12-15 | [Review sheet brought up to date](2026/2026-12-15.md#review-sheet-brought-up-to-date) (L313) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.37: legacy 0.35 %/yr degradation against field rates](2026/2026-12-15.md#topic-037-legacy-035-yr-degradation-against-field-rates) (L293) | research-core | explicit_stream_and_area |

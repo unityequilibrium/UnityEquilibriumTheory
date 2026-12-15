@@ -1,5 +1,11 @@
 # Hardening Update Log: 0.28_Material_Synthesis
 
+## 2026-12-15 — เติมเอกสารให้ครบ tier B ตามแบบของ 0.29 (checklist 6 ข้อที่ผู้เขียนเลือก)
+ทำ: เพิ่มส่วน Research questions (AI ร่าง) และบรรทัด LEGACY ใน README; เขียน Doc/FIELD_MAP.md; เพิ่มส่วนที่ 3 ใน LIMITATIONS.md; เพิ่มส่วนแก้ไขใน Data/DATA_MANIFEST.md
+ผล: ครบทั้ง 6 ข้อของ checklist; เพิ่มข้อความอย่างเดียว ไม่ได้ลบอะไร
+ระดับ: งานเอกสาร ไม่ได้เปลี่ยน claim หรือระดับ L; tier ใน topic_readiness.json ยังไม่ได้แก้
+ถัดไป: แก้ tier ใน topic_readiness.json หลังทำครบทุกหัวข้อ
+
 ## 2026-12-15 — magic angle ต้องบิดแม่นแค่ไหน และวงการทำได้แค่ไหน
 ทำ: ใช้แบบจำลอง Bistritzer-MacDonald ใน Code/03_Research/magic_angle_tolerance.py และ Doc/NOTE_MAGIC_ANGLE_TOLERANCE_2026-12-15.md
 ผล: magic angle อยู่ที่ 0.974 องศา (เมื่อ w = 110 meV); เมื่อมุมคลาดไป ความเร็วอิเล็กตรอนกลับมาเพิ่มเป็นเส้นตรงที่ 0.684 เท่าของ graphene ต่อองศา; ที่คลาด 0.1 องศา พลังงานจลน์ 14 meV เท่ากับพลังงาน Coulomb (11-27 meV) พอดี จึงเป็นขอบของช่วงที่ใช้ได้; ค่าความไม่สม่ำเสมอ 0.1 องศาที่วงการวัดได้ (Uri 2020) อยู่ตรงขอบนั้น

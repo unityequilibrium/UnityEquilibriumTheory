@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1468,
+    "entries": 1469,
     "by_stream": {
       "book-history": 94,
       "operations": 162,
-      "research": 1211,
+      "research": 1212,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "63df23bae31d4af4f0dc928e05ea02f71d8a136f75a3c8a8dc290f50b943ce75",
-      "entries": 33
+      "sha256": "4cf2cb2946f2a32b76d60b8e9754ef8fb97778ad6d903c2cb7692e19fb1f2b38",
+      "entries": 34
     },
     {
       "path": "2026-08-14.md",
@@ -29876,9 +29876,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "tier-b-pilot-topic-029-documents-completed-against-the-six-item-checklist",
       "start_line": 323,
-      "end_line": 331,
+      "end_line": 332,
       "title": "Tier B pilot: topic 0.29 documents completed against the six-item checklist",
-      "entry_sha256": "5e6ec952fb68531894f2920d990b9a55b8129700c619c2e95bfa54a1567627fe",
+      "entry_sha256": "8ffa55451a28eabc50ab53504f8f22d471ba1da136065b84c39ff8e1db976608",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#tier-b-rollout-part-1-topics-028-030-031-033-and-034",
+      "source": "2026/2026-12-15.md",
+      "anchor": "tier-b-rollout-part-1-topics-028-030-031-033-and-034",
+      "start_line": 333,
+      "end_line": 341,
+      "title": "Tier B rollout, part 1: topics 0.28, 0.30, 0.31, 0.33 and 0.34",
+      "entry_sha256": "d29f2848fc6fb58e01b61cec382c28dc5d85c33c3860cc474b1e37991989db2a",
       "stream": "research",
       "areas": [
         "research-standards"

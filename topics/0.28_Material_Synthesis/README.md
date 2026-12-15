@@ -13,6 +13,15 @@ description: "Research module for Material Synthesis within the Unity Equilibriu
 - This README is an exploratory overview; internal simulation outputs are not external validation.
 - The control files are `FORMULA_AUDIT.md`, `LIMITATIONS.md`, `VERIFICATION_SPEC.md`, `Data/DATA_MANIFEST.md`, `Result/artifacts/`, and `UPDATE_LOG.md`.
 - Do not interpret proposal metrics as production readiness or theory-core evidence.
+- 2026-12-15 check against the physics: acoustic alignment to 1.1 deg, "Quality > 99.8 %", "2.2x speedup" and the profile values in `Data/05_Simulation/empirical_hydride_profile.json` are LEGACY_UNREVIEWED. Their answers are in the notes under `Doc/`.
+
+## Research questions
+
+Drafted by the AI on 2026-12-15 from this README and the topic's research waves. These are not the author's words, and the author may reword them.
+1. Can an acoustic (surface acoustic wave) drive align or assemble graphene layers at the scale of the moire pattern?
+2. How exact must the twist of magic-angle graphene be, and how does that compare with what the field achieves?
+
+The field's models behind the answers are in `Doc/FIELD_MAP.md`.
 
 
 <!-- 
@@ -92,6 +101,8 @@ graph TB
 ---
 
 ## 📊 Test Results
+
+> LEGACY_UNREVIEWED (labelled 2026-12-15): the PASS marks below were typed into legacy code and never tested. See the notes under `Doc/` for what the physics allows.
 
 | Category | Test | Result | Status |
 | :--- | :--- | :--- | :--- |
