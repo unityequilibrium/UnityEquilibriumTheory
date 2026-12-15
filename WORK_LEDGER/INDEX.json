@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1456,
+    "entries": 1457,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1200,
+      "research": 1201,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "6936264a46d03013932f2782bd6124927beea665b2147eb96affa9c496a8474b",
-      "entries": 21
+      "sha256": "4bb5fe4947334edb1bd53bba0a1f3f5d66b7e04c89b9d342f6f74157089bb7cc",
+      "entries": 22
     },
     {
       "path": "2026-08-14.md",
@@ -29636,9 +29636,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-035-whole-trip-wear-of-the-front-at-001-c",
       "start_line": 203,
-      "end_line": 211,
+      "end_line": 212,
       "title": "Topic 0.35: whole-trip wear of the front at 0.01 c",
-      "entry_sha256": "a5f3b8fdceee707af2e0d8e6ff90566437a779d53ac8b59cc2acb848a25cabf1",
+      "entry_sha256": "34e940a602dfb55ee554334747e0ba2bc4d3d365c11c7f67d5035c94a66e9175",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-035-front-temperature-against-blistering",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-035-front-temperature-against-blistering",
+      "start_line": 213,
+      "end_line": 221,
+      "title": "Topic 0.35: front temperature against blistering",
+      "entry_sha256": "750efcd647192caca52cebdf545bef091f9c3a2ebf6224d7bca9cd28d7274c63",
       "stream": "research",
       "areas": [
         "research-core"
