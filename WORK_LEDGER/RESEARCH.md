@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1197. Counts describe records, not accomplishments.
+Indexed entries: 1198. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-15 | [Topic 0.34: hydrogen depassivation lithography throughput](2026/2026-12-15.md#topic-034-hydrogen-depassivation-lithography-throughput) (L183) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.34: atom-by-atom building time with a scanning probe](2026/2026-12-15.md#topic-034-atom-by-atom-building-time-with-a-scanning-probe) (L173) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.31: solar dive budget from Earth, Jupiter and Pluto](2026/2026-12-15.md#topic-031-solar-dive-budget-from-earth-jupiter-and-pluto) (L163) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.31: perihelion heat-shield limit for the Oberth burn](2026/2026-12-15.md#topic-031-perihelion-heat-shield-limit-for-the-oberth-burn) (L153) | research-core | explicit_stream_and_area |

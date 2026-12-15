@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1453,
+    "entries": 1454,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1197,
+      "research": 1198,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "1472d562206d074caf781ad395d693743f84f5c44a75d88df6d362e134e03aa2",
-      "entries": 18
+      "sha256": "c83354949ad4bd7cfde9849840330affee5d039d47f4b2518b3646c65f267a31",
+      "entries": 19
     },
     {
       "path": "2026-08-14.md",
@@ -29576,9 +29576,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-034-atom-by-atom-building-time-with-a-scanning-probe",
       "start_line": 173,
-      "end_line": 181,
+      "end_line": 182,
       "title": "Topic 0.34: atom-by-atom building time with a scanning probe",
-      "entry_sha256": "a1bf7563c1dcbfbaf32ea1d9fd33fcaad6ac5645d7c471f59926b52dbbc0c4b8",
+      "entry_sha256": "ae28a683e10e75b4aba9996e41ea6f585de972621a1d6cbe7591e67ff1b262ce",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-034-hydrogen-depassivation-lithography-throughput",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-034-hydrogen-depassivation-lithography-throughput",
+      "start_line": 183,
+      "end_line": 191,
+      "title": "Topic 0.34: hydrogen depassivation lithography throughput",
+      "entry_sha256": "c0d916cbc158e8bbfe17625983ecd8db4f88ed6fed6c3372355cb3afb2b99ab0",
       "stream": "research",
       "areas": [
         "research-core"
