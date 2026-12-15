@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 108,
-    "entries": 1455,
+    "entries": 1456,
     "by_stream": {
       "book-history": 94,
       "operations": 161,
-      "research": 1199,
+      "research": 1200,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -555,8 +555,8 @@
     },
     {
       "path": "2026/2026-12-15.md",
-      "sha256": "1cb8e01eb55e9ff6c67723e5c73fdab2c0d85ec023870e5951392e9c57fc43c8",
-      "entries": 20
+      "sha256": "6936264a46d03013932f2782bd6124927beea665b2147eb96affa9c496a8474b",
+      "entries": 21
     },
     {
       "path": "2026-08-14.md",
@@ -29616,9 +29616,29 @@
       "source": "2026/2026-12-15.md",
       "anchor": "topic-028-magic-angle-tolerance-against-measured-twist-disorder",
       "start_line": 193,
-      "end_line": 201,
+      "end_line": 202,
       "title": "Topic 0.28: magic-angle tolerance against measured twist disorder",
-      "entry_sha256": "da34b09416d059142f7a96292faeb895d596d53fb386aca98d2595de1dc25dc9",
+      "entry_sha256": "3f1fc06e72de3e30bb5405fd4251546e2be76e846da6bb481eeb6b86e9e10122",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-035-whole-trip-wear-of-the-front-at-001-c",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-035-whole-trip-wear-of-the-front-at-001-c",
+      "start_line": 203,
+      "end_line": 211,
+      "title": "Topic 0.35: whole-trip wear of the front at 0.01 c",
+      "entry_sha256": "a5f3b8fdceee707af2e0d8e6ff90566437a779d53ac8b59cc2acb848a25cabf1",
       "stream": "research",
       "areas": [
         "research-core"

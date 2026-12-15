@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1199. Counts describe records, not accomplishments.
+Indexed entries: 1200. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-15 | [Topic 0.35: whole-trip wear of the front at 0.01 c](2026/2026-12-15.md#topic-035-whole-trip-wear-of-the-front-at-001-c) (L203) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.28: magic-angle tolerance against measured twist disorder](2026/2026-12-15.md#topic-028-magic-angle-tolerance-against-measured-twist-disorder) (L193) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.34: hydrogen depassivation lithography throughput](2026/2026-12-15.md#topic-034-hydrogen-depassivation-lithography-throughput) (L183) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Topic 0.34: atom-by-atom building time with a scanning probe](2026/2026-12-15.md#topic-034-atom-by-atom-building-time-with-a-scanning-probe) (L173) | research-core | explicit_stream_and_area |
