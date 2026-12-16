@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-16 RC1: heat-transport routes on one Carnot contrast (Q1 reopened, topic 0.10)
+- Author reopened Q1 ("Reopen Q1"). Route equation dF_i/dt = g_i F_i (eta - theta_i - F_i/k_i) on the two-box climate (AI_GUESS mapping, so a wave, not a card).
+- Threshold routes follow Tilman: lowest theta pins eta, d eta/d forcing = 0 (the field's baroclinic adjustment). Self-limited routes coexist and eta rises with forcing (0.51 in the AI example; flux-gradient end, Gallet-Ferrari).
+- Work = friction at steady state; pinned system is right of the work peak iff theta_min < eta_W. 102 physics tests; C_RC1_TRANSPORT_ROUTES_COMPETE at L1. Not UET-distinct.
+- Next: the discriminating observable is the contrast's response to forcing (seasonal or paleo gradients); needs a field map of supercriticality data before any brief.
+
 ## 2026-12-16 Parameter-count test settled in words: a tie by construction (no calculation)
 - Owner chose "Parameter-count test". The seven store-law cards T002, T007, T008, T009, T017, T021, T043 all have free_parameters = [] and use exactly the field's formula (R-method, Tilman R*, Mestel cooling, secular equilibrium, Hartwell-Unger division, lighting succession), so per dataset the UET and field fits have the same parameters and AIC; a statistical count can only tie.
 - What differs is the number of separate laws: one store/abundance law (N = b tau, tau = integral dF/P) covers six field results that are usually taught separately. That is the common-language gain, stated, not measured.

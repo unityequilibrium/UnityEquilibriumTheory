@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1226. Counts describe records, not accomplishments.
+Indexed entries: 1227. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-16 | [RC1: heat-transport routes compete on one Carnot contrast (Q1 reopened)](2026/2026-12-16.md#rc1-heat-transport-routes-compete-on-one-carnot-contrast-q1-reopened) (L114) | research-core | explicit_stream_and_area |
 | 2026-12-16 | [Parameter-count test settled in words (tie by construction)](2026/2026-12-16.md#parameter-count-test-settled-in-words-tie-by-construction) (L104) | research-core | explicit_stream_and_area |
 | 2026-12-16 | [Two-field test search: hurricane landfall decay brief stops at B1](2026/2026-12-16.md#two-field-test-search-hurricane-landfall-decay-brief-stops-at-b1) (L94) | research-core | explicit_stream_and_area |
 | 2026-12-16 | [BR1: layer-2 burn law for any matter in any thermal bath](2026/2026-12-16.md#br1-layer-2-burn-law-for-any-matter-in-any-thermal-bath) (L84) | research-core | explicit_stream_and_area |

@@ -811,6 +811,15 @@
       "note": "Reproduces the field (Gordon and Zarmi 1989; Lorenz et al. 2001); not UET-distinct. Mapping AI_FROM_FIELD. Answers which bookkeeping the ceiling assumes and how close the work peak and MaxEP are; it does not say where the real atmosphere sits (the field dispute, topics/0.10_Fluid_Dynamics_Chaos/Doc/LITERATURE_MAP_MAXEP_2026-12-03.md)."
     },
     {
+      "claim_id": "C_RC1_TRANSPORT_ROUTES_COMPETE",
+      "statement": "In the two-box climate model, transport routes sharing one Carnot contrast obey one route equation whose threshold limit is Tilman's R* rule (the lowest-threshold route pins the contrast, as in baroclinic adjustment) and whose self-limited limit is coexistence with a forcing-dependent contrast; at steady state total work equals total friction.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_RC1_TRANSPORT_ROUTES_COMPETE"
+      ],
+      "note": "Q1 reopened by the author 2026-12-16 for topic 0.10. Mapping route = competitor is AI_GUESS, so this is a wave, not a card. Not UET-distinct: both limits are known in the field."
+    },
+    {
       "claim_id": "C_FLUID_FROM_ACTION",
       "statement": "At long wavelengths the parent action's matter sector is a fluid obeying Navier-Stokes with one extra body force from psi, f = (1/2) g_c <|chi|^2> grad psi = -(dp/dm^2) g_c grad psi, which for a dilute gas is -n grad m_eff (each particle pushed down the gradient of its own mass); for chi = nucleon it is at most 5.1e-12 of gravity, so laboratory flows are unchanged.",
       "level": "L1_CONSISTENT",

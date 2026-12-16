@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 109,
-    "entries": 1483,
+    "entries": 1484,
     "by_stream": {
       "book-history": 94,
       "operations": 162,
-      "research": 1226,
+      "research": 1227,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -560,8 +560,8 @@
     },
     {
       "path": "2026/2026-12-16.md",
-      "sha256": "757a4d8e35f53e640f5bd829410e1c5b6a2ee928eb49939d7521d1481dd48188",
-      "entries": 11
+      "sha256": "d844bae008f26ba994ac2fa1cad8b6e5089505f4ef47719207e4c3a5532475cd",
+      "entries": 12
     },
     {
       "path": "2026-08-14.md",
@@ -30181,9 +30181,29 @@
       "source": "2026/2026-12-16.md",
       "anchor": "parameter-count-test-settled-in-words-tie-by-construction",
       "start_line": 104,
-      "end_line": 112,
+      "end_line": 113,
       "title": "Parameter-count test settled in words (tie by construction)",
-      "entry_sha256": "5c612b03b7ef40789727f3489408c22a16306792c6ba2dd424db80ba17ae49b1",
+      "entry_sha256": "5ef50a3ba2525af9838ebc8a8afb575f371f8a5caa7848dcbded5037bbeb27a0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#rc1-heat-transport-routes-compete-on-one-carnot-contrast-q1-reopened",
+      "source": "2026/2026-12-16.md",
+      "anchor": "rc1-heat-transport-routes-compete-on-one-carnot-contrast-q1-reopened",
+      "start_line": 114,
+      "end_line": 122,
+      "title": "RC1: heat-transport routes compete on one Carnot contrast (Q1 reopened)",
+      "entry_sha256": "6bbbbdd7d9cc384ba634e9b070e0443d6e30b7c590536ac8789024b549557af9",
       "stream": "research",
       "areas": [
         "research-core"
