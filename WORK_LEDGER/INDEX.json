@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 109,
-    "entries": 1473,
+    "entries": 1474,
     "by_stream": {
       "book-history": 94,
       "operations": 162,
-      "research": 1216,
+      "research": 1217,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -560,8 +560,8 @@
     },
     {
       "path": "2026/2026-12-16.md",
-      "sha256": "04be0ae910e98f01dda935c889c9e1e321450d1999693c17503f6f41a2540d5c",
-      "entries": 1
+      "sha256": "7ad166669cde1a76482ae4bd202ffb3064bbeedd0bfc118e8b51a599aca297a4",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -29981,9 +29981,29 @@
       "source": "2026/2026-12-16.md",
       "anchor": "author-decision-sign-of-xi_c-is-negative",
       "start_line": 3,
-      "end_line": 11,
+      "end_line": 12,
       "title": "Author decision: sign of xi_c is negative",
-      "entry_sha256": "a39f3498141648730ffd9421a45829242d42e36e35731be4daa5d7cdc156d452",
+      "entry_sha256": "d42a32362f419825a792107b5e8fefc38b35894fd897f816dd60161d4d2c4b1a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#author-answer-psi-is-neither-dark-energy-nor-dark-matter",
+      "source": "2026/2026-12-16.md",
+      "anchor": "author-answer-psi-is-neither-dark-energy-nor-dark-matter",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "Author answer: psi is neither dark energy nor dark matter",
+      "entry_sha256": "3a8bfb2b459123b842c96d48dc593e9a63680e96956cd39a472b04a0d7a1d7b4",
       "stream": "research",
       "areas": [
         "research-core"

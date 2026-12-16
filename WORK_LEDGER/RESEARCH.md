@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1216. Counts describe records, not accomplishments.
+Indexed entries: 1217. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-16 | [Author answer: psi is neither dark energy nor dark matter](2026/2026-12-16.md#author-answer-psi-is-neither-dark-energy-nor-dark-matter) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-16 | [Author decision: sign of xi_c is negative](2026/2026-12-16.md#author-decision-sign-of-xi_c-is-negative) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Author decision: g_c = 0 exactly](2026/2026-12-15.md#author-decision-g_c--0-exactly) (L363) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Tier B set for eleven applied topics (owner decision on the old Tier D rule)](2026/2026-12-15.md#tier-b-set-for-eleven-applied-topics-owner-decision-on-the-old-tier-d-rule) (L353) | research-standards | explicit_stream_and_area |

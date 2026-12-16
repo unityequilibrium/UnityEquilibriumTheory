@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-16 Author answer: psi is neither dark energy nor dark matter (no card, no calculation)
+- Asked which role fixes m_psi (dark energy ~1e-33 eV / fuzzy dark matter 1e-22..1e-19 eV / neither); owner answered "neither" and that UET adds nothing new to the universe. Quoted in AUTHOR_PROPOSITION.md section 4.
+- Found first from the records: with g_c = 0 (beta_s = 0) and only vacuum differences gravitating, m_psi has no forced floor (route-B loop gone; xi loop ~1e-33 eV sqrt|xi_c|).
+- Consequence: psi-as-dark-energy (C1-C3, T040, T041) and psi-as-dark-matter (route A, BG1-BG3) are AI mappings, not the author's meaning; their levels stand, nothing removed. m_psi is not fixed by a cosmological role.
+- Open (author's): is psi in the equation a new field, or a way of writing something that already exists (2026-11-17)?
+
 ## 2026-12-16 Author decision: xi_c < 0 (dense matter calms psi; no card, no calculation)
 - Owner chose "Calms it (xi_c < 0)" in chat among three AI-offered readings (calms / wakes / undecided). Recorded in AUTHOR_PROPOSITION.md section 4.
 - From recorded physics (Addendum 3, C_QH3, C_SC1): m_eff^2 = m^2 - xi_c kappa (rho - 3p) grows in matter, so psi relaxes to zero there.
