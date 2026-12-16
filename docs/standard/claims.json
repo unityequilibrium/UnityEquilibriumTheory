@@ -858,12 +858,12 @@
     {
       "claim_id": "C_T054_BAM_FREQUENCY_FROM_FORCING",
       "statement": "The natural frequency squared of the baroclinic annular mode equals sigma_E/tau_b, the Eady growth rate on radiative equilibrium over the radiative relaxation time, with no fitted eddy constant (to be confronted in T054).",
-      "level": "L1_CONSISTENT",
+      "level": "L2_CONFRONTED",
       "evidence": [
         "R_RC5_BAM_OSCILLATOR_MAP",
         "R_T054_BAM_FREQUENCY"
       ],
-      "note": "Derived in RC4/RC5. T054 (CONSTRAINT, approved 2026-12-16) PASS with R = 0.866. Held at L1 until the author decides on L2. Claude Opus 5.5."
+      "note": "Derived in RC4/RC5. T054 (CONSTRAINT, not blind, approved 2026-12-16) PASS with R = 0.866; L2 approved by the author 2026-12-16. Held-Suarez idealized forcing; alpha mu fitted without quoted error. Claude Opus 5.5."
     },
     {
       "claim_id": "C_FLUID_FROM_ACTION",

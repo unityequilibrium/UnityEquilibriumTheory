@@ -3,7 +3,7 @@
   "result_id": "R_T054_BAM_FREQUENCY",
   "claim_id": "C_T054_BAM_FREQUENCY_FROM_FORCING",
   "test_card_id": "T054",
-  "level": "L1_CONSISTENT",
+  "level": "L2_CONFRONTED",
   "outcome": "PASS",
   "numbers": [
     {
@@ -37,5 +37,10 @@
   },
   "artifacts": [],
   "date": "2026-12-16",
-  "note": "T054 run once after author approval (commit fa7e12df8). R = 0.866 lies inside the PASS band 1/1.5-1.5: the BAM natural frequency squared from forcing alone (sigma_E/tau_b, no fitted eddy constant) matches Thompson and Barnes's fitted value within 14 percent. Scope: CONSTRAINT, not blind; the outcome was effectively known from the hand estimate in the brief and was disclosed on the card. Held-Suarez is idealized forcing, not Earth radiation; alpha_mu has no quoted error. Mapping: oscillator form is the field's (Moon et al. 2021 eq. 51); the reading omega0^2 = sigma_E/tau_b is the store-law addition. Level stays L1 until the author decides on L2. Run and recorded by Claude Opus 5.5."
+  "note": "T054 run once after author approval (commit fa7e12df8). R = 0.866 lies inside the PASS band 1/1.5-1.5: the BAM natural frequency squared from forcing alone (sigma_E/tau_b, no fitted eddy constant) matches Thompson and Barnes's fitted value within 14 percent. Scope: CONSTRAINT, not blind; the outcome was effectively known from the hand estimate in the brief and was disclosed on the card. Held-Suarez is idealized forcing, not Earth radiation; alpha_mu has no quoted error. Mapping: oscillator form is the field's (Moon et al. 2021 eq. 51); the reading omega0^2 = sigma_E/tau_b is the store-law addition. The author approved L2 in chat on 2026-12-16 ('Approve L2'). Run and recorded by Claude Opus 5.5.",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-16",
+    "role": "AUTHOR"
+  }
 }
