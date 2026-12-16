@@ -1,5 +1,12 @@
 # Topic 0.10 update log
 
+## 2026-12-16 - Field map after RC1: does the temperature contrast stay pinned? (no card)
+
+- Map `Doc/LITERATURE_MAP_ROUTE_PINNING_2026-12-16.md` (Claude Opus 5.5; abstracts, passages, memory). No data opened.
+- B1 answered: the winter hemisphere has the larger equator-pole contrast on Earth and Mars and the larger transport (Mitchell 2014; Lembo 2019), so the pure-threshold limit of RC1 does not fit; the self-limited or mixed limit does.
+- What the field still pins is supercriticality, which needs static stability as a second variable; the one-contrast two-box model cannot carry it. Cause (§16.3): question design, the model is too coarse.
+- Next (author's choice): a two-resource store (contrast and stability), or stop this line.
+
 ## 2026-11-30 - Wave AG1: one exponent for burns without a scale (L1)
 
 - Topic 0.10. Code: `core/03_lanes/persistence/uet_scale_free_burn.py`, 36 physics tests, 11 mutations caught. Claim `C_SCALE_FREE_BURN`.

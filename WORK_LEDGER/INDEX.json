@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 109,
-    "entries": 1484,
+    "entries": 1485,
     "by_stream": {
       "book-history": 94,
       "operations": 162,
-      "research": 1227,
+      "research": 1228,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -560,8 +560,8 @@
     },
     {
       "path": "2026/2026-12-16.md",
-      "sha256": "d844bae008f26ba994ac2fa1cad8b6e5089505f4ef47719207e4c3a5532475cd",
-      "entries": 12
+      "sha256": "db9968764e942539439ab0874b3a3fc0958d17dab98a371566bc864e2f2cf4da",
+      "entries": 13
     },
     {
       "path": "2026-08-14.md",
@@ -30201,9 +30201,29 @@
       "source": "2026/2026-12-16.md",
       "anchor": "rc1-heat-transport-routes-compete-on-one-carnot-contrast-q1-reopened",
       "start_line": 114,
-      "end_line": 122,
+      "end_line": 123,
       "title": "RC1: heat-transport routes compete on one Carnot contrast (Q1 reopened)",
-      "entry_sha256": "6bbbbdd7d9cc384ba634e9b070e0443d6e30b7c590536ac8789024b549557af9",
+      "entry_sha256": "98c20cd6233e02725e86703f5107d8e4eec6a1beefce756f25fd6eff9805a7c0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#topic-010-field-map-after-rc1-the-contrast-is-not-pinned-no-card",
+      "source": "2026/2026-12-16.md",
+      "anchor": "topic-010-field-map-after-rc1-the-contrast-is-not-pinned-no-card",
+      "start_line": 124,
+      "end_line": 132,
+      "title": "Topic 0.10 field map after RC1: the contrast is not pinned (no card)",
+      "entry_sha256": "6f1463d4943c31c7eb2425ca80d12c71f07986bfd148709429ecfdf365d2fc56",
       "stream": "research",
       "areas": [
         "research-core"
