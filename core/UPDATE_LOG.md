@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-16 BR1: layer-2 burn law for any matter in any thermal bath (C_BR1_BURN_LAW_ANY_BATH, L1)
+- The link from layer 1 to layer 2 under v3. The psi-free links that already existed (C_HORIZON_LEDGER, C_LEDGER_ANY_MATTER, C_B7) covered horizons and a linear oscillator; BR1 covers ordinary baths (stars, cells). Correction: on 2026-12-16 I told the owner the 1 -> 2 link was broken; that overstated it.
+- Davies generator with detailed balance, any spectrum: F - F_eq = T S(rho || rho_eq), sigma >= 0 (Spohn), dF/dt = -T sigma (second route converges at second order), relaxation to Gibbs, oscillator limit d<n>/dt = -gamma (<n> - N).
+- Six v1-route claims (C_L2_FROM_ACTION, C_L2_SECOND_LAW, C_L3_FROM_ACTION, C_L3_SUPPLY, C_B6, C_B8) are labelled as not derived from v3; their levels are unchanged.
+- Rates are not fixed. Weak coupling and thermal baths only. Code uet_burn_law_any_bath.py, 6 physics tests, contract burn_law_any_bath_formal. Not UET-distinct.
+
 ## 2026-12-16 Theory Card v3 approved in place of v1
 - Owner: "Approve v3" in chat. core/theory_card_v3_draft.json now has status APPROVED and an approval block (author, chat). Its equations are L1 on the C_FR1 derivation; nothing has been confronted with data yet.
 - core/theory_card.json (v1) still has version 1, with one sentence added to its note saying it is superseded. The checker reads only that path, and 50+ frozen Test Cards reference v1, so v1 stays there as their reference.

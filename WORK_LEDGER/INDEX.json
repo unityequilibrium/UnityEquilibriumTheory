@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 109,
-    "entries": 1480,
+    "entries": 1481,
     "by_stream": {
       "book-history": 94,
       "operations": 162,
-      "research": 1223,
+      "research": 1224,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -560,8 +560,8 @@
     },
     {
       "path": "2026/2026-12-16.md",
-      "sha256": "45b0a4ef2c87536b37819d0b61f67dcac5ca0024caea9f57e16c5898736e6139",
-      "entries": 8
+      "sha256": "760c233efbccba16e1ac2763bd25182fba65d4a532dc8a8b11b98118da08373d",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -30121,9 +30121,29 @@
       "source": "2026/2026-12-16.md",
       "anchor": "author-direction-core-equation-first-uet-reframes-the-field-no-new-physics",
       "start_line": 74,
-      "end_line": 82,
+      "end_line": 83,
       "title": "Author direction: core equation first; UET reframes the field, no new physics",
-      "entry_sha256": "dddc2311eebdc04f8f0e71b8a31b49087b866b04f8b8b195166fc1b10b3e2e7f",
+      "entry_sha256": "7740b9337403daa28548be0b3d95d9d377c5e3b67aa7d072d8895639cd5224f4",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#br1-layer-2-burn-law-for-any-matter-in-any-thermal-bath",
+      "source": "2026/2026-12-16.md",
+      "anchor": "br1-layer-2-burn-law-for-any-matter-in-any-thermal-bath",
+      "start_line": 84,
+      "end_line": 92,
+      "title": "BR1: layer-2 burn law for any matter in any thermal bath",
+      "entry_sha256": "f6b777374310417b887465f6d18795571ba3153dbcc61e16d8762c40fb49a5d5",
       "stream": "research",
       "areas": [
         "research-core"

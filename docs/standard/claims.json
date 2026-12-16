@@ -436,7 +436,7 @@
       "evidence": [
         "R_B6_PSI_FRICTION_DERIVED"
       ],
-      "note": "Supersedes the free-Gamma assumption of B4 and B5 (those records stay unchanged). Classical ideal-gas medium, linear response, non-relativistic matter. A different bath for psi would need new fields in the action."
+      "note": "Supersedes the free-Gamma assumption of B4 and B5 (those records stay unchanged). Classical ideal-gas medium, linear response, non-relativistic matter. A different bath for psi would need new fields in the action. Card v1 route (psi as a moving mode, k > 0); not derived from Card v3 (k = 0, 2026-12-16). The v3 link is C_BR1_BURN_LAW_ANY_BATH with C_HORIZON_LEDGER."
     },
     {
       "claim_id": "C_B7_FREE_ENERGY_BURN",
@@ -448,13 +448,22 @@
       "note": "Linear Caldeira-Leggett mode with an ohmic classical bath; not yet derived for the psi field of the parent action itself. Standard stochastic thermodynamics, not UET-distinct."
     },
     {
+      "claim_id": "C_BR1_BURN_LAW_ANY_BATH",
+      "statement": "For any quantum system of layer-1 matter (any energy spectrum) weakly coupled to any thermal bath, the Davies generator with detailed balance gives F - F_eq = T S(rho || rho_eq) and dF/dt = -P with P = T sigma >= 0 (Spohn), and the system relaxes to the bath's Gibbs state; so the layer-2 burn law follows from Card v3's matter without psi, for ordinary baths as well as horizons.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_BR1_BURN_LAW_ANY_BATH"
+      ],
+      "note": "Wave BR1 (core). Extends C_B7 (linear classical oscillator) to any spectrum, and C_HORIZON_LEDGER (horizon bath) to ordinary baths. Weak coupling and thermal baths only; rates not fixed. Not UET-distinct."
+    },
+    {
       "claim_id": "C_B8_PSI_MATTER_BURN",
       "statement": "With ordinary matter as the only bath of the response scalar, free psi waves are not absorbed at linear order (Cherenkov condition), and the free energy that psi burns is that of sourced fields moving relative to matter, at the rate P = F_drag v given by linear response, which exact classical orbits confirm.",
       "level": "L1_CONSISTENT",
       "evidence": [
         "R_B8_PSI_MATTER_BURN"
       ],
-      "note": "Classical, collisionless, non-relativistic medium; collisional absorption is second order and not included. Standard kinetic theory, not UET-distinct."
+      "note": "Classical, collisionless, non-relativistic medium; collisional absorption is second order and not included. Standard kinetic theory, not UET-distinct. Card v1 route (psi as a moving mode, k > 0); not derived from Card v3 (k = 0, 2026-12-16). The v3 link is C_BR1_BURN_LAW_ANY_BATH with C_HORIZON_LEDGER."
     },
     {
       "claim_id": "C_SI1_PARENT_ACTION_SI",
@@ -590,7 +599,7 @@
       "evidence": [
         "R_L2_FROM_ACTION"
       ],
-      "note": "Derives the layer 2 friction that uet_layer2_dissipation.py assumed. Nearest known theory: Feynman-Vernon and Caldeira-Leggett with a field-theory bath; warm-inflation dissipation. Not UET-distinct."
+      "note": "Derives the layer 2 friction that uet_layer2_dissipation.py assumed. Nearest known theory: Feynman-Vernon and Caldeira-Leggett with a field-theory bath; warm-inflation dissipation. Not UET-distinct. Card v1 route (psi as a moving mode, k > 0); not derived from Card v3 (k = 0, 2026-12-16). The v3 link is C_BR1_BURN_LAW_ANY_BATH with C_HORIZON_LEDGER."
     },
     {
       "claim_id": "C_L2_SECOND_LAW",
@@ -599,7 +608,7 @@
       "evidence": [
         "R_L2_SECOND_LAW"
       ],
-      "note": "Layer 2 second law and burn chain for the portal channel follow from the action. Nearest known theory: Kubo linear response, detailed balance, Landauer. Not UET-distinct."
+      "note": "Layer 2 second law and burn chain for the portal channel follow from the action. Nearest known theory: Kubo linear response, detailed balance, Landauer. Not UET-distinct. Card v1 route (psi as a moving mode, k > 0); not derived from Card v3 (k = 0, 2026-12-16). The v3 link is C_BR1_BURN_LAW_ANY_BATH with C_HORIZON_LEDGER."
     },
     {
       "claim_id": "C_V2_L2_DILATON_NO_FRICTION",
@@ -626,7 +635,7 @@
       "evidence": [
         "R_L3_FROM_ACTION"
       ],
-      "note": "Layer 3 capture and death rates follow from the action for the portal channel; supply, loss and the set of modes do not. Nearest known theory: laser rate equations and mode competition, beam-plasma Cherenkov instability, consumer-resource ecology. Not UET-distinct."
+      "note": "Layer 3 capture and death rates follow from the action for the portal channel; supply, loss and the set of modes do not. Nearest known theory: laser rate equations and mode competition, beam-plasma Cherenkov instability, consumer-resource ecology. Not UET-distinct. Card v1 route (psi as a moving mode, k > 0); not derived from Card v3 (k = 0, 2026-12-16). The v3 link is C_BR1_BURN_LAW_ANY_BATH with C_HORIZON_LEDGER."
     },
     {
       "claim_id": "C_L3_SUPPLY",
@@ -635,7 +644,7 @@
       "evidence": [
         "R_L3_SUPPLY"
       ],
-      "note": "The pool loss follows from the action; the supply is a boundary flux set by an enclosing system. Nearest known theory: beam attenuation, chemostat dilution, laser pump threshold. Not UET-distinct."
+      "note": "The pool loss follows from the action; the supply is a boundary flux set by an enclosing system. Nearest known theory: beam attenuation, chemostat dilution, laser pump threshold. Not UET-distinct. Card v1 route (psi as a moving mode, k > 0); not derived from Card v3 (k = 0, 2026-12-16). The v3 link is C_BR1_BURN_LAW_ANY_BATH with C_HORIZON_LEDGER."
     },
     {
       "claim_id": "C_SC2_SUPPLY_CHAIN",
