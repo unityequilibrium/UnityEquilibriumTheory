@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-16 Author decision: psi has no motion of its own, k = 0 (no card, no calculation)
+- Owner chose "No motion (k = 0)" over keeping k > 0. Recorded in AUTHOR_PROPOSITION.md section 4.
+- By C_FR1 (L1): the card is metric f(R); with g_c = 0 and xi_c < 0 it is exactly GR + Lambda if mu2 >= 0, with an R^2 branch only below R_c if mu2 < 0. m_psi as a propagating mass no longer exists; open: sign of mu2 and lam/(eps xi^2).
+- Earlier k > 0 work (thawing dark energy, T040, T041, BG1-BG3) is a lane the author did not choose; levels kept, nothing removed.
+- Theory Card not edited: a card version with k = 0 needs the author's separate approval.
+
 ## 2026-12-16 FR1: psi as curvature: with no psi kinetic term the card is f(R) (C_FR1_PSI_AS_CURVATURE, L1)
 - Brans-Dicke form: omega = kappa k F/(4 eps xi^2 delta^2), so f(R) (omega = 0) is k = 0; epsilon -> 0 removes psi. The AI guess (epsilon = 0 is f(R), meV lab bound on m_psi) was wrong.
 - k = 0: f = (R - 2 Lambda)/(2 kappa) - eps rho_star + eps X^2/(4 lam) theta(X); GR on one side of R_c = 2 Lambda + kappa mu2/xi, R^2 (Starobinsky form) on the other, scalaron m^2 = (lam kappa/(eps xi^2) - R_c)/3.

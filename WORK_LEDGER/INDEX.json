@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 109,
-    "entries": 1476,
+    "entries": 1477,
     "by_stream": {
       "book-history": 94,
       "operations": 162,
-      "research": 1219,
+      "research": 1220,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -560,8 +560,8 @@
     },
     {
       "path": "2026/2026-12-16.md",
-      "sha256": "bb47872977f9004a2238986825c58e96e4becaf3d88b3b697b693fe99b518fae",
-      "entries": 4
+      "sha256": "fea967729a8b703a54c34bd4d4bf1ed607131caf4173c537c7b7172ee1b0c7db",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -30041,9 +30041,29 @@
       "source": "2026/2026-12-16.md",
       "anchor": "fr1-psi-as-curvature-the-k--0-card-is-fr",
       "start_line": 33,
-      "end_line": 42,
+      "end_line": 43,
       "title": "FR1: psi as curvature, the k = 0 card is f(R)",
-      "entry_sha256": "306d78cc83bad18a96eef15a400bfb85e1fe1d0b41d11ff77a544aca05626dd8",
+      "entry_sha256": "caaaf6fc7f0c6f95f7223583f8ea03a0066e72d687ad55b13944927120440479",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#author-decision-psi-has-no-motion-of-its-own-k--0",
+      "source": "2026/2026-12-16.md",
+      "anchor": "author-decision-psi-has-no-motion-of-its-own-k--0",
+      "start_line": 44,
+      "end_line": 52,
+      "title": "Author decision: psi has no motion of its own (k = 0)",
+      "entry_sha256": "2146b37b02a9d0a67e5f5a9cab79c1cb641f5289cd867b830c7212e8a674b09a",
       "stream": "research",
       "areas": [
         "research-core"
