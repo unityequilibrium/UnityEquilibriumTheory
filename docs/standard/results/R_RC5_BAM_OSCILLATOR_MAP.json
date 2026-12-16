@@ -1,0 +1,46 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_RC5_BAM_OSCILLATOR_MAP",
+  "claim_id": "C_RC5_BAM_OSCILLATOR_MAP",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "map RC4 -> Moon et al. 2021 eq. 51",
+      "value": "r = k/(g F), gamma = 1/tau_b, lambda = c k",
+      "uncertainty": "exact (rel 1e-12 at 20 draws)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "memory time tied to forcing",
+      "value": "r = (lambda tau_b + 1)/sigma_E",
+      "uncertainty": "exact",
+      "unit": "time"
+    },
+    {
+      "name": "forecast r with lambda = 0.2/d (from Thompson-Barnes r = 4 d, alpha mu = 0.05/d^2 as quoted), tau_b 20-45 d, sigma_E 0.5-2/d",
+      "value": "2.5-20",
+      "uncertainty": "range from published-value spread; AI arithmetic",
+      "unit": "day"
+    },
+    {
+      "name": "memory time used by Moon et al. 2021",
+      "value": "1-4",
+      "uncertainty": "as quoted in the paper",
+      "unit": "day"
+    },
+    {
+      "name": "physics tests in the RC4 file",
+      "value": 122,
+      "uncertainty": 0,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_baroclinic_store.py",
+    "commit": "8203b0be5"
+  },
+  "artifacts": [],
+  "date": "2026-12-16",
+  "note": "Read Moon, Manucharyan and Dijkstra 2021 (arXiv 2102.04277) in full text passages: their reduced BAM model is x'' + (1/r + gamma) x' + (gamma + lambda)/r x = forcing (eq. 51). The linearised RC4 baroclinicity-eddy pair is exactly this equation with r = k/(gF), gamma = 1/tau_b, lambda = ck; gamma -> 0 gives Thompson and Barnes 2014. B1: the field has the oscillator; UET reproduces it. What the store law adds is the fixed-point tie r = (lambda tau_b + 1)/sigma_E between Moon's fitted memory time and two forcing quantities. With published-value spreads this gives 2.5-20 days against the 1-4 days the field uses: overlap only for short tau_b or large sigma_E. That is a forecast for a future CONSTRAINT card, not a test result; mapping still AI_GUESS. Done by Claude Opus 5.5."
+}

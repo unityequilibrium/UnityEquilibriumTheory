@@ -1,5 +1,12 @@
 # Topic 0.10 update log
 
+## 2026-12-16 - RC5: the RC4 pair is the field's BAM oscillator (L1)
+
+- Read Moon et al. 2021 (arXiv 2102.04277): eq. 51 x'' + (1/r + gamma) x' + (gamma + lambda)/r x is exactly linearised RC4 with r = k/(gF), gamma = 1/tau_b, lambda = ck. Claim `C_RC5_BAM_OSCILLATOR_MAP`. Claude Opus 5.5.
+- B1: the field has it; UET reproduces it. Added: r = (lambda tau_b + 1)/sigma_E ties the fitted memory time to forcing.
+- Forecast r = 2.5-20 d against the 1-4 d the field uses; overlap only for short tau_b or large sigma_E, a warning on the mapping. Not a test; mapping AI_GUESS.
+- Brief `Doc/PROPOSAL_BAM_PERIOD_2026-12-16.md` updated. Ledger entries still wait on the shared ledger.
+
 ## 2026-12-16 - Wave RC4: baroclinicity as a store makes eddies swing (L1)
 
 - Code `core/03_lanes/persistence/uet_baroclinic_store.py`, 62 physics tests; claim `C_RC4_BAROCLINIC_STORE`. Claude Opus 5.5.
