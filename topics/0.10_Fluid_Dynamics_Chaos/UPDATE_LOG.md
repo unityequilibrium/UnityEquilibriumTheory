@@ -1,5 +1,12 @@
 # Topic 0.10 update log
 
+## 2026-12-16 - Field map: BAM on Mars (owner chose "Mars forecast")
+
+- Map `Doc/LITERATURE_MAP_MARS_BAM_2026-12-16.md`. Mars BAM analogue found by Battalio and Lora 2021; about 20-sol pseudo-period in Battalio and Wang 2019. Claude Opus 5.5.
+- Not blind (period in a read abstract). Observable is a damped pseudo-period, not omega0^2, so damping (eddy constant k) matters unless weak.
+- AI guess "period much shorter than Earth" recorded as probably wrong: observed about 20 sols, close to Earth.
+- Next: Mars tau_b profile and Eady rate on radiative equilibrium; check weak-damping regime before a brief.
+
 ## 2026-12-16 - T054 run once after approval: PASS, R = 0.866
 
 - sigma_E = 1.731 per day on the Held-Suarez profile at 45 deg, 500 hPa; omega0^2 = sigma_E/40 d = 0.0433 per day^2 against Thompson-Barnes alpha mu = 0.05: R = 0.866, inside 1/1.5-1.5. Result `R_T054_BAM_FREQUENCY`. Claude Opus 5.5.
