@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 109,
-    "entries": 1485,
+    "entries": 1487,
     "by_stream": {
       "book-history": 94,
-      "operations": 162,
-      "research": 1228,
+      "operations": 163,
+      "research": 1229,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -560,8 +560,8 @@
     },
     {
       "path": "2026/2026-12-16.md",
-      "sha256": "db9968764e942539439ab0874b3a3fc0958d17dab98a371566bc864e2f2cf4da",
-      "entries": 13
+      "sha256": "d520a02fa4e2e76cb19d3fecee66932ffc09fd0b73a800a48c5578a26855bba0",
+      "entries": 15
     },
     {
       "path": "2026-08-14.md",
@@ -30221,9 +30221,49 @@
       "source": "2026/2026-12-16.md",
       "anchor": "topic-010-field-map-after-rc1-the-contrast-is-not-pinned-no-card",
       "start_line": 124,
-      "end_line": 132,
+      "end_line": 133,
       "title": "Topic 0.10 field map after RC1: the contrast is not pinned (no card)",
-      "entry_sha256": "6f1463d4943c31c7eb2425ca80d12c71f07986bfd148709429ecfdf365d2fc56",
+      "entry_sha256": "89aee2834464878cdd794c02d49f6ab95305782852838bb41485e5c3227b373b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#services--observer-specific-simulation-frames",
+      "source": "2026/2026-12-16.md",
+      "anchor": "services--observer-specific-simulation-frames",
+      "start_line": 134,
+      "end_line": 143,
+      "title": "Services — observer-specific simulation frames",
+      "entry_sha256": "d96cde435654ce808ba5c2275c446c2c3a623338f08d4fbb20ff11d0ac014603",
+      "stream": "operations",
+      "areas": [
+        "services-tools"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#rc2-eddies-on-two-resources-pin-supercriticality-topic-010",
+      "source": "2026/2026-12-16.md",
+      "anchor": "rc2-eddies-on-two-resources-pin-supercriticality-topic-010",
+      "start_line": 144,
+      "end_line": 152,
+      "title": "RC2: eddies on two resources pin supercriticality (topic 0.10)",
+      "entry_sha256": "27b4a81d4e1ec3dd99fce94ba4a3ee17fd60dd7915f8106533bbd9173d34e96a",
       "stream": "research",
       "areas": [
         "research-core"

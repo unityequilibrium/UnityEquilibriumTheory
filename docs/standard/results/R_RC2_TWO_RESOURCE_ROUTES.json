@@ -1,0 +1,40 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_RC2_TWO_RESOURCE_ROUTES",
+  "claim_id": "C_RC2_TWO_RESOURCE_ROUTES",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "d(eta/S)/d eta* for threshold eddies",
+      "value": 0.0,
+      "uncertainty": 1e-12,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "pass-through d eta/d eta*",
+      "value": "s_c gamma B_h/(B_v + s_c gamma B_h)",
+      "uncertainty": "exact (linear restoring)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "order of e -> 0 as gamma -> 0",
+      "value": 1.0,
+      "uncertainty": 0.01,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics tests",
+      "value": 63,
+      "uncertainty": 0,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_two_resource_routes.py",
+    "commit": "f717ce859"
+  },
+  "artifacts": [],
+  "date": "2026-12-16",
+  "note": "Eddies as one threshold consumer of two resources, horizontal contrast eta and vertical stability S, growing on eta/S (Tilman's two-resource isocline [memory]; mapping is AI_GUESS, so a wave). With linear restoring (AI choice), the zero-growth line pins the ratio eta/S = s_c (the field's supercriticality, Schneider 2004 [memory]) while eta and S both follow the forcing, with pass-through e = s_c gamma B_h/(B_v + s_c gamma B_h). gamma -> 0 recovers RC1's one-resource pinning (order 1); free stability gives e -> 1. This is consistent with the seasonal data in topics/0.10_Fluid_Dynamics_Chaos/Doc/LITERATURE_MAP_ROUTE_PINNING_2026-12-16.md (larger winter contrast) without unpinning the ratio. Not UET-distinct: Schneider's adjustment already holds the ratio; the join is the ecology isocline. Done by Claude Opus 5.5."
+}

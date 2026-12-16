@@ -1,5 +1,12 @@
 # Topic 0.10 update log
 
+## 2026-12-16 - Wave RC2: eddies on two resources pin supercriticality, not the contrast (L1)
+
+- Code `core/03_lanes/persistence/uet_two_resource_routes.py`, 63 physics tests; claim `C_RC2_TWO_RESOURCE_ROUTES`. Claude Opus 5.5.
+- Threshold eddies growing on eta/S sit on Tilman's zero-growth line: eta/S = s_c is pinned, while eta and S both rise with forcing, pass-through e = s_c gamma B_h/(B_v + s_c gamma B_h).
+- Fits the seasonal finding (larger winter contrast) and keeps Schneider's fixed supercriticality; gamma -> 0 returns RC1 pinning. Mapping AI_GUESS; not UET-distinct.
+- Next: a field map of measured winter-summer changes in static stability, to see whether dS/d eta* = e/s_c holds; downloads need permission.
+
 ## 2026-12-16 - Field map after RC1: does the temperature contrast stay pinned? (no card)
 
 - Map `Doc/LITERATURE_MAP_ROUTE_PINNING_2026-12-16.md` (Claude Opus 5.5; abstracts, passages, memory). No data opened.

@@ -820,6 +820,15 @@
       "note": "Q1 reopened by the author 2026-12-16 for topic 0.10. Mapping route = competitor is AI_GUESS, so this is a wave, not a card. Not UET-distinct: both limits are known in the field."
     },
     {
+      "claim_id": "C_RC2_TWO_RESOURCE_ROUTES",
+      "statement": "Eddies modelled as one threshold consumer of horizontal contrast and vertical stability pin their ratio (supercriticality) on Tilman's zero-growth line, while contrast and stability both follow the forcing with pass-through e = s_c gamma B_h/(B_v + s_c gamma B_h).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_RC2_TWO_RESOURCE_ROUTES"
+      ],
+      "note": "Author chose 'Two resources' 2026-12-16 after the 0.10 field map ruled out a pinned contrast. Mapping is AI_GUESS (wave, not card). Not UET-distinct: Schneider 2004 already holds supercriticality near one."
+    },
+    {
       "claim_id": "C_FLUID_FROM_ACTION",
       "statement": "At long wavelengths the parent action's matter sector is a fluid obeying Navier-Stokes with one extra body force from psi, f = (1/2) g_c <|chi|^2> grad psi = -(dp/dm^2) g_c grad psi, which for a dilute gas is -n grad m_eff (each particle pushed down the gradient of its own mass); for chi = nucleon it is at most 5.1e-12 of gravity, so laboratory flows are unchanged.",
       "level": "L1_CONSISTENT",
