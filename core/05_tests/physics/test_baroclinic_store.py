@@ -91,3 +91,14 @@ def test_fast_refill_returns_rc3() -> None:
         errs.append(np.max(np.abs(y[1] - Fq)))
     orders = [log(errs[i] / errs[i + 1]) / log(taus[i] / taus[i + 1]) for i in range(2)]
     assert all(0.9 < p < 1.1 for p in orders)
+
+
+@pytest.mark.parametrize("seed", SEEDS)
+def test_measurable_period_is_large_k_limit(seed: int) -> None:
+    bs, sc, tau, c, g, _ = draw(seed)
+    sigma_E = g * (bs - sc)
+    target = m.period_measurable(tau, sigma_E)
+    ks = [1e4, 1e5, 1e6]
+    errs = [abs(m.weak_damping_period(bs, sc, tau, c, g, k) - target) / target for k in ks]
+    orders = [log(errs[i] / errs[i + 1]) / log(ks[i + 1] / ks[i]) for i in range(2)]
+    assert all(0.95 < p < 1.05 for p in orders)

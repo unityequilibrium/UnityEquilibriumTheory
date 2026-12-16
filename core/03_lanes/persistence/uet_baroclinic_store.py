@@ -30,6 +30,11 @@ Model [AI derivation; b and F are the two stores, mapping AI_GUESS]
        mean of the eddy time 1/(g F) and the drain time 1/c, first order in the damping terms.
     5. Fast refill with kappa = c tau_b fixed and tau_b -> 0: b follows b* - kappa F at once, the fixed point
        is unchanged and the motion tends to RC3's one-variable model, first order in tau_b.
+    6. In measurable terms (k -> infinity, no eddy self-friction): F = (b* - s_c)/(c tau_b), so
+       c g F = sigma_E/tau_b with sigma_E = g (b* - s_c), the eddy growth rate on the eddy-free (radiative)
+       state. Weak-damping period -> 2 pi sqrt(tau_b/sigma_E): two numbers the field publishes, the
+       radiative relaxation time and the growth rate of eddies on radiative equilibrium. Finite k corrects it
+       at first order in 1/k. The damping rate is at least 1/(2 tau_b).
 
 What the action does NOT fix: tau_b, c, g, k, s_c, b*. No Earth numbers; test inputs are AI choices.
 """
@@ -82,3 +87,8 @@ def run_quasi_static(F0, t, bs, sc, kappa, g, k):
     f = lambda _t, y: [g * y[0] * (bs - kappa * y[0] - sc - y[0] / k)]
     sol = solve_ivp(f, (t[0], t[-1]), [F0], t_eval=t, method="DOP853", rtol=1e-11, atol=1e-13)
     return sol.y[0]
+
+
+def period_measurable(tau: float, sigma_E: float) -> float:
+    """Step 6: 2 pi sqrt(tau_b/sigma_E), the k -> infinity weak-damping period."""
+    return 2.0 * pi * sqrt(tau / sigma_E)
