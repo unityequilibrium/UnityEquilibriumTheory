@@ -119,3 +119,13 @@ def test_memory_time_tied_to_forcing(seed: int) -> None:
     bs, sc, tau, c, g, k = draw(seed)
     r, _, lam = m.moon_parameters(bs, sc, tau, c, g, k)
     assert m.memory_time_from_forcing(lam, tau, g * (bs - sc)) == pytest.approx(r, rel=1e-13)
+
+
+@pytest.mark.parametrize("seed", SEEDS)
+def test_natural_frequency_set_by_forcing_alone(seed: int) -> None:
+    bs, sc, tau, c, g, k = draw(seed)
+    D = np.linalg.det(m.jacobian(bs, sc, tau, c, g, k))
+    assert D == pytest.approx(m.natural_frequency_sq(bs, sc, tau, g), rel=1e-12)
+    # independent of the eddy constants c and k
+    D2 = np.linalg.det(m.jacobian(bs, sc, tau, 3.7 * c, g, 0.3 * k))
+    assert D2 == pytest.approx(D, rel=1e-12)

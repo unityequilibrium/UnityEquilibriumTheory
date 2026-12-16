@@ -43,6 +43,9 @@ Model [AI derivation; b and F are the two stores, mapping AI_GUESS]
        b'' + b'/r + alpha mu b = G (r about 4 days, alpha mu about 0.05 per day^2, as quoted by Moon et al.).
     8. What RC4 adds: the fixed point ties Moon's two fitted constants to the forcing,
        lambda/r = c g F = sigma_E/(tau_b + 1/lambda), so r = (lambda tau_b + 1)/sigma_E.
+    9. Exact for every k: det J = D = sigma_E/tau_b. The undamped natural frequency squared of the pair is
+       set by the forcing alone, (gamma + lambda)/r = sigma_E/tau_b, with no eddy parameter in it. This is the
+       clean form of step 8; comparing r alone needs lambda, which the field infers together with r.
 
 What the action does NOT fix: tau_b, c, g, k, s_c, b*. No Earth numbers; test inputs are AI choices.
 """
@@ -111,3 +114,8 @@ def moon_parameters(bs, sc, tau, c, g, k) -> tuple[float, float, float]:
 def memory_time_from_forcing(lam: float, tau: float, sigma_E: float) -> float:
     """Step 8: r = (lambda tau_b + 1)/sigma_E."""
     return (lam * tau + 1.0) / sigma_E
+
+
+def natural_frequency_sq(bs, sc, tau, g) -> float:
+    """Step 9: D = sigma_E/tau_b, exact for every k."""
+    return g * (bs - sc) / tau
