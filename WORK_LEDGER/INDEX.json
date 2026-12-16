@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 109,
-    "entries": 1474,
+    "entries": 1475,
     "by_stream": {
       "book-history": 94,
       "operations": 162,
-      "research": 1217,
+      "research": 1218,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -560,8 +560,8 @@
     },
     {
       "path": "2026/2026-12-16.md",
-      "sha256": "7ad166669cde1a76482ae4bd202ffb3064bbeedd0bfc118e8b51a599aca297a4",
-      "entries": 2
+      "sha256": "3e5ab14689b4d23a0eebadfb99f5d296c480c7bd5947d8510be4c69a412f47bf",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -30001,9 +30001,29 @@
       "source": "2026/2026-12-16.md",
       "anchor": "author-answer-psi-is-neither-dark-energy-nor-dark-matter",
       "start_line": 13,
-      "end_line": 21,
+      "end_line": 22,
       "title": "Author answer: psi is neither dark energy nor dark matter",
-      "entry_sha256": "3a8bfb2b459123b842c96d48dc593e9a63680e96956cd39a472b04a0d7a1d7b4",
+      "entry_sha256": "fae174d11592cb32161821f39bcd7878eb42c20741d7530f9caa388ee28e8e45",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#author-answer-psi-writes-something-that-already-exists",
+      "source": "2026/2026-12-16.md",
+      "anchor": "author-answer-psi-writes-something-that-already-exists",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "Author answer: psi writes something that already exists",
+      "entry_sha256": "6026c7669a8e70c278e98a25ecf11a84df9bf2bcc859fbb5d8c50a550e6fa737",
       "stream": "research",
       "areas": [
         "research-core"

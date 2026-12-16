@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-16 Author answer: psi writes something that already exists (no card, no calculation)
+- Owner chose "Something that exists" over "A new field" in chat. Recorded in AUTHOR_PROPOSITION.md section 4. Consistent with 2026-11-17 and "nothing new in the universe".
+- AI reading, unchecked: the Theory Card's degenerate point epsilon = 0 (no psi kinetic term) is the form nearest to metric f(R), which the field shows equals Brans-Dicke omega = 0 [recall, Sotiriou-Faraoni 2010]; then psi would be curvature written as a field.
+- Which existing thing psi writes is not chosen yet. Theory Card unchanged.
+
 ## 2026-12-16 Author answer: psi is neither dark energy nor dark matter (no card, no calculation)
 - Asked which role fixes m_psi (dark energy ~1e-33 eV / fuzzy dark matter 1e-22..1e-19 eV / neither); owner answered "neither" and that UET adds nothing new to the universe. Quoted in AUTHOR_PROPOSITION.md section 4.
 - Found first from the records: with g_c = 0 (beta_s = 0) and only vacuum differences gravitating, m_psi has no forced floor (route-B loop gone; xi loop ~1e-33 eV sqrt|xi_c|).
