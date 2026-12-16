@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 109,
-    "entries": 1477,
+    "entries": 1478,
     "by_stream": {
       "book-history": 94,
       "operations": 162,
-      "research": 1220,
+      "research": 1221,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -560,8 +560,8 @@
     },
     {
       "path": "2026/2026-12-16.md",
-      "sha256": "fea967729a8b703a54c34bd4d4bf1ed607131caf4173c537c7b7172ee1b0c7db",
-      "entries": 5
+      "sha256": "9398472043aced1cde862e2b5e5b577589c7467e0b8055d7f39e11c5e62e3587",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -30061,9 +30061,29 @@
       "source": "2026/2026-12-16.md",
       "anchor": "author-decision-psi-has-no-motion-of-its-own-k--0",
       "start_line": 44,
-      "end_line": 52,
+      "end_line": 53,
       "title": "Author decision: psi has no motion of its own (k = 0)",
-      "entry_sha256": "2146b37b02a9d0a67e5f5a9cab79c1cb641f5289cd867b830c7212e8a674b09a",
+      "entry_sha256": "b78c02f77399962c54c0eae86f3aaff83fa5aba4f2f951b18bc7e74c9c54809b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#theory-card-v3-draft",
+      "source": "2026/2026-12-16.md",
+      "anchor": "theory-card-v3-draft",
+      "start_line": 54,
+      "end_line": 62,
+      "title": "Theory Card v3 draft",
+      "entry_sha256": "ab57370c80c35ac1193f2cce4e578cf37ab7c22d70b614dc067a29db644b5765",
       "stream": "research",
       "areas": [
         "research-core"

@@ -1,0 +1,136 @@
+{
+  "schema": "uet-theory-card-v2",
+  "card_id": "UET_PARENT",
+  "version": 3,
+  "status": "DRAFT",
+  "drafted_by": "claude",
+  "draft_date": "2026-12-16",
+  "role": "proposed successor of v1 (core/theory_card.json stays the card in force until the author approves); v1 restricted by four author decisions, no new term",
+  "author_decisions": [
+    {
+      "date": "2026-12-15",
+      "decision": "g_c = 0 exactly (space structure is not a fifth force)",
+      "source": "chat"
+    },
+    {
+      "date": "2026-12-16",
+      "decision": "xi_c < 0 (dense matter calms psi)",
+      "source": "chat"
+    },
+    {
+      "date": "2026-12-16",
+      "decision": "psi is neither dark energy nor dark matter; psi writes something that already exists, not a new field",
+      "source": "chat"
+    },
+    {
+      "date": "2026-12-16",
+      "decision": "k = 0 (psi has no motion of its own)",
+      "source": "chat"
+    }
+  ],
+  "core_equations": [
+    {
+      "formula_id": "UET-V3-GRAVITY",
+      "expression": "S_grav = int d^4x sqrt(-g) f(R), f(R) = (R - 2 Lambda_eff)/(2 kappa) + a (R - R_c)^2 theta(s_xi (R - R_c)), a = 1/(12 kappa M0^2) >= 0, s_xi = sign(xi) = -1",
+      "derived_from": "v1 UET-PARENT-ACTION-001 with k = 0, h = g_c = 0 (C_FR1_PSI_AS_CURVATURE): a = eps xi^2/(4 lam kappa^2), M0^2 = lam kappa/(3 eps xi^2), R_c = 2 Lambda + kappa mu2/xi, Lambda_eff absorbs rho_star",
+      "code_path": "core/03_lanes/scalar_tensor/uet_psi_as_curvature.py::f_of_R",
+      "level": "L0_SPECULATIVE"
+    },
+    {
+      "formula_id": "UET-V3-PSI",
+      "expression": "psi is not independent: delta^2 = (xi (R - 2 Lambda)/kappa - mu2)/lam where that is positive, else delta = 0; f_R = F(delta)/(2 kappa)",
+      "code_path": "core/03_lanes/scalar_tensor/uet_psi_as_curvature.py::delta_sq_of_R",
+      "level": "L0_SPECULATIVE"
+    },
+    {
+      "formula_id": "UET-V3-MATTER",
+      "expression": "S_matter = Standard Model fermions and gauge fields as given (v1 UET-PARENT-MATTER-B with s(psi) = 1 because g_c = 0), minimally coupled to g_mn; chi_A kept as the low-energy limit of bosonic composites with W(|chi|^2) and no portal",
+      "code_path": "core/03_lanes/scalar_tensor/uet_fermion_matter.py::source_fermion",
+      "level": "L0_SPECULATIVE"
+    }
+  ],
+  "unit_system": "natural units hbar = c = 1",
+  "sign_convention": "metric signature (-,+,+,+); L contains +f(R)",
+  "fields_parameters": [
+    {
+      "symbol": "g_mn",
+      "meaning": "metric (the only gravitational field)"
+    },
+    {
+      "symbol": "kappa",
+      "meaning": "8 pi G"
+    },
+    {
+      "symbol": "Lambda_eff",
+      "meaning": "cosmological constant; only differences of vacuum energy gravitate (author 2026-12-09), value open"
+    },
+    {
+      "symbol": "R_c",
+      "meaning": "curvature threshold where psi switches on (from mu2/xi)"
+    },
+    {
+      "symbol": "M0",
+      "meaning": "R^2 scale (from lam/(eps xi^2)); scalaron mass^2 = M0^2 - R_c/3 on the active side"
+    },
+    {
+      "symbol": "psi_f, A_mu^a, m_f",
+      "meaning": "Standard Model as given"
+    },
+    {
+      "symbol": "chi_A, m2, lambda_chi",
+      "meaning": "low-energy bosonic composites (v1 lane), decoupled from psi"
+    }
+  ],
+  "removed_from_v1": [
+    "k (author: 0)",
+    "h / g_c (author: 0)",
+    "m_psi2 as a propagating mass (no propagating psi)",
+    "epsilon, xi, mu2, lam, rho_star as separate parameters (only a, R_c, Lambda_eff and sign(xi) enter)"
+  ],
+  "nearest_known_class": {
+    "name": "metric f(R) gravity: GR + Lambda on one side of a curvature threshold, Starobinsky R^2 on the other; equivalently Brans-Dicke omega = 0 with a potential",
+    "references": [
+      "T. P. Sotiriou and V. Faraoni, Rev. Mod. Phys. 82, 451 (2010) [memory]",
+      "A. A. Starobinsky, Phys. Lett. B 91, 99 (1980) [memory]",
+      "A. De Felice and S. Tsujikawa, Living Rev. Relativ. 13, 3 (2010) [memory]"
+    ]
+  },
+  "differences_from_known_class": [],
+  "difference_note": "None found. The thresholded form theta(s_xi (R - R_c)) was not checked against the f(R) literature (AI, open). Layer 1 has no UET-distinct prediction; any difference must come from layers 2-3.",
+  "redundant_parameters": [
+    {
+      "parameter": "rho_star",
+      "absorbed_by": "Lambda_eff"
+    },
+    {
+      "parameter": "eps, xi, lam, mu2",
+      "absorbed_by": "a (or M0), R_c and sign(xi)"
+    }
+  ],
+  "predictions": [
+    {
+      "observable": "no fifth force, no composition dependence, no drift of m_p/m_e or alpha at any precision",
+      "system": "MICROSCOPE, torsion balances, atomic clocks, quasar lines",
+      "claim_id": "C_T051_ROUTE_B_MICROSCOPE_G_C"
+    },
+    {
+      "observable": "PPN gamma = 1 and no scalarization or dipole radiation",
+      "system": "Cassini, binary pulsars"
+    },
+    {
+      "observable": "if R_c < 4 Lambda_eff (e.g. mu2 >= 0): exactly GR + Lambda everywhere, w = -1",
+      "system": "cosmology",
+      "claim_id": "C_FR1_PSI_AS_CURVATURE"
+    },
+    {
+      "observable": "if R_c > 4 Lambda_eff: an R^2 correction only at low curvature (voids, late universe); not computed",
+      "system": "cosmology, open"
+    }
+  ],
+  "open_author_decisions": [
+    "sign of mu2, i.e. whether R_c lies above the vacuum curvature 4 Lambda_eff (whether psi ever switches on)",
+    "whether the approved parallel card v2 (dilaton with its own kinetic term) is affected by k = 0; this draft assumes it is not"
+  ],
+  "evidence_impact": "k > 0 lanes (thawing dark energy C1-C3, T040, T041; dark-matter route A, BG1-BG3; T001 scalarization map) refer to v1 and keep their levels; they are not predictions of v3. Test Cards keep their v1 reference.",
+  "note": "Drafted by Claude 2026-12-16 after the author said 'Draft the card'. Not approved: do not cite as the card in force. The f(R) form was checked at 200 random points against uet_psi_as_curvature.f_of_R (max relative difference 9e-16, scratch check)."
+}

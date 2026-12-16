@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-16 Theory Card v3 drafted (DRAFT, not approved)
+- Owner said "Draft the card". core/theory_card_v3_draft.json and THEORY_CARD_V3_DRAFT.md: v1 restricted by the four author decisions (g_c = 0, xi_c < 0, psi not new, k = 0); no new term.
+- Gravity: f(R) = (R - 2 Lambda_eff)/(2 kappa) + a (R - R_c)^2 theta(sign(xi)(R - R_c)), a = 1/(12 kappa M0^2); checked against C_FR1's f_of_R at 200 points (9e-16).
+- Matter: Standard Model as given with s(psi) = 1; chi without portal. Parameters left: kappa, Lambda_eff, R_c, M0, sign(xi).
+- No difference from the known class; k > 0 lanes keep v1 and their levels. v1 stays in force until the author approves.
+
 ## 2026-12-16 Author decision: psi has no motion of its own, k = 0 (no card, no calculation)
 - Owner chose "No motion (k = 0)" over keeping k > 0. Recorded in AUTHOR_PROPOSITION.md section 4.
 - By C_FR1 (L1): the card is metric f(R); with g_c = 0 and xi_c < 0 it is exactly GR + Lambda if mu2 >= 0, with an R^2 branch only below R_c if mu2 < 0. m_psi as a propagating mass no longer exists; open: sign of mu2 and lam/(eps xi^2).
