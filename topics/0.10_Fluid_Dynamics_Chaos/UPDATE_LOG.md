@@ -1,5 +1,12 @@
 # Topic 0.10 update log
 
+## 2026-12-16 - Wave RC3: an algebraic eddy-flux closure for simulation (L1)
+
+- Code `core/03_lanes/persistence/uet_eddy_closure.py`, 42 physics tests; claim `C_RC3_EDDY_CLOSURE`. Claude Opus 5.5.
+- Closure F = k (eta/S - s_c)^+ is exact at steady state; eddies relax at lambda = g F (1/k - s'(F)).
+- Under forcing at frequency omega the closure lags with error about (peak-to-peak/2)(omega/lambda), first order: valid when forcing is slow against eddy adjustment. Not UET-distinct (flux-gradient closures).
+- Ledger entries for the RC2 map addendum and RC3 wait: the shared daily ledger holds another agent's uncommitted lines.
+
 ## 2026-12-16 - Wave RC2: eddies on two resources pin supercriticality, not the contrast (L1)
 
 - Code `core/03_lanes/persistence/uet_two_resource_routes.py`, 63 physics tests; claim `C_RC2_TWO_RESOURCE_ROUTES`. Claude Opus 5.5.

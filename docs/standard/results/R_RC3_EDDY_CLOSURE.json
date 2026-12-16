@@ -1,0 +1,46 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_RC3_EDDY_CLOSURE",
+  "claim_id": "C_RC3_EDDY_CLOSURE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "closure",
+      "value": "F = k (eta/S - s_c)^+",
+      "uncertainty": "exact at RC2 steady state (rel 1e-12)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "relaxation rate lambda (AI example eta*=2, S*=1, B_h=B_v=1, gamma=0.5, s_c=1, k=0.5, g=1)",
+      "value": 0.94504,
+      "uncertainty": 1e-05,
+      "unit": "per unit time"
+    },
+    {
+      "name": "lag error / ((peak-to-peak/2) omega/lambda) in the example",
+      "value": 1.03,
+      "uncertainty": 0.01,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "order of lag error in omega",
+      "value": 1.0,
+      "uncertainty": 0.1,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics tests",
+      "value": 42,
+      "uncertainty": 0,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_eddy_closure.py",
+    "commit": "5af28316a"
+  },
+  "artifacts": [],
+  "date": "2026-12-16",
+  "note": "Algebraic eddy-flux closure from the RC2 route equation: F = k (eta/S - s_c)^+, exact at steady state. Eddies relax on lambda = g F (1/k - s'(F)); under forcing at frequency omega the closure lags with relative error about (peak-to-peak/2)(omega/lambda), first order. So the closure holds when the forcing is slow against eddy adjustment (seasons against days). k -> infinity returns RC2 threshold flux, order 1. Field: flux-gradient closures (Held and Larichev 1996 [memory]; Gallet and Ferrari 2020 [abstract]); O'Gorman 2010 MAPE [abstract]. Not UET-distinct. Cost per evaluation is algebraic; no timing claimed. Done by Claude Opus 5.5."
+}
