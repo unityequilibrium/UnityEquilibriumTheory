@@ -1,5 +1,11 @@
 # Topic 0.10 update log
 
+## 2026-12-16 - Mars values: forcing-only BAM period does not carry over (no card)
+
+- Mars radiative time 2-0.05 sols (Mitchell et al. 2015 table); no published Eady rate on Mars radiative equilibrium found. Claude Opus 5.5.
+- Decay floor 1/(2 tau_b) >= 0.25/sol versus a 20-sol swing at 0.31/sol: not weak damping, so the period needs the eddy constant k.
+- Earth had a margin of about 20; Mars has about 1. No Mars Test Card; boundary recorded in the Mars map, section 6.
+
 ## 2026-12-16 - Field map: BAM on Mars (owner chose "Mars forecast")
 
 - Map `Doc/LITERATURE_MAP_MARS_BAM_2026-12-16.md`. Mars BAM analogue found by Battalio and Lora 2021; about 20-sol pseudo-period in Battalio and Wang 2019. Claude Opus 5.5.

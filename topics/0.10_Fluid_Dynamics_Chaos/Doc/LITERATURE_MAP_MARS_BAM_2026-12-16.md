@@ -50,3 +50,29 @@ before reading the measured value? Written by Claude Opus 5.5. No calculation ye
 
 Find a published Mars radiative relaxation profile and an Eady growth rate on Mars radiative equilibrium,
 then check whether Mars is in the weak-damping regime. Only then a question brief.
+
+## 6. Mars values found (2026-12-16, owner: "Find Mars values")
+
+| Quantity | Value | Source |
+|---|---|---|
+| Radiative time-scale, Mars | 2 to 0.05 sols | Mitchell, Montabone, Thomson and Read 2015, QJRMS (doi 10.1002/qj.2376), table of planetary parameters (citing Goody and Belton 1967) |
+| Radiative time-scale, Earth (same table) | 30 to 2 days | same |
+| Rossby deformation radius | 920 km (Earth 1100 km) | same |
+| Baroclinic wave periods at Jezero | 2-5 sols | Sanchez-Lavega et al. 2024, arXiv 2401.12931 |
+| Eady growth rate on Mars radiative equilibrium | **not found** | three searches; no Mars Held-Suarez-type benchmark with a published equilibrium profile was found either |
+
+**Damping check, in words with the published ranges only (not a result):**
+- In RC4 the swing decays at least at the rate 1/(2 tau_b), because radiation damps the contrast store.
+  With tau_b at most 2 sols, that rate is at least 0.25 per sol.
+- A 20-sol swing has angular frequency 2 pi/20, about 0.31 per sol.
+- The decay rate is about as large as the swing frequency. **Mars is not in the weak-damping regime.**
+  The observed period then depends on the damping, and the damping carries the eddy constant k.
+- So the property that made T054 useful (frequency from forcing alone, no eddy constant) **does not carry
+  over to Mars**. A Mars test would need k, so it would have as many free numbers as the field's fit.
+- Earth, for contrast: tau_b = 40 d gives a decay floor of 0.0125 per day against a 25-day swing at
+  0.25 per day, so the weak-damping reading held there by a factor of about 20.
+
+**Decision recorded:** no Mars Test Card. The forcing-only relation stands on Earth (T054, L2) and is
+expected to fail as a period predictor wherever 1/tau_b is comparable to the swing frequency. That
+statement is itself a derived boundary of RC4, not a new claim. If the 20-sol Mars signal is real and
+RC4 applies, the eddy feedback gF/k must nearly cancel 1/tau_b; that is a question, not a result.
