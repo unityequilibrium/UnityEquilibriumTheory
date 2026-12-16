@@ -35,6 +35,14 @@ Model [AI derivation; b and F are the two stores, mapping AI_GUESS]
        state. Weak-damping period -> 2 pi sqrt(tau_b/sigma_E): two numbers the field publishes, the
        radiative relaxation time and the growth rate of eddies on radiative equilibrium. Finite k corrects it
        at first order in 1/k. The damping rate is at least 1/(2 tau_b).
+    7. Same equation as the field's BAM oscillator. Moon, Manucharyan and Dijkstra 2021 (arXiv 2102.04277,
+       eq. 51, read 2026-12-16) write x'' + (1/r + gamma) x' + (gamma + lambda)/r x = forcing, with r the eddy
+       memory time (1-4 days), 1/gamma the seasonal heat-flux damping (about 1.5 months) and lambda the
+       diffusive equilibration rate. The linearised RC4 pair is exactly this with
+       r = k/(g F), gamma = 1/tau_b, lambda = c k. With gamma -> 0 it is Thompson and Barnes 2014's
+       b'' + b'/r + alpha mu b = G (r about 4 days, alpha mu about 0.05 per day^2, as quoted by Moon et al.).
+    8. What RC4 adds: the fixed point ties Moon's two fitted constants to the forcing,
+       lambda/r = c g F = sigma_E/(tau_b + 1/lambda), so r = (lambda tau_b + 1)/sigma_E.
 
 What the action does NOT fix: tau_b, c, g, k, s_c, b*. No Earth numbers; test inputs are AI choices.
 """
@@ -92,3 +100,14 @@ def run_quasi_static(F0, t, bs, sc, kappa, g, k):
 def period_measurable(tau: float, sigma_E: float) -> float:
     """Step 6: 2 pi sqrt(tau_b/sigma_E), the k -> infinity weak-damping period."""
     return 2.0 * pi * sqrt(tau / sigma_E)
+
+
+def moon_parameters(bs, sc, tau, c, g, k) -> tuple[float, float, float]:
+    """Step 7: (r, gamma, lambda) of Moon et al. 2021 eq. 51 for the linearised RC4 pair."""
+    _, F = fixed_point(bs, sc, tau, c, k)
+    return k / (g * F), 1.0 / tau, c * k
+
+
+def memory_time_from_forcing(lam: float, tau: float, sigma_E: float) -> float:
+    """Step 8: r = (lambda tau_b + 1)/sigma_E."""
+    return (lam * tau + 1.0) / sigma_E

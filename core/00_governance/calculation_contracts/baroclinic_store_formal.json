@@ -7,9 +7,9 @@
     "reviewer": "tool:new_formal_contract",
     "rationale": "Formal coverage generated from Standard v2 records; evidence level is set in docs/standard, not here."
   },
-  "question": "With baroclinicity as a store refilled by radiation and drained by eddies, what swing period and damping follow, and when does the one-variable eddy closure return?",
+  "question": "With baroclinicity as a store refilled by radiation and drained by eddies, what swing period and damping follow, how does the pair map onto the field's BAM oscillator, and when does the one-variable eddy closure return?",
   "output": {
-    "quantity": "fixed point, Jacobian, swing frequency and damping of the baroclinicity-eddy two-store system; period 2 pi sqrt(tau_b/sigma_E) in measurable terms",
+    "quantity": "fixed point, Jacobian, swing frequency and damping; period 2 pi sqrt(tau_b/sigma_E); map to Moon et al. 2021 eq. 51 (r, gamma, lambda) and r = (lambda tau_b + 1)/sigma_E",
     "unit": "natural",
     "domain": "declared formal domain of the code",
     "accuracy": "exact or as asserted by the listed physics tests",
@@ -117,14 +117,14 @@
       "path": "core/03_lanes/persistence/uet_baroclinic_store.py",
       "kind": "working_file",
       "role": "code",
-      "sha256": "86cc4715bec6afd61d2b2678761558e79e20632746a65e8fd831637644953107",
+      "sha256": "77d20b081accf5b4308ad676db17c1c4e5c6d1d5b41720deb16c39f38d38be26",
       "availability": "REQUIRED"
     },
     {
       "path": "core/05_tests/physics/test_baroclinic_store.py",
       "kind": "working_file",
       "role": "code",
-      "sha256": "440022d723b1fb66278169ad173ea18c93413c21f16c1afeaadaef20d928b8e6",
+      "sha256": "377f96c423120816fc8a7ed504294937dce25252ee15f66e218fe0b54387aa1f",
       "availability": "REQUIRED"
     }
   ],

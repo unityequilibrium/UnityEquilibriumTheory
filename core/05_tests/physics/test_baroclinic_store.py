@@ -102,3 +102,20 @@ def test_measurable_period_is_large_k_limit(seed: int) -> None:
     errs = [abs(m.weak_damping_period(bs, sc, tau, c, g, k) - target) / target for k in ks]
     orders = [log(errs[i] / errs[i + 1]) / log(ks[i + 1] / ks[i]) for i in range(2)]
     assert all(0.95 < p < 1.05 for p in orders)
+
+
+@pytest.mark.parametrize("seed", SEEDS)
+def test_linearised_pair_is_moon_eq51(seed: int) -> None:
+    bs, sc, tau, c, g, k = draw(seed)
+    J = m.jacobian(bs, sc, tau, c, g, k)
+    r, gam, lam = m.moon_parameters(bs, sc, tau, c, g, k)
+    # characteristic polynomial s^2 - tr(J) s + det(J) against s^2 + (1/r + gamma) s + (gamma + lambda)/r
+    assert -np.trace(J) == pytest.approx(1 / r + gam, rel=1e-13)
+    assert np.linalg.det(J) == pytest.approx((gam + lam) / r, rel=1e-12)
+
+
+@pytest.mark.parametrize("seed", SEEDS)
+def test_memory_time_tied_to_forcing(seed: int) -> None:
+    bs, sc, tau, c, g, k = draw(seed)
+    r, _, lam = m.moon_parameters(bs, sc, tau, c, g, k)
+    assert m.memory_time_from_forcing(lam, tau, g * (bs - sc)) == pytest.approx(r, rel=1e-13)
