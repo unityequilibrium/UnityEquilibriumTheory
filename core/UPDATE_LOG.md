@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-17 SW2: gradient, turbulence, zonal flow (C_SW2_THREE_STORE_SWING, L1)
+- Owner chose "Three-store wave". Turbulence level is fixed by the zonal-flow balance, E* = gamma/b, not by the gradient.
+- A2 = gamma G0 + (gamma/b)(1/tau - gamma)(c g tau + inv_k): SW1's constant-free G0/tau exactly when flow damping = refill rate.
+- A1 A2 - A3 > 0 always: the store law with three stores gives only damped swings. L-H dithering cycles need an added term (Kim-Diamond mean-shear suppression); that term is outside the store law as written.
+- 80 physics tests; contract three_store_swing_formal. Forms are AI choices. Not UET-distinct.
+
 ## 2026-12-17 Field map for SW1 swing data (no card)
 - Owner chose "Map swing data". Map core/03_lanes/persistence/LITERATURE_MAP_STORE_SWING_DATA_2026-12-17.md. Claude Opus 5.5.
 - Finding in words: eat-to-grow consumers (G = e u - m) cannot have u' = 0 with G' != 0, so every biological swing is the field's own chemostat Jacobian (B1). The constant-free swing belongs to gradient-driven instabilities (BAM).

@@ -875,6 +875,15 @@
       "note": "Derivation and physics tests only; forms of G and u are AI choices. Not UET-distinct. Claude Opus 5.5."
     },
     {
+      "claim_id": "C_SW2_THREE_STORE_SWING",
+      "statement": "With a third store (zonal flow fed by turbulence on a refilled gradient), the swing coefficient A2 = gamma G0 + (gamma/b)(1/tau - gamma)(c g tau + inv_k) reduces to SW1's constant-free G0/tau when the flow damping equals the refill rate, and the three-store law alone is always stable, so a self-sustained cycle needs an added term.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW2_THREE_STORE_SWING"
+      ],
+      "note": "Derivation and physics tests only; forms are AI choices; nearest theory Kim-Diamond 2003. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
       "claim_id": "C_FLUID_FROM_ACTION",
       "statement": "At long wavelengths the parent action's matter sector is a fluid obeying Navier-Stokes with one extra body force from psi, f = (1/2) g_c <|chi|^2> grad psi = -(dp/dm^2) g_c grad psi, which for a dilute gas is -n grad m_eff (each particle pushed down the gradient of its own mass); for chi = nucleon it is at most 5.1e-12 of gravity, so laboratory flows are unchanged.",
       "level": "L1_CONSISTENT",

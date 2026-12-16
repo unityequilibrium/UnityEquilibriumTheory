@@ -1,0 +1,34 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SW2_THREE_STORE_SWING",
+  "claim_id": "C_SW2_THREE_STORE_SWING",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "physics tests passed (fixed point, finite-difference Jacobian, characteristic coefficients, A2 closed form, matched-damping identity, Hurwitz stability, nonlinear small-swing period, weak-damping order)",
+      "value": 80,
+      "uncertainty": "rel 1e-10 (formulas), 1e-6 (finite differences), 2e-3 (period)",
+      "unit": "count"
+    },
+    {
+      "name": "A2 at gamma = 1/tau equals G0/tau over four decades of a, b, c, inv_k",
+      "value": "yes",
+      "uncertainty": "rel 1e-10",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "order of |omega^2 - A2|/A2 as the damping scale halves",
+      "value": "> 0.9",
+      "uncertainty": "20 draws",
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_three_store_swing.py",
+    "commit": "626daa73d"
+  },
+  "artifacts": [],
+  "date": "2026-12-17",
+  "note": "Gradient P refilled toward P0 in tau, turbulence E on the excess gradient, zonal flow V fed by E and damped at gamma. E* = gamma/b. A2 = gamma G0 + (gamma/b)(1/tau - gamma)(c g tau + inv_k), with G0 = g (P0 - P_c); constant-free G0/tau (SW1) exactly when gamma = 1/tau. A1 A2 - A3 > 0 always, so the three-store law alone gives only damped swings; a limit cycle (L-H dithering) needs an added term such as Kim-Diamond's mean-shear suppression of the zonal flow. Forms are AI choices; not UET-distinct. Claude Opus 5.5."
+}
