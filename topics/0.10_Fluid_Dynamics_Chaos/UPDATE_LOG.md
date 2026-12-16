@@ -1,5 +1,11 @@
 # Topic 0.10 update log
 
+## 2026-12-16 - Test Card T054 drafted (CONSTRAINT, not approved): BAM natural frequency from forcing alone
+
+- Card `docs/standard/tests/T054.json`, script `core/03_lanes/persistence/t054_bam_natural_frequency.py` (refuses before approval), data `BAM_OSCILLATOR_CONSTANTS`, claim `C_T054_BAM_FREQUENCY_FROM_FORCING` at L0. Claude Opus 5.5.
+- R = (sigma_E/tau_b)/alpha_mu at 45 deg, 500 hPa; PASS within 1.5x, FAIL beyond 2x. Outcome effectively known (hand estimate R about 0.87), disclosed.
+- Before approval: check the Held-Suarez constants against the 1994 paper (from AI memory). Not run.
+
 ## 2026-12-16 - sigma_E from the Held-Suarez equilibrium profile: forecast within 1.0-1.4x of Thompson-Barnes
 
 - No published radiative-equilibrium Eady rate found in two searches. Computed from the Held-Suarez T_eq formula [memory]: sigma_E = 1.6-2.0 per day at 40-50 deg, 500-700 hPa (equilibrium N is about 5e-3, half the observed). Claude Opus 5.5.

@@ -856,6 +856,13 @@
       "note": "Author chose 'Read Moon 2021' 2026-12-16. UET reproduces the field's oscillator; the added relation is untested. Mapping AI_GUESS."
     },
     {
+      "claim_id": "C_T054_BAM_FREQUENCY_FROM_FORCING",
+      "statement": "The natural frequency squared of the baroclinic annular mode equals sigma_E/tau_b, the Eady growth rate on radiative equilibrium over the radiative relaxation time, with no fitted eddy constant (to be confronted in T054).",
+      "level": "L0_SPECULATIVE",
+      "evidence": [],
+      "note": "Derived in RC4/RC5 (L1). Test Card T054 drafted 2026-12-16, not approved. Claude Opus 5.5."
+    },
+    {
       "claim_id": "C_FLUID_FROM_ACTION",
       "statement": "At long wavelengths the parent action's matter sector is a fluid obeying Navier-Stokes with one extra body force from psi, f = (1/2) g_c <|chi|^2> grad psi = -(dp/dm^2) g_c grad psi, which for a dilute gas is -n grad m_eff (each particle pushed down the gradient of its own mass); for chi = nucleon it is at most 5.1e-12 of gravity, so laboratory flows are unchanged.",
       "level": "L1_CONSISTENT",
