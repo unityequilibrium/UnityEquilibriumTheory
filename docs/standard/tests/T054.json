@@ -30,11 +30,11 @@
     "evaluation point 45 deg, 500 hPa (AI choice, preregistered)",
     "tau_b = Held-Suarez tau_a (AI choice of radiative time)",
     "Eady coefficient 0.31 (field)",
-    "Held-Suarez constants as registered",
+    "Held-Suarez constants as registered (checked against Heng et al. 2011)",
     "alpha_mu as quoted by Moon et al. 2021"
   ],
   "pass_criterion": "PASS if 1/1.5 <= R <= 1.5.",
   "fail_criterion": "FAILED if R < 0.5 or R > 2; INCONCLUSIVE if 1.5 < R <= 2 or 0.5 <= R < 1/1.5, or if any registered value disagrees with its source text.",
   "drafted_by": "claude",
-  "note": "Drafted by Claude Opus 5.5 on the author's word 'Draft the card'. Disclosure: the outcome is effectively known; a hand evaluation in the brief topics/0.10_Fluid_Dynamics_Chaos/Doc/PROPOSAL_BAM_PERIOD_2026-12-16.md gives R about 0.87 at this point (0.70-0.98 over 40-50 deg, 500-700 hPa, tau_b 40-45 d). Mapping: the linearised pair is exactly Moon et al. 2021 eq. 51 (AI_FROM_FIELD for the oscillator form); reading the frequency as sigma_E/tau_b is the store-law addition. alpha_mu is a fit with no quoted error, so the factor criteria stand in for error bars. Held-Suarez is an idealized forcing, not Earth's radiation. The Held-Suarez constants are from AI memory and must be checked against the source before approval."
+  "note": "Drafted by Claude Opus 5.5 on the author's word 'Draft the card'. Disclosure: the outcome is effectively known; a hand evaluation in the brief topics/0.10_Fluid_Dynamics_Chaos/Doc/PROPOSAL_BAM_PERIOD_2026-12-16.md gives R about 0.87 at this point (0.70-0.98 over 40-50 deg, 500-700 hPa, tau_b 40-45 d). Mapping: the linearised pair is exactly Moon et al. 2021 eq. 51 (AI_FROM_FIELD for the oscillator form); reading the frequency as sigma_E/tau_b is the store-law addition. alpha_mu is a fit with no quoted error, so the factor criteria stand in for error bars. Held-Suarez is an idealized forcing, not Earth's radiation. Held-Suarez constants checked 2026-12-16 against Heng, Menou and Phillipps 2011 (arXiv 1010.1257, eqs. 14-16, Table 1), which reproduce the 1994 benchmark; the 1994 paper itself was not opened. The script now uses the benchmark's g = 9.80 and R = 287.04, which moves R by under 0.2 percent."
 }

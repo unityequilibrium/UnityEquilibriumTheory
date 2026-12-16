@@ -4,7 +4,7 @@
 
 - Card `docs/standard/tests/T054.json`, script `core/03_lanes/persistence/t054_bam_natural_frequency.py` (refuses before approval), data `BAM_OSCILLATOR_CONSTANTS`, claim `C_T054_BAM_FREQUENCY_FROM_FORCING` at L0. Claude Opus 5.5.
 - R = (sigma_E/tau_b)/alpha_mu at 45 deg, 500 hPa; PASS within 1.5x, FAIL beyond 2x. Outcome effectively known (hand estimate R about 0.87), disclosed.
-- Before approval: check the Held-Suarez constants against the 1994 paper (from AI memory). Not run.
+- Held-Suarez constants checked against Heng, Menou and Phillipps 2011 (arXiv 1010.1257, eqs. 14-16, Table 1): all match; tau = 40 d applies above sigma = 0.7, so it holds at 500 hPa. Script uses g = 9.80, R = 287.04. Not run; awaiting author approval.
 
 ## 2026-12-16 - sigma_E from the Held-Suarez equilibrium profile: forecast within 1.0-1.4x of Thompson-Barnes
 

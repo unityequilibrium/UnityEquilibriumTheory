@@ -31,7 +31,7 @@ MANIFEST = ROOT / "docs/standard/data_manifest.json"
 CARD = ROOT / "docs/standard/tests/T054.json"
 DATA_ID = "BAM_OSCILLATOR_CONSTANTS"
 
-G, R_DRY, A_EARTH, OMEGA, KAPPA, P0 = 9.81, 287.0, 6.371e6, 7.292e-5, 2.0 / 7.0, 1.0e5
+G, R_DRY, A_EARTH, OMEGA, KAPPA, P0 = 9.80, 287.04, 6.371e6, 7.292e-5, 2.0 / 7.0, 1.0e5  # Held-Suarez Table 1 values
 PHI_DEG, P_PA = 45.0, 500.0e2  # preregistered evaluation point
 
 
