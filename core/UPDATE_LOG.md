@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-17 Field map for SW1 swing data (no card)
+- Owner chose "Map swing data". Map core/03_lanes/persistence/LITERATURE_MAP_STORE_SWING_DATA_2026-12-17.md. Claude Opus 5.5.
+- Finding in words: eat-to-grow consumers (G = e u - m) cannot have u' = 0 with G' != 0, so every biological swing is the field's own chemostat Jacobian (B1). The constant-free swing belongs to gradient-driven instabilities (BAM).
+- Plasma L-H dithering (400-800 Hz on ST40) is gradient-driven but has a third store (zonal flow). AI hope that chemostat data would help was misplaced.
+- Next: three-store wave (gradient, turbulence, zonal flow), or search ocean eddy saturation and annulus vacillation.
+
 ## 2026-12-17 SW1: swing of any store on a refilled resource (C_SW1_STORE_RESOURCE_SWING, L1)
 - Owner chose "Run the wave". dR/dt = (R0-R)/tau - F u(R), dF/dt = F (G(R) - inv_k F): exact det = G/tau + G F u' + (R0-R) G'/tau.
 - Linear growth and resource-free intake: det = G(R0)/tau for any self-limit, so RC4's sigma_E/tau_b is one case of the layer-3 store law; the Monod chemostat gives the field's D (S0-S*) mu'(S*).
