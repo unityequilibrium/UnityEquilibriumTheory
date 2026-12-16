@@ -1,5 +1,11 @@
 # Topic 0.10 update log
 
+## 2026-12-16 - Gap check on RC5: the r gap was an AI error; natural frequency^2 = sigma_E/tau_b exactly
+
+- The forecast r = 2.5-20 d mixed Thompson-Barnes's lambda (inferred with their own r) into a prediction of r. Recorded as an AI error.
+- Exact for every k: (gamma + lambda)/r = sigma_E/tau_b, no eddy constant (142 physics tests in the RC4 file). Claude Opus 5.5.
+- Forecast 0.020-0.044 per day^2 against TB's fitted 0.05: within a factor 1.1-2.5, inside the spread of sigma_E. Deciding it needs a published radiative-equilibrium Eady growth rate.
+
 ## 2026-12-16 - RC5: the RC4 pair is the field's BAM oscillator (L1)
 
 - Read Moon et al. 2021 (arXiv 2102.04277): eq. 51 x'' + (1/r + gamma) x' + (gamma + lambda)/r x is exactly linearised RC4 with r = k/(gF), gamma = 1/tau_b, lambda = ck. Claim `C_RC5_BAM_OSCILLATOR_MAP`. Claude Opus 5.5.

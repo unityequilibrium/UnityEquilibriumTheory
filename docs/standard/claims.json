@@ -848,7 +848,7 @@
     },
     {
       "claim_id": "C_RC5_BAM_OSCILLATOR_MAP",
-      "statement": "The linearised RC4 baroclinicity-eddy pair is exactly the BAM oscillator of Moon et al. 2021 (eq. 51) with r = k/(gF), gamma = 1/tau_b, lambda = ck, and its fixed point ties the eddy memory time to the forcing, r = (lambda tau_b + 1)/sigma_E.",
+      "statement": "The linearised RC4 baroclinicity-eddy pair is exactly the BAM oscillator of Moon et al. 2021 (eq. 51) with r = k/(gF), gamma = 1/tau_b, lambda = ck, and its fixed point ties the eddy memory time to the forcing, r = (lambda tau_b + 1)/sigma_E; the natural frequency squared (gamma + lambda)/r equals sigma_E/tau_b exactly, free of eddy constants.",
       "level": "L1_CONSISTENT",
       "evidence": [
         "R_RC5_BAM_OSCILLATOR_MAP"
