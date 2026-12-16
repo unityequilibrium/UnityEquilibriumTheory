@@ -27,7 +27,7 @@ Model [AI derivation; b and F are the two stores, mapping AI_GUESS]
        trace T = -1/tau_b - g F/k, det D = g F (1/(k tau_b) + c).
     3. It swings when T^2 < 4 D, with angular frequency omega = sqrt(D - T^2/4) and damping rate -T/2.
     4. Weak damping (1/tau_b and g F/k small against sqrt(c g F)): period -> 2 pi/sqrt(c g F), the geometric
-       mean of the eddy time 1/(g F)... and the drain time 1/c, first order in the damping terms.
+       mean of the eddy time 1/(g F) and the drain time 1/c, first order in the damping terms.
     5. Fast refill with kappa = c tau_b fixed and tau_b -> 0: b follows b* - kappa F at once, the fixed point
        is unchanged and the motion tends to RC3's one-variable model, first order in tau_b.
 
