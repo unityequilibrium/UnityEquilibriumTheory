@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-16 FR1: psi as curvature: with no psi kinetic term the card is f(R) (C_FR1_PSI_AS_CURVATURE, L1)
+- Brans-Dicke form: omega = kappa k F/(4 eps xi^2 delta^2), so f(R) (omega = 0) is k = 0; epsilon -> 0 removes psi. The AI guess (epsilon = 0 is f(R), meV lab bound on m_psi) was wrong.
+- k = 0: f = (R - 2 Lambda)/(2 kappa) - eps rho_star + eps X^2/(4 lam) theta(X); GR on one side of R_c = 2 Lambda + kappa mu2/xi, R^2 (Starobinsky form) on the other, scalaron m^2 = (lam kappa/(eps xi^2) - R_c)/3.
+- With xi_c < 0 and mu2 >= 0: R_c <= 2 Lambda < R everywhere, so psi = 0 and the theory is exactly GR + Lambda; no propagating scalar, no psi mass to bound.
+- k = 0 is an AI restriction for the author's "not a new field"; not on the Theory Card (author's decision). Code uet_psi_as_curvature.py, 7 physics tests, contract psi_as_curvature_formal. Not UET-distinct.
+
 ## 2026-12-16 Author answer: psi writes something that already exists (no card, no calculation)
 - Owner chose "Something that exists" over "A new field" in chat. Recorded in AUTHOR_PROPOSITION.md section 4. Consistent with 2026-11-17 and "nothing new in the universe".
 - AI reading, unchecked: the Theory Card's degenerate point epsilon = 0 (no psi kinetic term) is the form nearest to metric f(R), which the field shows equals Brans-Dicke omega = 0 [recall, Sotiriou-Faraoni 2010]; then psi would be curvature written as a field.

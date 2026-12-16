@@ -66,6 +66,15 @@
       "note": "Background forecast, no data (author chose the negative-xi branch, 2026-12-03, chat). Ye's 5 percent stronger early gravity sits at the BBN 2-sigma edge. Same direction as Ballardini et al. 2020: tension reduced, not removed. Not UET-distinct."
     },
     {
+      "claim_id": "C_FR1_PSI_AS_CURVATURE",
+      "statement": "With no psi kinetic term (k = 0) and g_c = 0 the parent action is metric f(R): f = (R - 2 Lambda)/(2 kappa) - eps rho_star + eps X^2/(4 lam) theta(X) with X = xi (R - 2 Lambda)/kappa - mu2, i.e. GR on one side of R_c = 2 Lambda + kappa mu2/xi and GR plus R^2 (scalaron mass^2 (lam kappa/(eps xi^2) - R_c)/3) on the other; with xi_c < 0 and mu2 >= 0 it is exactly GR + Lambda everywhere. epsilon -> 0 removes psi and is not f(R).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_FR1_PSI_AS_CURVATURE"
+      ],
+      "note": "Wave FR1 (core). k = 0 is an AI restriction expressing the author's 2026-12-16 answer (psi is not a new field); not on the Theory Card. AI guess before the run was wrong (epsilon = 0 is f(R); a meV lab bound on m_psi). Not UET-distinct."
+    },
+    {
       "claim_id": "C_SC1_CURVATURE_SCREENING",
       "statement": "The parent action cannot screen psi in the solar system with its own terms. Inside matter the xi_c psi^2 R term with xi_c < 0 pulls psi toward zero with mass^2 = |xi_c| kappa rho / (F + 6 xi_c^2 psi^2), but for every xi_c < 0 a body of surface potential GM/(Rc^2) gets x^2 <= sqrt(6/F) (GM/Rc^2)/(2 psi). At Ye's point (psi today 5.48) the Sun's charge is reduced by 8.5e-9, gamma - 1 stays at -3.2e-4 (14 times the Cassini bound), and screening the Sun would need psi today below 7.6e-8.",
       "level": "L1_CONSISTENT",

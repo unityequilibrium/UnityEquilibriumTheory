@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_FR1_PSI_AS_CURVATURE",
+  "claim_id": "C_FR1_PSI_AS_CURVATURE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "brans_dicke_omega",
+      "value": "omega(delta) = kappa k F/(4 eps xi^2 delta^2); omega = 0 (f(R)) only at k = 0; epsilon -> 0 removes psi (GR + chi)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "f_of_R_k0",
+      "value": "f = (R - 2 Lambda)/(2 kappa) - eps rho_star + eps X^2/(4 lam) theta(X), X = xi (R - 2 Lambda)/kappa - mu2",
+      "uncertainty": null,
+      "unit": "natural"
+    },
+    {
+      "name": "threshold",
+      "value": "R_c = 2 Lambda + kappa mu2/xi; with xi < 0 the R^2 branch is at R < R_c",
+      "uncertainty": null,
+      "unit": "natural"
+    },
+    {
+      "name": "identities",
+      "value": "f_R = F(delta*)/(2 kappa); f_RR = eps xi^2/(2 lam kappa^2) > 0 for eps/lam > 0",
+      "uncertainty": null,
+      "unit": "natural"
+    },
+    {
+      "name": "scalaron_mass_sq",
+      "value": "(lam kappa/(eps xi^2) - R_c)/3, the same at every R on the branch",
+      "uncertainty": null,
+      "unit": "natural"
+    },
+    {
+      "name": "xi_negative_mu2_nonnegative",
+      "value": "R_c <= 2 Lambda < 4 Lambda <= R everywhere: psi = 0, exactly GR + Lambda, nothing propagates",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics_tests",
+      "value": "7 passed (derivation at 20 points, envelope, f_R identity, Starobinsky limit, closed-form mass, GR branch)",
+      "uncertainty": null,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_uet_psi_as_curvature.py",
+    "commit": "d6832627b"
+  },
+  "artifacts": [],
+  "date": "2026-12-16",
+  "note": "Wave FR1 after the author's 2026-12-16 answer that psi writes something that already exists. k = 0 (no psi kinetic term) is an AI restriction expressing that answer; it is not on the Theory Card and its adoption is the author's. Nearest theory: metric f(R) (Starobinsky R^2 on the branch), Brans-Dicke omega = 0 (Sotiriou-Faraoni 2010 [memory]). The AI guess before the run (epsilon = 0 is f(R); Eot-Wash bounds m_psi >~ 1e-3 eV) was wrong: epsilon = 0 removes psi, and with mu2 >= 0 there is no propagating scalar to bound. Not UET-distinct."
+}

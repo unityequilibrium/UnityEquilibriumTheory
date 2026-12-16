@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 109,
-    "entries": 1475,
+    "entries": 1476,
     "by_stream": {
       "book-history": 94,
       "operations": 162,
-      "research": 1218,
+      "research": 1219,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -560,8 +560,8 @@
     },
     {
       "path": "2026/2026-12-16.md",
-      "sha256": "3e5ab14689b4d23a0eebadfb99f5d296c480c7bd5947d8510be4c69a412f47bf",
-      "entries": 3
+      "sha256": "bb47872977f9004a2238986825c58e96e4becaf3d88b3b697b693fe99b518fae",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -30021,9 +30021,29 @@
       "source": "2026/2026-12-16.md",
       "anchor": "author-answer-psi-writes-something-that-already-exists",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "Author answer: psi writes something that already exists",
-      "entry_sha256": "6026c7669a8e70c278e98a25ecf11a84df9bf2bcc859fbb5d8c50a550e6fa737",
+      "entry_sha256": "4ae0b6ed1cd90e2843316a2de3cedd8a739985ade0bde0224acef18dcf86efdf",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#fr1-psi-as-curvature-the-k--0-card-is-fr",
+      "source": "2026/2026-12-16.md",
+      "anchor": "fr1-psi-as-curvature-the-k--0-card-is-fr",
+      "start_line": 33,
+      "end_line": 42,
+      "title": "FR1: psi as curvature, the k = 0 card is f(R)",
+      "entry_sha256": "306d78cc83bad18a96eef15a400bfb85e1fe1d0b41d11ff77a544aca05626dd8",
       "stream": "research",
       "areas": [
         "research-core"

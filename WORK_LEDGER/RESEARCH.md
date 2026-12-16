@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1218. Counts describe records, not accomplishments.
+Indexed entries: 1219. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-16 | [FR1: psi as curvature, the k = 0 card is f(R)](2026/2026-12-16.md#fr1-psi-as-curvature-the-k--0-card-is-fr) (L33) | research-core | explicit_stream_and_area |
 | 2026-12-16 | [Author answer: psi writes something that already exists](2026/2026-12-16.md#author-answer-psi-writes-something-that-already-exists) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-16 | [Author answer: psi is neither dark energy nor dark matter](2026/2026-12-16.md#author-answer-psi-is-neither-dark-energy-nor-dark-matter) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-16 | [Author decision: sign of xi_c is negative](2026/2026-12-16.md#author-decision-sign-of-xi_c-is-negative) (L3) | research-core | explicit_stream_and_area |
