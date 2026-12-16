@@ -1,5 +1,10 @@
 # Topic 0.10 update log
 
+## 2026-12-16 - T054 run once after approval: PASS, R = 0.866
+
+- sigma_E = 1.731 per day on the Held-Suarez profile at 45 deg, 500 hPa; omega0^2 = sigma_E/40 d = 0.0433 per day^2 against Thompson-Barnes alpha mu = 0.05: R = 0.866, inside 1/1.5-1.5. Result `R_T054_BAM_FREQUENCY`. Claude Opus 5.5.
+- Not blind (outcome known from the brief, disclosed). Claim held at L1; L2 is the author's decision.
+
 ## 2026-12-16 - Test Card T054 drafted (CONSTRAINT, not approved): BAM natural frequency from forcing alone
 
 - Card `docs/standard/tests/T054.json`, script `core/03_lanes/persistence/t054_bam_natural_frequency.py` (refuses before approval), data `BAM_OSCILLATOR_CONSTANTS`, claim `C_T054_BAM_FREQUENCY_FROM_FORCING` at L0. Claude Opus 5.5.
