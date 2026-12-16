@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-16 Parameter-count test settled in words: a tie by construction (no calculation)
+- Owner chose "Parameter-count test". The seven store-law cards T002, T007, T008, T009, T017, T021, T043 all have free_parameters = [] and use exactly the field's formula (R-method, Tilman R*, Mestel cooling, secular equilibrium, Hartwell-Unger division, lighting succession), so per dataset the UET and field fits have the same parameters and AIC; a statistical count can only tie.
+- What differs is the number of separate laws: one store/abundance law (N = b tau, tau = integral dF/P) covers six field results that are usually taught separately. That is the common-language gain, stated, not measured.
+- A measured gain would need a transfer test: the same law, with no new fitted value, applied to a system where the field has no ready formula.
+
 ## 2026-12-16 Two-field test search: hurricane landfall decay brief stops at B1 (no card)
 - Owner asked for a test that joins two fields. Screened PF1/LA1 (climate x plants), openness (engines x climate), shared store (information x thermo), hurricane decay (meteorology x store law): the field already joins each.
 - Brief core/03_lanes/persistence/PROPOSAL_TC_LANDFALL_DECAY_2026-12-16.md with field map LITERATURE_MAP_TC_DECAY_2026-12-16.md: Wang & Toumi 2022 and Chen & Chavas 2021 already model a storm as enthalpy supply minus frictional burn, which is C_L3_ONE_STORE term by term. B1: UET reproduces the field; no card.

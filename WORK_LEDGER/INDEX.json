@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 109,
-    "entries": 1482,
+    "entries": 1483,
     "by_stream": {
       "book-history": 94,
       "operations": 162,
-      "research": 1225,
+      "research": 1226,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -560,8 +560,8 @@
     },
     {
       "path": "2026/2026-12-16.md",
-      "sha256": "c4ef7cfb6eab2ccd83b4d522f14daaa57414e28eb620b3711a3228c40f815d4e",
-      "entries": 10
+      "sha256": "757a4d8e35f53e640f5bd829410e1c5b6a2ee928eb49939d7521d1481dd48188",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -30161,9 +30161,29 @@
       "source": "2026/2026-12-16.md",
       "anchor": "two-field-test-search-hurricane-landfall-decay-brief-stops-at-b1",
       "start_line": 94,
-      "end_line": 102,
+      "end_line": 103,
       "title": "Two-field test search: hurricane landfall decay brief stops at B1",
-      "entry_sha256": "6a8356d568a1859797af6a9328984157f4b9edfe8609f4bac92d98edbb024ea4",
+      "entry_sha256": "3070bca21efc04012310dd6acb37bffa17895b0a467fb57c8b403e812dd93594",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#parameter-count-test-settled-in-words-tie-by-construction",
+      "source": "2026/2026-12-16.md",
+      "anchor": "parameter-count-test-settled-in-words-tie-by-construction",
+      "start_line": 104,
+      "end_line": 112,
+      "title": "Parameter-count test settled in words (tie by construction)",
+      "entry_sha256": "5c612b03b7ef40789727f3489408c22a16306792c6ba2dd424db80ba17ae49b1",
       "stream": "research",
       "areas": [
         "research-core"
