@@ -696,6 +696,18 @@
       "license": "Short excerpts of a public paper for one derived number; cite Damour and Donoghue 2010",
       "visibility": "PUBLIC",
       "note": "Author's permission 2026-12-10 ('Yes, download it'). PDF 442,399 bytes, sha256 4159cd5c6bbac301acd3bffd06e47e659709e3545a5b68302f34150a11a46e28, kept outside the repo. Input to wave NP2 material psi charges, not a fit or test of any claim."
+    },
+    {
+      "data_id": "BAM_OSCILLATOR_CONSTANTS",
+      "description": "BAM oscillator constants fitted by Thompson and Barnes 2014 (alpha mu, r) and Moon et al. 2021 (1/gamma), with the Held and Suarez 1994 equilibrium-profile constants",
+      "source": "D. W. J. Thompson and E. A. Barnes, Science 343, 641 (2014), as quoted by W. Moon, G. E. Manucharyan and H. A. Dijkstra, arXiv 2102.04277 (2021); I. M. Held and M. J. Suarez, Bull. Amer. Meteor. Soc. 75, 1825 (1994)",
+      "doi_or_url": "https://doi.org/10.1126/science.1247660 ; https://arxiv.org/abs/2102.04277 ; https://doi.org/10.1175/1520-0477(1994)075<1825:APFTIO>2.0.CO;2",
+      "retrieved": "2026-12-16",
+      "path": "docs/data/external/climate/bam_oscillator/bam_constants.csv",
+      "sha256": "58261323abab51cde2c2ce34b5b2770ba0eb726e59d2740c229c108e6c1be6c4",
+      "license": "numerical facts transcribed from article text; no figures or text redistributed",
+      "visibility": "PUBLIC",
+      "note": "TB and Moon values read in Moon et al. 2021 full text on 2026-12-16. Held-Suarez constants (315 K, 60 K, 10 K, 200 K, 40 d above sigma = 0.7, kappa 2/7, g 9.80, R 287.04) checked on 2026-12-16 against the benchmark as reproduced by Heng, Menou and Phillipps 2011 (arXiv 1010.1257, eqs. 14-16, Table 1); the 1994 paper itself was not opened. Transcribed by Claude Opus 5.5."
     }
   ]
 }

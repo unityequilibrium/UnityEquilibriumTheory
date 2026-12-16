@@ -66,6 +66,15 @@
       "note": "Background forecast, no data (author chose the negative-xi branch, 2026-12-03, chat). Ye's 5 percent stronger early gravity sits at the BBN 2-sigma edge. Same direction as Ballardini et al. 2020: tension reduced, not removed. Not UET-distinct."
     },
     {
+      "claim_id": "C_FR1_PSI_AS_CURVATURE",
+      "statement": "With no psi kinetic term (k = 0) and g_c = 0 the parent action is metric f(R): f = (R - 2 Lambda)/(2 kappa) - eps rho_star + eps X^2/(4 lam) theta(X) with X = xi (R - 2 Lambda)/kappa - mu2, i.e. GR on one side of R_c = 2 Lambda + kappa mu2/xi and GR plus R^2 (scalaron mass^2 (lam kappa/(eps xi^2) - R_c)/3) on the other; with xi_c < 0 and mu2 >= 0 it is exactly GR + Lambda everywhere. epsilon -> 0 removes psi and is not f(R).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_FR1_PSI_AS_CURVATURE"
+      ],
+      "note": "Wave FR1 (core). k = 0 is an AI restriction expressing the author's 2026-12-16 answer (psi is not a new field); not on the Theory Card. AI guess before the run was wrong (epsilon = 0 is f(R); a meV lab bound on m_psi). Not UET-distinct."
+    },
+    {
       "claim_id": "C_SC1_CURVATURE_SCREENING",
       "statement": "The parent action cannot screen psi in the solar system with its own terms. Inside matter the xi_c psi^2 R term with xi_c < 0 pulls psi toward zero with mass^2 = |xi_c| kappa rho / (F + 6 xi_c^2 psi^2), but for every xi_c < 0 a body of surface potential GM/(Rc^2) gets x^2 <= sqrt(6/F) (GM/Rc^2)/(2 psi). At Ye's point (psi today 5.48) the Sun's charge is reduced by 8.5e-9, gamma - 1 stays at -3.2e-4 (14 times the Cassini bound), and screening the Sun would need psi today below 7.6e-8.",
       "level": "L1_CONSISTENT",
@@ -427,7 +436,7 @@
       "evidence": [
         "R_B6_PSI_FRICTION_DERIVED"
       ],
-      "note": "Supersedes the free-Gamma assumption of B4 and B5 (those records stay unchanged). Classical ideal-gas medium, linear response, non-relativistic matter. A different bath for psi would need new fields in the action."
+      "note": "Supersedes the free-Gamma assumption of B4 and B5 (those records stay unchanged). Classical ideal-gas medium, linear response, non-relativistic matter. A different bath for psi would need new fields in the action. Card v1 route (psi as a moving mode, k > 0); not derived from Card v3 (k = 0, 2026-12-16). The v3 link is C_BR1_BURN_LAW_ANY_BATH with C_HORIZON_LEDGER."
     },
     {
       "claim_id": "C_B7_FREE_ENERGY_BURN",
@@ -439,13 +448,22 @@
       "note": "Linear Caldeira-Leggett mode with an ohmic classical bath; not yet derived for the psi field of the parent action itself. Standard stochastic thermodynamics, not UET-distinct."
     },
     {
+      "claim_id": "C_BR1_BURN_LAW_ANY_BATH",
+      "statement": "For any quantum system of layer-1 matter (any energy spectrum) weakly coupled to any thermal bath, the Davies generator with detailed balance gives F - F_eq = T S(rho || rho_eq) and dF/dt = -P with P = T sigma >= 0 (Spohn), and the system relaxes to the bath's Gibbs state; so the layer-2 burn law follows from Card v3's matter without psi, for ordinary baths as well as horizons.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_BR1_BURN_LAW_ANY_BATH"
+      ],
+      "note": "Wave BR1 (core). Extends C_B7 (linear classical oscillator) to any spectrum, and C_HORIZON_LEDGER (horizon bath) to ordinary baths. Weak coupling and thermal baths only; rates not fixed. Not UET-distinct."
+    },
+    {
       "claim_id": "C_B8_PSI_MATTER_BURN",
       "statement": "With ordinary matter as the only bath of the response scalar, free psi waves are not absorbed at linear order (Cherenkov condition), and the free energy that psi burns is that of sourced fields moving relative to matter, at the rate P = F_drag v given by linear response, which exact classical orbits confirm.",
       "level": "L1_CONSISTENT",
       "evidence": [
         "R_B8_PSI_MATTER_BURN"
       ],
-      "note": "Classical, collisionless, non-relativistic medium; collisional absorption is second order and not included. Standard kinetic theory, not UET-distinct."
+      "note": "Classical, collisionless, non-relativistic medium; collisional absorption is second order and not included. Standard kinetic theory, not UET-distinct. Card v1 route (psi as a moving mode, k > 0); not derived from Card v3 (k = 0, 2026-12-16). The v3 link is C_BR1_BURN_LAW_ANY_BATH with C_HORIZON_LEDGER."
     },
     {
       "claim_id": "C_SI1_PARENT_ACTION_SI",
@@ -581,7 +599,7 @@
       "evidence": [
         "R_L2_FROM_ACTION"
       ],
-      "note": "Derives the layer 2 friction that uet_layer2_dissipation.py assumed. Nearest known theory: Feynman-Vernon and Caldeira-Leggett with a field-theory bath; warm-inflation dissipation. Not UET-distinct."
+      "note": "Derives the layer 2 friction that uet_layer2_dissipation.py assumed. Nearest known theory: Feynman-Vernon and Caldeira-Leggett with a field-theory bath; warm-inflation dissipation. Not UET-distinct. Card v1 route (psi as a moving mode, k > 0); not derived from Card v3 (k = 0, 2026-12-16). The v3 link is C_BR1_BURN_LAW_ANY_BATH with C_HORIZON_LEDGER."
     },
     {
       "claim_id": "C_L2_SECOND_LAW",
@@ -590,7 +608,7 @@
       "evidence": [
         "R_L2_SECOND_LAW"
       ],
-      "note": "Layer 2 second law and burn chain for the portal channel follow from the action. Nearest known theory: Kubo linear response, detailed balance, Landauer. Not UET-distinct."
+      "note": "Layer 2 second law and burn chain for the portal channel follow from the action. Nearest known theory: Kubo linear response, detailed balance, Landauer. Not UET-distinct. Card v1 route (psi as a moving mode, k > 0); not derived from Card v3 (k = 0, 2026-12-16). The v3 link is C_BR1_BURN_LAW_ANY_BATH with C_HORIZON_LEDGER."
     },
     {
       "claim_id": "C_V2_L2_DILATON_NO_FRICTION",
@@ -617,7 +635,7 @@
       "evidence": [
         "R_L3_FROM_ACTION"
       ],
-      "note": "Layer 3 capture and death rates follow from the action for the portal channel; supply, loss and the set of modes do not. Nearest known theory: laser rate equations and mode competition, beam-plasma Cherenkov instability, consumer-resource ecology. Not UET-distinct."
+      "note": "Layer 3 capture and death rates follow from the action for the portal channel; supply, loss and the set of modes do not. Nearest known theory: laser rate equations and mode competition, beam-plasma Cherenkov instability, consumer-resource ecology. Not UET-distinct. Card v1 route (psi as a moving mode, k > 0); not derived from Card v3 (k = 0, 2026-12-16). The v3 link is C_BR1_BURN_LAW_ANY_BATH with C_HORIZON_LEDGER."
     },
     {
       "claim_id": "C_L3_SUPPLY",
@@ -626,7 +644,7 @@
       "evidence": [
         "R_L3_SUPPLY"
       ],
-      "note": "The pool loss follows from the action; the supply is a boundary flux set by an enclosing system. Nearest known theory: beam attenuation, chemostat dilution, laser pump threshold. Not UET-distinct."
+      "note": "The pool loss follows from the action; the supply is a boundary flux set by an enclosing system. Nearest known theory: beam attenuation, chemostat dilution, laser pump threshold. Not UET-distinct. Card v1 route (psi as a moving mode, k > 0); not derived from Card v3 (k = 0, 2026-12-16). The v3 link is C_BR1_BURN_LAW_ANY_BATH with C_HORIZON_LEDGER."
     },
     {
       "claim_id": "C_SC2_SUPPLY_CHAIN",
@@ -791,6 +809,61 @@
         "R_WP1_TWO_BOX_WORK_PEAK"
       ],
       "note": "Reproduces the field (Gordon and Zarmi 1989; Lorenz et al. 2001); not UET-distinct. Mapping AI_FROM_FIELD. Answers which bookkeeping the ceiling assumes and how close the work peak and MaxEP are; it does not say where the real atmosphere sits (the field dispute, topics/0.10_Fluid_Dynamics_Chaos/Doc/LITERATURE_MAP_MAXEP_2026-12-03.md)."
+    },
+    {
+      "claim_id": "C_RC1_TRANSPORT_ROUTES_COMPETE",
+      "statement": "In the two-box climate model, transport routes sharing one Carnot contrast obey one route equation whose threshold limit is Tilman's R* rule (the lowest-threshold route pins the contrast, as in baroclinic adjustment) and whose self-limited limit is coexistence with a forcing-dependent contrast; at steady state total work equals total friction.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_RC1_TRANSPORT_ROUTES_COMPETE"
+      ],
+      "note": "Q1 reopened by the author 2026-12-16 for topic 0.10. Mapping route = competitor is AI_GUESS, so this is a wave, not a card. Not UET-distinct: both limits are known in the field."
+    },
+    {
+      "claim_id": "C_RC2_TWO_RESOURCE_ROUTES",
+      "statement": "Eddies modelled as one threshold consumer of horizontal contrast and vertical stability pin their ratio (supercriticality) on Tilman's zero-growth line, while contrast and stability both follow the forcing with pass-through e = s_c gamma B_h/(B_v + s_c gamma B_h).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_RC2_TWO_RESOURCE_ROUTES"
+      ],
+      "note": "Author chose 'Two resources' 2026-12-16 after the 0.10 field map ruled out a pinned contrast. Mapping is AI_GUESS (wave, not card). Not UET-distinct: Schneider 2004 already holds supercriticality near one."
+    },
+    {
+      "claim_id": "C_RC3_EDDY_CLOSURE",
+      "statement": "The RC2 route equation gives the algebraic eddy-flux closure F = k (eta/S - s_c)^+, exact at steady state, with relaxation rate lambda = g F (1/k - s'(F)); under forcing at frequency omega its error is first order, about (peak-to-peak/2)(omega/lambda).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_RC3_EDDY_CLOSURE"
+      ],
+      "note": "Author chose 'Derive the closure' 2026-12-16 for simulation use. Mapping from RC2 is AI_GUESS. Not UET-distinct: flux-gradient closures are standard."
+    },
+    {
+      "claim_id": "C_RC4_BAROCLINIC_STORE",
+      "statement": "With baroclinicity as a store refilled by radiation and drained by eddies on the RC2 route equation, the pair swings as a damped predator-prey system when T^2 < 4D, with weak-damping period 2 pi/sqrt(c g F); fast refill returns the RC3 one-variable closure.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_RC4_BAROCLINIC_STORE"
+      ],
+      "note": "Author chose 'Add the store' 2026-12-16. Mapping AI_GUESS. Not UET-distinct: Ambaum and Novak 2014 predator-prey storm track; Moon et al. 2021 BAM period."
+    },
+    {
+      "claim_id": "C_RC5_BAM_OSCILLATOR_MAP",
+      "statement": "The linearised RC4 baroclinicity-eddy pair is exactly the BAM oscillator of Moon et al. 2021 (eq. 51) with r = k/(gF), gamma = 1/tau_b, lambda = ck, and its fixed point ties the eddy memory time to the forcing, r = (lambda tau_b + 1)/sigma_E; the natural frequency squared (gamma + lambda)/r equals sigma_E/tau_b exactly, free of eddy constants.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_RC5_BAM_OSCILLATOR_MAP"
+      ],
+      "note": "Author chose 'Read Moon 2021' 2026-12-16. UET reproduces the field's oscillator; the added relation is untested. Mapping AI_GUESS."
+    },
+    {
+      "claim_id": "C_T054_BAM_FREQUENCY_FROM_FORCING",
+      "statement": "The natural frequency squared of the baroclinic annular mode equals sigma_E/tau_b, the Eady growth rate on radiative equilibrium over the radiative relaxation time, with no fitted eddy constant (to be confronted in T054).",
+      "level": "L2_CONFRONTED",
+      "evidence": [
+        "R_RC5_BAM_OSCILLATOR_MAP",
+        "R_T054_BAM_FREQUENCY"
+      ],
+      "note": "Derived in RC4/RC5. T054 (CONSTRAINT, not blind, approved 2026-12-16) PASS with R = 0.866; L2 approved by the author 2026-12-16. Held-Suarez idealized forcing; alpha mu fitted without quoted error. Claude Opus 5.5."
     },
     {
       "claim_id": "C_FLUID_FROM_ACTION",

@@ -12,6 +12,16 @@ description: "Research module for SpaceTime Propulsion within the Unity Equilibr
 - This README is an exploratory overview; internal simulation outputs are not external validation.
 - The control files are `FORMULA_AUDIT.md`, `LIMITATIONS.md`, `VERIFICATION_SPEC.md`, `Data/DATA_MANIFEST.md`, `Result/artifacts/`, and `UPDATE_LOG.md`.
 - Do not interpret proposal metrics as production readiness or theory-core evidence.
+- 2026-12-15 check against the physics: the 26.7 km/s from a 1 km/s burn at 3 solar radii, "geodesic navigation" and "acoustic density barriers", and the profile values in `Data/05_Simulation/empirical_transmedium_profile.json` are LEGACY_UNREVIEWED. Their answers are in the notes under `Doc/`.
+
+## Research questions
+
+Drafted by the AI on 2026-12-15 from this README and the topic's research waves. These are not the author's words, and the author may reword them.
+1. Can a gravity well or a flyby give a craft a net gain in speed, and how large?
+2. How close to the Sun can a shielded craft pass, and what does a burn there give on the way out?
+3. For the same propellant, which route gives the highest escape speed from the Solar System?
+
+The field's models behind the answers are in `Doc/FIELD_MAP.md`.
 
 
 <!-- 

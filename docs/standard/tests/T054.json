@@ -1,0 +1,45 @@
+{
+  "schema": "uet-test-card-v2",
+  "test_id": "T054",
+  "status": "APPROVED",
+  "claim_id": "C_T054_BAM_FREQUENCY_FROM_FORCING",
+  "theory_card": {
+    "card_id": "UET_PARENT",
+    "version": 1
+  },
+  "hypothesis": "The store law with baroclinicity and eddy heat flux as two linked stores (RC4) gives the BAM natural frequency squared as sigma_E/tau_b exactly, independent of eddy constants. With sigma_E from the Held-Suarez equilibrium profile and tau_b = tau_a, it should match the natural frequency squared alpha_mu that Thompson and Barnes 2014 fitted to the observed BAM.",
+  "observable": {
+    "quantity": "R = (sigma_E/tau_b)/alpha_mu",
+    "unit": "dimensionless",
+    "domain": "Southern Hemisphere baroclinic annular mode; Held-Suarez equilibrium profile at 45 deg, 500 hPa"
+  },
+  "test_kind": "CONSTRAINT",
+  "data_sources": [
+    {
+      "data_id": "BAM_OSCILLATOR_CONSTANTS",
+      "role": "COMPARISON",
+      "exposure": "SEEN_FULL"
+    }
+  ],
+  "prediction_method": {
+    "script": "core/03_lanes/persistence/t054_bam_natural_frequency.py",
+    "description": "sigma_E = 0.31 f u_z/N on theta_eq = theta0 - dTy sin^2 phi - dthz ln(p/p0) cos^2 phi at phi = 45 deg, p = 500 hPa (thermal wind); omega0^2 = sigma_E/tau_a; R = omega0^2/alpha_mu."
+  },
+  "free_parameters": [],
+  "fixed_parameters": [
+    "evaluation point 45 deg, 500 hPa (AI choice, preregistered)",
+    "tau_b = Held-Suarez tau_a (AI choice of radiative time)",
+    "Eady coefficient 0.31 (field)",
+    "Held-Suarez constants as registered (checked against Heng et al. 2011)",
+    "alpha_mu as quoted by Moon et al. 2021"
+  ],
+  "pass_criterion": "PASS if 1/1.5 <= R <= 1.5.",
+  "fail_criterion": "FAILED if R < 0.5 or R > 2; INCONCLUSIVE if 1.5 < R <= 2 or 0.5 <= R < 1/1.5, or if any registered value disagrees with its source text.",
+  "drafted_by": "claude",
+  "note": "Drafted by Claude Opus 5.5 on the author's word 'Draft the card'. Disclosure: the outcome is effectively known; a hand evaluation in the brief topics/0.10_Fluid_Dynamics_Chaos/Doc/PROPOSAL_BAM_PERIOD_2026-12-16.md gives R about 0.87 at this point (0.70-0.98 over 40-50 deg, 500-700 hPa, tau_b 40-45 d). Mapping: the linearised pair is exactly Moon et al. 2021 eq. 51 (AI_FROM_FIELD for the oscillator form); reading the frequency as sigma_E/tau_b is the store-law addition. alpha_mu is a fit with no quoted error, so the factor criteria stand in for error bars. Held-Suarez is an idealized forcing, not Earth's radiation. Held-Suarez constants checked 2026-12-16 against Heng, Menou and Phillipps 2011 (arXiv 1010.1257, eqs. 14-16, Table 1), which reproduce the 1994 benchmark; the 1994 paper itself was not opened. The script now uses the benchmark's g = 9.80 and R = 287.04, which moves R by under 0.2 percent. Approved by the author in chat on 2026-12-16 ('Approve T054') as drafted.",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-16",
+    "role": "AUTHOR"
+  }
+}

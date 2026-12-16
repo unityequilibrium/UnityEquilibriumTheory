@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_BR1_BURN_LAW_ANY_BATH",
+  "claim_id": "C_BR1_BURN_LAW_ANY_BATH",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "free_energy_identity",
+      "value": "F - F_eq = T S(rho || rho_eq) at 20 random states and spectra (rel < 1e-10)",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "spohn_sigma",
+      "value": "sigma >= 0 at 200 random states and detailed-balance generators; 0 at Gibbs",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "burn_rate_route_2",
+      "value": "-dF/dt from propagated states -> T sigma at second order (error ratio 30-300 per 10x step), rel <= 1e-6 at the smallest step, 10 random systems",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "convergence",
+      "value": "F - F_eq falls monotonically and drops below 1e-3 of its start after 16 slowest relaxation times",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "matter_mode_limit",
+      "value": "truncated oscillator: d<n>/dt = -gamma (<n> - N) (TB1 rate law), rel < 1e-10",
+      "uncertainty": null,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics_tests",
+      "value": "6 passed",
+      "uncertainty": null,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_burn_law_any_bath.py",
+    "commit": "9827f121f"
+  },
+  "artifacts": [],
+  "date": "2026-12-16",
+  "note": "Wave BR1, the layer 1 -> 2 link under Theory Card v3 for ordinary dissipative structures (stars, cells), the gap named in C_HORIZON_LEDGER's note. Any spectrum (any matter of v3), weak coupling, thermal (KMS) bath; rates are free (they need the bath's spectral density). Not covered: strong coupling and non-thermal sources such as sunlight on a leaf. The AI guess (exact for every spectrum, Spohn's theorem) held. Nearest theory: Davies 1974, Spohn 1978, Alicki 1979, Esposito-Lindenberg-Van den Broeck 2010 [memory]. Not UET-distinct."
+}

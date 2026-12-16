@@ -6,10 +6,70 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1169. Counts describe records, not accomplishments.
+Indexed entries: 1229. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-16 | [RC2: eddies on two resources pin supercriticality (topic 0.10)](2026/2026-12-16.md#rc2-eddies-on-two-resources-pin-supercriticality-topic-010) (L144) | research-core | explicit_stream_and_area |
+| 2026-12-16 | [Topic 0.10 field map after RC1: the contrast is not pinned (no card)](2026/2026-12-16.md#topic-010-field-map-after-rc1-the-contrast-is-not-pinned-no-card) (L124) | research-core | explicit_stream_and_area |
+| 2026-12-16 | [RC1: heat-transport routes compete on one Carnot contrast (Q1 reopened)](2026/2026-12-16.md#rc1-heat-transport-routes-compete-on-one-carnot-contrast-q1-reopened) (L114) | research-core | explicit_stream_and_area |
+| 2026-12-16 | [Parameter-count test settled in words (tie by construction)](2026/2026-12-16.md#parameter-count-test-settled-in-words-tie-by-construction) (L104) | research-core | explicit_stream_and_area |
+| 2026-12-16 | [Two-field test search: hurricane landfall decay brief stops at B1](2026/2026-12-16.md#two-field-test-search-hurricane-landfall-decay-brief-stops-at-b1) (L94) | research-core | explicit_stream_and_area |
+| 2026-12-16 | [BR1: layer-2 burn law for any matter in any thermal bath](2026/2026-12-16.md#br1-layer-2-burn-law-for-any-matter-in-any-thermal-bath) (L84) | research-core | explicit_stream_and_area |
+| 2026-12-16 | [Author direction: core equation first; UET reframes the field, no new physics](2026/2026-12-16.md#author-direction-core-equation-first-uet-reframes-the-field-no-new-physics) (L74) | research-core | explicit_stream_and_area |
+| 2026-12-16 | [Theory Card v3 approved in place of v1](2026/2026-12-16.md#theory-card-v3-approved-in-place-of-v1) (L64) | research-core | explicit_stream_and_area |
+| 2026-12-16 | [Theory Card v3 draft](2026/2026-12-16.md#theory-card-v3-draft) (L54) | research-core | explicit_stream_and_area |
+| 2026-12-16 | [Author decision: psi has no motion of its own (k = 0)](2026/2026-12-16.md#author-decision-psi-has-no-motion-of-its-own-k--0) (L44) | research-core | explicit_stream_and_area |
+| 2026-12-16 | [FR1: psi as curvature, the k = 0 card is f(R)](2026/2026-12-16.md#fr1-psi-as-curvature-the-k--0-card-is-fr) (L33) | research-core | explicit_stream_and_area |
+| 2026-12-16 | [Author answer: psi writes something that already exists](2026/2026-12-16.md#author-answer-psi-writes-something-that-already-exists) (L23) | research-core | explicit_stream_and_area |
+| 2026-12-16 | [Author answer: psi is neither dark energy nor dark matter](2026/2026-12-16.md#author-answer-psi-is-neither-dark-energy-nor-dark-matter) (L13) | research-core | explicit_stream_and_area |
+| 2026-12-16 | [Author decision: sign of xi_c is negative](2026/2026-12-16.md#author-decision-sign-of-xi_c-is-negative) (L3) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Author decision: g_c = 0 exactly](2026/2026-12-15.md#author-decision-g_c--0-exactly) (L363) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Tier B set for eleven applied topics (owner decision on the old Tier D rule)](2026/2026-12-15.md#tier-b-set-for-eleven-applied-topics-owner-decision-on-the-old-tier-d-rule) (L353) | research-standards | explicit_stream_and_area |
+| 2026-12-15 | [Tier B rollout, part 2: topics 0.35, 0.36, 0.37, 0.38 and 0.39](2026/2026-12-15.md#tier-b-rollout-part-2-topics-035-036-037-038-and-039) (L343) | research-standards | explicit_stream_and_area |
+| 2026-12-15 | [Tier B rollout, part 1: topics 0.28, 0.30, 0.31, 0.33 and 0.34](2026/2026-12-15.md#tier-b-rollout-part-1-topics-028-030-031-033-and-034) (L333) | research-standards | explicit_stream_and_area |
+| 2026-12-15 | [Tier B pilot: topic 0.29 documents completed against the six-item checklist](2026/2026-12-15.md#tier-b-pilot-topic-029-documents-completed-against-the-six-item-checklist) (L323) | research-standards | explicit_stream_and_area |
+| 2026-12-15 | [Review sheet brought up to date](2026/2026-12-15.md#review-sheet-brought-up-to-date) (L313) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.37: legacy 0.35 %/yr degradation against field rates](2026/2026-12-15.md#topic-037-legacy-035-yr-degradation-against-field-rates) (L293) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.39: Carnot ceiling on waste-to-electricity](2026/2026-12-15.md#topic-039-carnot-ceiling-on-waste-to-electricity) (L283) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.39: canopy needed for the legacy 2.8 degC urban cooling](2026/2026-12-15.md#topic-039-canopy-needed-for-the-legacy-28-degc-urban-cooling) (L273) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.30: power analysis for a sound-on-plant trial](2026/2026-12-15.md#topic-030-power-analysis-for-a-sound-on-plant-trial) (L263) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.31: Jupiter flyby against the solar dive](2026/2026-12-15.md#topic-031-jupiter-flyby-against-the-solar-dive) (L253) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.36: ground detached growth as the rival to orbit](2026/2026-12-15.md#topic-036-ground-detached-growth-as-the-rival-to-orbit) (L243) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.36: microgravity melt convection against wall contact](2026/2026-12-15.md#topic-036-microgravity-melt-convection-against-wall-contact) (L233) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Review sheet for the applied-topic waves](2026/2026-12-15.md#review-sheet-for-the-applied-topic-waves) (L223) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.35: front temperature against blistering](2026/2026-12-15.md#topic-035-front-temperature-against-blistering) (L213) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.35: whole-trip wear of the front at 0.01 c](2026/2026-12-15.md#topic-035-whole-trip-wear-of-the-front-at-001-c) (L203) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.28: magic-angle tolerance against measured twist disorder](2026/2026-12-15.md#topic-028-magic-angle-tolerance-against-measured-twist-disorder) (L193) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.34: hydrogen depassivation lithography throughput](2026/2026-12-15.md#topic-034-hydrogen-depassivation-lithography-throughput) (L183) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.34: atom-by-atom building time with a scanning probe](2026/2026-12-15.md#topic-034-atom-by-atom-building-time-with-a-scanning-probe) (L173) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.31: solar dive budget from Earth, Jupiter and Pluto](2026/2026-12-15.md#topic-031-solar-dive-budget-from-earth-jupiter-and-pluto) (L163) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.31: perihelion heat-shield limit for the Oberth burn](2026/2026-12-15.md#topic-031-perihelion-heat-shield-limit-for-the-oberth-burn) (L153) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.39: common-cause deaths and species diversity](2026/2026-12-15.md#topic-039-common-cause-deaths-and-species-diversity) (L143) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.39: living columns with established-tree mortality](2026/2026-12-15.md#topic-039-living-columns-with-established-tree-mortality) (L133) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.39: living columns against tree mortality](2026/2026-12-15.md#topic-039-living-columns-against-tree-mortality) (L123) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.38: measured tun survival against 1500 K](2026/2026-12-15.md#topic-038-measured-tun-survival-against-1500-k) (L113) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.30: sound is a trigger, not a fuel](2026/2026-12-15.md#topic-030-sound-is-a-trigger-not-a-fuel) (L103) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.29: topic summary](2026/2026-12-15.md#topic-029-topic-summary) (L93) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.29: river booms before fragmentation](2026/2026-12-15.md#topic-029-river-booms-before-fragmentation) (L83) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.29: correction, upstream microplastic mass is not much higher](2026/2026-12-15.md#topic-029-correction-upstream-microplastic-mass-is-not-much-higher) (L73) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.29: energy per kilogram of microplastic filtered from the open ocean](2026/2026-12-15.md#topic-029-energy-per-kilogram-of-microplastic-filtered-from-the-open-ocean) (L63) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.29: blue energy net power after pumping](2026/2026-12-15.md#topic-029-blue-energy-net-power-after-pumping) (L53) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.29: blue energy membrane power limit](2026/2026-12-15.md#topic-029-blue-energy-membrane-power-limit) (L43) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.29: wind under a raised screen sets the evaporation share](2026/2026-12-15.md#topic-029-wind-under-a-raised-screen-sets-the-evaporation-share) (L33) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.29: evaporation penalty of a shade cover](2026/2026-12-15.md#topic-029-evaporation-penalty-of-a-shade-cover) (L23) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.29: shade cloth heat path, reflective against dark](2026/2026-12-15.md#topic-029-shade-cloth-heat-path-reflective-against-dark) (L13) | research-core | explicit_stream_and_area |
+| 2026-12-15 | [Topic 0.29: shade fraction against coral light needs](2026/2026-12-15.md#topic-029-shade-fraction-against-coral-light-needs) (L3) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.29: reef cooling against tidal flushing](2026/2026-12-14.md#topic-029-reef-cooling-against-tidal-flushing) (L393) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.33: strength is the binding constraint](2026/2026-12-14.md#topic-033-strength-is-the-binding-constraint) (L383) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.33: the layup, not the fibre direction, decides](2026/2026-12-14.md#topic-033-the-layup-not-the-fibre-direction-decides) (L373) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.33: correction, the measured structural battery is stiff after all](2026/2026-12-14.md#topic-033-correction-the-measured-structural-battery-is-stiff-after-all) (L363) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.33: structural battery break-even; stiffness decides, not Wh/kg](2026/2026-12-14.md#topic-033-structural-battery-break-even-stiffness-decides-not-whkg) (L353) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.37: limits against measured records, and series summary](2026/2026-12-14.md#topic-037-limits-against-measured-records-and-series-summary) (L343) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.37: passive cooling balance; airflow beats emissivity](2026/2026-12-14.md#topic-037-passive-cooling-balance-airflow-beats-emissivity) (L333) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.37: temperature dependence of the tandem limits](2026/2026-12-14.md#topic-037-temperature-dependence-of-the-tandem-limits) (L323) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.37: three-layer limit and the concentration two layers need](2026/2026-12-14.md#topic-037-three-layer-limit-and-the-concentration-two-layers-need) (L313) | research-core | explicit_stream_and_area |
+| 2026-12-14 | [Topic 0.37: two-layer tandem detailed-balance limit](2026/2026-12-14.md#topic-037-two-layer-tandem-detailed-balance-limit) (L303) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: author closes the topic](2026/2026-12-14.md#topic-032-author-closes-the-topic) (L293) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: UET store view of the D-He3 plasma; core fixes no heat-leak rate](2026/2026-12-14.md#topic-032-uet-store-view-of-the-d-he3-plasma-core-fixes-no-heat-leak-rate) (L283) | research-core | explicit_stream_and_area |
 | 2026-12-14 | [Topic 0.32: D-He3 route summary and gap to achieved devices](2026/2026-12-14.md#topic-032-d-he3-route-summary-and-gap-to-achieved-devices) (L273) | research-core | explicit_stream_and_area |

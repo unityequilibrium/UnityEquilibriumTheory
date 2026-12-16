@@ -1,5 +1,62 @@
 # Topic 0.10 update log
 
+## 2026-12-16 - T054 run once after approval: PASS, R = 0.866
+
+- sigma_E = 1.731 per day on the Held-Suarez profile at 45 deg, 500 hPa; omega0^2 = sigma_E/40 d = 0.0433 per day^2 against Thompson-Barnes alpha mu = 0.05: R = 0.866, inside 1/1.5-1.5. Result `R_T054_BAM_FREQUENCY`. Claude Opus 5.5.
+- Not blind (outcome known from the brief, disclosed). Author approved L2 on 2026-12-16; `C_T054_BAM_FREQUENCY_FROM_FORCING` is L2_CONFRONTED.
+
+## 2026-12-16 - Test Card T054 drafted (CONSTRAINT, not approved): BAM natural frequency from forcing alone
+
+- Card `docs/standard/tests/T054.json`, script `core/03_lanes/persistence/t054_bam_natural_frequency.py` (refuses before approval), data `BAM_OSCILLATOR_CONSTANTS`, claim `C_T054_BAM_FREQUENCY_FROM_FORCING` at L0. Claude Opus 5.5.
+- R = (sigma_E/tau_b)/alpha_mu at 45 deg, 500 hPa; PASS within 1.5x, FAIL beyond 2x. Outcome effectively known (hand estimate R about 0.87), disclosed.
+- Held-Suarez constants checked against Heng, Menou and Phillipps 2011 (arXiv 1010.1257, eqs. 14-16, Table 1): all match; tau = 40 d applies above sigma = 0.7, so it holds at 500 hPa. Script uses g = 9.80, R = 287.04. Not run; awaiting author approval.
+
+## 2026-12-16 - sigma_E from the Held-Suarez equilibrium profile: forecast within 1.0-1.4x of Thompson-Barnes
+
+- No published radiative-equilibrium Eady rate found in two searches. Computed from the Held-Suarez T_eq formula [memory]: sigma_E = 1.6-2.0 per day at 40-50 deg, 500-700 hPa (equilibrium N is about 5e-3, half the observed). Claude Opus 5.5.
+- sigma_E/tau_b = 0.035-0.049 per day^2 against TB's fitted 0.05: within 1.0-1.4x. Forecast only (target known, mapping AI_GUESS); a CONSTRAINT card would need the source formula checked and author approval.
+
+## 2026-12-16 - Gap check on RC5: the r gap was an AI error; natural frequency^2 = sigma_E/tau_b exactly
+
+- The forecast r = 2.5-20 d mixed Thompson-Barnes's lambda (inferred with their own r) into a prediction of r. Recorded as an AI error.
+- Exact for every k: (gamma + lambda)/r = sigma_E/tau_b, no eddy constant (142 physics tests in the RC4 file). Claude Opus 5.5.
+- Forecast 0.020-0.044 per day^2 against TB's fitted 0.05: within a factor 1.1-2.5, inside the spread of sigma_E. Deciding it needs a published radiative-equilibrium Eady growth rate.
+
+## 2026-12-16 - RC5: the RC4 pair is the field's BAM oscillator (L1)
+
+- Read Moon et al. 2021 (arXiv 2102.04277): eq. 51 x'' + (1/r + gamma) x' + (gamma + lambda)/r x is exactly linearised RC4 with r = k/(gF), gamma = 1/tau_b, lambda = ck. Claim `C_RC5_BAM_OSCILLATOR_MAP`. Claude Opus 5.5.
+- B1: the field has it; UET reproduces it. Added: r = (lambda tau_b + 1)/sigma_E ties the fitted memory time to forcing.
+- Forecast r = 2.5-20 d against the 1-4 d the field uses; overlap only for short tau_b or large sigma_E, a warning on the mapping. Not a test; mapping AI_GUESS.
+- Brief `Doc/PROPOSAL_BAM_PERIOD_2026-12-16.md` updated. Ledger entries still wait on the shared ledger.
+
+## 2026-12-16 - Wave RC4: baroclinicity as a store makes eddies swing (L1)
+
+- Code `core/03_lanes/persistence/uet_baroclinic_store.py`, 62 physics tests; claim `C_RC4_BAROCLINIC_STORE`. Claude Opus 5.5.
+- Two stores, baroclinicity (refill tau_b, drain c F) and eddies (RC2 route): damped predator-prey; swings when T^2 < 4D, weak-damping period 2 pi/sqrt(c g F).
+- Fast refill returns the RC3 closure (order 1). An AI-chosen illustration gives a 28.7-day period; that is not a comparison with the BAM. Not UET-distinct (Ambaum and Novak 2014).
+- Next: estimate tau_b, c and g from published values, without refitting to the BAM, then a brief; ledger entries for RC2 map, RC3 and RC4 still wait on the shared ledger.
+
+## 2026-12-16 - Wave RC3: an algebraic eddy-flux closure for simulation (L1)
+
+- Code `core/03_lanes/persistence/uet_eddy_closure.py`, 42 physics tests; claim `C_RC3_EDDY_CLOSURE`. Claude Opus 5.5.
+- Closure F = k (eta/S - s_c)^+ is exact at steady state; eddies relax at lambda = g F (1/k - s'(F)).
+- Under forcing at frequency omega the closure lags with error about (peak-to-peak/2)(omega/lambda), first order: valid when forcing is slow against eddy adjustment. Not UET-distinct (flux-gradient closures).
+- Ledger entries for the RC2 map addendum and RC3 wait: the shared daily ledger holds another agent's uncommitted lines.
+
+## 2026-12-16 - Wave RC2: eddies on two resources pin supercriticality, not the contrast (L1)
+
+- Code `core/03_lanes/persistence/uet_two_resource_routes.py`, 63 physics tests; claim `C_RC2_TWO_RESOURCE_ROUTES`. Claude Opus 5.5.
+- Threshold eddies growing on eta/S sit on Tilman's zero-growth line: eta/S = s_c is pinned, while eta and S both rise with forcing, pass-through e = s_c gamma B_h/(B_v + s_c gamma B_h).
+- Fits the seasonal finding (larger winter contrast) and keeps Schneider's fixed supercriticality; gamma -> 0 returns RC1 pinning. Mapping AI_GUESS; not UET-distinct.
+- Next: a field map of measured winter-summer changes in static stability, to see whether dS/d eta* = e/s_c holds; downloads need permission.
+
+## 2026-12-16 - Field map after RC1: does the temperature contrast stay pinned? (no card)
+
+- Map `Doc/LITERATURE_MAP_ROUTE_PINNING_2026-12-16.md` (Claude Opus 5.5; abstracts, passages, memory). No data opened.
+- B1 answered: the winter hemisphere has the larger equator-pole contrast on Earth and Mars and the larger transport (Mitchell 2014; Lembo 2019), so the pure-threshold limit of RC1 does not fit; the self-limited or mixed limit does.
+- What the field still pins is supercriticality, which needs static stability as a second variable; the one-contrast two-box model cannot carry it. Cause (§16.3): question design, the model is too coarse.
+- Next (author's choice): a two-resource store (contrast and stability), or stop this line.
+
 ## 2026-11-30 - Wave AG1: one exponent for burns without a scale (L1)
 
 - Topic 0.10. Code: `core/03_lanes/persistence/uet_scale_free_burn.py`, 36 physics tests, 11 mutations caught. Claim `C_SCALE_FREE_BURN`.

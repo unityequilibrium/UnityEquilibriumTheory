@@ -12,6 +12,16 @@ description: "Research module for Orbital Manufacturing within the Unity Equilib
 - This README is an exploratory overview; internal simulation outputs are not external validation.
 - The control files are `FORMULA_AUDIT.md`, `LIMITATIONS.md`, `VERIFICATION_SPEC.md`, `Data/DATA_MANIFEST.md`, `Result/artifacts/`, and `UPDATE_LOG.md`.
 - Do not interpret proposal metrics as production readiness or theory-core evidence.
+- 2026-12-15 check against the physics: the 3500 wafers per hour, 10 mK stage, 45 cm^-2 defect density and 94 % "vacuum dissipation", including the profile values in `Data/05_Simulation/empirical_orbital_profile.json` are LEGACY_UNREVIEWED. Their answers are in the notes under `Doc/`.
+
+## Research questions
+
+Drafted by the AI on 2026-12-15 from this README and the topic's research waves. These are not the author's words, and the author may reword them.
+1. Can a million-nozzle atomic printer reach 3500 wafers per hour, and what heat must be removed at 10 mK?
+2. How cold can a passive radiator in orbit get while rejecting heat?
+3. Does microgravity make better semiconductor crystals than the ground can?
+
+The field's models behind the answers are in `Doc/FIELD_MAP.md`.
 
 
 <!-- 

@@ -6,6 +6,15 @@
 - This README is an exploratory overview; internal simulation outputs are not external validation.
 - The control files are `FORMULA_AUDIT.md`, `LIMITATIONS.md`, `VERIFICATION_SPEC.md`, `Data/DATA_MANIFEST.md`, `Result/artifacts/`, and `UPDATE_LOG.md`.
 - Do not interpret proposal metrics as production readiness or theory-core evidence.
+- 2026-12-15 check against the physics: the 99 % integrity at 1500 K, biocompatibility score 97.5 and 44 % power conversion in `Data/05_Simulation/empirical_biosynth_profile.json` are LEGACY_UNREVIEWED. Their answers are in the notes under `Doc/`.
+
+## Research questions
+
+Drafted by the AI on 2026-12-15 from this README and the topic's research waves. These are not the author's words, and the author may reword them.
+1. Can a protein-based material keep its structure at 1500 K?
+2. What do measured survival data of heat-resistant organisms (tardigrades) say about the limit?
+
+The field's models behind the answers are in `Doc/FIELD_MAP.md`.
 
 
 > **"Engineering the Living: Transitioning from manufactured closed systems to grown open systems (Axiom 7)."**

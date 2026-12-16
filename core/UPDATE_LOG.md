@@ -2,6 +2,75 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-16 RC1: heat-transport routes on one Carnot contrast (Q1 reopened, topic 0.10)
+- Author reopened Q1 ("Reopen Q1"). Route equation dF_i/dt = g_i F_i (eta - theta_i - F_i/k_i) on the two-box climate (AI_GUESS mapping, so a wave, not a card).
+- Threshold routes follow Tilman: lowest theta pins eta, d eta/d forcing = 0 (the field's baroclinic adjustment). Self-limited routes coexist and eta rises with forcing (0.51 in the AI example; flux-gradient end, Gallet-Ferrari).
+- Work = friction at steady state; pinned system is right of the work peak iff theta_min < eta_W. 102 physics tests; C_RC1_TRANSPORT_ROUTES_COMPETE at L1. Not UET-distinct.
+- Next: the discriminating observable is the contrast's response to forcing (seasonal or paleo gradients); needs a field map of supercriticality data before any brief.
+
+## 2026-12-16 Parameter-count test settled in words: a tie by construction (no calculation)
+- Owner chose "Parameter-count test". The seven store-law cards T002, T007, T008, T009, T017, T021, T043 all have free_parameters = [] and use exactly the field's formula (R-method, Tilman R*, Mestel cooling, secular equilibrium, Hartwell-Unger division, lighting succession), so per dataset the UET and field fits have the same parameters and AIC; a statistical count can only tie.
+- What differs is the number of separate laws: one store/abundance law (N = b tau, tau = integral dF/P) covers six field results that are usually taught separately. That is the common-language gain, stated, not measured.
+- A measured gain would need a transfer test: the same law, with no new fitted value, applied to a system where the field has no ready formula.
+
+## 2026-12-16 Two-field test search: hurricane landfall decay brief stops at B1 (no card)
+- Owner asked for a test that joins two fields. Screened PF1/LA1 (climate x plants), openness (engines x climate), shared store (information x thermo), hurricane decay (meteorology x store law): the field already joins each.
+- Brief core/03_lanes/persistence/PROPOSAL_TC_LANDFALL_DECAY_2026-12-16.md with field map LITERATURE_MAP_TC_DECAY_2026-12-16.md: Wang & Toumi 2022 and Chen & Chavas 2021 already model a storm as enthalpy supply minus frictional burn, which is C_L3_ONE_STORE term by term. B1: UET reproduces the field; no card.
+- Reading: UET's measurable gain must be fewer fitted parameters or one language over several field models, not a new effect. No data opened.
+
+## 2026-12-16 BR1: layer-2 burn law for any matter in any thermal bath (C_BR1_BURN_LAW_ANY_BATH, L1)
+- The link from layer 1 to layer 2 under v3. The psi-free links that already existed (C_HORIZON_LEDGER, C_LEDGER_ANY_MATTER, C_B7) covered horizons and a linear oscillator; BR1 covers ordinary baths (stars, cells). Correction: on 2026-12-16 I told the owner the 1 -> 2 link was broken; that overstated it.
+- Davies generator with detailed balance, any spectrum: F - F_eq = T S(rho || rho_eq), sigma >= 0 (Spohn), dF/dt = -T sigma (second route converges at second order), relaxation to Gibbs, oscillator limit d<n>/dt = -gamma (<n> - N).
+- Six v1-route claims (C_L2_FROM_ACTION, C_L2_SECOND_LAW, C_L3_FROM_ACTION, C_L3_SUPPLY, C_B6, C_B8) are labelled as not derived from v3; their levels are unchanged.
+- Rates are not fixed. Weak coupling and thermal baths only. Code uet_burn_law_any_bath.py, 6 physics tests, contract burn_law_any_bath_formal. Not UET-distinct.
+
+## 2026-12-16 Theory Card v3 approved in place of v1
+- Owner: "Approve v3" in chat. core/theory_card_v3_draft.json now has status APPROVED and an approval block (author, chat). Its equations are L1 on the C_FR1 derivation; nothing has been confronted with data yet.
+- core/theory_card.json (v1) still has version 1, with one sentence added to its note saying it is superseded. The checker reads only that path, and 50+ frozen Test Cards reference v1, so v1 stays there as their reference.
+- Open: teaching the checker to read v3 as the card in force needs a separate approval (gate change). The sign of mu2 and the effect on parallel card v2 also stay open.
+
+## 2026-12-16 Theory Card v3 drafted (DRAFT, not approved)
+- Owner said "Draft the card". core/theory_card_v3_draft.json and THEORY_CARD_V3_DRAFT.md: v1 restricted by the four author decisions (g_c = 0, xi_c < 0, psi not new, k = 0); no new term.
+- Gravity: f(R) = (R - 2 Lambda_eff)/(2 kappa) + a (R - R_c)^2 theta(sign(xi)(R - R_c)), a = 1/(12 kappa M0^2); checked against C_FR1's f_of_R at 200 points (9e-16).
+- Matter: Standard Model as given with s(psi) = 1; chi without portal. Parameters left: kappa, Lambda_eff, R_c, M0, sign(xi).
+- No difference from the known class; k > 0 lanes keep v1 and their levels. v1 stays in force until the author approves.
+
+## 2026-12-16 Author decision: psi has no motion of its own, k = 0 (no card, no calculation)
+- Owner chose "No motion (k = 0)" over keeping k > 0. Recorded in AUTHOR_PROPOSITION.md section 4.
+- By C_FR1 (L1): the card is metric f(R); with g_c = 0 and xi_c < 0 it is exactly GR + Lambda if mu2 >= 0, with an R^2 branch only below R_c if mu2 < 0. m_psi as a propagating mass no longer exists; open: sign of mu2 and lam/(eps xi^2).
+- Earlier k > 0 work (thawing dark energy, T040, T041, BG1-BG3) is a lane the author did not choose; levels kept, nothing removed.
+- Theory Card not edited: a card version with k = 0 needs the author's separate approval.
+
+## 2026-12-16 FR1: psi as curvature: with no psi kinetic term the card is f(R) (C_FR1_PSI_AS_CURVATURE, L1)
+- Brans-Dicke form: omega = kappa k F/(4 eps xi^2 delta^2), so f(R) (omega = 0) is k = 0; epsilon -> 0 removes psi. The AI guess (epsilon = 0 is f(R), meV lab bound on m_psi) was wrong.
+- k = 0: f = (R - 2 Lambda)/(2 kappa) - eps rho_star + eps X^2/(4 lam) theta(X); GR on one side of R_c = 2 Lambda + kappa mu2/xi, R^2 (Starobinsky form) on the other, scalaron m^2 = (lam kappa/(eps xi^2) - R_c)/3.
+- With xi_c < 0 and mu2 >= 0: R_c <= 2 Lambda < R everywhere, so psi = 0 and the theory is exactly GR + Lambda; no propagating scalar, no psi mass to bound.
+- k = 0 is an AI restriction for the author's "not a new field"; not on the Theory Card (author's decision). Code uet_psi_as_curvature.py, 7 physics tests, contract psi_as_curvature_formal. Not UET-distinct.
+
+## 2026-12-16 Author answer: psi writes something that already exists (no card, no calculation)
+- Owner chose "Something that exists" over "A new field" in chat. Recorded in AUTHOR_PROPOSITION.md section 4. Consistent with 2026-11-17 and "nothing new in the universe".
+- AI reading, unchecked: the Theory Card's degenerate point epsilon = 0 (no psi kinetic term) is the form nearest to metric f(R), which the field shows equals Brans-Dicke omega = 0 [recall, Sotiriou-Faraoni 2010]; then psi would be curvature written as a field.
+- Which existing thing psi writes is not chosen yet. Theory Card unchanged.
+
+## 2026-12-16 Author answer: psi is neither dark energy nor dark matter (no card, no calculation)
+- Asked which role fixes m_psi (dark energy ~1e-33 eV / fuzzy dark matter 1e-22..1e-19 eV / neither); owner answered "neither" and that UET adds nothing new to the universe. Quoted in AUTHOR_PROPOSITION.md section 4.
+- Found first from the records: with g_c = 0 (beta_s = 0) and only vacuum differences gravitating, m_psi has no forced floor (route-B loop gone; xi loop ~1e-33 eV sqrt|xi_c|).
+- Consequence: psi-as-dark-energy (C1-C3, T040, T041) and psi-as-dark-matter (route A, BG1-BG3) are AI mappings, not the author's meaning; their levels stand, nothing removed. m_psi is not fixed by a cosmological role.
+- Open (author's): is psi in the equation a new field, or a way of writing something that already exists (2026-11-17)?
+
+## 2026-12-16 Author decision: xi_c < 0 (dense matter calms psi; no card, no calculation)
+- Owner chose "Calms it (xi_c < 0)" in chat among three AI-offered readings (calms / wakes / undecided). Recorded in AUTHOR_PROPOSITION.md section 4.
+- From recorded physics (Addendum 3, C_QH3, C_SC1): m_eff^2 = m^2 - xi_c kappa (rho - 3p) grows in matter, so psi relaxes to zero there.
+- Consequences: no neutron-star scalarization and no e+e- growth of frozen psi; early gravity stronger by 1/(1 + xi_c psi_i^2), fading in the matter era; a fixed CMB angle needs a higher H0.
+- Allowed range now about -2.5 <~ xi_c < 0 (BBN side). Stable branch of the field's DEF class; not UET-distinct. Theory Card unchanged.
+- Layer-1 free values left: |xi_c| and m_psi (g_c = 0 and the sign of xi_c are the author's).
+
+## 2026-12-15 Author decision: g_c = 0 exactly (no card, no calculation)
+- Owner chose "Exactly 0" in chat among three AI-offered readings (exactly 0 / small but nonzero / only through gravity). Recorded in AUTHOR_PROPOSITION.md section 4.
+- Consistent with 2026-11-17 (space structure is not a fifth force) and with route B (2026-12-10/11): route B gives where psi enters each mass; g_c = 0 gives s(psi) = 1, so no mass moves.
+- Consequence: every fifth-force and drifting-clock search reads zero at any precision (MICROSCOPE, Yb+, methanol). A fixed prediction, but the same as GR plus dark energy; not UET-distinct.
+- What can still separate UET from the field in layer 1: the sign of xi_c and m_psi. Theory Card unchanged (g_c stays a listed parameter; its value is the author's).
+
 ## 2026-12-13 Dark-matter line: updated summary and a correction (no card)
 - Correction: "T046 (CMB + BAO)" in the 2026-12-12/13 ledger was a brief only (topic 0.3, never drafted; T046 is the 0.2 spin-pair card), for massless psi; dark-matter psi has G_rec = G0, so CMB + BAO cannot test its xi_c sign.
 - Halos: xi_c kappa rho / m^2 <= 3e-19 for |xi_c| <~ 3 at 2e-20..1e-19 eV; blind to the sign.

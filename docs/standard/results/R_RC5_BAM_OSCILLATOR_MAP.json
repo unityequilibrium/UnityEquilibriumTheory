@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_RC5_BAM_OSCILLATOR_MAP",
+  "claim_id": "C_RC5_BAM_OSCILLATOR_MAP",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "map RC4 -> Moon et al. 2021 eq. 51",
+      "value": "r = k/(g F), gamma = 1/tau_b, lambda = c k",
+      "uncertainty": "exact (rel 1e-12 at 20 draws)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "memory time tied to forcing",
+      "value": "r = (lambda tau_b + 1)/sigma_E",
+      "uncertainty": "exact",
+      "unit": "time"
+    },
+    {
+      "name": "memory time used by Moon et al. 2021",
+      "value": "1-4",
+      "uncertainty": "as quoted in the paper",
+      "unit": "day"
+    },
+    {
+      "name": "natural frequency squared (gamma + lambda)/r",
+      "value": "sigma_E/tau_b, exact for every k",
+      "uncertainty": "rel 1e-12 at 20 draws",
+      "unit": "per time^2"
+    },
+    {
+      "name": "forecast sigma_E/tau_b with sigma_E = 0.88/d (AI Eady arithmetic), tau_b 45 d (Moon's 1/gamma) to 20 d",
+      "value": "0.020-0.044",
+      "uncertainty": "spread of published values; AI arithmetic",
+      "unit": "per day^2"
+    },
+    {
+      "name": "Thompson-Barnes alpha mu as quoted by Moon et al.",
+      "value": 0.05,
+      "uncertainty": "fitted by TB",
+      "unit": "per day^2"
+    },
+    {
+      "name": "physics tests in the RC4 file",
+      "value": 142,
+      "uncertainty": 0,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_baroclinic_store.py",
+    "commit": "3003e0e05"
+  },
+  "artifacts": [],
+  "date": "2026-12-16",
+  "note": "Read Moon, Manucharyan and Dijkstra 2021 (arXiv 2102.04277) in full text passages: their reduced BAM model is x'' + (1/r + gamma) x' + (gamma + lambda)/r x = forcing (eq. 51). The linearised RC4 baroclinicity-eddy pair is exactly this equation with r = k/(gF), gamma = 1/tau_b, lambda = ck; gamma -> 0 gives Thompson and Barnes 2014. B1: the field has the oscillator; UET reproduces it. What the store law adds is the fixed-point tie r = (lambda tau_b + 1)/sigma_E between Moon's fitted memory time and two forcing quantities. Gap check (2026-12-16): the earlier forecast r = 2.5-20 d against 1-4 d was an AI error: it took lambda from Thompson-Barnes, whose lambda is inferred together with their r, then predicted r, mixing inconsistent inputs. The clean statement is exact for every k: the undamped natural frequency squared (gamma + lambda)/r equals sigma_E/tau_b, with no eddy constant. Forecast 0.020-0.044 per day^2 against TB's fitted 0.05: a factor 1.1-2.5, inside the spread of sigma_E (radiative-equilibrium gradient and stability from memory). Matching would need sigma_E of about 1.0 (tau_b = 20 d) to 2.25 per day (tau_b = 45 d). Forecast only; mapping AI_GUESS; not a test. Done by Claude Opus 5.5."
+}

@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 107,
-    "entries": 1425,
+    "sources": 109,
+    "entries": 1487,
     "by_stream": {
       "book-history": 94,
-      "operations": 161,
-      "research": 1169,
+      "operations": 163,
+      "research": 1229,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -550,8 +550,18 @@
     },
     {
       "path": "2026/2026-12-14.md",
-      "sha256": "b443ebed3c076adbc54cfed32e648f2e7383419c4dbb7c518846d8204550bd18",
-      "entries": 30
+      "sha256": "145b5923919343562bb803b493e5cffd4ad404fad7440d20c171f40649b3aa3b",
+      "entries": 40
+    },
+    {
+      "path": "2026/2026-12-15.md",
+      "sha256": "2e5cd8c8cf42ad5941c1cb0571d9f41760907b0f7078ced8587f37622ee402db",
+      "entries": 37
+    },
+    {
+      "path": "2026/2026-12-16.md",
+      "sha256": "d520a02fa4e2e76cb19d3fecee66932ffc09fd0b73a800a48c5578a26855bba0",
+      "entries": 15
     },
     {
       "path": "2026-08-14.md",
@@ -29011,9 +29021,9 @@
       "source": "2026/2026-12-14.md",
       "anchor": "topic-032-author-closes-the-topic",
       "start_line": 293,
-      "end_line": 301,
+      "end_line": 302,
       "title": "Topic 0.32: author closes the topic",
-      "entry_sha256": "185dc69c671a53a67d4c805931b79c3043b9cce35560d7c25f6ac14326811027",
+      "entry_sha256": "e751fc66fca94bd4c00eb5d515340bad4313b8a4e524fd81daec5dc0d9f90b1b",
       "stream": "research",
       "areas": [
         "research-core"
@@ -29024,6 +29034,1246 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-037-two-layer-tandem-detailed-balance-limit",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-037-two-layer-tandem-detailed-balance-limit",
+      "start_line": 303,
+      "end_line": 312,
+      "title": "Topic 0.37: two-layer tandem detailed-balance limit",
+      "entry_sha256": "ad0975b5d3f7a6210332da8021ee6679ba705c7d3353f89d0167e27405803d88",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-037-three-layer-limit-and-the-concentration-two-layers-need",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-037-three-layer-limit-and-the-concentration-two-layers-need",
+      "start_line": 313,
+      "end_line": 322,
+      "title": "Topic 0.37: three-layer limit and the concentration two layers need",
+      "entry_sha256": "49ff4101d41cd074ff7b24caf8279938257dc43767e79b14c9eb8c674af3e51e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-037-temperature-dependence-of-the-tandem-limits",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-037-temperature-dependence-of-the-tandem-limits",
+      "start_line": 323,
+      "end_line": 332,
+      "title": "Topic 0.37: temperature dependence of the tandem limits",
+      "entry_sha256": "2915951a3d4eda130eb113e9ffc1dbf655de862846a5e2434bea7a35dd18dd6f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-037-passive-cooling-balance-airflow-beats-emissivity",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-037-passive-cooling-balance-airflow-beats-emissivity",
+      "start_line": 333,
+      "end_line": 342,
+      "title": "Topic 0.37: passive cooling balance; airflow beats emissivity",
+      "entry_sha256": "e6e6be91eebd12d40f4a0599cf9a96e800ba69dff0ac347d05f3c38dbf87176a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-037-limits-against-measured-records-and-series-summary",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-037-limits-against-measured-records-and-series-summary",
+      "start_line": 343,
+      "end_line": 352,
+      "title": "Topic 0.37: limits against measured records, and series summary",
+      "entry_sha256": "d3adcc876d99283e21362cf3ea932727f066187e106b15757ac0cf8485f0c12d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-033-structural-battery-break-even-stiffness-decides-not-whkg",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-033-structural-battery-break-even-stiffness-decides-not-whkg",
+      "start_line": 353,
+      "end_line": 362,
+      "title": "Topic 0.33: structural battery break-even; stiffness decides, not Wh/kg",
+      "entry_sha256": "a94a867dc5c176ecaa4c12cbb79070fce8e8994a8ee86d81f4614722778dfbc8",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-033-correction-the-measured-structural-battery-is-stiff-after-all",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-033-correction-the-measured-structural-battery-is-stiff-after-all",
+      "start_line": 363,
+      "end_line": 372,
+      "title": "Topic 0.33: correction, the measured structural battery is stiff after all",
+      "entry_sha256": "d5df8d7c1bfe7a66a9c08ae896998c77683cc1d453d13e7981fe63b6dea39db4",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-033-the-layup-not-the-fibre-direction-decides",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-033-the-layup-not-the-fibre-direction-decides",
+      "start_line": 373,
+      "end_line": 382,
+      "title": "Topic 0.33: the layup, not the fibre direction, decides",
+      "entry_sha256": "f706fab99cc9c0f54cc45958dbe65677ef98f1b74caf40ce5186a3e5bba53d41",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-033-strength-is-the-binding-constraint",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-033-strength-is-the-binding-constraint",
+      "start_line": 383,
+      "end_line": 392,
+      "title": "Topic 0.33: strength is the binding constraint",
+      "entry_sha256": "7571663b153f9e82d93ef69a6fb7b6a1499db0ffd4796558355f98dfd1b63725",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-14.md#topic-029-reef-cooling-against-tidal-flushing",
+      "source": "2026/2026-12-14.md",
+      "anchor": "topic-029-reef-cooling-against-tidal-flushing",
+      "start_line": 393,
+      "end_line": 401,
+      "title": "Topic 0.29: reef cooling against tidal flushing",
+      "entry_sha256": "c30186a5f9ce5b76e09237a46c9b0e15be2623c6de7b21b050ceeb821248b309",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-14",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-029-shade-fraction-against-coral-light-needs",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-029-shade-fraction-against-coral-light-needs",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Topic 0.29: shade fraction against coral light needs",
+      "entry_sha256": "b403a8e0a6858106e89156016ced306a87214adc91695355776974b3e3d152b6",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-029-shade-cloth-heat-path-reflective-against-dark",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-029-shade-cloth-heat-path-reflective-against-dark",
+      "start_line": 13,
+      "end_line": 22,
+      "title": "Topic 0.29: shade cloth heat path, reflective against dark",
+      "entry_sha256": "b373872aba190caa6b92df38fed75ccaeba6f434da26c33fb169d00a3bcba58e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-029-evaporation-penalty-of-a-shade-cover",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-029-evaporation-penalty-of-a-shade-cover",
+      "start_line": 23,
+      "end_line": 32,
+      "title": "Topic 0.29: evaporation penalty of a shade cover",
+      "entry_sha256": "8fd45575a130f06629b3dce588edb387e251eb233ed43265009cb32722d5d8e1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-029-wind-under-a-raised-screen-sets-the-evaporation-share",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-029-wind-under-a-raised-screen-sets-the-evaporation-share",
+      "start_line": 33,
+      "end_line": 42,
+      "title": "Topic 0.29: wind under a raised screen sets the evaporation share",
+      "entry_sha256": "c7e75dfe7b9869ecc744e9b799b5d30bd2296ecf40410211a28d285410bf3bf7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-029-blue-energy-membrane-power-limit",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-029-blue-energy-membrane-power-limit",
+      "start_line": 43,
+      "end_line": 52,
+      "title": "Topic 0.29: blue energy membrane power limit",
+      "entry_sha256": "48403f26a1cec71a5ef0f1c1b54a23d6b5f2fcef7b0ee4c6c07fbcd51dd88268",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-029-blue-energy-net-power-after-pumping",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-029-blue-energy-net-power-after-pumping",
+      "start_line": 53,
+      "end_line": 62,
+      "title": "Topic 0.29: blue energy net power after pumping",
+      "entry_sha256": "3c52fee2a3c0a8d1dd21d101beeb11368b23b3edd31aa263fb9efea03aac5368",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-029-energy-per-kilogram-of-microplastic-filtered-from-the-open-ocean",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-029-energy-per-kilogram-of-microplastic-filtered-from-the-open-ocean",
+      "start_line": 63,
+      "end_line": 72,
+      "title": "Topic 0.29: energy per kilogram of microplastic filtered from the open ocean",
+      "entry_sha256": "cbecd4a6f90df4c26f7395fb72c32098fa2fb5886ca8d2797f2dc734e0897860",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-029-correction-upstream-microplastic-mass-is-not-much-higher",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-029-correction-upstream-microplastic-mass-is-not-much-higher",
+      "start_line": 73,
+      "end_line": 82,
+      "title": "Topic 0.29: correction, upstream microplastic mass is not much higher",
+      "entry_sha256": "1d0dc2691cf68fc4e5f4eb7d90e7abbc8d2bb6b5b7cbb9917a8a29db7f65d729",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-029-river-booms-before-fragmentation",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-029-river-booms-before-fragmentation",
+      "start_line": 83,
+      "end_line": 92,
+      "title": "Topic 0.29: river booms before fragmentation",
+      "entry_sha256": "2d79182e22df7511f3cc39bead1dc954245343cf35eec336b1668877dd186447",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-029-topic-summary",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-029-topic-summary",
+      "start_line": 93,
+      "end_line": 102,
+      "title": "Topic 0.29: topic summary",
+      "entry_sha256": "43f27fc3f9d0c55601a01493216087eb7d06937be85487040b55fe39c58b2667",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-030-sound-is-a-trigger-not-a-fuel",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-030-sound-is-a-trigger-not-a-fuel",
+      "start_line": 103,
+      "end_line": 112,
+      "title": "Topic 0.30: sound is a trigger, not a fuel",
+      "entry_sha256": "b5f137b2051f258e742641443f5e39bfe1c7fc5384a0b099d55e980911435fbd",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-038-measured-tun-survival-against-1500-k",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-038-measured-tun-survival-against-1500-k",
+      "start_line": 113,
+      "end_line": 122,
+      "title": "Topic 0.38: measured tun survival against 1500 K",
+      "entry_sha256": "a984de9ab6d91998022e3193d6d8adae43d7606c0ce4badf67add16ac81cc7e8",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-039-living-columns-against-tree-mortality",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-039-living-columns-against-tree-mortality",
+      "start_line": 123,
+      "end_line": 132,
+      "title": "Topic 0.39: living columns against tree mortality",
+      "entry_sha256": "72c9eadb3e5e5a4edeea189c7711c67896953190db2664a9ced8e55628484bc7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-039-living-columns-with-established-tree-mortality",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-039-living-columns-with-established-tree-mortality",
+      "start_line": 133,
+      "end_line": 142,
+      "title": "Topic 0.39: living columns with established-tree mortality",
+      "entry_sha256": "fd649fc61a364cfabe686aa25829e6872854139a79b6ae6078c896ce8b29a947",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-039-common-cause-deaths-and-species-diversity",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-039-common-cause-deaths-and-species-diversity",
+      "start_line": 143,
+      "end_line": 152,
+      "title": "Topic 0.39: common-cause deaths and species diversity",
+      "entry_sha256": "d6404db56cc6c84a32cb6e30fbc2f11bf0aeceb079bc2d73624cee917d4e712a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-031-perihelion-heat-shield-limit-for-the-oberth-burn",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-031-perihelion-heat-shield-limit-for-the-oberth-burn",
+      "start_line": 153,
+      "end_line": 162,
+      "title": "Topic 0.31: perihelion heat-shield limit for the Oberth burn",
+      "entry_sha256": "6b5a77695c16d057bed88aa643a529d5543256e80a8415399d557aff74bc11ad",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-031-solar-dive-budget-from-earth-jupiter-and-pluto",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-031-solar-dive-budget-from-earth-jupiter-and-pluto",
+      "start_line": 163,
+      "end_line": 172,
+      "title": "Topic 0.31: solar dive budget from Earth, Jupiter and Pluto",
+      "entry_sha256": "2e213075cd4224e55a3a3e34f38fcb79c96a52504653bbbfc81874d0ec4c79e1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-034-atom-by-atom-building-time-with-a-scanning-probe",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-034-atom-by-atom-building-time-with-a-scanning-probe",
+      "start_line": 173,
+      "end_line": 182,
+      "title": "Topic 0.34: atom-by-atom building time with a scanning probe",
+      "entry_sha256": "ae28a683e10e75b4aba9996e41ea6f585de972621a1d6cbe7591e67ff1b262ce",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-034-hydrogen-depassivation-lithography-throughput",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-034-hydrogen-depassivation-lithography-throughput",
+      "start_line": 183,
+      "end_line": 192,
+      "title": "Topic 0.34: hydrogen depassivation lithography throughput",
+      "entry_sha256": "6722a972815429984bbb0655ce54425f4436368fe1eddbdd64036925082c89e3",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-028-magic-angle-tolerance-against-measured-twist-disorder",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-028-magic-angle-tolerance-against-measured-twist-disorder",
+      "start_line": 193,
+      "end_line": 202,
+      "title": "Topic 0.28: magic-angle tolerance against measured twist disorder",
+      "entry_sha256": "3f1fc06e72de3e30bb5405fd4251546e2be76e846da6bb481eeb6b86e9e10122",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-035-whole-trip-wear-of-the-front-at-001-c",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-035-whole-trip-wear-of-the-front-at-001-c",
+      "start_line": 203,
+      "end_line": 212,
+      "title": "Topic 0.35: whole-trip wear of the front at 0.01 c",
+      "entry_sha256": "34e940a602dfb55ee554334747e0ba2bc4d3d365c11c7f67d5035c94a66e9175",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-035-front-temperature-against-blistering",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-035-front-temperature-against-blistering",
+      "start_line": 213,
+      "end_line": 222,
+      "title": "Topic 0.35: front temperature against blistering",
+      "entry_sha256": "00d8f34e7aac7161445a54c6a5efc4b205763d6b3d033326ac1cd32ea39fa87d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#review-sheet-for-the-applied-topic-waves",
+      "source": "2026/2026-12-15.md",
+      "anchor": "review-sheet-for-the-applied-topic-waves",
+      "start_line": 223,
+      "end_line": 232,
+      "title": "Review sheet for the applied-topic waves",
+      "entry_sha256": "8f9ef3f57d4c75b143efa9dad29b71960645ac7f74dd11b7d92e2a00653f1449",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-036-microgravity-melt-convection-against-wall-contact",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-036-microgravity-melt-convection-against-wall-contact",
+      "start_line": 233,
+      "end_line": 242,
+      "title": "Topic 0.36: microgravity melt convection against wall contact",
+      "entry_sha256": "e9f52568f6f2ca0121e52fd21583e951b5ec0d594d72131b0f1496697c977aab",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-036-ground-detached-growth-as-the-rival-to-orbit",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-036-ground-detached-growth-as-the-rival-to-orbit",
+      "start_line": 243,
+      "end_line": 252,
+      "title": "Topic 0.36: ground detached growth as the rival to orbit",
+      "entry_sha256": "05d34649c54713cb29a25a6b870fa43618d468025aca5d69b45b2eb6921d40de",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-031-jupiter-flyby-against-the-solar-dive",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-031-jupiter-flyby-against-the-solar-dive",
+      "start_line": 253,
+      "end_line": 262,
+      "title": "Topic 0.31: Jupiter flyby against the solar dive",
+      "entry_sha256": "cd2b33a8ee20299f25efff51573ed6ccdb068aa7b0d53667b2e3813600b257d5",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-030-power-analysis-for-a-sound-on-plant-trial",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-030-power-analysis-for-a-sound-on-plant-trial",
+      "start_line": 263,
+      "end_line": 272,
+      "title": "Topic 0.30: power analysis for a sound-on-plant trial",
+      "entry_sha256": "191b4b39351921e6f24654de5f049653354e610bdfcaf90f82c7c7940e0d365c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-039-canopy-needed-for-the-legacy-28-degc-urban-cooling",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-039-canopy-needed-for-the-legacy-28-degc-urban-cooling",
+      "start_line": 273,
+      "end_line": 282,
+      "title": "Topic 0.39: canopy needed for the legacy 2.8 degC urban cooling",
+      "entry_sha256": "d60b2dbb4a5184e05325f32d81ce29785ff8140b84f95de979773d3eb4755e28",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-039-carnot-ceiling-on-waste-to-electricity",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-039-carnot-ceiling-on-waste-to-electricity",
+      "start_line": 283,
+      "end_line": 292,
+      "title": "Topic 0.39: Carnot ceiling on waste-to-electricity",
+      "entry_sha256": "cc02d733615e5c08a70a5ad37d10114a10dd5293190613865a9a4215874d56af",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#topic-037-legacy-035-yr-degradation-against-field-rates",
+      "source": "2026/2026-12-15.md",
+      "anchor": "topic-037-legacy-035-yr-degradation-against-field-rates",
+      "start_line": 293,
+      "end_line": 302,
+      "title": "Topic 0.37: legacy 0.35 %/yr degradation against field rates",
+      "entry_sha256": "451c9cc35af80807874080f7a6d871ee1d76461ea4a2b5ace50f8c98b2dc1311",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#checkpoint-push-of-30-unpushed-waves-ledger-limit-exceeded",
+      "source": "2026/2026-12-15.md",
+      "anchor": "checkpoint-push-of-30-unpushed-waves-ledger-limit-exceeded",
+      "start_line": 303,
+      "end_line": 312,
+      "title": "Checkpoint: push of 30 unpushed waves (ledger limit exceeded)",
+      "entry_sha256": "96947a34997256619955a32676044e296e6a25f7a5d9beaeba6104f176da864c",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#review-sheet-brought-up-to-date",
+      "source": "2026/2026-12-15.md",
+      "anchor": "review-sheet-brought-up-to-date",
+      "start_line": 313,
+      "end_line": 322,
+      "title": "Review sheet brought up to date",
+      "entry_sha256": "02a663e42d22c2956aebea794356d49137b5d26285800eeb78d8560fd73c07c6",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#tier-b-pilot-topic-029-documents-completed-against-the-six-item-checklist",
+      "source": "2026/2026-12-15.md",
+      "anchor": "tier-b-pilot-topic-029-documents-completed-against-the-six-item-checklist",
+      "start_line": 323,
+      "end_line": 332,
+      "title": "Tier B pilot: topic 0.29 documents completed against the six-item checklist",
+      "entry_sha256": "8ffa55451a28eabc50ab53504f8f22d471ba1da136065b84c39ff8e1db976608",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#tier-b-rollout-part-1-topics-028-030-031-033-and-034",
+      "source": "2026/2026-12-15.md",
+      "anchor": "tier-b-rollout-part-1-topics-028-030-031-033-and-034",
+      "start_line": 333,
+      "end_line": 342,
+      "title": "Tier B rollout, part 1: topics 0.28, 0.30, 0.31, 0.33 and 0.34",
+      "entry_sha256": "18d1acf853fa4fd9f047b9c9876e0383fd0e2da62b817264f98f77034f8c6428",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#tier-b-rollout-part-2-topics-035-036-037-038-and-039",
+      "source": "2026/2026-12-15.md",
+      "anchor": "tier-b-rollout-part-2-topics-035-036-037-038-and-039",
+      "start_line": 343,
+      "end_line": 352,
+      "title": "Tier B rollout, part 2: topics 0.35, 0.36, 0.37, 0.38 and 0.39",
+      "entry_sha256": "e66dac6d936412582e079750acd7a5631707145e62fcee986cef72d59014d9d8",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#tier-b-set-for-eleven-applied-topics-owner-decision-on-the-old-tier-d-rule",
+      "source": "2026/2026-12-15.md",
+      "anchor": "tier-b-set-for-eleven-applied-topics-owner-decision-on-the-old-tier-d-rule",
+      "start_line": 353,
+      "end_line": 362,
+      "title": "Tier B set for eleven applied topics (owner decision on the old Tier D rule)",
+      "entry_sha256": "f34e74b83979c43831b7632715f1f79406d2e3d948194aff098ec7de80bba715",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-15.md#author-decision-g_c--0-exactly",
+      "source": "2026/2026-12-15.md",
+      "anchor": "author-decision-g_c--0-exactly",
+      "start_line": 363,
+      "end_line": 371,
+      "title": "Author decision: g_c = 0 exactly",
+      "entry_sha256": "ea711c76175d0a299d69ed4100c44e4de39408992d2a441c9d37056a8217ec4f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#author-decision-sign-of-xi_c-is-negative",
+      "source": "2026/2026-12-16.md",
+      "anchor": "author-decision-sign-of-xi_c-is-negative",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Author decision: sign of xi_c is negative",
+      "entry_sha256": "d42a32362f419825a792107b5e8fefc38b35894fd897f816dd60161d4d2c4b1a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#author-answer-psi-is-neither-dark-energy-nor-dark-matter",
+      "source": "2026/2026-12-16.md",
+      "anchor": "author-answer-psi-is-neither-dark-energy-nor-dark-matter",
+      "start_line": 13,
+      "end_line": 22,
+      "title": "Author answer: psi is neither dark energy nor dark matter",
+      "entry_sha256": "fae174d11592cb32161821f39bcd7878eb42c20741d7530f9caa388ee28e8e45",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#author-answer-psi-writes-something-that-already-exists",
+      "source": "2026/2026-12-16.md",
+      "anchor": "author-answer-psi-writes-something-that-already-exists",
+      "start_line": 23,
+      "end_line": 32,
+      "title": "Author answer: psi writes something that already exists",
+      "entry_sha256": "4ae0b6ed1cd90e2843316a2de3cedd8a739985ade0bde0224acef18dcf86efdf",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#fr1-psi-as-curvature-the-k--0-card-is-fr",
+      "source": "2026/2026-12-16.md",
+      "anchor": "fr1-psi-as-curvature-the-k--0-card-is-fr",
+      "start_line": 33,
+      "end_line": 43,
+      "title": "FR1: psi as curvature, the k = 0 card is f(R)",
+      "entry_sha256": "caaaf6fc7f0c6f95f7223583f8ea03a0066e72d687ad55b13944927120440479",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#author-decision-psi-has-no-motion-of-its-own-k--0",
+      "source": "2026/2026-12-16.md",
+      "anchor": "author-decision-psi-has-no-motion-of-its-own-k--0",
+      "start_line": 44,
+      "end_line": 53,
+      "title": "Author decision: psi has no motion of its own (k = 0)",
+      "entry_sha256": "b78c02f77399962c54c0eae86f3aaff83fa5aba4f2f951b18bc7e74c9c54809b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#theory-card-v3-draft",
+      "source": "2026/2026-12-16.md",
+      "anchor": "theory-card-v3-draft",
+      "start_line": 54,
+      "end_line": 63,
+      "title": "Theory Card v3 draft",
+      "entry_sha256": "b8eea8ded7f5305fdf7e7bbe74cc0b1787b8f5d8890c20e66d8dc2319993ef9b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#theory-card-v3-approved-in-place-of-v1",
+      "source": "2026/2026-12-16.md",
+      "anchor": "theory-card-v3-approved-in-place-of-v1",
+      "start_line": 64,
+      "end_line": 73,
+      "title": "Theory Card v3 approved in place of v1",
+      "entry_sha256": "34f1d9382f1af25286d4ad9a3b6f5d5739b7467895bfe14cfe0918ef3d1e896d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#author-direction-core-equation-first-uet-reframes-the-field-no-new-physics",
+      "source": "2026/2026-12-16.md",
+      "anchor": "author-direction-core-equation-first-uet-reframes-the-field-no-new-physics",
+      "start_line": 74,
+      "end_line": 83,
+      "title": "Author direction: core equation first; UET reframes the field, no new physics",
+      "entry_sha256": "7740b9337403daa28548be0b3d95d9d377c5e3b67aa7d072d8895639cd5224f4",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#br1-layer-2-burn-law-for-any-matter-in-any-thermal-bath",
+      "source": "2026/2026-12-16.md",
+      "anchor": "br1-layer-2-burn-law-for-any-matter-in-any-thermal-bath",
+      "start_line": 84,
+      "end_line": 93,
+      "title": "BR1: layer-2 burn law for any matter in any thermal bath",
+      "entry_sha256": "308a6f3df7f6e20b86a86d9ca92cda23930b64265b52ab24b5b2787992196811",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#two-field-test-search-hurricane-landfall-decay-brief-stops-at-b1",
+      "source": "2026/2026-12-16.md",
+      "anchor": "two-field-test-search-hurricane-landfall-decay-brief-stops-at-b1",
+      "start_line": 94,
+      "end_line": 103,
+      "title": "Two-field test search: hurricane landfall decay brief stops at B1",
+      "entry_sha256": "3070bca21efc04012310dd6acb37bffa17895b0a467fb57c8b403e812dd93594",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#parameter-count-test-settled-in-words-tie-by-construction",
+      "source": "2026/2026-12-16.md",
+      "anchor": "parameter-count-test-settled-in-words-tie-by-construction",
+      "start_line": 104,
+      "end_line": 113,
+      "title": "Parameter-count test settled in words (tie by construction)",
+      "entry_sha256": "5ef50a3ba2525af9838ebc8a8afb575f371f8a5caa7848dcbded5037bbeb27a0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#rc1-heat-transport-routes-compete-on-one-carnot-contrast-q1-reopened",
+      "source": "2026/2026-12-16.md",
+      "anchor": "rc1-heat-transport-routes-compete-on-one-carnot-contrast-q1-reopened",
+      "start_line": 114,
+      "end_line": 123,
+      "title": "RC1: heat-transport routes compete on one Carnot contrast (Q1 reopened)",
+      "entry_sha256": "98c20cd6233e02725e86703f5107d8e4eec6a1beefce756f25fd6eff9805a7c0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#topic-010-field-map-after-rc1-the-contrast-is-not-pinned-no-card",
+      "source": "2026/2026-12-16.md",
+      "anchor": "topic-010-field-map-after-rc1-the-contrast-is-not-pinned-no-card",
+      "start_line": 124,
+      "end_line": 133,
+      "title": "Topic 0.10 field map after RC1: the contrast is not pinned (no card)",
+      "entry_sha256": "89aee2834464878cdd794c02d49f6ab95305782852838bb41485e5c3227b373b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#services--observer-specific-simulation-frames",
+      "source": "2026/2026-12-16.md",
+      "anchor": "services--observer-specific-simulation-frames",
+      "start_line": 134,
+      "end_line": 143,
+      "title": "Services — observer-specific simulation frames",
+      "entry_sha256": "d96cde435654ce808ba5c2275c446c2c3a623338f08d4fbb20ff11d0ac014603",
+      "stream": "operations",
+      "areas": [
+        "services-tools"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#rc2-eddies-on-two-resources-pin-supercriticality-topic-010",
+      "source": "2026/2026-12-16.md",
+      "anchor": "rc2-eddies-on-two-resources-pin-supercriticality-topic-010",
+      "start_line": 144,
+      "end_line": 152,
+      "title": "RC2: eddies on two resources pin supercriticality (topic 0.10)",
+      "entry_sha256": "27b4a81d4e1ec3dd99fce94ba4a3ee17fd60dd7915f8106533bbd9173d34e96a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
       "legacy_root_path": false
     },
     {

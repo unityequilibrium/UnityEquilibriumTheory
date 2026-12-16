@@ -1,0 +1,46 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_RC4_BAROCLINIC_STORE",
+  "claim_id": "C_RC4_BAROCLINIC_STORE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "swing condition",
+      "value": "T^2 < 4D with T = -1/tau_b - gF/k, D = gF(1/(k tau_b) + c)",
+      "uncertainty": "exact (linear)",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "weak-damping period",
+      "value": "2 pi/sqrt(c g F)",
+      "uncertainty": "order 1 in damping",
+      "unit": "time"
+    },
+    {
+      "name": "AI illustration (tau_b = 20 d, g = 1/d, c = 0.25/d, k = 5, b* = 2 s_c): period",
+      "value": 28.7,
+      "uncertainty": "illustration only, inputs chosen by AI",
+      "unit": "day"
+    },
+    {
+      "name": "same illustration: decay time",
+      "value": 22.6,
+      "uncertainty": "illustration only",
+      "unit": "day"
+    },
+    {
+      "name": "physics tests",
+      "value": 62,
+      "uncertainty": 0,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_baroclinic_store.py",
+    "commit": "5be344d80"
+  },
+  "artifacts": [],
+  "date": "2026-12-16",
+  "note": "Baroclinicity b as a store refilled by radiation (time tau_b) and drained by eddies (rate c F), eddies on the RC2 route equation: a damped predator-prey pair. Fixed point, Jacobian and swing frequency derived and checked against the ODE; at weak damping the period is 2 pi/sqrt(c g F), the geometric mean of the eddy and drain times, as Moon et al. 2021 [abstract] found for the BAM; fast refill at fixed c tau_b returns RC3's one-variable closure, order 1 in tau_b. The 28.7-day illustration uses AI-chosen inputs and is not a comparison with the observed 20-30 day BAM period [memory]. Field: Ambaum and Novak 2014 predator-prey storm track [memory]. Not UET-distinct. Done by Claude Opus 5.5."
+}

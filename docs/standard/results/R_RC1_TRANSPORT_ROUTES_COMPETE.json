@@ -1,0 +1,40 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_RC1_TRANSPORT_ROUTES_COMPETE",
+  "claim_id": "C_RC1_TRANSPORT_ROUTES_COMPETE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "d eta/d T0* with two threshold routes (pinned)",
+      "value": 0.0,
+      "uncertainty": 1e-12,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "d eta/d T0* with one self-limited route (k = 0.4, T1* = 0.75, B = 1)",
+      "value": 0.508261,
+      "uncertainty": 1e-06,
+      "unit": "dimensionless"
+    },
+    {
+      "name": "pinned eta (theta_min = 0.05) against work-peak eta_W = 0.129171",
+      "value": "right of the work peak",
+      "uncertainty": "exact",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "physics tests",
+      "value": 102,
+      "uncertainty": 0,
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_transport_routes_compete.py",
+    "commit": "156b28f1d"
+  },
+  "artifacts": [],
+  "date": "2026-12-16",
+  "note": "Two-box climate (field boxes, e = 1) with several transport routes on one Carnot contrast eta, route equation dF_i/dt = g_i F_i (eta - theta_i - F_i/k_i) [AI derivation; route = competitor is AI_GUESS]. Threshold routes (k infinite) follow Tilman's R* rule: the lowest theta excludes the rest and pins eta at theta_min independent of the forcing; this is the field's baroclinic adjustment (Stone 1978 [memory]). Self-limited routes coexist as parallel conductances and eta rises with forcing; this is the flux-gradient end (Gallet and Ferrari 2020, 2021 [abstracts]). Steady state gives total work = total friction. A pinned system is right of the work peak exactly when theta_min < eta_W. Not UET-distinct: both ends are in the field; the join is the common route equation. The discriminating observable for a later card would be how the contrast responds to forcing (zero for pinning); no data opened."
+}

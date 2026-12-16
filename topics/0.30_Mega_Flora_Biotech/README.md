@@ -12,6 +12,15 @@ description: "Research module for Mega Flora Biotech within the Unity Equilibriu
 - This README is an exploratory overview; internal simulation outputs are not external validation.
 - The control files are `FORMULA_AUDIT.md`, `LIMITATIONS.md`, `VERIFICATION_SPEC.md`, `Data/DATA_MANIFEST.md`, `Result/artifacts/`, and `UPDATE_LOG.md`.
 - Do not interpret proposal metrics as production readiness or theory-core evidence.
+- 2026-12-15 check against the physics: the +57.5 % faster growth, 98 % purity, 88 % energy saved and "1Mx more accurate than HPLC" figures and the profile values in `Data/05_Simulation/empirical_flora_profile.json` are LEGACY_UNREVIEWED. Their answers are in the notes under `Doc/`.
+
+## Research questions
+
+Drafted by the AI on 2026-12-15 from this README and the topic's research waves. These are not the author's words, and the author may reword them.
+1. Can sound make plants grow faster, and if so is it acting as fuel or as a signal?
+2. What controlled experiment would decide whether a sound effect on growth is real?
+
+The field's models behind the answers are in `Doc/FIELD_MAP.md`.
 
 
 <!-- 
@@ -82,6 +91,8 @@ graph TB
 ---
 
 ## � Test Results
+
+> LEGACY_UNREVIEWED (labelled 2026-12-15): the PASS marks below were typed into legacy code and never tested. See the notes under `Doc/` for what the physics allows.
 
 | Category | Test | Result | Status |
 | :--- | :--- | :--- | :--- |
