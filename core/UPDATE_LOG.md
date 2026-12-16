@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-16 Two-field test search: hurricane landfall decay brief stops at B1 (no card)
+- Owner asked for a test that joins two fields. Screened PF1/LA1 (climate x plants), openness (engines x climate), shared store (information x thermo), hurricane decay (meteorology x store law): the field already joins each.
+- Brief core/03_lanes/persistence/PROPOSAL_TC_LANDFALL_DECAY_2026-12-16.md with field map LITERATURE_MAP_TC_DECAY_2026-12-16.md: Wang & Toumi 2022 and Chen & Chavas 2021 already model a storm as enthalpy supply minus frictional burn, which is C_L3_ONE_STORE term by term. B1: UET reproduces the field; no card.
+- Reading: UET's measurable gain must be fewer fitted parameters or one language over several field models, not a new effect. No data opened.
+
 ## 2026-12-16 BR1: layer-2 burn law for any matter in any thermal bath (C_BR1_BURN_LAW_ANY_BATH, L1)
 - The link from layer 1 to layer 2 under v3. The psi-free links that already existed (C_HORIZON_LEDGER, C_LEDGER_ANY_MATTER, C_B7) covered horizons and a linear oscillator; BR1 covers ordinary baths (stars, cells). Correction: on 2026-12-16 I told the owner the 1 -> 2 link was broken; that overstated it.
 - Davies generator with detailed balance, any spectrum: F - F_eq = T S(rho || rho_eq), sigma >= 0 (Spohn), dF/dt = -T sigma (second route converges at second order), relaxation to Gibbs, oscillator limit d<n>/dt = -gamma (<n> - N).

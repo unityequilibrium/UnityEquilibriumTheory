@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 109,
-    "entries": 1481,
+    "entries": 1482,
     "by_stream": {
       "book-history": 94,
       "operations": 162,
-      "research": 1224,
+      "research": 1225,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -560,8 +560,8 @@
     },
     {
       "path": "2026/2026-12-16.md",
-      "sha256": "760c233efbccba16e1ac2763bd25182fba65d4a532dc8a8b11b98118da08373d",
-      "entries": 9
+      "sha256": "c4ef7cfb6eab2ccd83b4d522f14daaa57414e28eb620b3711a3228c40f815d4e",
+      "entries": 10
     },
     {
       "path": "2026-08-14.md",
@@ -30141,9 +30141,29 @@
       "source": "2026/2026-12-16.md",
       "anchor": "br1-layer-2-burn-law-for-any-matter-in-any-thermal-bath",
       "start_line": 84,
-      "end_line": 92,
+      "end_line": 93,
       "title": "BR1: layer-2 burn law for any matter in any thermal bath",
-      "entry_sha256": "f6b777374310417b887465f6d18795571ba3153dbcc61e16d8762c40fb49a5d5",
+      "entry_sha256": "308a6f3df7f6e20b86a86d9ca92cda23930b64265b52ab24b5b2787992196811",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#two-field-test-search-hurricane-landfall-decay-brief-stops-at-b1",
+      "source": "2026/2026-12-16.md",
+      "anchor": "two-field-test-search-hurricane-landfall-decay-brief-stops-at-b1",
+      "start_line": 94,
+      "end_line": 102,
+      "title": "Two-field test search: hurricane landfall decay brief stops at B1",
+      "entry_sha256": "6a8356d568a1859797af6a9328984157f4b9edfe8609f4bac92d98edbb024ea4",
       "stream": "research",
       "areas": [
         "research-core"
