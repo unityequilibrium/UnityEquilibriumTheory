@@ -1,5 +1,7 @@
 # UET Theory Card — `UET_PARENT` v1
 
+> **แทนที่แล้วเมื่อ 2026-12-16:** ผู้เขียนอนุมัติ [v3](THEORY_CARD_V3_DRAFT.md) ให้เป็นการ์ดที่ใช้อยู่ ("Approve v3") v3 คือ v1 ที่ถูกจำกัดด้วย g_c = 0, ξ_c < 0, ψ ไม่ใช่สนามใหม่ และ k = 0 การ์ดนี้เก็บไว้เป็นการ์ดอ้างอิงของ Test Card ที่ล็อกไว้กับ v1
+
 > **สถานะ: APPROVED — อนุมัติโดยผู้เขียน (santxkoz) 2026-11-08** (ร่างโดย Claude ใน W3)
 > Machine-readable: [`theory_card.json`](theory_card.json) · Standard: [`docs/STANDARD.md`](../STANDARD.md) §3
 > **เจตนาผู้เขียน:** [`AUTHOR_PROPOSITION.md`](AUTHOR_PROPOSITION.md) — การ์ดนี้ครอบคลุมเฉพาะ**ชั้น 1** (สสารแลกเปลี่ยนกับโครงสร้างของ space) ส่วนชั้น 2 (เทอร์โมของระบบเปิด + การเขียนข้อมูล) และชั้น 3 (การคัดสรรด้วยการบริหารทรัพยากร) ยังไม่มีสมการ

@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1221. Counts describe records, not accomplishments.
+Indexed entries: 1222. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-16 | [Theory Card v3 approved in place of v1](2026/2026-12-16.md#theory-card-v3-approved-in-place-of-v1) (L64) | research-core | explicit_stream_and_area |
 | 2026-12-16 | [Theory Card v3 draft](2026/2026-12-16.md#theory-card-v3-draft) (L54) | research-core | explicit_stream_and_area |
 | 2026-12-16 | [Author decision: psi has no motion of its own (k = 0)](2026/2026-12-16.md#author-decision-psi-has-no-motion-of-its-own-k--0) (L44) | research-core | explicit_stream_and_area |
 | 2026-12-16 | [FR1: psi as curvature, the k = 0 card is f(R)](2026/2026-12-16.md#fr1-psi-as-curvature-the-k--0-card-is-fr) (L33) | research-core | explicit_stream_and_area |

@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-16 Theory Card v3 approved in place of v1
+- Owner: "Approve v3" in chat. core/theory_card_v3_draft.json now has status APPROVED and an approval block (author, chat). Its equations are L1 on the C_FR1 derivation; nothing has been confronted with data yet.
+- core/theory_card.json (v1) still has version 1, with one sentence added to its note saying it is superseded. The checker reads only that path, and 50+ frozen Test Cards reference v1, so v1 stays there as their reference.
+- Open: teaching the checker to read v3 as the card in force needs a separate approval (gate change). The sign of mu2 and the effect on parallel card v2 also stay open.
+
 ## 2026-12-16 Theory Card v3 drafted (DRAFT, not approved)
 - Owner said "Draft the card". core/theory_card_v3_draft.json and THEORY_CARD_V3_DRAFT.md: v1 restricted by the four author decisions (g_c = 0, xi_c < 0, psi not new, k = 0); no new term.
 - Gravity: f(R) = (R - 2 Lambda_eff)/(2 kappa) + a (R - R_c)^2 theta(sign(xi)(R - R_c)), a = 1/(12 kappa M0^2); checked against C_FR1's f_of_R at 200 points (9e-16).

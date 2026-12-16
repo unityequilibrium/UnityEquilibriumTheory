@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 109,
-    "entries": 1478,
+    "entries": 1479,
     "by_stream": {
       "book-history": 94,
       "operations": 162,
-      "research": 1221,
+      "research": 1222,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -560,8 +560,8 @@
     },
     {
       "path": "2026/2026-12-16.md",
-      "sha256": "9398472043aced1cde862e2b5e5b577589c7467e0b8055d7f39e11c5e62e3587",
-      "entries": 6
+      "sha256": "f6ddcf18985a795129f2bac657d145668cfbaae50f14bf7d84a868c5c25923ab",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -30081,9 +30081,29 @@
       "source": "2026/2026-12-16.md",
       "anchor": "theory-card-v3-draft",
       "start_line": 54,
-      "end_line": 62,
+      "end_line": 63,
       "title": "Theory Card v3 draft",
-      "entry_sha256": "ab57370c80c35ac1193f2cce4e578cf37ab7c22d70b614dc067a29db644b5765",
+      "entry_sha256": "b8eea8ded7f5305fdf7e7bbe74cc0b1787b8f5d8890c20e66d8dc2319993ef9b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#theory-card-v3-approved-in-place-of-v1",
+      "source": "2026/2026-12-16.md",
+      "anchor": "theory-card-v3-approved-in-place-of-v1",
+      "start_line": 64,
+      "end_line": 72,
+      "title": "Theory Card v3 approved in place of v1",
+      "entry_sha256": "2f36a5db8752a48ec8a114ebfe565308245ac8856ce9f55a43961425350a2e68",
       "stream": "research",
       "areas": [
         "research-core"
