@@ -1,5 +1,10 @@
 # Topic 0.10 update log
 
+## 2026-12-16 - sigma_E from the Held-Suarez equilibrium profile: forecast within 1.0-1.4x of Thompson-Barnes
+
+- No published radiative-equilibrium Eady rate found in two searches. Computed from the Held-Suarez T_eq formula [memory]: sigma_E = 1.6-2.0 per day at 40-50 deg, 500-700 hPa (equilibrium N is about 5e-3, half the observed). Claude Opus 5.5.
+- sigma_E/tau_b = 0.035-0.049 per day^2 against TB's fitted 0.05: within 1.0-1.4x. Forecast only (target known, mapping AI_GUESS); a CONSTRAINT card would need the source formula checked and author approval.
+
 ## 2026-12-16 - Gap check on RC5: the r gap was an AI error; natural frequency^2 = sigma_E/tau_b exactly
 
 - The forecast r = 2.5-20 d mixed Thompson-Barnes's lambda (inferred with their own r) into a prediction of r. Recorded as an AI error.
