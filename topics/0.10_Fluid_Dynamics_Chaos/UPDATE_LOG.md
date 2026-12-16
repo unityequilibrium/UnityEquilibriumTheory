@@ -1,5 +1,12 @@
 # Topic 0.10 update log
 
+## 2026-12-16 - Wave RC4: baroclinicity as a store makes eddies swing (L1)
+
+- Code `core/03_lanes/persistence/uet_baroclinic_store.py`, 62 physics tests; claim `C_RC4_BAROCLINIC_STORE`. Claude Opus 5.5.
+- Two stores, baroclinicity (refill tau_b, drain c F) and eddies (RC2 route): damped predator-prey; swings when T^2 < 4D, weak-damping period 2 pi/sqrt(c g F).
+- Fast refill returns the RC3 closure (order 1). An AI-chosen illustration gives a 28.7-day period; that is not a comparison with the BAM. Not UET-distinct (Ambaum and Novak 2014).
+- Next: estimate tau_b, c and g from published values, without refitting to the BAM, then a brief; ledger entries for RC2 map, RC3 and RC4 still wait on the shared ledger.
+
 ## 2026-12-16 - Wave RC3: an algebraic eddy-flux closure for simulation (L1)
 
 - Code `core/03_lanes/persistence/uet_eddy_closure.py`, 42 physics tests; claim `C_RC3_EDDY_CLOSURE`. Claude Opus 5.5.
