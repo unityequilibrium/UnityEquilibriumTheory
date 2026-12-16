@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 162. Counts describe records, not accomplishments.
+Indexed entries: 163. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-16 | [Services — observer-specific simulation frames](2026/2026-12-16.md#services--observer-specific-simulation-frames) (L134) | services-tools | explicit_stream_and_area |
 | 2026-12-15 | [Checkpoint: push of 30 unpushed waves (ledger limit exceeded)](2026/2026-12-15.md#checkpoint-push-of-30-unpushed-waves-ledger-limit-exceeded) (L303) | repo-ops | explicit_stream_and_area |
 | 2026-12-11 | [CI: topic-only changes ran zero suites and failed (PR #120)](2026/2026-12-11.md#ci-topic-only-changes-ran-zero-suites-and-failed-pr-120) (L388) | repo-ops | explicit_stream_and_area |
 | 2026-12-11 | [CI: cache Gauss-Legendre nodes in core tests and give each xdist worker one BLAS thread](2026/2026-12-11.md#ci-cache-gauss-legendre-nodes-in-core-tests-and-give-each-xdist-worker-one-blas-thread) (L322) | repo-ops | explicit_stream_and_area |
