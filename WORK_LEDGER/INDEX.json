@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 109,
-    "entries": 1479,
+    "entries": 1480,
     "by_stream": {
       "book-history": 94,
       "operations": 162,
-      "research": 1222,
+      "research": 1223,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -560,8 +560,8 @@
     },
     {
       "path": "2026/2026-12-16.md",
-      "sha256": "f6ddcf18985a795129f2bac657d145668cfbaae50f14bf7d84a868c5c25923ab",
-      "entries": 7
+      "sha256": "45b0a4ef2c87536b37819d0b61f67dcac5ca0024caea9f57e16c5898736e6139",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -30101,9 +30101,29 @@
       "source": "2026/2026-12-16.md",
       "anchor": "theory-card-v3-approved-in-place-of-v1",
       "start_line": 64,
-      "end_line": 72,
+      "end_line": 73,
       "title": "Theory Card v3 approved in place of v1",
-      "entry_sha256": "2f36a5db8752a48ec8a114ebfe565308245ac8856ce9f55a43961425350a2e68",
+      "entry_sha256": "34f1d9382f1af25286d4ad9a3b6f5d5739b7467895bfe14cfe0918ef3d1e896d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#author-direction-core-equation-first-uet-reframes-the-field-no-new-physics",
+      "source": "2026/2026-12-16.md",
+      "anchor": "author-direction-core-equation-first-uet-reframes-the-field-no-new-physics",
+      "start_line": 74,
+      "end_line": 82,
+      "title": "Author direction: core equation first; UET reframes the field, no new physics",
+      "entry_sha256": "dddc2311eebdc04f8f0e71b8a31b49087b866b04f8b8b195166fc1b10b3e2e7f",
       "stream": "research",
       "areas": [
         "research-core"

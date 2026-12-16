@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1222. Counts describe records, not accomplishments.
+Indexed entries: 1223. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-16 | [Author direction: core equation first; UET reframes the field, no new physics](2026/2026-12-16.md#author-direction-core-equation-first-uet-reframes-the-field-no-new-physics) (L74) | research-core | explicit_stream_and_area |
 | 2026-12-16 | [Theory Card v3 approved in place of v1](2026/2026-12-16.md#theory-card-v3-approved-in-place-of-v1) (L64) | research-core | explicit_stream_and_area |
 | 2026-12-16 | [Theory Card v3 draft](2026/2026-12-16.md#theory-card-v3-draft) (L54) | research-core | explicit_stream_and_area |
 | 2026-12-16 | [Author decision: psi has no motion of its own (k = 0)](2026/2026-12-16.md#author-decision-psi-has-no-motion-of-its-own-k--0) (L44) | research-core | explicit_stream_and_area |
