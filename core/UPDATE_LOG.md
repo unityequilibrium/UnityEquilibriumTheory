@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-17 SW1: swing of any store on a refilled resource (C_SW1_STORE_RESOURCE_SWING, L1)
+- Owner chose "Run the wave". dR/dt = (R0-R)/tau - F u(R), dF/dt = F (G(R) - inv_k F): exact det = G/tau + G F u' + (R0-R) G'/tau.
+- Linear growth and resource-free intake: det = G(R0)/tau for any self-limit, so RC4's sigma_E/tau_b is one case of the layer-3 store law; the Monod chemostat gives the field's D (S0-S*) mu'(S*).
+- Saturating intake brings the self-limit back, but only 0.1-14 percent over a hundredfold inv_k in the AI example. Damping floor 1/(2 tau) sets where a swing exists (Mars).
+- 120 physics tests; contract store_resource_swing_formal. Forms of G, u are AI choices. Not UET-distinct.
+
 ## 2026-12-16 RC1: heat-transport routes on one Carnot contrast (Q1 reopened, topic 0.10)
 - Author reopened Q1 ("Reopen Q1"). Route equation dF_i/dt = g_i F_i (eta - theta_i - F_i/k_i) on the two-box climate (AI_GUESS mapping, so a wave, not a card).
 - Threshold routes follow Tilman: lowest theta pins eta, d eta/d forcing = 0 (the field's baroclinic adjustment). Self-limited routes coexist and eta rises with forcing (0.51 in the AI example; flux-gradient end, Gallet-Ferrari).

@@ -1,0 +1,40 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SW1_STORE_RESOURCE_SWING",
+  "claim_id": "C_SW1_STORE_RESOURCE_SWING",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "physics tests passed (det/trace formulas, finite-difference Jacobian, RC4 limit, chemostat limit, self-limit independence and its boundary, nonlinear small-swing period)",
+      "value": 120,
+      "uncertainty": "rel 1e-10 (formulas), 1e-6 (finite differences), 2e-3 (period)",
+      "unit": "count"
+    },
+    {
+      "name": "det with linear growth and R-free intake, R0 = 3, tau = 10, g1 = 0.5, m = 0.6 (any inv_k from 0.01 to 100)",
+      "value": 0.09,
+      "uncertainty": "rel 1e-10",
+      "unit": "per time^2"
+    },
+    {
+      "name": "same with saturating intake Ku = 1, inv_k = 0.01 / 0.1 / 1",
+      "value": "0.0902 / 0.0919 / 0.0969",
+      "uncertainty": "exact formula",
+      "unit": "per time^2"
+    },
+    {
+      "name": "same with Ku = 3, inv_k = 0.01 / 1",
+      "value": "0.0907 / 0.1025",
+      "uncertainty": "exact formula",
+      "unit": "per time^2"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_store_resource_swing.py",
+    "commit": "318da9c02"
+  },
+  "artifacts": [],
+  "date": "2026-12-17",
+  "note": "Consumer store F on a resource R refilled toward R0 in tau: dR/dt = (R0-R)/tau - F u(R), dF/dt = F (G(R) - inv_k F). Exact: det = G/tau + G F u' + (R0-R) G'/tau. Linear G and u' = 0 give det = G(R0)/tau for every self-limit (RC4: sigma_E/tau_b). Resource-limited intake or curved growth brings the consumer's constants back, but in the AI example only by 0.1-14 percent over a hundredfold range of inv_k. Chemostat (Monod, inv_k = 0) reproduces D (S0-S*) mu'(S*). Forms of G and u are AI choices; field anchors consumer-resource and chemostat stability theory. Not UET-distinct. Claude Opus 5.5."
+}

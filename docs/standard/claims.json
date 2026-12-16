@@ -866,6 +866,15 @@
       "note": "Derived in RC4/RC5. T054 (CONSTRAINT, not blind, approved 2026-12-16) PASS with R = 0.866; L2 approved by the author 2026-12-16. Held-Suarez idealized forcing; alpha mu fitted without quoted error. Claude Opus 5.5."
     },
     {
+      "claim_id": "C_SW1_STORE_RESOURCE_SWING",
+      "statement": "For a consumer store on a resource refilled toward R0 in time tau, the swing's natural frequency squared is G(R)/tau + G F u' + (R0-R) G'/tau; with linear growth and resource-independent intake it is G(R0)/tau, free of the consumer's self-limit, which makes RC4's sigma_E/tau_b one case of the layer-3 store law (chemostat as another).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW1_STORE_RESOURCE_SWING"
+      ],
+      "note": "Derivation and physics tests only; forms of G and u are AI choices. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
       "claim_id": "C_FLUID_FROM_ACTION",
       "statement": "At long wavelengths the parent action's matter sector is a fluid obeying Navier-Stokes with one extra body force from psi, f = (1/2) g_c <|chi|^2> grad psi = -(dp/dm^2) g_c grad psi, which for a dilute gas is -n grad m_eff (each particle pushed down the gradient of its own mass); for chi = nucleon it is at most 5.1e-12 of gravity, so laboratory flows are unchanged.",
       "level": "L1_CONSISTENT",
