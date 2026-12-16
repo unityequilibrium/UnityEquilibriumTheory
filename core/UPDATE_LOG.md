@@ -2,6 +2,13 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-16 Author decision: xi_c < 0 (dense matter calms psi; no card, no calculation)
+- Owner chose "Calms it (xi_c < 0)" in chat among three AI-offered readings (calms / wakes / undecided). Recorded in AUTHOR_PROPOSITION.md section 4.
+- From recorded physics (Addendum 3, C_QH3, C_SC1): m_eff^2 = m^2 - xi_c kappa (rho - 3p) grows in matter, so psi relaxes to zero there.
+- Consequences: no neutron-star scalarization and no e+e- growth of frozen psi; early gravity stronger by 1/(1 + xi_c psi_i^2), fading in the matter era; a fixed CMB angle needs a higher H0.
+- Allowed range now about -2.5 <~ xi_c < 0 (BBN side). Stable branch of the field's DEF class; not UET-distinct. Theory Card unchanged.
+- Layer-1 free values left: |xi_c| and m_psi (g_c = 0 and the sign of xi_c are the author's).
+
 ## 2026-12-15 Author decision: g_c = 0 exactly (no card, no calculation)
 - Owner chose "Exactly 0" in chat among three AI-offered readings (exactly 0 / small but nonzero / only through gravity). Recorded in AUTHOR_PROPOSITION.md section 4.
 - Consistent with 2026-11-17 (space structure is not a fifth force) and with route B (2026-12-10/11): route B gives where psi enters each mass; g_c = 0 gives s(psi) = 1, so no mass moves.

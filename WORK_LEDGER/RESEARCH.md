@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1215. Counts describe records, not accomplishments.
+Indexed entries: 1216. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-16 | [Author decision: sign of xi_c is negative](2026/2026-12-16.md#author-decision-sign-of-xi_c-is-negative) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Author decision: g_c = 0 exactly](2026/2026-12-15.md#author-decision-g_c--0-exactly) (L363) | research-core | explicit_stream_and_area |
 | 2026-12-15 | [Tier B set for eleven applied topics (owner decision on the old Tier D rule)](2026/2026-12-15.md#tier-b-set-for-eleven-applied-topics-owner-decision-on-the-old-tier-d-rule) (L353) | research-standards | explicit_stream_and_area |
 | 2026-12-15 | [Tier B rollout, part 2: topics 0.35, 0.36, 0.37, 0.38 and 0.39](2026/2026-12-15.md#tier-b-rollout-part-2-topics-035-036-037-038-and-039) (L343) | research-standards | explicit_stream_and_area |

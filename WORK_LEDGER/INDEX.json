@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 108,
-    "entries": 1472,
+    "sources": 109,
+    "entries": 1473,
     "by_stream": {
       "book-history": 94,
       "operations": 162,
-      "research": 1215,
+      "research": 1216,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -557,6 +557,11 @@
       "path": "2026/2026-12-15.md",
       "sha256": "2e5cd8c8cf42ad5941c1cb0571d9f41760907b0f7078ced8587f37622ee402db",
       "entries": 37
+    },
+    {
+      "path": "2026/2026-12-16.md",
+      "sha256": "04be0ae910e98f01dda935c889c9e1e321450d1999693c17503f6f41a2540d5c",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -29969,6 +29974,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-15",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#author-decision-sign-of-xi_c-is-negative",
+      "source": "2026/2026-12-16.md",
+      "anchor": "author-decision-sign-of-xi_c-is-negative",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "Author decision: sign of xi_c is negative",
+      "entry_sha256": "a39f3498141648730ffd9421a45829242d42e36e35731be4daa5d7cdc156d452",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
       "legacy_root_path": false
     },
     {
