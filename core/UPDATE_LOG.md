@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-17 Field map: L-H dithering against SW3 (no card)
+- Owner chose "Map L-H data". Map core/03_lanes/persistence/LITERATURE_MAP_LH_DITHERING_2026-12-17.md (ST40, EAST, AUG, DIII-D, HL-2A). Claude Opus 5.5.
+- SW3 matches the onset (cycles start as heating passes a threshold, predator-prey phase) but not the window: experiments exit to steady H-mode at higher power; SW3's cycle never ends.
+- Frequency needs a, b, K (not measured), so any comparison would be a fit; mapping is AI_GUESS. No card.
+- Next: is the field's exit term (suppression by the steepening gradient) itself a store-law term?
+
 ## 2026-12-17 SW3: the cycle term is a finite transfer capacity (C_SW3_CYCLE_TERM, L1)
 - Owner chose "Find the cycle term". Saturating transfer T(E) = E/(1 + E/K) from turbulence to zonal flow (same T on both sides, energy kept).
 - Escape feedback D = a V (E/K)/(1 + E/K)^2 - inv_k E; Hurwitz margin can vanish only if D > 0; supply raises D, so heating crosses a Hopf point (paradox of enrichment). Hopf found in 20 of 20 draws.
