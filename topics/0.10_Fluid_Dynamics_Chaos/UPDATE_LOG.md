@@ -1,5 +1,11 @@
 # Topic 0.10 update log
 
+## 2026-12-17 - Brief for a blind seasonal BAM test (draft, no card)
+
+- Owner chose target (a). Brief `Doc/PROPOSAL_BAM_SEASONAL_BLIND_2026-12-17.md`: does omega0^2 = sigma_E/tau_b predict the winter-summer change of the BAM frequency before the data are opened? Claude Opus 5.5.
+- Three searches found no seasonal BAM frequency or alpha mu; the Thompson-Barnes 2014 full text is unread (possible seasonal numbers).
+- Blocked on a field source for a seasonal radiative-equilibrium profile (Held-Suarez has no seasons) and on the per-season fit error. No data opened.
+
 ## 2026-12-16 - Mars values: forcing-only BAM period does not carry over (no card)
 
 - Mars radiative time 2-0.05 sols (Mitchell et al. 2015 table); no published Eady rate on Mars radiative equilibrium found. Claude Opus 5.5.
