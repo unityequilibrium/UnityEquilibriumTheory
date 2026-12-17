@@ -1,5 +1,11 @@
 # Topic 0.10 update log
 
+## 2026-12-17 - Per-season fit error for the blind BAM test (synthetic only)
+
+- Script `Code/bam_seasonal_fit_error.py`: 200 synthetic 45-year series of the field's damped oscillator, fit method fixed before any data. Claude Opus 5.5.
+- Winter/summer ratio of alpha mu measurable to about 18 percent (sd of ln ratio 0.17-0.19); null 5-95 percent 0.76-1.44; true ratio 2 at about 4 sd, 1.5 at about 2 sd.
+- Method biases (alpha mu about 20 percent low; ratio up to 20 percent high) are known from synthetic data and may be corrected only this way. Card should test the ratio.
+
 ## 2026-12-17 - Seasonal eddy-free profile found for the blind BAM test
 
 - Hill, Bordoni and Mitchell 2020 (arXiv 2011.05966): latitude-by-latitude RCE at solstice, about 25 K equator to summer pole and 75 K equator to polar night (Held-Suarez annual: 60 K); Lindzen-Hou 1988 form fits at low latitudes. Claude Opus 5.5.

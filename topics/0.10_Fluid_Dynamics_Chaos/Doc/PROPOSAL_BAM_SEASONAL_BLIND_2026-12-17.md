@@ -68,6 +68,27 @@ the RCE in the extratropics. For comparison the annual Held-Suarez profile used 
   Either way the forecast change is large against the null "same alpha mu", so the test can discriminate
   if the per-season fit error is below a few tens of percent.
 
+**Per-season fit error, synthetic (2026-12-17, owner: "Estimate fit error").** Script
+`topics/0.10_Fluid_Dynamics_Chaos/Code/bam_seasonal_fit_error.py` (seeded, 200 realizations, 45 years, no
+real data). Truth: the field's damped oscillator with beta = 0.136/d and annual w0^2 = 0.05/d^2, stepped
+between seasons. Fit method fixed in the script (pooled within-season lag autocorrelation, lags 0-30 d,
+damped-cosine fit).
+
+| true winter/summer ratio | median fitted ratio | 5-95 percent | sd of ln(ratio) |
+|---|---|---|---|
+| 1.0 | 1.03 | 0.76-1.44 | 0.19 |
+| 1.5 | 1.66 | 1.26-2.20 | 0.17 |
+| 2.0 | 2.40 | 1.78-3.15 | 0.17 |
+
+- The ratio is measurable to about 18 percent (one sd in log). A true ratio of 2 sits about 4 sd from the null;
+  1.5 only about 2 sd.
+- The method has known biases from the 90-day segments: fitted alpha mu is about 20 percent low in each
+  season, and the ratio is high by up to 20 percent at ratio 2. These come from the method alone, so a card
+  may correct for them with this script, never with the real data.
+- So the card should test the **ratio**, not absolute seasonal values, with the band set from this sd.
+  The synthetic case is simplest (step changes, same damping in both seasons); real damping may change
+  with season, which would widen the error.
+
 **Next steps before any card:** (1) check the Thompson and Barnes 2014 text for seasonal numbers; (2) find a
 field source for a seasonal radiative-equilibrium profile; (3) estimate the per-season fit error from the
 method; (4) compute and commit the forecast; (5) card, author approval, download request.
