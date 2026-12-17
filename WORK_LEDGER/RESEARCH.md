@@ -6,10 +6,13 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1229. Counts describe records, not accomplishments.
+Indexed entries: 1232. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-17 | [SW1 to SW4: one store law gives swing, self-sustained cycle and exit (core)](2026/2026-12-17.md#sw1-to-sw4-one-store-law-gives-swing-self-sustained-cycle-and-exit-core) (L13) | research-core | explicit_stream_and_area |
+| 2026-12-17 | [Mars BAM field map: forcing-only frequency does not carry over (no card)](2026/2026-12-17.md#mars-bam-field-map-forcing-only-frequency-does-not-carry-over-no-card) (L3) | research-core | explicit_stream_and_area |
+| 2026-12-16 | [Topic 0.10 RC3 to RC5, the sigma_E estimate and T054 (BAM natural frequency from forcing)](2026/2026-12-16.md#topic-010-rc3-to-rc5-the-sigma_e-estimate-and-t054-bam-natural-frequency-from-forcing) (L154) | research-core | explicit_stream_and_area |
 | 2026-12-16 | [RC2: eddies on two resources pin supercriticality (topic 0.10)](2026/2026-12-16.md#rc2-eddies-on-two-resources-pin-supercriticality-topic-010) (L144) | research-core | explicit_stream_and_area |
 | 2026-12-16 | [Topic 0.10 field map after RC1: the contrast is not pinned (no card)](2026/2026-12-16.md#topic-010-field-map-after-rc1-the-contrast-is-not-pinned-no-card) (L124) | research-core | explicit_stream_and_area |
 | 2026-12-16 | [RC1: heat-transport routes compete on one Carnot contrast (Q1 reopened)](2026/2026-12-16.md#rc1-heat-transport-routes-compete-on-one-carnot-contrast-q1-reopened) (L114) | research-core | explicit_stream_and_area |

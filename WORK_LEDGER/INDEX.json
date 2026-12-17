@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 109,
-    "entries": 1487,
+    "sources": 110,
+    "entries": 1490,
     "by_stream": {
       "book-history": 94,
       "operations": 163,
-      "research": 1229,
+      "research": 1232,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -560,8 +560,13 @@
     },
     {
       "path": "2026/2026-12-16.md",
-      "sha256": "d520a02fa4e2e76cb19d3fecee66932ffc09fd0b73a800a48c5578a26855bba0",
-      "entries": 15
+      "sha256": "90b215203bc9976da18027c5da1673c6eda713cbab5c48855c2db06ebe80dc29",
+      "entries": 16
+    },
+    {
+      "path": "2026/2026-12-17.md",
+      "sha256": "4041d981573e1bdeb3f9161bc2f742ab18ffa32d31d768df4f3f39e307df9454",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -30261,9 +30266,9 @@
       "source": "2026/2026-12-16.md",
       "anchor": "rc2-eddies-on-two-resources-pin-supercriticality-topic-010",
       "start_line": 144,
-      "end_line": 152,
+      "end_line": 153,
       "title": "RC2: eddies on two resources pin supercriticality (topic 0.10)",
-      "entry_sha256": "27b4a81d4e1ec3dd99fce94ba4a3ee17fd60dd7915f8106533bbd9173d34e96a",
+      "entry_sha256": "fd36a3481f19373629d9f29a91dbf0b4f874ea3f29d293084e8e12d5912ff67a",
       "stream": "research",
       "areas": [
         "research-core"
@@ -30274,6 +30279,66 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#topic-010-rc3-to-rc5-the-sigma_e-estimate-and-t054-bam-natural-frequency-from-forcing",
+      "source": "2026/2026-12-16.md",
+      "anchor": "topic-010-rc3-to-rc5-the-sigma_e-estimate-and-t054-bam-natural-frequency-from-forcing",
+      "start_line": 154,
+      "end_line": 162,
+      "title": "Topic 0.10 RC3 to RC5, the sigma_E estimate and T054 (BAM natural frequency from forcing)",
+      "entry_sha256": "c0882ed8f5e9aae09cb13403f3a32cc15ab9159f74ba0ff06c14ba8052b6ed7b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-17.md#mars-bam-field-map-forcing-only-frequency-does-not-carry-over-no-card",
+      "source": "2026/2026-12-17.md",
+      "anchor": "mars-bam-field-map-forcing-only-frequency-does-not-carry-over-no-card",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Mars BAM field map: forcing-only frequency does not carry over (no card)",
+      "entry_sha256": "99d75236f9a1eb23811a2cf457a3c95665ff32bd0e5fa9e8acb775e861299f13",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-17",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-17.md#sw1-to-sw4-one-store-law-gives-swing-self-sustained-cycle-and-exit-core",
+      "source": "2026/2026-12-17.md",
+      "anchor": "sw1-to-sw4-one-store-law-gives-swing-self-sustained-cycle-and-exit-core",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "SW1 to SW4: one store law gives swing, self-sustained cycle and exit (core)",
+      "entry_sha256": "aba1b96c23adc1ab1d8d7910c286b8d738c0d0721d708f1a1e361bd0bde1e2a0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-17",
       "legacy_root_path": false
     },
     {
