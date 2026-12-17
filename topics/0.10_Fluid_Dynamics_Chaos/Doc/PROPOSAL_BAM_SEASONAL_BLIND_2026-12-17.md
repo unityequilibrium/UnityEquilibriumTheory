@@ -50,6 +50,24 @@ FAIL: the relation holds only for the annual mean; the cause would be the mappin
 stability not captured), not the core store law (T054 stands). INCONCLUSIVE: the fit error per season is too
 large to separate the forecast from the null.
 
+**Seasonal profile found (2026-12-17, owner: "Find the profile").** Hill, Bordoni and Mitchell 2020
+(arXiv 2011.05966; J. Atmos. Sci.) explicitly simulate the latitude-by-latitude radiative-convective
+equilibrium (RCE) of Earth under solsticial insolation, the eddy-free state this test needs. Their text:
+the surface-to-200 hPa mean temperature "varies meridionally by roughly 25 K from the equator to the summer
+pole and 75 K from the equator to the region of polar night". The Lindzen and Hou 1988 analytical profile
+(heating maximum moved off the equator) captures that RCE well at low latitudes, with less curvature than
+the RCE in the extratropics. For comparison the annual Held-Suarez profile used in T054 has 60 K.
+- What this settles: a field source for the seasonal eddy-free contrast exists, so the mapping can be
+  AI_FROM_FIELD rather than AI_GUESS.
+- What it does not settle: (i) the midlatitude slope, not the equator-pole difference, enters sigma_E, and
+  only a figure gives its shape; (ii) the static stability of the seasonal RCE (sigma_E is inversely
+  proportional to N), which the depth-averaged profile does not give; (iii) solstice values versus JJA/DJF
+  averages. Each is a choice to fix before the forecast.
+- Rough guess in words, not a result: by the contrast alone the solstice winter/summer ratio of sigma_E
+  could be as large as about 3; with seasonal averaging and a more stable winter it should be smaller.
+  Either way the forecast change is large against the null "same alpha mu", so the test can discriminate
+  if the per-season fit error is below a few tens of percent.
+
 **Next steps before any card:** (1) check the Thompson and Barnes 2014 text for seasonal numbers; (2) find a
 field source for a seasonal radiative-equilibrium profile; (3) estimate the per-season fit error from the
 method; (4) compute and commit the forecast; (5) card, author approval, download request.

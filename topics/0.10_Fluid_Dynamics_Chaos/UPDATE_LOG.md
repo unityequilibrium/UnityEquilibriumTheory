@@ -1,5 +1,10 @@
 # Topic 0.10 update log
 
+## 2026-12-17 - Seasonal eddy-free profile found for the blind BAM test
+
+- Hill, Bordoni and Mitchell 2020 (arXiv 2011.05966): latitude-by-latitude RCE at solstice, about 25 K equator to summer pole and 75 K equator to polar night (Held-Suarez annual: 60 K); Lindzen-Hou 1988 form fits at low latitudes. Claude Opus 5.5.
+- Mapping can now be AI_FROM_FIELD. Still open: midlatitude slope (figure only), seasonal static stability, solstice vs season mean, per-season fit error. No data opened.
+
 ## 2026-12-17 - Brief for a blind seasonal BAM test (draft, no card)
 
 - Owner chose target (a). Brief `Doc/PROPOSAL_BAM_SEASONAL_BLIND_2026-12-17.md`: does omega0^2 = sigma_E/tau_b predict the winter-summer change of the BAM frequency before the data are opened? Claude Opus 5.5.
