@@ -884,6 +884,15 @@
       "note": "Derivation and physics tests only; forms are AI choices; nearest theory Kim-Diamond 2003. Not UET-distinct. Claude Opus 5.5."
     },
     {
+      "claim_id": "C_SW3_CYCLE_TERM",
+      "statement": "In the gradient-turbulence-zonal-flow chain, a finite capacity of the transfer from turbulence to zonal flow (type-II saturation) is sufficient for a self-sustained cycle: the fixed point can lose stability only when the escape feedback D exceeds the turbulence self-limit, and raising the supply crosses a Hopf point.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW3_CYCLE_TERM"
+      ],
+      "note": "Derivation and physics tests; nearest theory Rosenzweig-MacArthur paradox of enrichment; Kim-Diamond uses a different term. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
       "claim_id": "C_FLUID_FROM_ACTION",
       "statement": "At long wavelengths the parent action's matter sector is a fluid obeying Navier-Stokes with one extra body force from psi, f = (1/2) g_c <|chi|^2> grad psi = -(dp/dm^2) g_c grad psi, which for a dilute gas is -n grad m_eff (each particle pushed down the gradient of its own mass); for chi = nucleon it is at most 5.1e-12 of gravity, so laboratory flows are unchanged.",
       "level": "L1_CONSISTENT",

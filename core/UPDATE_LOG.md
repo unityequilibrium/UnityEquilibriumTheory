@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-17 SW3: the cycle term is a finite transfer capacity (C_SW3_CYCLE_TERM, L1)
+- Owner chose "Find the cycle term". Saturating transfer T(E) = E/(1 + E/K) from turbulence to zonal flow (same T on both sides, energy kept).
+- Escape feedback D = a V (E/K)/(1 + E/K)^2 - inv_k E; Hurwitz margin can vanish only if D > 0; supply raises D, so heating crosses a Hopf point (paradox of enrichment). Hopf found in 20 of 20 draws.
+- Nonlinear check: settles at 0.97 of the Hopf supply, sustained swing (0.41 relative) at 1.03 in the AI example.
+- 65 physics tests; contract cycle_term_formal. Store-law reading: no new kind of term (SW1 already had saturating intake). Not UET-distinct.
+
 ## 2026-12-17 SW2: gradient, turbulence, zonal flow (C_SW2_THREE_STORE_SWING, L1)
 - Owner chose "Three-store wave". Turbulence level is fixed by the zonal-flow balance, E* = gamma/b, not by the gradient.
 - A2 = gamma G0 + (gamma/b)(1/tau - gamma)(c g tau + inv_k): SW1's constant-free G0/tau exactly when flow damping = refill rate.
