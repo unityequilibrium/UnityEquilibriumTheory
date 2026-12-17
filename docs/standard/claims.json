@@ -893,6 +893,15 @@
       "note": "Derivation and physics tests; nearest theory Rosenzweig-MacArthur paradox of enrichment; Kim-Diamond uses a different term. Not UET-distinct. Claude Opus 5.5."
     },
     {
+      "claim_id": "C_SW4_EXIT_TERM",
+      "statement": "A consumer growth that peaks in its resource (G(P) = g (P - P_c) - h P^2) closes SW3's cycle window: the consumer-free state is stable exactly when G(P0) < 0, so with rising supply the chain passes steady, cycling and quiet states, with no new kind of term in the store law.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW4_EXIT_TERM"
+      ],
+      "note": "Derivation and physics tests; nearest theory Kim-Diamond L-I-H model and substrate-inhibited chemostats; hysteresis not reproduced in the AI example. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
       "claim_id": "C_FLUID_FROM_ACTION",
       "statement": "At long wavelengths the parent action's matter sector is a fluid obeying Navier-Stokes with one extra body force from psi, f = (1/2) g_c <|chi|^2> grad psi = -(dp/dm^2) g_c grad psi, which for a dilute gas is -n grad m_eff (each particle pushed down the gradient of its own mass); for chi = nucleon it is at most 5.1e-12 of gravity, so laboratory flows are unchanged.",
       "level": "L1_CONSISTENT",

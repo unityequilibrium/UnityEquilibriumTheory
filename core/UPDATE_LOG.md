@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-17 SW4: the exit term is a growth that peaks in the resource (C_SW4_EXIT_TERM, L1)
+- Owner chose "Test the exit term". G(P) = g (P - P_c) - h P^2 (Kim-Diamond mean-shear form; substrate inhibition). SW1 already allowed any G.
+- Quiet state E = V = 0 has eigenvalues -1/tau, G(P0), -gamma: H-mode is stable exactly when G(P0) < 0. Window = [Hopf entry, G(P0) = 0 exit]; AI example 1.65 to 7.17.
+- Full ODE in 5 of 5 draws: steady below entry, cycle mid-window, quiet above exit (the L, dithering, H order, qualitative). No hysteresis found; ST40 reports up to 10 percent (two plasmas).
+- 45 physics tests; contract exit_term_formal. Not UET-distinct.
+
 ## 2026-12-17 Field map: L-H dithering against SW3 (no card)
 - Owner chose "Map L-H data". Map core/03_lanes/persistence/LITERATURE_MAP_LH_DITHERING_2026-12-17.md (ST40, EAST, AUG, DIII-D, HL-2A). Claude Opus 5.5.
 - SW3 matches the onset (cycles start as heating passes a threshold, predator-prey phase) but not the window: experiments exit to steady H-mode at higher power; SW3's cycle never ends.
