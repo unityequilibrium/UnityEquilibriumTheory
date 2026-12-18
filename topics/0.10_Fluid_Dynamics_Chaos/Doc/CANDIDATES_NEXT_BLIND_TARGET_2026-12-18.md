@@ -47,7 +47,8 @@ Read: De Ro, Demaeyer and Vannitsem 2026 (Chaos, PMID 42742357), passages on Ped
   sqrt(growth rate x damping rate)** for the annulus geometry. The store-law relation omega0^2 = sigma_E/tau_b
   is the same form. An annulus test would test Pedlosky's (and Moon's) scaling, not anything the store law
   adds. Recorded as "UET reproduces Pedlosky's vacillation scaling" (L1-level reading, no new claim); no
-  difference card.
+  difference card. Caution: this verdict is an AI inference from the model's structure (memory modes with
+  Ekman decay, as in Moon et al.); an explicit vacillation-period formula from Pedlosky was not read.
 - What could still differ: the O(1) prefactor. T054's prefactor came from the store law with the Eady
   coefficient, without a fit; Pedlosky's comes from the weakly nonlinear expansion and holds only near onset.
   A test of the prefactor alone would need annulus runs well above onset with tabulated dT, Omega, geometry
