@@ -32,3 +32,30 @@ and Ekman damping? If yes and it equals sqrt(sigma_E / tau_b) in form, the store
 
 Blindness rule for candidate 1: extract dT, Omega, geometry and fluid from the papers' methods sections
 only; compute and commit the periods; then open the results sections.
+
+## 4. Pedlosky check (2026-12-18, owner: "Check Pedlosky")
+
+Read: De Ro, Demaeyer and Vannitsem 2026 (Chaos, PMID 42742357), passages on Pedlosky's model.
+- Pedlosky's weakly nonlinear two-layer model couples the wave amplitude A(T) to a zonal-flow correction
+  through memory modes V_k(T) that relax as exp(-gamma h(k) T), gamma proportional to Ekman dissipation.
+  Each V_k is "an exponentially weighted memory variable of the wave amplitude A^2".
+- This is the same structure as Moon, Manucharyan and Dijkstra 2021 (eddy memory, period proportional to the
+  geometric mean of the memory time and the equilibration time), which RC5 already identified as the field's
+  oscillator for the BAM. Inviscid limit: integrable double-well oscillation; with dissipation: Hopf,
+  period doublings, Lorenz-like chaos (Pedlosky 1970s; De Ro et al. 2026).
+- **Verdict (B1): the field already has a forcing-only vacillation frequency of the form
+  sqrt(growth rate x damping rate)** for the annulus geometry. The store-law relation omega0^2 = sigma_E/tau_b
+  is the same form. An annulus test would test Pedlosky's (and Moon's) scaling, not anything the store law
+  adds. Recorded as "UET reproduces Pedlosky's vacillation scaling" (L1-level reading, no new claim); no
+  difference card.
+- What could still differ: the O(1) prefactor. T054's prefactor came from the store law with the Eady
+  coefficient, without a fit; Pedlosky's comes from the weakly nonlinear expansion and holds only near onset.
+  A test of the prefactor alone would need annulus runs well above onset with tabulated dT, Omega, geometry
+  and vacillation period; the AI could not judge from passages whether such a table exists. Weak gain.
+
+## 5. Where this leaves the blind-target search (AI)
+
+All three frequency candidates (seasonal BAM, L-H, annulus) end at a form the field already has. The
+store-law frequency rule is a reframing of the eddy-memory oscillator, confirmed for the SH annual mean
+(T054, L2). A type-2 blind number would need a quantity the field's oscillator does not fix: for example,
+the prefactor in a regime far from onset, or a system where the field has no oscillator model at all.

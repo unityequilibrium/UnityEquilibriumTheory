@@ -1,5 +1,11 @@
 # Topic 0.10 update log
 
+## 2026-12-18 - Pedlosky check: the annulus vacillation scaling is already the field's
+
+- De Ro, Demaeyer and Vannitsem 2026 (Chaos): Pedlosky's model couples wave amplitude to zonal-flow memory modes decaying with Ekman damping, the same structure as Moon et al. 2021. Claude Opus 5.5.
+- B1 yes: sqrt(growth x damping) is the field's vacillation scaling; omega0^2 = sigma_E/tau_b reproduces it. No difference card. Only the O(1) prefactor far from onset could differ (weak gain).
+- All three frequency candidates end at a form the field already has; a type-2 number needs a quantity the field's oscillator does not fix.
+
 ## 2026-12-18 - Candidates for the next blind target (annulus vacillation first)
 
 - Owner chose "Look for a new blind target". Doc/CANDIDATES_NEXT_BLIND_TARGET_2026-12-18.md. Claude Opus 5.5.
