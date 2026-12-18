@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-18 Field map: L-H hysteresis versus dithering (no card)
+- Owner chose "Map hysteresis data". LITERATURE_MAP_LH_HYSTERESIS_DITHERING_2026-12-18.md. Claude Opus 5.5.
+- The field already has SW7's result: Ball, Dewar and Sugama 2002 find oscillatory (dithering) transitions non-hysteretic, hysteretic ones damping-controlled. SW7 reproduces it (L1).
+- No paired data (dithering or not, with hysteresis width) found; ST40 plans a hysteresis campaign. No card.
+
 ## 2026-12-18 SW7: zonal flow keeps hysteresis only with steady turbulence (C_SW7_ZONAL_HYSTERESIS, L1)
 - Owner chose "Zonal-flow check". The flow caps the turbulence at E*, so the drain is fixed at c tau E*; band iff c tau E* > P_plus - P_hi, stricter than SW6 (concavity).
 - Existence is not enough: in SW4's example the band 7.17-7.30 exists but the state dithers (margin -1.1e-3) and both starts end quiet. 5 of 5 AI grid sets with steady turbulence show hysteresis.

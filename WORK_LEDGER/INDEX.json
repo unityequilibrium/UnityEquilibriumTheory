@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 111,
-    "entries": 1494,
+    "entries": 1495,
     "by_stream": {
       "book-history": 94,
       "operations": 163,
-      "research": 1236,
+      "research": 1237,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -570,8 +570,8 @@
     },
     {
       "path": "2026/2026-12-18.md",
-      "sha256": "e6e911c2bcd40bcb6526a05958d828b53800e2e8a219efb5fcf636c0b95ff5e1",
-      "entries": 4
+      "sha256": "52dc44a9772406d426bcea67b89d9fe869db2e83acff090ad0182cc39b0ee52e",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -30411,9 +30411,29 @@
       "source": "2026/2026-12-18.md",
       "anchor": "sw7-zonal-flow-and-l-h-hysteresis-core",
       "start_line": 33,
-      "end_line": 41,
+      "end_line": 42,
       "title": "SW7: zonal flow and L-H hysteresis (core)",
-      "entry_sha256": "07acecf3a614ba801185d374f8bef51b0e9ac7c3dbb77e75a40beb9c54190931",
+      "entry_sha256": "a24292f6908c662e63ef3dd3db764c9c2d10e53b03aee157ce121353349718f9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#field-map-l-h-hysteresis-versus-dithering-core-no-card",
+      "source": "2026/2026-12-18.md",
+      "anchor": "field-map-l-h-hysteresis-versus-dithering-core-no-card",
+      "start_line": 43,
+      "end_line": 51,
+      "title": "Field map: L-H hysteresis versus dithering (core, no card)",
+      "entry_sha256": "65609449ac03db6ba11f64399e8a199293d1f95ea4e828c702f0f132a95de26e",
       "stream": "research",
       "areas": [
         "research-core"
