@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-18 r versus the radiative time: where the fast damping sits
+- Owner chose "Compare r". Thompson-Barnes r about 4 d; Held-Suarez radiative time 40 d; about 90 percent of the BAM damping is not radiative. Claude Opus 5.5.
+- The field puts it on the gradient (vertical motion); the store law puts it on the storms (self-limit). Same frequency and decay, different lag (rough guess 5 d versus 9 d, not a result).
+- Next: find the observed gradient-to-heat-flux lag in the BAM, then a physics brief before any calculation.
+
 ## 2026-12-18 Lag check: the field's two-variable oscillator already fixes the lag
 - Owner chose "Check the lag". Moon et al. 2021 eqs. 34-35 write Thompson-Barnes 2014 as two variables (heat flux, gradient), so the lag is fixed by the field's model; Novak 2017 and Marcheggiani 2022 observe the loop. Claude Opus 5.5.
 - AI error recorded: the note had called Thompson-Barnes one-variable. Verdict on (a): B1 yes, no card.

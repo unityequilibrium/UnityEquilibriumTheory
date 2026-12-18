@@ -56,3 +56,30 @@ Ambaum and Messori 2022 (QJRMS, PMC9302984).
   fits equal the external radiative restoring time? If yes, the store law and Thompson-Barnes agree. If r
   is shorter than the radiative time, the store law needs a positive eddy self-limit, and the lag tells
   how big it is. Not yet checked: the published r and the radiative time for the same layer.
+
+## 5. Comparing r with the radiative time (2026-12-18, owner: "Compare r")
+
+Numbers already in the repository (PROPOSAL_BAM_PERIOD_2026-12-16.md, T054):
+- Thompson and Barnes 2014, as quoted by Moon et al. 2021: recovery time **r about 4 days**, alpha mu about
+  0.05 per day squared. They put this damping on the gradient and call it "diabatic processes and vertical
+  motions".
+- Radiative restoring time used in T054: Held-Suarez **tau_a = 40 days**.
+- So r is about ten times shorter than the radiative time. About 90 percent of the damping is not radiative.
+
+What this means, in words:
+- The total damping (about 0.25 per day) is measured. Both models agree on it and on the frequency.
+- The question is **where the fast part sits**. Thompson and Barnes put it on the gradient (fast adjustment by
+  vertical motion). The store law, with only radiation acting on the gradient (RC5 map: r = k/(gF),
+  gamma = 1/tau_b), puts it on the storms as their self-limit.
+- The two placements give the same frequency and decay but a different lag between gradient and heat flux.
+  Rough guess only, not a result (linear free oscillation, period about 28 days): damping on the storms
+  gives a lag near 5 days; damping on the gradient gives one near 9 days. The sign convention and the
+  noise-driven lag-correlation shape are not checked.
+- Extreme cases: if the radiative time were as short as r, both placements coincide; with no self-limit,
+  the store law needs all damping from the gradient and fails the measured damping (0.25 per day versus
+  0.025 per day from radiation alone).
+
+This is a real discriminator between the field's placement and the store law's, using numbers the field has
+published plus one measured lag. Next step (no download yet): find the observed lag between baroclinicity
+and eddy heat flux in the BAM (Thompson and Barnes 2014 lag regressions; Thompson, Crow and Barnes 2017),
+then write the physics brief before any calculation.
