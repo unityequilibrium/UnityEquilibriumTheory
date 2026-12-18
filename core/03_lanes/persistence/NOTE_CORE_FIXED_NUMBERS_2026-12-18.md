@@ -83,3 +83,25 @@ This is a real discriminator between the field's placement and the store law's, 
 published plus one measured lag. Next step (no download yet): find the observed lag between baroclinicity
 and eddy heat flux in the BAM (Thompson and Barnes 2014 lag regressions; Thompson, Crow and Barnes 2017),
 then write the physics brief before any calculation.
+
+## 6. Search for the observed lag (2026-12-18, owner: "Find the lag")
+
+Three paper searches, two papers read in passages (Moon et al. 2021; Marcheggiani et al. 2022). Result:
+**no published lag value found in the texts the AI could read.**
+- Thompson and Barnes 2014 (Science) is the natural source (lagged regressions of baroclinicity on the BAM
+  index), but its full text is not licensed in the index; the AI did not read it and does not recall a
+  number it can trust.
+- Moon et al. 2021 reduce the pair to one second-order equation (eq. 51), which keeps frequency and decay
+  but drops the lag, so they report none.
+- Marcheggiani et al. 2022 and Novak et al. 2017 show the loop as a phase portrait for the North Atlantic
+  storm track, not a hemispheric BAM lag in days.
+- Side note: George, Manucharyan and Thompson 2021 find ocean-eddy kinetic energy lags heat flux by about
+  10 days in a simulation; a different system, not usable here.
+
+Ways forward:
+1. Read Thompson and Barnes 2014 or Thompson and Woodworth 2014 (lag-regression figures); needs access the
+   AI does not have here. The owner could open them.
+2. Compute the lag from ERA5 daily fields (baroclinicity and 850 hPa eddy heat flux, 20-70 S); needs a
+   download, so it needs the owner's permission (file, source and size stated first).
+3. Before either: write the physics brief and turn the rough 5-day versus 9-day guess into a derived lag
+   for the noise-driven pair (sign convention, lag-correlation peak), so the data cannot steer it.

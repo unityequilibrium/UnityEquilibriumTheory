@@ -2,6 +2,10 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-18 Observed BAM lag: not found in readable texts
+- Owner chose "Find the lag". Three searches; Moon 2021 drops the lag (one second-order equation); Marcheggiani 2022 and Novak 2017 give a phase portrait, not days. Thompson-Barnes 2014 full text not readable here. Claude Opus 5.5.
+- Next options: the owner opens Thompson-Barnes 2014 lag figures, or ERA5 download (permission needed); derive the noise-driven lag first so data cannot steer it.
+
 ## 2026-12-18 r versus the radiative time: where the fast damping sits
 - Owner chose "Compare r". Thompson-Barnes r about 4 d; Held-Suarez radiative time 40 d; about 90 percent of the BAM damping is not radiative. Claude Opus 5.5.
 - The field puts it on the gradient (vertical motion); the store law puts it on the storms (self-limit). Same frequency and decay, different lag (rough guess 5 d versus 9 d, not a result).
