@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-18 Lag check: the field's two-variable oscillator already fixes the lag
+- Owner chose "Check the lag". Moon et al. 2021 eqs. 34-35 write Thompson-Barnes 2014 as two variables (heat flux, gradient), so the lag is fixed by the field's model; Novak 2017 and Marcheggiani 2022 observe the loop. Claude Opus 5.5.
+- AI error recorded: the note had called Thompson-Barnes one-variable. Verdict on (a): B1 yes, no card.
+- What remains is (b): the field fits recovery time r with no eddy self-damping; the store law fixes tau_b from outside. Question: does fitted r equal the radiative time?
+
 ## 2026-12-18 Note: what the store law fixes that the field leaves free (no calculation)
 - Owner chose "Back to core" after the annulus check (Pedlosky's scaling is the field's). NOTE_CORE_FIXED_NUMBERS_2026-12-18.md. Claude Opus 5.5.
 - Candidates in words: (a) phase lag between gradient and storms from frequency, damping and the external refill time; (b) self-limit share of the damping (a consistency bound); (c) period trend with forcing (risk: storms make part of their gradient).

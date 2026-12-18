@@ -36,3 +36,23 @@ own gradient, so "forcing alone" may again not be clean.
 field's standard one-variable oscillator says nothing about it. Before any derivation: check whether Thompson
 and Barnes 2014 or Moon et al. 2021 already report the lag between baroclinicity and eddy energy, and
 whether Moon's model fixes it.
+
+## 4. Lag check (2026-12-18, owner: "Check the lag")
+
+Read: Moon, Manucharyan and Dijkstra 2021 (arXiv 2102.04277, section III.2, eqs. 34-35) and Marcheggiani,
+Ambaum and Messori 2022 (QJRMS, PMC9302984).
+- **AI error in section 2(a):** the note said the Thompson-Barnes oscillator has only the eddy variable and
+  so no lag. Wrong. Thompson and Barnes 2014 is already a two-variable model, as Moon et al. write it:
+  d<vT>/dt = -alpha b + noise, db/dt = mu <vT> - b/r. A linear two-variable oscillator fixes the phase lag
+  between b and <vT> from its own constants, so the field's model already gives a lag.
+- Observed side: Novak et al. 2017 and Marcheggiani et al. 2022 show the predator-prey loop in data
+  (baroclinicity builds past about 0.5 per day, heat flux shoots up and erodes it), with the nonlinear
+  oscillator of Ambaum and Novak 2014. The lag is a known, observed feature.
+- **Verdict on (a): B1 yes.** The lag alone is not a type-2 number.
+- What is left (it is candidate (b)): Thompson-Barnes put all damping on the gradient (1/r, fitted) and
+  none on the eddies. The store law puts 1/tau_b on the gradient, with tau_b fixed from outside, and the
+  remainder on the eddies as their self-limit. For the same frequency and total damping, the two splits
+  give different lags. So the testable question is one number: does the recovery time r that the field
+  fits equal the external radiative restoring time? If yes, the store law and Thompson-Barnes agree. If r
+  is shorter than the radiative time, the store law needs a positive eddy self-limit, and the lag tells
+  how big it is. Not yet checked: the published r and the radiative time for the same layer.
