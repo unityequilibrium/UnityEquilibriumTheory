@@ -1,5 +1,11 @@
 # Topic 0.10 update log
 
+## 2026-12-18 - Candidates for the next blind target (annulus vacillation first)
+
+- Owner chose "Look for a new blind target". Doc/CANDIDATES_NEXT_BLIND_TARGET_2026-12-18.md. Claude Opus 5.5.
+- Lessons from Mars, seasonal BAM and L-H: resource set from outside, slow relaxation, field has no forcing-only period, data exist.
+- Top candidate: rotating annulus amplitude vacillation (imposed dT and Omega; Ekman time from textbook constants). Rival: Pedlosky's two-layer model. Next: check whether Pedlosky already gives the period.
+
 ## 2026-12-18 - Blind seasonal BAM line stops at the mapping: summer supply is partly storm-made
 
 - No eddy-free seasonal state with a mixed layer found. Hadas 2026 (arXiv 2607.02213): the insolation framework predicts a large summer drop, but SH storm activity falls only about 40 percent; storm-cloud-ocean feedback keeps the summer SST gradient (CESM2 aquaplanet, 30 m slab). Claude Opus 5.5.
