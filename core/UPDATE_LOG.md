@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-18 Note: what the store law fixes that the field leaves free (no calculation)
+- Owner chose "Back to core" after the annulus check (Pedlosky's scaling is the field's). NOTE_CORE_FIXED_NUMBERS_2026-12-18.md. Claude Opus 5.5.
+- Candidates in words: (a) phase lag between gradient and storms from frequency, damping and the external refill time; (b) self-limit share of the damping (a consistency bound); (c) period trend with forcing (risk: storms make part of their gradient).
+- AI pick (a); first check whether Thompson-Barnes or Moon already report or fix the lag.
+
 ## 2026-12-18 Field map: L-H hysteresis versus dithering (no card)
 - Owner chose "Map hysteresis data". LITERATURE_MAP_LH_HYSTERESIS_DITHERING_2026-12-18.md. Claude Opus 5.5.
 - The field already has SW7's result: Ball, Dewar and Sugama 2002 find oscillatory (dithering) transitions non-hysteretic, hysteretic ones damping-controlled. SW7 reproduces it (L1).
