@@ -1,5 +1,11 @@
 # Topic 0.10 update log
 
+## 2026-12-18 - Seasonal stability for the blind BAM test: no published value; field models fix the lapse rate
+
+- No published eddy-free seasonal N found. The field's idealized models adjust convecting columns to 0.7 dry adiabatic in every season (Hill et al. 2020; Schneider 2004 model). Claude Opus 5.5.
+- The LH88 fit gives a 45-degree slope of 48 K/rad in winter and 8 in summer (Held-Suarez annual 60), so a solstice ratio near 6 at equal N. That fit is too flat in the extratropics, so it is not a forecast.
+- Next: rerun Hill et al.'s latitude-by-latitude RCE with climlab (install needs permission) to get the JJA/DJF slope and N.
+
 ## 2026-12-17 - Per-season fit error for the blind BAM test (synthetic only)
 
 - Script `Code/bam_seasonal_fit_error.py`: 200 synthetic 45-year series of the field's damped oscillator, fit method fixed before any data. Claude Opus 5.5.

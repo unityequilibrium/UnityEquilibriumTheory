@@ -89,6 +89,22 @@ damped-cosine fit).
   The synthetic case is simplest (step changes, same damping in both seasons); real damping may change
   with season, which would widen the error.
 
+**Seasonal stability (2026-12-18, owner: "Find stability").** Two searches (seasonal static stability;
+seasonal Eady growth rate) found no published eddy-free seasonal N for the midlatitudes. What the field's
+idealized models do (Hill, Bordoni and Mitchell 2020, appendix; Schneider 2004 model): any statically
+unstable column is relaxed to a fixed lapse rate 0.7 times dry adiabatic, the same in every season. So the
+field-standard choice gives the **same N in both seasons** wherever the equilibrium column convects; it is
+silent for the winter high latitudes, where the radiative column is stable and does not convect.
+- Slope check with the field's analytic fit (LH88 form, theta0 = 300 K, Delta_h = 1/15, heating maximum at
+  the summer pole, as fitted by Hill et al.): at 45 degrees the meridional slope is 48 K/rad (winter) and
+  8 K/rad (summer); Held-Suarez annual is 60 K/rad. With equal N this is a solstice ratio near 6.
+- Not usable as the forecast: Hill et al. say this fit has **less curvature than the RCE in the
+  extratropics**, exactly where the BAM lives, and the solstice ratio is not the JJA/DJF season mean. The
+  ratio could plausibly lie anywhere from about 2 to 6 (AI range, not a result).
+- Sharpest route that stays inside the field: rerun the same latitude-by-latitude RCE that Hill et al. ran
+  (they used the climlab column model; it is not installed here), take the 40-50 degree slope and N from
+  it, averaged over JJA and DJF insolation. That needs a package install (download permission).
+
 **Next steps before any card:** (1) check the Thompson and Barnes 2014 text for seasonal numbers; (2) find a
 field source for a seasonal radiative-equilibrium profile; (3) estimate the per-season fit error from the
 method; (4) compute and commit the forecast; (5) card, author approval, download request.
