@@ -1,5 +1,70 @@
 # Topic 0.10 update log
 
+## 2026-12-18 - Pedlosky check: the annulus vacillation scaling is already the field's
+
+- De Ro, Demaeyer and Vannitsem 2026 (Chaos): Pedlosky's model couples wave amplitude to zonal-flow memory modes decaying with Ekman damping, the same structure as Moon et al. 2021. Claude Opus 5.5.
+- B1 yes: sqrt(growth x damping) is the field's vacillation scaling; omega0^2 = sigma_E/tau_b reproduces it. No difference card. Only the O(1) prefactor far from onset could differ (weak gain).
+- All three frequency candidates end at a form the field already has; a type-2 number needs a quantity the field's oscillator does not fix.
+
+## 2026-12-18 - Candidates for the next blind target (annulus vacillation first)
+
+- Owner chose "Look for a new blind target". Doc/CANDIDATES_NEXT_BLIND_TARGET_2026-12-18.md. Claude Opus 5.5.
+- Lessons from Mars, seasonal BAM and L-H: resource set from outside, slow relaxation, field has no forcing-only period, data exist.
+- Top candidate: rotating annulus amplitude vacillation (imposed dT and Omega; Ekman time from textbook constants). Rival: Pedlosky's two-layer model. Next: check whether Pedlosky already gives the period.
+
+## 2026-12-18 - Blind seasonal BAM line stops at the mapping: summer supply is partly storm-made
+
+- No eddy-free seasonal state with a mixed layer found. Hadas 2026 (arXiv 2607.02213): the insolation framework predicts a large summer drop, but SH storm activity falls only about 40 percent; storm-cloud-ocean feedback keeps the summer SST gradient (CESM2 aquaplanet, 30 m slab). Claude Opus 5.5.
+- A forcing-only seasonal sigma_E would be the field's naive framework, which is already known to overstate seasonality. No card for target (a); cause = mapping. BAM frequency data stay unseen.
+- Open core question: a consumer that raises its own supply (storms making their own gradient), in the store law.
+
+## 2026-12-18 - Hill et al. Figure 3 read: solstice RCE is steep in winter, flat in summer
+
+- Pixel read of the numerical RCE curve (sin-latitude axis, about 10 percent slope error): 40-50 S winter 118 K/rad, 40-50 N summer about 0 (LH88 fit: 48 and 8). Claude Opus 5.5.
+- A flat summer would make summer sigma_E and the BAM frequency near zero, so solstice RCE without heat storage is the wrong seasonal reference for an ocean hemisphere.
+- A forecast needs the surface heat capacity as an added input. Next: a field source for an eddy-free seasonal state with a mixed-layer ocean. No data opened.
+
+## 2026-12-18 - climlab installed; realistic radiation does not run here
+
+- climlab 0.9.2 and xarray installed in the local .venv (owner approved). Only grey-gas radiation runs: RRTMG and CAM3 need compiled Fortran, and there is no gfortran or prebuilt wheel. Claude Opus 5.5.
+- A grey RCE would be an AI-chosen model, not Hill et al.'s benchmark, so it can only bracket. Options: a Fortran toolchain, conda climlab, or reading Hill et al.'s Figure 3 RCE curve.
+
+## 2026-12-18 - Seasonal stability for the blind BAM test: no published value; field models fix the lapse rate
+
+- No published eddy-free seasonal N found. The field's idealized models adjust convecting columns to 0.7 dry adiabatic in every season (Hill et al. 2020; Schneider 2004 model). Claude Opus 5.5.
+- The LH88 fit gives a 45-degree slope of 48 K/rad in winter and 8 in summer (Held-Suarez annual 60), so a solstice ratio near 6 at equal N. That fit is too flat in the extratropics, so it is not a forecast.
+- Next: rerun Hill et al.'s latitude-by-latitude RCE with climlab (install needs permission) to get the JJA/DJF slope and N.
+
+## 2026-12-17 - Per-season fit error for the blind BAM test (synthetic only)
+
+- Script `Code/bam_seasonal_fit_error.py`: 200 synthetic 45-year series of the field's damped oscillator, fit method fixed before any data. Claude Opus 5.5.
+- Winter/summer ratio of alpha mu measurable to about 18 percent (sd of ln ratio 0.17-0.19); null 5-95 percent 0.76-1.44; true ratio 2 at about 4 sd, 1.5 at about 2 sd.
+- Method biases (alpha mu about 20 percent low; ratio up to 20 percent high) are known from synthetic data and may be corrected only this way. Card should test the ratio.
+
+## 2026-12-17 - Seasonal eddy-free profile found for the blind BAM test
+
+- Hill, Bordoni and Mitchell 2020 (arXiv 2011.05966): latitude-by-latitude RCE at solstice, about 25 K equator to summer pole and 75 K equator to polar night (Held-Suarez annual: 60 K); Lindzen-Hou 1988 form fits at low latitudes. Claude Opus 5.5.
+- Mapping can now be AI_FROM_FIELD. Still open: midlatitude slope (figure only), seasonal static stability, solstice vs season mean, per-season fit error. No data opened.
+
+## 2026-12-17 - Brief for a blind seasonal BAM test (draft, no card)
+
+- Owner chose target (a). Brief `Doc/PROPOSAL_BAM_SEASONAL_BLIND_2026-12-17.md`: does omega0^2 = sigma_E/tau_b predict the winter-summer change of the BAM frequency before the data are opened? Claude Opus 5.5.
+- Three searches found no seasonal BAM frequency or alpha mu; the Thompson-Barnes 2014 full text is unread (possible seasonal numbers).
+- Blocked on a field source for a seasonal radiative-equilibrium profile (Held-Suarez has no seasons) and on the per-season fit error. No data opened.
+
+## 2026-12-16 - Mars values: forcing-only BAM period does not carry over (no card)
+
+- Mars radiative time 2-0.05 sols (Mitchell et al. 2015 table); no published Eady rate on Mars radiative equilibrium found. Claude Opus 5.5.
+- Decay floor 1/(2 tau_b) >= 0.25/sol versus a 20-sol swing at 0.31/sol: not weak damping, so the period needs the eddy constant k.
+- Earth had a margin of about 20; Mars has about 1. No Mars Test Card; boundary recorded in the Mars map, section 6.
+
+## 2026-12-16 - Field map: BAM on Mars (owner chose "Mars forecast")
+
+- Map `Doc/LITERATURE_MAP_MARS_BAM_2026-12-16.md`. Mars BAM analogue found by Battalio and Lora 2021; about 20-sol pseudo-period in Battalio and Wang 2019. Claude Opus 5.5.
+- Not blind (period in a read abstract). Observable is a damped pseudo-period, not omega0^2, so damping (eddy constant k) matters unless weak.
+- AI guess "period much shorter than Earth" recorded as probably wrong: observed about 20 sols, close to Earth.
+- Next: Mars tau_b profile and Eady rate on radiative equilibrium; check weak-damping regime before a brief.
+
 ## 2026-12-16 - T054 run once after approval: PASS, R = 0.866
 
 - sigma_E = 1.731 per day on the Held-Suarez profile at 45 deg, 500 hPa; omega0^2 = sigma_E/40 d = 0.0433 per day^2 against Thompson-Barnes alpha mu = 0.05: R = 0.866, inside 1/1.5-1.5. Result `R_T054_BAM_FREQUENCY`. Claude Opus 5.5.

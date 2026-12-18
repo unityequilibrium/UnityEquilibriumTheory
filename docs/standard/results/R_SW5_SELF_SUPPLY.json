@@ -1,0 +1,46 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SW5_SELF_SUPPLY",
+  "claim_id": "C_SW5_SELF_SUPPLY",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "physics tests passed (storm state, finite-difference Jacobian, det and trace closed forms, det = -g E H'(E), a -> 0 order, fold identities, ODE hysteresis, ODE swing period)",
+      "value": 130,
+      "uncertainty": "rel 1e-12 to 1e-3; order 1 within 0.05",
+      "unit": "count"
+    },
+    {
+      "name": "onset criterion: subcritical (storms below the forcing threshold, hysteresis) when a exceeds",
+      "value": "A_c = inv_k/g + c tau",
+      "uncertainty": "exact",
+      "unit": "expression"
+    },
+    {
+      "name": "AI example (tau 5, c 1, g 1, Pc 1, inv_k 0.05, K 1): share of storms kept when supply excess falls from 1.0 to 0.25, help a/A_c = 0, 0.5, 0.9",
+      "value": "0.250, 0.286, 0.400",
+      "uncertainty": "root 1e-14",
+      "unit": "ratio"
+    },
+    {
+      "name": "same example, squared swing frequency at the winter storm level, help a/A_c = 0.5 versus no help at that level",
+      "value": "0.218 versus 0.311",
+      "uncertainty": "exact",
+      "unit": "model units"
+    },
+    {
+      "name": "same example, a = 2 A_c: fold supply (storms kept down to this supply; threshold Pc = 1)",
+      "value": 0.1336,
+      "uncertainty": "exact",
+      "unit": "model units"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_self_supply.py",
+    "commit": "dde68ed2c"
+  },
+  "artifacts": [],
+  "date": "2026-12-18",
+  "note": "Store law with a supply that depends on the consumer: dP/dt = (P0 + a s(E) - P)/tau - c E, s = E/(1 + E/K); dE/dt = E (g (P - Pc) - inv_k E). Structure from Hadas 2026 (arXiv 2607.02213) storm-cloud-SST minimal model; the linear growth and all constants are AI choices. det = (g E/tau)(A_c - a s'(E)) = -g E H'(E), trace < 0: no cycles; the storm state is stable where H falls. Help gives more storms at the same forcing, keeps a larger share when forcing drops, slows the swing at a given storm level (at a given forcing the swing can be faster because storms are larger), and for a > A_c gives a subcritical onset with hysteresis. Nearest theory: Hadas 2026; ecosystem engineering / niche construction; saddle-node from positive feedback. Not UET-distinct. No comparison with data. Claude Opus 5.5."
+}

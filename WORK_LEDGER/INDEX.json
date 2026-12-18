@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 109,
-    "entries": 1487,
+    "sources": 111,
+    "entries": 1497,
     "by_stream": {
       "book-history": 94,
-      "operations": 163,
-      "research": 1229,
+      "operations": 164,
+      "research": 1238,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -560,8 +560,18 @@
     },
     {
       "path": "2026/2026-12-16.md",
-      "sha256": "d520a02fa4e2e76cb19d3fecee66932ffc09fd0b73a800a48c5578a26855bba0",
-      "entries": 15
+      "sha256": "90b215203bc9976da18027c5da1673c6eda713cbab5c48855c2db06ebe80dc29",
+      "entries": 16
+    },
+    {
+      "path": "2026/2026-12-17.md",
+      "sha256": "4041d981573e1bdeb3f9161bc2f742ab18ffa32d31d768df4f3f39e307df9454",
+      "entries": 2
+    },
+    {
+      "path": "2026/2026-12-18.md",
+      "sha256": "38d3f9dd283e4283715997214bb122d2752823b0544c471c3c8cbfda09c73d73",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -30261,9 +30271,9 @@
       "source": "2026/2026-12-16.md",
       "anchor": "rc2-eddies-on-two-resources-pin-supercriticality-topic-010",
       "start_line": 144,
-      "end_line": 152,
+      "end_line": 153,
       "title": "RC2: eddies on two resources pin supercriticality (topic 0.10)",
-      "entry_sha256": "27b4a81d4e1ec3dd99fce94ba4a3ee17fd60dd7915f8106533bbd9173d34e96a",
+      "entry_sha256": "fd36a3481f19373629d9f29a91dbf0b4f874ea3f29d293084e8e12d5912ff67a",
       "stream": "research",
       "areas": [
         "research-core"
@@ -30274,6 +30284,206 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#topic-010-rc3-to-rc5-the-sigma_e-estimate-and-t054-bam-natural-frequency-from-forcing",
+      "source": "2026/2026-12-16.md",
+      "anchor": "topic-010-rc3-to-rc5-the-sigma_e-estimate-and-t054-bam-natural-frequency-from-forcing",
+      "start_line": 154,
+      "end_line": 162,
+      "title": "Topic 0.10 RC3 to RC5, the sigma_E estimate and T054 (BAM natural frequency from forcing)",
+      "entry_sha256": "c0882ed8f5e9aae09cb13403f3a32cc15ab9159f74ba0ff06c14ba8052b6ed7b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-17.md#mars-bam-field-map-forcing-only-frequency-does-not-carry-over-no-card",
+      "source": "2026/2026-12-17.md",
+      "anchor": "mars-bam-field-map-forcing-only-frequency-does-not-carry-over-no-card",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Mars BAM field map: forcing-only frequency does not carry over (no card)",
+      "entry_sha256": "99d75236f9a1eb23811a2cf457a3c95665ff32bd0e5fa9e8acb775e861299f13",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-17",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-17.md#sw1-to-sw4-one-store-law-gives-swing-self-sustained-cycle-and-exit-core",
+      "source": "2026/2026-12-17.md",
+      "anchor": "sw1-to-sw4-one-store-law-gives-swing-self-sustained-cycle-and-exit-core",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "SW1 to SW4: one store law gives swing, self-sustained cycle and exit (core)",
+      "entry_sha256": "aba1b96c23adc1ab1d8d7910c286b8d738c0d0721d708f1a1e361bd0bde1e2a0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-17",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#topic-010-blind-seasonal-bam-line-brief-fit-error-stop-at-the-mapping",
+      "source": "2026/2026-12-18.md",
+      "anchor": "topic-010-blind-seasonal-bam-line-brief-fit-error-stop-at-the-mapping",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Topic 0.10 blind seasonal BAM line: brief, fit error, stop at the mapping",
+      "entry_sha256": "eec640e41ea9859ab8d9e649fffa18ac9c72377ea74797b19a359a2d5f7a43b7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#sw5-a-consumer-that-raises-its-own-supply-core",
+      "source": "2026/2026-12-18.md",
+      "anchor": "sw5-a-consumer-that-raises-its-own-supply-core",
+      "start_line": 13,
+      "end_line": 22,
+      "title": "SW5: a consumer that raises its own supply (core)",
+      "entry_sha256": "a957aadf7bba15635b3ca299262589285f1d5eaafe6fb6c0d223b66b9d8836ee",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#sw6-l-h-hysteresis-from-the-drain-alone-core",
+      "source": "2026/2026-12-18.md",
+      "anchor": "sw6-l-h-hysteresis-from-the-drain-alone-core",
+      "start_line": 23,
+      "end_line": 32,
+      "title": "SW6: L-H hysteresis from the drain alone (core)",
+      "entry_sha256": "60d0521c0dcaaddc482c9ec27cd540c7aff2d4e031ac8781d45ac25eb4ad53ea",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#sw7-zonal-flow-and-l-h-hysteresis-core",
+      "source": "2026/2026-12-18.md",
+      "anchor": "sw7-zonal-flow-and-l-h-hysteresis-core",
+      "start_line": 33,
+      "end_line": 42,
+      "title": "SW7: zonal flow and L-H hysteresis (core)",
+      "entry_sha256": "a24292f6908c662e63ef3dd3db764c9c2d10e53b03aee157ce121353349718f9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#field-map-l-h-hysteresis-versus-dithering-core-no-card",
+      "source": "2026/2026-12-18.md",
+      "anchor": "field-map-l-h-hysteresis-versus-dithering-core-no-card",
+      "start_line": 43,
+      "end_line": 52,
+      "title": "Field map: L-H hysteresis versus dithering (core, no card)",
+      "entry_sha256": "640a032c4c7856593d53b9e8081820f63980a02d2cdc018585dc341376ebd7f1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#blind-target-search-and-core-notes-topic-010-core-no-card",
+      "source": "2026/2026-12-18.md",
+      "anchor": "blind-target-search-and-core-notes-topic-010-core-no-card",
+      "start_line": 53,
+      "end_line": 62,
+      "title": "Blind-target search and core notes (topic 0.10, core; no card)",
+      "entry_sha256": "13e4ea7cfd4c072c6df7966e0c45776493184946b3246eb021220f7ca23429b9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#per-test-time-limit-for-core-tests-owner-chose-add-time-limit",
+      "source": "2026/2026-12-18.md",
+      "anchor": "per-test-time-limit-for-core-tests-owner-chose-add-time-limit",
+      "start_line": 63,
+      "end_line": 71,
+      "title": "Per-test time limit for core-tests (owner chose \"Add time limit\")",
+      "entry_sha256": "8281b638a42f040463ef1ba5633b0b9dc3124bf2cfde5dcd803975324142c940",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
       "legacy_root_path": false
     },
     {

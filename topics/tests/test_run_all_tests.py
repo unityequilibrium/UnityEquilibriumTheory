@@ -370,6 +370,10 @@ def test_full_inventory_includes_the_runner_self_tests(tmp_path: Path, monkeypat
     # The core physics tests run once, in parallel, inside core-tests; the
     # physics-tests suite only checks the marker count over a path core-tests covers.
     assert by_id["core-tests"].command[-3:] == ["-n", "auto", "core/05_tests"]
+    # A hang must fail with its test name, not be killed silently by the job limit.
+    cmd = by_id["core-tests"].command
+    assert cmd[cmd.index("--timeout") + 1] == "900"
+    assert cmd[cmd.index("--timeout-method") + 1] == "thread"
     assert "--count-only" in by_id["physics-tests"].command
     assert by_id["physics-tests"].kind == "check"
     assert "core/05_tests/physics".startswith(by_id["core-tests"].paths[0])

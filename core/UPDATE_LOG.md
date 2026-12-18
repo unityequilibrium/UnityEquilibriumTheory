@@ -2,6 +2,75 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-18 Lag check: the field's two-variable oscillator already fixes the lag
+- Owner chose "Check the lag". Moon et al. 2021 eqs. 34-35 write Thompson-Barnes 2014 as two variables (heat flux, gradient), so the lag is fixed by the field's model; Novak 2017 and Marcheggiani 2022 observe the loop. Claude Opus 5.5.
+- AI error recorded: the note had called Thompson-Barnes one-variable. Verdict on (a): B1 yes, no card.
+- What remains is (b): the field fits recovery time r with no eddy self-damping; the store law fixes tau_b from outside. Question: does fitted r equal the radiative time?
+
+## 2026-12-18 Note: what the store law fixes that the field leaves free (no calculation)
+- Owner chose "Back to core" after the annulus check (Pedlosky's scaling is the field's). NOTE_CORE_FIXED_NUMBERS_2026-12-18.md. Claude Opus 5.5.
+- Candidates in words: (a) phase lag between gradient and storms from frequency, damping and the external refill time; (b) self-limit share of the damping (a consistency bound); (c) period trend with forcing (risk: storms make part of their gradient).
+- AI pick (a); first check whether Thompson-Barnes or Moon already report or fix the lag.
+
+## 2026-12-18 Field map: L-H hysteresis versus dithering (no card)
+- Owner chose "Map hysteresis data". LITERATURE_MAP_LH_HYSTERESIS_DITHERING_2026-12-18.md. Claude Opus 5.5.
+- The field already has SW7's result: Ball, Dewar and Sugama 2002 find oscillatory (dithering) transitions non-hysteretic, hysteretic ones damping-controlled. SW7 reproduces it (L1).
+- No paired data (dithering or not, with hysteresis width) found; ST40 plans a hysteresis campaign. No card.
+
+## 2026-12-18 SW7: zonal flow keeps hysteresis only with steady turbulence (C_SW7_ZONAL_HYSTERESIS, L1)
+- Owner chose "Zonal-flow check". The flow caps the turbulence at E*, so the drain is fixed at c tau E*; band iff c tau E* > P_plus - P_hi, stricter than SW6 (concavity).
+- Existence is not enough: in SW4's example the band 7.17-7.30 exists but the state dithers (margin -1.1e-3) and both starts end quiet. 5 of 5 AI grid sets with steady turbulence show hysteresis.
+- So dithering erases the memory; hysteresis needs a steady turbulent state near the transition. This explains SW4's "none found".
+- 43 physics tests; contract zonal_hysteresis_formal. Not UET-distinct.
+
+## 2026-12-18 SW6: L-H hysteresis from the drain alone (C_SW6_LH_HYSTERESIS, L1)
+- Owner chose "Test L-H hysteresis". SW4 without zonal flow: turbulence drains the gradient below the shear-kill level and survives above the exit root P_plus.
+- Hysteresis iff c tau |G'(P_plus)| > inv_k; band [P_plus, P_up], P_up closed form. det = -(E/tau) H'(E), same rule as SW5: no added supply term needed.
+- AI first guess (iff P_up > P_plus) was wrong; P_up >= P_plus always; a test caught it. Example width 0 to 112 percent with inv_k, so ST40's 10 percent is in range but untested.
+- 66 physics tests; contract lh_hysteresis_formal. Not UET-distinct.
+
+## 2026-12-18 SW5: a consumer that raises its own supply (C_SW5_SELF_SUPPLY, L1)
+- Owner chose "Derive in core" after the blind seasonal BAM line stopped (summer storms partly make their own gradient; Hadas 2026). Supply term (P0 + a s(E) - P)/tau with capped s(E).
+- det = -g E H'(E), trace < 0: no cycles. More storms at the same forcing; AI example keeps 0.25, 0.29, 0.40 of the storms when forcing excess drops fourfold (help 0, 0.5, 0.9 of A_c).
+- Slower swing at a given storm level. For a > A_c = inv_k/g + c tau: subcritical onset, hysteresis, storms kept below threshold (fold 0.13 vs Pc 1).
+- 130 physics tests; contract self_supply_formal. Not UET-distinct; no data comparison.
+
+## 2026-12-17 SW4: the exit term is a growth that peaks in the resource (C_SW4_EXIT_TERM, L1)
+- Owner chose "Test the exit term". G(P) = g (P - P_c) - h P^2 (Kim-Diamond mean-shear form; substrate inhibition). SW1 already allowed any G.
+- Quiet state E = V = 0 has eigenvalues -1/tau, G(P0), -gamma: H-mode is stable exactly when G(P0) < 0. Window = [Hopf entry, G(P0) = 0 exit]; AI example 1.65 to 7.17.
+- Full ODE in 5 of 5 draws: steady below entry, cycle mid-window, quiet above exit (the L, dithering, H order, qualitative). No hysteresis found; ST40 reports up to 10 percent (two plasmas).
+- 45 physics tests; contract exit_term_formal. Not UET-distinct.
+
+## 2026-12-17 Field map: L-H dithering against SW3 (no card)
+- Owner chose "Map L-H data". Map core/03_lanes/persistence/LITERATURE_MAP_LH_DITHERING_2026-12-17.md (ST40, EAST, AUG, DIII-D, HL-2A). Claude Opus 5.5.
+- SW3 matches the onset (cycles start as heating passes a threshold, predator-prey phase) but not the window: experiments exit to steady H-mode at higher power; SW3's cycle never ends.
+- Frequency needs a, b, K (not measured), so any comparison would be a fit; mapping is AI_GUESS. No card.
+- Next: is the field's exit term (suppression by the steepening gradient) itself a store-law term?
+
+## 2026-12-17 SW3: the cycle term is a finite transfer capacity (C_SW3_CYCLE_TERM, L1)
+- Owner chose "Find the cycle term". Saturating transfer T(E) = E/(1 + E/K) from turbulence to zonal flow (same T on both sides, energy kept).
+- Escape feedback D = a V (E/K)/(1 + E/K)^2 - inv_k E; Hurwitz margin can vanish only if D > 0; supply raises D, so heating crosses a Hopf point (paradox of enrichment). Hopf found in 20 of 20 draws.
+- Nonlinear check: settles at 0.97 of the Hopf supply, sustained swing (0.41 relative) at 1.03 in the AI example.
+- 65 physics tests; contract cycle_term_formal. Store-law reading: no new kind of term (SW1 already had saturating intake). Not UET-distinct.
+
+## 2026-12-17 SW2: gradient, turbulence, zonal flow (C_SW2_THREE_STORE_SWING, L1)
+- Owner chose "Three-store wave". Turbulence level is fixed by the zonal-flow balance, E* = gamma/b, not by the gradient.
+- A2 = gamma G0 + (gamma/b)(1/tau - gamma)(c g tau + inv_k): SW1's constant-free G0/tau exactly when flow damping = refill rate.
+- A1 A2 - A3 > 0 always: the store law with three stores gives only damped swings. L-H dithering cycles need an added term (Kim-Diamond mean-shear suppression); that term is outside the store law as written.
+- 80 physics tests; contract three_store_swing_formal. Forms are AI choices. Not UET-distinct.
+
+## 2026-12-17 Field map for SW1 swing data (no card)
+- Owner chose "Map swing data". Map core/03_lanes/persistence/LITERATURE_MAP_STORE_SWING_DATA_2026-12-17.md. Claude Opus 5.5.
+- Finding in words: eat-to-grow consumers (G = e u - m) cannot have u' = 0 with G' != 0, so every biological swing is the field's own chemostat Jacobian (B1). The constant-free swing belongs to gradient-driven instabilities (BAM).
+- Plasma L-H dithering (400-800 Hz on ST40) is gradient-driven but has a third store (zonal flow). AI hope that chemostat data would help was misplaced.
+- Next: three-store wave (gradient, turbulence, zonal flow), or search ocean eddy saturation and annulus vacillation.
+
+## 2026-12-17 SW1: swing of any store on a refilled resource (C_SW1_STORE_RESOURCE_SWING, L1)
+- Owner chose "Run the wave". dR/dt = (R0-R)/tau - F u(R), dF/dt = F (G(R) - inv_k F): exact det = G/tau + G F u' + (R0-R) G'/tau.
+- Linear growth and resource-free intake: det = G(R0)/tau for any self-limit, so RC4's sigma_E/tau_b is one case of the layer-3 store law; the Monod chemostat gives the field's D (S0-S*) mu'(S*).
+- Saturating intake brings the self-limit back, but only 0.1-14 percent over a hundredfold inv_k in the AI example. Damping floor 1/(2 tau) sets where a swing exists (Mars).
+- 120 physics tests; contract store_resource_swing_formal. Forms of G, u are AI choices. Not UET-distinct.
+
 ## 2026-12-16 RC1: heat-transport routes on one Carnot contrast (Q1 reopened, topic 0.10)
 - Author reopened Q1 ("Reopen Q1"). Route equation dF_i/dt = g_i F_i (eta - theta_i - F_i/k_i) on the two-box climate (AI_GUESS mapping, so a wave, not a card).
 - Threshold routes follow Tilman: lowest theta pins eta, d eta/d forcing = 0 (the field's baroclinic adjustment). Self-limited routes coexist and eta rises with forcing (0.51 in the AI example; flux-gradient end, Gallet-Ferrari).

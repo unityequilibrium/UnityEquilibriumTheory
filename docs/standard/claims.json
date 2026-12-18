@@ -866,6 +866,69 @@
       "note": "Derived in RC4/RC5. T054 (CONSTRAINT, not blind, approved 2026-12-16) PASS with R = 0.866; L2 approved by the author 2026-12-16. Held-Suarez idealized forcing; alpha mu fitted without quoted error. Claude Opus 5.5."
     },
     {
+      "claim_id": "C_SW1_STORE_RESOURCE_SWING",
+      "statement": "For a consumer store on a resource refilled toward R0 in time tau, the swing's natural frequency squared is G(R)/tau + G F u' + (R0-R) G'/tau; with linear growth and resource-independent intake it is G(R0)/tau, free of the consumer's self-limit, which makes RC4's sigma_E/tau_b one case of the layer-3 store law (chemostat as another).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW1_STORE_RESOURCE_SWING"
+      ],
+      "note": "Derivation and physics tests only; forms of G and u are AI choices. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
+      "claim_id": "C_SW2_THREE_STORE_SWING",
+      "statement": "With a third store (zonal flow fed by turbulence on a refilled gradient), the swing coefficient A2 = gamma G0 + (gamma/b)(1/tau - gamma)(c g tau + inv_k) reduces to SW1's constant-free G0/tau when the flow damping equals the refill rate, and the three-store law alone is always stable, so a self-sustained cycle needs an added term.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW2_THREE_STORE_SWING"
+      ],
+      "note": "Derivation and physics tests only; forms are AI choices; nearest theory Kim-Diamond 2003. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
+      "claim_id": "C_SW3_CYCLE_TERM",
+      "statement": "In the gradient-turbulence-zonal-flow chain, a finite capacity of the transfer from turbulence to zonal flow (type-II saturation) is sufficient for a self-sustained cycle: the fixed point can lose stability only when the escape feedback D exceeds the turbulence self-limit, and raising the supply crosses a Hopf point.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW3_CYCLE_TERM"
+      ],
+      "note": "Derivation and physics tests; nearest theory Rosenzweig-MacArthur paradox of enrichment; Kim-Diamond uses a different term. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
+      "claim_id": "C_SW4_EXIT_TERM",
+      "statement": "A consumer growth that peaks in its resource (G(P) = g (P - P_c) - h P^2) closes SW3's cycle window: the consumer-free state is stable exactly when G(P0) < 0, so with rising supply the chain passes steady, cycling and quiet states, with no new kind of term in the store law.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW4_EXIT_TERM"
+      ],
+      "note": "Derivation and physics tests; nearest theory Kim-Diamond L-I-H model and substrate-inhibited chemostats; hysteresis not reproduced in the AI example. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
+      "claim_id": "C_SW5_SELF_SUPPLY",
+      "statement": "When the consumer adds a capped amount to its own supply (dP/dt = (P0 + a s(E) - P)/tau - c E), the store law gives det = -g E H'(E) with negative trace: more consumer at the same forcing, a larger share kept when forcing drops, a slower swing at a given consumer level, and, for a > inv_k/g + c tau, a subcritical onset with hysteresis below the forcing threshold.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW5_SELF_SUPPLY"
+      ],
+      "note": "Derivation and physics tests; structure from Hadas 2026 storm-cloud-SST model; nearest theory ecosystem engineering and saddle-node with hysteresis. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
+      "claim_id": "C_SW6_LH_HYSTERESIS",
+      "statement": "In the store law with a growth that peaks in the resource (SW4 without zonal flow), a consumer that drains its resource below the harmful level survives past the exit: two stable states between P_plus and P_up when c tau |G'(P_plus)| > inv_k, with det = -(E/tau) H'(E) as for a consumer that adds to its supply (SW5).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW6_LH_HYSTERESIS"
+      ],
+      "note": "Derivation and physics tests; nearest theory S-curve models of the L-H transition. Width depends on unmeasured constants; no comparison with ST40. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
+      "claim_id": "C_SW7_ZONAL_HYSTERESIS",
+      "statement": "With a zonal flow that caps the turbulence at E*, the SW4 store law keeps L-H hysteresis only if c tau E* exceeds P_plus - P_hi (a condition stricter than SW6's) and the turbulent state is steady in that band; where it dithers, the swing falls into the quiet state and the hysteresis is lost.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW7_ZONAL_HYSTERESIS"
+      ],
+      "note": "Derivation, physics tests and ODE examples; explains SW4's missing hysteresis. Nearest theory Kim-Diamond L-I-H dithering and S-curve models. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
       "claim_id": "C_FLUID_FROM_ACTION",
       "statement": "At long wavelengths the parent action's matter sector is a fluid obeying Navier-Stokes with one extra body force from psi, f = (1/2) g_c <|chi|^2> grad psi = -(dp/dm^2) g_c grad psi, which for a dilute gas is -n grad m_eff (each particle pushed down the gradient of its own mass); for chi = nucleon it is at most 5.1e-12 of gravity, so laboratory flows are unchanged.",
       "level": "L1_CONSISTENT",
