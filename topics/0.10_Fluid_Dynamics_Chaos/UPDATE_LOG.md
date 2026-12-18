@@ -1,5 +1,10 @@
 # Topic 0.10 update log
 
+## 2026-12-18 - climlab installed; realistic radiation does not run here
+
+- climlab 0.9.2 and xarray installed in the local .venv (owner approved). Only grey-gas radiation runs: RRTMG and CAM3 need compiled Fortran, and there is no gfortran or prebuilt wheel. Claude Opus 5.5.
+- A grey RCE would be an AI-chosen model, not Hill et al.'s benchmark, so it can only bracket. Options: a Fortran toolchain, conda climlab, or reading Hill et al.'s Figure 3 RCE curve.
+
 ## 2026-12-18 - Seasonal stability for the blind BAM test: no published value; field models fix the lapse rate
 
 - No published eddy-free seasonal N found. The field's idealized models adjust convecting columns to 0.7 dry adiabatic in every season (Hill et al. 2020; Schneider 2004 model). Claude Opus 5.5.

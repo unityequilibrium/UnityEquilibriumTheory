@@ -105,6 +105,16 @@ silent for the winter high latitudes, where the radiative column is stable and d
   (they used the climlab column model; it is not installed here), take the 40-50 degree slope and N from
   it, averaged over JJA and DJF insolation. That needs a package install (download permission).
 
+**climlab install (2026-12-18, owner: "Install climlab").** climlab 0.9.2 and its dependency xarray are
+installed in the local .venv (not added to the pinned CI requirements). PyPI has only the pure-Python part
+for Windows / Python 3.14: the RRTMG and CAM3 radiation codes need compiled Fortran (`_rrtmg_sw`, `_cam3`
+missing; no gfortran here; no `climlab-rrtmg` wheel). Only the grey-gas radiation runs. On first use
+climlab fetched a small ozone file (apeozone_cam3_5_54.nc) from its maintainer's server into the pooch cache.
+- A grey-gas RCE is not the RCE Hill et al. ran: no water-vapour or cloud effects, so its seasonal contrast
+  would be an AI-chosen model, not a field benchmark. It may serve only as a labelled sensitivity bracket.
+- To match Hill et al. the options are a Fortran toolchain or conda's prebuilt climlab (both larger
+  installs, owner's call), or reading their Figure 3 RCE curve instead of the LH88 fit.
+
 **Next steps before any card:** (1) check the Thompson and Barnes 2014 text for seasonal numbers; (2) find a
 field source for a seasonal radiative-equilibrium profile; (3) estimate the per-season fit error from the
 method; (4) compute and commit the forecast; (5) card, author approval, download request.
