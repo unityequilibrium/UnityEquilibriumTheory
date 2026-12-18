@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-18 SW6: L-H hysteresis from the drain alone (C_SW6_LH_HYSTERESIS, L1)
+- Owner chose "Test L-H hysteresis". SW4 without zonal flow: turbulence drains the gradient below the shear-kill level and survives above the exit root P_plus.
+- Hysteresis iff c tau |G'(P_plus)| > inv_k; band [P_plus, P_up], P_up closed form. det = -(E/tau) H'(E), same rule as SW5: no added supply term needed.
+- AI first guess (iff P_up > P_plus) was wrong; P_up >= P_plus always; a test caught it. Example width 0 to 112 percent with inv_k, so ST40's 10 percent is in range but untested.
+- 66 physics tests; contract lh_hysteresis_formal. Not UET-distinct.
+
 ## 2026-12-18 SW5: a consumer that raises its own supply (C_SW5_SELF_SUPPLY, L1)
 - Owner chose "Derive in core" after the blind seasonal BAM line stopped (summer storms partly make their own gradient; Hadas 2026). Supply term (P0 + a s(E) - P)/tau with capped s(E).
 - det = -g E H'(E), trace < 0: no cycles. More storms at the same forcing; AI example keeps 0.25, 0.29, 0.40 of the storms when forcing excess drops fourfold (help 0, 0.5, 0.9 of A_c).

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 111,
-    "entries": 1492,
+    "entries": 1493,
     "by_stream": {
       "book-history": 94,
       "operations": 163,
-      "research": 1234,
+      "research": 1235,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -570,8 +570,8 @@
     },
     {
       "path": "2026/2026-12-18.md",
-      "sha256": "c8565c1e386cc523644775978cf9731614deaa643249d3cf8bf00a7b1febb5c7",
-      "entries": 2
+      "sha256": "226be452a19689d2edf77522d652bf9f794bc90107302d7e9bc2372c801b60cd",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -30371,9 +30371,29 @@
       "source": "2026/2026-12-18.md",
       "anchor": "sw5-a-consumer-that-raises-its-own-supply-core",
       "start_line": 13,
-      "end_line": 21,
+      "end_line": 22,
       "title": "SW5: a consumer that raises its own supply (core)",
-      "entry_sha256": "c946be47cc20a72e432576d9b3c80d0114cb3daeea8ebb4f7ef7ace6e607e62b",
+      "entry_sha256": "a957aadf7bba15635b3ca299262589285f1d5eaafe6fb6c0d223b66b9d8836ee",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#sw6-l-h-hysteresis-from-the-drain-alone-core",
+      "source": "2026/2026-12-18.md",
+      "anchor": "sw6-l-h-hysteresis-from-the-drain-alone-core",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "SW6: L-H hysteresis from the drain alone (core)",
+      "entry_sha256": "c750a0e10f8b01fa17eac8dff66cc36c43c59417ae0d982c638dac12fb327ce3",
       "stream": "research",
       "areas": [
         "research-core"

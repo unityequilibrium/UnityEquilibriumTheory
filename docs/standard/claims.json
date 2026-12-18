@@ -911,6 +911,15 @@
       "note": "Derivation and physics tests; structure from Hadas 2026 storm-cloud-SST model; nearest theory ecosystem engineering and saddle-node with hysteresis. Not UET-distinct. Claude Opus 5.5."
     },
     {
+      "claim_id": "C_SW6_LH_HYSTERESIS",
+      "statement": "In the store law with a growth that peaks in the resource (SW4 without zonal flow), a consumer that drains its resource below the harmful level survives past the exit: two stable states between P_plus and P_up when c tau |G'(P_plus)| > inv_k, with det = -(E/tau) H'(E) as for a consumer that adds to its supply (SW5).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW6_LH_HYSTERESIS"
+      ],
+      "note": "Derivation and physics tests; nearest theory S-curve models of the L-H transition. Width depends on unmeasured constants; no comparison with ST40. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
       "claim_id": "C_FLUID_FROM_ACTION",
       "statement": "At long wavelengths the parent action's matter sector is a fluid obeying Navier-Stokes with one extra body force from psi, f = (1/2) g_c <|chi|^2> grad psi = -(dp/dm^2) g_c grad psi, which for a dilute gas is -n grad m_eff (each particle pushed down the gradient of its own mass); for chi = nucleon it is at most 5.1e-12 of gravity, so laboratory flows are unchanged.",
       "level": "L1_CONSISTENT",
