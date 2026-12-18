@@ -109,7 +109,7 @@ silent for the winter high latitudes, where the radiative column is stable and d
 installed in the local .venv (not added to the pinned CI requirements). PyPI has only the pure-Python part
 for Windows / Python 3.14: the RRTMG and CAM3 radiation codes need compiled Fortran (`_rrtmg_sw`, `_cam3`
 missing; no gfortran here; no `climlab-rrtmg` wheel). Only the grey-gas radiation runs. On first use
-climlab fetched a small ozone file (apeozone_cam3_5_54.nc) from its maintainer's server into the pooch cache.
+climlab fetched a 93 MB ozone file without asking (apeozone_cam3_5_54.nc) from its maintainer's server into the pooch cache.
 - A grey-gas RCE is not the RCE Hill et al. ran: no water-vapour or cloud effects, so its seasonal contrast
   would be an AI-chosen model, not a field benchmark. It may serve only as a labelled sensitivity bracket.
 - To match Hill et al. the options are a Fortran toolchain or conda's prebuilt climlab (both larger
