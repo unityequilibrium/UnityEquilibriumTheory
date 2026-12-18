@@ -115,6 +115,29 @@ climlab fetched a 93 MB ozone file without asking (apeozone_cam3_5_54.nc) from i
 - To match Hill et al. the options are a Fortran toolchain or conda's prebuilt climlab (both larger
   installs, owner's call), or reading their Figure 3 RCE curve instead of the LH88 fit.
 
+**Figure 3 read (2026-12-18, owner: "Read Figure 3").** Hill, Bordoni and Mitchell 2020 Fig. 3a (arXiv
+html v2, climlab-vs-lh88_temp-u-m-eta.png, 480x1069 px), solid red "numerical" latitude-by-latitude RCE
+curve, extracted by pixel colour. Calibration from the axis ticks: x = 269.5 + 180 sin(lat) px (sin-latitude
+axis), 25 K = 39.7 px. Reading error about 1 px (0.6 K) per point; slope uncertainty about 10 percent.
+
+| band | RCE slope (numerical curve) | LH88 fit used above |
+|---|---|---|
+| 40-50 S (winter, polar night side) | 118 K/rad | 48 K/rad |
+| 40-50 N (summer) | about 0 K/rad (-0.7; 35-55 N: -0.1) | 8 K/rad |
+
+- The real RCE is far steeper on the winter side and **flat on the summer side**: at solstice the eddy-free
+  summer midlatitudes have almost no temperature gradient, because polar-day sunlight heats the summer
+  pole about as much as the midlatitudes.
+- Taken literally this would make the summer sigma_E, and so the summer BAM frequency, nearly zero. That
+  cannot be the forecast: latitude-by-latitude RCE has no heat storage, while the Southern Hemisphere is
+  mostly ocean, whose heat capacity damps and delays the seasonal swing. Solstice RCE is the wrong eddy-free
+  reference for a season mean.
+- **Consequence for the card:** a forcing-only seasonal forecast needs one more physical input, the surface
+  heat capacity (mixed-layer depth), to turn seasonal insolation into the seasonal eddy-free state. That is
+  an added assumption beyond T054 and must be named as such (STANDARD 16.2 item C). A field source for an
+  eddy-free seasonal state with a mixed-layer ocean is the next thing to look for; choosing a depth myself
+  would be AI_GUESS.
+
 **Next steps before any card:** (1) check the Thompson and Barnes 2014 text for seasonal numbers; (2) find a
 field source for a seasonal radiative-equilibrium profile; (3) estimate the per-season fit error from the
 method; (4) compute and commit the forecast; (5) card, author approval, download request.

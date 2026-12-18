@@ -1,5 +1,11 @@
 # Topic 0.10 update log
 
+## 2026-12-18 - Hill et al. Figure 3 read: solstice RCE is steep in winter, flat in summer
+
+- Pixel read of the numerical RCE curve (sin-latitude axis, about 10 percent slope error): 40-50 S winter 118 K/rad, 40-50 N summer about 0 (LH88 fit: 48 and 8). Claude Opus 5.5.
+- A flat summer would make summer sigma_E and the BAM frequency near zero, so solstice RCE without heat storage is the wrong seasonal reference for an ocean hemisphere.
+- A forecast needs the surface heat capacity as an added input. Next: a field source for an eddy-free seasonal state with a mixed-layer ocean. No data opened.
+
 ## 2026-12-18 - climlab installed; realistic radiation does not run here
 
 - climlab 0.9.2 and xarray installed in the local .venv (owner approved). Only grey-gas radiation runs: RRTMG and CAM3 need compiled Fortran, and there is no gfortran or prebuilt wheel. Claude Opus 5.5.
