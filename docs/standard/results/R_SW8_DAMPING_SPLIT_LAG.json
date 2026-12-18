@@ -1,0 +1,40 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SW8_DAMPING_SPLIT_LAG",
+  "claim_id": "C_SW8_DAMPING_SPLIT_LAG",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "physics tests passed (Lyapunov identity, same trace and determinant for both placements, lagged covariance by ODE second route, lag independent of storm scale, first-order approach to the quarter-period limit, ordering of the two lags)",
+      "value": 82,
+      "uncertainty": "rel 1e-10; ODE 1e-8",
+      "unit": "count"
+    },
+    {
+      "name": "BAM constants (w0^2 0.05 per day^2, decay 0.25 per day, tau_b 40 d), noise on heat flux only: lag of peak corr(b(t), F(t+tau)), field placement / store-law placement",
+      "value": "11.7 / 5.8",
+      "uncertainty": "model; noise placement and linearity are AI choices",
+      "unit": "day"
+    },
+    {
+      "name": "same, peak correlation, field / store law",
+      "value": "0.15 / 0.45",
+      "uncertainty": "model",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "spread over noise on the gradient (q_b/q_F 0-1), decay 0.15-0.35 per day, tau_b 20-80 d: field lag range / store-law lag range",
+      "value": "8.5-17.7 / 3.7-6.9",
+      "uncertainty": "model",
+      "unit": "day"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_damping_split_lag.py",
+    "commit": "f3f7fbf2c"
+  },
+  "artifacts": [],
+  "date": "2026-12-18",
+  "note": "Linearised two-store pair (RC4; Thompson and Barnes 2014 as written by Moon et al. 2021 eqs. 34-35) with weather noise. Both placements keep the published frequency and decay; only the split differs: field = all damping on the gradient (r about 4 d), store law = radiation only on the gradient (Held-Suarez tau_a 40 d), the rest as storm self-limit. Over every case tried the store-law lag is shorter, about half the field's, and its correlation peak is higher. This is a derived lag for each placement, not a comparison with data: the measured BAM lag has not been read (Thompson-Barnes 2014 full text not accessible here). The noise placement, linearity and the a = c scaling (harmless when noise is on F only) are AI choices. Method field-standard (Ornstein-Uhlenbeck lagged covariance); not UET-distinct; the store-law content is the external split. Claude Opus 5.5."
+}

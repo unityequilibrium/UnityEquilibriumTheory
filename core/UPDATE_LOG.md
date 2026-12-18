@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-18 SW8: the gradient-to-storm lag tells where the damping sits (L1)
+- Owner chose "Derive the lag". uet_damping_split_lag.py; noise-driven linear pair, Lyapunov covariance and expm lags. Claude Opus 5.5.
+- Same BAM frequency (0.05 per day^2) and decay (0.25 per day): damping on the gradient (Thompson-Barnes) gives a lag of 11.7 d, damping on the storms with tau_b 40 d (store law) gives 5.8 d; ranges 8.5-17.7 versus 3.7-6.9 d over the AI's noise and constants.
+- 82 physics tests; C_SW8_DAMPING_SPLIT_LAG at L1. Not yet confronted: the measured BAM lag is still to be read.
+
 ## 2026-12-18 Observed BAM lag: not found in readable texts
 - Owner chose "Find the lag". Three searches; Moon 2021 drops the lag (one second-order equation); Marcheggiani 2022 and Novak 2017 give a phase portrait, not days. Thompson-Barnes 2014 full text not readable here. Claude Opus 5.5.
 - Next options: the owner opens Thompson-Barnes 2014 lag figures, or ERA5 download (permission needed); derive the noise-driven lag first so data cannot steer it.

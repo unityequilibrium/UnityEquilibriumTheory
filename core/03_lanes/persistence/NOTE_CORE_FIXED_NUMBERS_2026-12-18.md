@@ -105,3 +105,12 @@ Ways forward:
    download, so it needs the owner's permission (file, source and size stated first).
 3. Before either: write the physics brief and turn the rough 5-day versus 9-day guess into a derived lag
    for the noise-driven pair (sign convention, lag-correlation peak), so the data cannot steer it.
+
+## 7. Derived lags (SW8, 2026-12-18, owner: "Derive the lag")
+
+uet_damping_split_lag.py, C_SW8_DAMPING_SPLIT_LAG (L1). Published frequency and decay; noise on the heat flux:
+field placement 11.7 days (peak correlation 0.15), store-law placement 5.8 days (0.45). Over noise on the
+gradient up to equal size, decay 0.15-0.35 per day and radiative time 20-80 days: 8.5-17.7 days versus
+3.7-6.9 days; the ranges do not overlap. The rough guess in section 5 (9 versus 5 days) had the right order.
+The measured lag decides; it is not read yet. Any card must fix the lag definition (sign, level, filtering)
+before the data are opened.

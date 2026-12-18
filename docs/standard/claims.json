@@ -929,6 +929,15 @@
       "note": "Derivation, physics tests and ODE examples; explains SW4's missing hysteresis. Nearest theory Kim-Diamond L-I-H dithering and S-curve models. Not UET-distinct. Claude Opus 5.5."
     },
     {
+      "claim_id": "C_SW8_DAMPING_SPLIT_LAG",
+      "statement": "For the BAM's published frequency and decay, the two-store law (gradient restored only by radiation, the rest of the damping on the storms) gives a gradient-to-heat-flux lag of about 6 days, while the same oscillator with all damping on the gradient (Thompson and Barnes 2014) gives about 12 days; the measured lag can tell the placements apart.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW8_DAMPING_SPLIT_LAG"
+      ],
+      "note": "Derived lags for the noise-driven linear pair; no data comparison yet. Noise placement and linearity are AI choices. Nearest theory Thompson-Barnes stochastic oscillator and Ornstein-Uhlenbeck lagged covariance. Not UET-distinct in method. Claude Opus 5.5."
+    },
+    {
       "claim_id": "C_FLUID_FROM_ACTION",
       "statement": "At long wavelengths the parent action's matter sector is a fluid obeying Navier-Stokes with one extra body force from psi, f = (1/2) g_c <|chi|^2> grad psi = -(dp/dm^2) g_c grad psi, which for a dilute gas is -n grad m_eff (each particle pushed down the gradient of its own mass); for chi = nucleon it is at most 5.1e-12 of gravity, so laboratory flows are unchanged.",
       "level": "L1_CONSISTENT",

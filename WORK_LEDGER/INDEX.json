@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 111,
-    "entries": 1497,
+    "entries": 1498,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1238,
+      "research": 1239,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -570,8 +570,8 @@
     },
     {
       "path": "2026/2026-12-18.md",
-      "sha256": "38d3f9dd283e4283715997214bb122d2752823b0544c471c3c8cbfda09c73d73",
-      "entries": 7
+      "sha256": "9c342099590a166cb4047dc66c91494cd49315b02fd2b05c98322535f7e4f244",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -30471,15 +30471,35 @@
       "source": "2026/2026-12-18.md",
       "anchor": "per-test-time-limit-for-core-tests-owner-chose-add-time-limit",
       "start_line": 63,
-      "end_line": 71,
+      "end_line": 72,
       "title": "Per-test time limit for core-tests (owner chose \"Add time limit\")",
-      "entry_sha256": "8281b638a42f040463ef1ba5633b0b9dc3124bf2cfde5dcd803975324142c940",
+      "entry_sha256": "d90b91c281a650d80fb82011ec161124ff9f2aab5bbeaac2302b2d71252f1440",
       "stream": "operations",
       "areas": [
         "repo-ops"
       ],
       "related_streams": [
         "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#sw8-gradient-to-storm-lag-for-two-damping-placements-core-l1",
+      "source": "2026/2026-12-18.md",
+      "anchor": "sw8-gradient-to-storm-lag-for-two-damping-placements-core-l1",
+      "start_line": 73,
+      "end_line": 81,
+      "title": "SW8: gradient-to-storm lag for two damping placements (core, L1)",
+      "entry_sha256": "f781c517922bd20ce8e2846dab0f6e63144363b2566292472dd4530cc9b51eef",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],
