@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1235. Counts describe records, not accomplishments.
+Indexed entries: 1236. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-18 | [SW7: zonal flow and L-H hysteresis (core)](2026/2026-12-18.md#sw7-zonal-flow-and-l-h-hysteresis-core) (L33) | research-core | explicit_stream_and_area |
 | 2026-12-18 | [SW6: L-H hysteresis from the drain alone (core)](2026/2026-12-18.md#sw6-l-h-hysteresis-from-the-drain-alone-core) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-18 | [SW5: a consumer that raises its own supply (core)](2026/2026-12-18.md#sw5-a-consumer-that-raises-its-own-supply-core) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-18 | [Topic 0.10 blind seasonal BAM line: brief, fit error, stop at the mapping](2026/2026-12-18.md#topic-010-blind-seasonal-bam-line-brief-fit-error-stop-at-the-mapping) (L3) | research-core | explicit_stream_and_area |

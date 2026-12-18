@@ -1,0 +1,40 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SW7_ZONAL_HYSTERESIS",
+  "claim_id": "C_SW7_ZONAL_HYSTERESIS",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "physics tests passed (existence boundary zeroes V*, concavity condition stricter than SW6 in 200 draws, small-cap width at order E*^2, ODE with steady and dithering turbulence)",
+      "value": 43,
+      "uncertainty": "rel 1e-9; error ratio 3.5-4.5",
+      "unit": "count"
+    },
+    {
+      "name": "band condition with zonal flow",
+      "value": "c tau E* > P_plus - P_hi, P_hi = upper root of G = inv_k E*; band P_plus < P0 < c tau E* + P_hi",
+      "uncertainty": "exact",
+      "unit": "expression"
+    },
+    {
+      "name": "SW4 example (tau 10, c 0.02, h 0.12, inv_k 0.05, K 1): band, Hurwitz margin at its middle, end states from turbulent and quiet starts",
+      "value": "7.171-7.301, -1.1e-3, quiet and quiet",
+      "uncertainty": "ODE rtol 1e-9",
+      "unit": "mixed"
+    },
+    {
+      "name": "AI grid (54 sets): sets with a band and a steady turbulent state, all showing start-dependent end states",
+      "value": "5 of 5",
+      "uncertainty": "ODE rtol 1e-9",
+      "unit": "count"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_zonal_hysteresis.py",
+    "commit": "528c124ea"
+  },
+  "artifacts": [],
+  "date": "2026-12-18",
+  "note": "SW4 three-store model unchanged. The zonal flow caps the turbulence at E* = T*/(1 - T*/K), so the drain is fixed at c tau E*. A turbulent state survives past the exit iff c tau E* > P_plus - P_hi; by concavity this implies SW6's c tau |G'(P_plus)| > inv_k, so the flow makes hysteresis harder; small E* gives width E* (c tau - inv_k/|G'(P_plus)|). Existence is not enough: where the turbulent state dithers (negative Hurwitz margin), the cycle fell into the quiet state in every AI example, so there is no hysteresis; this is why SW4's example showed none. Hysteresis needs a steady turbulent state near the transition. Forms and constants AI choices; not UET-distinct; no data comparison. Claude Opus 5.5."
+}

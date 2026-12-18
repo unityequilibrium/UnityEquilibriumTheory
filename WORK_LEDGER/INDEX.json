@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 111,
-    "entries": 1493,
+    "entries": 1494,
     "by_stream": {
       "book-history": 94,
       "operations": 163,
-      "research": 1235,
+      "research": 1236,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -570,8 +570,8 @@
     },
     {
       "path": "2026/2026-12-18.md",
-      "sha256": "226be452a19689d2edf77522d652bf9f794bc90107302d7e9bc2372c801b60cd",
-      "entries": 3
+      "sha256": "e6e911c2bcd40bcb6526a05958d828b53800e2e8a219efb5fcf636c0b95ff5e1",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -30391,9 +30391,29 @@
       "source": "2026/2026-12-18.md",
       "anchor": "sw6-l-h-hysteresis-from-the-drain-alone-core",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "SW6: L-H hysteresis from the drain alone (core)",
-      "entry_sha256": "c750a0e10f8b01fa17eac8dff66cc36c43c59417ae0d982c638dac12fb327ce3",
+      "entry_sha256": "60d0521c0dcaaddc482c9ec27cd540c7aff2d4e031ac8781d45ac25eb4ad53ea",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#sw7-zonal-flow-and-l-h-hysteresis-core",
+      "source": "2026/2026-12-18.md",
+      "anchor": "sw7-zonal-flow-and-l-h-hysteresis-core",
+      "start_line": 33,
+      "end_line": 41,
+      "title": "SW7: zonal flow and L-H hysteresis (core)",
+      "entry_sha256": "07acecf3a614ba801185d374f8bef51b0e9ac7c3dbb77e75a40beb9c54190931",
       "stream": "research",
       "areas": [
         "research-core"

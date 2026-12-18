@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-18 SW7: zonal flow keeps hysteresis only with steady turbulence (C_SW7_ZONAL_HYSTERESIS, L1)
+- Owner chose "Zonal-flow check". The flow caps the turbulence at E*, so the drain is fixed at c tau E*; band iff c tau E* > P_plus - P_hi, stricter than SW6 (concavity).
+- Existence is not enough: in SW4's example the band 7.17-7.30 exists but the state dithers (margin -1.1e-3) and both starts end quiet. 5 of 5 AI grid sets with steady turbulence show hysteresis.
+- So dithering erases the memory; hysteresis needs a steady turbulent state near the transition. This explains SW4's "none found".
+- 43 physics tests; contract zonal_hysteresis_formal. Not UET-distinct.
+
 ## 2026-12-18 SW6: L-H hysteresis from the drain alone (C_SW6_LH_HYSTERESIS, L1)
 - Owner chose "Test L-H hysteresis". SW4 without zonal flow: turbulence drains the gradient below the shear-kill level and survives above the exit root P_plus.
 - Hysteresis iff c tau |G'(P_plus)| > inv_k; band [P_plus, P_up], P_up closed form. det = -(E/tau) H'(E), same rule as SW5: no added supply term needed.

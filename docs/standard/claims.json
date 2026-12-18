@@ -920,6 +920,15 @@
       "note": "Derivation and physics tests; nearest theory S-curve models of the L-H transition. Width depends on unmeasured constants; no comparison with ST40. Not UET-distinct. Claude Opus 5.5."
     },
     {
+      "claim_id": "C_SW7_ZONAL_HYSTERESIS",
+      "statement": "With a zonal flow that caps the turbulence at E*, the SW4 store law keeps L-H hysteresis only if c tau E* exceeds P_plus - P_hi (a condition stricter than SW6's) and the turbulent state is steady in that band; where it dithers, the swing falls into the quiet state and the hysteresis is lost.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW7_ZONAL_HYSTERESIS"
+      ],
+      "note": "Derivation, physics tests and ODE examples; explains SW4's missing hysteresis. Nearest theory Kim-Diamond L-I-H dithering and S-curve models. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
       "claim_id": "C_FLUID_FROM_ACTION",
       "statement": "At long wavelengths the parent action's matter sector is a fluid obeying Navier-Stokes with one extra body force from psi, f = (1/2) g_c <|chi|^2> grad psi = -(dp/dm^2) g_c grad psi, which for a dilute gas is -n grad m_eff (each particle pushed down the gradient of its own mass); for chi = nucleon it is at most 5.1e-12 of gravity, so laboratory flows are unchanged.",
       "level": "L1_CONSISTENT",
