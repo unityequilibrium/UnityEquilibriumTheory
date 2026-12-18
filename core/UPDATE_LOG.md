@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-18 T055 drafted: measured BAM lag against the two damping placements
+- Owner opened Thompson-Barnes 2014 and reported a heat-flux-versus-gradient lag panel (values unseen). Brief committed first (bed429cb8). Claude Opus 5.5.
+- T055 (CONSTRAINT, DRAFT): PASS if the lag is 3.7-6.9 d (store law), FAIL if 8.5-17.7 d (field placement), reading uncertainty at most 1 d. Data stub BAM_TB2014_LAG is PENDING until approval.
+- Waiting for the author's approval; then the owner reads the lag and the script runs once.
+
 ## 2026-12-18 SW8: the gradient-to-storm lag tells where the damping sits (L1)
 - Owner chose "Derive the lag". uet_damping_split_lag.py; noise-driven linear pair, Lyapunov covariance and expm lags. Claude Opus 5.5.
 - Same BAM frequency (0.05 per day^2) and decay (0.25 per day): damping on the gradient (Thompson-Barnes) gives a lag of 11.7 d, damping on the storms with tau_b 40 d (store law) gives 5.8 d; ranges 8.5-17.7 versus 3.7-6.9 d over the AI's noise and constants.

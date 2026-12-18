@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1239. Counts describe records, not accomplishments.
+Indexed entries: 1240. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-18 | [T055 drafted: measured BAM lag versus damping placement (core)](2026/2026-12-18.md#t055-drafted-measured-bam-lag-versus-damping-placement-core) (L83) | research-core | explicit_stream_and_area |
 | 2026-12-18 | [SW8: gradient-to-storm lag for two damping placements (core, L1)](2026/2026-12-18.md#sw8-gradient-to-storm-lag-for-two-damping-placements-core-l1) (L73) | research-core | explicit_stream_and_area |
 | 2026-12-18 | [Blind-target search and core notes (topic 0.10, core; no card)](2026/2026-12-18.md#blind-target-search-and-core-notes-topic-010-core-no-card) (L53) | research-core | explicit_stream_and_area |
 | 2026-12-18 | [Field map: L-H hysteresis versus dithering (core, no card)](2026/2026-12-18.md#field-map-l-h-hysteresis-versus-dithering-core-no-card) (L43) | research-core | explicit_stream_and_area |

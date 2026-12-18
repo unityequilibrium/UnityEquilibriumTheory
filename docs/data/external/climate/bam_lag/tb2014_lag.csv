@@ -1,0 +1,3 @@
+quantity,value,unit,source,note
+lag_gradient_to_heat_flux,PENDING,day,"Thompson and Barnes 2014 (Science 343, 641), lag panel pairing eddy heat flux with the temperature gradient","to be read by the owner after T055 is approved; positive when the heat flux peaks after the gradient (definition in PROPOSAL_SW8_BAM_LAG_2026-12-18.md)"
+lag_read_uncertainty,PENDING,day,"same panel","half the smallest readable step on the lag axis"

@@ -708,6 +708,18 @@
       "license": "numerical facts transcribed from article text; no figures or text redistributed",
       "visibility": "PUBLIC",
       "note": "TB and Moon values read in Moon et al. 2021 full text on 2026-12-16. Held-Suarez constants (315 K, 60 K, 10 K, 200 K, 40 d above sigma = 0.7, kappa 2/7, g 9.80, R 287.04) checked on 2026-12-16 against the benchmark as reproduced by Heng, Menou and Phillipps 2011 (arXiv 1010.1257, eqs. 14-16, Table 1); the 1994 paper itself was not opened. Transcribed by Claude Opus 5.5."
+    },
+    {
+      "data_id": "BAM_TB2014_LAG",
+      "description": "Lag from the temperature-gradient peak to the eddy heat-flux peak in the Southern Hemisphere baroclinic annular mode, read from a lag panel of Thompson and Barnes 2014",
+      "source": "D. W. J. Thompson and E. A. Barnes, Science 343, 641 (2014)",
+      "doi_or_url": "https://doi.org/10.1126/science.1247660",
+      "retrieved": "2026-12-18",
+      "path": "docs/data/external/climate/bam_lag/tb2014_lag.csv",
+      "sha256": "4b9d65c2b88c1d2165955a4c94897b46a107a1a9c56d366a23e209b5e757f5cb",
+      "license": "numerical facts read from a published figure by the owner; no figure or text redistributed",
+      "visibility": "PUBLIC",
+      "note": "Intake stub created 2026-12-18 before T055 approval: the owner has seen only the panel's quantities (heat flux versus gradient), not the lag values. The value rows are PENDING; after approval the owner reads them, the file is filled and this sha256 is updated in the same commit as the run. Prepared by Claude Opus 5.5."
     }
   ]
 }

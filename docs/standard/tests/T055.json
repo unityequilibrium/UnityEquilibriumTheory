@@ -1,0 +1,44 @@
+{
+  "schema": "uet-test-card-v2",
+  "test_id": "T055",
+  "status": "DRAFT",
+  "claim_id": "C_SW8_DAMPING_SPLIT_LAG",
+  "theory_card": {
+    "card_id": "UET_PARENT",
+    "version": 1
+  },
+  "hypothesis": "The fast part of the BAM damping is the storms' own self-limit, with radiation alone restoring the gradient (store law), so the lag from the temperature-gradient peak to the eddy heat-flux peak lies in 3.7-6.9 days; with all damping on the gradient (Thompson and Barnes 2014 placement) it would lie in 8.5-17.7 days.",
+  "observable": {
+    "quantity": "lag from the gradient peak to the eddy heat-flux peak, positive when the flux comes later",
+    "unit": "day",
+    "domain": "Southern Hemisphere baroclinic annular mode, as in the Thompson and Barnes 2014 lag panel"
+  },
+  "test_kind": "CONSTRAINT",
+  "data_sources": [
+    {
+      "data_id": "BAM_OSCILLATOR_CONSTANTS",
+      "role": "CALIBRATION",
+      "exposure": "SEEN_FULL"
+    },
+    {
+      "data_id": "BAM_TB2014_LAG",
+      "role": "COMPARISON",
+      "exposure": "SEEN_SUMMARY"
+    }
+  ],
+  "prediction_method": {
+    "script": "core/03_lanes/persistence/t055_bam_lag.py",
+    "description": "Noise-driven linear two-store pair (SW8) with alpha mu and r from BAM_OSCILLATOR_CONSTANTS and tau_b = 40 d; lag of peak corr(gradient(t), flux(t+tau)) for both placements; ranges over noise on the gradient 0-1, decay 0.15-0.35 per day, tau_b 20-80 d (brief). The owner reads the measured lag and its reading uncertainty from the paper after approval."
+  },
+  "free_parameters": [],
+  "fixed_parameters": [
+    "store-law range 3.7-6.9 d and field range 8.5-17.7 d (SW8, brief)",
+    "noise on the heat flux, linear pair (AI choices)",
+    "tau_b = Held-Suarez tau_a 40 d (as in T054)",
+    "lag definition: gradient peak to heat-flux peak, positive when the flux is later"
+  ],
+  "pass_criterion": "PASS if the measured lag is in 3.7-6.9 days and its reading uncertainty is at most 1 day.",
+  "fail_criterion": "FAILED if the measured lag is in 8.5-17.7 days with reading uncertainty at most 1 day; INCONCLUSIVE if the lag is in 6.9-8.5 days or outside both ranges, if the reading uncertainty exceeds 1 day, or if the panel pairs kinetic energy rather than heat flux with the gradient.",
+  "drafted_by": "claude",
+  "note": "Drafted by Claude Opus 5.5 after the owner said 'I'll open TB 2014' and reported only the panel's quantities ('Heat flux vs gradient'); the lag values are unseen. Brief core/03_lanes/persistence/PROPOSAL_SW8_BAM_LAG_2026-12-18.md committed before the paper was opened. Not blind: the paper exists. B1 risk: if Thompson and Barnes already compare this lag with their placement, a FAIL confirms the field's placement. The lag was not used in fitting alpha mu or r (to be confirmed from the paper)."
+}
