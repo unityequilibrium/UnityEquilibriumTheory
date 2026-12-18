@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1237. Counts describe records, not accomplishments.
+Indexed entries: 1238. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-18 | [Blind-target search and core notes (topic 0.10, core; no card)](2026/2026-12-18.md#blind-target-search-and-core-notes-topic-010-core-no-card) (L53) | research-core | explicit_stream_and_area |
 | 2026-12-18 | [Field map: L-H hysteresis versus dithering (core, no card)](2026/2026-12-18.md#field-map-l-h-hysteresis-versus-dithering-core-no-card) (L43) | research-core | explicit_stream_and_area |
 | 2026-12-18 | [SW7: zonal flow and L-H hysteresis (core)](2026/2026-12-18.md#sw7-zonal-flow-and-l-h-hysteresis-core) (L33) | research-core | explicit_stream_and_area |
 | 2026-12-18 | [SW6: L-H hysteresis from the drain alone (core)](2026/2026-12-18.md#sw6-l-h-hysteresis-from-the-drain-alone-core) (L23) | research-core | explicit_stream_and_area |

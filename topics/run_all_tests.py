@@ -433,6 +433,7 @@ def _pytest_suite(suite_id: str, paths: list[str], topic: str | None = None,
 # With pytest-xdist every worker is its own process. If each one also lets
 # OpenBLAS start a thread per CPU, a 4-CPU runner carries 16 busy threads and
 # the parallel run is slower than one process. One BLAS thread per worker.
+CORE_TEST_TIMEOUT_S = 900
 SINGLE_THREAD_BLAS = {"OPENBLAS_NUM_THREADS": "1", "OMP_NUM_THREADS": "1", "MKL_NUM_THREADS": "1"}
 
 
@@ -447,8 +448,13 @@ def all_suites(root: Path = REPO_ROOT) -> tuple[list[Suite], list[dict[str, Any]
     if core_tests:
         core_paths = ["core/05_tests"]
         # About 6,600 tests: run them on every CPU (pytest-xdist) so one slow
-        # runner cannot push the suite past the job limit.
-        suites.append(_pytest_suite("core-tests", core_paths, extra_args=("-n", "auto"),
+        # runner cannot push the suite past the job limit. A per-test limit
+        # (pytest-timeout, thread method) makes a hang fail with its test name and
+        # stack instead of the job being killed silently (exit 143 on CI, 2026-12-18).
+        # The slowest local test takes about 175 s; 900 s leaves room for a slow runner.
+        suites.append(_pytest_suite("core-tests", core_paths,
+                                    extra_args=("--timeout", str(CORE_TEST_TIMEOUT_S), "--timeout-method", "thread",
+                                                "-n", "auto"),
                                     env=SINGLE_THREAD_BLAS))
     else:
         missing.append("core/05_tests: no pytest-compatible test modules found")

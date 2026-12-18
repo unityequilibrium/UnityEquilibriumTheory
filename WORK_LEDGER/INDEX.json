@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 111,
-    "entries": 1495,
+    "entries": 1497,
     "by_stream": {
       "book-history": 94,
-      "operations": 163,
-      "research": 1237,
+      "operations": 164,
+      "research": 1238,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -570,8 +570,8 @@
     },
     {
       "path": "2026/2026-12-18.md",
-      "sha256": "52dc44a9772406d426bcea67b89d9fe869db2e83acff090ad0182cc39b0ee52e",
-      "entries": 5
+      "sha256": "38d3f9dd283e4283715997214bb122d2752823b0544c471c3c8cbfda09c73d73",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -30431,15 +30431,55 @@
       "source": "2026/2026-12-18.md",
       "anchor": "field-map-l-h-hysteresis-versus-dithering-core-no-card",
       "start_line": 43,
-      "end_line": 51,
+      "end_line": 52,
       "title": "Field map: L-H hysteresis versus dithering (core, no card)",
-      "entry_sha256": "65609449ac03db6ba11f64399e8a199293d1f95ea4e828c702f0f132a95de26e",
+      "entry_sha256": "640a032c4c7856593d53b9e8081820f63980a02d2cdc018585dc341376ebd7f1",
       "stream": "research",
       "areas": [
         "research-core"
       ],
       "related_streams": [
         "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#blind-target-search-and-core-notes-topic-010-core-no-card",
+      "source": "2026/2026-12-18.md",
+      "anchor": "blind-target-search-and-core-notes-topic-010-core-no-card",
+      "start_line": 53,
+      "end_line": 62,
+      "title": "Blind-target search and core notes (topic 0.10, core; no card)",
+      "entry_sha256": "13e4ea7cfd4c072c6df7966e0c45776493184946b3246eb021220f7ca23429b9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#per-test-time-limit-for-core-tests-owner-chose-add-time-limit",
+      "source": "2026/2026-12-18.md",
+      "anchor": "per-test-time-limit-for-core-tests-owner-chose-add-time-limit",
+      "start_line": 63,
+      "end_line": 71,
+      "title": "Per-test time limit for core-tests (owner chose \"Add time limit\")",
+      "entry_sha256": "8281b638a42f040463ef1ba5633b0b9dc3124bf2cfde5dcd803975324142c940",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],
