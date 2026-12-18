@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 110,
-    "entries": 1490,
+    "sources": 111,
+    "entries": 1492,
     "by_stream": {
       "book-history": 94,
       "operations": 163,
-      "research": 1232,
+      "research": 1234,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -566,6 +566,11 @@
     {
       "path": "2026/2026-12-17.md",
       "sha256": "4041d981573e1bdeb3f9161bc2f742ab18ffa32d31d768df4f3f39e307df9454",
+      "entries": 2
+    },
+    {
+      "path": "2026/2026-12-18.md",
+      "sha256": "c8565c1e386cc523644775978cf9731614deaa643249d3cf8bf00a7b1febb5c7",
       "entries": 2
     },
     {
@@ -30339,6 +30344,46 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-17",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#topic-010-blind-seasonal-bam-line-brief-fit-error-stop-at-the-mapping",
+      "source": "2026/2026-12-18.md",
+      "anchor": "topic-010-blind-seasonal-bam-line-brief-fit-error-stop-at-the-mapping",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Topic 0.10 blind seasonal BAM line: brief, fit error, stop at the mapping",
+      "entry_sha256": "eec640e41ea9859ab8d9e649fffa18ac9c72377ea74797b19a359a2d5f7a43b7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#sw5-a-consumer-that-raises-its-own-supply-core",
+      "source": "2026/2026-12-18.md",
+      "anchor": "sw5-a-consumer-that-raises-its-own-supply-core",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "SW5: a consumer that raises its own supply (core)",
+      "entry_sha256": "c946be47cc20a72e432576d9b3c80d0114cb3daeea8ebb4f7ef7ace6e607e62b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
       "legacy_root_path": false
     },
     {

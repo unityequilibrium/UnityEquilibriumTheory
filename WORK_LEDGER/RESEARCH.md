@@ -6,10 +6,12 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1232. Counts describe records, not accomplishments.
+Indexed entries: 1234. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-18 | [SW5: a consumer that raises its own supply (core)](2026/2026-12-18.md#sw5-a-consumer-that-raises-its-own-supply-core) (L13) | research-core | explicit_stream_and_area |
+| 2026-12-18 | [Topic 0.10 blind seasonal BAM line: brief, fit error, stop at the mapping](2026/2026-12-18.md#topic-010-blind-seasonal-bam-line-brief-fit-error-stop-at-the-mapping) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-17 | [SW1 to SW4: one store law gives swing, self-sustained cycle and exit (core)](2026/2026-12-17.md#sw1-to-sw4-one-store-law-gives-swing-self-sustained-cycle-and-exit-core) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-17 | [Mars BAM field map: forcing-only frequency does not carry over (no card)](2026/2026-12-17.md#mars-bam-field-map-forcing-only-frequency-does-not-carry-over-no-card) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-16 | [Topic 0.10 RC3 to RC5, the sigma_E estimate and T054 (BAM natural frequency from forcing)](2026/2026-12-16.md#topic-010-rc3-to-rc5-the-sigma_e-estimate-and-t054-bam-natural-frequency-from-forcing) (L154) | research-core | explicit_stream_and_area |

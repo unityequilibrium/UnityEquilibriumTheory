@@ -2,6 +2,12 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-18 SW5: a consumer that raises its own supply (C_SW5_SELF_SUPPLY, L1)
+- Owner chose "Derive in core" after the blind seasonal BAM line stopped (summer storms partly make their own gradient; Hadas 2026). Supply term (P0 + a s(E) - P)/tau with capped s(E).
+- det = -g E H'(E), trace < 0: no cycles. More storms at the same forcing; AI example keeps 0.25, 0.29, 0.40 of the storms when forcing excess drops fourfold (help 0, 0.5, 0.9 of A_c).
+- Slower swing at a given storm level. For a > A_c = inv_k/g + c tau: subcritical onset, hysteresis, storms kept below threshold (fold 0.13 vs Pc 1).
+- 130 physics tests; contract self_supply_formal. Not UET-distinct; no data comparison.
+
 ## 2026-12-17 SW4: the exit term is a growth that peaks in the resource (C_SW4_EXIT_TERM, L1)
 - Owner chose "Test the exit term". G(P) = g (P - P_c) - h P^2 (Kim-Diamond mean-shear form; substrate inhibition). SW1 already allowed any G.
 - Quiet state E = V = 0 has eigenvalues -1/tau, G(P0), -gamma: H-mode is stable exactly when G(P0) < 0. Window = [Hopf entry, G(P0) = 0 exit]; AI example 1.65 to 7.17.
