@@ -1,5 +1,11 @@
 # Topic 0.10 update log
 
+## 2026-12-18 - Blind seasonal BAM line stops at the mapping: summer supply is partly storm-made
+
+- No eddy-free seasonal state with a mixed layer found. Hadas 2026 (arXiv 2607.02213): the insolation framework predicts a large summer drop, but SH storm activity falls only about 40 percent; storm-cloud-ocean feedback keeps the summer SST gradient (CESM2 aquaplanet, 30 m slab). Claude Opus 5.5.
+- A forcing-only seasonal sigma_E would be the field's naive framework, which is already known to overstate seasonality. No card for target (a); cause = mapping. BAM frequency data stay unseen.
+- Open core question: a consumer that raises its own supply (storms making their own gradient), in the store law.
+
 ## 2026-12-18 - Hill et al. Figure 3 read: solstice RCE is steep in winter, flat in summer
 
 - Pixel read of the numerical RCE curve (sin-latitude axis, about 10 percent slope error): 40-50 S winter 118 K/rad, 40-50 N summer about 0 (LH88 fit: 48 and 8). Claude Opus 5.5.

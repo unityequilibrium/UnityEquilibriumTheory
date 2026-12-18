@@ -138,6 +138,27 @@ axis), 25 K = 39.7 px. Reading error about 1 px (0.6 K) per point; slope uncerta
   eddy-free seasonal state with a mixed-layer ocean is the next thing to look for; choosing a depth myself
   would be AI_GUESS.
 
+**Mixed-layer search (2026-12-18, owner: "Find mixed-layer state").** Two searches. No paper gives an
+eddy-free seasonal midlatitude state with a mixed-layer ocean. The closest source changes the question:
+Hadas 2026 (arXiv 2607.02213, "Midlatitude cloud radiative effects reinforce storm tracks on seasonal
+timescales") states that the field's insolation-gradient framework predicts a large summer drop in storm
+activity because the insolation gradient nearly vanishes in summer, yet Southern Hemisphere storm activity
+falls only about 40 percent from its maximum. In CESM2 aquaplanets with a 30 m slab ocean, the summer
+gradient is held up by a storm-cloud-ocean feedback: storm-track clouds reflect sunlight, cool the high
+latitudes and keep the sea-surface temperature gradient that feeds the storms.
+- **What this means for the card (AI interpretation):** in summer the resource level is not set by forcing
+  alone; part of it is made by the storms themselves (through clouds and the ocean). The forcing-only
+  premise of omega0^2 = sigma_E/tau_b, which worked for the annual mean (T054), has no clean seasonal
+  version: a forcing-only seasonal sigma_E (even with heat storage) is the field's naive insolation
+  framework, which the field already knows overstates the summer drop. A card built on it would test a
+  known failure, not UET.
+- Disclosure: the 40 percent figure is an observed storm-amplitude number (ERA5 SLP variance), not the BAM
+  frequency, so the frequency data stay unseen.
+- **Decision (AI, autonomous mode; owner may overrule):** no BLIND_PREDICTION card for target (a) as
+  designed. The line stops at the mapping (STANDARD 16.3: cause = mapping). What survives: the fit-error
+  script and the finding that the seasonal resource is partly storm-made, which is a store-law question for
+  core (a consumer that raises its own supply), not a topic card.
+
 **Next steps before any card:** (1) check the Thompson and Barnes 2014 text for seasonal numbers; (2) find a
 field source for a seasonal radiative-equilibrium profile; (3) estimate the per-season fit error from the
 method; (4) compute and commit the forecast; (5) card, author approval, download request.
