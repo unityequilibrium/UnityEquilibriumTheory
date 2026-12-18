@@ -25,10 +25,8 @@ _spec.loader.exec_module(m)
 def test_fit_recovers_alpha_mu_from_exact_acf(seed):
     rng = np.random.default_rng(seed)
     b = rng.uniform(0.05, 0.3)
-    w0sq = rng.uniform(0.03, 0.2)
-    w = np.sqrt(w0sq - b * b) if w0sq > b * b else None
-    if w is None:
-        pytest.skip("overdamped draw")
+    w0sq = b * b + rng.uniform(0.01, 0.2)  # underdamped by construction (no skips: the CI runner counts a skip as incomplete)
+    w = np.sqrt(w0sq - b * b)
     L = np.arange(31)
     acf = m.model(L, b, w)
     assert abs(m.fit_alpha_mu(acf) - w0sq) < 1e-8 * w0sq

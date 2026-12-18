@@ -124,7 +124,7 @@
       "path": "core/05_tests/physics/test_bam_seasonal_fit_error.py",
       "kind": "working_file",
       "role": "code",
-      "sha256": "1451faeaba1dbb3fd00ac0ba7764ef6fcf66cd51a2ce027de0a2d3a735eeb55a",
+      "sha256": "df35ac0ce2943ae6852d8ed215bc23f0c45a4f1d4cf51a45678e42ee63a0fae4",
       "availability": "REQUIRED"
     }
   ],
