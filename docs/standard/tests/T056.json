@@ -1,0 +1,44 @@
+{
+  "schema": "uet-test-card-v2",
+  "test_id": "T056",
+  "status": "DRAFT",
+  "claim_id": "C_SW8_DAMPING_SPLIT_LAG",
+  "theory_card": {
+    "card_id": "UET_PARENT",
+    "version": 1
+  },
+  "hypothesis": "The fast part of the BAM damping is the storms' own self-limit, with radiation alone restoring the gradient (store law), so in ERA5 the lag from the 850 hPa temperature-gradient index to the 850 hPa eddy heat-flux index lies in 3.7-6.9 days; with all damping on the gradient (Thompson and Barnes 2014 placement) it would lie in 8.5-17.7 days.",
+  "observable": {
+    "quantity": "lag tau maximising corr(gradient(t), heat flux(t+tau)), positive when the flux comes later",
+    "unit": "day",
+    "domain": "Southern Hemisphere, ERA5 850 hPa, 1979-2023; gradient 30-40 S minus 50-60 S, heat flux 40-60 S"
+  },
+  "test_kind": "CONSTRAINT",
+  "data_sources": [
+    {
+      "data_id": "BAM_OSCILLATOR_CONSTANTS",
+      "role": "CALIBRATION",
+      "exposure": "SEEN_FULL"
+    },
+    {
+      "data_id": "ERA5_BAM_850_REQUEST",
+      "role": "COMPARISON",
+      "exposure": "UNSEEN"
+    }
+  ],
+  "prediction_method": {
+    "script": "core/03_lanes/persistence/t056_era5_bam_lag.py",
+    "description": "Prediction from SW8 as in T055 (store law 5.8 d, range 3.7-6.9 d; field 11.7 d, range 8.5-17.7 d). Measurement: daily gradient and poleward eddy heat-flux indices from 6-hourly ERA5 at 850 hPa, 4-harmonic annual cycle and linear trend removed, lag of peak correlation in -30..30 d with parabola refinement, uncertainty from 1000 whole-year resamples (half-width of the 5-95 percent range). Method checked on 45 synthetic years of the SW8 pair: lags recovered within about 1 d (field) and 0.2 d (store law)."
+  },
+  "free_parameters": [],
+  "fixed_parameters": [
+    "latitude bands 30-40 S, 50-60 S (gradient) and 40-60 S (heat flux), 850 hPa, 2.5 deg, 1979-2023 (AI choices, fixed before download)",
+    "4-harmonic annual cycle and linear trend removed (AI choice)",
+    "lag search -30..30 d; year bootstrap 1000 resamples, seed 56",
+    "criteria identical to T055"
+  ],
+  "pass_criterion": "PASS if the lag is in 3.7-6.9 days, its year-bootstrap uncertainty is at most 1 day and the peak correlation is positive.",
+  "fail_criterion": "FAILED if the lag is in 8.5-17.7 days with uncertainty at most 1 day and positive peak correlation; INCONCLUSIVE if the lag is in 6.9-8.5 days or outside both ranges, if the uncertainty exceeds 1 day, or if the peak correlation is not positive.",
+  "drafted_by": "claude",
+  "note": "Drafted by Claude Opus 5.5 on the author's word 'ร่างการ์ด T056 ไว้ก่อนเลย' (2026-12-19), as the data route when the Thompson-Barnes 2014 figure is not read. No ERA5 data downloaded or seen; the request is fixed in ERA5_BAM_850_REQUEST. T055 stays open; if both run, both are reported. Not blind in the strict sense: reanalysis exists, but no one in this project has computed this lag. Daily means from 6-hourly fields miss part of the sub-6-hour eddies (Ma et al. 2017 note sub-2-day waves matter for momentum); an AI choice, recorded as a limitation."
+}

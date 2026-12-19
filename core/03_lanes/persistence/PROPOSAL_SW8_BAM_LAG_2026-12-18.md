@@ -49,3 +49,15 @@ lag itself was never used. The test is independent of the fit only if the lag wa
   store law says; still a constraint, not a blind prediction, because the paper exists.
 
 Approval: the author approves any card built from this brief in chat, before its run.
+
+## Addendum 2026-12-19: T056, the ERA5 route (written before any download)
+
+The owner had not read the figure and chose "เตรียมแผนดาวน์โหลด ERA5", then "ร่างการ์ด T056 ไว้ก่อนเลย".
+Same question, rival and criteria as above; the data source is ERA5 instead of the paper's figure.
+- B4 data shape: about 16,400 daily values of two indices (45 years), from 45 local NetCDF files (one per year) of
+  6-hourly fields (two variables each). Nothing has been downloaded or seen.
+- B3 discrimination forecast, from 45 synthetic years of the SW8 pair: field placement recovered at
+  11.3-12.6 d with uncertainty 0.8-0.9 d; store-law placement at 5.6-5.8 d with 0.2 d. Both resolvable.
+- Method fixed in t056_era5_bam_lag.py (bands, level, anomalies, lag search, year bootstrap).
+- Extra INCONCLUSIVE: peak correlation not positive.
+- AI choices: bands, level, grid, harmonics, daily means of 6-hourly fields.

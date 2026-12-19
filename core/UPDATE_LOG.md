@@ -2,6 +2,11 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-19 T056 drafted: the ERA5 route for the BAM lag
+- Owner chose the ERA5 plan and "ร่างการ์ด T056 ไว้ก่อนเลย". t056_era5_bam_lag.py fixes bands, level, anomalies, lag search and year bootstrap before any download. Claude Opus 5.5.
+- Same criteria as T055. On 45 synthetic years the method recovers 11.3-12.6 d (field) and 5.6-5.8 d (store law); both resolvable.
+- Contracts for T055 and T056 added (the T055 script had none). Waiting: approval, CDS account, download permission.
+
 ## 2026-12-18 T055 drafted: measured BAM lag against the two damping placements
 - Owner opened Thompson-Barnes 2014 and reported a heat-flux-versus-gradient lag panel (values unseen). Brief committed first (bed429cb8). Claude Opus 5.5.
 - T055 (CONSTRAINT, DRAFT): PASS if the lag is 3.7-6.9 d (store law), FAIL if 8.5-17.7 d (field placement), reading uncertainty at most 1 d. Data stub BAM_TB2014_LAG is PENDING until approval.

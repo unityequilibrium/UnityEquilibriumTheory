@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 111,
-    "entries": 1499,
+    "sources": 112,
+    "entries": 1500,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1240,
+      "research": 1241,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -572,6 +572,11 @@
       "path": "2026/2026-12-18.md",
       "sha256": "6b51eacf7f5f09a1ba6180182abda24376bd3aaf6158404ac5c98f3b8f3e2106",
       "entries": 9
+    },
+    {
+      "path": "2026/2026-12-19.md",
+      "sha256": "cb270da7c93d29afab9d29b40e046adf481591ddb91d694445d71237ad542d6c",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -30524,6 +30529,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-19.md#t056-drafted-era5-route-for-the-bam-gradient-to-heat-flux-lag-core",
+      "source": "2026/2026-12-19.md",
+      "anchor": "t056-drafted-era5-route-for-the-bam-gradient-to-heat-flux-lag-core",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "T056 drafted: ERA5 route for the BAM gradient-to-heat-flux lag (core)",
+      "entry_sha256": "a6b4d0d9a2589537204d98028d6cb52af781bff64e1f4b6c5524e09e2caafd69",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-19",
       "legacy_root_path": false
     },
     {
