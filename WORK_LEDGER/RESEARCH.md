@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1241. Counts describe records, not accomplishments.
+Indexed entries: 1242. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-20 | [T056 approved by the author before any ERA5 download (core)](2026/2026-12-20.md#t056-approved-by-the-author-before-any-era5-download-core) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-19 | [T056 drafted: ERA5 route for the BAM gradient-to-heat-flux lag (core)](2026/2026-12-19.md#t056-drafted-era5-route-for-the-bam-gradient-to-heat-flux-lag-core) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-18 | [T055 drafted: measured BAM lag versus damping placement (core)](2026/2026-12-18.md#t055-drafted-measured-bam-lag-versus-damping-placement-core) (L83) | research-core | explicit_stream_and_area |
 | 2026-12-18 | [SW8: gradient-to-storm lag for two damping placements (core, L1)](2026/2026-12-18.md#sw8-gradient-to-storm-lag-for-two-damping-placements-core-l1) (L73) | research-core | explicit_stream_and_area |

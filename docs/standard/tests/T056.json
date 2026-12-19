@@ -1,7 +1,7 @@
 {
   "schema": "uet-test-card-v2",
   "test_id": "T056",
-  "status": "DRAFT",
+  "status": "APPROVED",
   "claim_id": "C_SW8_DAMPING_SPLIT_LAG",
   "theory_card": {
     "card_id": "UET_PARENT",
@@ -40,5 +40,10 @@
   "pass_criterion": "PASS if the lag is in 3.7-6.9 days, its year-bootstrap uncertainty is at most 1 day and the peak correlation is positive.",
   "fail_criterion": "FAILED if the lag is in 8.5-17.7 days with uncertainty at most 1 day and positive peak correlation; INCONCLUSIVE if the lag is in 6.9-8.5 days or outside both ranges, if the uncertainty exceeds 1 day, or if the peak correlation is not positive.",
   "drafted_by": "claude",
-  "note": "Drafted by Claude Opus 5.5 on the author's word 'ร่างการ์ด T056 ไว้ก่อนเลย' (2026-12-19), as the data route when the Thompson-Barnes 2014 figure is not read. No ERA5 data downloaded or seen; the request is fixed in ERA5_BAM_850_REQUEST. T055 stays open; if both run, both are reported. Not blind in the strict sense: reanalysis exists, but no one in this project has computed this lag. Daily means from 6-hourly fields miss part of the sub-6-hour eddies (Ma et al. 2017 note sub-2-day waves matter for momentum); an AI choice, recorded as a limitation."
+  "note": "Drafted by Claude Opus 5.5 on the author's word 'ร่างการ์ด T056 ไว้ก่อนเลย' (2026-12-19), as the data route when the Thompson-Barnes 2014 figure is not read. No ERA5 data downloaded or seen; the request is fixed in ERA5_BAM_850_REQUEST. T055 stays open; if both run, both are reported. Not blind in the strict sense: reanalysis exists, but no one in this project has computed this lag. Daily means from 6-hourly fields miss part of the sub-6-hour eddies (Ma et al. 2017 note sub-2-day waves matter for momentum); an AI choice, recorded as a limitation. Approved by the author in chat ('อนุมัติ T056', 2026-12-20) before any ERA5 file was downloaded or read.",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-20",
+    "role": "AUTHOR"
+  }
 }

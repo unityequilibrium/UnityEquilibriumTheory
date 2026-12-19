@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 112,
-    "entries": 1500,
+    "sources": 113,
+    "entries": 1501,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1241,
+      "research": 1242,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -576,6 +576,11 @@
     {
       "path": "2026/2026-12-19.md",
       "sha256": "cb270da7c93d29afab9d29b40e046adf481591ddb91d694445d71237ad542d6c",
+      "entries": 1
+    },
+    {
+      "path": "2026/2026-12-20.md",
+      "sha256": "ef9186cecaea43a30e34734340ecd5551d1588c08131466610d9f69cb5d5eebc",
       "entries": 1
     },
     {
@@ -30549,6 +30554,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-19",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-20.md#t056-approved-by-the-author-before-any-era5-download-core",
+      "source": "2026/2026-12-20.md",
+      "anchor": "t056-approved-by-the-author-before-any-era5-download-core",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "T056 approved by the author before any ERA5 download (core)",
+      "entry_sha256": "697bd6d2481b2e1dc829f761491bbc1de0764518e1c967963226e2afe814da0e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-20",
       "legacy_root_path": false
     },
     {
