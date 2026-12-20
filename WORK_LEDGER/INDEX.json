@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 113,
-    "entries": 1501,
+    "entries": 1502,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1242,
+      "research": 1243,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -580,8 +580,8 @@
     },
     {
       "path": "2026/2026-12-20.md",
-      "sha256": "ef9186cecaea43a30e34734340ecd5551d1588c08131466610d9f69cb5d5eebc",
-      "entries": 1
+      "sha256": "9cdd99d2efc627a1809911e49bb36917cc3fe22d3094eeb11d54c62cc68b097b",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -30561,9 +30561,29 @@
       "source": "2026/2026-12-20.md",
       "anchor": "t056-approved-by-the-author-before-any-era5-download-core",
       "start_line": 3,
-      "end_line": 11,
+      "end_line": 12,
       "title": "T056 approved by the author before any ERA5 download (core)",
-      "entry_sha256": "697bd6d2481b2e1dc829f761491bbc1de0764518e1c967963226e2afe814da0e",
+      "entry_sha256": "7c53c5003fb4bcfdcba57c900b07bf7dfff4bbcda615d07c31ee9efbf3d3c91e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-20",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-20.md#t056-amendment-era5-requested-in-5-year-packages-core",
+      "source": "2026/2026-12-20.md",
+      "anchor": "t056-amendment-era5-requested-in-5-year-packages-core",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "T056 amendment: ERA5 requested in 5-year packages (core)",
+      "entry_sha256": "c4bea54f729dac27803431247bfcf7b01b021c543bd478efa8865304890da571",
       "stream": "research",
       "areas": [
         "research-core"

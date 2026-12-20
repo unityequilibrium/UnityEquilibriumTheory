@@ -72,3 +72,20 @@ def test_verdict_bands():
     assert t.verdict(7.5, 0.5, 0.3) == "INCONCLUSIVE"
     assert t.verdict(5.0, 1.5, 0.3) == "INCONCLUSIVE"
     assert t.verdict(5.0, 0.5, -0.1) == "INCONCLUSIVE"
+
+
+def test_multi_year_file_cut_equals_single_year_files():
+    # Amendment 2026-12-20: a 3-year file must give the same daily series as three 1-year files.
+    rng = np.random.default_rng(7)
+    times = np.arange(np.datetime64("1983-01-01T00"), np.datetime64("1986-01-01T00"), np.timedelta64(6, "h"))
+    g6, h6 = rng.normal(size=times.size), rng.normal(size=times.size)
+    joint = t.daily_by_year(g6, h6, times)
+    assert len(joint) == 3
+    for k, y in enumerate((1983, 1984, 1985)):
+        m = times.astype("datetime64[Y]") == np.datetime64(str(y), "Y")
+        (g1, h1, d1), = t.daily_by_year(g6[m], h6[m], times[m])
+        np.testing.assert_allclose(joint[k][0], g1, rtol=0, atol=1e-14)
+        np.testing.assert_allclose(joint[k][1], h1, rtol=0, atol=1e-14)
+        np.testing.assert_array_equal(joint[k][2], d1)
+        assert joint[k][0].size == (366 if y == 1984 else 365)
+        np.testing.assert_allclose(joint[k][0][0], g6[m][:4].mean(), rtol=1e-12)

@@ -17,7 +17,8 @@ Method (all AI choices, fixed before download):
   or the peak correlation is not positive.
 
 The script refuses to run unless docs/standard/tests/T056.json has status APPROVED, and it checks every raw
-file's sha256 against the list in the registered request file.
+file's sha256 against the list in the registered request file. Raw files may hold one or several years
+(amendment 2026-12-20); the loader cuts them into calendar years before the bootstrap.
 """
 
 from __future__ import annotations
@@ -131,7 +132,25 @@ def _raw_files():
     return out
 
 
-def _load_year(path):
+def daily_by_year(g6, h6, times):
+    """Daily means of the 6-hourly indices, cut into calendar years: [(g, h, day_of_year), ...].
+
+    Amendment 2026-12-20: CDS queue limits made one request per year take days, so later files hold
+    up to 5 years each. Cutting by calendar year here keeps the whole-year bootstrap unit unchanged.
+    """
+    days = np.asarray(times, dtype="datetime64[D]")
+    yrs = days.astype("datetime64[Y]")
+    out = []
+    for y in np.unique(yrs):
+        m = yrs == y
+        ud, inv = np.unique(days[m], return_inverse=True)
+        n = np.bincount(inv)
+        out.append((np.bincount(inv, g6[m]) / n, np.bincount(inv, h6[m]) / n,
+                    (ud - y.astype("datetime64[D]")).astype(int).astype(float)))
+    return out
+
+
+def _load_file(path):
     import xarray as xr  # local import: only the run needs it
 
     ds = xr.open_dataset(path)
@@ -139,19 +158,13 @@ def _load_year(path):
     T = ds["t"].squeeze().values
     v = ds["v"].squeeze().values
     times = ds["valid_time"].values if "valid_time" in ds else ds["time"].values
-    days = np.array(times, dtype="datetime64[D]")
-    ud, inv = np.unique(days, return_inverse=True)
-    g6, h6 = gradient_index(T, lat), heat_flux_index(v, T, lat)
-    g = np.bincount(inv, g6) / np.bincount(inv)
-    h = np.bincount(inv, h6) / np.bincount(inv)
-    doy = (ud - ud.astype("datetime64[Y]")).astype(int).astype(float)
-    return g, h, doy
+    return daily_by_year(gradient_index(T, lat), heat_flux_index(v, T, lat), times)
 
 
 def main():
     if json.loads(CARD.read_text(encoding="utf-8")).get("status") != "APPROVED":
         raise SystemExit("T056 is not approved; refusing to run")
-    years = [_load_year(p) for p in _raw_files()]
+    years = [y for p in _raw_files() for y in _load_file(p)]
     g_all = anomalies(np.concatenate([y[0] for y in years]), np.concatenate([y[2] for y in years]))
     h_all = anomalies(np.concatenate([y[1] for y in years]), np.concatenate([y[2] for y in years]))
     cuts = np.cumsum([len(y[0]) for y in years])[:-1]

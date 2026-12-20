@@ -61,3 +61,11 @@ Same question, rival and criteria as above; the data source is ERA5 instead of t
 - Method fixed in t056_era5_bam_lag.py (bands, level, anomalies, lag search, year bootstrap).
 - Extra INCONCLUSIVE: peak correlation not positive.
 - AI choices: bands, level, grid, harmonics, daily means of 6-hourly fields.
+
+## Amendment 2026-12-20: T056 request packaging (before any value is read)
+
+The CDS queue held each yearly request about 2 hours (1979-1982 arrived in 6.5 h; 41 years left would take 3-4 days).
+The owner chose "ขอทีละ 5 ปี". Years 1983-2023 are requested in packages of up to 5 years. Dataset, variables, level,
+times, area, grid and years are unchanged. The loader (`daily_by_year`) cuts each file into calendar years, so the
+whole-year bootstrap, the method and every criterion stay as approved. Only the file structure of 1979 was opened
+(variable names and sizes); no index or lag value has been computed. Recorded by Claude Opus 5.5.
