@@ -1720,3 +1720,9 @@ commit: d07d30813 (code) + this commit (records)
 ## 2026-12-13 Dark-matter note addendum 16: route B's mass shift at BBN is invisible for dark-matter psi
 - Field: 2402.08626 bounds dv/v at BBN to ~0.01 (PDG helium 2 sigma: -0.001 to 0.008), with Lambda_QCD ~ v^(2/9) as in NP1.
 - BG3 psi_pre/Mbar 0.055-0.0055 (1e-22 to 1e-18 eV) times the T051 cap gives dln s_BBN <= 4.9e-7 to 4.9e-8, at least 2000x inside. BBN sees route A only through xi_c. Not UET-distinct.
+
+## 2026-12-20 ST1: exact time step for the store law
+- Question: which step keeps stores non-negative, the shared total exact and death times right at any step size (owner: equations strong enough for efficient simulation).
+- Intake g F, burn b F^m (AI choice): u = F^(1-m) makes each member linear, so one step of any size is exact; m < 1 below F* = (b/g)^(1/(1-m)) empties at t_d = ln(u*/(u* - u0))/((1-m) g).
+- Sharing step exact (total and sign kept); Strang splitting second order (4 grids). Patankar step (field) removes dying members late: 134 % at dt 0.5, 0.38 % at 0.001.
+- C_ST1_STORE_STEP at L1; not UET-distinct (Bernoulli ODE, von Bertalanffy, Allee, MPRK). Commit 9e3629bd1 (code).

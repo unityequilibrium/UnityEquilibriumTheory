@@ -938,6 +938,15 @@
       "note": "Derived lags for the noise-driven linear pair; no data comparison yet. Noise placement and linearity are AI choices. Nearest theory Thompson-Barnes stochastic oscillator and Ornstein-Uhlenbeck lagged covariance. Not UET-distinct in method. Claude Opus 5.5."
     },
     {
+      "claim_id": "C_ST1_STORE_STEP",
+      "statement": "For the store law with intake proportional to the store and burn b F^m, the substitution u = F^(1-m) gives an exact step of any size: stores never go negative, a member below F* = (b/g)^(1/(1-m)) empties at t_d = ln(u*/(u* - u0))/((1-m) g) when m < 1, and exact sharing keeps the total; positivity-preserving Patankar steps remove such members late, at first order in the step.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_ST1_STORE_STEP"
+      ],
+      "note": "Derivation and physics tests; practical gain for simulations of the store law. Nearest theory Bernoulli ODE, von Bertalanffy growth, Allee threshold, MPRK. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
       "claim_id": "C_FLUID_FROM_ACTION",
       "statement": "At long wavelengths the parent action's matter sector is a fluid obeying Navier-Stokes with one extra body force from psi, f = (1/2) g_c <|chi|^2> grad psi = -(dp/dm^2) g_c grad psi, which for a dilute gas is -n grad m_eff (each particle pushed down the gradient of its own mass); for chi = nucleon it is at most 5.1e-12 of gravity, so laboratory flows are unchanged.",
       "level": "L1_CONSISTENT",

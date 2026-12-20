@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 113,
-    "entries": 1503,
+    "entries": 1504,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1244,
+      "research": 1245,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -580,8 +580,8 @@
     },
     {
       "path": "2026/2026-12-20.md",
-      "sha256": "820f94a08456b7a8762d937c46031977e1f784e362ecba460aa2aa79a70848f5",
-      "entries": 3
+      "sha256": "4a91ba081e210da2f33ec810624fb96ba99410b69cfc02ee2e0f45735aa72879",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -30601,9 +30601,29 @@
       "source": "2026/2026-12-20.md",
       "anchor": "t056-5-year-packages-refused-by-cds-back-to-one-request-per-year-core",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "T056: 5-year packages refused by CDS; back to one request per year (core)",
-      "entry_sha256": "595127b927351874a668fb2bc5e7979fea01709466682f1661e0183e234c3d4f",
+      "entry_sha256": "ec51f9a69c535a9ea70085858f8619905cdd385b2bbd7507ad65ceb799668fbf",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-20",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-20.md#st1-exact-time-step-for-the-store-law-core",
+      "source": "2026/2026-12-20.md",
+      "anchor": "st1-exact-time-step-for-the-store-law-core",
+      "start_line": 33,
+      "end_line": 41,
+      "title": "ST1: exact time step for the store law (core)",
+      "entry_sha256": "2d94a721bdd0292cc5b6a2913c9c90e123ba8fb129a1bf0bd48b86d6efdbcf25",
       "stream": "research",
       "areas": [
         "research-core"
