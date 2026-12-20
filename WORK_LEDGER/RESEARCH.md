@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1243. Counts describe records, not accomplishments.
+Indexed entries: 1244. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-20 | [T056: 5-year packages refused by CDS; back to one request per year (core)](2026/2026-12-20.md#t056-5-year-packages-refused-by-cds-back-to-one-request-per-year-core) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-20 | [T056 amendment: ERA5 requested in 5-year packages (core)](2026/2026-12-20.md#t056-amendment-era5-requested-in-5-year-packages-core) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-20 | [T056 approved by the author before any ERA5 download (core)](2026/2026-12-20.md#t056-approved-by-the-author-before-any-era5-download-core) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-19 | [T056 drafted: ERA5 route for the BAM gradient-to-heat-flux lag (core)](2026/2026-12-19.md#t056-drafted-era5-route-for-the-bam-gradient-to-heat-flux-lag-core) (L3) | research-core | explicit_stream_and_area |

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 113,
-    "entries": 1502,
+    "entries": 1503,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1243,
+      "research": 1244,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -580,8 +580,8 @@
     },
     {
       "path": "2026/2026-12-20.md",
-      "sha256": "9cdd99d2efc627a1809911e49bb36917cc3fe22d3094eeb11d54c62cc68b097b",
-      "entries": 2
+      "sha256": "820f94a08456b7a8762d937c46031977e1f784e362ecba460aa2aa79a70848f5",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -30581,9 +30581,29 @@
       "source": "2026/2026-12-20.md",
       "anchor": "t056-amendment-era5-requested-in-5-year-packages-core",
       "start_line": 13,
-      "end_line": 21,
+      "end_line": 22,
       "title": "T056 amendment: ERA5 requested in 5-year packages (core)",
-      "entry_sha256": "c4bea54f729dac27803431247bfcf7b01b021c543bd478efa8865304890da571",
+      "entry_sha256": "0204979d6b08e18c43a61aca127553189f3c9e53508a347f8e80842c18ad0c41",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-20",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-20.md#t056-5-year-packages-refused-by-cds-back-to-one-request-per-year-core",
+      "source": "2026/2026-12-20.md",
+      "anchor": "t056-5-year-packages-refused-by-cds-back-to-one-request-per-year-core",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "T056: 5-year packages refused by CDS; back to one request per year (core)",
+      "entry_sha256": "595127b927351874a668fb2bc5e7979fea01709466682f1661e0183e234c3d4f",
       "stream": "research",
       "areas": [
         "research-core"

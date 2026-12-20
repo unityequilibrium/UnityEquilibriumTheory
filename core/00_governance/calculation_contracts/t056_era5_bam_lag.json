@@ -221,7 +221,7 @@
       "path": "docs/data/external/climate/era5_bam/era5_bam_850_request.json",
       "kind": "working_file",
       "role": "input",
-      "sha256": "7ec81944799171a4e530648ce9570b97747b3d4f9fa34d090f94a6d9a9b10879",
+      "sha256": "0bed8eebe8564d73bf7beaab921a317313eeb383423e5e20dca06f338d777f3e",
       "availability": "REQUIRED"
     },
     {

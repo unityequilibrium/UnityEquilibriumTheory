@@ -69,3 +69,7 @@ The owner chose "ขอทีละ 5 ปี". Years 1983-2023 are requested in 
 times, area, grid and years are unchanged. The loader (`daily_by_year`) cuts each file into calendar years, so the
 whole-year bootstrap, the method and every criterion stay as approved. Only the file structure of 1979 was opened
 (variable names and sizes); no index or lag value has been computed. Recorded by Claude Opus 5.5.
+
+Outcome the same day: CDS refused 5-, 3- and 2-year packages ("cost limits exceeded: your request is too large").
+All years stay one request per year, as first fixed. The calendar-year loader is kept; for one-year files it gives the
+same series as before.
