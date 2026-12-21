@@ -1744,3 +1744,9 @@ commit: d07d30813 (code) + this commit (records)
 - Across species, no: wild mortality roughly follows burn per mass, fast trees die younger. Within one species under experiment (cold mice), yes.
 - The fed row is now conditional on h not depending on P/F; if h ~ P/F, life ~ F/P as on one budget. No candidate data set passed all four criteria.
 - Open: does burning wear out non-living fed systems too, or only living ones? Map: 03_lanes/persistence/LITERATURE_MAP_SEEN_AND_LASTING_2026-12-21.md
+
+## 2026-12-21 SR1: lives counted in rounds of the own store (statement 3 of UET_THEORY.md)
+- Question: the author's 'burns much, lives short' is relative to the own store; does burning wear out only living systems?
+- One round without intake at any pace; every further round is intake. Fed: T = 1/(h0 + a P/F), at most 1/a rounds; repair keeps up below the pace r/a.
+- Wear needs parts that last from round to round, not life: rechargeable cells wear by rounds, a flame does not.
+- C_STORE_ROUNDS at L1; known piece by piece, no data comparison. Commit 4e39ba423 (code).

@@ -1,0 +1,46 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SR1_STORE_ROUNDS",
+  "claim_id": "C_STORE_ROUNDS",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "physics tests passed (account of 60 random lives, one round at every pace, 7500 lives drawn one by one, registered mean life, slope and drawn share of wear, limits, clock plus use damage with uneven pace, repair limit, rest cannot be banked, published battery simulation between the limits)",
+      "value": 12,
+      "uncertainty": "rel 1e-9 where exact, 7 % where drawn; 8 of 8 deliberate errors caught after one test was added",
+      "unit": "count"
+    },
+    {
+      "name": "rounds of a life",
+      "value": "N = 1 - F_end/F0 + (net intake)/F0; N = 1 without intake at any pace",
+      "uncertainty": "exact",
+      "unit": "expression"
+    },
+    {
+      "name": "fed system with wear a per round and outside danger h0 at pace u = P/F",
+      "value": "T = 1/(h0 + a u), N = u/(h0 + a u) < 1/a",
+      "uncertainty": "exact for constant rates",
+      "unit": "expression"
+    },
+    {
+      "name": "pace below which repair r keeps up",
+      "value": "u* = r/a",
+      "uncertainty": "exact for constant repair",
+      "unit": "expression"
+    },
+    {
+      "name": "share of wear in the published battery simulation (2408.02139 Table 5: NMC111, NMC622-25C, NMC622-45C)",
+      "value": "0.71, 0.41, 0.09",
+      "uncertainty": "two points for two values per cell: checks only that the share lies between 0 and 1",
+      "unit": "share"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_store_rounds.py",
+    "commit": "4e39ba423"
+  },
+  "artifacts": [],
+  "date": "2026-12-21",
+  "note": "The author fixed in chat 2026-12-21 that 'burns much, lives short' is relative to the system's own store. Rounds = energy burnt over the life / own store. Rounds beyond the first are intake. Burning shortens a fed life only if parts that last from round to round carry unrepaired damage; a flame has none. Rechargeable cells are fed, not alive, and wear by rounds plus by the clock, so living cells are not needed for the form; this does not contradict cell damage as the cause in animals. Field: Miner's rule and endurance limit, calendar plus cycle ageing, rate of living, competing risks. What sets a, r, h0 is not said; mice made to burn more in the cold lived as long, so not every burn wears alike. The battery table is a simulation, not a measurement. Mapping to real systems is AI. Nobody found who counts living and non-living lives in rounds of the own store, after a short search. Not UET-distinct as mathematics. Claude Opus 5.5."
+}

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 114,
-    "entries": 1511,
+    "entries": 1512,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1252,
+      "research": 1253,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -585,8 +585,8 @@
     },
     {
       "path": "2026/2026-12-21.md",
-      "sha256": "14ed930f1c12e23ea55a68b11b9df6c453a33b89b7d266a262fcd432a8d05883",
-      "entries": 7
+      "sha256": "dd88c29345ccc67978a0a0ef521da6fd46ce276bfac5a012566b49207c7f5712",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -30766,9 +30766,29 @@
       "source": "2026/2026-12-21.md",
       "anchor": "real-cases-against-the-fed-row-of-section-4-corrected-no-card-drafted-core",
       "start_line": 63,
-      "end_line": 71,
+      "end_line": 72,
       "title": "Real cases against the fed row of section 4: corrected, no card drafted (core)",
-      "entry_sha256": "0c336602385e05e9a427f8fd0f89dcd7d210683d1d7019e8a89898949e37937e",
+      "entry_sha256": "e7cd09b9a4aff5e98a5cbf46179d03335e07429ac72eebab90a22a3a7ef5604c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-21",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-21.md#sr1-lives-counted-in-rounds-of-the-own-store-wear-needs-lasting-parts-not-life-core",
+      "source": "2026/2026-12-21.md",
+      "anchor": "sr1-lives-counted-in-rounds-of-the-own-store-wear-needs-lasting-parts-not-life-core",
+      "start_line": 73,
+      "end_line": 81,
+      "title": "SR1: lives counted in rounds of the own store; wear needs lasting parts, not life (core)",
+      "entry_sha256": "761ebb98a9e2ac5b3b078a9a5c595573036ecd289005d1470834d198d296be55",
       "stream": "research",
       "areas": [
         "research-core"
