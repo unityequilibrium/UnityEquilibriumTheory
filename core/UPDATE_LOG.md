@@ -1732,3 +1732,9 @@ commit: d07d30813 (code) + this commit (records)
 - The threshold must hold for every part, not only the whole; a starving part has at most t_A = F_A/(P_A - S_A - K_in(A)) left, even while the total grows.
 - Without an obstacle: a path clogs after a push past its threshold; members hold back; old news breaks a row when slope x age > 1/2 (one store alone: pi/2).
 - C_JAM_PART_THRESHOLD at L1; every piece known (Gale, Helbing, Newell, El Kaissi); not UET-distinct, no data. Commit a8066686f (code).
+
+## 2026-12-21 VL1: does what we see still mislead when a system is fed? (section 4 of UET_THEORY.md)
+- Question: join persistence selection (Lenton 2021) and detection bias (Kipping 2025, one energy budget per system).
+- Fed systems on shared food: present ~ 1/P and seen ~ P^(kappa-1) as on one budget, but life 1/h does not know the burn.
+- The seen lean to the short-lived iff burn falls with life faster than T^(-1/kappa); remains (kappa 1) are level on one budget, a full count keeps the order.
+- C_SEEN_AND_LASTING at L1; elementary steps, nobody found who states the fed case (short search); no data. Commit 375ab2aa7 (code).

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 114,
-    "entries": 1508,
+    "entries": 1509,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1249,
+      "research": 1250,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -585,8 +585,8 @@
     },
     {
       "path": "2026/2026-12-21.md",
-      "sha256": "9c75516f65f3391ff8cfa367a5ea3d40d7a0d890203dad3b8b336d2b9ac4bbc9",
-      "entries": 4
+      "sha256": "6e723c7f6c40803376619c0011a244607c71efce3f507beb1e75a20209c5432b",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -30706,9 +30706,29 @@
       "source": "2026/2026-12-21.md",
       "anchor": "rivals-read-further-the-joining-point-of-the-theory-is-already-in-kipping-2025-core",
       "start_line": 33,
-      "end_line": 41,
+      "end_line": 42,
       "title": "Rivals read further; the joining point of the theory is already in Kipping 2025 (core)",
-      "entry_sha256": "a711a96b27bd9c262064078988b05c5e69ba12c9ae37b276288537396db907dd",
+      "entry_sha256": "179960948210c06876dcc6f8ae1565d35f281dac3b6dadb9164384a79ce9e6bc",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-21",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-21.md#vl1-joining-persistence-selection-and-detection-bias-what-sight-says-about-fed-systems-core",
+      "source": "2026/2026-12-21.md",
+      "anchor": "vl1-joining-persistence-selection-and-detection-bias-what-sight-says-about-fed-systems-core",
+      "start_line": 43,
+      "end_line": 51,
+      "title": "VL1: joining persistence selection and detection bias; what sight says about fed systems (core)",
+      "entry_sha256": "818ea9674cbb87193d25fa8595638a164a74128fcd83ece0f3608f95b1bbab73",
       "stream": "research",
       "areas": [
         "research-core"

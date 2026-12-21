@@ -1,0 +1,46 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_VL1_SEEN_AND_LASTING",
+  "claim_id": "C_SEEN_AND_LASTING",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "physics tests passed (life and mean store vs integrals at 40 random points, energy balance of a steady population, one-budget limit vs C_L3_OBSERVED_SELECTION and Kipping 2025 eq. 4, slope of life with burn, turning point, simulated sky with births, deaths and places drawn, reading back, remains by simulation)",
+      "value": 8,
+      "uncertainty": "rel 1e-7 or better where exact, 5 to 10 % where drawn; 8 of 8 deliberate errors caught",
+      "unit": "count"
+    },
+    {
+      "name": "turning point: the seen lean to the short-lived if and only if P falls with life T faster than T^(-1/kappa)",
+      "value": "m > 1/kappa",
+      "uncertainty": "exact for power laws, equal births and light share",
+      "unit": "expression"
+    },
+    {
+      "name": "same energy supply, burning 100 times more, one budget: present, seen by light in space, life",
+      "value": "1/100, 10, 1/100",
+      "uncertainty": "exact",
+      "unit": "ratio"
+    },
+    {
+      "name": "the same for fed systems limited by food with small losses to hits: present, seen, life",
+      "value": "1/100, 10, 1",
+      "uncertainty": "limit h F << P",
+      "unit": "ratio"
+    },
+    {
+      "name": "the same for fed systems limited by births: present, seen, life",
+      "value": "1, 1000, 1",
+      "uncertainty": "exact",
+      "unit": "ratio"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_seen_and_lasting.py",
+    "commit": "375ab2aa7"
+  },
+  "artifacts": [],
+  "date": "2026-12-21",
+  "note": "Joins persistence selection (Lenton et al. 2021; Wong et al. 2023) with detection bias (Kipping 2025), at the owner's request. Kipping gives each system one budget; here the store law adds intake and outside hits. Seen weight (eps P)^kappa: kappa = 3/2 light in space, 1 light in a thin disc or remains left in proportion to energy burnt and decaying at one rate, 0 full count. For fed systems the numbers mislead as on one budget when food limits them, but brightness stops telling life. Even a full count needs birth rates before 'seen more' can mean 'lasted longer' (Little's law). The two errors can cancel by chance. Each step is elementary; nobody found who does the fed case or states m > 1/kappa, after one day and a few queries, which is not proof of novelty. Birth rates that depend on burn, changing burn, light delay and measured kappa of real channels are outside. No data comparison. Not UET-distinct as mathematics. Claude Opus 5.5."
+}

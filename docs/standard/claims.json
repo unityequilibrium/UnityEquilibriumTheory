@@ -1097,6 +1097,15 @@
       "note": "Malmquist bias and the 1/V_max estimator; not UET-distinct. Stress test of author item 5: what we see is what persisted and also spent enough energy as light to reach us, so the best resource managers are the hardest to see. T002 unaffected (one distance); T008 unaffected (Hu, Wu and Wu 2007 use 1/(V_max - V_min) weights, checked 2026-11-21)."
     },
     {
+      "claim_id": "C_SEEN_AND_LASTING",
+      "statement": "Let a type be born at rate b with store F, burn P, take in c <= P, be killed at rate h, and be seen with weight (eps P)^kappa (3/2 for light above a flux limit in space, 1 for a thin disc or for remains left by burnt energy, 0 for a full count). Its mean life is T = (1 - exp(-hF/(P - c)))/h and its seen number b T (eps P)^kappa. If burn falls with life as T^(-m) across types with equal b and eps, the seen lean to the short-lived if and only if m > 1/kappa; one budget is m = 1. Fed systems limited by a shared food supply with small losses to hits are fewer as 1/P and seen as P^(kappa - 1), exactly as on one budget, but their life 1/h does not depend on P, so brightness misleads about number and says nothing about lasting. Reading life from sight needs the birth rates in every channel and the burn whenever kappa is not zero.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_VL1_SEEN_AND_LASTING"
+      ],
+      "note": "Section 4 of core/UET_THEORY.md; joins persistence selection (Lenton et al. 2021) with detection bias (Kipping 2025, whose eq. 4 is the case c = h = 0). Inputs: b, F, P, c, h, eps, kappa. Elementary mathematics; nobody found who states the fed case, after a short search. Mapping to societies, stars or civilisations is AI and untested. Not UET-distinct as mathematics."
+    },
+    {
       "claim_id": "C_L3_SEEN_BUT_GONE",
       "statement": "In steady state with fixed lifetime tau = F/P and light delay r/c, the fraction of a flux-limited sample that still exists when it is observed is A_D = 1 - D lambda/(D + 1) for lambda = d/(c tau) <= 1 and lambda^(-D)/(D + 1) above, with lambda ~ eps^(1/2) P^(3/2)/F; the delay changes which sources are seen but not how many, so a type burning 100 times faster has 1000 times the lambda and in three dimensions a sample of it can be almost entirely sources that are already gone.",
       "level": "L1_CONSISTENT",

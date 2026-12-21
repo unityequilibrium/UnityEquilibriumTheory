@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1249. Counts describe records, not accomplishments.
+Indexed entries: 1250. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-21 | [VL1: joining persistence selection and detection bias; what sight says about fed systems (core)](2026/2026-12-21.md#vl1-joining-persistence-selection-and-detection-bias-what-sight-says-about-fed-systems-core) (L43) | research-core | explicit_stream_and_area |
 | 2026-12-21 | [Rivals read further; the joining point of the theory is already in Kipping 2025 (core)](2026/2026-12-21.md#rivals-read-further-the-joining-point-of-the-theory-is-already-in-kipping-2025-core) (L33) | research-core | explicit_stream_and_area |
 | 2026-12-21 | [JM1: the store threshold for every part; three ways a rich system starves a part (core)](2026/2026-12-21.md#jm1-the-store-threshold-for-every-part-three-ways-a-rich-system-starves-a-part-core) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-21 | [UET theory written as one document, compared with its nearest rivals (core)](2026/2026-12-21.md#uet-theory-written-as-one-document-compared-with-its-nearest-rivals-core) (L13) | research-core | explicit_stream_and_area |
