@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 113,
-    "entries": 1504,
+    "sources": 114,
+    "entries": 1505,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1245,
+      "research": 1246,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -582,6 +582,11 @@
       "path": "2026/2026-12-20.md",
       "sha256": "4a91ba081e210da2f33ec810624fb96ba99410b69cfc02ee2e0f45735aa72879",
       "entries": 4
+    },
+    {
+      "path": "2026/2026-12-21.md",
+      "sha256": "31c7824b667e77b61780a2009b7419ba57742649501886ffdaa2cb8fb0338b37",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -30634,6 +30639,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-20",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-21.md#report-is-uet-a-theory-yet-and-what-six-weeks-of-work-gave-it-core",
+      "source": "2026/2026-12-21.md",
+      "anchor": "report-is-uet-a-theory-yet-and-what-six-weeks-of-work-gave-it-core",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "Report: is UET a theory yet, and what six weeks of work gave it (core)",
+      "entry_sha256": "fd1576f391f13214d02e400efffee928b8827d8412233160bba85102a8db730e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-21",
       "legacy_root_path": false
     },
     {

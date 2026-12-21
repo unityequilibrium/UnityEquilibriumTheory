@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1245. Counts describe records, not accomplishments.
+Indexed entries: 1246. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-21 | [Report: is UET a theory yet, and what six weeks of work gave it (core)](2026/2026-12-21.md#report-is-uet-a-theory-yet-and-what-six-weeks-of-work-gave-it-core) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-20 | [ST1: exact time step for the store law (core)](2026/2026-12-20.md#st1-exact-time-step-for-the-store-law-core) (L33) | research-core | explicit_stream_and_area |
 | 2026-12-20 | [T056: 5-year packages refused by CDS; back to one request per year (core)](2026/2026-12-20.md#t056-5-year-packages-refused-by-cds-back-to-one-request-per-year-core) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-20 | [T056 amendment: ERA5 requested in 5-year packages (core)](2026/2026-12-20.md#t056-amendment-era5-requested-in-5-year-packages-core) (L13) | research-core | explicit_stream_and_area |
