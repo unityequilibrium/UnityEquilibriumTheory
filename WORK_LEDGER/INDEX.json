@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 114,
-    "entries": 1509,
+    "entries": 1510,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1250,
+      "research": 1251,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -585,8 +585,8 @@
     },
     {
       "path": "2026/2026-12-21.md",
-      "sha256": "6e723c7f6c40803376619c0011a244607c71efce3f507beb1e75a20209c5432b",
-      "entries": 5
+      "sha256": "795d22b3a0e6a4114a8dc2e3eab7b42774b9efb05d1ed59418d7a862f94ad4d2",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -30726,9 +30726,29 @@
       "source": "2026/2026-12-21.md",
       "anchor": "vl1-joining-persistence-selection-and-detection-bias-what-sight-says-about-fed-systems-core",
       "start_line": 43,
-      "end_line": 51,
+      "end_line": 52,
       "title": "VL1: joining persistence selection and detection bias; what sight says about fed systems (core)",
-      "entry_sha256": "818ea9674cbb87193d25fa8595638a164a74128fcd83ece0f3608f95b1bbab73",
+      "entry_sha256": "09b9d717322f8320fba7d7c01fa4300bcc85bd18434b504de4b5854bd1a50e4b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-21",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-21.md#uet-theory-draft-4-the-authors-sight-says-nothing-about-the-future-put-back-core",
+      "source": "2026/2026-12-21.md",
+      "anchor": "uet-theory-draft-4-the-authors-sight-says-nothing-about-the-future-put-back-core",
+      "start_line": 53,
+      "end_line": 61,
+      "title": "UET theory draft 4: the author's \"sight says nothing about the future\" put back (core)",
+      "entry_sha256": "20221ba7d0680a68bbdd8be9e2829cb4e04529f8160bc6b528a8a8a7fe378259",
       "stream": "research",
       "areas": [
         "research-core"
