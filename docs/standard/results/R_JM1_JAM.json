@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_JM1_JAM",
+  "claim_id": "C_JAM_PART_THRESHOLD",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "physics tests passed (every-group cuts vs linear program on 300 random systems, time left against three routing rules on 25 systems, exact tight case, old threshold with wide paths, clogging threshold found from the motion, freeze band on 4000 draws, delay limit in closed form and in the moving row, second-order row solver)",
+      "value": 13,
+      "uncertainty": "rel 1e-9 where exact; 7 of 7 deliberate errors caught",
+      "unit": "count"
+    },
+    {
+      "name": "time left for a part A that its paths cannot feed",
+      "value": "t_A = F_A / (P_A - S_A - K_in(A))",
+      "uncertainty": "upper limit for any routing; reached when the paths are used in full",
+      "unit": "expression"
+    },
+    {
+      "name": "example: member with store 2, burn 1, path 0.6, beside a member with intake 5: dies at, while the total store goes from 3 to",
+      "value": "5.0, 18",
+      "uncertainty": "exact",
+      "unit": "natural"
+    },
+    {
+      "name": "clogging path (AI form): push that jams it for good, waiting stock threshold / normal stock at load 50, 90, 99 % of the top",
+      "value": "13.9, 2.54, 1.33",
+      "uncertainty": "closed form",
+      "unit": "ratio"
+    },
+    {
+      "name": "delay limit along a row of stores: response slope x age of the news",
+      "value": 0.5,
+      "uncertainty": "exact; one store alone: pi/2",
+      "unit": "dimensionless"
+    },
+    {
+      "name": "largest ripple growth per store at slope x age 0.6, 0.8, 1.0",
+      "value": "1.080, 1.508, 2.327",
+      "uncertainty": "small ripples only",
+      "unit": "ratio"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_jam.py",
+    "commit": "a8066686f"
+  },
+  "artifacts": [],
+  "date": "2026-12-21",
+  "note": "Store law of OS1 with transfers limited by path capacity. The author fixed the meaning of 'jammed' in chat 2026-12-21: enough in total, but it does not reach those who need it. Summing the store law over a group cancels transfers inside it, so the threshold must hold for every group; sufficiency is Gale's 1957 supply-demand theorem (statement from a search summary; checked here by linear program). Three ways a path delivers less without an obstacle: it clogs (metastable traffic, Helbing 2001 passages), members hold back (El Kaissi 2026, 2611.21262 Prop. 11, restated for equal members), or members act on old news (Newell delayed car following, limit 1/2 as in 2308.07451 Table 2 from a search summary; Helbing 2003 has slope > 1/(2 x adaptation time) for supply chains). Clogging form, equal members and the row are AI choices. K, S, P, slope, delay and reserve are inputs; burn does not adapt; one kind of resource. Every piece is known in its own field; the gain is one reading and the time left from the store. Not UET-distinct; no data comparison. Claude Opus 5.5."
+}

@@ -1726,3 +1726,9 @@ commit: d07d30813 (code) + this commit (records)
 - Intake g F, burn b F^m (AI choice): u = F^(1-m) makes each member linear, so one step of any size is exact; m < 1 below F* = (b/g)^(1/(1-m)) empties at t_d = ln(u*/(u* - u0))/((1-m) g).
 - Sharing step exact (total and sign kept); Strang splitting second order (4 grids). Patankar step (field) removes dying members late: 134 % at dt 0.5, 0.38 % at 0.001.
 - C_ST1_STORE_STEP at L1; not UET-distinct (Bernoulli ODE, von Bertalanffy, Allee, MPRK). Commit 9e3629bd1 (code).
+
+## 2026-12-21 JM1: enough in total, but it does not arrive (statement 4 of UET_THEORY.md)
+- Question: the author's 'jammed' = the total store is enough but does not reach those who need it. What does the store law say?
+- The threshold must hold for every part, not only the whole; a starving part has at most t_A = F_A/(P_A - S_A - K_in(A)) left, even while the total grows.
+- Without an obstacle: a path clogs after a push past its threshold; members hold back; old news breaks a row when slope x age > 1/2 (one store alone: pi/2).
+- C_JAM_PART_THRESHOLD at L1; every piece known (Gale, Helbing, Newell, El Kaissi); not UET-distinct, no data. Commit a8066686f (code).

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 114,
-    "entries": 1506,
+    "entries": 1507,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1247,
+      "research": 1248,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -585,8 +585,8 @@
     },
     {
       "path": "2026/2026-12-21.md",
-      "sha256": "96778f1b01df228959974f3ae6bc5172dc9a0aaae97a05a474ce270f2d85de9c",
-      "entries": 2
+      "sha256": "4094171d1032e2f311dadf888e98c32e9b797bac25efc65a701c70b9e169b38f",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -30666,9 +30666,29 @@
       "source": "2026/2026-12-21.md",
       "anchor": "uet-theory-written-as-one-document-compared-with-its-nearest-rivals-core",
       "start_line": 13,
-      "end_line": 21,
+      "end_line": 22,
       "title": "UET theory written as one document, compared with its nearest rivals (core)",
-      "entry_sha256": "351b8b6fca45a293abcdbe83af30273440b7bcf36a71d980036f3b920dff633a",
+      "entry_sha256": "2c80fff0988aa36f194c02eb788bafddf683f5e4623d538489ea02c73ec7058c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-21",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-21.md#jm1-the-store-threshold-for-every-part-three-ways-a-rich-system-starves-a-part-core",
+      "source": "2026/2026-12-21.md",
+      "anchor": "jm1-the-store-threshold-for-every-part-three-ways-a-rich-system-starves-a-part-core",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "JM1: the store threshold for every part; three ways a rich system starves a part (core)",
+      "entry_sha256": "4997d13b7556d5be02293e20f8dd295fbaffa798bee14a4a64359d6dcd54e1af",
       "stream": "research",
       "areas": [
         "research-core"
