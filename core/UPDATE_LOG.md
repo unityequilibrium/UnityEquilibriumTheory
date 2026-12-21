@@ -1750,3 +1750,8 @@ commit: d07d30813 (code) + this commit (records)
 - One round without intake at any pace; every further round is intake. Fed: T = 1/(h0 + a P/F), at most 1/a rounds; repair keeps up below the pace r/a.
 - Wear needs parts that last from round to round, not life: rechargeable cells wear by rounds, a flame does not.
 - C_STORE_ROUNDS at L1; known piece by piece, no data comparison. Commit 4e39ba423 (code).
+
+## 2026-12-21 T057 drafted: do storage and one slow pace give a battery's life at the other paces?
+- C_STORE_ROUNDS_BATTERY at L0; Naumann et al. LiFePO4 data, two files, sha256 fixed from the repository's list before any download.
+- Forecast from the field's published constants: law within 10 % up to 1C, 1.4 times off at 2C; only-rounds rule 1.4 times off everywhere.
+- Criteria: PASS within a factor 1.2, FAIL outside 1.35 for every judged pace. Waits for the author's approval.

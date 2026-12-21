@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 114,
-    "entries": 1512,
+    "entries": 1513,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1253,
+      "research": 1254,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -585,8 +585,8 @@
     },
     {
       "path": "2026/2026-12-21.md",
-      "sha256": "dd88c29345ccc67978a0a0ef521da6fd46ce276bfac5a012566b49207c7f5712",
-      "entries": 8
+      "sha256": "8fb32248e1638282354723e59625581ce62b46d2189077589d518ceb64ca55ad",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -30786,9 +30786,29 @@
       "source": "2026/2026-12-21.md",
       "anchor": "sr1-lives-counted-in-rounds-of-the-own-store-wear-needs-lasting-parts-not-life-core",
       "start_line": 73,
-      "end_line": 81,
+      "end_line": 82,
       "title": "SR1: lives counted in rounds of the own store; wear needs lasting parts, not life (core)",
-      "entry_sha256": "761ebb98a9e2ac5b3b078a9a5c595573036ecd289005d1470834d198d296be55",
+      "entry_sha256": "b7e1e8e0cef9c51d226de8bc50ecf1556dd96a4acab1201cb7e5bf4085883187",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-21",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-21.md#t057-drafted-battery-life-at-other-paces-from-storage-and-one-slow-pace-core",
+      "source": "2026/2026-12-21.md",
+      "anchor": "t057-drafted-battery-life-at-other-paces-from-storage-and-one-slow-pace-core",
+      "start_line": 83,
+      "end_line": 91,
+      "title": "T057 drafted: battery life at other paces from storage and one slow pace (core)",
+      "entry_sha256": "6bb5354ddddd52b4fbe926a1e27b4594ad3662ead7c56e6e3a0e7dae71dbc25f",
       "stream": "research",
       "areas": [
         "research-core"

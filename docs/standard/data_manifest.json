@@ -732,6 +732,18 @@
       "license": "Copernicus licence; raw files kept local, only the request and hashes are public",
       "visibility": "PUBLIC",
       "note": "Created before T056 approval and before any download; no ERA5 value has been seen. Prepared by Claude Opus 5.5."
+    },
+    {
+      "data_id": "NAUMANN_LFP_REQUEST",
+      "description": "Fixed list of two files (storage capacity; capacity against rounds for several C-rates at 40 C, 80 % depth) with the sha256 published by the repository",
+      "source": "Naumann, Schimpe, Keil, Hesse, Jossen 2018 (J. Energy Storage 17, 153) and Naumann, Spingler, Jossen 2020 (J. Power Sources 451, 227666), Mendeley Data",
+      "doi_or_url": "https://doi.org/10.17632/6hgyr25h8d.1",
+      "retrieved": "2026-12-21",
+      "path": "docs/data/external/batteries/naumann_lfp/naumann_lfp_request.json",
+      "sha256": "849f778580f7b0ec496520082a1c2b4751265556983d6421a9c87ef1f5f1424d",
+      "license": "CC BY 4.0",
+      "visibility": "PUBLIC",
+      "note": "Created before T057 approval and before any download; storage file from 10.17632/kxh42bfgtj.1. Prepared by Claude Opus 5.5."
     }
   ]
 }
