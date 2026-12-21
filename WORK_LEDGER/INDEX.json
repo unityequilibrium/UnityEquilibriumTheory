@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 114,
-    "entries": 1507,
+    "entries": 1508,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1248,
+      "research": 1249,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -585,8 +585,8 @@
     },
     {
       "path": "2026/2026-12-21.md",
-      "sha256": "4094171d1032e2f311dadf888e98c32e9b797bac25efc65a701c70b9e169b38f",
-      "entries": 3
+      "sha256": "9c75516f65f3391ff8cfa367a5ea3d40d7a0d890203dad3b8b336d2b9ac4bbc9",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -30686,9 +30686,29 @@
       "source": "2026/2026-12-21.md",
       "anchor": "jm1-the-store-threshold-for-every-part-three-ways-a-rich-system-starves-a-part-core",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "JM1: the store threshold for every part; three ways a rich system starves a part (core)",
-      "entry_sha256": "4997d13b7556d5be02293e20f8dd295fbaffa798bee14a4a64359d6dcd54e1af",
+      "entry_sha256": "f63df7bdbc57874d78d672c9c92de87368513c4f79cb38b1f4ce52a3c8ea9b55",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-21",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-21.md#rivals-read-further-the-joining-point-of-the-theory-is-already-in-kipping-2025-core",
+      "source": "2026/2026-12-21.md",
+      "anchor": "rivals-read-further-the-joining-point-of-the-theory-is-already-in-kipping-2025-core",
+      "start_line": 33,
+      "end_line": 41,
+      "title": "Rivals read further; the joining point of the theory is already in Kipping 2025 (core)",
+      "entry_sha256": "a711a96b27bd9c262064078988b05c5e69ba12c9ae37b276288537396db907dd",
       "stream": "research",
       "areas": [
         "research-core"
