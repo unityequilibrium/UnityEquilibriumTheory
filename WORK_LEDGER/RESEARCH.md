@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1251. Counts describe records, not accomplishments.
+Indexed entries: 1252. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-21 | [Real cases against the fed row of section 4: corrected, no card drafted (core)](2026/2026-12-21.md#real-cases-against-the-fed-row-of-section-4-corrected-no-card-drafted-core) (L63) | research-core | explicit_stream_and_area |
 | 2026-12-21 | [UET theory draft 4: the author's "sight says nothing about the future" put back (core)](2026/2026-12-21.md#uet-theory-draft-4-the-authors-sight-says-nothing-about-the-future-put-back-core) (L53) | research-core | explicit_stream_and_area |
 | 2026-12-21 | [VL1: joining persistence selection and detection bias; what sight says about fed systems (core)](2026/2026-12-21.md#vl1-joining-persistence-selection-and-detection-bias-what-sight-says-about-fed-systems-core) (L43) | research-core | explicit_stream_and_area |
 | 2026-12-21 | [Rivals read further; the joining point of the theory is already in Kipping 2025 (core)](2026/2026-12-21.md#rivals-read-further-the-joining-point-of-the-theory-is-already-in-kipping-2025-core) (L33) | research-core | explicit_stream_and_area |

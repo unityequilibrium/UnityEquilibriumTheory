@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 114,
-    "entries": 1510,
+    "entries": 1511,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1251,
+      "research": 1252,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -585,8 +585,8 @@
     },
     {
       "path": "2026/2026-12-21.md",
-      "sha256": "795d22b3a0e6a4114a8dc2e3eab7b42774b9efb05d1ed59418d7a862f94ad4d2",
-      "entries": 6
+      "sha256": "14ed930f1c12e23ea55a68b11b9df6c453a33b89b7d266a262fcd432a8d05883",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -30746,9 +30746,29 @@
       "source": "2026/2026-12-21.md",
       "anchor": "uet-theory-draft-4-the-authors-sight-says-nothing-about-the-future-put-back-core",
       "start_line": 53,
-      "end_line": 61,
+      "end_line": 62,
       "title": "UET theory draft 4: the author's \"sight says nothing about the future\" put back (core)",
-      "entry_sha256": "20221ba7d0680a68bbdd8be9e2829cb4e04529f8160bc6b528a8a8a7fe378259",
+      "entry_sha256": "d4f13a335876e498d8ab48ee4cb397484b91c148a90401e65e2effa03e862b97",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-21",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-21.md#real-cases-against-the-fed-row-of-section-4-corrected-no-card-drafted-core",
+      "source": "2026/2026-12-21.md",
+      "anchor": "real-cases-against-the-fed-row-of-section-4-corrected-no-card-drafted-core",
+      "start_line": 63,
+      "end_line": 71,
+      "title": "Real cases against the fed row of section 4: corrected, no card drafted (core)",
+      "entry_sha256": "0c336602385e05e9a427f8fd0f89dcd7d210683d1d7019e8a89898949e37937e",
       "stream": "research",
       "areas": [
         "research-core"

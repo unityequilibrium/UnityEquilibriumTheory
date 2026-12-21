@@ -1738,3 +1738,9 @@ commit: d07d30813 (code) + this commit (records)
 - Fed systems on shared food: present ~ 1/P and seen ~ P^(kappa-1) as on one budget, but life 1/h does not know the burn.
 - The seen lean to the short-lived iff burn falls with life faster than T^(-1/kappa); remains (kappa 1) are level on one budget, a full count keeps the order.
 - C_SEEN_AND_LASTING at L1; elementary steps, nobody found who states the fed case (short search); no data. Commit 375ab2aa7 (code).
+
+## 2026-12-21 Field map: do fed systems that burn more live shorter? (section 4 of UET_THEORY.md corrected)
+- Question: is 'life does not know the burn' (C_SEEN_AND_LASTING, fed row) true of real systems? Read only; no card, no data taken in.
+- Across species, no: wild mortality roughly follows burn per mass, fast trees die younger. Within one species under experiment (cold mice), yes.
+- The fed row is now conditional on h not depending on P/F; if h ~ P/F, life ~ F/P as on one budget. No candidate data set passed all four criteria.
+- Open: does burning wear out non-living fed systems too, or only living ones? Map: 03_lanes/persistence/LITERATURE_MAP_SEEN_AND_LASTING_2026-12-21.md

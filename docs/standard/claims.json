@@ -1103,7 +1103,7 @@
       "evidence": [
         "R_VL1_SEEN_AND_LASTING"
       ],
-      "note": "Section 4 of core/UET_THEORY.md; joins persistence selection (Lenton et al. 2021) with detection bias (Kipping 2025, whose eq. 4 is the case c = h = 0). Inputs: b, F, P, c, h, eps, kappa. Elementary mathematics; nobody found who states the fed case, after a short search. Mapping to societies, stars or civilisations is AI and untested. Not UET-distinct as mathematics."
+      "note": "Section 4 of core/UET_THEORY.md; joins persistence selection (Lenton et al. 2021) with detection bias (Kipping 2025, whose eq. 4 is the case c = h = 0). Inputs: b, F, P, c, h, eps, kappa. Elementary mathematics; nobody found who states the fed case, after a short search. Mapping to societies, stars or civilisations is AI and untested. Not UET-distinct as mathematics. Scope checked against published work on 2026-12-21 (core/03_lanes/persistence/LITERATURE_MAP_SEEN_AND_LASTING_2026-12-21.md): h independent of P is an input, not a general fact. Across species in the wild mortality roughly follows the burn per mass (McCoy and Gillooly 2008; not in tropical forest size classes, Muller-Landau et al. 2006), so life goes as F/P there as on one budget; mice made to burn more lived as long (Vaanholt et al. 2009, press summary). The need for birth rates is already handled in paleobiology (Kidwell and Rothfus 2010)."
     },
     {
       "claim_id": "C_L3_SEEN_BUT_GONE",
