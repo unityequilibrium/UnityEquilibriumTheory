@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_FN1_FOUNDATION",
+  "claim_id": "C_ONE_ACCOUNT_SIX_PREMISES",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "account of groups against the sum of their members, 25 random runs of 5 members, 3 groups each",
+      "value": "agree within 1e-9",
+      "uncertainty": null,
+      "unit": "store"
+    },
+    {
+      "name": "what stands at age t took in at least p t - F0: 200 random lives",
+      "value": "no exception",
+      "uncertainty": null,
+      "unit": "store"
+    },
+    {
+      "name": "a system fed at up to g taken for closed: 30 random cases",
+      "value": "miss at most g t",
+      "uncertainty": null,
+      "unit": "store"
+    },
+    {
+      "name": "verdicts from an old picture on 4000 random histories",
+      "value": "never wrong when 'stands' or 'gone'",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "trace of a relaxing two-level store against rounds times store over temperature",
+      "value": "agree within 1e-5",
+      "uncertainty": null,
+      "unit": "relative"
+    },
+    {
+      "name": "worked case: town ends, total store then, seen until, rounds",
+      "value": "10, 150, 25, 2",
+      "uncertainty": "exact",
+      "unit": "days, store, days, 1"
+    },
+    {
+      "name": "premises that can be left out without losing a conclusion",
+      "value": 0,
+      "uncertainty": null,
+      "unit": "of 6"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "25 of 25",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_foundation.py",
+    "commit": "1e9e25858"
+  },
+  "artifacts": [],
+  "date": "2026-12-22",
+  "note": "Wave FN1, for the first paper (core/PAPER1_FOUNDATION_DRAFT_TH.md). The ordering of the author's six statements into six premises is AI. Consistency is shown by one worked case in which all six hold; that none follows from the rest is shown by six variants of the case, each breaking one premise only. Elementary mathematics, each step known in its field (exergy balance, largest running deficit of a reservoir, Gale 1957, time-scale separation, retarded observation). Not an external comparison. Not UET-distinct. Claude Opus 5.6."
+}

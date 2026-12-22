@@ -1979,6 +1979,15 @@
       "note": "Test Card T060 FAILED (2026-12-22): rms miss 1.10 points, a straight line in the depth 0.92. In 10 % windows the loss hardly depends on the levels at the ends. C_STUCK_STORE as a formal relation is not hit. Second failure on this line after T059: stopped (STANDARD 16.4). Not UET-distinct."
     },
     {
+      "claim_id": "C_ONE_ACCOUNT_SIX_PREMISES",
+      "statement": "The six statements of the theory rest on six premises that can hold at once and of which none follows from the others: an account of store in which nothing is made from nothing, a least burn p > 0 of what must burn to keep its shape, an end when the store above its least need is empty or when struck, finite paths, news that is always old, and a trace of burning through which systems are seen. Then the account of any group has the form of the account of a member; what stands at age t has taken in at least p t - F0 net; a system fed at up to g passes for closed to within a share d of its store only up to t = d F/g, if burn does not fall as the store grows; it lives to t if and only if its store exceeds the largest running deficit; a picture of age a showing a store F decides about the present only if a < F/(largest net drain) or a > F/(least net drain) > 0; and the trace of a life at fixed temperature is its rounds times F0/T.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_FN1_FOUNDATION"
+      ],
+      "note": "For the first paper, core/PAPER1_FOUNDATION_DRAFT_TH.md. The ordering into premises, and reading 'open or closed relative to what' as relative to a time, are AI and wait for the author. Assumed before without being said: a least store (a burn that fades with the store never empties it), averages that are necessary but not sufficient, one sink temperature and no pair store when stores are added, and parts of the universe rather than the whole. Structures bound by gravity need no burn and are outside. Rates, capacities and temperatures are inputs; burn that adapts is outside. Elementary and known piece by piece. Not UET-distinct."
+    },
+    {
       "claim_id": "C_STORE_ROUNDS",
       "statement": "Count a life in rounds of the system's own store, N = (energy burnt)/F0. Then N = 1 - F_end/F0 + (net intake)/F0: a system without intake that runs empty lives exactly one round at any pace, and every further round is paid by intake. A fed system at pace u = P/F with outside danger h0 and unrepaired damage a per round (as a share of what kills) lives T = 1/(h0 + a u) and at most 1/a rounds; its life answers to pace, -d ln T/d ln u, by exactly the share of wear a u/(h0 + a u). With constant repair r and no outside danger wear never kills below the pace r/a. A system whose parts do not last from round to round has a = 0, and its life does not depend on its pace.",
       "level": "L1_CONSISTENT",

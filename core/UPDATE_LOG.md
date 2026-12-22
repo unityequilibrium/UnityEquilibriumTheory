@@ -1820,3 +1820,10 @@ commit: d07d30813 (code) + this commit (records)
 - In windows of 10 % depth the loss hardly depends on the levels at the ends (6.4-7.7 % for a six-fold range of slopes).
 - Hit: the added assumptions (mean slope between the ends, same push everywhere, cell voltage as the level). Not hit: C_STUCK_STORE as a formal relation, stuck against broken store.
 - Second failure after T059: the battery line stops (STANDARD 16.4). Next: back to the paper.
+
+## 2026-12-22 FN1: the six statements as one account; first draft of paper 1
+- Six premises hold together in one worked case that can be redone by hand; leaving out any one loses a conclusion (C_ONE_ACCOUNT_SIX_PREMISES, L1).
+- What stands at age t was fed at least p t - F0; 'closed' holds only up to t = d F/g.
+- Found assumed but unsaid: a least store, averages that do not suffice, one sink temperature, parts and not the whole universe.
+- Paper: core/PAPER1_FOUNDATION_DRAFT_TH.md (Thai, unread by the author). Finite paths (premise 4) have never met data.
+- Next: the author reads the draft and confirms the meaning of open or closed.
