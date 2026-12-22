@@ -1,7 +1,7 @@
 {
   "schema": "uet-test-card-v2",
   "test_id": "T060",
-  "status": "DRAFT",
+  "status": "APPROVED",
   "claim_id": "C_STUCK_BY_WINDOW_LFP",
   "theory_card": {
     "card_id": "UET_PARENT",
@@ -42,5 +42,10 @@
   "pass_criterion": "PASS if the rms miss over the ten windows is <= 1.5 points and <= 0.8 times that of the best rival.",
   "fail_criterion": "FAILED if the rms miss is > 2.0 points or >= that of the best rival. INCONCLUSIVE otherwise, or if the reading check is not met.",
   "drafted_by": "claude",
-  "note": "Drafted by Claude Opus 5.6 on the author's word 'ทดสอบก่อน' (2026-12-22). Brief: core/03_lanes/persistence/PROPOSAL_T060_BATTERY_STUCK_2026-12-22.md. The figure has not been opened. Known from the article text: more than 8 % lost at 40-60 and 50-70 %; over 6 % in several other windows between 30 and 80 %; considerably less where the window goes past the plateaus 3 and 4. The authors gave the same idea in words. Leaving out one calibration window at a time the law misses by 1.46 points rms, the rivals by 2.46 or more. If a rival were true the card would pass in at most 2 % of made-up worlds; a smooth curve through the places could pass in up to 36 %, so a PASS does not rule that out. The figure (1.0 MB, CC BY 4.0) needs the author's permission to download."
+  "note": "Drafted by Claude Opus 5.6 on the author's word 'ทดสอบก่อน' (2026-12-22). Brief: core/03_lanes/persistence/PROPOSAL_T060_BATTERY_STUCK_2026-12-22.md. The figure has not been opened. Known from the article text: more than 8 % lost at 40-60 and 50-70 %; over 6 % in several other windows between 30 and 80 %; considerably less where the window goes past the plateaus 3 and 4. The authors gave the same idea in words. Leaving out one calibration window at a time the law misses by 1.46 points rms, the rivals by 2.46 or more. If a rival were true the card would pass in at most 2 % of made-up worlds; a smooth curve through the places could pass in up to 36 %, so a PASS does not rule that out. The figure (1.0 MB, CC BY 4.0) needs the author's permission to download. Approved by the author in chat ('อนุมัติ T060 โหลดได้', 2026-12-22), before the figure was downloaded and before the run.",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-22",
+    "role": "AUTHOR"
+  }
 }
