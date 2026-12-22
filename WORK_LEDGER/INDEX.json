@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 115,
-    "entries": 1514,
+    "entries": 1515,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1255,
+      "research": 1256,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -590,8 +590,8 @@
     },
     {
       "path": "2026/2026-12-22.md",
-      "sha256": "7984664269fd9dbd14e644f610e18e754eb0233a000bd7fedd6bf054b06673ee",
-      "entries": 1
+      "sha256": "693219e9fbad6b3a29f03bfcf5f7770b068e4daf56a9c68f188f11dbf520524e",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -30831,12 +30831,32 @@
       "source": "2026/2026-12-22.md",
       "anchor": "t057-run-pass-at-the-edge-of-its-limit-core",
       "start_line": 3,
-      "end_line": 11,
+      "end_line": 12,
       "title": "T057 run: PASS at the edge of its limit (core)",
-      "entry_sha256": "ea72e4b601dfb34a599d46a93e40c336f181ccfbc7c4ac19566f034dd19800fd",
+      "entry_sha256": "bdbe5e534153b4e06a11b53119538cdd17e99b1337ef128a031e7b9b4c4d664b",
       "stream": "research",
       "areas": [
         "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#t057-author-approves-l2-standards",
+      "source": "2026/2026-12-22.md",
+      "anchor": "t057-author-approves-l2-standards",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "T057: author approves L2 (standards)",
+      "entry_sha256": "6f4a7bbce7779e4b8fa41f51ecf58985d05739900e6dddccdc869b7b931b1ca5",
+      "stream": "research",
+      "areas": [
+        "research-standards"
       ],
       "related_streams": [
         "research"

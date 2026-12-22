@@ -1761,3 +1761,8 @@ commit: d07d30813 (code) + this commit (records)
 - Fragile: about one repeat in three would pass; at 3-4 % loss it would fail; middle paces live 17-20 % longer than the law.
 - Beats 'only rounds' (1.8 times off) and 'only the clock' (8 times); the field's own form from the same two points does equally well.
 - C_STORE_ROUNDS_BATTERY to L1; L2 waits for the author.
+
+## 2026-12-22 T057: author approves L2
+- C_STORE_ROUNDS_BATTERY to L2_CONFRONTED by the author in chat; numbers, limits and wording unchanged.
+- The PASS stays recorded as fragile; C_STORE_ROUNDS itself stays at L1.
+- Next: a second cell type, to see whether the wear per round is constant.

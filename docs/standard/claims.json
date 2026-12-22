@@ -1972,11 +1972,11 @@
     {
       "claim_id": "C_STORE_ROUNDS_BATTERY",
       "statement": "For one lithium iron phosphate cell type at 40 C, mean charge 50 % and 80 % depth, the time to a capacity loss of 9 % at a pace of 6 to 16 full rounds of its own capacity per day is given within a factor 1.2 by T = 1/(h0 + a u), with h0 from storage and one wear per round a from the slowest pace (2.4 rounds per day).",
-      "level": "L1_CONSISTENT",
+      "level": "L2_CONFRONTED",
       "evidence": [
         "R_T057_BATTERY_ROUNDS"
       ],
-      "note": "Test Card T057 PASS at the edge of its limit (2026-12-22): q = 1.19, 1.17, 1.20, 0.98, 1.07. Fragile: about one repeat in three would pass, and losses of 3-4 % give FAIL; wear per round varies between 4.5 and 5.9e-4. The field's own square-root form with C-rate dependence does equally well from the same two points. L2 waits for the author's approval. Application of C_STORE_ROUNDS; not UET-distinct."
+      "note": "Test Card T057 PASS at the edge of its limit (2026-12-22): q = 1.19, 1.17, 1.20, 0.98, 1.07. Fragile: about one repeat in three would pass, and losses of 3-4 % give FAIL; wear per round varies between 4.5 and 5.9e-4. The field's own square-root form with C-rate dependence does equally well from the same two points. L2 approved by the author on 2026-12-22. Application of C_STORE_ROUNDS; not UET-distinct."
     },
     {
       "claim_id": "C_PAIR_STORE",
