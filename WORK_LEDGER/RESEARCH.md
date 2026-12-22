@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1264. Counts describe records, not accomplishments.
+Indexed entries: 1265. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-22 | [T060 drafted: stuck store in ten windows of use (battery)](2026/2026-12-22.md#t060-drafted-stuck-store-in-ten-windows-of-use-battery) (L103) | research-core | explicit_stream_and_area |
 | 2026-12-22 | [SK1: stuck store against broken store (core)](2026/2026-12-22.md#sk1-stuck-store-against-broken-store-core) (L93) | research-core | explicit_stream_and_area |
 | 2026-12-22 | [T059 run: FAILED (core)](2026/2026-12-22.md#t059-run-failed-core) (L83) | research-core | explicit_stream_and_area |
 | 2026-12-22 | [T059 drafted: depth and place of use (core)](2026/2026-12-22.md#t059-drafted-depth-and-place-of-use-core) (L73) | research-core | explicit_stream_and_area |

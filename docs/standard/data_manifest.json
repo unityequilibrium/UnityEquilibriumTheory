@@ -758,6 +758,18 @@
       "note": "Created before T059 approval and before any capacity value of the depth and window files was read; storage file from 10.17632/kxh42bfgtj.1, its 50 % column used in T057. Prepared by Claude Opus 5.6."
     },
     {
+      "data_id": "SPINGLER_LFP_REQUEST",
+      "description": "Request record for Figure 2 of the article (capacity lost after 350 full rounds in 18 windows of use), with the open-circuit voltage of the same cell type at 41 charges",
+      "source": "Spingler, Naumann, Jossen 2020 (J. Electrochem. Soc. 167, 040526); voltage table from simses, TUM",
+      "doi_or_url": "https://doi.org/10.1149/1945-7111/ab7900",
+      "retrieved": "2026-12-22",
+      "path": "docs/data/external/batteries/spingler_lfp/spingler_lfp_request.json",
+      "sha256": "7f0199fc40c65e5ea23243b079f508655f276cf30ea3f6a4471aed07ba471ad6",
+      "license": "CC BY 4.0 (figure); BSD 3-Clause (voltage table)",
+      "visibility": "PUBLIC",
+      "note": "Created for the draft of T060. The article text was read; the figure was not opened. Prepared by Claude Opus 5.6."
+    },
+    {
       "data_id": "LUH_NMC_REQUEST",
       "description": "Request record for the result data (version 2) of 228 NMC / graphite-SiO cells: archive, published MD5, and after the download the sha256 of the cell files used",
       "source": "Luh and Blank 2024 (Scientific Data 11, 1004), Karlsruhe Institute of Technology, RADAR4KIT",

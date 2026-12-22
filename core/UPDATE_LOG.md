@@ -1808,3 +1808,9 @@ commit: d07d30813 (code) + this commit (records)
 - Usable = capacity minus spread; faster use reaches less; an open path with flat levels carries nothing, a fourth way to jam (JM1).
 - A loss that later falls was at least partly stuck. Seen battery data (exploration): at least 15 of 17 points after narrow use, 1.5 of 5 after full use.
 - Next: a possible card, loss in 17 charge windows against the voltage curve (Spingler et al. 2020, Fig. 2d); part of its outcome is known.
+
+## 2026-12-22 T060 drafted: stuck store from the levels at the ends of the window
+- Ten windows that are only in Fig. 2d of Spingler et al. 2020; two numbers set on the seven windows of T059; predictions fixed in the card.
+- Leaving out one seen window at a time: 1.46 points rms, rivals 2.46 or more. A rival world passes in at most 2 %; a smooth place curve in up to 36 %.
+- The figure is not opened. Waiting for the author: approval, and permission to download it (1.0 MB, CC BY 4.0).
+- A FAIL stops this line (second try after T059).

@@ -1970,6 +1970,13 @@
       "note": "Refines C_JAM_PART_THRESHOLD and the store account. Formal; battery numbers in the result are exploration. What drives store to the wrong part is an input. Not UET-distinct."
     },
     {
+      "claim_id": "C_STUCK_BY_WINDOW_LFP",
+      "statement": "For one lithium iron phosphate cell type at 1C/1C, the capacity lost after 350 full rounds in a window of charge follows, within 1.5 points rms and better than laws that know only the depth, from the loss in storage plus stuck store that heals in proportion to the voltage difference between the two ends of the window, with two numbers set on seven other windows.",
+      "level": "L0_SPECULATIVE",
+      "evidence": [],
+      "note": "Test Card T060 (DRAFT, waiting for the author). New claim after C_WEAR_DEPTH_POWER_LFP failed; second try on this line, so a FAIL stops it (STANDARD 16.4). The idea in words is Spingler, Naumann, Jossen 2020. Mapping AI_FROM_FIELD. Not UET-distinct."
+    },
+    {
       "claim_id": "C_STORE_ROUNDS",
       "statement": "Count a life in rounds of the system's own store, N = (energy burnt)/F0. Then N = 1 - F_end/F0 + (net intake)/F0: a system without intake that runs empty lives exactly one round at any pace, and every further round is paid by intake. A fed system at pace u = P/F with outside danger h0 and unrepaired damage a per round (as a share of what kills) lives T = 1/(h0 + a u) and at most 1/a rounds; its life answers to pace, -d ln T/d ln u, by exactly the share of wear a u/(h0 + a u). With constant repair r and no outside danger wear never kills below the pace r/a. A system whose parts do not last from round to round has a = 0, and its life does not depend on its pace.",
       "level": "L1_CONSISTENT",
