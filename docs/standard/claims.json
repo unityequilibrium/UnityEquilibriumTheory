@@ -1970,6 +1970,15 @@
       "note": "Statement 3 of core/UET_THEORY.md; the author's meaning of 'burns much, lives short' (chat 2026-12-21: relative to its own store). a, r, h0 and the choice of the own store are inputs. Known piece by piece (Miner's rule, battery calendar plus cycle ageing, rate of living, competing risks). Map: core/03_lanes/persistence/LITERATURE_MAP_STORE_ROUNDS_2026-12-21.md. Mapping to animals, batteries and flames is AI; no data comparison. Not UET-distinct as mathematics."
     },
     {
+      "claim_id": "C_WEAR_PLACE_OR_DEPTH",
+      "statement": "Let one sweep over a window of depth d of the own store do the damage d^s int w(x) dx. Then the wear per round is 2 d^s <w>. Windows centred on the rest level give a power of depth even for s = 0, so they cannot tell wear by place from wear by depth. Cutting a window into K equal windows can: a(wide)/mean a(tiles) = K^s for any w. For a store with quadratic energy about rest, s = 0 with w ~ |x - x*| is wear in proportion to the energy pushed away from rest and back, not to the energy passing through.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_WR1_WEAR_PLACE_OR_DEPTH"
+      ],
+      "note": "Refines C_STORE_ROUNDS, whose constant wear per round is s = 0 with constant w. Formal relation; no comparison with new data. Fatigue and battery ageing know the pieces. Not UET-distinct."
+    },
+    {
       "claim_id": "C_STORE_ROUNDS_BATTERY",
       "statement": "For one lithium iron phosphate cell type at 40 C, mean charge 50 % and 80 % depth, the time to a capacity loss of 9 % at a pace of 6 to 16 full rounds of its own capacity per day is given within a factor 1.2 by T = 1/(h0 + a u), with h0 from storage and one wear per round a from the slowest pace (2.4 rounds per day).",
       "level": "L2_CONFRONTED",

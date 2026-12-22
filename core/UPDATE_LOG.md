@@ -1783,3 +1783,9 @@ commit: d07d30813 (code) + this commit (records)
 - C_STORE_ROUNDS_BATTERY_NMC to L2_CONFRONTED by the author in chat; numbers, limits and wording unchanged.
 - The claim keeps both halves: within 1.2 averaged over three charge windows, up to 1.3 in a single window; C_STORE_ROUNDS stays at L1.
 - Next: why the wear per round depends on the way of use.
+
+## 2026-12-22 WR1: does a round wear by how deep it goes or by where it goes?
+- Author's meaning (chat): pace against the own store and how deep each round draws on it, both.
+- Damage of a sweep d^s int w dx. Centred windows cannot separate the two; K equal tiles give K^s for any w (C_WEAR_PLACE_OR_DEPTH, L1).
+- Seen T058 cells (exploration): 1 : 1.7 : 5.5 for 10-90, 10-100, 0-100 %; one power of depth is out; bottom tenth about 40 times the middle if read as place.
+- Next: brief and card on the slid and centred windows of the Naumann LFP set, already on this computer; values not looked at.

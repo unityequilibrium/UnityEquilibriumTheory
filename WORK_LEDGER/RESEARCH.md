@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1260. Counts describe records, not accomplishments.
+Indexed entries: 1261. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-22 | [WR1: wear by place or by depth (core)](2026/2026-12-22.md#wr1-wear-by-place-or-by-depth-core) (L63) | research-core | explicit_stream_and_area |
 | 2026-12-22 | [T058 reader test now runs on GitHub too (core)](2026/2026-12-22.md#t058-reader-test-now-runs-on-github-too-core) (L53) | research-core | explicit_stream_and_area |
 | 2026-12-22 | [T058: author approves L2 (standards)](2026/2026-12-22.md#t058-author-approves-l2-standards) (L43) | research-standards | explicit_stream_and_area |
 | 2026-12-22 | [T058 run: PASS on average, opposite misses in single windows (core)](2026/2026-12-22.md#t058-run-pass-on-average-opposite-misses-in-single-windows-core) (L33) | research-core | explicit_stream_and_area |

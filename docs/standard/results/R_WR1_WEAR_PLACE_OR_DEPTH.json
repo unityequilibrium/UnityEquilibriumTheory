@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_WR1_WEAR_PLACE_OR_DEPTH",
+  "claim_id": "C_WEAR_PLACE_OR_DEPTH",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "tile ratio a(wide)/mean a(K tiles), 24 draws, K = 2, 3, 5",
+      "value": "K^s within 1e-10 for any place part",
+      "uncertainty": null,
+      "unit": "ratio"
+    },
+    {
+      "name": "slope of wear per round against depth, windows centred on rest, place only",
+      "value": "p within 1e-9, although s = 0",
+      "uncertainty": null,
+      "unit": "exponent"
+    },
+    {
+      "name": "wear along a random path against crossing count (24 paths)",
+      "value": "agree within 2e-4",
+      "uncertainty": null,
+      "unit": "relative"
+    },
+    {
+      "name": "exploration of seen data: wear per round in 10-90, 10-100, 0-100 % (T058 cells, slowest pace, 9 % loss)",
+      "value": "1 : 1.7 : 5.5",
+      "uncertainty": "redraws of the cells 5-95 %: 1.5-1.9 and 4.8-6.3",
+      "unit": "ratio"
+    },
+    {
+      "name": "exploration: top and bottom tenth over the middle, read as place",
+      "value": "7 and 39",
+      "uncertainty": "redraws 5.8-9.0 and 34-46; other paces and losses 4-8 and 33-80",
+      "unit": "ratio"
+    },
+    {
+      "name": "exploration: depth exponent needed for the two steps",
+      "value": "4.5 and 11",
+      "uncertainty": "redraws 3.6-5.4 and 10-12",
+      "unit": "exponent"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_wear_place.py",
+    "commit": "8577bbe1d"
+  },
+  "artifacts": [],
+  "date": "2026-12-22",
+  "note": "The author confirmed in chat 2026-12-22 that 'burns much, lives short' takes both the pace against the own store and how deep each round draws on it. Damage of a sweep = d^s int w dx: w the place part, s the depth part. Windows centred on the rest level give a power of depth even when nothing remembers depth, so the usual depth series cannot separate the two; equal tiles give s alone, a slid window gives the place part alone. The T058 numbers were looked at after that run: an exploration, not a test. They exclude a single power of depth for those cells, not a mix or another depth law. Field: Basquin, Coffin-Manson, rainflow counting; for batteries Ecker et al. 2014 and the published model of the T058 data authors, which is a place law. Speed, clock wear, repair and wear that slows itself are left out. Mapping is AI. Not UET-distinct. Claude Opus 5.6."
+}

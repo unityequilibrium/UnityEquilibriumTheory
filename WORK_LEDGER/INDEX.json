@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 115,
-    "entries": 1519,
+    "entries": 1520,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1260,
+      "research": 1261,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -590,8 +590,8 @@
     },
     {
       "path": "2026/2026-12-22.md",
-      "sha256": "cd662a6fef392391fae961335e4fa82ebe7a175e8f6a11c2ef82dabb30d9414d",
-      "entries": 6
+      "sha256": "c12795109f5c24686fd533e26e50cf38d0ad10e52f320dbd529f6c065ff44726",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -30931,9 +30931,29 @@
       "source": "2026/2026-12-22.md",
       "anchor": "t058-reader-test-now-runs-on-github-too-core",
       "start_line": 53,
-      "end_line": 61,
+      "end_line": 62,
       "title": "T058 reader test now runs on GitHub too (core)",
-      "entry_sha256": "b4f7f626b31c5047f8e61aaeee9d330e432cc3d551bc48a1532319c17ff5fb8f",
+      "entry_sha256": "e8125d6785f6e956c3ba9bd722d6ef17ebeb754e6ad824f1cd6e9eaf3b75f5c0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#wr1-wear-by-place-or-by-depth-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "wr1-wear-by-place-or-by-depth-core",
+      "start_line": 63,
+      "end_line": 71,
+      "title": "WR1: wear by place or by depth (core)",
+      "entry_sha256": "18c320d0b8935b2e539ca550229bcb97fc8b2af92ee21f57504a568c56a7e535",
       "stream": "research",
       "areas": [
         "research-core"
