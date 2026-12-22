@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 115,
-    "entries": 1521,
+    "entries": 1522,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1262,
+      "research": 1263,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -590,8 +590,8 @@
     },
     {
       "path": "2026/2026-12-22.md",
-      "sha256": "dc5e1f689f8fcf05214d0be211b956d9b831357aea4da4ea577d650613c6d268",
-      "entries": 8
+      "sha256": "de8bf6430fb628c90492c1e09a18d2c91658b10361f28bf043bef8725d767ab4",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -30971,9 +30971,29 @@
       "source": "2026/2026-12-22.md",
       "anchor": "t059-drafted-depth-and-place-of-use-core",
       "start_line": 73,
-      "end_line": 81,
+      "end_line": 82,
       "title": "T059 drafted: depth and place of use (core)",
-      "entry_sha256": "fb1611c7b359ecbe0dd72277450267e9a33304af6eba57e26f62224441c285b9",
+      "entry_sha256": "970a9e56fe8d8ed3cc540b5c0a705d4aa0d97f3ef2f506606e035fb1c2bf6a87",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#t059-run-failed-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "t059-run-failed-core",
+      "start_line": 83,
+      "end_line": 91,
+      "title": "T059 run: FAILED (core)",
+      "entry_sha256": "78b22a0c5a381e780ab086d6fddb9d9f00c4225cdc4e16bb426b8c63a531d65b",
       "stream": "research",
       "areas": [
         "research-core"

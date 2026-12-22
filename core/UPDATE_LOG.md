@@ -1795,3 +1795,9 @@ commit: d07d30813 (code) + this commit (records)
 - Set by three 20 % windows, the 80 % window and stored cells; judged on the 40, 10 and 5 % windows, each on its own.
 - Made-up cells: a true law fails at most 8 % of the time; the authors' published fit gives q = 0.89, 1.23, 1.42 and fails 78-88 %. Forecast: FAILED.
 - Waits for the author's approval; no capacity value of these windows has been read.
+
+## 2026-12-22 T059 run: FAILED
+- q = 0.71, 1.77, 3.24 at 40, 10, 5 % depth; no redraw inside the limit. C_WEAR_DEPTH_POWER_LFP is FAILED.
+- Narrow use around half charge loses 9 % in 31-45 days against 121 for the 80 % window, then part of it comes back.
+- Cause: 'capacity lost = damage' is wrong for this cell type; much of the loss is store that is present but out of reach (Spingler et al. 2020). The AI missed that paper before drafting.
+- The formal relation of WR1 and the store account are not hit. Next question: broken store against stuck store.

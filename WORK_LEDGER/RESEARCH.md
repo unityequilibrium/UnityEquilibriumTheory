@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1262. Counts describe records, not accomplishments.
+Indexed entries: 1263. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-22 | [T059 run: FAILED (core)](2026/2026-12-22.md#t059-run-failed-core) (L83) | research-core | explicit_stream_and_area |
 | 2026-12-22 | [T059 drafted: depth and place of use (core)](2026/2026-12-22.md#t059-drafted-depth-and-place-of-use-core) (L73) | research-core | explicit_stream_and_area |
 | 2026-12-22 | [WR1: wear by place or by depth (core)](2026/2026-12-22.md#wr1-wear-by-place-or-by-depth-core) (L63) | research-core | explicit_stream_and_area |
 | 2026-12-22 | [T058 reader test now runs on GitHub too (core)](2026/2026-12-22.md#t058-reader-test-now-runs-on-github-too-core) (L53) | research-core | explicit_stream_and_area |

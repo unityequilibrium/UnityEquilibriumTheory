@@ -4,7 +4,7 @@
 >
 > The Thai and English files have the same content. Edit both together.
 
-![Evidence](https://img.shields.io/badge/claims-189_L1_·_34_L2_·_8_FAILED-blue)
+![Evidence](https://img.shields.io/badge/claims-189_L1_·_34_L2_·_9_FAILED-blue)
 ![Topics](https://img.shields.io/badge/topics-6_research_·_13_future_concepts-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
@@ -146,7 +146,7 @@ What UET can add is a tested map of where one set of rules holds across fields, 
 ## 4. Evidence so far
 
 Levels follow [`docs/STANDARD.md`](docs/STANDARD.md): `L1` internally consistent, `L2` confronted with external data, `L3` externally replicated.
-The registry is [`docs/standard/claims.json`](docs/standard/claims.json) (234 claims: 3 at L0, 189 at L1, 34 at L2, 8 FAILED; none at L3).
+The registry is [`docs/standard/claims.json`](docs/standard/claims.json) (234 claims: 2 at L0, 189 at L1, 34 at L2, 9 FAILED; none at L3).
 Test criteria were committed and approved before each comparison. None of these comparisons was blind.
 
 **Failed** (kept as results, not hidden):
@@ -187,6 +187,7 @@ Test criteria were committed and approved before each comparison. None of these 
 | T054 | Baroclinic annular mode natural frequency from forcing alone (baroclinicity and eddy flux as two stores; topic 0.10) | L2 PASS (not blind): sigma_E/tau_b = 0.0433 /day^2 against the fitted 0.05, R = 0.87 |
 | T057 | Battery life at five faster paces from storage and the slowest pace (lives counted in rounds of the own store) | L2 PASS at the edge of the limit (not blind): within a factor 1.2 at 9 % loss; about one repeat in three would pass, and at 3-4 % loss it would fail |
 | T058 | The same rule in a second cell chemistry (NMC, 48 cells at 40 C, stricter card) | L2 PASS (not blind): q = 1.10, 1.11, 0.99 averaged over three charge windows; in single windows the misses reach 1.3 with opposite signs, and none would pass alone |
+| T059 | Battery wear at 40, 10 and 5 % depth of use from the dearness of the place and one power of depth (LFP) | FAILED: misses by 0.71, 1.77 and 3.24 times; narrow use around half charge loses capacity sooner, and much of that loss is store that is stuck and comes back, not wear |
 | T017 | Yeast cell cycles (biology) | L2 PASS: doubling time from single-cell cycle times matches the counted one in all five conditions |
 | T019 | Eöt-Wash equivalence-principle data (gravity) | L2 PASS: bounds the portal to g_c ≤ 1.30×10⁻¹² eV for ranges 2 m to 10⁵ m |
 | Route B | Lunar laser ranging (gravity, AI proposal) | L2 PASS: bounds a coupling to free-energy destruction, time constant ≤ 1.46×10⁸ yr |

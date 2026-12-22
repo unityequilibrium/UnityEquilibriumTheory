@@ -1981,9 +1981,11 @@
     {
       "claim_id": "C_WEAR_DEPTH_POWER_LFP",
       "statement": "For one lithium iron phosphate cell type at 40 C and 1C/1C, the wear per round of windows of 40, 10 and 5 % depth follows within a factor 1.2 in life from the dearness of the place, measured with three 20 % windows, times one power of the depth, measured with an 80 % window, added to the wear in storage.",
-      "level": "L0_SPECULATIVE",
-      "evidence": [],
-      "note": "Awaits Test Card T059 (draft). The published fit of the data's authors to these same data lets one expect FAILED for the narrow windows. Application of C_WEAR_PLACE_OR_DEPTH; not UET-distinct."
+      "level": "FAILED",
+      "evidence": [
+        "R_T059_BATTERY_WINDOWS"
+      ],
+      "note": "Test Card T059 FAILED (2026-12-22): q = 0.71, 1.77, 3.24 at 40, 10, 5 % depth. Capacity lost in shallow cycling of this cell type is in large part store that is present but cannot be reached and comes back (Spingler, Naumann, Jossen 2020), so it does not measure wear. C_WEAR_PLACE_OR_DEPTH as a formal relation is not hit."
     },
     {
       "claim_id": "C_STORE_ROUNDS_BATTERY",

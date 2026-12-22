@@ -283,5 +283,5 @@
     "docs/data/external/batteries/naumann_lfp/naumann_lfp_windows_request.json"
   ],
   "claim_boundary": "Methodological coverage of the T059 comparison only. The evidence level is set in docs/standard.",
-  "next_action": "Wait for the author's approval of T059, then run once."
+  "next_action": "Run once on 2026-12-22 (FAILED); see R_T059_BATTERY_WINDOWS. No rerun planned."
 }
