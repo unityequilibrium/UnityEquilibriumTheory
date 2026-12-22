@@ -1772,3 +1772,9 @@ commit: d07d30813 (code) + this commit (records)
 - Stricter than T057: mean over loss levels and charge windows, and the outcome must survive redrawing the cells; T057 data would be INCONCLUSIVE under the averaging.
 - Made-up cells: a true law passes 73-95 % of the time with quiet cells, 5-18 % with noisy ones; it almost never fails.
 - Waits for the author's approval of the card and the 333 MB download.
+
+## 2026-12-22 T058 run: the store-round rule in a second cell chemistry
+- PASS by the card's rule: q = 1.10, 1.11, 0.99 (limit 1.2) over losses of 6-11.5 %, every redraw of the cells passes; run once (77e1fb537).
+- The average hides opposite misses: 0-100 % window down to 0.78, narrower windows up to 1.24; no window alone would pass.
+- On average the middle paces live longer than the law in both chemistries; constant wear per round is a fair average, not exact.
+- C_STORE_ROUNDS_BATTERY_NMC to L1; L2 waits for the author.

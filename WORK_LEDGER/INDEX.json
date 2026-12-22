@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 115,
-    "entries": 1516,
+    "entries": 1517,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1257,
+      "research": 1258,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -590,8 +590,8 @@
     },
     {
       "path": "2026/2026-12-22.md",
-      "sha256": "82a72539396b237450435833e7f771d29a89eb2c15f5d05f89ae56c28634cb64",
-      "entries": 3
+      "sha256": "9a9fb94c5efc8136f2dd5358d51bb1ab8b69ae24e960a363c64f9963f260486f",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -30871,9 +30871,29 @@
       "source": "2026/2026-12-22.md",
       "anchor": "t058-drafted-a-second-cell-type-core",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "T058 drafted: a second cell type (core)",
-      "entry_sha256": "bbd15775fd04d0e59344991dffec98e8214ae9da9b2fd34e78399df62c174fee",
+      "entry_sha256": "f47eb6c44c93d64d7bb40914dca1d00aaa30f8a952ac6de220d5905def985124",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#t058-run-pass-on-average-opposite-misses-in-single-windows-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "t058-run-pass-on-average-opposite-misses-in-single-windows-core",
+      "start_line": 33,
+      "end_line": 41,
+      "title": "T058 run: PASS on average, opposite misses in single windows (core)",
+      "entry_sha256": "107c638d31a35585a85f7284b2c2bfb86bfdc43c4c2fdf2a0aac5429465177cc",
       "stream": "research",
       "areas": [
         "research-core"
