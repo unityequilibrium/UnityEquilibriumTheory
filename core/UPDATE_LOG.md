@@ -1778,3 +1778,8 @@ commit: d07d30813 (code) + this commit (records)
 - The average hides opposite misses: 0-100 % window down to 0.78, narrower windows up to 1.24; no window alone would pass.
 - On average the middle paces live longer than the law in both chemistries; constant wear per round is a fair average, not exact.
 - C_STORE_ROUNDS_BATTERY_NMC to L1; L2 waits for the author.
+
+## 2026-12-22 T058: author approves L2
+- C_STORE_ROUNDS_BATTERY_NMC to L2_CONFRONTED by the author in chat; numbers, limits and wording unchanged.
+- The claim keeps both halves: within 1.2 averaged over three charge windows, up to 1.3 in a single window; C_STORE_ROUNDS stays at L1.
+- Next: why the wear per round depends on the way of use.

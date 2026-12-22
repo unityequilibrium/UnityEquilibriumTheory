@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 115,
-    "entries": 1517,
+    "entries": 1518,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1258,
+      "research": 1259,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -590,8 +590,8 @@
     },
     {
       "path": "2026/2026-12-22.md",
-      "sha256": "9a9fb94c5efc8136f2dd5358d51bb1ab8b69ae24e960a363c64f9963f260486f",
-      "entries": 4
+      "sha256": "2992979f385c084342fa4d1d81717af3ea8e8972ce11b24b8f0b338839f7c547",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -30891,12 +30891,32 @@
       "source": "2026/2026-12-22.md",
       "anchor": "t058-run-pass-on-average-opposite-misses-in-single-windows-core",
       "start_line": 33,
-      "end_line": 41,
+      "end_line": 42,
       "title": "T058 run: PASS on average, opposite misses in single windows (core)",
-      "entry_sha256": "107c638d31a35585a85f7284b2c2bfb86bfdc43c4c2fdf2a0aac5429465177cc",
+      "entry_sha256": "c1d4d464268f85c3a75429408b0f8b5e7eeaa59442ff1b0b2e638a6bb57be9b6",
       "stream": "research",
       "areas": [
         "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#t058-author-approves-l2-standards",
+      "source": "2026/2026-12-22.md",
+      "anchor": "t058-author-approves-l2-standards",
+      "start_line": 43,
+      "end_line": 51,
+      "title": "T058: author approves L2 (standards)",
+      "entry_sha256": "664f8b618809f80a5b38acc4690d3d92411e7694dff85c84489e840df49dad79",
+      "stream": "research",
+      "areas": [
+        "research-standards"
       ],
       "related_streams": [
         "research"
