@@ -24,10 +24,14 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
+import zipfile
 from math import exp, sqrt
 from pathlib import Path
+from xml.etree import ElementTree
 
 import numpy as np
+from scipy.io import loadmat
 
 ROOT = Path(__file__).resolve().parents[3]
 CARD = ROOT / "docs/standard/tests/T057.json"
@@ -120,10 +124,37 @@ def _files():
     return out
 
 
+def _sheet(path):
+    """Cells of the first sheet of an xlsx file as {reference: text or number} (standard library only)."""
+    n = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
+    with zipfile.ZipFile(path) as z:
+        words = ["".join(t.text or "" for t in s.iter(n + "t")) for s in ElementTree.fromstring(z.read("xl/sharedStrings.xml"))]
+        cells = {}
+        for c in ElementTree.fromstring(z.read("xl/worksheets/sheet1.xml")).iter(n + "c"):
+            v = c.find(n + "v")
+            if v is not None:
+                cells[c.get("r")] = words[int(v.text)] if c.get("t") == "s" else float(v.text)
+    return cells
+
+
 def load(files):
-    """(storage, points) from the two files. Completed after the download from names, headings and shapes only, values masked, in a
-    commit of its own before the run (brief, item B4)."""
-    raise SystemExit("file layout not read yet; see the brief, item B4")
+    """(storage, points) in days and percent of the first check-up. Written after the download from names, headings, shapes, units and the
+    round counts only; no capacity value was looked at (brief, item B4). The use file holds the mean of the cells of each point and no
+    time; rounds / pace gives 884 days for the 885 of the storage table."""
+    s = _sheet(files["storage"])
+    if s["A2"] != "Storage time / hours" or s["K2"] != "TP_40°C,50%SOC":
+        raise SystemExit("storage table: headings differ from those read for the card")
+    rows = range(3, 38)
+    hours, ah = np.array([s[f"A{r}"] for r in rows]), np.array([s[f"K{r}"] for r in rows])
+    storage = (hours / 24, 100 * (1 - ah / ah[0]))
+    m = loadmat(files["use"])
+    points = {}
+    for j, name in enumerate(m["Legend_Vec"].ravel()):
+        got = re.fullmatch(r"Testpoint Cyclization_40°C_50%SOC_80%DOD_([\d.]+)C_([\d.]+)C_CC", str(name.ravel()[0]))
+        c = (float(got[1]), float(got[2]))
+        rounds, cap = m["X_Axis_Data_Mat"][:, j], m["Y_Axis_Data_Mat"][:, j]
+        points[c] = (rounds / pace(*c), 100 * (1 - cap / cap[0]))
+    return storage, points
 
 
 def main():

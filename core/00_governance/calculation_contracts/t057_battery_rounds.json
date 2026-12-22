@@ -223,10 +223,24 @@
       "availability": "REQUIRED"
     },
     {
+      "path": "docs/data/external/batteries/naumann_lfp/cycle_xCyC_80DOD_40C_Capacity_CC_CV_FEC.mat",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "a5022e805a20a64a81e1699dec7bd63c73d8e7959543ec9df78cef99ef3ed782",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/batteries/naumann_lfp/calendar_DischargeCapacity.xlsx",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "c684bdb2adc7314d7cf943b472068694e20425af8f84fbf249d5d7554dc7e3f0",
+      "availability": "REQUIRED"
+    },
+    {
       "path": "core/03_lanes/persistence/t057_battery_rounds.py",
       "kind": "working_file",
       "role": "code",
-      "sha256": "c1e3ff3c83e96192a095304f8a0ccce9e55c2bc8d2d78f460746ac1ec4ff504e",
+      "sha256": "28f09352571630cab7677851f6479a065a58352dd0cba9f2845d8ecf531694a1",
       "availability": "REQUIRED"
     },
     {
@@ -240,7 +254,7 @@
       "path": "core/05_tests/physics/test_t057_battery_method.py",
       "kind": "working_file",
       "role": "code",
-      "sha256": "9a2afb1693c6d0f3737a748ea33d6555c920e3f554174c3569802e5a1d6405e2",
+      "sha256": "5eedeae35da5b1baa1dc1c064556b578bc52c3faa4af820b752bb2cc9f1053f0",
       "availability": "REQUIRED"
     }
   ],
@@ -255,5 +269,5 @@
     "docs/data/external/batteries/naumann_lfp/naumann_lfp_request.json"
   ],
   "claim_boundary": "Methodological coverage of the T057 comparison only. The evidence level is set in docs/standard.",
-  "next_action": "Author approval of T057 and of the download of two files (25 kB); then the file reader, this contract again, and one run."
+  "next_action": "Run once, then record R_T057 and the outcome."
 }

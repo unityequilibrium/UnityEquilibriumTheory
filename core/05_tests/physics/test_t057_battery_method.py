@@ -91,3 +91,14 @@ def test_script_refuses_without_approval(tmp_path, monkeypatch):
     monkeypatch.setattr(t57, "CARD", card)
     with pytest.raises(SystemExit, match="not approved"):
         t57.main()
+
+
+def test_reader_gives_the_points_of_the_card():
+    """Which points, how many check-ups and whether the clocks agree; nothing about how the capacity went."""
+    storage, points = t57.load(t57._files())
+    assert set(points) == {(1.0, 1.0), (0.5, 0.5), (0.2, 0.2), (0.5, 1.0), (1.0, 0.5), (1.0, 2.0)}
+    assert len(storage[0]) == 35 and storage[0][-1] == pytest.approx(885, abs=1)
+    for c, (days, loss) in points.items():
+        assert len(days) == 35 and loss[0] == 0 and np.all(np.diff(days) >= 0)
+        if c != (1.0, 2.0):  # this one stood still for one interval
+            assert days == pytest.approx(storage[0], abs=3)
