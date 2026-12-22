@@ -1,0 +1,16 @@
+{
+  "dataset": "Luh and Blank, ageing of a commercial NMC / graphite-SiO cell (LG INR18650HG2), 228 cells, version 2: result data",
+  "licence": "CC BY 4.0",
+  "files": [
+    {
+      "role": "archive",
+      "dataset_doi": "10.35097/1969",
+      "page": "https://radar.kit.edu/radar/en/dataset/CoNQplSNoVeXExyV",
+      "size_published": "333.4 MB",
+      "md5": "aa60c8fd08755a253ac7479dde41c93d",
+      "path": "docs/data/external/batteries/luh_nmc/private/",
+      "public": false
+    }
+  ],
+  "note": "Fixed 2026-12-22 for T058, before any file was downloaded. Size and MD5 are the values the repository shows on the dataset page. The archive is too large for the repository and stays local; the sha256 of each cell file used is added here after the download, before the run. Prepared by Claude Opus 5.6."
+}

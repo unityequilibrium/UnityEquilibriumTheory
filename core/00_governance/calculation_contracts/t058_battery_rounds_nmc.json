@@ -1,0 +1,266 @@
+{
+  "schema_version": "uet-calculation-contract-v1",
+  "contract_id": "t058_battery_rounds_nmc",
+  "profile": "PHYSICAL_COMPARISON",
+  "review": {
+    "status": "INCOMPLETE",
+    "reviewer": "agent:claude-t058",
+    "rationale": "Methodological contract for Test Card T058. The evidence decision lives in docs/standard.",
+    "coverage_evidence": [
+      "core/03_lanes/persistence/uet_store_rounds.py",
+      "core/05_tests/physics/test_t058_battery_method.py"
+    ]
+  },
+  "question": "Do storage and the slowest pace give the life of a second lithium-ion cell chemistry at the other paces, with clock wear and one constant wear per round adding up?",
+  "output": {
+    "quantity": "ratio q of measured to calculated time to a capacity-loss level for each judged pace (mean over windows and levels), and the verdict",
+    "unit": "1",
+    "domain": "One NMC / graphite-SiO cell type, 40 C, three charge windows",
+    "accuracy": "About 6 to 8 % on q for 0.3 % check-up scatter and 3 % between cells (made-up cells); PASS within a factor 1.2, FAIL outside 1.35.",
+    "claim_intent": "DIAGNOSTIC"
+  },
+  "model": {
+    "formula_ids": [
+      "SR1_STORE_ROUNDS"
+    ],
+    "assumptions": "Damage from the clock and from use add; the same wear per round at every pace; life ends at a fixed capacity loss.",
+    "approximation": "Mean over the cells of a point; stored cells below the level run on as the square root of time; warming of cells in use not corrected.",
+    "initial_boundary": "New cells; loss counted from the first check-up.",
+    "drive_environment": "Constant temperature and constant charge and discharge rates.",
+    "parameters": "h0 from four stored charges, a from the slowest pace in each window; none fitted to the judged paces."
+  },
+  "data_policy": {
+    "uses_observations": true,
+    "calibration_ids": [],
+    "comparison_ids": [
+      "LUH_NMC_REQUEST"
+    ],
+    "independent_validation": false,
+    "holdout_policy": "Stored cells and the slowest pace of the same data set fix h0 and a and are not judged; the other paces are judged once. Some result sentences about other conditions were seen; CONSTRAINT card."
+  },
+  "observation": {
+    "system_partition": {
+      "role_mode": "RELATIONAL",
+      "accounting_component_id": "system_state",
+      "boundary": "One cell between its terminals: capacity store and its lasting parts.",
+      "systems": [
+        {
+          "id": "populations",
+          "state": "Capacity still usable and damage carried from round to round",
+          "state_accounting": {
+            "kind": "INDEPENDENT",
+            "state_ids": [
+              "populations.state"
+            ],
+            "owner_ids": [],
+            "rule": "Each data value is judged once."
+          }
+        },
+        {
+          "id": "counts",
+          "state": "Published capacity check-ups",
+          "state_accounting": {
+            "kind": "INDEPENDENT",
+            "state_ids": [
+              "counts.record"
+            ],
+            "owner_ids": [],
+            "rule": "Observer record only."
+          }
+        }
+      ],
+      "couplings": [
+        {
+          "id": "population_signal",
+          "source": "populations",
+          "target": "counts",
+          "kind": "SIGNAL",
+          "component_id": "propagation",
+          "map": "Measurement chain handled upstream"
+        },
+        {
+          "id": "population_detection",
+          "source": "populations",
+          "target": "counts",
+          "kind": "DETECTION",
+          "component_id": "detector",
+          "map": "Published values"
+        },
+        {
+          "id": "counts_backaction",
+          "source": "counts",
+          "target": "populations",
+          "kind": "BACKACTION",
+          "component_id": "detector",
+          "map": "No admitted backaction"
+        }
+      ],
+      "observables": [
+        {
+          "id": "outcome",
+          "detector_id": "counts",
+          "target_systems": [
+            "populations"
+          ],
+          "backaction_targets": [
+            "populations"
+          ],
+          "backaction_scope_reason": "The cells are the only assessed owner; check-ups are part of the published procedure.",
+          "quantity": "capacity loss against time or rounds",
+          "readout_map": "Mean loss of the cells of a point; first time it reaches the common level",
+          "component_id": "detector"
+        }
+      ]
+    },
+    "source_state": "Cells stored or cycled under constant conditions.",
+    "generated_trace": "Capacity against time or rounds; not a UET trace variable.",
+    "carrier": "Electrical measurement.",
+    "observer_state": "Published check-ups of the battery test bench",
+    "readout": "q per pace and card outcome.",
+    "backaction": "Check-up cycles add a little use; not corrected.",
+    "frame": "Laboratory",
+    "time_convention": "days since the first check-up",
+    "product_level": "processed capacity series",
+    "corrections": [
+      {
+        "id": "selection_upstream",
+        "state": "APPLIED_UPSTREAM",
+        "evidence": "docs/data/external/batteries/luh_nmc/luh_nmc_request.json"
+      },
+      {
+        "id": "measurement_upstream",
+        "state": "APPLIED_UPSTREAM",
+        "evidence": "docs/data/external/batteries/luh_nmc/luh_nmc_request.json"
+      }
+    ]
+  },
+  "components": [
+    {
+      "id": "system_state",
+      "group": "system_state",
+      "disposition": "MODELED",
+      "reason": "Store with clock damage and wear per round (SR1).",
+      "evidence": [
+        "docs/data/external/batteries/luh_nmc/luh_nmc_request.json",
+        "core/03_lanes/persistence/uet_store_rounds.py"
+      ]
+    },
+    {
+      "id": "drive_environment",
+      "group": "drive_environment",
+      "disposition": "NOT_APPLICABLE",
+      "reason": "Constant conditions; temperature and rates enter as the test point.",
+      "evidence": []
+    },
+    {
+      "id": "propagation",
+      "group": "propagation",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Direct electrical measurement by the data's authors; not recomputed.",
+      "evidence": [
+        "docs/data/external/batteries/luh_nmc/luh_nmc_request.json",
+        "core/03_lanes/persistence/uet_store_rounds.py"
+      ]
+    },
+    {
+      "id": "frame_time",
+      "group": "frame_time",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Laboratory time as published, or rounds divided by the pace.",
+      "evidence": [
+        "docs/data/external/batteries/luh_nmc/luh_nmc_request.json",
+        "core/03_lanes/persistence/uet_store_rounds.py"
+      ]
+    },
+    {
+      "id": "detector",
+      "group": "detector",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Capacity from the authors' check-up procedure; not recomputed.",
+      "evidence": [
+        "docs/data/external/batteries/luh_nmc/luh_nmc_request.json",
+        "core/03_lanes/persistence/uet_store_rounds.py"
+      ]
+    },
+    {
+      "id": "processing",
+      "group": "processing",
+      "disposition": "MODELED",
+      "reason": "Common level, crossing times, q and verdict as fixed in Test Card T058.",
+      "evidence": [
+        "docs/data/external/batteries/luh_nmc/luh_nmc_request.json",
+        "core/03_lanes/persistence/uet_store_rounds.py"
+      ]
+    },
+    {
+      "id": "numerics",
+      "group": "numerics",
+      "disposition": "MODELED",
+      "reason": "Closed form and interpolation; checked on made-up cells.",
+      "evidence": [
+        "docs/data/external/batteries/luh_nmc/luh_nmc_request.json",
+        "core/03_lanes/persistence/uet_store_rounds.py"
+      ]
+    }
+  ],
+  "error_budget": {
+    "unit": "1",
+    "numerical": "Closed form, linear between check-ups; 2e-3 on q on made-up cells without scatter.",
+    "approximation": "Trapezoid weights over four stored charges for the clock of a window.",
+    "measurement": "0.3 % per check-up and 3 % between cells give about 6 to 8 % on q; 0.5 % and 5 % give 9 to 14 %.",
+    "systematic": "Levels, windows, weights and limits are AI choices fixed before the data.",
+    "omissions": "Wear that depends on the C-rate, heating, recovery of capacity after rest.",
+    "dependence": "Calibration points and judged paces come from the same laboratory and cell type.",
+    "acceptance": "Outcome categories fixed in Test Card T058.",
+    "omission_limit": null
+  },
+  "identities": [
+    {
+      "path": "docs/data/external/batteries/luh_nmc/luh_nmc_request.json",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "d9eff6540fb079d88bfdf82f788bf5421edb495fb3ebbd1402c193178ab8fd47",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/persistence/t057_battery_rounds.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "28f09352571630cab7677851f6479a065a58352dd0cba9f2845d8ecf531694a1",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/persistence/t058_battery_rounds_nmc.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "cca33046ebc4ea5d30707081325597172b31bdbe10aa4310dfebfe7ad93c6742",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/persistence/uet_store_rounds.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "4e7a0ebdeae5560d4aafa08116c8051efd27b34f939727701162fe49fab7f15c",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/05_tests/physics/test_t058_battery_method.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "62bad42a0244cfc093f169feb68accc8d6fc736fbd73569683b47a452d931680",
+      "availability": "REQUIRED"
+    }
+  ],
+  "entrypoints": [
+    "core/03_lanes/persistence/t058_battery_rounds_nmc.py",
+    "core/03_lanes/persistence/uet_store_rounds.py"
+  ],
+  "evidence": [
+    "core/03_lanes/persistence/t058_battery_rounds_nmc.py",
+    "core/03_lanes/persistence/uet_store_rounds.py",
+    "core/05_tests/physics/test_t058_battery_method.py",
+    "docs/data/external/batteries/luh_nmc/luh_nmc_request.json"
+  ],
+  "claim_boundary": "Methodological coverage of the T058 comparison only. The evidence level is set in docs/standard.",
+  "next_action": "Wait for the author's approval of T058; then download, complete the reader, run once."
+}

@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1256. Counts describe records, not accomplishments.
+Indexed entries: 1257. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-22 | [T058 drafted: a second cell type (core)](2026/2026-12-22.md#t058-drafted-a-second-cell-type-core) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-22 | [T057: author approves L2 (standards)](2026/2026-12-22.md#t057-author-approves-l2-standards) (L13) | research-standards | explicit_stream_and_area |
 | 2026-12-22 | [T057 run: PASS at the edge of its limit (core)](2026/2026-12-22.md#t057-run-pass-at-the-edge-of-its-limit-core) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-21 | [T057 drafted: battery life at other paces from storage and one slow pace (core)](2026/2026-12-21.md#t057-drafted-battery-life-at-other-paces-from-storage-and-one-slow-pace-core) (L83) | research-core | explicit_stream_and_area |

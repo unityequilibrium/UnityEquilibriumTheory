@@ -1766,3 +1766,9 @@ commit: d07d30813 (code) + this commit (records)
 - C_STORE_ROUNDS_BATTERY to L2_CONFRONTED by the author in chat; numbers, limits and wording unchanged.
 - The PASS stays recorded as fragile; C_STORE_ROUNDS itself stays at L1.
 - Next: a second cell type, to see whether the wear per round is constant.
+
+## 2026-12-22 T058 drafted: is the wear per round constant in a second cell type?
+- C_STORE_ROUNDS_BATTERY_NMC at L0; Luh and Blank NMC cells at 40 C, 48 cells, archive and MD5 fixed before any download.
+- Stricter than T057: mean over loss levels and charge windows, and the outcome must survive redrawing the cells; T057 data would be INCONCLUSIVE under the averaging.
+- Made-up cells: a true law passes 73-95 % of the time with quiet cells, 5-18 % with noisy ones; it almost never fails.
+- Waits for the author's approval of the card and the 333 MB download.

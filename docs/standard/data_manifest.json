@@ -744,6 +744,18 @@
       "license": "CC BY 4.0",
       "visibility": "PUBLIC",
       "note": "Created before T057 approval and before any download; storage file from 10.17632/kxh42bfgtj.1. Prepared by Claude Opus 5.5."
+    },
+    {
+      "data_id": "LUH_NMC_REQUEST",
+      "description": "Request record for the result data (version 2) of 228 NMC / graphite-SiO cells: archive, published MD5, and after the download the sha256 of the cell files used",
+      "source": "Luh and Blank 2024 (Scientific Data 11, 1004), Karlsruhe Institute of Technology, RADAR4KIT",
+      "doi_or_url": "https://doi.org/10.35097/1969",
+      "retrieved": "2026-12-22",
+      "path": "docs/data/external/batteries/luh_nmc/luh_nmc_request.json",
+      "sha256": "d9eff6540fb079d88bfdf82f788bf5421edb495fb3ebbd1402c193178ab8fd47",
+      "license": "CC BY 4.0; raw archive kept local because of its size",
+      "visibility": "PUBLIC",
+      "note": "Created before T058 approval and before any download. Prepared by Claude Opus 5.6."
     }
   ]
 }

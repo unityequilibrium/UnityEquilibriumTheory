@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 115,
-    "entries": 1515,
+    "entries": 1516,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1256,
+      "research": 1257,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -590,8 +590,8 @@
     },
     {
       "path": "2026/2026-12-22.md",
-      "sha256": "693219e9fbad6b3a29f03bfcf5f7770b068e4daf56a9c68f188f11dbf520524e",
-      "entries": 2
+      "sha256": "82a72539396b237450435833e7f771d29a89eb2c15f5d05f89ae56c28634cb64",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -30851,12 +30851,32 @@
       "source": "2026/2026-12-22.md",
       "anchor": "t057-author-approves-l2-standards",
       "start_line": 13,
-      "end_line": 21,
+      "end_line": 22,
       "title": "T057: author approves L2 (standards)",
-      "entry_sha256": "6f4a7bbce7779e4b8fa41f51ecf58985d05739900e6dddccdc869b7b931b1ca5",
+      "entry_sha256": "d361792b4032f538ef767b18f78eb43815e42bc1ab64486758ad8820312cb6af",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#t058-drafted-a-second-cell-type-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "t058-drafted-a-second-cell-type-core",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "T058 drafted: a second cell type (core)",
+      "entry_sha256": "bbd15775fd04d0e59344991dffec98e8214ae9da9b2fd34e78399df62c174fee",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"

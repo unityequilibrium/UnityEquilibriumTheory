@@ -429,3 +429,6 @@ docs/topics/**/Result/_Logs/
 
 # ERA5 reanalysis (Copernicus licence): raw yearly files for T056 stay local; sha256 listed in era5_bam_850_request.json.
 /docs/data/external/climate/era5_bam/private/
+
+# Luh and Blank 2024 battery archive (333 MB, CC BY 4.0): too large for the repository, kept local; hashes in luh_nmc_request.json.
+/docs/data/external/batteries/luh_nmc/private/
