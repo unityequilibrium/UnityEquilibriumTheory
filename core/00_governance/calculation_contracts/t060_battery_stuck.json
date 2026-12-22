@@ -35,7 +35,8 @@
       "NAUMANN_LFP_WINDOWS"
     ],
     "comparison_ids": [
-      "SPINGLER_LFP_REQUEST"
+      "SPINGLER_LFP_REQUEST",
+      "SPINGLER_LFP_FIG2D"
     ],
     "independent_validation": false,
     "holdout_policy": "Seven windows in the files of T059 set A and c. Ten windows that are only in the figure are judged once. Statements on them in the article text are known; CONSTRAINT card."
@@ -109,7 +110,7 @@
           ],
           "backaction_scope_reason": "The cells are the only assessed owner; check-ups are part of the published procedure.",
           "quantity": "capacity loss after 350 full rounds",
-          "readout_map": "Pixel of the mark in the published figure turned into percent with the axis ticks",
+          "readout_map": "Number printed above the arrow of each window in the published figure",
           "component_id": "detector"
         }
       ]
@@ -209,7 +210,7 @@
     "unit": "percentage points",
     "numerical": "Below 1e-4 on made-up cells without scatter.",
     "approximation": "1.46 points rms when one calibration window is left out.",
-    "measurement": "Reading of the figure checked at the windows shared with the files, at most 1 point rms.",
+    "measurement": "Printed numbers, rounded to 0.1 point (one to 1 point); checked at the windows shared with the files.",
     "systematic": "Same push in every window, voltage of the whole cell as the level, and the limits are AI choices fixed before the figure was opened.",
     "omissions": "Push that depends on depth, hysteresis, distance between parts, plating.",
     "dependence": "Same laboratory and cell type; the shared windows may be the same cells.",
@@ -221,7 +222,21 @@
       "path": "docs/data/external/batteries/spingler_lfp/spingler_lfp_request.json",
       "kind": "working_file",
       "role": "input",
-      "sha256": "7f0199fc40c65e5ea23243b079f508655f276cf30ea3f6a4471aed07ba471ad6",
+      "sha256": "974105bf5114fec5e4bfbb35c4369256f9a7238687ef0bdf72b0ced0a4427d02",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/batteries/spingler_lfp/jesab7900f2_hr.jpg",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "679252a5d5d1eaacd2fbed2e3bd35bc5638d68b87fb0f599e332225189ad8a95",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/batteries/spingler_lfp/spingler_fig2d_reading.json",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "14ebae55cc2478a797f86686415a188c998d36021495ad2bd50060e5e2c7ae80",
       "availability": "REQUIRED"
     },
     {
@@ -299,5 +314,5 @@
     "docs/data/external/batteries/spingler_lfp/spingler_lfp_request.json"
   ],
   "claim_boundary": "Methodological coverage of the T060 comparison only. The evidence level is set in docs/standard.",
-  "next_action": "Wait for the author's approval; then download the figure, record the reading, run once."
+  "next_action": "Approved by the author; run once on 2026-12-22."
 }

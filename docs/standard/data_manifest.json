@@ -764,10 +764,22 @@
       "doi_or_url": "https://doi.org/10.1149/1945-7111/ab7900",
       "retrieved": "2026-12-22",
       "path": "docs/data/external/batteries/spingler_lfp/spingler_lfp_request.json",
-      "sha256": "7f0199fc40c65e5ea23243b079f508655f276cf30ea3f6a4471aed07ba471ad6",
+      "sha256": "974105bf5114fec5e4bfbb35c4369256f9a7238687ef0bdf72b0ced0a4427d02",
       "license": "CC BY 4.0 (figure); BSD 3-Clause (voltage table)",
       "visibility": "PUBLIC",
-      "note": "Created for the draft of T060. The article text was read; the figure was not opened. Prepared by Claude Opus 5.6."
+      "note": "Created for the draft of T060 before the figure was opened; the sha256 of the figure was added after the approved download. Prepared by Claude Opus 5.6."
+    },
+    {
+      "data_id": "SPINGLER_LFP_FIG2D",
+      "description": "Capacity lost after 350 full rounds in 18 windows of use, the numbers printed in Fig. 2d",
+      "source": "Spingler, Naumann, Jossen 2020 (J. Electrochem. Soc. 167, 040526)",
+      "doi_or_url": "https://doi.org/10.1149/1945-7111/ab7900",
+      "retrieved": "2026-12-22",
+      "path": "docs/data/external/batteries/spingler_lfp/spingler_fig2d_reading.json",
+      "sha256": "14ebae55cc2478a797f86686415a188c998d36021495ad2bd50060e5e2c7ae80",
+      "license": "CC BY 4.0",
+      "visibility": "PUBLIC",
+      "note": "Read by Claude Opus 5.6 after the approval of T060 and before its run; the figure is kept beside it."
     },
     {
       "data_id": "LUH_NMC_REQUEST",

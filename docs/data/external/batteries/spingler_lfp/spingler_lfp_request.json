@@ -6,7 +6,8 @@
     "name": "Figure 2 (panel d is used)",
     "url": "https://content.cld.iop.org/journals/1945-7111/167/4/040526/revision1/jesab7900f2_hr.jpg",
     "size_bytes": 1040866,
-    "sha256": null
+    "sha256": "679252a5d5d1eaacd2fbed2e3bd35bc5638d68b87fb0f599e332225189ad8a95",
+    "path": "docs/data/external/batteries/spingler_lfp/jesab7900f2_hr.jpg"
   },
   "windows_mean_and_depth_percent": [
     [
@@ -174,5 +175,5 @@
       3.53049
     ]
   },
-  "note": "Prepared 2026-12-22 by Claude Opus 5.6 for the draft of T060. The article text (including Table II, the list of windows) has been read; the figure has not been opened. Its sha256 is added after the download, which needs the author's permission."
+  "note": "Prepared 2026-12-22 by Claude Opus 5.6 for the draft of T060. The article text (including Table II, the list of windows) has been read; the figure had not been opened when the card was drafted and approved. Downloaded 2026-12-22 with the author's permission; its sha256 was added then."
 }
