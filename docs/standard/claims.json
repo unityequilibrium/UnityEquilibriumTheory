@@ -1961,6 +1961,15 @@
       "note": "Statement 4 of core/UET_THEORY.md; the author gave the meaning in chat 2026-12-21 (enough in total, not reaching those who need it). Capacities, burn, intake, slope, delay and reserve are inputs; the clogging form, equal members and the row are AI choices; burn that adapts and several kinds of resource are outside. Field: Gale 1957 and max-flow min-cut, Sen 1981, Helbing 2001 and 2003, Newell's delayed car following, El Kaissi 2026 (passages, abstracts or search summaries as marked in the module). Mapping to money, food or traffic is AI and untested. Not UET-distinct."
     },
     {
+      "claim_id": "C_STUCK_STORE",
+      "statement": "Let store sit in two parts with shares m1, m2 and level mu(x), joined by a path k. The spread D of the fillings obeys dD/dt = (p - k (mu1 - mu2))/(m1 m2): it heals for mu' > 0 in tau = m1 m2/(k mu'), stays for mu' = 0 and grows by itself for mu' < 0. In use that sweeps a window evenly only the levels at its two ends count. Usable capacity is 1 - D; store drawn at pace u from mean X ends at R with X - R = m1 D0 exp(-R/(u tau)), so faster use reaches less. A part that lives on the path needs its shortfall to be at most k (mu(x1) - mu(0)): with flat levels an open path carries nothing, a fourth way to jam. A loss that later falls without anything added was at least by that much stuck, not broken.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SK1_STUCK_STORE"
+      ],
+      "note": "Refines C_JAM_PART_THRESHOLD and the store account. Formal; battery numbers in the result are exploration. What drives store to the wrong part is an input. Not UET-distinct."
+    },
+    {
       "claim_id": "C_STORE_ROUNDS",
       "statement": "Count a life in rounds of the system's own store, N = (energy burnt)/F0. Then N = 1 - F_end/F0 + (net intake)/F0: a system without intake that runs empty lives exactly one round at any pace, and every further round is paid by intake. A fed system at pace u = P/F with outside danger h0 and unrepaired damage a per round (as a share of what kills) lives T = 1/(h0 + a u) and at most 1/a rounds; its life answers to pace, -d ln T/d ln u, by exactly the share of wear a u/(h0 + a u). With constant repair r and no outside danger wear never kills below the pace r/a. A system whose parts do not last from round to round has a = 0, and its life does not depend on its pace.",
       "level": "L1_CONSISTENT",

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 115,
-    "entries": 1522,
+    "entries": 1523,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1263,
+      "research": 1264,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -590,8 +590,8 @@
     },
     {
       "path": "2026/2026-12-22.md",
-      "sha256": "de8bf6430fb628c90492c1e09a18d2c91658b10361f28bf043bef8725d767ab4",
-      "entries": 9
+      "sha256": "85abfc0c71163e856bc5a5c511b10f74f99cc077fb997c6b6e02e52846a11b2c",
+      "entries": 10
     },
     {
       "path": "2026-08-14.md",
@@ -30991,9 +30991,29 @@
       "source": "2026/2026-12-22.md",
       "anchor": "t059-run-failed-core",
       "start_line": 83,
-      "end_line": 91,
+      "end_line": 92,
       "title": "T059 run: FAILED (core)",
-      "entry_sha256": "78b22a0c5a381e780ab086d6fddb9d9f00c4225cdc4e16bb426b8c63a531d65b",
+      "entry_sha256": "ee74c8d38d7246e69888cdb8679a594bede247461658137f90546d20bbce96d1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#sk1-stuck-store-against-broken-store-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "sk1-stuck-store-against-broken-store-core",
+      "start_line": 93,
+      "end_line": 101,
+      "title": "SK1: stuck store against broken store (core)",
+      "entry_sha256": "7a12bb185da5f49762a7907f089845ab6c74aac5921332c035fc356838881da6",
       "stream": "research",
       "areas": [
         "research-core"

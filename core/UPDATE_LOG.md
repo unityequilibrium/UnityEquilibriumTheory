@@ -1801,3 +1801,10 @@ commit: d07d30813 (code) + this commit (records)
 - Narrow use around half charge loses 9 % in 31-45 days against 121 for the 80 % window, then part of it comes back.
 - Cause: 'capacity lost = damage' is wrong for this cell type; much of the loss is store that is present but out of reach (Spingler et al. 2020). The AI missed that paper before drafting.
 - The formal relation of WR1 and the store account are not hit. Next question: broken store against stuck store.
+
+## 2026-12-22 SK1: store that is there but stuck
+- Author's meaning (chat): stuck store is still the system's, but does not keep it going until it flows to where it is used.
+- Flow follows the difference of levels: rising levels heal a spread, flat ones keep it, falling ones widen it (C_STUCK_STORE, L1).
+- Usable = capacity minus spread; faster use reaches less; an open path with flat levels carries nothing, a fourth way to jam (JM1).
+- A loss that later falls was at least partly stuck. Seen battery data (exploration): at least 15 of 17 points after narrow use, 1.5 of 5 after full use.
+- Next: a possible card, loss in 17 charge windows against the voltage curve (Spingler et al. 2020, Fig. 2d); part of its outcome is known.
