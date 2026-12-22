@@ -9,7 +9,7 @@
   },
   "question": "Can the six statements of the theory hold together, is each one needed, and what follows from their one account?",
   "output": {
-    "quantity": "least feeding of what stands, time over which a system passes for closed, largest running deficit, reach of an old picture, trace of a life",
+    "quantity": "least feeding of what stands, time over which a system passes for closed, largest running deficit, reach of an old picture, trace of a life, least burn that holds a shape",
     "unit": "natural",
     "domain": "declared formal domain of the code",
     "accuracy": "exact or as asserted by the listed physics tests",
@@ -117,14 +117,14 @@
       "path": "core/03_lanes/persistence/uet_foundation.py",
       "kind": "working_file",
       "role": "code",
-      "sha256": "7398796b88fd0211cfde1c7d1ffeca707471f224c73da8ac93f23524caa7c05e",
+      "sha256": "f338749d983a1d391130a03285f6d936a0ecbc0d7043e2fc4b91f3e119731d97",
       "availability": "REQUIRED"
     },
     {
       "path": "core/05_tests/physics/test_foundation.py",
       "kind": "working_file",
       "role": "code",
-      "sha256": "401dd4be3464f40347b90ec93091aa3579297f3263473e02d37a09931817f47f",
+      "sha256": "9bc90f797c4fd99d75ba2a321c3f0d56c1038c70ae91296a1aae7fbb4303e5d2",
       "availability": "REQUIRED"
     }
   ],

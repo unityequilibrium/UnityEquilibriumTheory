@@ -11,7 +11,7 @@ management. A picture is as old as its journey, and tells about the present only
 
 Premises [AI ordering of the author's statements].
 P1 account   dF_i/dt = S_i - P_i - l_i + sum_j (J_ji - J_ij); nothing is made from nothing.
-P2 need      while it stands, P_i >= p_i > 0. The second law gives only P >= 0; p > 0 is what 'must burn to keep its shape' means.
+P2 need      while it stands, P_i >= p_i > 0. The second law gives only P >= 0; p > 0 is what 'must burn to keep its shape' means (see N8).
 P3 end       it is gone when its store is empty, or when it is struck. F counts from the least store it needs.
 P4 paths     0 <= J_ij <= K_ij, finite.
 P5 news      what is known of another system is a time a > 0 old.
@@ -36,6 +36,11 @@ N6. The trace of a life at a fixed temperature is Sigma = B/T = N F0/T, N the ro
 N7. All six hold together in one worked case (two members, one road, one far observer), every number of which can be redone by hand; and leaving
     out any one premise takes away at least one conclusion, so none is idle and none follows from the rest.
 
+N8. The need p is not a free number for a shape held against a bath by an added drive. The least burn is the rate at which the free energy of
+    the shape would fall if the drive were cut, p = -dF_shape/dt at that shape (Horowitz, Zhou and England 2017, eq. 11 and 13; restated and
+    checked here for a two-state shape, not new). So p can be measured by cutting the supply. p = 0 where the shape is a rest state: one paid
+    for once by changing the energies (a stone), or held by stored motion that is not drained (Allahverdyan and Khalafyan 2022).
+
 Said nowhere before, now premises or limits:
 - A burn that fades with the store (P = k F) never empties it. 'One round' needs the least store F_min: the life is ln(F0/F_min)/k and
   the rounds 1 - F_min/F0.
@@ -43,7 +48,8 @@ Said nowhere before, now premises or limits:
 - The whole universe has no larger system to feed it. The theory speaks of parts; structures bound by gravity need no burn to keep their
   shape and are outside P2.
 
-Field. Exergy balance, Prigogine; ruin of a reservoir (Moran's dam, largest running deficit) for N4; Gale 1957 for groups; near-decomposability
+Field. Exergy balance, Prigogine; P1 without paths is the free energy balance of Ge and Qian (1106.2564, eq. 5a), and running down on a fuel
+store is modelled by Liverpool et al. (2507.14294); ruin of a reservoir (Moran's dam, largest running deficit) for N4; Gale 1957 for groups; near-decomposability
 (Simon and Ando) for N3; retarded observation for N5. Each step is elementary and known in its field. Gain if it only matches: the premises can
 be counted, each has a stated job, and a reader can check the whole without running anything. Not UET-distinct.
 
@@ -121,6 +127,20 @@ def picture(F_seen, a, d_least, d_most):
 # --- N6 ----------------------------------------------------------------------------------------------------------
 def trace(rounds, F0, T):
     return rounds * F0 / T
+
+
+# --- N8: the least burn that holds a shape ------------------------------------------------------------------------
+def least_burn(x, up, down, T):
+    """Rate at which the free energy of a two-state shape (share x in the upper state) falls when nothing drives it."""
+    J = down * x - up * (1 - x)
+    return T * J * np.log(down * x / (up * (1 - x)))
+
+
+def burn_with_drive(x, up, down, T, back):
+    """Total burn when an added path with rate `back` out of the upper state, and the rate in that keeps x steady, holds the shape."""
+    J = down * x - up * (1 - x)
+    into = (J + back * x) / (1 - x)
+    return T * J * (np.log(down / up) + np.log(into / back))
 
 
 # --- N7: one worked case, and the same case with one premise left out --------------------------------------------

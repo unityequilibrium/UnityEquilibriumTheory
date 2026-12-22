@@ -129,6 +129,24 @@ def test_the_trace_of_a_life_from_the_entropy_it_makes():
     assert fn.trace(burnt / 2.0, 2.0, 300.0) == pytest.approx(8.0 / 300.0, rel=1e-6)
 
 
+def test_the_least_burn_that_holds_a_shape_is_how_fast_it_would_fall_apart():
+    rng = np.random.default_rng(7)
+    for _ in range(40):
+        T, gap, w, x = rng.uniform(0.3, 2), rng.uniform(0.1, 2), rng.uniform(0.2, 3), rng.uniform(0.05, 0.95)
+        up, down = w * exp(-gap / T), w
+        q = up / (up + down)
+        F = lambda y: gap * y + T * (y * log(y) + (1 - y) * log(1 - y))
+        flow, d = up * (1 - x) - down * x, 1e-6
+        falls = -(F(x + d) - F(x - d)) / (2 * d) * flow             # the shape left to itself
+        need = fn.least_burn(x, up, down, T)
+        assert need == pytest.approx(falls, rel=1e-5, abs=1e-9) and need >= 0
+        assert fn.least_burn(q, up, down, T) == pytest.approx(0, abs=1e-12)      # a rest state needs nothing
+        if x > q:
+            burns = [fn.burn_with_drive(x, up, down, T, b) for b in (0.1, 1.0, 10.0, 1e6)]
+            assert all(a > b for a, b in zip(burns, burns[1:])) and burns[-1] >= need - 1e-9
+            assert burns[-1] == pytest.approx(need, rel=1e-3, abs=1e-4)
+
+
 def test_a_burn_that_fades_with_the_store_never_empties_it():
     k, F0, F_min = 0.8, 5.0, 0.5
     r = fn.run([F0], lambda F, t: 0 * F, lambda F, t: k * F, lambda F, t: 0 * F, lambda F, t: np.zeros((1, 1)), 1e-3, 20000)
