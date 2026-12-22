@@ -48,17 +48,23 @@
       "unit": "of 6"
     },
     {
+      "name": "least burn against the rate at which the undriven shape loses free energy: 40 random two-state shapes",
+      "value": "agree within 1e-5; a drive never burns less, and a fast one reaches it",
+      "uncertainty": null,
+      "unit": "relative"
+    },
+    {
       "name": "deliberate errors caught by the tests",
-      "value": "25 of 25",
+      "value": "28 of 28",
       "uncertainty": "unchanged copy passes",
       "unit": "1"
     }
   ],
   "producer": {
     "script": "core/05_tests/physics/test_foundation.py",
-    "commit": "1e9e25858"
+    "commit": "af7da0896"
   },
   "artifacts": [],
   "date": "2026-12-22",
-  "note": "Wave FN1, for the first paper (core/PAPER1_FOUNDATION_DRAFT_TH.md). The ordering of the author's six statements into six premises is AI. Consistency is shown by one worked case in which all six hold; that none follows from the rest is shown by six variants of the case, each breaking one premise only. Elementary mathematics, each step known in its field (exergy balance, largest running deficit of a reservoir, Gale 1957, time-scale separation, retarded observation). Not an external comparison. Not UET-distinct. Claude Opus 5.6."
+  "note": "Wave FN1, for the first paper (core/PAPER1_FOUNDATION_DRAFT_TH.md). The ordering of the author's six statements into six premises is AI. Consistency is shown by one worked case in which all six hold; that none follows from the rest is shown by six variants of the case, each breaking one premise only. Elementary mathematics, each step known in its field (exergy balance, largest running deficit of a reservoir, Gale 1957, time-scale separation, retarded observation). The least burn that holds a shape is the bound of Horowitz, Zhou and England 2017, restated and checked for two states, not derived anew. Not an external comparison. Not UET-distinct. Claude Opus 5.6."
 }

@@ -1827,3 +1827,10 @@ commit: d07d30813 (code) + this commit (records)
 - Found assumed but unsaid: a least store, averages that do not suffice, one sink temperature, parts and not the whole universe.
 - Paper: core/PAPER1_FOUNDATION_DRAFT_TH.md (Thai, unread by the author). Finite paths (premise 4) have never met data.
 - Next: the author reads the draft and confirms the meaning of open or closed.
+
+## 2026-12-22 Paper 1, draft 2: the references read, and where the least burn comes from
+- The author confirmed: open or closed is relative to a span of time.
+- The least burn p is how fast the store of the shape would fall if the supply were cut (Horowitz, Zhou, England 2017; checked for two states). It is measurable, not a free number.
+- Outside premise 2: rest states, and shapes held by stored motion (Allahverdyan, Khalafyan 2022).
+- Result 5 without stores is Gale's theorem itself; only the store and the time left are added. New near neighbours: Ge and Qian; Liverpool et al. 2025.
+- Unread: Landauer, Prigogine; abstract only: Simon and Ando, Doolittle (paywall). Next: the author reads the draft.

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 115,
-    "entries": 1526,
+    "entries": 1527,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1267,
+      "research": 1268,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -590,8 +590,8 @@
     },
     {
       "path": "2026/2026-12-22.md",
-      "sha256": "dae6a66523cd37581c1e4bdbe91bd5051d66e7c7ee50ea276f8062b046cc1972",
-      "entries": 13
+      "sha256": "cc16db2508dd66ff6b3a91bb35989cee1481113708fe166244995889c996f562",
+      "entries": 14
     },
     {
       "path": "2026-08-14.md",
@@ -31071,9 +31071,29 @@
       "source": "2026/2026-12-22.md",
       "anchor": "paper-1-begun-the-six-statements-as-one-account-core",
       "start_line": 123,
-      "end_line": 131,
+      "end_line": 132,
       "title": "Paper 1 begun: the six statements as one account (core)",
-      "entry_sha256": "a2f3c66bc644dbe38a355358f008e81f856ef67c9ccde6ac5f1a1af9e38728b0",
+      "entry_sha256": "9837134f661537f82f45412fef8a289a40ead8ff085b7fd10d5a0051cb663fc4",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#paper-1-draft-2-references-read-least-burn-sourced-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "paper-1-draft-2-references-read-least-burn-sourced-core",
+      "start_line": 133,
+      "end_line": 141,
+      "title": "Paper 1, draft 2: references read, least burn sourced (core)",
+      "entry_sha256": "4bc9f7f373cd57402da154b7e70475303a6194f90c622a5318e96916fcfc57b1",
       "stream": "research",
       "areas": [
         "research-core"
