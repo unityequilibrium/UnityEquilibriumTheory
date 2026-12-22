@@ -1972,9 +1972,11 @@
     {
       "claim_id": "C_STUCK_BY_WINDOW_LFP",
       "statement": "For one lithium iron phosphate cell type at 1C/1C, the capacity lost after 350 full rounds in a window of charge follows, within 1.5 points rms and better than laws that know only the depth, from the loss in storage plus stuck store that heals in proportion to the voltage difference between the two ends of the window, with two numbers set on seven other windows.",
-      "level": "L0_SPECULATIVE",
-      "evidence": [],
-      "note": "Test Card T060 (DRAFT, waiting for the author). New claim after C_WEAR_DEPTH_POWER_LFP failed; second try on this line, so a FAIL stops it (STANDARD 16.4). The idea in words is Spingler, Naumann, Jossen 2020. Mapping AI_FROM_FIELD. Not UET-distinct."
+      "level": "FAILED",
+      "evidence": [
+        "R_T060_BATTERY_STUCK"
+      ],
+      "note": "Test Card T060 FAILED (2026-12-22): rms miss 1.10 points, a straight line in the depth 0.92. In 10 % windows the loss hardly depends on the levels at the ends. C_STUCK_STORE as a formal relation is not hit. Second failure on this line after T059: stopped (STANDARD 16.4). Not UET-distinct."
     },
     {
       "claim_id": "C_STORE_ROUNDS",

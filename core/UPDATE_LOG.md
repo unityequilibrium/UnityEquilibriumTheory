@@ -1814,3 +1814,9 @@ commit: d07d30813 (code) + this commit (records)
 - Leaving out one seen window at a time: 1.46 points rms, rivals 2.46 or more. A rival world passes in at most 2 %; a smooth place curve in up to 36 %.
 - The figure is not opened. Waiting for the author: approval, and permission to download it (1.0 MB, CC BY 4.0).
 - A FAIL stops this line (second try after T059).
+
+## 2026-12-22 T060 run: FAILED
+- rms miss 1.10 points in ten windows; a straight line in the depth 0.92. C_STUCK_BY_WINDOW_LFP is FAILED.
+- In windows of 10 % depth the loss hardly depends on the levels at the ends (6.4-7.7 % for a six-fold range of slopes).
+- Hit: the added assumptions (mean slope between the ends, same push everywhere, cell voltage as the level). Not hit: C_STUCK_STORE as a formal relation, stuck against broken store.
+- Second failure after T059: the battery line stops (STANDARD 16.4). Next: back to the paper.
