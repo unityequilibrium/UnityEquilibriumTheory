@@ -1971,10 +1971,12 @@
     },
     {
       "claim_id": "C_STORE_ROUNDS_BATTERY",
-      "statement": "Hypothesis: for one lithium-ion cell type at one temperature and depth of use, the time to a given loss of capacity at any pace u is T = 1/(h0 + a u), with h0 from storage and one wear per round a from the slowest pace.",
-      "level": "L0_SPECULATIVE",
-      "evidence": [],
-      "note": "Application of C_STORE_ROUNDS, to be confronted in Test Card T057 (draft, 2026-12-21). The field's own fit (Naumann et al. 2020) adds losses as square roots and lets wear depend on the C-rate; from its published constants the hypothesis is within 10 % up to 1C and 1.4 times off at 2C. Not UET-distinct."
+      "statement": "For one lithium iron phosphate cell type at 40 C, mean charge 50 % and 80 % depth, the time to a capacity loss of 9 % at a pace of 6 to 16 full rounds of its own capacity per day is given within a factor 1.2 by T = 1/(h0 + a u), with h0 from storage and one wear per round a from the slowest pace (2.4 rounds per day).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_T057_BATTERY_ROUNDS"
+      ],
+      "note": "Test Card T057 PASS at the edge of its limit (2026-12-22): q = 1.19, 1.17, 1.20, 0.98, 1.07. Fragile: about one repeat in three would pass, and losses of 3-4 % give FAIL; wear per round varies between 4.5 and 5.9e-4. The field's own square-root form with C-rate dependence does equally well from the same two points. L2 waits for the author's approval. Application of C_STORE_ROUNDS; not UET-distinct."
     },
     {
       "claim_id": "C_PAIR_STORE",

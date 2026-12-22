@@ -1755,3 +1755,9 @@ commit: d07d30813 (code) + this commit (records)
 - C_STORE_ROUNDS_BATTERY at L0; Naumann et al. LiFePO4 data, two files, sha256 fixed from the repository's list before any download.
 - Forecast from the field's published constants: law within 10 % up to 1C, 1.4 times off at 2C; only-rounds rule 1.4 times off everywhere.
 - Criteria: PASS within a factor 1.2, FAIL outside 1.35 for every judged pace. Waits for the author's approval.
+
+## 2026-12-22 T057 run: battery life at five paces from storage and the slowest pace
+- PASS by the card's rule, at its edge: q = 1.19, 1.17, 1.20, 0.98, 1.07 (limit 1.2) at 9 % loss; run once (ade317da9).
+- Fragile: about one repeat in three would pass; at 3-4 % loss it would fail; middle paces live 17-20 % longer than the law.
+- Beats 'only rounds' (1.8 times off) and 'only the clock' (8 times); the field's own form from the same two points does equally well.
+- C_STORE_ROUNDS_BATTERY to L1; L2 waits for the author.

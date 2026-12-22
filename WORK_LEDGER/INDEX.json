@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 114,
-    "entries": 1513,
+    "sources": 115,
+    "entries": 1514,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1254,
+      "research": 1255,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -587,6 +587,11 @@
       "path": "2026/2026-12-21.md",
       "sha256": "8fb32248e1638282354723e59625581ce62b46d2189077589d518ceb64ca55ad",
       "entries": 9
+    },
+    {
+      "path": "2026/2026-12-22.md",
+      "sha256": "7984664269fd9dbd14e644f610e18e754eb0233a000bd7fedd6bf054b06673ee",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -30819,6 +30824,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-21",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#t057-run-pass-at-the-edge-of-its-limit-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "t057-run-pass-at-the-edge-of-its-limit-core",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "T057 run: PASS at the edge of its limit (core)",
+      "entry_sha256": "ea72e4b601dfb34a599d46a93e40c336f181ccfbc7c4ac19566f034dd19800fd",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
       "legacy_root_path": false
     },
     {
