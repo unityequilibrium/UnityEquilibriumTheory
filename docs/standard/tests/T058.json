@@ -1,7 +1,7 @@
 {
   "schema": "uet-test-card-v2",
   "test_id": "T058",
-  "status": "DRAFT",
+  "status": "APPROVED",
   "claim_id": "C_STORE_ROUNDS_BATTERY_NMC",
   "theory_card": {
     "card_id": "UET_PARENT",
@@ -36,5 +36,10 @@
   "pass_criterion": "PASS if all three q satisfy 1/1.2 <= q <= 1.2 and this also holds in at least 80 % of 2000 redraws of the cells.",
   "fail_criterion": "FAILED if any q < 1/1.35 or q > 1.35 and at least 80 % of the redraws have some q outside 1/1.2 to 1.2. INCONCLUSIVE otherwise, or with a common level below 4 %, or h0 or a not positive.",
   "drafted_by": "claude",
-  "note": "Drafted by Claude Opus 5.6 on the author's word 'หาชนิดที่สอง' (2026-12-22). Brief: core/03_lanes/persistence/PROPOSAL_T058_BATTERY_ROUNDS_NMC_2026-12-22.md. No file downloaded and no value of a judged cell seen; a few result sentences of the data paper about other conditions were seen and are listed in the brief. Stricter than T057, whose data would be INCONCLUSIVE under the averaging rule of this card. A PASS is a consistency check, not evidence for UET over the field's models."
+  "note": "Drafted by Claude Opus 5.6 on the author's word 'หาชนิดที่สอง' (2026-12-22). Brief: core/03_lanes/persistence/PROPOSAL_T058_BATTERY_ROUNDS_NMC_2026-12-22.md. No file downloaded and no value of a judged cell seen; a few result sentences of the data paper about other conditions were seen and are listed in the brief. Stricter than T057, whose data would be INCONCLUSIVE under the averaging rule of this card. A PASS is a consistency check, not evidence for UET over the field's models. Approved by the author in chat ('อนุมัติ T058', 2026-12-22), with the 333 MB download, before any file was downloaded or read.",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-22",
+    "role": "AUTHOR"
+  }
 }
