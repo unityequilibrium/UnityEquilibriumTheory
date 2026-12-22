@@ -112,3 +112,18 @@ def test_script_refuses_without_approval(tmp_path, monkeypatch):
     monkeypatch.setattr(t58, "CARD", card)
     with pytest.raises(SystemExit, match="not approved"):
         t58.main()
+
+
+@pytest.mark.skipif(not (t58.ROOT / "docs/data/external/batteries/luh_nmc/private/cells").exists(), reason="raw cell files are kept local")
+def test_reader_gives_the_cells_of_the_card():
+    """Which cells, their days and round counts; nothing about how the capacity went."""
+    storage, windows = t58.load()
+    assert tuple(storage) == t58.STORED and set(windows) == set(WINDOWS)
+    for cells in [*storage.values(), *(c for w in windows.values() for c in w.values())]:
+        assert len(cells) == 3
+        for days, rounds, loss in cells:
+            assert days[0] == rounds[0] == loss[0] == 0 and days[1] == pytest.approx(7, abs=0.5) and days[-1] < 560
+            assert np.all(np.diff(days) > 0) and np.all(np.diff(rounds) > 0)
+    for w, depth in WINDOWS.items():  # measured paces rank as the plan says and lie near the nominal ones with pauses
+        per_day = [np.mean([r[3] / d[3] for d, r, _ in windows[w][c]]) for c in PACES]
+        assert np.all(np.diff(per_day) > 0) and per_day[0] == pytest.approx(u(PACES[0], depth), rel=0.15)

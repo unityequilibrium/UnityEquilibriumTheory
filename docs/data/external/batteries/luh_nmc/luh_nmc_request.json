@@ -8,9 +8,206 @@
       "page": "https://radar.kit.edu/radar/en/dataset/CoNQplSNoVeXExyV",
       "size_published": "333.4 MB",
       "md5": "aa60c8fd08755a253ac7479dde41c93d",
-      "path": "docs/data/external/batteries/luh_nmc/private/",
-      "public": false
+      "path": "docs/data/external/batteries/luh_nmc/private/10.35097-1969.tar",
+      "public": false,
+      "size_bytes": 333402624,
+      "sha256": "5bb11e1a1d3eb5d8a13585bf32a9cfefcf34b94a488b5e0727994861f98d272e"
     }
   ],
-  "note": "Fixed 2026-12-22 for T058, before any file was downloaded. Size and MD5 are the values the repository shows on the dataset page. The archive is too large for the repository and stays local; the sha256 of each cell file used is added here after the download, before the run. Prepared by Claude Opus 5.6."
+  "note": "Fixed 2026-12-22 for T058, before any file was downloaded. Size and MD5 are the values the repository shows on the dataset page. The archive is too large for the repository and stays local; the sha256 of each cell file used is added here after the download, before the run. Prepared by Claude Opus 5.6. Downloaded 2026-12-22 after approval, the repository's terms accepted on the owner's word in chat; MD5 as published. The 48 files under cells are members of data/dataset/cell_eocv2.zip in the archive (parameter sets 13-16 and 53-64: 40 C).",
+  "cells": [
+    {
+      "name": "cell_eocv2_P013_1_S15_C09.csv",
+      "sha256": "7ddfd3c8a713ea86648e870293b1043aa6bd7386081a363d1285ee87eaf357ec"
+    },
+    {
+      "name": "cell_eocv2_P013_2_S16_C10.csv",
+      "sha256": "4fc73986976615bcff43bc9cc55ef5701bd44b114865254240beadfc03c68ba9"
+    },
+    {
+      "name": "cell_eocv2_P013_3_S19_C09.csv",
+      "sha256": "e7c674ed0e5cd644a4eb2b2ec7cec8018250ae4ed791f7e7abae92cd8f8fd874"
+    },
+    {
+      "name": "cell_eocv2_P014_1_S17_C10.csv",
+      "sha256": "9147b162d9afefe1e715c2a4cf3739cc53a47bc5b96f32753305db76313aa724"
+    },
+    {
+      "name": "cell_eocv2_P014_2_S18_C10.csv",
+      "sha256": "8fff039e79e03afffd5c94e0821863c10ab34a070697c7ae27a92d9dacbb05dd"
+    },
+    {
+      "name": "cell_eocv2_P014_3_S19_C10.csv",
+      "sha256": "d98abb3147ad42b4a90971bdb6e05fc2c0000da8b25022e4e6ec61b1671c3ee3"
+    },
+    {
+      "name": "cell_eocv2_P015_1_S15_C10.csv",
+      "sha256": "dad5565c2a51403cb6ae31d818e0cc74708aff489c8b435e5257d8b325cc646e"
+    },
+    {
+      "name": "cell_eocv2_P015_2_S16_C11.csv",
+      "sha256": "a23e88666e084beb801bd0ed9794217f524a3a05199ce0933007bf1e543587e0"
+    },
+    {
+      "name": "cell_eocv2_P015_3_S17_C11.csv",
+      "sha256": "2163231b23b17e677472a07298ececcb27dc867d92134b3ba57a8d2f2f95ef89"
+    },
+    {
+      "name": "cell_eocv2_P016_1_S15_C11.csv",
+      "sha256": "39d3f12e186d04366ce9e6c1db4c1dd3cbe7503e5e02c44641e38dc341b8c467"
+    },
+    {
+      "name": "cell_eocv2_P016_2_S18_C11.csv",
+      "sha256": "67a8f10739299f83f7f9302afe7317f2357dd1b6727e21bdb4c11bf9ad4e5233"
+    },
+    {
+      "name": "cell_eocv2_P016_3_S19_C11.csv",
+      "sha256": "aa8ccd5fda2d59e0e9c00285914299947ecbb437b135ee53e15ab836fbda6cf0"
+    },
+    {
+      "name": "cell_eocv2_P053_1_S15_C08.csv",
+      "sha256": "ec7839374f30e21e0c2c8bda36979d373504da30ffb2ecaca0689396c1f85beb"
+    },
+    {
+      "name": "cell_eocv2_P053_2_S16_C08.csv",
+      "sha256": "dffac219d4f6c8ee82fb2bf31c74312b4f3798de165640be58456598993cd81c"
+    },
+    {
+      "name": "cell_eocv2_P053_3_S19_C07.csv",
+      "sha256": "13ef676e2b4cea3ecbd31c3f6ddc449f4cbbd192d4170b3c9da101e56a60fd22"
+    },
+    {
+      "name": "cell_eocv2_P054_1_S16_C06.csv",
+      "sha256": "7282885caf6dc0708020da37f3388bf437a643745295e8655bc4cf2df45016bd"
+    },
+    {
+      "name": "cell_eocv2_P054_2_S17_C06.csv",
+      "sha256": "942376e3196f0605719c8fd31639965cd44634d075c04223bc1af5a825ecf942"
+    },
+    {
+      "name": "cell_eocv2_P054_3_S19_C05.csv",
+      "sha256": "d57896b00ab87eace9bd6a58bab7d634e219ba6418a44a2a21436113e2c76eba"
+    },
+    {
+      "name": "cell_eocv2_P055_1_S15_C05.csv",
+      "sha256": "44ff139387ca0dd4e75f3672a010fa77fea065cd1ce3738c901d42b2caa2441c"
+    },
+    {
+      "name": "cell_eocv2_P055_2_S16_C04.csv",
+      "sha256": "87cea59934bac5850fc7c5f6e3e7adf6f7e0b821f09d77f4cd17a02c31be9652"
+    },
+    {
+      "name": "cell_eocv2_P055_3_S17_C04.csv",
+      "sha256": "61c8e872d74b38eb9cb3461cf57f3c7d51d1607c3d93ff542b47b958b7c750db"
+    },
+    {
+      "name": "cell_eocv2_P056_1_S16_C00.csv",
+      "sha256": "801605244281a2d1b63ede8060a8a5dd16a47de10c3be6af6d164bff02102b90"
+    },
+    {
+      "name": "cell_eocv2_P056_2_S17_C00.csv",
+      "sha256": "0e3d2bbee1777223987f011f4c0a785cd7cbe56ae8739dec0239ac1bd88ca1b6"
+    },
+    {
+      "name": "cell_eocv2_P056_3_S18_C00.csv",
+      "sha256": "979b6372ae6d2b0f218e4a2240fac6b0e5a12b5260af726ce90b2230001bef24"
+    },
+    {
+      "name": "cell_eocv2_P057_1_S17_C08.csv",
+      "sha256": "fca46d04e9a67c6f43613dc104dbbb40cb188b56d2e0f6011588d124bccaf701"
+    },
+    {
+      "name": "cell_eocv2_P057_2_S18_C08.csv",
+      "sha256": "07abf7f2eda6688f56f0dc637bc5f471bc56cb32a86f8937f9e1ade718dd0d7a"
+    },
+    {
+      "name": "cell_eocv2_P057_3_S19_C08.csv",
+      "sha256": "24360e41c77f7f51a82937b09126a260549ad70006125ea755deaeab27bae039"
+    },
+    {
+      "name": "cell_eocv2_P058_1_S15_C07.csv",
+      "sha256": "422e1fca16130365164ebe5e10da2b38e58d5e10f2c5884a91c7711c7df4a79e"
+    },
+    {
+      "name": "cell_eocv2_P058_2_S18_C06.csv",
+      "sha256": "615adbe506517dce93f6cfc018345241bdc30d22ee4cbf1521d965b137c3577d"
+    },
+    {
+      "name": "cell_eocv2_P058_3_S19_C06.csv",
+      "sha256": "9707c4f3e4db5d34ad4c002e02296baac6ed3ab4e22a245e4b0d73cc6cac91f9"
+    },
+    {
+      "name": "cell_eocv2_P059_1_S15_C06.csv",
+      "sha256": "19b52c0bd317666fb5ba051c4c84078d44b7e156a3a084101078694081b5ca26"
+    },
+    {
+      "name": "cell_eocv2_P059_2_S18_C04.csv",
+      "sha256": "344d1ccb49732a708e3417c6f851438c674fffdce832d13ca83fe14effcfccee"
+    },
+    {
+      "name": "cell_eocv2_P059_3_S19_C04.csv",
+      "sha256": "2cf607e4af5ed1e5a29429dc6ff85d4fb1afe59083ad6f73a7d228c8af07d664"
+    },
+    {
+      "name": "cell_eocv2_P060_1_S15_C03.csv",
+      "sha256": "51837577faf6e2ffd889184ade0e8dfe9792052102f6273e8d9047946be01542"
+    },
+    {
+      "name": "cell_eocv2_P060_2_S16_C01.csv",
+      "sha256": "c4756c5bc5015fbe4b03e07d8740a755cd316e239f681f3ade72dde8c3c74435"
+    },
+    {
+      "name": "cell_eocv2_P060_3_S19_C00.csv",
+      "sha256": "2d0bf1cc3a8e443869300b580724e8e9fb56d01ca141711b1411940b20e2efd9"
+    },
+    {
+      "name": "cell_eocv2_P061_1_S16_C09.csv",
+      "sha256": "3ff3509c8a63827c3d58ee40f3d0b23f5c4eea305fefc7cec921f3278b7f6e5d"
+    },
+    {
+      "name": "cell_eocv2_P061_2_S17_C09.csv",
+      "sha256": "3d85053adc8e7bd8667daf94d266e14426a32200404d357dd5adb3d0952b2834"
+    },
+    {
+      "name": "cell_eocv2_P061_3_S18_C09.csv",
+      "sha256": "efff0279a130704ba0a9f3ce3a2efea534be82db8f3edb5b9f0b48c0bf5f3acc"
+    },
+    {
+      "name": "cell_eocv2_P062_1_S16_C07.csv",
+      "sha256": "58645d32141490945e5c0b76ee6a05a2155d51b3d89846f8f59f2f35d4c05fbb"
+    },
+    {
+      "name": "cell_eocv2_P062_2_S17_C07.csv",
+      "sha256": "297762f99bcd98717e1c083a6d72468252f7f8c825f6b8438a7fd27993ef56ac"
+    },
+    {
+      "name": "cell_eocv2_P062_3_S18_C07.csv",
+      "sha256": "a7c370e9d5103c53ce238a0c615fc9c64c78a07f2ea86d45f72cffeabdcdf1a4"
+    },
+    {
+      "name": "cell_eocv2_P063_1_S16_C05.csv",
+      "sha256": "b05fe0e75a9e4781189099010979b678fda9150fa17a6fe139977ce1882dcb94"
+    },
+    {
+      "name": "cell_eocv2_P063_2_S17_C05.csv",
+      "sha256": "63bdf4c36fa543a796ab4a2eb73d0c64530ac3ca6e16dfbc0eb893f01d5b9317"
+    },
+    {
+      "name": "cell_eocv2_P063_3_S18_C05.csv",
+      "sha256": "c7c3b6728c2ca6d53b1cfafe023c5aff825caac79a15ae0cd7249b89a4f1b50b"
+    },
+    {
+      "name": "cell_eocv2_P064_1_S17_C01.csv",
+      "sha256": "b1420639eb92cd265bf376d9ee370d3e121f743ab7b1a650a5c59a5e50b9199e"
+    },
+    {
+      "name": "cell_eocv2_P064_2_S18_C01.csv",
+      "sha256": "2ba941f27df9deb2fa5f1e80e8553a45371dcf8236bdbb65fc519443bd468f33"
+    },
+    {
+      "name": "cell_eocv2_P064_3_S19_C01.csv",
+      "sha256": "4fb6de5277a193b662436d04cc9cbe6f0d37896fa533cdc1783a916bbca00594"
+    }
+  ],
+  "cells_path": "docs/data/external/batteries/luh_nmc/private/cells/"
 }

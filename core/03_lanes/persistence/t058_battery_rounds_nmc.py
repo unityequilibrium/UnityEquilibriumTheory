@@ -29,6 +29,8 @@ The script refuses to run unless docs/standard/tests/T058.json is APPROVED.
 
 from __future__ import annotations
 
+import csv
+import hashlib
 import json
 import sys
 from math import exp, log
@@ -45,6 +47,13 @@ PASS_FACTOR, FAIL_FACTOR = 1.2, 1.35
 STEP, MIN_LEVEL = 0.5, 4.0
 DRAWS, FIRM, SEED = 2000, 0.8, 58
 STORED = (10, 50, 90, 100)
+MANIFEST = ROOT / "docs/standard/data_manifest.json"
+DATA_ID = "LUH_NMC_REQUEST"
+# parameter sets of the data (their cfg files), all at 40 C
+STORAGE_SETS = (13, 14, 15, 16)
+WINDOW_SETS = {(0, 100): 53, (10, 100): 57, (10, 90): 61}  # first of four consecutive sets, in the order of PACES
+PACES = ((1 / 3, 1 / 3), (1 / 3, 1.0), (1.0, 1.0), (5 / 3, 1.0))
+END_OF_CONTROL = 1716760800.0  # 2024-05-26 22:00 UTC, start of 27 May in Karlsruhe; temperature control failed that day; the check-up after it is not used
 
 
 def mean_cells(cells):
@@ -150,9 +159,34 @@ def judge(storage, windows, draws=DRAWS):
     return r
 
 
+def _cell(path):
+    """(days, rounds, loss %) of one cell at the capacity checks of its regular check-ups (full 1/3 C discharge at 25 C)."""
+    with open(path, newline="", encoding="utf-8") as f:
+        rows = [r for r in csv.DictReader(f, delimiter=";") if r["cyc_condition"] == "2" and r["cyc_charged"] == "0"]
+    t, ah, q_in, q_out = (np.array([float(r[k]) for r in rows])
+                          for k in ("timestamp_s", "cap_aged_est_Ah", "total_q_chg_sum_Ah", "total_q_dischg_sum_Ah"))
+    ok = t < END_OF_CONTROL
+    t, ah, moved = t[ok], ah[ok], (q_in + np.abs(q_out))[ok] / 2
+    return (t - t[0]) / 86400, (moved - moved[0]) / ah[0], 100 * (1 - ah / ah[0])
+
+
 def load():
-    """Cells of the judged set. Written after the download from names, headings, shapes and units only (brief, item B4)."""
-    raise SystemExit("file layout not read yet; see the brief, item B4")
+    """(storage, windows) of the judged set. Written after the download from names, headings, codes, days, round counts and the authors'
+    readme only; no capacity value was looked at (brief, item B4 and the note before the run)."""
+    entry = next(e for e in json.loads(MANIFEST.read_text(encoding="utf-8"))["entries"] if e["data_id"] == DATA_ID)
+    record = ROOT / entry["path"]
+    if hashlib.sha256(record.read_bytes()).hexdigest() != entry["sha256"]:
+        raise SystemExit(f"{DATA_ID}: sha256 mismatch")
+    record = json.loads(record.read_text(encoding="utf-8"))
+    cells = {}
+    for f in record["cells"]:
+        path = ROOT / record["cells_path"] / f["name"]
+        if not path.exists():
+            raise SystemExit(f"{f['name']}: not on this computer")
+        if hashlib.sha256(path.read_bytes()).hexdigest() != f["sha256"]:
+            raise SystemExit(f"{f['name']}: sha256 differs from the registered one")
+        cells.setdefault(int(f["name"][12:15]), []).append(_cell(path))
+    return {s: cells[p] for s, p in zip(STORED, STORAGE_SETS)}, {w: {c: cells[p + i] for i, c in enumerate(PACES)} for w, p in WINDOW_SETS.items()}
 
 
 def plain(x):

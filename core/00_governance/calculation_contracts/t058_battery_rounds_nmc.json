@@ -219,7 +219,7 @@
       "path": "docs/data/external/batteries/luh_nmc/luh_nmc_request.json",
       "kind": "working_file",
       "role": "input",
-      "sha256": "d9eff6540fb079d88bfdf82f788bf5421edb495fb3ebbd1402c193178ab8fd47",
+      "sha256": "cc6703a76b68c10427e46a9b9c304f43559539fc254f5b3a3a8a29c223d198d9",
       "availability": "REQUIRED"
     },
     {
@@ -233,7 +233,7 @@
       "path": "core/03_lanes/persistence/t058_battery_rounds_nmc.py",
       "kind": "working_file",
       "role": "code",
-      "sha256": "cca33046ebc4ea5d30707081325597172b31bdbe10aa4310dfebfe7ad93c6742",
+      "sha256": "1030a5808fd5a9935048f9ddf4652cb0ee4e24e72a066b4166e1ddc80c756792",
       "availability": "REQUIRED"
     },
     {
@@ -247,7 +247,7 @@
       "path": "core/05_tests/physics/test_t058_battery_method.py",
       "kind": "working_file",
       "role": "code",
-      "sha256": "62bad42a0244cfc093f169feb68accc8d6fc736fbd73569683b47a452d931680",
+      "sha256": "ebaaf8341c4f629a84711c5de7100d7b0030460a7b33faf803968297054bb4c1",
       "availability": "REQUIRED"
     }
   ],
@@ -262,5 +262,5 @@
     "docs/data/external/batteries/luh_nmc/luh_nmc_request.json"
   ],
   "claim_boundary": "Methodological coverage of the T058 comparison only. The evidence level is set in docs/standard.",
-  "next_action": "Wait for the author's approval of T058; then download, complete the reader, run once."
+  "next_action": "Run once, then record R_T058 and the outcome."
 }
