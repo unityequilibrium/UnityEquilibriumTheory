@@ -746,6 +746,18 @@
       "note": "Created before T057 approval and before any download; storage file from 10.17632/kxh42bfgtj.1. Prepared by Claude Opus 5.5."
     },
     {
+      "data_id": "NAUMANN_LFP_WINDOWS",
+      "description": "Fixed list of three files (storage capacity at nine charges; capacity against rounds for several depths, and for 20 % windows at three mean charges, 40 C, 1C/1C) with the sha256 published by the repository",
+      "source": "Naumann, Schimpe, Keil, Hesse, Jossen 2018 (J. Energy Storage 17, 153) and Naumann, Spingler, Jossen 2020 (J. Power Sources 451, 227666), Mendeley Data",
+      "doi_or_url": "https://doi.org/10.17632/6hgyr25h8d.1",
+      "retrieved": "2026-12-22",
+      "path": "docs/data/external/batteries/naumann_lfp/naumann_lfp_windows_request.json",
+      "sha256": "b5f30a9d3551353eaa9ae1e2fb7cca293a2ba78d1d4357cad6f3efe887d5f6f0",
+      "license": "CC BY 4.0",
+      "visibility": "PUBLIC",
+      "note": "Created before T059 approval and before any capacity value of the depth and window files was read; storage file from 10.17632/kxh42bfgtj.1, its 50 % column used in T057. Prepared by Claude Opus 5.6."
+    },
+    {
       "data_id": "LUH_NMC_REQUEST",
       "description": "Request record for the result data (version 2) of 228 NMC / graphite-SiO cells: archive, published MD5, and after the download the sha256 of the cell files used",
       "source": "Luh and Blank 2024 (Scientific Data 11, 1004), Karlsruhe Institute of Technology, RADAR4KIT",

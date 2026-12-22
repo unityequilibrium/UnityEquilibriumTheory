@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 115,
-    "entries": 1520,
+    "entries": 1521,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1261,
+      "research": 1262,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -590,8 +590,8 @@
     },
     {
       "path": "2026/2026-12-22.md",
-      "sha256": "c12795109f5c24686fd533e26e50cf38d0ad10e52f320dbd529f6c065ff44726",
-      "entries": 7
+      "sha256": "dc5e1f689f8fcf05214d0be211b956d9b831357aea4da4ea577d650613c6d268",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -30951,9 +30951,29 @@
       "source": "2026/2026-12-22.md",
       "anchor": "wr1-wear-by-place-or-by-depth-core",
       "start_line": 63,
-      "end_line": 71,
+      "end_line": 72,
       "title": "WR1: wear by place or by depth (core)",
-      "entry_sha256": "18c320d0b8935b2e539ca550229bcb97fc8b2af92ee21f57504a568c56a7e535",
+      "entry_sha256": "3848c82290e0ecd2e408f683a1967ccb5d13ce685012862c7cedcbd18443c13e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#t059-drafted-depth-and-place-of-use-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "t059-drafted-depth-and-place-of-use-core",
+      "start_line": 73,
+      "end_line": 81,
+      "title": "T059 drafted: depth and place of use (core)",
+      "entry_sha256": "fb1611c7b359ecbe0dd72277450267e9a33304af6eba57e26f62224441c285b9",
       "stream": "research",
       "areas": [
         "research-core"

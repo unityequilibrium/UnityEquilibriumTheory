@@ -1789,3 +1789,9 @@ commit: d07d30813 (code) + this commit (records)
 - Damage of a sweep d^s int w dx. Centred windows cannot separate the two; K equal tiles give K^s for any w (C_WEAR_PLACE_OR_DEPTH, L1).
 - Seen T058 cells (exploration): 1 : 1.7 : 5.5 for 10-90, 10-100, 0-100 %; one power of depth is out; bottom tenth about 40 times the middle if read as place.
 - Next: brief and card on the slid and centred windows of the Naumann LFP set, already on this computer; values not looked at.
+
+## 2026-12-22 T059 drafted: does wear at other depths follow from place and one memory of depth?
+- C_WEAR_DEPTH_POWER_LFP at L0; Naumann LFP cells at 40 C, 1C/1C, files already on this computer, hashes equal the published ones.
+- Set by three 20 % windows, the 80 % window and stored cells; judged on the 40, 10 and 5 % windows, each on its own.
+- Made-up cells: a true law fails at most 8 % of the time; the authors' published fit gives q = 0.89, 1.23, 1.42 and fails 78-88 %. Forecast: FAILED.
+- Waits for the author's approval; no capacity value of these windows has been read.
