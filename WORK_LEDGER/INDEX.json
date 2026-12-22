@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 115,
-    "entries": 1518,
+    "entries": 1519,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1259,
+      "research": 1260,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -590,8 +590,8 @@
     },
     {
       "path": "2026/2026-12-22.md",
-      "sha256": "2992979f385c084342fa4d1d81717af3ea8e8972ce11b24b8f0b338839f7c547",
-      "entries": 5
+      "sha256": "cd662a6fef392391fae961335e4fa82ebe7a175e8f6a11c2ef82dabb30d9414d",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -30911,12 +30911,32 @@
       "source": "2026/2026-12-22.md",
       "anchor": "t058-author-approves-l2-standards",
       "start_line": 43,
-      "end_line": 51,
+      "end_line": 52,
       "title": "T058: author approves L2 (standards)",
-      "entry_sha256": "664f8b618809f80a5b38acc4690d3d92411e7694dff85c84489e840df49dad79",
+      "entry_sha256": "69f151c6f23a878f54ac0e246e95f46476f2df5b17928706b25494bb5d7061a1",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#t058-reader-test-now-runs-on-github-too-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "t058-reader-test-now-runs-on-github-too-core",
+      "start_line": 53,
+      "end_line": 61,
+      "title": "T058 reader test now runs on GitHub too (core)",
+      "entry_sha256": "b4f7f626b31c5047f8e61aaeee9d330e432cc3d551bc48a1532319c17ff5fb8f",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"

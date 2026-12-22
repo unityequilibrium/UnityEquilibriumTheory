@@ -1,6 +1,8 @@
 """Method tests for the T058 script on made-up cells (no measured battery value is used)."""
 
+import hashlib
 import importlib
+import json
 
 import numpy as np
 import pytest
@@ -114,9 +116,67 @@ def test_script_refuses_without_approval(tmp_path, monkeypatch):
         t58.main()
 
 
-@pytest.mark.skipif(not (t58.ROOT / "docs/data/external/batteries/luh_nmc/private/cells").exists(), reason="raw cell files are kept local")
-def test_reader_gives_the_cells_of_the_card():
-    """Which cells, their days and round counts; nothing about how the capacity went."""
+# --- the reader, on made-up files in the layout of the data -----------------------------------------------------------------------------
+
+COLUMNS = ("timestamp_s", "cyc_condition", "cyc_charged", "cap_aged_est_Ah", "total_q_chg_sum_Ah", "total_q_dischg_sum_Ah")
+START = 1665602000.0
+SETS = {13: 10, 14: 50, 15: 90, 16: 100}
+CYCLED = {53 + 4 * i + j: (w, c) for i, w in enumerate([(0, 100), (10, 100), (10, 90)]) for j, c in enumerate(PACES)}
+
+
+def made_up_files(root, monkeypatch):
+    """48 files; each cell has its own fade and pace (from its set and cell number), regular rows in between, and a last check-up after the
+    temperature control failed. Returns {(set, cell): (fade Ah/day, charge Ah/day)}."""
+    cells, record = root / "cells", {"cells_path": "cells/", "cells": []}
+    cells.mkdir()
+    truth = {}
+    for s in [*SETS, *CYCLED]:
+        for n in (1, 2, 3):
+            fade, per_day = truth[s, n] = 1e-4 * s + 1e-5 * n, float(s + n)
+            rows = []
+            for d in [*DAYS, 595.0]:
+                out = per_day * d + 3.0
+                rows.append((START + 86400 * d, 2, 0, 2.9 - fade * d, out + 1.0, -out))  # full discharge of a check-up: the one to read
+                rows.append((START + 86400 * d + 9e3, 2, 1, 9.9, out + 4.0, -out))  # its charge
+                rows.append((START + 86400 * d + 9e4, 1, 0, 1.1, out + 5.0, -out - 5.0))  # ordinary cycling
+                rows.append((START + 86400 * d + 9e4, 0, 0, "nan", out + 5.0, -out - 5.0))
+            text = ";".join(COLUMNS) + "\n" + "".join(";".join(map(str, r)) + "\n" for r in rows)
+            f = cells / f"cell_eocv2_P{s:03d}_{n}_S00_C00.csv"
+            f.write_bytes(text.encode())
+            record["cells"].append({"name": f.name, "sha256": hashlib.sha256(f.read_bytes()).hexdigest()})
+    (root / "record.json").write_text(json.dumps(record), encoding="utf-8")
+    digest = hashlib.sha256((root / "record.json").read_bytes()).hexdigest()
+    (root / "manifest.json").write_text(json.dumps({"entries": [{"data_id": t58.DATA_ID, "path": "record.json", "sha256": digest}]}), encoding="utf-8")
+    monkeypatch.setattr(t58, "ROOT", root)
+    monkeypatch.setattr(t58, "MANIFEST", root / "manifest.json")
+    return truth
+
+
+def test_reader_takes_the_check_ups_and_puts_every_cell_in_its_place(tmp_path, monkeypatch):
+    truth = made_up_files(tmp_path, monkeypatch)
+    storage, windows = t58.load()
+    assert tuple(storage) == t58.STORED and set(windows) == set(WINDOWS)
+    got = {s: storage[q] for s, q in SETS.items()} | {s: windows[w][c] for s, (w, c) in CYCLED.items()}
+    for (s, n), (fade, per_day) in truth.items():
+        days, rounds, loss = got[s][n - 1]
+        assert days == pytest.approx(DAYS, abs=1e-6)  # the check-up on day 595 is left out
+        assert rounds == pytest.approx(per_day * DAYS / 2.9, rel=1e-9)
+        assert loss == pytest.approx(100 * fade * DAYS / 2.9, abs=1e-9)
+
+
+@pytest.mark.parametrize("damage, message", [("cells/cell_eocv2_P056_2_S00_C00.csv", "differs"), ("record.json", "mismatch")])
+def test_reader_refuses_changed_files(tmp_path, monkeypatch, damage, message):
+    made_up_files(tmp_path, monkeypatch)
+    f = tmp_path / damage
+    f.write_bytes(f.read_bytes() + b" ")
+    with pytest.raises(SystemExit, match=message):
+        t58.load()
+
+
+def check_measured_cells():
+    """The same reader on the measured files, which are too large for the repository and stay local: days and round counts only.
+    Not a test of the suite (it cannot run on GitHub). Run from the repository root with the files in place:
+    python -m core.05_tests.physics.test_t058_battery_method"""
     storage, windows = t58.load()
     assert tuple(storage) == t58.STORED and set(windows) == set(WINDOWS)
     for cells in [*storage.values(), *(c for w in windows.values() for c in w.values())]:
@@ -127,3 +187,8 @@ def test_reader_gives_the_cells_of_the_card():
     for w, depth in WINDOWS.items():  # measured paces rank as the plan says and lie near the nominal ones with pauses
         per_day = [np.mean([r[3] / d[3] for d, r, _ in windows[w][c]]) for c in PACES]
         assert np.all(np.diff(per_day) > 0) and per_day[0] == pytest.approx(u(PACES[0], depth), rel=0.15)
+    print("measured cells: 48 read, days and round counts as planned")
+
+
+if __name__ == "__main__":
+    check_measured_cells()
