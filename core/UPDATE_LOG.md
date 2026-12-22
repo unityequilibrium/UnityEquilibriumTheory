@@ -1834,3 +1834,10 @@ commit: d07d30813 (code) + this commit (records)
 - Outside premise 2: rest states, and shapes held by stored motion (Allahverdyan, Khalafyan 2022).
 - Result 5 without stores is Gale's theorem itself; only the store and the time left are added. New near neighbours: Ge and Qian; Liverpool et al. 2025.
 - Unread: Landauer, Prigogine; abstract only: Simon and Ando, Doolittle (paywall). Next: the author reads the draft.
+
+## 2026-12-22 PW1: the paths of a system are stores too (L1)
+- Rule agreed with the author in words after reading the biology notes: used paths are built, idle ones fade, some are kept ready (C_PATHS_ARE_STORES).
+- The burn is no longer a function of the store alone: a steady task q times larger costs q^2 at once, q^(2/(1+s)) in the end.
+- Each path answers only to its own flow, yet loss plus upkeep never rises. s < 1 keeps all paths, s > 1 one, with a threshold for newcomers.
+- Not done: intake limited by supply, signals, overuse, data. T018, T027, T030, T036 stay FAILED. (1 - Tc/Th) now stated for heat only.
+- Next: the intake side by the same rule, then a data set not used before.

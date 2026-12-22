@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_PW1_PATH_STORES",
+  "claim_id": "C_PATHS_ARE_STORES",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "energy drawn against heat plus growth of the paths, 20 random runs of 4 paths",
+      "value": "agree within 1e-9",
+      "uncertainty": null,
+      "unit": "store"
+    },
+    {
+      "name": "size of one path against the closed form, 25 random cases",
+      "value": "agree within 1e-8",
+      "uncertainty": null,
+      "unit": "relative"
+    },
+    {
+      "name": "spending on building twice the best, extra burn for s = 1",
+      "value": 0.0607,
+      "uncertainty": "exact form (1 + beta)/(1 + s) (s/beta)^(s/(1+s)) - 1",
+      "unit": "relative"
+    },
+    {
+      "name": "a steady task twice as large, s = 1: burn on the first day over burn in the end",
+      "value": 2.0,
+      "uncertainty": "exact, q^(2s/(1+s))",
+      "unit": "1"
+    },
+    {
+      "name": "the falling quantity E along 25 random runs of 5 paths",
+      "value": "never rises",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "end state: s < 1 from two random starts, 15 cases",
+      "value": "all paths stay, start forgotten",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "end state: s = 2, path 2 easier by 1.5",
+      "value": "loses if it starts below 1/1.5 of the settled path, wins above",
+      "uncertainty": "tested at 0.9 and 1.1 of the threshold",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "24 of 24",
+      "uncertainty": "unchanged copy passes; one was missed until a test was added",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_path_stores.py",
+    "commit": "96bef3cbb"
+  },
+  "artifacts": [],
+  "date": "2026-12-22",
+  "note": "Wave PW1. Rule agreed in words by the author ('เขียนเลย', 2026-12-22) after reading the biology notes; its form is AI: loss J^2/(a x^s), building paid in proportion to the loss, fading at a fixed rate. Field: Murray 1926; Tero, Kobayashi and Nakagaki 2007; Hu and Cai 2013 (abstract only). Not covered: intake limited by supply, a network, signals, overuse, store given back by a fading path, unequal clocks for building and fading. No data. Does not rescue T018, T027, T030, T036. Not UET-distinct. Claude Opus 5.6."
+}
