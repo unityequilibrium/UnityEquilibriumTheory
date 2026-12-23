@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 116,
-    "entries": 1534,
+    "entries": 1535,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1275,
+      "research": 1276,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -595,8 +595,8 @@
     },
     {
       "path": "2026/2026-12-23.md",
-      "sha256": "26dbcfcf2d3e129b9a1dbb3aa40259cde7126c027d464c2247afa27555e1c186",
-      "entries": 6
+      "sha256": "55b76eca9816d98cba9cbb208180ceeaae15fbdfa9c16a4eebc89a0c77e4e72f",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -31236,9 +31236,29 @@
       "source": "2026/2026-12-23.md",
       "anchor": "t061-run-gizzards-of-red-knots-failed-core",
       "start_line": 53,
-      "end_line": 61,
+      "end_line": 62,
       "title": "T061 run: gizzards of red knots, FAILED (core)",
-      "entry_sha256": "004b622b7777005b25da632e25271a77bc09c2843ffd14438b2a4c9688ae2c9e",
+      "entry_sha256": "8b38bd4b583210061d96d481e6bbe21023b54e2f2bf921d2756120c594114473",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#paper-1-draft-3-words-and-logic-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "paper-1-draft-3-words-and-logic-core",
+      "start_line": 63,
+      "end_line": 71,
+      "title": "Paper 1 draft 3: words and logic (core)",
+      "entry_sha256": "2e33cffc61719aae0867ce22413c13b98b79301d40d9d5eea460b277d3861fc8",
       "stream": "research",
       "areas": [
         "research-core"

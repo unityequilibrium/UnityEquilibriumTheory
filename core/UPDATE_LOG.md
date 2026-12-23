@@ -1880,3 +1880,10 @@ commit: d07d30813 (code) + this commit (records)
 - Hit: loss in proportion to size, for this organ. Not hit: the balance of the store, C_KEPT_PATHS as mathematics.
 - Design: scatter 0.7 g, over twice the forecast. A true law would still fail in 8 to 18 % of made-up worlds: moderate evidence, verdict unchanged.
 - Next: no new term on this data; back to paper 1.
+
+## 2026-12-23 Paper 1, draft 3: physics words and four repairs of the logic
+- Finance words replaced by physics words in the whole draft, as the author asked on 2026-12-22; UET_THEORY keeps its words for now.
+- Sixth premise: only 'seen through burning, kappa > 0' is independent; 'burning leaves entropy' follows from the meaning of P. Draft 2 used kappa = 0 inside the premise it negates.
+- 'Lives to t if and only if' now says barring hits; the worked case says that the farm and town are summed without the hermit; the end is reaching the least level.
+- Landauer 1961 read in part (4 of 9 pages): he bounds the heat of erasing, not the readable trace; citation moved. Prigogine could not be opened: credited, not cited.
+- Next: the author reads draft 3.
