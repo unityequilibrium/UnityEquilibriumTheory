@@ -1866,3 +1866,10 @@ commit: d07d30813 (code) + this commit (records)
 - Quail paper is for sale and has no open copy: dropped. Locust gut and two muscle sets are open but cannot decide (forecast dchi2 at most 5, or one point of loss).
 - Red knot gizzards could tell the side of the path at 5 % error, and only just rule out one clock for both ways.
 - Next: the author opens the free copy of Dekinga et al. 2001; then shape, brief and card, or stop.
+
+## 2026-12-23 T061 drafted: do knot gizzards follow the law of kept paths? (waiting for the author)
+- Data: Dekinga et al. 2001, seven changes between hard and soft food, scans every second day. Paper saved by the author; figure not opened.
+- Law with one clock k and one exponent p for all phases against one clock both ways, and against a straight change that stops.
+- Made-up worlds: passes 100 / 62 % (p = -1, scatter 0.15 / 0.3 g), 65 / 32 % (p = -0.5), 5 % if one clock is true, 0 % if the straight change is.
+- Known before: growth is faster than loss (abstract), which favours p < 0; clear breakpoints, which favour the straight change. CONSTRAINT.
+- Next: the author approves or refuses the brief and card (C_GIZZARD_CARRYING_PATH, L0).

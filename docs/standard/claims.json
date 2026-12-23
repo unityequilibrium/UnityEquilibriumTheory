@@ -2015,6 +2015,13 @@
       "note": "Topic 0.14 and the theory page. Form and mapping to organs are AI; the upkeep was added after seeing numbers from rats and frogs (LITERATURE_MAP_ORGANS_THAT_FOLLOW_USE), which are therefore no evidence. B, p, k, m, eta are inputs. Untested. FAILED tests on living bodies stay FAILED. Not UET-distinct."
     },
     {
+      "claim_id": "C_GIZZARD_CARRYING_PATH",
+      "statement": "The gizzard of red knots shrinks on soft food and grows back on hard food by the law of kept paths as a carrying path: one clock and one exponent p < 0 for all groups and both directions, better than one clock for both ways and than a straight change that stops at a breakpoint.",
+      "level": "L0_SPECULATIVE",
+      "evidence": [],
+      "note": "Test Card T061 (DRAFT, waiting for the author). First confrontation of C_KEPT_PATHS. Mapping AI_FROM_FIELD: a muscle under a given load per day; if small gizzards also limit intake, p would be positive. That growth is faster than loss was known from the abstract. Not UET-distinct."
+    },
+    {
       "claim_id": "C_STORE_ROUNDS",
       "statement": "Count a life in rounds of the system's own store, N = (energy burnt)/F0. Then N = 1 - F_end/F0 + (net intake)/F0: a system without intake that runs empty lives exactly one round at any pace, and every further round is paid by intake. A fed system at pace u = P/F with outside danger h0 and unrepaired damage a per round (as a share of what kills) lives T = 1/(h0 + a u) and at most 1/a rounds; its life answers to pace, -d ln T/d ln u, by exactly the share of wear a u/(h0 + a u). With constant repair r and no outside danger wear never kills below the pace r/a. A system whose parts do not last from round to round has a = 0, and its life does not depend on its pace.",
       "level": "L1_CONSISTENT",

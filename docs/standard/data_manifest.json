@@ -792,6 +792,18 @@
       "license": "CC BY 4.0; raw archive kept local because of its size",
       "visibility": "PUBLIC",
       "note": "Created before T058 approval and before any download. Prepared by Claude Opus 5.6."
+    },
+    {
+      "data_id": "DEKINGA_KNOT_REQUEST",
+      "description": "Request record for gizzard mass of red knots after seven changes between hard and soft food (group means, ultrasound every second day)",
+      "source": "Dekinga, Dietz, Koolhaas, Piersma 2001 (J. Exp. Biol. 204, 2167)",
+      "doi_or_url": "https://research.rug.nl/files/6664015/2001JExpBiolDekinga.pdf",
+      "retrieved": "2026-12-23",
+      "path": "docs/data/external/organs/dekinga_knots/dekinga_knots_request.json",
+      "sha256": "a440257b6e12c6ba36a431d9e5acdf53da9502e01d5d40e1e0e3029cc6a222c1",
+      "license": "Record: ours; article under copyright, not redistributed",
+      "visibility": "PUBLIC",
+      "note": "Created for the draft of T061. No figure opened. Prepared by Claude Opus 5.6."
     }
   ]
 }

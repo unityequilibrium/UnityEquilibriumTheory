@@ -1,0 +1,259 @@
+{
+  "schema_version": "uet-calculation-contract-v1",
+  "contract_id": "t061_knot_gizzard",
+  "profile": "PHYSICAL_COMPARISON",
+  "review": {
+    "status": "INCOMPLETE",
+    "reviewer": "agent:claude-t061",
+    "rationale": "Methodological contract for Test Card T061. The evidence decision lives in docs/standard.",
+    "coverage_evidence": [
+      "core/03_lanes/persistence/uet_kept_paths.py",
+      "core/05_tests/physics/test_t061_knot_method.py"
+    ]
+  },
+  "question": "Do gizzards of red knots shrink and grow back by one law of kept paths, with the exponent of a carrying path?",
+  "output": {
+    "quantity": "clock, exponent, squares of the law and its rivals on seven phases, and the verdict",
+    "unit": "g",
+    "domain": "Captive red knots changed between hard and soft food",
+    "accuracy": "If one clock is true the card passes in about 5 % of made-up worlds; if the straight change is true, in none of 80.",
+    "claim_intent": "DIAGNOSTIC"
+  },
+  "model": {
+    "formula_ids": [
+      "PW3_KEPT_PATHS"
+    ],
+    "assumptions": "Use builds as x^p on hard food only; loss in proportion to size; the kept size is the end size on soft food.",
+    "approximation": "Group means; equal weights; repeated measures treated as independent.",
+    "initial_boundary": "Two free end sizes in each phase.",
+    "drive_environment": "Food switched at once and completely.",
+    "parameters": "k and p shared by all phases, by least squares on the judged data."
+  },
+  "data_policy": {
+    "uses_observations": true,
+    "calibration_ids": [],
+    "comparison_ids": [
+      "DEKINGA_KNOT_REQUEST"
+    ],
+    "independent_validation": false,
+    "holdout_policy": "No holdout: the test is on the shape against two rivals with the same ends. End values in the abstract are known; CONSTRAINT card."
+  },
+  "observation": {
+    "system_partition": {
+      "role_mode": "RELATIONAL",
+      "accounting_component_id": "system_state",
+      "boundary": "One bird: gizzard as a path, the rest of the body as the main store.",
+      "systems": [
+        {
+          "id": "populations",
+          "state": "Gizzard mass",
+          "state_accounting": {
+            "kind": "INDEPENDENT",
+            "state_ids": [
+              "populations.state"
+            ],
+            "owner_ids": [],
+            "rule": "Each data value is judged once."
+          }
+        },
+        {
+          "id": "counts",
+          "state": "Published group means by ultrasound",
+          "state_accounting": {
+            "kind": "INDEPENDENT",
+            "state_ids": [
+              "counts.record"
+            ],
+            "owner_ids": [],
+            "rule": "Observer record only."
+          }
+        }
+      ],
+      "couplings": [
+        {
+          "id": "population_signal",
+          "source": "populations",
+          "target": "counts",
+          "kind": "SIGNAL",
+          "component_id": "propagation",
+          "map": "Measurement chain handled upstream"
+        },
+        {
+          "id": "population_detection",
+          "source": "populations",
+          "target": "counts",
+          "kind": "DETECTION",
+          "component_id": "detector",
+          "map": "Published values"
+        },
+        {
+          "id": "counts_backaction",
+          "source": "counts",
+          "target": "populations",
+          "kind": "BACKACTION",
+          "component_id": "detector",
+          "map": "No admitted backaction"
+        }
+      ],
+      "observables": [
+        {
+          "id": "outcome",
+          "detector_id": "counts",
+          "target_systems": [
+            "populations"
+          ],
+          "backaction_targets": [
+            "populations"
+          ],
+          "backaction_scope_reason": "The birds are the only assessed owner; scans are part of the published procedure.",
+          "quantity": "mean gizzard mass",
+          "readout_map": "Marks in the published figure, axes from their ticks",
+          "component_id": "detector"
+        }
+      ]
+    },
+    "source_state": "Birds on hard or soft food since the last switch.",
+    "generated_trace": "Mass against days; not a UET trace variable.",
+    "carrier": "Ultrasound.",
+    "observer_state": "Published measurements, observer blind to group",
+    "readout": "Squares, scores, card outcome.",
+    "backaction": "Two hours without food before a scan; not corrected.",
+    "frame": "Laboratory",
+    "time_convention": "days since the switch",
+    "product_level": "published figure",
+    "corrections": [
+      {
+        "id": "selection_upstream",
+        "state": "APPLIED_UPSTREAM",
+        "evidence": "docs/data/external/organs/dekinga_knots/dekinga_knots_request.json"
+      },
+      {
+        "id": "measurement_upstream",
+        "state": "APPLIED_UPSTREAM",
+        "evidence": "docs/data/external/organs/dekinga_knots/dekinga_knots_request.json"
+      }
+    ]
+  },
+  "components": [
+    {
+      "id": "system_state",
+      "group": "system_state",
+      "disposition": "MODELED",
+      "reason": "One path built by use and by upkeep, loss in proportion to size (PW3).",
+      "evidence": [
+        "docs/data/external/organs/dekinga_knots/dekinga_knots_request.json",
+        "core/03_lanes/persistence/uet_kept_paths.py"
+      ]
+    },
+    {
+      "id": "drive_environment",
+      "group": "drive_environment",
+      "disposition": "NOT_APPLICABLE",
+      "reason": "Food is the test condition; outdoor weather not modelled.",
+      "evidence": []
+    },
+    {
+      "id": "propagation",
+      "group": "propagation",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Ultrasound handled by the data's authors; not recomputed.",
+      "evidence": [
+        "docs/data/external/organs/dekinga_knots/dekinga_knots_request.json",
+        "core/03_lanes/persistence/uet_kept_paths.py"
+      ]
+    },
+    {
+      "id": "frame_time",
+      "group": "frame_time",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Days since the switch as published.",
+      "evidence": [
+        "docs/data/external/organs/dekinga_knots/dekinga_knots_request.json",
+        "core/03_lanes/persistence/uet_kept_paths.py"
+      ]
+    },
+    {
+      "id": "detector",
+      "group": "detector",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Width to mass by the authors' calibration on 21 dead birds; not recomputed.",
+      "evidence": [
+        "docs/data/external/organs/dekinga_knots/dekinga_knots_request.json",
+        "core/03_lanes/persistence/uet_kept_paths.py"
+      ]
+    },
+    {
+      "id": "processing",
+      "group": "processing",
+      "disposition": "MODELED",
+      "reason": "Reading rule, least squares, scores and verdict as fixed in Test Card T061.",
+      "evidence": [
+        "docs/data/external/organs/dekinga_knots/dekinga_knots_request.json",
+        "core/03_lanes/persistence/uet_kept_paths.py"
+      ]
+    },
+    {
+      "id": "numerics",
+      "group": "numerics",
+      "disposition": "MODELED",
+      "reason": "RK4 and closed forms, checked against uet_kept_paths.py.",
+      "evidence": [
+        "docs/data/external/organs/dekinga_knots/dekinga_knots_request.json",
+        "core/03_lanes/persistence/uet_kept_paths.py"
+      ]
+    }
+  ],
+  "error_budget": {
+    "unit": "g",
+    "numerical": "Below 1e-5 g.",
+    "approximation": "Group mean of a curved law; not corrected.",
+    "measurement": "Scatter of group means found from the misses; mass from width with r2 = 0.70.",
+    "systematic": "No use on soft food, 14 days, equal weights and the limits are AI choices fixed before the figure was opened.",
+    "omissions": "Late start, change of body mass, intake of each bird.",
+    "dependence": "Same birds measured again; group B used twice.",
+    "acceptance": "Outcome categories fixed in Test Card T061.",
+    "omission_limit": null
+  },
+  "identities": [
+    {
+      "path": "docs/data/external/organs/dekinga_knots/dekinga_knots_request.json",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "a440257b6e12c6ba36a431d9e5acdf53da9502e01d5d40e1e0e3029cc6a222c1",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/persistence/t061_knot_gizzard.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "1398958d5d4dac3fbc38c49d997a62bb080bbbd1d60aa4c97ddbbb4aafa1910f",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/persistence/uet_kept_paths.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "d237805bfe8f29e239cf142dfdb87f77bec9a645764add18b8db05327a8db98e",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/05_tests/physics/test_t061_knot_method.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "6cae0b04b9016f09cbaa4f82d3f94516f94059fe2afdcde53e9687469ff1515d",
+      "availability": "REQUIRED"
+    }
+  ],
+  "entrypoints": [
+    "core/03_lanes/persistence/t061_knot_gizzard.py",
+    "core/03_lanes/persistence/uet_kept_paths.py"
+  ],
+  "evidence": [
+    "core/03_lanes/persistence/t061_knot_gizzard.py",
+    "core/03_lanes/persistence/uet_kept_paths.py",
+    "core/05_tests/physics/test_t061_knot_method.py",
+    "docs/data/external/organs/dekinga_knots/dekinga_knots_request.json"
+  ],
+  "claim_boundary": "Methodological coverage of the T061 comparison only. The evidence level is set in docs/standard.",
+  "next_action": "Wait for the author's approval of T061; then read the figure and run once."
+}

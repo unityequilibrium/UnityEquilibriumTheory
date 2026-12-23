@@ -78,3 +78,7 @@ carrying path (p < 0). The simplest rival is one clock for both ways (p = 0). Di
 Forecast: 60 made-up data sets for each case, full size 1, true values p = 0.5, k = 1.4 per day, m = 0.5 (locust) and p = -1, k = 0.25 per
 day, m = 0.4 (gizzard, days guessed). Sandbox, not kept as code.
 No card is drafted: the days and the error of the knot data must be known first.
+
+Later the same day: the author saved the knot paper. Shape: seven phases (three down, four up), group means every second day by an observer blind to
+group, days since the switch in a figure, no table by day. A new forecast on this design (T061 script) is good enough for a draft card, which
+waits for the author. The figure has not been opened.
