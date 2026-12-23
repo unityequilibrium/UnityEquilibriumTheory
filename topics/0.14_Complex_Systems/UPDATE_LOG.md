@@ -107,3 +107,11 @@
 - A rule or custom that pulls harder than the brake is let go, q(B - m) > r e, holds the calm unseen; a weak one that also pulls a strong brake down can make the average worse, a floor does not.
 - The mechanism is known in several fields. The law of averages fails for road deaths, where cars and laws hold the brake.
 - Next: what holds the custom itself; then data not yet seen.
+
+## 2026-12-23 R21: what holds the custom; the chain ends at a layer that holds itself (sandbox, L0, no claim)
+- People keep a custom because others do, and putting breakers right costs effort only when there are breakers (Boyd et al. 2003, Santa Fe), so calm does not wear it down.
+- It holds when the mutual pull beats the burden, s > e, and untaught newcomers are few, nu (1 - th) <= k (s - e)^2/(4 (s + a)); at the edge more than half still keep it.
+- Chance loss takes a time that grows exponentially with group size; twice the newcomers undoes it.
+- Three layers joined: one large outbreak lifts people over the divide, then calm without trouble being seen; with too many untaught newcomers the swings return.
+- Cases read, chosen after the fact: 600 years of local custom that vanishes in fast-growing towns; a 25 % minority overturns, 21 % does not.
+- Next: test on data not yet seen, the sharp point being collapse while a majority still keeps the custom.

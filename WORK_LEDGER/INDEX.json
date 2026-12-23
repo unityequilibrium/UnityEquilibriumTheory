@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 116,
-    "entries": 1551,
+    "entries": 1552,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1292,
+      "research": 1293,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -595,8 +595,8 @@
     },
     {
       "path": "2026/2026-12-23.md",
-      "sha256": "26bfb3b9b2905ae18ef11eaae0ed193542738b9f56e816b52fc5c2bbf1ff9d45",
-      "entries": 23
+      "sha256": "f0d874d739b2d2d23b30aa6c276f84d26ca55d3cbe07c59de6665172e2d5bc65",
+      "entries": 24
     },
     {
       "path": "2026-08-14.md",
@@ -31576,9 +31576,29 @@
       "source": "2026/2026-12-23.md",
       "anchor": "r20-calm-lets-the-brake-go-custom-as-the-order-of-a-higher-layer-topic-014",
       "start_line": 223,
-      "end_line": 231,
+      "end_line": 232,
       "title": "R20: calm lets the brake go; custom as the order of a higher layer (topic 0.14)",
-      "entry_sha256": "9034b3a21cb62cd4e16f75c88ef340967b34490ee6aef2f9fb88bb442313e6dd",
+      "entry_sha256": "ef8f6fd0b0d566594bd59b24912975a7aef4532f7c1d2bc7c30816152a0c04b1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#r21-what-holds-the-custom-three-layers-joined-topic-014",
+      "source": "2026/2026-12-23.md",
+      "anchor": "r21-what-holds-the-custom-three-layers-joined-topic-014",
+      "start_line": 233,
+      "end_line": 241,
+      "title": "R21: what holds the custom, three layers joined (topic 0.14)",
+      "entry_sha256": "9819e70e4ad4c6b3da62463a5174f9266a853af441183cb3b7a68862710f58f3",
       "stream": "research",
       "areas": [
         "research-core"
