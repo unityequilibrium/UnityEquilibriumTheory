@@ -135,6 +135,7 @@ An observer who watches only F sees no change and cannot tell how much energy pa
 
 For example, let two systems both hold a steady F = 20, one taking in and giving out 4 per day, the other 1 per day. They look the same. If the intake is cut and the outgoing rate stays as it was, the first has 5 days left and the second 20.
 
+- "Steady" refers here only to the level of F. The author has written earlier that balance is not stillness but a flow that can go on, so this result covers only the simplest case of balance.
 - Being steady does not mean that nothing is needed, nor does it say how much time is left once the balance is lost.
 - The measurement of p in Section 2 uses the same principle: cut the supply and see how fast the energy falls.
 - An outside observer has one more way to know, through what the burning gives off (A6), because burning goes on while F is steady.

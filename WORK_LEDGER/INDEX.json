@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 116,
-    "entries": 1538,
+    "entries": 1539,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1279,
+      "research": 1280,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -595,8 +595,8 @@
     },
     {
       "path": "2026/2026-12-23.md",
-      "sha256": "d5741217f79f6e052df8d23f236ad37dbb1484debfa23b0a932abbb517082881",
-      "entries": 10
+      "sha256": "b0c47d373fa18223dc3ae11131371498a4f440fe7802f9658ef3f9ddfe1f0fe1",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -31316,9 +31316,29 @@
       "source": "2026/2026-12-23.md",
       "anchor": "paper-1-results-1-to-8-confirmed-result-9-added-core",
       "start_line": 93,
-      "end_line": 101,
+      "end_line": 102,
       "title": "Paper 1: results 1 to 8 confirmed, result 9 added (core)",
-      "entry_sha256": "4d3aeef3bbfbe468a01d170bab8e8367e90adad74460823982d7c24b77203b0a",
+      "entry_sha256": "b11a53d5a65208c5f96c8c29d1f909132bf11e8cb31df139f6c639058538772a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#the-authors-core-theory-book-read-against-the-theory-text-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "the-authors-core-theory-book-read-against-the-theory-text-core",
+      "start_line": 103,
+      "end_line": 111,
+      "title": "The author's core theory book read against the theory text (core)",
+      "entry_sha256": "2127d09d6074e896667f713b167928896fd9c07e054d7fbf881adb47f92b71c0",
       "stream": "research",
       "areas": [
         "research-core"

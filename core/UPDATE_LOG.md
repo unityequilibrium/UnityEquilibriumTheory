@@ -1905,3 +1905,9 @@ commit: d07d30813 (code) + this commit (records)
 - New result 9, the author's idea (what is in balance is not noticed, like breathing, until it is lost), put into A1 by AI: F constant fixes only that in = out, not how much passes; cutting the intake shows it. Two systems at F = 20 with 4 and 1 per day have 5 and 20 days left.
 - An immediate consequence of the balance equation, elementary and known; no code, no new claim. Not the same as the cancellation in result 1.
 - Next: the author checks result 9 and section 9; then an outside reader.
+
+## 2026-12-23 Correction: the idea of result 9 is older than today's chat
+- The author pointed to their own book of the core theory. It already says that balance is not stillness and that nature shows a lost balance through what goes wrong. The entry above credited only today's chat.
+- Result 9 now says that it covers the simplest case only: a constant level with a flow behind it.
+- Found while reading: the chain at the centre of that book (property, potential, need, outcome, effect as value or conflict, being needed by others) appears nowhere in UET_THEORY, the paper or AUTHOR_PROPOSITION.
+- Next: the author decides whether the theory text is rewritten around that chain.
