@@ -1894,3 +1894,8 @@ commit: d07d30813 (code) + this commit (records)
 - Abstract corrected in both: four premises come from physics, two (necessary burn, end) are definitions.
 - References completed from Crossref and arXiv; the book of Odum 1973 is not visible in the scan and is still missing.
 - Next: author name for the paper; the rest of the text read by the author; an outside reader.
+
+## 2026-12-23 Paper 1: author name and the last missing reference
+- The author gave the name to print on the paper; it stands on both drafts.
+- Odum 1973 is in the Festschrift for von Bertalanffy (Gray and Rizzo, eds.), pp. 361-375: page numbers fit the 15 scanned pages; one other list gives 361-65.
+- Next: the author reads sections 3 and 9; then an outside reader.

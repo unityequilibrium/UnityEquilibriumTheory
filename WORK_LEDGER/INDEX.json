@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 116,
-    "entries": 1536,
+    "entries": 1537,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1277,
+      "research": 1278,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -595,8 +595,8 @@
     },
     {
       "path": "2026/2026-12-23.md",
-      "sha256": "02a745f4c6b4c00e45ff8de9a54bef91f7054956659877c922c31a5244d0a009",
-      "entries": 8
+      "sha256": "7678ede9287c1db0996857e52c9838cd10f7215b7686f94e91fe10c673af7f19",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -31276,9 +31276,29 @@
       "source": "2026/2026-12-23.md",
       "anchor": "paper-1-english-draft-1-core",
       "start_line": 73,
-      "end_line": 81,
+      "end_line": 82,
       "title": "Paper 1: English draft 1 (core)",
-      "entry_sha256": "58598787f1c069ce3b5249be0fbe886a32662ea5bc550500ce1375da2cca0a50",
+      "entry_sha256": "44b271feb9587b8f6c8d5384155addb1b3136b2fa9deb748328e58e51be0dd68",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#paper-1-author-name-and-the-last-reference-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "paper-1-author-name-and-the-last-reference-core",
+      "start_line": 83,
+      "end_line": 91,
+      "title": "Paper 1: author name and the last reference (core)",
+      "entry_sha256": "78d8f5f79e88a02b5a821683c3fa68f9ce866a0ff095c7f36ed69dec8a65f6e5",
       "stream": "research",
       "areas": [
         "research-core"

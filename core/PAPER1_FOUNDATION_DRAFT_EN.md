@@ -1,6 +1,6 @@
 # Why some things last, and what seeing them tells us: one set of rules for systems that must burn energy to persist
 
-> **English draft 1 of the first paper (2026-12-23).** Author: santxkoz. Written, derived and coded by Claude Opus 5.6 from six statements that the author confirmed on 2026-12-21 and, in the form of Section 2, on 2026-12-23.
+> **English draft 1 of the first paper (2026-12-23).** Author: Jirawat Chitkhanti. Written, derived and coded by Claude Opus 5.6 from six statements that the author confirmed on 2026-12-21 and, in the form of Section 2, on 2026-12-23.
 > It follows [draft 3 in Thai](PAPER1_FOUNDATION_DRAFT_TH.md), which is the version the author checks. Where the two differ, the Thai draft holds.
 > **Not submitted anywhere.** The author has confirmed the six premises, not yet the rest of the text. **[AI]** marks interpretations that the author may correct.
 
@@ -237,7 +237,7 @@ How far we read each source is stated, so that a reader can judge how much weigh
 7. D. Lynden-Bell, Negative specific heat in astronomy, physics and chemistry, *Physica A* 263, 293–304 (1999). [arXiv:cond-mat/9812172](https://arxiv.org/abs/cond-mat/9812172). P
 8. H. Ge, H. Qian, Dissipation, generalized free energy, and a self-consistent nonequilibrium thermodynamics of chemically driven open subsystems, *Phys. Rev. E* 87, 062125 (2013). [arXiv:1106.2564](https://arxiv.org/abs/1106.2564). P
 9. T. B. Liverpool, K. K. Müller-Nedebock, X. Chao, C. Yuan, The physics and mathematics of living and dying matter (2025). [arXiv:2507.14294](https://arxiv.org/abs/2507.14294). P
-10. H. T. Odum, Energy circuit language and energy transformation in asymptotic growth (1973), chapter beginning on p. 361; the title of the book is not visible in the [scan](https://www.emergysociety.com/wp-content/uploads/OdumHT.1973.Energy-Circuit-Language-and-Energy-Transformation-in-Asymptotic-Growth.pdf) we read and must be added before submission. F
+10. H. T. Odum, Energy circuit language and energy transformation in asymptotic growth, in W. Gray, N. D. Rizzo (eds.), *Unity Through Diversity: A Festschrift for Ludwig von Bertalanffy*, Gordon and Breach, New York, pp. 361–375 (1973). [scan](https://www.emergysociety.com/wp-content/uploads/OdumHT.1973.Energy-Circuit-Language-and-Energy-Transformation-in-Asymptotic-Growth.pdf). F
 11. E. J. Chaisson, The natural science underlying big history, *Sci. World J.* 2014, 384912 (2014). [arXiv:1406.2730](https://arxiv.org/abs/1406.2730). P
 12. M. L. Wong, C. E. Cleland, D. Arend, S. Bartlett, H. J. Cleaves, H. Demarest, A. Prabhu, J. I. Lunine, R. M. Hazen, On the roles of function and selection in evolving systems, *PNAS* 120, e2310223120 (2023). [doi](https://doi.org/10.1073/pnas.2310223120). F
 13. W. F. Doolittle, Natural selection through survival alone, and the possibility of Gaia, *Biol. Philos.* 29, 415–423 (2014). [doi](https://doi.org/10.1007/s10539-013-9384-0). A

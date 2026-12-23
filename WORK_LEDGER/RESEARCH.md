@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1277. Counts describe records, not accomplishments.
+Indexed entries: 1278. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-23 | [Paper 1: author name and the last reference (core)](2026/2026-12-23.md#paper-1-author-name-and-the-last-reference-core) (L83) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [Paper 1: English draft 1 (core)](2026/2026-12-23.md#paper-1-english-draft-1-core) (L73) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [Paper 1 draft 3: words and logic (core)](2026/2026-12-23.md#paper-1-draft-3-words-and-logic-core) (L63) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [T061 run: gizzards of red knots, FAILED (core)](2026/2026-12-23.md#t061-run-gizzards-of-red-knots-failed-core) (L53) | research-core | explicit_stream_and_area |
