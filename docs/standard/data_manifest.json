@@ -804,6 +804,18 @@
       "license": "Record: ours; article under copyright, not redistributed",
       "visibility": "PUBLIC",
       "note": "Created for the draft of T061. No figure opened. Prepared by Claude Opus 5.6."
+    },
+    {
+      "data_id": "DEKINGA_KNOT_READING",
+      "description": "Mean gizzard mass against days since the switch in seven phases, read from the figure",
+      "source": "Dekinga, Dietz, Koolhaas, Piersma 2001 (J. Exp. Biol. 204, 2167)",
+      "doi_or_url": "https://research.rug.nl/files/6664015/2001JExpBiolDekinga.pdf",
+      "retrieved": "2026-12-23",
+      "path": "docs/data/external/organs/dekinga_knots/knot_gizzard_reading.json",
+      "sha256": "a46b6629f11e27b2d3a40b738e318e6245fac787d7291dfd583a6f1cdf9b626a",
+      "license": "Numbers read by us; article under copyright, figure not redistributed",
+      "visibility": "PUBLIC",
+      "note": "Read by Claude Opus 5.6 after the approval of T061 and before its run."
     }
   ]
 }

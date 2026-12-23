@@ -33,7 +33,8 @@
     "uses_observations": true,
     "calibration_ids": [],
     "comparison_ids": [
-      "DEKINGA_KNOT_REQUEST"
+      "DEKINGA_KNOT_REQUEST",
+      "DEKINGA_KNOT_READING"
     ],
     "independent_validation": false,
     "holdout_policy": "No holdout: the test is on the shape against two rivals with the same ends. End values in the abstract are known; CONSTRAINT card."
@@ -223,6 +224,13 @@
       "availability": "REQUIRED"
     },
     {
+      "path": "docs/data/external/organs/dekinga_knots/knot_gizzard_reading.json",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "a46b6629f11e27b2d3a40b738e318e6245fac787d7291dfd583a6f1cdf9b626a",
+      "availability": "REQUIRED"
+    },
+    {
       "path": "core/03_lanes/persistence/t061_knot_gizzard.py",
       "kind": "working_file",
       "role": "code",
@@ -255,5 +263,5 @@
     "docs/data/external/organs/dekinga_knots/dekinga_knots_request.json"
   ],
   "claim_boundary": "Methodological coverage of the T061 comparison only. The evidence level is set in docs/standard.",
-  "next_action": "Wait for the author's approval of T061; then read the figure and run once."
+  "next_action": "Approved by the author; run once on 2026-12-23."
 }
