@@ -1848,3 +1848,9 @@ commit: d07d30813 (code) + this commit (records)
 - Best share to build: s at a held food level, s times the escaping part of the food on a pool that can be emptied.
 - A system can die after the food is back: it needs a store for the time its way in is rebuilt.
 - Not done: handling limit, signals, several foods, data. Next: a field map of organ size against food supply (birds, snakes) before any card.
+
+## 2026-12-23 Field map: organs that follow use; PW2 is too slow for guts
+- Rat mucosa down to 0.40 in 8 days is complete after 3 days; PW2 needs at least 22 days on the same food. Frog gut stops shrinking near 0.4 (5 months), PW2 says gone.
+- Cause: PW2 stops building when no food passes. Rat mucosa is made at 136 % per day, still 105 % in a fast: paid from the store.
+- "Kept ready" was in the rule agreed with the author and was left out of the equation. All numbers are seen: exploration only, no verdict.
+- Next: put the upkeep into the equation; then quail gizzards (Starck 1999, numbers not read) if the shape of the data allows.

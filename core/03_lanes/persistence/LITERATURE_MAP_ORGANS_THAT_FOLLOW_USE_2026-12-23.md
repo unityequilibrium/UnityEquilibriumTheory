@@ -1,0 +1,63 @@
+# Literature map: organs that follow food and use, and what they say about PW1 and PW2
+
+Drafted by Claude Opus 5.6 on the author's word ("หาข้อมูลเลย", 2026-12-23). Exploration, not a test: no card, no verdict.
+Read through open databases and open copies; how far each source was read is stated. Nothing was downloaded into the repository.
+
+## สรุปภาษาไทย
+
+- กฎฝั่งรับ (PW2) บอกว่าตอนไม่มีอาหาร ทางรับมีแต่หด และจะโตกลับได้ช้า ลำไส้จริงกลับมาเร็วกว่านั้นมาก หนูที่เยื่อบุหายไป 60% กลับมาครบใน 3 วัน กฎเราต้องใช้อย่างน้อยราว 22 วันถ้ากินเท่าเดิม
+- เหตุที่ผิด: ลำไส้หนูสร้างใหม่วันละ 136% ของตัวเอง และตอนอดยังสร้างอยู่วันละ 105% ร่างกายจ่ายสร้างต่อจากพลังงานที่เก็บไว้ ขนาดที่ลดลงช้าจึงเป็นผลต่างของการสร้างกับการสลาย ไม่ใช่ความเร็วที่มันสลายจริง
+- กบอดอาหาร 22 วันกับ 5 เดือน ลำไส้เหลือใกล้กัน (0.28 กับ 0.22 กรัม) คือหดแล้วหยุด ตรงกับ "ทางที่ถูกเลี้ยงไว้ให้พร้อม" ที่คุยกับผู้เขียนไว้ แต่ผมไม่ได้ใส่ในสมการ PW2
+
+## 1. The field
+
+- Digestive organs follow intake in birds, snakes, frogs, rodents (McWilliams and Karasov 2014, abstract; Secor 2005, abstract).
+- Optimal organ size: van Gils and others on the gizzard of red knots (abstracts). Turnover of tissue as making against breaking down is standard in protein metabolism. No first-order model of organ size driven by food was found in one day of search; that is a statement about the search.
+- Growth in pythons is partly swelling and fat uptake of cells, not only new tissue (Lignot, Helmstetter and Secor 2005, open copy q-bio/0611019), and is cheap: snakes fed often or rarely grew alike and used about the same oxygen (Last et al. 2025, part of the page read, three snakes per group for oxygen).
+
+## 2. Numbers read (all SEEN, so usable only for exploration)
+
+| System | Fed | After the fast | After the return of food | Source, how far read |
+|---|---|---|---|---|
+| Rat, jejunal mucosa | 1 | 0.48 (phase II), 0.40 (phase III, 8 days on average) | "as fast and complete after only 3 days" | Dunel-Erb 2001, abstract; days from Habold 2005, open copy |
+| Rat, whole intestine | 1 | 0.70, 0.60 | same | same |
+| Frog (Xenopus), wet intestine | 0.54 +- 0.06 g | 0.28 +- 0.01 (22 d), 0.22 +- 0.01 (5 months) | 0.41 +- 0.03 after 1 day (21 d fast) | PMC4721045, Table 1 |
+| Python, small intestine | - | 1 (30 d fast) | 1.47 at 12 h, about 2 at day 3 | Lignot et al. 2005, text |
+| Mouse, intestine | 1 | 0.5 within 72 h of fasting | - | GSE8019, abstract |
+| Rat, jejunal mucosa, protein made per day | 136 % | 105 % after 2 days | - | PMC1186525 (1979), abstract |
+| Red knot, gizzard, hard and soft food | 1 | 0.60 within 8.5 d | 1.47 within 6.2 d | Dekinga et al. 2001, abstract |
+
+## 3. Against PW2 (C_WAYS_IN_ARE_STORES)
+
+PW2 lets the way in fade at the clock k when nothing comes in, and closes the gap at (1-s) k or slower when the same food is back.
+So without any free number: time to return from f to g is at least ln((1-f)/(1-g))/ln(1/f) times the length of the fast.
+
+| | k from the fast | after refeeding, PW2 at most | seen | food needed to match |
+|---|---|---|---|---|
+| Rat mucosa | 0.115 per day | 0.57 at 3 d | complete (0.95 used) | 2.3 times the old food or more |
+| Rat intestine | 0.064 per day | 0.67 at 3 d | complete (0.95 used) | 2.6 times or more |
+| Frog intestine | 0.031 per day | 0.53 at 1 d | 0.76 | 8 times or more |
+| Frog, 5 months | same | 0.006 g | 0.22 g | - |
+
+The rule as written does not describe guts. "Complete" is read as 95 % by us; overeating after the fast was not found in what was read and
+would explain part of the rat, not of the frog's five months. Wet weight may hold water and food.
+
+## 4. What is wrong and what the author's words already said
+
+[AI] PW2 sets building to zero when no food passes. In the gut tissue is remade about once a day and a fast lowers this only from 136 % to
+105 % per day: the body pays from its own store. The slow loss is the difference of making and breaking, not the clock of breaking. The
+rule agreed in words had "some ways are kept ready"; it was not put into the equation. With an upkeep u paid from the main store,
+
+    dx/dt = q G + u - k x,   floor u/k in a fast,   and the loss and the return share the fast clock k (for s = 0),
+
+the frog's plateau and its first day (clock about 0.7 per day) and the rat's three days (0.7 to 0.8 per day; 1.36 per day from protein) are of one
+size. This was chosen after seeing these numbers, so they are no evidence for it.
+
+What it would cost: the way in now draws on the store during a famine. Keeping it large eats the store; letting it shrink costs time later.
+
+## 5. Data for a later test (not opened)
+
+- Japanese quail, gizzard, fibre raised and lowered in three successive trials (Starck 1999, J. Exp. Biol. 202, 3171): numbers not read. Shape unknown (behind the journal's page).
+- Red knots, gizzard by ultrasound, hard and soft food in turn, groups of 9, 10 and 11 birds (Dekinga et al. 2001, J. Exp. Biol. 204, 2167): end values seen in the abstract, days between not read.
+- Fair test: set the clock and the floor on the loss, then foretell the whole return with no further number. Rival: a straight line, and one clock for each direction.
+- Both are gizzards, worked by grinding (PW1 side), not guts. No card before the shape is known.

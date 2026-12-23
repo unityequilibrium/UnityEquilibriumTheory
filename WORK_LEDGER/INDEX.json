@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 116,
-    "entries": 1529,
+    "entries": 1530,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1270,
+      "research": 1271,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -595,8 +595,8 @@
     },
     {
       "path": "2026/2026-12-23.md",
-      "sha256": "433cef4dc27405b00c52537e6a4ada4a049c6d24494ce77c78a8c08e09e0b0d9",
-      "entries": 1
+      "sha256": "04a0ef7de51542c3e9d10815fa2226f3c0ef7639a2aa16f332ab0bd8e41fe131",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -31136,9 +31136,29 @@
       "source": "2026/2026-12-23.md",
       "anchor": "ways-in-that-build-themselves-core",
       "start_line": 3,
-      "end_line": 11,
+      "end_line": 12,
       "title": "Ways in that build themselves (core)",
-      "entry_sha256": "68bfcf8187a0875a5380fb8a0b73e27e044f0a56773f5ca811ca87416354f1be",
+      "entry_sha256": "09f1cc6638ccbf53a5f723b5622d7e21792721646d5622ac738848bdb77a9940",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#field-map-of-organs-that-follow-food-and-use-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "field-map-of-organs-that-follow-food-and-use-core",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "Field map of organs that follow food and use (core)",
+      "entry_sha256": "ed173f61f44856f1a78b472dab4ed87e2765a572959019a542581220451e3139",
       "stream": "research",
       "areas": [
         "research-core"
