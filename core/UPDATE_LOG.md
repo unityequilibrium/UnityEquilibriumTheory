@@ -1936,3 +1936,10 @@ commit: d07d30813 (code) + this commit (records)
 - Author in chat ('ตรงแล้ว') after the split. No evidence level changes: the acceptance is of the meaning, not of the tests.
 - Paper 1, section 9: says openly that A1 rests on conservation laws and is hard to refute; R5, R8 and usefulness are what is at risk.
 - Next: the author checks section 9 and result 9 of the paper; then an outside reader.
+
+## 2026-12-23 Order and levels: what the core lacks (field map, no calculation)
+- Author: draft 19 is not wrong but thin; the theory is about order and systems within systems. Four points told back and confirmed ('ใช่ แบบนี้').
+- The main equation only adds members up: no order between them, no effect of the larger system on them.
+- Pieces already here, outside the core: C_PAIR_STORE (whole = parts + T x shared information over every nested boundary), C_HOUSE_BIRTH (order is born when feeding beats fading), page R3D (levels are real when their speeds differ).
+- Field: Haken has birth and binding without energy; Sudo and Bruschi have energy without birth or levels; synchrony may raise or lower the burn. Not found joined, after one day of search.
+- Next: the physics in words, for the author's yes, before any equation. Paper 1 waits.

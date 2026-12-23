@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 116,
-    "entries": 1543,
+    "entries": 1544,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1284,
+      "research": 1285,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -595,8 +595,8 @@
     },
     {
       "path": "2026/2026-12-23.md",
-      "sha256": "50fbac6a0bf5665974f387051a6f810cb50ea561361a943737dbb9e4f62de7ae",
-      "entries": 15
+      "sha256": "3ae81a688ca303149d2cc7a53be024c84f23f5ddc4c85eb0e746968a5133edc2",
+      "entries": 16
     },
     {
       "path": "2026-08-14.md",
@@ -31416,9 +31416,29 @@
       "source": "2026/2026-12-23.md",
       "anchor": "the-author-accepts-the-core-theory-text-core",
       "start_line": 143,
-      "end_line": 151,
+      "end_line": 152,
       "title": "The author accepts the core theory text (core)",
-      "entry_sha256": "fd9420a9c6becbf5bacecd3e4ecc8506608b45c75fa40f5137546019d6d54a86",
+      "entry_sha256": "95f91527543078dffd19a3b5b08e961fccc8542325f859f414e03208da34cc58",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#field-map-order-and-levels-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "field-map-order-and-levels-core",
+      "start_line": 153,
+      "end_line": 161,
+      "title": "Field map: order and levels (core)",
+      "entry_sha256": "009e0a1d9040072184f7f18af76ad55beec07cef663da3f7110e89f6e75c2005",
       "stream": "research",
       "areas": [
         "research-core"
