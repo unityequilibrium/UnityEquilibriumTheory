@@ -93,3 +93,10 @@
 - Set against UET [AI]: strong on energy, weakest on evolution (where T018, T030, T036 failed), no effect of the whole back on its parts.
 - "Order brings new conflict" now found in the field (Arthur 2021), with a condition: a market model settles if new ways are tried slowly, never if fast.
 - Next: the author checks the proposed question, order made by parts and when it turns back on them, looked at in four unlike systems.
+
+## 2026-12-23 R19: when order made by the parts settles, holds or never settles (sandbox, L0, no claim)
+- One question to four unlike systems, as the author confirmed: rolls in water, power among monkeys, markets, city roads.
+- Rule from known mathematics: order that helps itself slower than its support returns settles; faster, and using up more than it helps, never settles; helping more than it uses, it holds in a new state.
+- Old news acts as self-help: the edge is h + g u d = k to first order; an order with a strong enough brake is not unsettled by news of any age.
+- "Conflict, order, new conflict" holds in one of three cases, not always. Low-viscosity convection needs a third variable; the rule has no energy in it.
+- Next: what moves the four numbers when the parts adapt; then data not yet seen.

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 116,
-    "entries": 1549,
+    "entries": 1550,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1290,
+      "research": 1291,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -595,8 +595,8 @@
     },
     {
       "path": "2026/2026-12-23.md",
-      "sha256": "ff1a587e8eff2ea2b26370151294f5267726f0a98a5ca1c97ec66adc31a4f76c",
-      "entries": 21
+      "sha256": "03d94e637eeaa11e298ce6f4f89c46c1608482ebadea78ed7a178a8ca4917ce0",
+      "entries": 22
     },
     {
       "path": "2026-08-14.md",
@@ -31536,9 +31536,29 @@
       "source": "2026/2026-12-23.md",
       "anchor": "review-the-santa-fe-institutes-way-of-studying-complex-systems-topic-014",
       "start_line": 203,
-      "end_line": 211,
+      "end_line": 212,
       "title": "Review: the Santa Fe Institute's way of studying complex systems (topic 0.14)",
-      "entry_sha256": "16ebf245ccd34c423c61b8dfceb462779e41cfcbb015ff587783d7d25cf20633",
+      "entry_sha256": "1aa608b2051a2eb37bd1190fd30d8823751b78b5f66affc568f307b8a658356b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#r19-when-order-made-by-the-parts-settles-holds-or-never-settles-topic-014",
+      "source": "2026/2026-12-23.md",
+      "anchor": "r19-when-order-made-by-the-parts-settles-holds-or-never-settles-topic-014",
+      "start_line": 213,
+      "end_line": 221,
+      "title": "R19: when order made by the parts settles, holds or never settles (topic 0.14)",
+      "entry_sha256": "fb93f92e1fdd82aca8910c7bfaccfe8299654bce3c79a92a12887efbe2aeb949",
       "stream": "research",
       "areas": [
         "research-core"
