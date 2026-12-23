@@ -1841,3 +1841,10 @@ commit: d07d30813 (code) + this commit (records)
 - Each path answers only to its own flow, yet loss plus upkeep never rises. s < 1 keeps all paths, s > 1 one, with a threshold for newcomers.
 - Not done: intake limited by supply, signals, overuse, data. T018, T027, T030, T036 stay FAILED. (1 - Tc/Th) now stated for heat only.
 - Next: the intake side by the same rule, then a data set not used before.
+
+## 2026-12-23 PW2: the ways in are stores too (L1)
+- Same rule as PW1 for intake (C_WAYS_IN_ARE_STORES): c follows the food of the past, not the main store.
+- s = 1 is the layer 3 selection law, checked against its own code; s < 1 keeps all ways in, s > 1 has a threshold.
+- Best share to build: s at a held food level, s times the escaping part of the food on a pool that can be emptied.
+- A system can die after the food is back: it needs a store for the time its way in is rebuilt.
+- Not done: handling limit, signals, several foods, data. Next: a field map of organ size against food supply (birds, snakes) before any card.

@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 115,
-    "entries": 1528,
+    "sources": 116,
+    "entries": 1529,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1269,
+      "research": 1270,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -592,6 +592,11 @@
       "path": "2026/2026-12-22.md",
       "sha256": "5824d12e8d555eb1fff4ce86731a6543312e37cd213508232a07eefab5966423",
       "entries": 15
+    },
+    {
+      "path": "2026/2026-12-23.md",
+      "sha256": "433cef4dc27405b00c52537e6a4ada4a049c6d24494ce77c78a8c08e09e0b0d9",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -31124,6 +31129,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#ways-in-that-build-themselves-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "ways-in-that-build-themselves-core",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "Ways in that build themselves (core)",
+      "entry_sha256": "68bfcf8187a0875a5380fb8a0b73e27e044f0a56773f5ca811ca87416354f1be",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
       "legacy_root_path": false
     },
     {

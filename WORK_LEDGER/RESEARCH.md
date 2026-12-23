@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1269. Counts describe records, not accomplishments.
+Indexed entries: 1270. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-23 | [Ways in that build themselves (core)](2026/2026-12-23.md#ways-in-that-build-themselves-core) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-22 | [Paths that build themselves (core)](2026/2026-12-22.md#paths-that-build-themselves-core) (L143) | research-core | explicit_stream_and_area |
 | 2026-12-22 | [Paper 1, draft 2: references read, least burn sourced (core)](2026/2026-12-22.md#paper-1-draft-2-references-read-least-burn-sourced-core) (L133) | research-core | explicit_stream_and_area |
 | 2026-12-22 | [Paper 1 begun: the six statements as one account (core)](2026/2026-12-22.md#paper-1-begun-the-six-statements-as-one-account-core) (L123) | research-core | explicit_stream_and_area |

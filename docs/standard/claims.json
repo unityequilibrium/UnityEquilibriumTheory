@@ -1994,7 +1994,16 @@
       "evidence": [
         "R_PW1_PATH_STORES"
       ],
-      "note": "Topic 0.14 and the theory page. The rule in words is agreed by the author (chat, 2026-12-22); the form and every mapping to organs, nerves or microbes are AI and untested. a, s, beta, eta, k and which paths are kept ready are inputs. The need is given: intake limited by supply is outside. Known pieces: Murray 1926; Tero, Kobayashi and Nakagaki 2007; Hu and Cai 2013. FAILED tests on living bodies stay FAILED. Not UET-distinct."
+      "note": "Topic 0.14 and the theory page. The rule in words is agreed by the author (chat, 2026-12-22); the form and every mapping to organs, nerves or microbes are AI and untested. a, s, beta, eta, k and which paths are kept ready are inputs. The need is given; intake is C_WAYS_IN_ARE_STORES. Known pieces: Murray 1926; Tero, Kobayashi and Nakagaki 2007; Hu and Cai 2013. FAILED tests on living bodies stay FAILED. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_WAYS_IN_ARE_STORES",
+      "statement": "Let each way in hold a store x, bring in a x^s R at food level R, spend a share beta of it on building (eta of that stays) and fade at the rate k. Then the intake in the store law is c = (1 - beta) a x^s, set by the food of the past and not by the main store: at a held level it ends proportional to R^(1/(1-s)) for s < 1. For s = 1 this is the layer 3 selection law with R* = k/(eta beta a) and the lowest R* stays alone; for s < 1 all ways in stay; for s > 1 a small start dies out. The best share to build is s at a held food level and s times the part of the food that escapes when the pool can be emptied. After a famine that shrank the way in, the system lives through the return of the food only if its store exceeds the summed shortfall until intake covers the burn, so two systems with the same store and the same food can differ in fate.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_PW2_INTAKE_PATHS"
+      ],
+      "note": "Topic 0.14 and the theory page. With C_PATHS_ARE_STORES this gives both halves of the store law from one rule. Form and mapping to guts, roots or microbes are AI and untested. a, s, beta, eta, k are inputs. Known pieces: von Bertalanffy; Monod; Tilman; Phelps 1961. FAILED tests on living bodies stay FAILED. Not UET-distinct."
     },
     {
       "claim_id": "C_STORE_ROUNDS",
