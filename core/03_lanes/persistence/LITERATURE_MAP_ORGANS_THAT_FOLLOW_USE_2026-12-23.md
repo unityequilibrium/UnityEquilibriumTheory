@@ -82,3 +82,5 @@ No card is drafted: the days and the error of the knot data must be known first.
 Later the same day: the author saved the knot paper. Shape: seven phases (three down, four up), group means every second day by an observer blind to
 group, days since the switch in a figure, no table by day. A new forecast on this design (T061 script) is good enough for a draft card, which
 waits for the author. The figure has not been opened.
+
+T061 was run once the same day: FAILED. A straight change that stops describes the gizzards better than the law of kept paths.

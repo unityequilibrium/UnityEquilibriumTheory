@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 116,
-    "entries": 1533,
+    "entries": 1534,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1274,
+      "research": 1275,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -595,8 +595,8 @@
     },
     {
       "path": "2026/2026-12-23.md",
-      "sha256": "6275dcbf35c7565abb8e1343fbab10fb13842806776f064374e71c40758fa99b",
-      "entries": 5
+      "sha256": "26dbcfcf2d3e129b9a1dbb3aa40259cde7126c027d464c2247afa27555e1c186",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -31216,9 +31216,29 @@
       "source": "2026/2026-12-23.md",
       "anchor": "draft-of-t061-gizzards-of-red-knots-and-the-law-of-kept-paths-core",
       "start_line": 43,
-      "end_line": 51,
+      "end_line": 52,
       "title": "Draft of T061: gizzards of red knots and the law of kept paths (core)",
-      "entry_sha256": "ee6e1eab3a04ee8705b58074a1054ab282b8b1feee70582218eaab3c5e98d1a5",
+      "entry_sha256": "f4cf6a11471bcdd0ddaa05fd1bbbc7b2b6e291b686c39cb9fa1435e64cfa5e18",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#t061-run-gizzards-of-red-knots-failed-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "t061-run-gizzards-of-red-knots-failed-core",
+      "start_line": 53,
+      "end_line": 61,
+      "title": "T061 run: gizzards of red knots, FAILED (core)",
+      "entry_sha256": "004b622b7777005b25da632e25271a77bc09c2843ffd14438b2a4c9688ae2c9e",
       "stream": "research",
       "areas": [
         "research-core"

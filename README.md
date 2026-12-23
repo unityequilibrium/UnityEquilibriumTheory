@@ -4,7 +4,7 @@
 >
 > The Thai and English files have the same content. Edit both together.
 
-![Evidence](https://img.shields.io/badge/claims-194_L1_·_34_L2_·_10_FAILED-blue)
+![Evidence](https://img.shields.io/badge/claims-194_L1_·_34_L2_·_11_FAILED-blue)
 ![Topics](https://img.shields.io/badge/topics-6_research_·_13_future_concepts-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
@@ -146,7 +146,7 @@ What UET can add is a tested map of where one set of rules holds across fields, 
 ## 4. Evidence so far
 
 Levels follow [`docs/STANDARD.md`](docs/STANDARD.md): `L1` internally consistent, `L2` confronted with external data, `L3` externally replicated.
-The registry is [`docs/standard/claims.json`](docs/standard/claims.json) (241 claims: 3 at L0, 194 at L1, 34 at L2, 10 FAILED; none at L3).
+The registry is [`docs/standard/claims.json`](docs/standard/claims.json) (241 claims: 2 at L0, 194 at L1, 34 at L2, 11 FAILED; none at L3).
 Test criteria were committed and approved before each comparison. None of these comparisons was blind.
 
 **Failed** (kept as results, not hidden):
@@ -189,6 +189,7 @@ Test criteria were committed and approved before each comparison. None of these 
 | T058 | The same rule in a second cell chemistry (NMC, 48 cells at 40 C, stricter card) | L2 PASS (not blind): q = 1.10, 1.11, 0.99 averaged over three charge windows; in single windows the misses reach 1.3 with opposite signs, and none would pass alone |
 | T059 | Battery wear at 40, 10 and 5 % depth of use from the dearness of the place and one power of depth (LFP) | FAILED: misses by 0.71, 1.77 and 3.24 times; narrow use around half charge loses capacity sooner, and much of that loss is store that is stuck and comes back, not wear |
 | T060 | Capacity a battery loses in ten windows of use from the voltage difference between the ends of the window (LFP) | FAILED: misses by 1.10 points rms, a line that knows only the depth by 0.92 |
+| T061 | Gizzards of red knots shrinking on soft food and growing back on hard food, by one law of paths kept and used | FAILED: a straight change that stops fits better (score -5.3, limit -4) |
 | T017 | Yeast cell cycles (biology) | L2 PASS: doubling time from single-cell cycle times matches the counted one in all five conditions |
 | T019 | Eöt-Wash equivalence-principle data (gravity) | L2 PASS: bounds the portal to g_c ≤ 1.30×10⁻¹² eV for ranges 2 m to 10⁵ m |
 | Route B | Lunar laser ranging (gravity, AI proposal) | L2 PASS: bounds a coupling to free-energy destruction, time constant ≤ 1.46×10⁸ yr |

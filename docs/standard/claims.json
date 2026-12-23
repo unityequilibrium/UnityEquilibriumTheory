@@ -2012,14 +2012,16 @@
       "evidence": [
         "R_PW3_KEPT_PATHS"
       ],
-      "note": "Topic 0.14 and the theory page. Form and mapping to organs are AI; the upkeep was added after seeing numbers from rats and frogs (LITERATURE_MAP_ORGANS_THAT_FOLLOW_USE), which are therefore no evidence. B, p, k, m, eta are inputs. Untested. FAILED tests on living bodies stay FAILED. Not UET-distinct."
+      "note": "Topic 0.14 and the theory page. Form and mapping to organs are AI; the upkeep was added after seeing numbers from rats and frogs (LITERATURE_MAP_ORGANS_THAT_FOLLOW_USE), which are therefore no evidence. B, p, k, m, eta are inputs. Untested. FAILED tests on living bodies stay FAILED. Not UET-distinct. First confrontation, gizzards of red knots: FAILED (T061, C_GIZZARD_CARRYING_PATH)."
     },
     {
       "claim_id": "C_GIZZARD_CARRYING_PATH",
       "statement": "The gizzard of red knots shrinks on soft food and grows back on hard food by the law of kept paths as a carrying path: one clock and one exponent p < 0 for all groups and both directions, better than one clock for both ways and than a straight change that stops at a breakpoint.",
-      "level": "L0_SPECULATIVE",
-      "evidence": [],
-      "note": "Test Card T061 (DRAFT, waiting for the author). First confrontation of C_KEPT_PATHS. Mapping AI_FROM_FIELD: a muscle under a given load per day; if small gizzards also limit intake, p would be positive. That growth is faster than loss was known from the abstract. Not UET-distinct."
+      "level": "FAILED",
+      "evidence": [
+        "R_T061_KNOT_GIZZARD"
+      ],
+      "note": "Test Card T061 FAILED (2026-12-23): a straight change that stops describes seven phases better (score -5.3, limit -4); the sign of p is not determined. Loss in proportion to size does not describe this organ. C_KEPT_PATHS as formal mathematics is not hit. Mapping AI_FROM_FIELD, confirmed with the approval. Not UET-distinct."
     },
     {
       "claim_id": "C_STORE_ROUNDS",

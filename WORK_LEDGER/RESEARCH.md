@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1274. Counts describe records, not accomplishments.
+Indexed entries: 1275. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-23 | [T061 run: gizzards of red knots, FAILED (core)](2026/2026-12-23.md#t061-run-gizzards-of-red-knots-failed-core) (L53) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [Draft of T061: gizzards of red knots and the law of kept paths (core)](2026/2026-12-23.md#draft-of-t061-gizzards-of-red-knots-and-the-law-of-kept-paths-core) (L43) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [Data that could decide the law of kept paths (core)](2026/2026-12-23.md#data-that-could-decide-the-law-of-kept-paths-core) (L33) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [Paths kept while idle (core)](2026/2026-12-23.md#paths-kept-while-idle-core) (L23) | research-core | explicit_stream_and_area |

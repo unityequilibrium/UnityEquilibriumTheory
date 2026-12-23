@@ -1873,3 +1873,10 @@ commit: d07d30813 (code) + this commit (records)
 - Made-up worlds: passes 100 / 62 % (p = -1, scatter 0.15 / 0.3 g), 65 / 32 % (p = -0.5), 5 % if one clock is true, 0 % if the straight change is.
 - Known before: growth is faster than loss (abstract), which favours p < 0; clear breakpoints, which favour the straight change. CONSTRAINT.
 - Next: the author approves or refuses the brief and card (C_GIZZARD_CARRYING_PATH, L0).
+
+## 2026-12-23 T061 run: FAILED
+- Knot gizzards, seven phases, 53 points: a straight change that stops beats the law of kept paths (score -5.3, limit -4). One clock both ways is not excluded (2.4).
+- p = +0.53, -0.47 without group C: the side of the path is not determined.
+- Hit: loss in proportion to size, for this organ. Not hit: the balance of the store, C_KEPT_PATHS as mathematics.
+- Design: scatter 0.7 g, over twice the forecast. A true law would still fail in 8 to 18 % of made-up worlds: moderate evidence, verdict unchanged.
+- Next: no new term on this data; back to paper 1.
