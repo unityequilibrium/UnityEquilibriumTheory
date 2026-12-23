@@ -79,3 +79,10 @@
 - Large systems can be computed when flows are counted and few numbers are fitted. Data on relations are what is missing most.
 - Seven rules for the scope; first scope proposed: the work of one organisation, three layers, public logs of real work. Rival: queueing theory.
 - Next: the author chooses the scope; then the shape of the logs, unseen numbers kept unseen.
+
+## 2026-12-23 R18: work in one organisation (sandbox, no claim, no data opened)
+- Scope chosen by the author. Work waits because it is not passed on, because those free cannot do it, or because there are too few people.
+- Three simulated organisations with the same mean wait (60 min) need three different remedies; the wrong one hardly helps.
+- Counting at each instant who is free misleads (46 of 61 min blamed on too few people where sharing one line leaves 1.6): an idle hour cannot be kept. Comparing the same work and people arranged anew gives the right cause in all three.
+- Field: queue mining (last wait seen beats queue formulas), flexible service systems, causes of waiting in logs, simulation with individual workers.
+- Next: with leave, the 2012 loan log to build the method; the 2017 log of the same company is held back for a card.
