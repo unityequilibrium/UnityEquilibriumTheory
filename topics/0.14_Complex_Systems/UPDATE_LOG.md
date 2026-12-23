@@ -72,3 +72,10 @@
 - Body clocks in 1.5 lux (Wright 2001, seen data): one number, +-0.29 h, gives six slipping people within 0.043 h rms (0.134 if the day did nothing) and who was held; slope 13.3 against 11.1.
 - Sun against society: weight of the Sun 0.95 in the country, 0.38 in large cities, if society's time is fixed in the zone; another data set speaks against that.
 - Next: unseen data for the law; where the pull comes from.
+
+## 2026-12-23 Review: how far can systems within systems be computed, and where to begin (no calculation)
+- Fourteen works read, partly through summaries: Santa Fe (Flack, Krakauer, Bettencourt and West, Yang and Kempes, Wolpert), Bar-Yam, Ostrom's rules tested, limits of prediction, model size, whole economies.
+- All data at once does not pay: 12942 variables beat 4 only slightly (Salganik 2020); detail that interacts makes answers less certain (Puy 2022).
+- Large systems can be computed when flows are counted and few numbers are fitted. Data on relations are what is missing most.
+- Seven rules for the scope; first scope proposed: the work of one organisation, three layers, public logs of real work. Rival: queueing theory.
+- Next: the author chooses the scope; then the shape of the logs, unseen numbers kept unseen.

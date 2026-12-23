@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 116,
-    "entries": 1546,
+    "entries": 1547,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1287,
+      "research": 1288,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -595,8 +595,8 @@
     },
     {
       "path": "2026/2026-12-23.md",
-      "sha256": "17ca7ee71149d0708ed8df71e61b6aba582eaf4fb293aa1e45d70d99f5a0b773",
-      "entries": 18
+      "sha256": "46a66b4e7e016d5bd6c9ae665354d463b3775018d2541b0182f05556d8c51ad8",
+      "entries": 19
     },
     {
       "path": "2026-08-14.md",
@@ -31476,9 +31476,29 @@
       "source": "2026/2026-12-23.md",
       "anchor": "ny1-and-r17-layers-of-nearly-one-speed-core-topic-014",
       "start_line": 173,
-      "end_line": 181,
+      "end_line": 182,
       "title": "NY1 and R17: layers of nearly one speed (core, topic 0.14)",
-      "entry_sha256": "4ecd775f9d83073e4f8028b485d7fcbccba592b582efd192ca63ea9f3972625c",
+      "entry_sha256": "5912e63fdf9ecf4ec96fbcad4d01dc2365b4910dcecc6bbed975386b51c6e758",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#review-computing-systems-within-systems-and-the-first-scope-topic-014",
+      "source": "2026/2026-12-23.md",
+      "anchor": "review-computing-systems-within-systems-and-the-first-scope-topic-014",
+      "start_line": 183,
+      "end_line": 191,
+      "title": "Review: computing systems within systems, and the first scope (topic 0.14)",
+      "entry_sha256": "0bf4adfb915502193bc493255a13d0e66963e029349b72b9e075d962a7f9075c",
       "stream": "research",
       "areas": [
         "research-core"

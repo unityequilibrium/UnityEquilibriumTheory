@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1287. Counts describe records, not accomplishments.
+Indexed entries: 1288. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-23 | [Review: computing systems within systems, and the first scope (topic 0.14)](2026/2026-12-23.md#review-computing-systems-within-systems-and-the-first-scope-topic-014) (L183) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [NY1 and R17: layers of nearly one speed (core, topic 0.14)](2026/2026-12-23.md#ny1-and-r17-layers-of-nearly-one-speed-core-topic-014) (L173) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [R16: one thing in many layers (topic 0.14)](2026/2026-12-23.md#r16-one-thing-in-many-layers-topic-014) (L163) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [Field map: order and levels (core)](2026/2026-12-23.md#field-map-order-and-levels-core) (L153) | research-core | explicit_stream_and_area |
