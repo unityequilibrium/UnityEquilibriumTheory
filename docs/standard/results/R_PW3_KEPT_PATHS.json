@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_PW3_KEPT_PATHS",
+  "claim_id": "C_KEPT_PATHS",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "without upkeep against the closed forms of PW1 and PW2, 20 random cases each",
+      "value": "agree within 1e-7",
+      "uncertainty": null,
+      "unit": "relative"
+    },
+    {
+      "name": "energy account with upkeep, 20 random runs",
+      "value": "closes within 1e-9",
+      "uncertainty": null,
+      "unit": "store"
+    },
+    {
+      "name": "rate at which the last of the gap closes against k (1 - p w), 30 random cases",
+      "value": "agree within 1e-3; below k for ways in, above k for carrying paths",
+      "uncertainty": null,
+      "unit": "relative"
+    },
+    {
+      "name": "gap during the return of a way in, 30 random cases",
+      "value": "always between the two bounds without free numbers; the upper one is reached at p = 1",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "best kept size against the length of long famines, p = 1/2, 160 to 320",
+      "value": "falls 4 times per doubling",
+      "uncertainty": "within 6 % in the exponent 1/p",
+      "unit": "1"
+    },
+    {
+      "name": "best kept part over 24 sets of values and 7 lengths of famine",
+      "value": "0 to 0.69 of full size",
+      "uncertainty": "exploration, not a test",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "27 of 27",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_kept_paths.py",
+    "commit": "d2a0d445e"
+  },
+  "artifacts": [],
+  "date": "2026-12-23",
+  "note": "Wave PW3, on the author's word ('แก้เลย'), after the field map of 2026-12-23 showed that PW2 is too slow for guts of rats and frogs. The upkeep was in the rule agreed in words with the author and had been left out of the equation. It was put in after seeing those numbers, so they are no evidence for it. A first form of result 7 (the best m is never zero) was wrong and was corrected by a scan before the commit. Known pieces: making against breaking down of tissue; von Bertalanffy with a source. Not covered: upkeep that falls with the store, swelling, signals. No data. T018, T027, T030, T036 stay FAILED. Not UET-distinct. Claude Opus 5.6."
+}

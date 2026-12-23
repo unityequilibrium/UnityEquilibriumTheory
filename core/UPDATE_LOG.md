@@ -1854,3 +1854,10 @@ commit: d07d30813 (code) + this commit (records)
 - Cause: PW2 stops building when no food passes. Rat mucosa is made at 136 % per day, still 105 % in a fast: paid from the store.
 - "Kept ready" was in the rule agreed with the author and was left out of the equation. All numbers are seen: exploration only, no verdict.
 - Next: put the upkeep into the equation; then quail gizzards (Starck 1999, numbers not read) if the shape of the data allows.
+
+## 2026-12-23 PW3: paths kept from the store while idle (L1)
+- dx/dt = B x^p + k (m - x): one equation for ways in (p = s) and carrying paths (p = -s); m = 0 gives PW2 and PW1 (C_KEPT_PATHS).
+- Idle, a path shrinks at k and stops at m. A way in returns slower than it shrank, a carrying path faster; bounds need no free number.
+- A paid loser stays, and paid enough it drives out a better way in.
+- Keeping is worth most for a famine of a few 1/k and near the limit of intake. "Never zero" was wrong and corrected before the commit.
+- m was added after seeing rats and frogs: no evidence. Next: shape of an unread data set (quail gizzards), then a brief.

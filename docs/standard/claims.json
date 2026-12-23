@@ -2006,6 +2006,15 @@
       "note": "Topic 0.14 and the theory page. With C_PATHS_ARE_STORES this gives both halves of the store law from one rule. Form and mapping to guts, roots or microbes are AI and untested. a, s, beta, eta, k are inputs. Known pieces: von Bertalanffy; Monod; Tilman; Phelps 1961. Exploration on seen numbers (2026-12-23, LITERATURE_MAP_ORGANS_THAT_FOLLOW_USE): too slow for guts, which go on being built from the store during a fast; the formal statement stands, the mapping to guts does not. FAILED tests on living bodies stay FAILED. Not UET-distinct."
     },
     {
+      "claim_id": "C_KEPT_PATHS",
+      "statement": "Let a path hold a store x that breaks down at the rate k and is built by its use, B x^p, and by the main store, which pays k m/eta: dx/dt = B x^p + k (m - x), with p = s for a way in and p = -s for a carrying path under a given need. For m = 0 these are C_WAYS_IN_ARE_STORES and C_PATHS_ARE_STORES. Idle, the path shrinks at the clock k and stops at m. In use again, the last of the gap closes at k (1 - p (1 - m/x_e)): slower than the loss clock for a way in, faster for a carrying path. For 0 <= p <= 1 the gap after a time t of return lies between (1 - f) e^(-k t) and (1 - f) e^(-k t m/x_e), f the starting part of the end size x_e. A way in that would vanish stays while it is paid, and paid enough it drives out a better one on a shared pool. The kept size that costs the store least over a famine and the return is largest for a famine of a few 1/k and falls as T^(-1/p) for long ones.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_PW3_KEPT_PATHS"
+      ],
+      "note": "Topic 0.14 and the theory page. Form and mapping to organs are AI; the upkeep was added after seeing numbers from rats and frogs (LITERATURE_MAP_ORGANS_THAT_FOLLOW_USE), which are therefore no evidence. B, p, k, m, eta are inputs. Untested. FAILED tests on living bodies stay FAILED. Not UET-distinct."
+    },
+    {
       "claim_id": "C_STORE_ROUNDS",
       "statement": "Count a life in rounds of the system's own store, N = (energy burnt)/F0. Then N = 1 - F_end/F0 + (net intake)/F0: a system without intake that runs empty lives exactly one round at any pace, and every further round is paid by intake. A fed system at pace u = P/F with outside danger h0 and unrepaired damage a per round (as a share of what kills) lives T = 1/(h0 + a u) and at most 1/a rounds; its life answers to pace, -d ln T/d ln u, by exactly the share of wear a u/(h0 + a u). With constant repair r and no outside danger wear never kills below the pace r/a. A system whose parts do not last from round to round has a = 0, and its life does not depend on its pace.",
       "level": "L1_CONSISTENT",

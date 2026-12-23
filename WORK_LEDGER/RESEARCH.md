@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1271. Counts describe records, not accomplishments.
+Indexed entries: 1272. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-23 | [Paths kept while idle (core)](2026/2026-12-23.md#paths-kept-while-idle-core) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [Field map of organs that follow food and use (core)](2026/2026-12-23.md#field-map-of-organs-that-follow-food-and-use-core) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [Ways in that build themselves (core)](2026/2026-12-23.md#ways-in-that-build-themselves-core) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-22 | [Paths that build themselves (core)](2026/2026-12-22.md#paths-that-build-themselves-core) (L143) | research-core | explicit_stream_and_area |

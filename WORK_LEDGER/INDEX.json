@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 116,
-    "entries": 1530,
+    "entries": 1531,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1271,
+      "research": 1272,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -595,8 +595,8 @@
     },
     {
       "path": "2026/2026-12-23.md",
-      "sha256": "04a0ef7de51542c3e9d10815fa2226f3c0ef7639a2aa16f332ab0bd8e41fe131",
-      "entries": 2
+      "sha256": "3703ceb87daaddab9b5b023ec29c4f634d7e25fdf5394d53d05cc4bd3d0f51f5",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -31156,9 +31156,29 @@
       "source": "2026/2026-12-23.md",
       "anchor": "field-map-of-organs-that-follow-food-and-use-core",
       "start_line": 13,
-      "end_line": 21,
+      "end_line": 22,
       "title": "Field map of organs that follow food and use (core)",
-      "entry_sha256": "ed173f61f44856f1a78b472dab4ed87e2765a572959019a542581220451e3139",
+      "entry_sha256": "080fe1518434b74a62623f0234c47903c9d67146a8d1501e593d525eea27adea",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#paths-kept-while-idle-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "paths-kept-while-idle-core",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "Paths kept while idle (core)",
+      "entry_sha256": "92d678cf1908299299aa94e19fc3862a34e0a42a7cfd83df78bd760406f9bb06",
       "stream": "research",
       "areas": [
         "research-core"
