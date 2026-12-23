@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 116,
-    "entries": 1540,
+    "entries": 1541,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1281,
+      "research": 1282,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -595,8 +595,8 @@
     },
     {
       "path": "2026/2026-12-23.md",
-      "sha256": "a94e9b6af9f3f0fc353550077085e1015a8dfbd63e5f544df3f9fde6c9bd84fa",
-      "entries": 12
+      "sha256": "dc33f47d8644b4197fa8fc42399df3a361ccdb87284f4aa505da26f336677c9c",
+      "entries": 13
     },
     {
       "path": "2026-08-14.md",
@@ -31356,9 +31356,29 @@
       "source": "2026/2026-12-23.md",
       "anchor": "theory-redrafted-around-the-authors-chain-core",
       "start_line": 113,
-      "end_line": 121,
+      "end_line": 122,
       "title": "Theory redrafted around the author's chain (core)",
-      "entry_sha256": "e5c41de48dedcdbf2a79da95f3dcc275b9f4ee043c64bc5cc800ba167518d860",
+      "entry_sha256": "63dbffb816f96a8460636327e24f0e019f483da4f0da5f9309b6afd89138101e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#redraft-of-the-theory-withdrawn-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "redraft-of-the-theory-withdrawn-core",
+      "start_line": 123,
+      "end_line": 131,
+      "title": "Redraft of the theory withdrawn (core)",
+      "entry_sha256": "d3a21dc779cb7146a015a8b8e494c617fde07d5167daab81e1ad22aa29077332",
       "stream": "research",
       "areas": [
         "research-core"

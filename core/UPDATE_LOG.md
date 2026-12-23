@@ -1918,3 +1918,9 @@ commit: d07d30813 (code) + this commit (records)
 - New: j needs i when the value from i exceeds what j has left over. Near balance a pair returns by itself iff e12 e21 < k1 k2 (20000 random pairs agree).
 - Standard mathematics of ecology; not registered, no tests yet, no data. Differences from the book are listed in section 7.
 - Next: the author checks the meanings; then a wave with tests and a field map for steps 6 to 8.
+
+## 2026-12-23 The redraft around the book's chain is withdrawn
+- The author refused it: the book is where the thinking came from, written before the research and not physics. Rewriting the theory to look like it would undo the research.
+- core/UET_THEORY_V2_DRAFT_TH.md removed (kept in git at ae39dd80c). UET_THEORY draft 18 stands unchanged.
+- Its three new rules (value, need of others, return) are dropped with it; nothing was registered.
+- What was asked: understand why that way of thinking led to this theory. The book may explain the theory; it does not correct it.
