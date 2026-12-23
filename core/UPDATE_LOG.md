@@ -1911,3 +1911,10 @@ commit: d07d30813 (code) + this commit (records)
 - Result 9 now says that it covers the simplest case only: a constant level with a flow behind it.
 - Found while reading: the chain at the centre of that book (property, potential, need, outcome, effect as value or conflict, being needed by others) appears nowhere in UET_THEORY, the paper or AUTHOR_PROPOSITION.
 - Next: the author decides whether the theory text is rewritten around that chain.
+
+## 2026-12-23 Theory text redrafted around the author's own chain (draft 1, L0 where new)
+- core/UET_THEORY_V2_DRAFT_TH.md follows the author's book: property, potential, need, outcome, choice, effect (value or conflict), need of others, return. The old text stays in force until the author accepts it.
+- New, by hand: members that each fall short cannot stand by sharing alone; living together must raise outside intake or lower need by the summed shortfall. 20000 random groups: none breaks it.
+- New: j needs i when the value from i exceeds what j has left over. Near balance a pair returns by itself iff e12 e21 < k1 k2 (20000 random pairs agree).
+- Standard mathematics of ecology; not registered, no tests yet, no data. Differences from the book are listed in section 7.
+- Next: the author checks the meanings; then a wave with tests and a field map for steps 6 to 8.

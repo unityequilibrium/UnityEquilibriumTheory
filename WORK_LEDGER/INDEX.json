@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 116,
-    "entries": 1539,
+    "entries": 1540,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1280,
+      "research": 1281,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -595,8 +595,8 @@
     },
     {
       "path": "2026/2026-12-23.md",
-      "sha256": "b0c47d373fa18223dc3ae11131371498a4f440fe7802f9658ef3f9ddfe1f0fe1",
-      "entries": 11
+      "sha256": "a94e9b6af9f3f0fc353550077085e1015a8dfbd63e5f544df3f9fde6c9bd84fa",
+      "entries": 12
     },
     {
       "path": "2026-08-14.md",
@@ -31336,9 +31336,29 @@
       "source": "2026/2026-12-23.md",
       "anchor": "the-authors-core-theory-book-read-against-the-theory-text-core",
       "start_line": 103,
-      "end_line": 111,
+      "end_line": 112,
       "title": "The author's core theory book read against the theory text (core)",
-      "entry_sha256": "2127d09d6074e896667f713b167928896fd9c07e054d7fbf881adb47f92b71c0",
+      "entry_sha256": "6ba27c178d2a750241cb27baf81b27508006c5ba8a4ec47e9a1301009a19a4f0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#theory-redrafted-around-the-authors-chain-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "theory-redrafted-around-the-authors-chain-core",
+      "start_line": 113,
+      "end_line": 121,
+      "title": "Theory redrafted around the author's chain (core)",
+      "entry_sha256": "e5c41de48dedcdbf2a79da95f3dcc275b9f4ee043c64bc5cc800ba167518d860",
       "stream": "research",
       "areas": [
         "research-core"
