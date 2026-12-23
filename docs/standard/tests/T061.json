@@ -1,7 +1,7 @@
 {
   "schema": "uet-test-card-v2",
   "test_id": "T061",
-  "status": "DRAFT",
+  "status": "APPROVED",
   "claim_id": "C_GIZZARD_CARRYING_PATH",
   "theory_card": {
     "card_id": "UET_PARENT",
@@ -38,5 +38,10 @@
   "pass_criterion": "PASS if p < 0 in the law and in the form with nothing kept, and the score is >= 4 against one clock and >= 4 against the straight change.",
   "fail_criterion": "FAILED if p > 0 with a score >= 4 against one clock, or if the score against the straight change is <= -4. INCONCLUSIVE otherwise, or if the reading check is not met.",
   "drafted_by": "claude",
-  "note": "Drafted by Claude Opus 5.6 (2026-12-23) after the author saved the paper. Brief: core/03_lanes/persistence/PROPOSAL_T061_KNOT_GIZZARD_2026-12-23.md. No figure opened. Known: the abstract gives 0.60 within 8.5 days down and 1.47 within 6.2 days up, so that growth is faster was known and favours p < 0; the authors saw clear breakpoints and a possible late start in group C, which favours the straight change. Made-up worlds (40 each, scatter 0.15 / 0.3 g): passes 100 / 62 % if p = -1, 65 / 32 % if p = -0.5, 5 % if one clock is true, 0 % if the straight change or a way in is true. Points are repeated measures of the same birds. Waiting for the author's approval."
+  "note": "Drafted by Claude Opus 5.6 (2026-12-23) after the author saved the paper. Brief: core/03_lanes/persistence/PROPOSAL_T061_KNOT_GIZZARD_2026-12-23.md. No figure opened. Known: the abstract gives 0.60 within 8.5 days down and 1.47 within 6.2 days up, so that growth is faster was known and favours p < 0; the authors saw clear breakpoints and a possible late start in group C, which favours the straight change. Made-up worlds (40 each, scatter 0.15 / 0.3 g): passes 100 / 62 % if p = -1, 65 / 32 % if p = -0.5, 5 % if one clock is true, 0 % if the straight change or a way in is true. Points are repeated measures of the same birds. Approved by the author in chat ('อนุมัติ T061', 2026-12-23), before the figure was opened.",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-23",
+    "role": "AUTHOR"
+  }
 }
