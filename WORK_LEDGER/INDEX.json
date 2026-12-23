@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 116,
-    "entries": 1550,
+    "entries": 1551,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1291,
+      "research": 1292,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -595,8 +595,8 @@
     },
     {
       "path": "2026/2026-12-23.md",
-      "sha256": "03d94e637eeaa11e298ce6f4f89c46c1608482ebadea78ed7a178a8ca4917ce0",
-      "entries": 22
+      "sha256": "26bfb3b9b2905ae18ef11eaae0ed193542738b9f56e816b52fc5c2bbf1ff9d45",
+      "entries": 23
     },
     {
       "path": "2026-08-14.md",
@@ -31556,9 +31556,29 @@
       "source": "2026/2026-12-23.md",
       "anchor": "r19-when-order-made-by-the-parts-settles-holds-or-never-settles-topic-014",
       "start_line": 213,
-      "end_line": 221,
+      "end_line": 222,
       "title": "R19: when order made by the parts settles, holds or never settles (topic 0.14)",
-      "entry_sha256": "fb93f92e1fdd82aca8910c7bfaccfe8299654bce3c79a92a12887efbe2aeb949",
+      "entry_sha256": "7bdcdabe106fa6296101ec6417a92f50651007a030b98424fd8744bf2c076124",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#r20-calm-lets-the-brake-go-custom-as-the-order-of-a-higher-layer-topic-014",
+      "source": "2026/2026-12-23.md",
+      "anchor": "r20-calm-lets-the-brake-go-custom-as-the-order-of-a-higher-layer-topic-014",
+      "start_line": 223,
+      "end_line": 231,
+      "title": "R20: calm lets the brake go; custom as the order of a higher layer (topic 0.14)",
+      "entry_sha256": "9034b3a21cb62cd4e16f75c88ef340967b34490ee6aef2f9fb88bb442313e6dd",
       "stream": "research",
       "areas": [
         "research-core"

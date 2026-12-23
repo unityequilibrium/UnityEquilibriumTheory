@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1291. Counts describe records, not accomplishments.
+Indexed entries: 1292. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-23 | [R20: calm lets the brake go; custom as the order of a higher layer (topic 0.14)](2026/2026-12-23.md#r20-calm-lets-the-brake-go-custom-as-the-order-of-a-higher-layer-topic-014) (L223) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [R19: when order made by the parts settles, holds or never settles (topic 0.14)](2026/2026-12-23.md#r19-when-order-made-by-the-parts-settles-holds-or-never-settles-topic-014) (L213) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [Review: the Santa Fe Institute's way of studying complex systems (topic 0.14)](2026/2026-12-23.md#review-the-santa-fe-institutes-way-of-studying-complex-systems-topic-014) (L203) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [R18: work in one organisation, three causes of waiting (topic 0.14)](2026/2026-12-23.md#r18-work-in-one-organisation-three-causes-of-waiting-topic-014) (L193) | research-core | explicit_stream_and_area |

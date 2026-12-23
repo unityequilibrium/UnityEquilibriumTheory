@@ -100,3 +100,10 @@
 - Old news acts as self-help: the edge is h + g u d = k to first order; an order with a strong enough brake is not unsettled by news of any age.
 - "Conflict, order, new conflict" holds in one of three cases, not always. Low-viscosity convection needs a third variable; the rule has no energy in it.
 - Next: what moves the four numbers when the parts adapt; then data not yet seen.
+
+## 2026-12-23 R20: calm lets the brake go; how order leads to new conflict (sandbox, L0, no claim)
+- A brake costs effort all the time and its use is seen only through trouble, so calm wears it down (the author's "balance is not felt", result 9 of paper 1, made into a cause).
+- If only seen trouble feeds the brake, average trouble is e/w whatever the outside does; a quieter outside makes it rarer and larger. Holds within 0.1 % in Bauch's 2005 vaccination model.
+- A rule or custom that pulls harder than the brake is let go, q(B - m) > r e, holds the calm unseen; a weak one that also pulls a strong brake down can make the average worse, a floor does not.
+- The mechanism is known in several fields. The law of averages fails for road deaths, where cars and laws hold the brake.
+- Next: what holds the custom itself; then data not yet seen.
