@@ -1861,3 +1861,8 @@ commit: d07d30813 (code) + this commit (records)
 - A paid loser stays, and paid enough it drives out a better way in.
 - Keeping is worth most for a famine of a few 1/k and near the limit of intake. "Never zero" was wrong and corrected before the commit.
 - m was added after seeing rats and frogs: no evidence. Next: shape of an unread data set (quail gizzards), then a brief.
+
+## 2026-12-23 Which data could decide C_KEPT_PATHS (shape only, digits masked)
+- Quail paper is for sale and has no open copy: dropped. Locust gut and two muscle sets are open but cannot decide (forecast dchi2 at most 5, or one point of loss).
+- Red knot gizzards could tell the side of the path at 5 % error, and only just rule out one clock for both ways.
+- Next: the author opens the free copy of Dekinga et al. 2001; then shape, brief and card, or stop.

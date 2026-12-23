@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 116,
-    "entries": 1531,
+    "entries": 1532,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1272,
+      "research": 1273,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -595,8 +595,8 @@
     },
     {
       "path": "2026/2026-12-23.md",
-      "sha256": "3703ceb87daaddab9b5b023ec29c4f634d7e25fdf5394d53d05cc4bd3d0f51f5",
-      "entries": 3
+      "sha256": "d3f7e931c0eef143bf2b7fd08ac8ecc827407e3109e4101639783011a3c2d469",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -31176,9 +31176,29 @@
       "source": "2026/2026-12-23.md",
       "anchor": "paths-kept-while-idle-core",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "Paths kept while idle (core)",
-      "entry_sha256": "92d678cf1908299299aa94e19fc3862a34e0a42a7cfd83df78bd760406f9bb06",
+      "entry_sha256": "d7a8c661019c76b1fd2b2e651867644dae1fe43b001412079e9f7b4c45bbaf2b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#data-that-could-decide-the-law-of-kept-paths-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "data-that-could-decide-the-law-of-kept-paths-core",
+      "start_line": 33,
+      "end_line": 41,
+      "title": "Data that could decide the law of kept paths (core)",
+      "entry_sha256": "a76ee4565ac94fdc3a4242c221eba91b45fb292c7ff1315f645d515bf988065d",
       "stream": "research",
       "areas": [
         "research-core"

@@ -61,3 +61,20 @@ What it would cost: the way in now draws on the store during a famine. Keeping i
 - Red knots, gizzard by ultrasound, hard and soft food in turn, groups of 9, 10 and 11 birds (Dekinga et al. 2001, J. Exp. Biol. 204, 2167): end values seen in the abstract, days between not read.
 - Fair test: set the clock and the floor on the loss, then foretell the whole return with no further number. Rival: a straight line, and one clock for each direction.
 - Both are gizzards, worked by grinding (PW1 side), not guts. No card before the shape is known.
+
+## 6. Which data could decide (added the same day, after PW3)
+
+What decides is the return against the loss: C_KEPT_PATHS closes the last gap slower than the loss clock for a way in (p > 0) and faster for a
+carrying path (p < 0). The simplest rival is one clock for both ways (p = 0). Digits in abstracts, results and captions were masked while reading.
+
+| Data | Shape | Access | Can it decide? |
+|---|---|---|---|
+| Quail gizzard, Starck 1999 | not known | paper for sale, no open copy | not used |
+| Red knot gizzard, Dekinga et al. 2001 | birds measured again and again by ultrasound; days not known; end values seen in the abstract | open copy at the University of Groningen, behind a check for robots that we do not pass by machine | side: yes at 5 % error (dchi2 10 to 16); against p = 0: only just (4 to 7); no at 10 % |
+| Locust midgut, PMC13859468 | loss 12, 24, 36 h; return at 48, 60, 72, 84 h; 9 to 10 insects a point, growing controls | open, CC BY | no: dchi2 5 against the other side and 1 against p = 0 at 5 % error; 2 and 0.6 at 10 % |
+| Rat leg muscles, adult and old, PMC4761718 | one point of loss (14 d), return at 1, 3, 7, 14 d; 6 to 7 rats a point; five muscles | open, CC BY | no: one point of loss does not give the clock |
+| Mouse leg muscles in a cast, PMC5788772 | loss at one time, return at 1 and 14 d | open, CC BY-NC-ND | no, same reason |
+
+Forecast: 60 made-up data sets for each case, full size 1, true values p = 0.5, k = 1.4 per day, m = 0.5 (locust) and p = -1, k = 0.25 per
+day, m = 0.4 (gizzard, days guessed). Sandbox, not kept as code.
+No card is drafted: the days and the error of the knot data must be known first.
