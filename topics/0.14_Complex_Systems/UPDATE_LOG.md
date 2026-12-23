@@ -86,3 +86,10 @@
 - Counting at each instant who is free misleads (46 of 61 min blamed on too few people where sharing one line leaves 1.6): an idle hour cannot be kept. Comparing the same work and people arranged anew gives the right cause in all three.
 - Field: queue mining (last wait seen beats queue formulas), flexible service systems, causes of waiting in logs, simulation with individual workers.
 - Next: with leave, the 2012 loan log to build the method; the 2017 log of the same company is held back for a card.
+
+## 2026-12-23 How the Santa Fe Institute studies complex systems (reading, no calculation)
+- Correction by the author: the order was to study the institute's approach, not to research an organisation. R18 and the request for the loan logs are parked, not removed.
+- Their way: one question across many kinds of system; a crude look at the whole first; every question put to four pillars (energy, dynamics, evolution, computation); parts make a pattern that changes the parts.
+- Set against UET [AI]: strong on energy, weakest on evolution (where T018, T030, T036 failed), no effect of the whole back on its parts.
+- "Order brings new conflict" now found in the field (Arthur 2021), with a condition: a market model settles if new ways are tried slowly, never if fast.
+- Next: the author checks the proposed question, order made by parts and when it turns back on them, looked at in four unlike systems.
