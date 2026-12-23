@@ -1887,3 +1887,10 @@ commit: d07d30813 (code) + this commit (records)
 - 'Lives to t if and only if' now says barring hits; the worked case says that the farm and town are summed without the hermit; the end is reaching the least level.
 - Landauer 1961 read in part (4 of 9 pages): he bounds the heat of erasing, not the readable trace; citation moved. Prigogine could not be opened: credited, not cited.
 - Next: the author reads draft 3.
+
+## 2026-12-23 Paper 1: the author confirms the six premises; English draft 1
+- Author in chat ('ตรงแล้ว'): the six premises of section 2 of draft 3 are what they mean. The rest of the text is not yet confirmed.
+- core/PAPER1_FOUNDATION_DRAFT_EN.md follows the Thai draft line by line; the Thai one holds where they differ.
+- Abstract corrected in both: four premises come from physics, two (necessary burn, end) are definitions.
+- References completed from Crossref and arXiv; the book of Odum 1973 is not visible in the scan and is still missing.
+- Next: author name for the paper; the rest of the text read by the author; an outside reader.

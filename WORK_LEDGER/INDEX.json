@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 116,
-    "entries": 1535,
+    "entries": 1536,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1276,
+      "research": 1277,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -595,8 +595,8 @@
     },
     {
       "path": "2026/2026-12-23.md",
-      "sha256": "55b76eca9816d98cba9cbb208180ceeaae15fbdfa9c16a4eebc89a0c77e4e72f",
-      "entries": 7
+      "sha256": "02a745f4c6b4c00e45ff8de9a54bef91f7054956659877c922c31a5244d0a009",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -31256,9 +31256,29 @@
       "source": "2026/2026-12-23.md",
       "anchor": "paper-1-draft-3-words-and-logic-core",
       "start_line": 63,
-      "end_line": 71,
+      "end_line": 72,
       "title": "Paper 1 draft 3: words and logic (core)",
-      "entry_sha256": "2e33cffc61719aae0867ce22413c13b98b79301d40d9d5eea460b277d3861fc8",
+      "entry_sha256": "1dcbbe3ea3ac6ea941124edf0eb234855c82c1d58b8f8e7d7eac64c42c8e758a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#paper-1-english-draft-1-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "paper-1-english-draft-1-core",
+      "start_line": 73,
+      "end_line": 81,
+      "title": "Paper 1: English draft 1 (core)",
+      "entry_sha256": "58598787f1c069ce3b5249be0fbe886a32662ea5bc550500ce1375da2cca0a50",
       "stream": "research",
       "areas": [
         "research-core"
