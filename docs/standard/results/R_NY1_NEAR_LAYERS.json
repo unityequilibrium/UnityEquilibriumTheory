@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_NY1_NEAR_LAYERS",
+  "claim_id": "C_NEAR_LAYERS",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "mean slip by running the equation against sqrt(d^2 - K^2), 24 random cases",
+      "value": "agree within 0.3 percent of K",
+      "uncertainty": "",
+      "unit": "1/time"
+    },
+    {
+      "name": "mean slip against the time of one turn by integral",
+      "value": "agree within 1e-9",
+      "uncertainty": "",
+      "unit": "relative"
+    },
+    {
+      "name": "what is left of a far layer against K^2/(2 d), d = 10 to 80 K",
+      "value": "agree within 0.6 percent; halves when d doubles",
+      "uncertainty": "",
+      "unit": "relative"
+    },
+    {
+      "name": "pull of several layers of one rate against the arrow sum, 30 random sets",
+      "value": "agree within 1e-12",
+      "uncertainty": "",
+      "unit": "1/time"
+    },
+    {
+      "name": "joined or not, and joint rate, of two that pull each other, 20 runs",
+      "value": "agree within 1e-6; joint rate lies between the two",
+      "uncertainty": "",
+      "unit": "1/time"
+    },
+    {
+      "name": "share of six small ones (k = 0.4 each) in the rate of one large (K = 1)",
+      "value": 0.706,
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "order and shared information under noise against direct integrals and a counted table",
+      "value": "agree within 1e-8",
+      "uncertainty": "",
+      "unit": "nats"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "14 of 14",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_near_layers.py",
+    "commit": "f666dd50e"
+  },
+  "artifacts": [],
+  "date": "2026-12-23",
+  "note": "Weak sine pulls, one phase for each thing. Known: Adler, Kuramoto, Stratonovich. The mapping of a layer to periodic surroundings is AI. A look at published body-clock numbers (Wright et al. 2001) is in the sandbox and on page R17; they had been seen, so they are no evidence. Not UET-distinct. Claude Opus 5.6."
+}

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 116,
-    "entries": 1545,
+    "entries": 1546,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1286,
+      "research": 1287,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -595,8 +595,8 @@
     },
     {
       "path": "2026/2026-12-23.md",
-      "sha256": "3f0a072ac635505a4396ba196c31caf9815b4c5210ceb8739c452c680994838e",
-      "entries": 17
+      "sha256": "17ca7ee71149d0708ed8df71e61b6aba582eaf4fb293aa1e45d70d99f5a0b773",
+      "entries": 18
     },
     {
       "path": "2026-08-14.md",
@@ -31456,9 +31456,29 @@
       "source": "2026/2026-12-23.md",
       "anchor": "r16-one-thing-in-many-layers-topic-014",
       "start_line": 163,
-      "end_line": 171,
+      "end_line": 172,
       "title": "R16: one thing in many layers (topic 0.14)",
-      "entry_sha256": "1f87634ca34abbe45a505c664604999d062e3ebb93fa0702da84b9a9c35d7ef3",
+      "entry_sha256": "7628c86c6c478edc913afc35c57b040637116a12d04cbd5b736e4a8e7081187f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#ny1-and-r17-layers-of-nearly-one-speed-core-topic-014",
+      "source": "2026/2026-12-23.md",
+      "anchor": "ny1-and-r17-layers-of-nearly-one-speed-core-topic-014",
+      "start_line": 173,
+      "end_line": 181,
+      "title": "NY1 and R17: layers of nearly one speed (core, topic 0.14)",
+      "entry_sha256": "4ecd775f9d83073e4f8028b485d7fcbccba592b582efd192ca63ea9f3972625c",
       "stream": "research",
       "areas": [
         "research-core"

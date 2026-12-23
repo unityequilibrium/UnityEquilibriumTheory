@@ -65,3 +65,10 @@
 - Usable energy: electricity 52.7 kJ, hot water 4.8, iced coffee 2.2. Motion round the Sun carries 3400 times the electricity and can do nothing: all moves together.
 - The turning Earth: 2e-4 of the swirl in the cup, 1.7 of a storm. Three questions read any layer: shared or different, how large, how fast (C_L3_FREE_FALL_FREEDOM, C_MOTION_STORE, page R3D).
 - Next: layers of similar speed, where they cannot be thought apart; and the effect of many small systems on the larger one.
+
+## 2026-12-23 R17: layers of nearly one speed; what time do I wake up (L1 law, L0 numbers)
+- NY1 (C_NEAR_LAYERS): held if and only if |d| <= K, else slip sqrt(d^2 - K^2); a far layer leaves K^2/(2 d); equal pulls half a turn apart hold nothing.
+- Two that pull each other go at a rate of neither; many small ones carry a large one once n k > K; a joined pair is one thing to the next level.
+- Body clocks in 1.5 lux (Wright 2001, seen data): one number, +-0.29 h, gives six slipping people within 0.043 h rms (0.134 if the day did nothing) and who was held; slope 13.3 against 11.1.
+- Sun against society: weight of the Sun 0.95 in the country, 0.38 in large cities, if society's time is fixed in the zone; another data set speaks against that.
+- Next: unseen data for the law; where the pull comes from.

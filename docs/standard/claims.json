@@ -2024,6 +2024,15 @@
       "note": "Test Card T061 FAILED (2026-12-23): a straight change that stops describes seven phases better (score -5.3, limit -4); the sign of p is not determined. Loss in proportion to size does not describe this organ. C_KEPT_PATHS as formal mathematics is not hit. Mapping AI_FROM_FIELD, confirmed with the approval. Not UET-distinct."
     },
     {
+      "claim_id": "C_NEAR_LAYERS",
+      "statement": "A thing that goes round at its own rate and is pulled by a layer of nearly the same rate with a weak sine pull of size K is held if and only if the difference of rates d is at most K, with the steady lead arcsin(d/K); otherwise it slips at the mean rate sqrt(d^2 - K^2), so a layer that does not hold it leaves only about K^2/(2 d). Pulls of one rate add as arrows: near agreement each phase counts with its share of the pull, and equal pulls half a turn apart hold nothing. Two that pull each other join if and only if |w1 - w2| <= k1 + k2 and then go at (k2 w1 + k1 w2)/(k1 + k2), a rate of neither; n small ones carry a large one once n k exceeds K; a tightly joined pair answers a third as one thing. Under noise D the shared information between a held thing and its layer is (K/D) r - ln I0(K/D) with r = I1/I0, the store of that boundary per T.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_NY1_NEAR_LAYERS"
+      ],
+      "note": "Topic 0.14, page R17; gives the third question of page R16 a number. Phase locking (Adler 1946) and coupled oscillators (Kuramoto) are known; the levels are read from them by AI. What sets K is not given; strong pulls, other shapes of pull and history are outside. Not UET-distinct."
+    },
+    {
       "claim_id": "C_STORE_ROUNDS",
       "statement": "Count a life in rounds of the system's own store, N = (energy burnt)/F0. Then N = 1 - F_end/F0 + (net intake)/F0: a system without intake that runs empty lives exactly one round at any pace, and every further round is paid by intake. A fed system at pace u = P/F with outside danger h0 and unrepaired damage a per round (as a share of what kills) lives T = 1/(h0 + a u) and at most 1/a rounds; its life answers to pace, -d ln T/d ln u, by exactly the share of wear a u/(h0 + a u). With constant repair r and no outside danger wear never kills below the pace r/a. A system whose parts do not last from round to round has a = 0, and its life does not depend on its pace.",
       "level": "L1_CONSISTENT",

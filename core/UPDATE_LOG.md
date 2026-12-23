@@ -1943,3 +1943,10 @@ commit: d07d30813 (code) + this commit (records)
 - Pieces already here, outside the core: C_PAIR_STORE (whole = parts + T x shared information over every nested boundary), C_HOUSE_BIRTH (order is born when feeding beats fading), page R3D (levels are real when their speeds differ).
 - Field: Haken has birth and binding without energy; Sudo and Bruschi have energy without birth or levels; synchrony may raise or lower the burn. Not found joined, after one day of search.
 - Next: the physics in words, for the author's yes, before any equation. Paper 1 waits.
+
+## 2026-12-23 NY1: layers of nearly one speed (L1)
+- C_NEAR_LAYERS: phase locking read as the law between layers; gives page R16's third question a number, K over the difference of rates.
+- The simplest case of the missing steps of the order map: a joint beat that belongs to no part, and many small ones moving the large. The pull itself is put in by hand.
+- Shared information between a thing and the layer that holds it, times T, is the boundary store of C_PAIR_STORE.
+- 10 tests, 14 of 14 deliberate errors caught. Known mathematics (Adler, Kuramoto). Theory text not changed.
+- Next: unseen data; page R17.
