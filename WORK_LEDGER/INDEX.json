@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 116,
-    "entries": 1541,
+    "entries": 1542,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1282,
+      "research": 1283,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -595,8 +595,8 @@
     },
     {
       "path": "2026/2026-12-23.md",
-      "sha256": "dc33f47d8644b4197fa8fc42399df3a361ccdb87284f4aa505da26f336677c9c",
-      "entries": 13
+      "sha256": "f95d6d944727f6e3cf7ba96aa62568c74fe6233d8f5ad31f9e9dae00fdfe0797",
+      "entries": 14
     },
     {
       "path": "2026-08-14.md",
@@ -31376,9 +31376,29 @@
       "source": "2026/2026-12-23.md",
       "anchor": "redraft-of-the-theory-withdrawn-core",
       "start_line": 123,
-      "end_line": 131,
+      "end_line": 132,
       "title": "Redraft of the theory withdrawn (core)",
-      "entry_sha256": "d3a21dc779cb7146a015a8b8e494c617fde07d5167daab81e1ad22aa29077332",
+      "entry_sha256": "3e55f3c4bdd94d259492a49de6a661570d1c89ccbc6927e394deab255c765284",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#theory-text-split-into-core-and-extensions-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "theory-text-split-into-core-and-extensions-core",
+      "start_line": 133,
+      "end_line": 141,
+      "title": "Theory text split into core and extensions (core)",
+      "entry_sha256": "bda5e2605b6b79abb46ccf39bf3dfa505d1d2ca961b6383b2bbf7189ef7b378c",
       "stream": "research",
       "areas": [
         "research-core"

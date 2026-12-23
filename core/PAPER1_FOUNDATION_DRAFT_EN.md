@@ -224,7 +224,7 @@ Pass and fail criteria were fixed before every run. In most cases, however, we h
 
 **Not given by the theory:** the values of S, P, l, K, c and T, which must be measured for each system; adaptation; and systems without a clear edge.
 
-**In the wider theory but left out here:** four ways in which jams arise by themselves, stuck energy, wear per round, paths that adjust themselves, the effect of news on living together, and the link to gravity at horizons. All of these need assumptions beyond the six ([UET_THEORY](UET_THEORY.md), in Thai). Among them, paths that adjust themselves have been compared with data once and **failed** (T061, gizzards of red knots).
+**In the wider theory but left out here:** four ways in which jams arise by themselves, stuck energy, wear per round, paths that adjust themselves, the effect of news on living together, and the link to gravity at horizons. All of these need assumptions beyond the six ([extensions](UET_THEORY_EXTENSIONS_TH.md) and [UET_THEORY](UET_THEORY.md), both in Thai). Among them, paths that adjust themselves have been compared with data once and **failed** (T061, gizzards of red knots).
 
 **The rules would be wrong if:**
 

@@ -1924,3 +1924,10 @@ commit: d07d30813 (code) + this commit (records)
 - core/UET_THEORY_V2_DRAFT_TH.md removed (kept in git at ae39dd80c). UET_THEORY draft 18 stands unchanged.
 - Its three new rules (value, need of others, return) are dropped with it; nothing was registered.
 - What was asked: understand why that way of thinking led to this theory. The book may explain the theory; it does not correct it.
+
+## 2026-12-23 UET_THEORY draft 19: core only; the rest moved to its own file
+- On the author's word ('แยกเลย'). UET_THEORY.md keeps the origin of the thinking (confirmed by the author), six statements, main equation, what is seen, gravity, limits, passes and failures.
+- UET_THEORY_EXTENSIONS_TH.md holds batteries, wear, paths, organs, causes of jams, the full text on seeing and the comparison with other theories, failures included.
+- Words of finance replaced by words of physics; 'ทุน' was the AI's own rendering of 'store'. Equations, numbers and levels unchanged: all 21 claim ids, 18 tests, 22 links and 134 numbers of draft 18 found again.
+- New section 7 says what is settled (six statements, main equation) and what is not (how c, P and l adapt; gravity beyond horizons).
+- Next: the author reads the core text.
