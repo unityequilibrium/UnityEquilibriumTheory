@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 116,
-    "entries": 1544,
+    "entries": 1545,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1285,
+      "research": 1286,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -595,8 +595,8 @@
     },
     {
       "path": "2026/2026-12-23.md",
-      "sha256": "3ae81a688ca303149d2cc7a53be024c84f23f5ddc4c85eb0e746968a5133edc2",
-      "entries": 16
+      "sha256": "3f0a072ac635505a4396ba196c31caf9815b4c5210ceb8739c452c680994838e",
+      "entries": 17
     },
     {
       "path": "2026-08-14.md",
@@ -31436,9 +31436,29 @@
       "source": "2026/2026-12-23.md",
       "anchor": "field-map-order-and-levels-core",
       "start_line": 153,
-      "end_line": 161,
+      "end_line": 162,
       "title": "Field map: order and levels (core)",
-      "entry_sha256": "009e0a1d9040072184f7f18af76ad55beec07cef663da3f7110e89f6e75c2005",
+      "entry_sha256": "16130bf128d1ab12df965b4bc1502f4400ab4de10cb12e50a72c4551b4f98a59",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#r16-one-thing-in-many-layers-topic-014",
+      "source": "2026/2026-12-23.md",
+      "anchor": "r16-one-thing-in-many-layers-topic-014",
+      "start_line": 163,
+      "end_line": 171,
+      "title": "R16: one thing in many layers (topic 0.14)",
+      "entry_sha256": "1f87634ca34abbe45a505c664604999d062e3ebb93fa0702da84b9a9c35d7ef3",
       "stream": "research",
       "areas": [
         "research-core"

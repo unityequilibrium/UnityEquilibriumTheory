@@ -59,3 +59,9 @@
 
 - One more search (schistosomes in snails, Civitello et al. 2020): the host refills its reserve, but intake saturates with reserve density and the host dies through damage, so the fixed-draw conditions fail again.
 - Author closed the line in chat ("Close it"). `C_L3_HOUSE_STORE` stays L1 with the field-map result in its note.
+
+## 2026-12-23 R16: one thing in many layers (L0)
+- Author's question: everything sits in many systems at once and moves with them; what does each layer really do? Worked on one iced coffee, with textbook numbers.
+- Usable energy: electricity 52.7 kJ, hot water 4.8, iced coffee 2.2. Motion round the Sun carries 3400 times the electricity and can do nothing: all moves together.
+- The turning Earth: 2e-4 of the swirl in the cup, 1.7 of a storm. Three questions read any layer: shared or different, how large, how fast (C_L3_FREE_FALL_FREEDOM, C_MOTION_STORE, page R3D).
+- Next: layers of similar speed, where they cannot be thought apart; and the effect of many small systems on the larger one.

@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1285. Counts describe records, not accomplishments.
+Indexed entries: 1286. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-23 | [R16: one thing in many layers (topic 0.14)](2026/2026-12-23.md#r16-one-thing-in-many-layers-topic-014) (L163) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [Field map: order and levels (core)](2026/2026-12-23.md#field-map-order-and-levels-core) (L153) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [The author accepts the core theory text (core)](2026/2026-12-23.md#the-author-accepts-the-core-theory-text-core) (L143) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [Theory text split into core and extensions (core)](2026/2026-12-23.md#theory-text-split-into-core-and-extensions-core) (L133) | research-core | explicit_stream_and_area |
