@@ -2,11 +2,11 @@
 
 > **English draft 1 of the first paper (2026-12-23).** Author: Jirawat Chitkhanti. Written, derived and coded by Claude Opus 5.6 from six statements that the author confirmed on 2026-12-21 and, in the form of Section 2, on 2026-12-23.
 > It follows [draft 3 in Thai](PAPER1_FOUNDATION_DRAFT_TH.md), which is the version the author checks. Where the two differ, the Thai draft holds.
-> **Not submitted anywhere.** The author has confirmed the six premises, not yet the rest of the text. **[AI]** marks interpretations that the author may correct.
+> **Not submitted anywhere.** The author has confirmed the six premises and, from an explanation in plain words, results R1–R8 (2026-12-23); R9 and the rest of the text are not yet confirmed. **[AI]** marks interpretations that the author may correct.
 
 ## Abstract
 
-Everything decays, yet some things last, and we know the things that last only through images older than the present. We treat both facts with one set of rules. We start from six premises: an energy balance, a necessary burn, an end, limited paths, delayed news, and traces. Four come from established physics; the necessary burn and the end define which systems we speak of. We show (a) that the six can hold together, (b) that none follows from the other five and that dropping any of them loses a conclusion, and (c) that the main results follow by mathematics that can be checked by hand. Anything older than its initial energy allows must have been supplied from outside. A system with enough energy in total can still lose some of its parts. Whether a system is open or closed depends on the time span in question. Being seen often, being numerous and lasting long are three different things. We report the comparisons with data that failed along with those that passed. We claim no new law of nature, and the framework does not yet give a result that differs from existing theory.
+Everything decays, yet some things last, and we know the things that last only through images older than the present. We treat both facts with one set of rules. We start from six premises: an energy balance, a necessary burn, an end, limited paths, delayed news, and traces. Four come from established physics; the necessary burn and the end define which systems we speak of. We show (a) that the six can hold together, (b) that none follows from the other five and that dropping any of them loses a conclusion, and (c) that the main results follow by mathematics that can be checked by hand. Anything older than its initial energy allows must have been supplied from outside. A system with enough energy in total can still lose some of its parts. Whether a system is open or closed depends on the time span in question. Being seen often, being numerous and lasting long are three different things. A system in balance looks as if nothing were happening until the balance is lost. We report the comparisons with data that failed along with those that passed. We claim no new law of nature, and the framework does not yet give a result that differs from existing theory.
 
 ## 1. The question
 
@@ -121,6 +121,24 @@ Compare kinds of system that arise equally often. The number present is the birt
 - For comparison, a full count that does not depend on burning (κ = 0, A6 not satisfied) leans toward the long-lived, as the true numbers do.
 
 Systems with a continuing supply differ. If burning does not wear them out, brightness says nothing about their lifetime.
+
+### R9. Balance hides what sustains it, until it is lost
+The idea is the author's (2026-12-23): we do not notice what is in balance, as with breathing, and become aware of it only when something goes wrong. The equation is by AI.
+
+By A1, F stays constant when what comes in equals what goes out:
+
+```
+intake = burn + loss + outflow    →    dF/dt = 0 ,   however large or small the two sides are.
+```
+
+An observer who watches only F sees no change and cannot tell how much energy passes through. If the intake is cut, F at once falls at the rate at which energy was going out. The hidden flow appears when the balance is lost.
+
+For example, let two systems both hold a steady F = 20, one taking in and giving out 4 per day, the other 1 per day. They look the same. If the intake is cut and the outgoing rate stays as it was, the first has 5 days left and the second 20.
+
+- Being steady does not mean that nothing is needed, nor does it say how much time is left once the balance is lost.
+- The measurement of p in Section 2 uses the same principle: cut the supply and see how fast the energy falls.
+- An outside observer has one more way to know, through what the burning gives off (A6), because burning goes on while F is steady.
+- This is not the cancellation in R1. There, flows between members cancel when the group is seen as one. Here, what crosses the edge inward equals what crosses it outward. Both statements require that the edge be stated first.
 
 ## 4. The six premises can hold together
 

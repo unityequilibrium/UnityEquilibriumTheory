@@ -1899,3 +1899,9 @@ commit: d07d30813 (code) + this commit (records)
 - The author gave the name to print on the paper; it stands on both drafts.
 - Odum 1973 is in the Festschrift for von Bertalanffy (Gray and Rizzo, eds.), pp. 361-375: page numbers fit the 15 scanned pages; one other list gives 361-65.
 - Next: the author reads sections 3 and 9; then an outside reader.
+
+## 2026-12-23 Paper 1: the author confirms results 1 to 8; result 9 from the author's own idea
+- After an explanation in plain words the author says the results are right, 2 and 8 by name, and that the edge of a system must be clear.
+- New result 9, the author's idea (what is in balance is not noticed, like breathing, until it is lost), put into A1 by AI: F constant fixes only that in = out, not how much passes; cutting the intake shows it. Two systems at F = 20 with 4 and 1 per day have 5 and 20 days left.
+- An immediate consequence of the balance equation, elementary and known; no code, no new claim. Not the same as the cancellation in result 1.
+- Next: the author checks result 9 and section 9; then an outside reader.
