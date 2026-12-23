@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 116,
-    "entries": 1542,
+    "entries": 1543,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1283,
+      "research": 1284,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -595,8 +595,8 @@
     },
     {
       "path": "2026/2026-12-23.md",
-      "sha256": "f95d6d944727f6e3cf7ba96aa62568c74fe6233d8f5ad31f9e9dae00fdfe0797",
-      "entries": 14
+      "sha256": "50fbac6a0bf5665974f387051a6f810cb50ea561361a943737dbb9e4f62de7ae",
+      "entries": 15
     },
     {
       "path": "2026-08-14.md",
@@ -31396,9 +31396,29 @@
       "source": "2026/2026-12-23.md",
       "anchor": "theory-text-split-into-core-and-extensions-core",
       "start_line": 133,
-      "end_line": 141,
+      "end_line": 142,
       "title": "Theory text split into core and extensions (core)",
-      "entry_sha256": "bda5e2605b6b79abb46ccf39bf3dfa505d1d2ca961b6383b2bbf7189ef7b378c",
+      "entry_sha256": "b000394f40988a4b1028a43f1d0f13aa887744493980df474175b9d9dc892675",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#the-author-accepts-the-core-theory-text-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "the-author-accepts-the-core-theory-text-core",
+      "start_line": 143,
+      "end_line": 151,
+      "title": "The author accepts the core theory text (core)",
+      "entry_sha256": "fd9420a9c6becbf5bacecd3e4ecc8506608b45c75fa40f5137546019d6d54a86",
       "stream": "research",
       "areas": [
         "research-core"

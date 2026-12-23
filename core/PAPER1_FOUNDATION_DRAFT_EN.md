@@ -229,6 +229,7 @@ Pass and fail criteria were fixed before every run. In most cases, however, we h
 **The rules would be wrong if:**
 
 - a system whose p has been measured (cut the supply and see how fast the energy of its form falls) lasted longer than `F₀/p` with nothing coming in. Then A1 or A2 is wrong.
+  A1 rests on energy conservation and the second law, so an unseen supply or an error of measurement must be looked for first. This part is hard to refute. What is more at risk is R5, R8 and the question of how useful these rules are for real systems.
 - stored energy, paths and burn were all measured, and every member of a group in deficit still stood after `t_A`. Then R5 does not apply to that system.
 - in a population seen by its own light, with birth rates known and brightness corrected for, the numbers did not follow the lifetimes. Then R8 is wrong.
 

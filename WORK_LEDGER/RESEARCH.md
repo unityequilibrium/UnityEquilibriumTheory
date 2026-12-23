@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1283. Counts describe records, not accomplishments.
+Indexed entries: 1284. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-23 | [The author accepts the core theory text (core)](2026/2026-12-23.md#the-author-accepts-the-core-theory-text-core) (L143) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [Theory text split into core and extensions (core)](2026/2026-12-23.md#theory-text-split-into-core-and-extensions-core) (L133) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [Redraft of the theory withdrawn (core)](2026/2026-12-23.md#redraft-of-the-theory-withdrawn-core) (L123) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [Theory redrafted around the author's chain (core)](2026/2026-12-23.md#theory-redrafted-around-the-authors-chain-core) (L113) | research-core | explicit_stream_and_area |

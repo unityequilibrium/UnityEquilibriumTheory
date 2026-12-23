@@ -1931,3 +1931,8 @@ commit: d07d30813 (code) + this commit (records)
 - Words of finance replaced by words of physics; 'ทุน' was the AI's own rendering of 'store'. Equations, numbers and levels unchanged: all 21 claim ids, 18 tests, 22 links and 134 numbers of draft 18 found again.
 - New section 7 says what is settled (six statements, main equation) and what is not (how c, P and l adapt; gravity beyond horizons).
 - Next: the author reads the core text.
+
+## 2026-12-23 The author accepts UET_THEORY draft 19 (core only)
+- Author in chat ('ตรงแล้ว') after the split. No evidence level changes: the acceptance is of the meaning, not of the tests.
+- Paper 1, section 9: says openly that A1 rests on conservation laws and is hard to refute; R5, R8 and usefulness are what is at risk.
+- Next: the author checks section 9 and result 9 of the paper; then an outside reader.
