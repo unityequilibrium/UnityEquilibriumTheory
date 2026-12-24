@@ -4,7 +4,7 @@
 >
 > The Thai and English files have the same content. Edit both together.
 
-![Evidence](https://img.shields.io/badge/claims-200_L1_·_34_L2_·_12_FAILED-blue)
+![Evidence](https://img.shields.io/badge/claims-199_L1_·_35_L2_·_12_FAILED-blue)
 ![Topics](https://img.shields.io/badge/topics-6_research_·_13_future_concepts-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
@@ -146,7 +146,7 @@ What UET can add is a tested map of where one set of rules holds across fields, 
 ## 4. Evidence so far
 
 Levels follow [`docs/STANDARD.md`](docs/STANDARD.md): `L1` internally consistent, `L2` confronted with external data, `L3` externally replicated.
-The registry is [`docs/standard/claims.json`](docs/standard/claims.json) (249 claims: 3 at L0, 200 at L1, 34 at L2, 12 FAILED; none at L3).
+The registry is [`docs/standard/claims.json`](docs/standard/claims.json) (249 claims: 3 at L0, 199 at L1, 35 at L2, 12 FAILED; none at L3).
 Test criteria were committed and approved before each comparison. None of these comparisons was blind.
 
 **Failed** (kept as results, not hidden):
@@ -191,7 +191,7 @@ Test criteria were committed and approved before each comparison. None of these 
 | T060 | Capacity a battery loses in ten windows of use from the voltage difference between the ends of the window (LFP) | FAILED: misses by 1.10 points rms, a line that knows only the depth by 0.92 |
 | T061 | Gizzards of red knots shrinking on soft food and growing back on hard food, by one law of paths kept and used | FAILED: a straight change that stops fits better (score -5.3, limit -4) |
 | T063 | Frequency of Great Britain falling after the loss of a sea cable, 48 losses | FAILED: half the rate of the law on average, two rivals fit better; six records were read an hour off (our error), no rerun |
-| T064 | The same on 27 losses T063 did not use: on time, and in proportion to the loss over the stored energy | PASS (L1; L2 waits for the author): 0.74 of the law's rate, leads 17, 18 and 30 over three rivals |
+| T064 | The same on 27 losses T063 did not use: on time, and in proportion to the loss over the stored energy | L2 PASS (not blind): 0.74 of the law's rate, leads 17, 18 and 30 over three rivals |
 | T017 | Yeast cell cycles (biology) | L2 PASS: doubling time from single-cell cycle times matches the counted one in all five conditions |
 | T019 | Eöt-Wash equivalence-principle data (gravity) | L2 PASS: bounds the portal to g_c ≤ 1.30×10⁻¹² eV for ranges 2 m to 10⁵ m |
 | Route B | Lunar laser ranging (gravity, AI proposal) | L2 PASS: bounds a coupling to free-energy destruction, time constant ≤ 1.46×10⁸ yr |
