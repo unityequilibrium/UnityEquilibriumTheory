@@ -2021,3 +2021,8 @@ commit: d07d30813 (code) + this commit (records)
 - 27 unused losses: on time, 0.74 of the law, scatter 0.28, leads 17.1, 17.7, 30.4 over the rivals. First comparison with data that premise 4 of paper 1 passes.
 - Firm: the stored energy matters. Weak: that the size of the loss matters rests on three losses of Greenlink; without them INCONCLUSIVE.
 - Consistency with the field's swing equation in the first second; the slower fall (load, batteries) is not modelled. T063 stays FAILED.
+
+## 2026-12-24 L2 for C_LOST_PATH_IN_PROPORTION; paper 1 has data for premise 4
+- The author approved L2 for T064 in chat.
+- Paper 1 (Thai draft 5, English draft 3), Section 8: T062, T063 and T064 with the weak point, the reading error and what is not tested. Premises and results unchanged.
+- UET_THEORY.md not touched; its table of comparisons does not list T062 to T064 yet.

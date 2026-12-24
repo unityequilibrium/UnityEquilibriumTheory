@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1576,
+    "entries": 1577,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1317,
+      "research": 1318,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "d48eeb8bdc3424e7c8092b59c91788f70acc311691315c0ef24c49344bf8c2ad",
-      "entries": 24
+      "sha256": "f5b1822ac299bdba0097b518326d6fe531441b805c578a6e1da9d6e1c8a510df",
+      "entries": 25
     },
     {
       "path": "2026-08-14.md",
@@ -32081,9 +32081,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "t064-run-pass-on-unused-cable-losses",
       "start_line": 233,
-      "end_line": 241,
+      "end_line": 242,
       "title": "T064 run: PASS on unused cable losses",
-      "entry_sha256": "e649046f4e86b6db6cf79694be0f19a282d6837318c8d671eb49983f1537f798",
+      "entry_sha256": "969c2314a0911984e878832238beeac72e35934f0cf4ceca16bb07e229cbf82d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#l2-for-t064-and-its-result-in-paper-1",
+      "source": "2026/2026-12-24.md",
+      "anchor": "l2-for-t064-and-its-result-in-paper-1",
+      "start_line": 243,
+      "end_line": 251,
+      "title": "L2 for T064, and its result in paper 1",
+      "entry_sha256": "002bbf2eadfaeeaf108ec72fe808d74cc82f5dd9786dc18680a45a1e9b26f68a",
       "stream": "research",
       "areas": [
         "research-core"

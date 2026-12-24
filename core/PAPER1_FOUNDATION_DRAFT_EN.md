@@ -1,8 +1,8 @@
 # Why some things last, and what seeing them tells us: one set of rules for systems that must burn energy to persist
 
-> **English draft 2 of the first paper (2026-12-24).** Author: Jirawat Chitkhanti. Written, derived and coded by Claude Opus 5.6 from six statements that the author confirmed on 2026-12-21 and, in the form of Section 2, on 2026-12-23.
-> It follows [draft 4 in Thai](PAPER1_FOUNDATION_DRAFT_TH.md), which is the version the author checks. Where the two differ, the Thai draft holds.
-> **Not submitted anywhere.** The author has confirmed the six premises and, from an explanation in plain words, results R1–R8 (2026-12-23); R9 and the rest of the text are not yet confirmed. The author confirmed R10 on 2026-12-24. The new wording of A3 was pointed out to the author in the same exchange and has not been answered separately. **[AI]** marks interpretations that the author may correct.
+> **English draft 3 of the first paper (2026-12-24).** Author: Jirawat Chitkhanti. Written, derived and coded by Claude Opus 5.6 from six statements that the author confirmed on 2026-12-21 and, in the form of Section 2, on 2026-12-23.
+> It follows [draft 5 in Thai](PAPER1_FOUNDATION_DRAFT_TH.md), which is the version the author checks. Where the two differ, the Thai draft holds.
+> **Not submitted anywhere.** The author has confirmed the six premises and, from an explanation in plain words, results R1–R8 (2026-12-23); R9 and the rest of the text, including the new part of Section 8 on limited paths, are not yet confirmed. The author confirmed R10 on 2026-12-24. The new wording of A3 was pointed out to the author in the same exchange and has not been answered separately. **[AI]** marks interpretations that the author may correct.
 
 ## Abstract
 
@@ -235,13 +235,18 @@ Pass and fail criteria were fixed before every run. In most cases, however, we h
 | Part of the rules | Passed | Not decisive | Failed |
 |---|---|---|---|
 | Energy, burn and lifetime (A1–A3) | T007 algae; T008 and T043 white dwarfs; T009 radioactive decay; T017 yeast; T057 and T058 batteries | T002 and T014 star fractions; T023 and T025 bats and birds; T033 power plants; T034 and T035 fasting | **T018** animal lifespan from equal energy per gram in all species; **T030 and T036** fasting; **T059 and T060** wear and stuck capacity in LiFePO4 batteries |
-| Paths (A4) | — | — | — |
+| Paths (A4) | T064 27 losses of sea cables that feed Great Britain | T062 South Australia cut off from its grid | **T063** a first set of 48 cable losses |
 | News and seeing (A5) | T010–T013 and T022 speed and age of signals | — | — |
 | Trace (A6) | T006 mass lost by the Sun | T026 and T028 yeast and genomes | **T027** sugar left behind by yeast |
 
 - **What the failures suggest.** T018, T030 and T036 concern living bodies, which can adjust their burn and repair themselves, while those tests took the burn as a fixed law. [AI] This is a guess at the cause and has not been tested. T059 and T060 failed on added assumptions about wear and levelling that are not among the six premises.
 - **R10 has not been compared.** We looked for real data that could decide and found none. In hurricanes, which reuse the heat of their own friction, the measurements scatter more than the difference to be seen. Desalination plants with many stages do reuse heat, but they are built to do so, which is no test ([details, in Thai](../topics/0.26_Cosmic_Dynamic_Frame/Doc/R27_USED_AGAIN_FIELD_AND_DATA_2026-12-24.md)).
-- **What is missing.** Limited paths (A4) have never been compared with data, and the six premises have never been compared together in a single system.
+- **What the comparison of limited paths (A4) gives.** Europe has enough electric power, but Great Britain receives only what the sea cables carry. When a cable is lost, R5 says that the island begins to run down at the rate of the deficit divided by the stored energy, which in the first second is the rotation of the generators. This is the swing equation that power engineers already use, and they have compared it with such losses [18].
+  - *T064 passed.* In 27 losses the grid frequency fell at the moment the cable was lost, and its rate followed this ratio better than three rivals. The fall was only 0.74 of the rate in the equation. We had seen a similar value in T063 and had lowered the bottom of the accepted range before the run, so the comparison speaks for the proportion and does not confirm the size.
+  - *Weak point.* That the stored energy matters is firm. That the size of the deficit matters rests on three losses of one small cable; without them the result would not have been decisive.
+  - *T063 failed.* Six of its 48 records were read one hour off by the AI, and two more were probably no sudden losses. That set was not run again. With the hour put right the result would have been not decisive, not a pass.
+  - *Not tested:* the time to the end, `t_A`, because the island never ran out in these events.
+- **What is missing.** The six premises have never been compared together in a single system.
 - **Other comparisons** in the project (gravity, dark energy, black holes, quantum matter, the atmosphere and technology) do not test these six premises directly and are not counted as evidence here. The full list, failures included, is in the [README](../README.md) and the [result records](../docs/standard/results/).
 
 ## 9. Limits, and what would show this to be wrong
@@ -290,3 +295,4 @@ How far we read each source is stated, so that a reader can judge how much weigh
 15. H. A. Simon, A. Ando, Aggregation of variables in dynamic systems, *Econometrica* 29, 111 (1961). [doi](https://doi.org/10.2307/1909285). A; the theorem was read through M. Shpak, P. Stadler, G. Wagner, L. Altenberg, Simon-Ando decomposability and fitness landscapes (2004), [arXiv:q-bio/0403030](https://arxiv.org/abs/q-bio/0403030).
 16. C. Rovelli, Memory and entropy, *Entropy* 24, 1022 (2022). [doi](https://doi.org/10.3390/e24081022). P
 17. J. M. Hewitt, D. P. McKenzie, N. O. Weiss, Dissipative heating in convective flows, *J. Fluid Mech.* 68, 721–738 (1975). S; its equations are quoted in L. K. Currie, M. K. Browning, The magnitude of viscous dissipation in strongly stratified two-dimensional convection (2017), [arXiv:1707.08858](https://arxiv.org/abs/1707.08858).
+18. P. S. Wright, P. N. Davis, C. Grant, S. Lodetti, D. Ritzmann, A proposed reference method to verify electrical power system inertia measurements (2024), preprint, not peer reviewed. [doi](https://doi.org/10.36227/techrxiv.173202802.22056769). P, with its numbers masked.
