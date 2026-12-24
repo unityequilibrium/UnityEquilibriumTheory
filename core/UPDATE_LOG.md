@@ -1996,3 +1996,8 @@ commit: d07d30813 (code) + this commit (records)
 - Approved by the author, report fetched, readings committed before the run. One of four events usable (2004); the card needs four.
 - The plots of 1999 and 2005 stop above the frequencies after the cut; in 2016 a jump of the recording leaves two readings.
 - Cause: question design (AI): the existence of the plots was checked, their axes were not. The law was neither supported nor hurt; claim stays L0, premise 4 stays without data.
+
+## 2026-12-24 T063 drafted: an island that loses a sea cable
+- Second card for premise 4 of paper 1 after T062. 48 sudden losses of cables feeding Great Britain, chosen from the flows alone; law f0 D/(2 E), no fitted number.
+- Made-up worlds with the real losses and energies: passes 97 / 81 % if true, at most 1 % if the store or the deficit does not matter.
+- Frequency is published every second, so the moment after the loss is in the record; no value of it seen. The field has made this comparison (Wright et al. 2024). Waiting: approval and permission to fetch the frequency (about 3 MB).

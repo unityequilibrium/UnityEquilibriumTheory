@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1571,
+    "entries": 1572,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1312,
+      "research": 1313,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "2e6348364ddd3cb506acee64f6f8d380521369e06bde13719889014ad87c4c65",
-      "entries": 19
+      "sha256": "1a51f9e5daba52ae305d98d8938756227f744de6be644e82c533e8c99f24d61d",
+      "entries": 20
     },
     {
       "path": "2026-08-14.md",
@@ -31981,9 +31981,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "new-source-for-limited-paths-great-britain-and-its-sea-cables",
       "start_line": 183,
-      "end_line": 191,
+      "end_line": 192,
       "title": "New source for limited paths: Great Britain and its sea cables",
-      "entry_sha256": "02e666d44936fff41a596ccf892433a34cc9d355b1514bfc2f28a057d0831de3",
+      "entry_sha256": "b0de07b600765d49ab2899c9e5c753affc766598657ee2c617aa7349e0a2f4fd",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#t063-drafted-does-an-island-that-loses-a-sea-cable-run-down-as-the-law-says",
+      "source": "2026/2026-12-24.md",
+      "anchor": "t063-drafted-does-an-island-that-loses-a-sea-cable-run-down-as-the-law-says",
+      "start_line": 193,
+      "end_line": 201,
+      "title": "T063 drafted: does an island that loses a sea cable run down as the law says?",
+      "entry_sha256": "643ee5f602be7927ffe0191112373137e615d939317868889fcea7b851f0ba69",
       "stream": "research",
       "areas": [
         "research-core"

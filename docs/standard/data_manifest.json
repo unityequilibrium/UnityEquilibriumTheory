@@ -840,6 +840,18 @@
       "license": "Numbers read by us; report under AEMO copyright, not redistributed",
       "visibility": "PUBLIC",
       "note": "Read by Claude Opus 5.6 after the approval of T062 and before its run."
+    },
+    {
+      "data_id": "GB_CABLE_LOSSES",
+      "description": "48 sudden losses of a sea cable feeding Great Britain, 2019-2026: lost power from the flow of the cable, energy of the turning machines",
+      "source": "NESO System Inertia and Historic Demand Data; Elexon Insights FUELINST",
+      "doi_or_url": "https://api.neso.energy/api/3/action/package_show?id=system-inertia",
+      "retrieved": "2026-12-24",
+      "path": "docs/data/external/grid/gb_cables/gb_cable_losses.json",
+      "sha256": "5fdece32dd8123aa1b3c70532a1f05629bd86e4a3100b8cf5e130d17139d5fe7",
+      "license": "NESO Open Data Licence; Elexon BMRS open data",
+      "visibility": "PUBLIC",
+      "note": "Chosen from the flows alone, before the draft of T063; the frequency was not fetched. Prepared by Claude Opus 5.6."
     }
   ]
 }

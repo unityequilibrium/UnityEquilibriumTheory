@@ -1,0 +1,39 @@
+{
+  "schema": "uet-test-card-v2",
+  "test_id": "T063",
+  "status": "DRAFT",
+  "claim_id": "C_LOST_PATH_SETS_RATE",
+  "theory_card": {
+    "card_id": "UET_PARENT",
+    "version": 1
+  },
+  "hypothesis": "In the first second after a cable that feeds Great Britain is lost, the frequency falls at f0 D/(2 E), with no fitted number: the rate P - S - K of result 5 of paper 1 with K smaller by the flow of the cable.",
+  "observable": {
+    "quantity": "steepest fall of the frequency from one second to the next at the loss of a cable",
+    "unit": "Hz/s",
+    "domain": "48 sudden losses of a sea cable feeding Great Britain, 2019-2026, 693 to 1399 MW"
+  },
+  "test_kind": "CONSTRAINT",
+  "data_sources": [
+    {
+      "data_id": "GB_CABLE_LOSSES",
+      "role": "COMPARISON",
+      "exposure": "SEEN_FULL"
+    }
+  ],
+  "prediction_method": {
+    "script": "core/03_lanes/persistence/t063_cable_losses.py",
+    "description": "D and E from the registered list, chosen from the flows alone. After approval the script fetches the frequency of the 20 minutes around each loss (NESO, every second), which is registered as GB_CABLE_FREQUENCY and committed before the run; none of it has been seen. The largest fall over 5 s marks the loss; the steepest fall over 1 s in there is the rate. m = ln(seen/law). Shape against three rivals (rate ~ D, rate ~ 1/E, one rate), each and the law with one free constant: lead = n ln(var_rival/var_law). Reported, not judged: the fall over 2 s, losses before and after October 2020. Single run."
+  },
+  "free_parameters": [],
+  "fixed_parameters": [
+    "rule that picks the losses from the flows (AI choice, in the data file)",
+    "deficit = flow just before, load and other supply unchanged within the second (AI choice, from the field)",
+    "window of 1 s inside the largest fall over 5 s (AI choice)",
+    "limits 0.35 and 0.69 on the mean of m, 0.35 on its scatter, lead of 4, at least 30 losses (AI choice)"
+  ],
+  "pass_criterion": "PASS if |mean(m)| <= 0.35, scatter(m) <= 0.35, and lead > 4 over each of the three rivals.",
+  "fail_criterion": "FAILED if |mean(m)| > 0.69 or any rival leads the law by more than 4. INCONCLUSIVE otherwise or with fewer than 30 usable losses.",
+  "drafted_by": "claude",
+  "note": "Drafted by Claude Opus 5.6 (2026-12-24). Brief: core/03_lanes/persistence/PROPOSAL_T063_LOST_CABLES_2026-12-24.md. A check of consistency: the law is the field's swing equation, already compared with such losses (Wright et al. 2024); their direction of bias (real falls slower than the law) is known, their numbers were not read. Made-up worlds with the real D and E (scatter 20 / 30 %): passes 97 / 81 % if the law is true, 0 / 0 % if the store does not matter, 0.2 / 1 % if the deficit does not matter, 0 / 0 % if all fall alike. Batteries that answer within a second can slow the seen fall to about 0.7 of the law and are not modelled. Tests the start of the run-down, not the end."
+}
