@@ -2024,6 +2024,13 @@
       "note": "Test Card T061 FAILED (2026-12-23): a straight change that stops describes seven phases better (score -5.3, limit -4); the sign of p is not determined. Loss in proportion to size does not describe this organ. C_KEPT_PATHS as formal mathematics is not hit. Mapping AI_FROM_FIELD, confirmed with the approval. Not UET-distinct."
     },
     {
+      "claim_id": "C_LOST_PATH_IN_PROPORTION",
+      "statement": "When the flow of a cable that feeds an island grid is lost in part or whole, the frequency falls at that moment, in proportion to the flow lost over the energy of the turning machines, D/E, and no faster than f0 D/(2 E); help within the first second can make the seen fall slower.",
+      "level": "L0_SPECULATIVE",
+      "evidence": [],
+      "note": "Test Card T064 (DRAFT, waiting for the author). The one rescue of C_LOST_PATH_SETS_RATE after T063 FAILED through an error in data handling: no new term, new losses, rules for the clock fixed before. Premise 4 of paper 1 (C_JAM_PART_THRESHOLD, result 5). Mapping AI_FROM_FIELD: the field's swing equation, already compared by Wright et al. 2024; a pass is a check of consistency. Not UET-distinct."
+    },
+    {
       "claim_id": "C_LOST_PATH_SETS_RATE",
       "statement": "When one of the cables that feed an island grid is lost, the island begins to run down at the rate set by the flow of the lost cable and the energy of its turning machines alone, f0 D/(2 E), although the grids beyond the cables have enough.",
       "level": "FAILED",

@@ -2011,3 +2011,8 @@ commit: d07d30813 (code) + this commit (records)
 - Six were read an hour off: the monthly tables of April to September 2025 start at local midnight (AI error in data handling). Two show no fall in three hours and were probably no sudden losses.
 - With the hour put right the fall meets the clock of the cable flow within about 30 s in 46 of 48 losses. Verdict stays FAILED; all 48 with the right hour would have been INCONCLUSIVE.
 - For a next card, on unused losses only: the record must fall at the moment the flow gives, a rule fixed before.
+
+## 2026-12-24 T064 drafted: losses that T063 did not use
+- 29 new sudden losses of cable flow (324 to 1100 MW), chosen from the full 5-minute flows; gaps of the recorder removed. Same law, no new term; the one rescue of this line.
+- New rules fixed before: hour of each table against a second record, and the fall must come at the moment the flow gives. The hour check finds the known shift of 2025 in the old records of T063.
+- Made-up worlds: passes 100 / 88 % if true, 92 / 65 % if it slows with the years as in T063, at most 0.2 % for the rivals. Waiting for the author.

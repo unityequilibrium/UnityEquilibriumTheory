@@ -876,6 +876,18 @@
       "license": "NESO Open Data Licence",
       "visibility": "PUBLIC",
       "note": "Read after the run of T063 to find the cause of the 8 records; not used for any verdict. Claude Opus 5.6."
+    },
+    {
+      "data_id": "GB_CABLE_LOSSES_OTHER",
+      "description": "29 sudden losses of cable flow into Great Britain that T063 did not use, 2018-2026, 324 to 1100 MW, mostly half of the cable to France",
+      "source": "Elexon Insights FUELINST; NESO System Inertia",
+      "doi_or_url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST",
+      "retrieved": "2026-12-24",
+      "path": "docs/data/external/grid/gb_cables/gb_cable_losses_other.json",
+      "sha256": "04bd8b575e80b98371d10875b0c37b7fe83c4e0eafde4293cee4e3897d517159",
+      "license": "Elexon BMRS open data; NESO Open Data Licence",
+      "visibility": "PUBLIC",
+      "note": "Chosen from the flows alone, before the draft of T064; no frequency of these losses was read. Prepared by Claude Opus 5.6."
     }
   ]
 }
