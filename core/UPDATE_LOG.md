@@ -1956,3 +1956,8 @@ commit: d07d30813 (code) + this commit (records)
 - New: users in a row that burn what they gain share room for disorder, not energy; their uses add up to ln(T0/Tc) at most, 7.7 for sunlight. This corrects draft 2 of the page.
 - Einstein's equation gives the law of what is sent out; R of the main equation gets its origin, the waste of those before.
 - 24 tests, 32 of 32 deliberate errors caught. Known physics put together; not UET-distinct. Theory text not changed; five additions proposed in topic 0.26 Doc/PROPOSAL_THEORY_DRAFT20_2026-12-24.md.
+
+## 2026-12-24 UET_THEORY draft 20: five additions
+- Author: "ใส่เลย". Added: over for one body, not for the energy (1); R is what those before gave off, used again and again (3); seen is not returnable (5); place passes with energy (6); the energy law comes out of the space equation (gravity section, open point 2).
+- The six headings, the main equation and the pass/fail table are unchanged. The glossary line for R now also names what earlier ones left.
+- Paper 1 still follows draft 19.

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1561,
+    "entries": 1562,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1302,
+      "research": 1303,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "352b375b2b16bbc619aa54423a51c8aff2c982dda77107d025a1ba95a1ad938e",
-      "entries": 9
+      "sha256": "0be0dbf11a88403521802fc75446c64e02bd97ea1e0e5a99e843694d0d1ddc93",
+      "entries": 10
     },
     {
       "path": "2026-08-14.md",
@@ -31781,9 +31781,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "rt1-hp1-po1-the-physics-base-in-core-code-three-claims-at-l1",
       "start_line": 83,
-      "end_line": 91,
+      "end_line": 92,
       "title": "RT1, HP1, PO1: the physics base in core code, three claims at L1",
-      "entry_sha256": "a08348da8449b595b3762d8dc0bba7b72615b006c5842e5aa1b77f721ec86071",
+      "entry_sha256": "6ad35b26099ec367630ef19115f26b779e07cbd337888d0fab436f3b4e75fb36",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#uet_theory-draft-20",
+      "source": "2026/2026-12-24.md",
+      "anchor": "uet_theory-draft-20",
+      "start_line": 93,
+      "end_line": 101,
+      "title": "UET_THEORY draft 20",
+      "entry_sha256": "99edfadb95ae594f3b914ef437b3524b73961dd8cdb6102f96765aa30246465c",
       "stream": "research",
       "areas": [
         "research-core"
