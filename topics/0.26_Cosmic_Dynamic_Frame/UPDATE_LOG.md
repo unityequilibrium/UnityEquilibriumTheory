@@ -280,3 +280,8 @@
 - The author accepted draft 2 ("ตรงแล้ว ทำต่อ"). Its relations are in core code with physics tests: C_ENERGY_PASSED_ON, C_PLACE_PASSES_WITH_ENERGY, C_STILL_RETURNABLE.
 - One statement of draft 2 was wrong (AI): together all get no more than was usable at the start. Users that burn what they gain hand it on as heat, so the same energy is used again: 1.95 J for a joule of sunlight used on the Earth and then in cold space.
 - Draft 20 of the theory text proposed, not applied: Doc/PROPOSAL_THEORY_DRAFT20_2026-12-24.md.
+
+## 2026-12-24 R27: used again, field and data (no card, no data opened)
+- Hewitt, McKenzie and Weiss 1975 had the limit and the logarithm; credit corrected.
+- Hurricane dispute (Bister and Emanuel against Makarieva and others): a gas cycle summed leg by leg gives used/sea = (Ts-To)/To; the critics' own equations give the same ratio. They differ in what is held fixed, which the law does not say.
+- Published spread of exchange coefficients makes the two bounds 0.7 sigma apart: below the minimum for a card.

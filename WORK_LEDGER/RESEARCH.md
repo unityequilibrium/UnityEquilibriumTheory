@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1303. Counts describe records, not accomplishments.
+Indexed entries: 1304. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-24 | [R27: can data judge the passing-on law? (topic 0.26)](2026/2026-12-24.md#r27-can-data-judge-the-passing-on-law-topic-026) (L103) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [UET_THEORY draft 20](2026/2026-12-24.md#uet_theory-draft-20) (L93) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [RT1, HP1, PO1: the physics base in core code, three claims at L1](2026/2026-12-24.md#rt1-hp1-po1-the-physics-base-in-core-code-three-claims-at-l1) (L83) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [The one page rewritten: energy is passed on (topic 0.26)](2026/2026-12-24.md#the-one-page-rewritten-energy-is-passed-on-topic-026) (L73) | research-core | explicit_stream_and_area |

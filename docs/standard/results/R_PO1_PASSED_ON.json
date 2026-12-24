@@ -60,5 +60,5 @@
   },
   "artifacts": [],
   "date": "2026-12-24",
-  "note": "Users in a row at fixed warmth. Known: Petela, Carnot, monotone relative entropy (used so by Wall 2011). Corrects draft 2 of the one page: the uses can add up to more than the energy when users burn what they gain; what they share is room for disorder. What sets c, P and the number of users is not given. Not UET-distinct. Claude Opus 5.6."
+  "note": "Users in a row at fixed warmth. Known: Hewitt, McKenzie and Weiss 1975 (limit and logarithm), Petela, Carnot, monotone relative entropy (used so by Wall 2011). Corrects draft 2 of the one page: the uses can add up to more than the energy when users burn what they gain; what they share is room for disorder. What sets c, P and the number of users is not given. Not UET-distinct. Claude Opus 5.6."
 }

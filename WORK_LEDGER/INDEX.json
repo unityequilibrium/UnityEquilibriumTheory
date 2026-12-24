@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1562,
+    "entries": 1563,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1303,
+      "research": 1304,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "0be0dbf11a88403521802fc75446c64e02bd97ea1e0e5a99e843694d0d1ddc93",
-      "entries": 10
+      "sha256": "4c25156704c8270d4c95a44b141e84e13281864fbc0ee91398058dafc244424c",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -31801,9 +31801,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "uet_theory-draft-20",
       "start_line": 93,
-      "end_line": 101,
+      "end_line": 102,
       "title": "UET_THEORY draft 20",
-      "entry_sha256": "99edfadb95ae594f3b914ef437b3524b73961dd8cdb6102f96765aa30246465c",
+      "entry_sha256": "8ca2b956d7a0f25727d3c53c1ca9141be57336eddd2ba15f2c15117697d80beb",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#r27-can-data-judge-the-passing-on-law-topic-026",
+      "source": "2026/2026-12-24.md",
+      "anchor": "r27-can-data-judge-the-passing-on-law-topic-026",
+      "start_line": 103,
+      "end_line": 111,
+      "title": "R27: can data judge the passing-on law? (topic 0.26)",
+      "entry_sha256": "d8270b3babd545e11355f38e4fc9eeda31746f9e7d85d616f74c5533982a8e37",
       "stream": "research",
       "areas": [
         "research-core"

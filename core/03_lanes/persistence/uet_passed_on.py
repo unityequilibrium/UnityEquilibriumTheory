@@ -7,8 +7,10 @@ Physics first. Usable is how far something is from its surroundings, so it belon
 that must burn to last takes in heat from something hotter, burns what it gained and gives everything back as heat at its own warmth. For
 the next one, colder, that heat is a source again. What is used up along the way is not energy but room for disorder.
 
-Field: usable share of radiation (Petela 1964); work from heat (Carnot); burnt work that is heat again, used again, in hurricanes (Bister and
-Emanuel 1998, from general knowledge, not read); harvesting the light the Earth sends out (Byrnes and others 2014; Buddhiraju and others
+Field: the limit of result 3 and the logarithm of result 4 are those of Hewitt, McKenzie and Weiss 1975 for convection in planets and stars
+(friction over heat flux < (Tmax - Ttop)/Ttop, and d/H_T; read as quoted by Currie and Browning 2017, 1707.08858, whose runs exceed 1);
+usable share of radiation (Petela 1964); work from heat (Carnot); friction used again in hurricanes (Bister and Emanuel 1998, disputed by
+Makarieva and others 2009, 0910.0543; page R27); harvesting the light the Earth sends out (Byrnes and others 2014; Buddhiraju and others
 2018, abstracts); relative entropy cannot grow when less can be reached (Lindblad, Uhlmann), used so at horizons (Wall 2011, 1105.3445, second part
 read); second law from limited access (Duncan and Semura 2007, abstract; Druilhe 2026, parts). Gain if it only matches: the source R
 of the main equation gets its origin, the waste of those before.

@@ -1961,3 +1961,8 @@ commit: d07d30813 (code) + this commit (records)
 - Author: "ใส่เลย". Added: over for one body, not for the energy (1); R is what those before gave off, used again and again (3); seen is not returnable (5); place passes with energy (6); the energy law comes out of the space equation (gravity section, open point 2).
 - The six headings, the main equation and the pass/fail table are unchanged. The glossary line for R now also names what earlier ones left.
 - Paper 1 still follows draft 19.
+
+## 2026-12-24 PO1 credit corrected; no card for the passing-on law
+- The limit on room for disorder and the logarithm of PO1 are those of Hewitt, McKenzie and Weiss (1975) for convection; found while looking for data, after registration. Credit added in code, claim, result and theory text; level unchanged.
+- Screen (STANDARD 16.2): hurricanes 0.7 sigma, engineered rows cannot fail, stars only in simulations. No Test Card drafted. Page R27 in topic 0.26.
+- What data could refute is not in the law yet: what the later one catches, burns, and how many there are.
