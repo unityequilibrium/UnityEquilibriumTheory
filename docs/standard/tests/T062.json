@@ -1,0 +1,39 @@
+{
+  "schema": "uet-test-card-v2",
+  "test_id": "T062",
+  "status": "DRAFT",
+  "claim_id": "C_CUT_OFF_PART_RUNS_DOWN",
+  "theory_card": {
+    "card_id": "UET_PARENT",
+    "version": 1
+  },
+  "hypothesis": "After the one link of a region with a deficit opens, its frequency falls at f0 D/(2 E) in the first half second, with no fitted number: t = F/(P - S - K) of result 5 of paper 1 with K = 0.",
+  "observable": {
+    "quantity": "rate of fall of the frequency at Para from the opening of the link up to 0.5 s or 48.8 Hz",
+    "unit": "Hz/s",
+    "domain": "four separations of South Australia at the Heywood link after a loss of generation, AEMO 2017"
+  },
+  "test_kind": "CONSTRAINT",
+  "data_sources": [
+    {
+      "data_id": "AEMO_SA_SEPARATIONS_REQUEST",
+      "role": "COMPARISON",
+      "exposure": "SEEN_SUMMARY"
+    }
+  ],
+  "prediction_method": {
+    "script": "core/03_lanes/persistence/t062_grid_separations.py",
+    "description": "E and D as printed in the report's table of separations; the frequency read from its plots by a fixed rule after approval and kept as numbers; straight line through the readings. Miss m = ln(seen/law). Rivals with one fitted number each: rate ~ D (the store does not matter) and one rate for all. Reported, not judged: rate ~ 1/E. Single run."
+  },
+  "free_parameters": [],
+  "fixed_parameters": [
+    "deficit = peak flow on the link before the trip, load and own generation unchanged in the window (AI choice, from the field)",
+    "window 0.5 s or until 48.8 Hz, readings every 0.1 s (AI choice)",
+    "limits 0.35 and 0.69 on the rms of m, 0.69 on the largest miss (AI choice)",
+    "the inertia of each event must not have been worked out from its frequency; checked in the report before the run"
+  ],
+  "pass_criterion": "PASS if rms(m) <= 0.35, every |m| <= 0.69, and rms(m) is below the rms of both judged rivals after their fit.",
+  "fail_criterion": "FAILED if rms(m) > 0.69. INCONCLUSIVE otherwise, or if fewer than 4 events can be read, if the energies of the four differ by less than a factor 2, or if an inertia was worked out from the frequency.",
+  "drafted_by": "claude",
+  "note": "Drafted by Claude Opus 5.6 (2026-12-24). Brief: core/03_lanes/persistence/PROPOSAL_T062_CUT_OFF_REGION_2026-12-24.md. A check of consistency: the law is the field's swing equation. Known before: 2016 had much less inertia and fell much faster, about 900 MW were lost, and from unchecked memory about 3000 MW s and 6 Hz/s; nothing of the three older events. Made-up worlds (scatter 20 / 30 %): passes 93 / 69 % if the law is true, 0.4 / 2.4 % if the store does not matter, 0.9 / 2.0 % if all fall alike, 71 / 47 % if only the deficit does not matter, which the card cannot tell."
+}

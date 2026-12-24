@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1568,
+    "entries": 1569,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1309,
+      "research": 1310,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "69226d5c90473c110904e2b2f658359b3e6b71798183302b3c1e8e11d23477ab",
-      "entries": 16
+      "sha256": "c7ff4737ce28efe8bd21a5937fe5abcf011e29814393a8553ded1d0c6611241c",
+      "entries": 17
     },
     {
       "path": "2026-08-14.md",
@@ -31921,9 +31921,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "result-10-of-paper-1-confirmed-work-moved-to-a-new-branch",
       "start_line": 153,
-      "end_line": 161,
+      "end_line": 162,
       "title": "Result 10 of paper 1 confirmed; work moved to a new branch",
-      "entry_sha256": "13c3940fb9590362968fe74d32c3d79ae687635efbe04b3757c1ef1981fc2330",
+      "entry_sha256": "f88ec5b255642ef6497203b1b1953fdeb8accedc45a9e75808cb3671443b4149",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#t062-drafted-does-a-region-cut-off-from-its-grid-run-down-as-the-law-says",
+      "source": "2026/2026-12-24.md",
+      "anchor": "t062-drafted-does-a-region-cut-off-from-its-grid-run-down-as-the-law-says",
+      "start_line": 163,
+      "end_line": 171,
+      "title": "T062 drafted: does a region cut off from its grid run down as the law says?",
+      "entry_sha256": "7495b614049de2b9c5729a0c5eac03cc623a625e509793017de0ff05b192a5ab",
       "stream": "research",
       "areas": [
         "research-core"

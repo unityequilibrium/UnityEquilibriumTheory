@@ -1986,3 +1986,8 @@ commit: d07d30813 (code) + this commit (records)
 - Brought in step with UET_THEORY draft 21. New result 10: the end of one is supply for the next; the same energy used again, within Hewitt, McKenzie and Weiss's limit; two hand-worked lines in the example.
 - A3 says that the system ends, not the energy; 'usable' says for whom; a sixth unstated assumption named. Premises and results 1-9 unchanged.
 - Place, return and catching are only named as outside the six premises. One test holds the paper's new numbers. The author has not read these texts yet.
+
+## 2026-12-24 T062 drafted: a region cut off from its grid
+- First card for premise 4 of paper 1 (limited paths). South Australia, one link, four separations in one table (AEMO 2017). Law: f0 D/(2 E), no fitted number; it is the field's swing equation, so a check of consistency.
+- Made-up worlds: passes 93 / 69 % if true, at most 2.4 % if the store does not matter; it cannot tell whether the deficit matters.
+- No digit of the table or plots seen; 2016 is nearly known from general knowledge, the three older events are not. Waiting: approval and permission to fetch one PDF (20.9 MB).

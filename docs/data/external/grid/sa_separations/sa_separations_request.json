@@ -1,0 +1,12 @@
+{
+  "dataset": "AEMO, Black System South Australia 28 September 2016, final report, March 2017",
+  "source_page": "https://www.aemo.com.au/-/media/files/electricity/nem/market_notices_and_events/power_system_incident_reports/2017/integrated-final-report-sa-black-system-28-september-2016.pdf",
+  "size_bytes": 20921239,
+  "licence": "Copyright AEMO. The PDF is not kept in the repository; only numbers read from it.",
+  "events": "four separations of South Australia from the eastern grid at the Heywood link after a loss of generation in the region, the last one the black system of 2016",
+  "columns_used": ["System inertia (MW.s)", "Peak Heywood flow (MW)"],
+  "plots_used": "frequency at Para (South Australia) against time: Appendix K for three events, main text for 2016",
+  "reading_rule": "After approval: open the PDF, take the two columns of the table as printed; on each frequency plot find the moment the link opens (flow falls to 0 in the matching flow plot, or the two sides part for good), then read Para every 0.1 s from there up to 0.5 s, axes from their ticks (vector coordinates of the file if it has them). If a plot cannot be read at three moments at least, the event is not used. Kept as sa_separations_reading.json: events with id, inertia_mws, peak_flow_mw, t_s, para_hz.",
+  "seen_before_the_card": "Column names and row count with every digit masked; that the 2016 inertia was significantly lower and the fall substantially faster; that load shedding sufficed in the other three. Unmasked by search summaries: about 900 MW lost over the link in 2016, a peak near 585 MW at one moment, 47 Hz as the floor. From general memory, not checked: about 3000 MW s and 6 Hz/s in 2016. Nothing of the three older events.",
+  "note": "Prepared 2026-12-24 by Claude Opus 5.6 for the draft of T062. The text came through a page reader; its automatic tables of the plots were seen with digits masked and are not to be used."
+}

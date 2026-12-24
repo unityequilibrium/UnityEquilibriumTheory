@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1309. Counts describe records, not accomplishments.
+Indexed entries: 1310. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-24 | [T062 drafted: does a region cut off from its grid run down as the law says?](2026/2026-12-24.md#t062-drafted-does-a-region-cut-off-from-its-grid-run-down-as-the-law-says) (L163) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [Result 10 of paper 1 confirmed; work moved to a new branch](2026/2026-12-24.md#result-10-of-paper-1-confirmed-work-moved-to-a-new-branch) (L153) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [Paper 1 in step with the theory: Thai draft 4, English draft 2](2026/2026-12-24.md#paper-1-in-step-with-the-theory-thai-draft-4-english-draft-2) (L143) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [R29: the catching law and real data (topic 0.26)](2026/2026-12-24.md#r29-the-catching-law-and-real-data-topic-026) (L133) | research-core | explicit_stream_and_area |
