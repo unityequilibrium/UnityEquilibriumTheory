@@ -1,7 +1,7 @@
 {
   "schema": "uet-test-card-v2",
   "test_id": "T064",
-  "status": "DRAFT",
+  "status": "APPROVED",
   "claim_id": "C_LOST_PATH_IN_PROPORTION",
   "theory_card": {
     "card_id": "UET_PARENT",
@@ -37,5 +37,10 @@
   "pass_criterion": "PASS if lead > 4 over each of the three rivals, scatter of ln(seen/law) <= 0.35, and 0.55 <= geometric mean of seen/law <= 1.15.",
   "fail_criterion": "FAILED if any rival leads the law by more than 4, or the geometric mean of seen/law is below 0.40 or above 1.40. INCONCLUSIVE otherwise, with fewer than 20 usable losses, or if the clock leaves out more than a fifth of the records read.",
   "drafted_by": "claude",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-24",
+    "role": "AUTHOR"
+  },
   "note": "Drafted by Claude Opus 5.6 (2026-12-24). Brief: core/03_lanes/persistence/PROPOSAL_T064_OTHER_LOSSES_2026-12-24.md. The one rescue after T063 (STANDARD 16.4); a second failure stops the line. Not blind: all of T063 is known, on the same grid and partly the same cable; the frequency of these 29 losses was not read. The band is wider below than in T063 because T063 showed 0.72; the weight of the card is on the shape. Made-up worlds with the real D and E (scatter 20 / 30 %): passes 100 / 88 % if the law is true, 92 / 65 % if the fall also slows with the years as in T063, at most 0.2 % if the store or the deficit does not matter or all fall alike. The hour check found the known shift in the old records of T063. Consistency with the field's swing equation, not evidence over it. Tests the start of the run-down, not the end."
 }
