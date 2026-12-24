@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1564,
+    "entries": 1565,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1305,
+      "research": 1306,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "ea223f9c5ecad4c404dd075e57ea79776210d985c71600dc29e79e7244e5079f",
-      "entries": 12
+      "sha256": "9af0e19969e3b5cd8592549ff2699999f253fd5831cfd68b3b62a1ddbd3e5892",
+      "entries": 13
     },
     {
       "path": "2026-08-14.md",
@@ -31841,9 +31841,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "cm1-how-much-the-later-one-catches-c_catch_by_matching-l1",
       "start_line": 113,
-      "end_line": 121,
+      "end_line": 122,
       "title": "CM1: how much the later one catches (C_CATCH_BY_MATCHING, L1)",
-      "entry_sha256": "5b9be219085102bc7d74952da8d168451eb1106b3a7ec62aaee4f544b6819687",
+      "entry_sha256": "2091c8505558cdb70f9fd58368e5cdf97000de10d1d0ea79545d0b68ed56ea43",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#uet_theory-draft-21",
+      "source": "2026/2026-12-24.md",
+      "anchor": "uet_theory-draft-21",
+      "start_line": 123,
+      "end_line": 131,
+      "title": "UET_THEORY draft 21",
+      "entry_sha256": "1f467834665c6c0bf58e9c4d7ab258edabfe048cbf3e8c031621da1327732abb",
       "stream": "research",
       "areas": [
         "research-core"

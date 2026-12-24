@@ -1973,3 +1973,7 @@ commit: d07d30813 (code) + this commit (records)
 - 11 tests, one with a wave on a grid and no rates put in; 13 of 13 deliberate errors caught. Known as critical coupling; credited before writing.
 - Open: whether things move toward the match. One line proposed for the theory text (page R28), not applied.
 - Next: a thing in nature whose opening and burning are measured apart from its share.
+
+## 2026-12-24 UET_THEORY draft 21: c and P tied together for things without life
+- Author: "ใส่เลย". One line under the main equation (3), from C_CATCH_BY_MATCHING; the line on what the equation does not say, and open point 1, brought in step with it.
+- Marked as not yet set against real data. Headings and main equation unchanged. Paper 1 still follows draft 19.

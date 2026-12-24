@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1305. Counts describe records, not accomplishments.
+Indexed entries: 1306. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-24 | [UET_THEORY draft 21](2026/2026-12-24.md#uet_theory-draft-21) (L123) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [CM1: how much the later one catches (C_CATCH_BY_MATCHING, L1)](2026/2026-12-24.md#cm1-how-much-the-later-one-catches-c_catch_by_matching-l1) (L113) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [R27: can data judge the passing-on law? (topic 0.26)](2026/2026-12-24.md#r27-can-data-judge-the-passing-on-law-topic-026) (L103) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [UET_THEORY draft 20](2026/2026-12-24.md#uet_theory-draft-20) (L93) | research-core | explicit_stream_and_area |
