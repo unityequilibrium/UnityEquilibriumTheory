@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1311. Counts describe records, not accomplishments.
+Indexed entries: 1312. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-24 | [New source for limited paths: Great Britain and its sea cables](2026/2026-12-24.md#new-source-for-limited-paths-great-britain-and-its-sea-cables) (L183) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [T062 run: INCONCLUSIVE, the plots do not show the moment after the cut](2026/2026-12-24.md#t062-run-inconclusive-the-plots-do-not-show-the-moment-after-the-cut) (L173) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [T062 drafted: does a region cut off from its grid run down as the law says?](2026/2026-12-24.md#t062-drafted-does-a-region-cut-off-from-its-grid-run-down-as-the-law-says) (L163) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [Result 10 of paper 1 confirmed; work moved to a new branch](2026/2026-12-24.md#result-10-of-paper-1-confirmed-work-moved-to-a-new-branch) (L153) | research-core | explicit_stream_and_area |

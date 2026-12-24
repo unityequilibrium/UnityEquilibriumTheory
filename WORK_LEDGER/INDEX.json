@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1570,
+    "entries": 1571,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1311,
+      "research": 1312,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "241147ad89c973f7ec87758e21a1519f98009b29d9eb1e2e70e9b226446e45e3",
-      "entries": 18
+      "sha256": "2e6348364ddd3cb506acee64f6f8d380521369e06bde13719889014ad87c4c65",
+      "entries": 19
     },
     {
       "path": "2026-08-14.md",
@@ -31961,9 +31961,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "t062-run-inconclusive-the-plots-do-not-show-the-moment-after-the-cut",
       "start_line": 173,
-      "end_line": 181,
+      "end_line": 182,
       "title": "T062 run: INCONCLUSIVE, the plots do not show the moment after the cut",
-      "entry_sha256": "ac3146a61e57ffebce9e60724d3789b92852df51674374281b32809bf2e6f1fd",
+      "entry_sha256": "906a0fbf740cd514c773c63256010e7f57c2594a186837337dd3db54899ab86f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#new-source-for-limited-paths-great-britain-and-its-sea-cables",
+      "source": "2026/2026-12-24.md",
+      "anchor": "new-source-for-limited-paths-great-britain-and-its-sea-cables",
+      "start_line": 183,
+      "end_line": 191,
+      "title": "New source for limited paths: Great Britain and its sea cables",
+      "entry_sha256": "02e666d44936fff41a596ccf892433a34cc9d355b1514bfc2f28a057d0831de3",
       "stream": "research",
       "areas": [
         "research-core"
