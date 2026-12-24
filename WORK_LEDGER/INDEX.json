@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 118,
-    "entries": 1579,
+    "entries": 1580,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1320,
+      "research": 1321,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -605,8 +605,8 @@
     },
     {
       "path": "2026/2026-12-25.md",
-      "sha256": "457b61bdd61488dc4fc5e38fcf9f5162619b2aaa9c5053338aee57eb39caac0e",
-      "entries": 2
+      "sha256": "01c536e609b7960622f5e4076bef86fce6645d5623221ebee476d61244b64d6c",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -32146,9 +32146,29 @@
       "source": "2026/2026-12-25.md",
       "anchor": "paper-1-longer-explanation-of-premise-2-wording-confirmed-by-the-author",
       "start_line": 13,
-      "end_line": 21,
+      "end_line": 22,
       "title": "Paper 1: longer explanation of premise 2, wording confirmed by the author",
-      "entry_sha256": "0fbbff60bf047baf7b6a5d53fb1e0b58a961890a508fdaa815a431ef51f4c963",
+      "entry_sha256": "0770901a6d78ee467db895de27af1d2f62fa90aec7172eaf1ab621f50285091e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-25",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-25.md#field-map-why-some-things-must-burn-to-last-and-others-need-not",
+      "source": "2026/2026-12-25.md",
+      "anchor": "field-map-why-some-things-must-burn-to-last-and-others-need-not",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "Field map: why some things must burn to last and others need not",
+      "entry_sha256": "d749fcab88d6a0addf33d1259c6269e35e009e7e3d4e72608f0534a0bf88eb0c",
       "stream": "research",
       "areas": [
         "research-core"

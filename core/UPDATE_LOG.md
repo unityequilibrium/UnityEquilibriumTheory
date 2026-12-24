@@ -2030,3 +2030,9 @@ commit: d07d30813 (code) + this commit (records)
 ## 2026-12-25 Paper 1: the explanation of premise 2 is longer
 - The author asked for more on premise 2 and confirmed the new Thai wording in chat ("ตรง ใส่เลย"); the English draft follows it. Claude Opus 5.6.
 - Nothing stands still, but not everything must burn to keep its form; an end is not the end of the energy; things that need no burn can be supply for others (coal). Premise, equation and results unchanged.
+
+## 2026-12-25 Why some things must burn to last and others need not: field map (no calculation, no card)
+- The author asked for a real question instead of small tests, and chose this one. Map: 03_lanes/persistence/LITERATURE_MAP_WHY_SOME_MUST_BURN_2026-12-25.md. Claude Opus 5.6.
+- The field largely answers it: static against dynamic persistence (Wong and others 2023); the least burn is set by the distance from rest and the speed of the own decay (Horowitz and others 2017); a barrier replaces the burn for a time (Pascal 2012; Tanabe 2026, preprint).
+- Burning things live on energy held behind barriers; they start by a large enough spark or past a threshold.
+- For the author: premise 2 could state its reason instead of being a choice, and its credit should name Wong and others. Theory and paper texts not changed.
