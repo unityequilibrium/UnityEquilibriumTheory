@@ -852,6 +852,18 @@
       "license": "NESO Open Data Licence; Elexon BMRS open data",
       "visibility": "PUBLIC",
       "note": "Chosen from the flows alone, before the draft of T063; the frequency was not fetched. Prepared by Claude Opus 5.6."
+    },
+    {
+      "data_id": "GB_CABLE_FREQUENCY",
+      "description": "Frequency of the grid of Great Britain, every second from 300 s before to 900 s after the last full flow value, for the 48 losses of GB_CABLE_LOSSES",
+      "source": "NESO System Frequency Data",
+      "doi_or_url": "https://api.neso.energy/api/3/action/package_show?id=system-frequency-data",
+      "retrieved": "2026-12-24",
+      "path": "docs/data/external/grid/gb_cables/gb_cable_frequency.json",
+      "sha256": "5dc9007fe5e761a9db77ebc74f6af072838130bd2ecca4824f453ec851ae14d8",
+      "license": "NESO Open Data Licence",
+      "visibility": "PUBLIC",
+      "note": "Fetched by the script of T063 after its approval and before its run. Claude Opus 5.6."
     }
   ]
 }
