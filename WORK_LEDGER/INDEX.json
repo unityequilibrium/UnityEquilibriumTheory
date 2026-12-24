@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1566,
+    "entries": 1567,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1307,
+      "research": 1308,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "75f47bda7670290495ef8fd2db681d5eda8dcab0f642aca7cc55850e1de7799e",
-      "entries": 14
+      "sha256": "6f29480187a257dc6fe80425003ec39a8ec2b4abac98f8d753c5af7904da94d0",
+      "entries": 15
     },
     {
       "path": "2026-08-14.md",
@@ -31881,9 +31881,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "r29-the-catching-law-and-real-data-topic-026",
       "start_line": 133,
-      "end_line": 141,
+      "end_line": 142,
       "title": "R29: the catching law and real data (topic 0.26)",
-      "entry_sha256": "52cad612395183482b33caeee7d57b387805e856c11d484e2850cfea524e8872",
+      "entry_sha256": "edbb7b46759f547cdaf73a910eab67297689e6dda9e6ab3719ef71c42a3da0ad",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#paper-1-in-step-with-the-theory-thai-draft-4-english-draft-2",
+      "source": "2026/2026-12-24.md",
+      "anchor": "paper-1-in-step-with-the-theory-thai-draft-4-english-draft-2",
+      "start_line": 143,
+      "end_line": 151,
+      "title": "Paper 1 in step with the theory: Thai draft 4, English draft 2",
+      "entry_sha256": "80c8f556399b8467f4851e4eeed643938ec353333aa696fb276276dcaeda8f47",
       "stream": "research",
       "areas": [
         "research-core"

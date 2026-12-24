@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1307. Counts describe records, not accomplishments.
+Indexed entries: 1308. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-24 | [Paper 1 in step with the theory: Thai draft 4, English draft 2](2026/2026-12-24.md#paper-1-in-step-with-the-theory-thai-draft-4-english-draft-2) (L143) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [R29: the catching law and real data (topic 0.26)](2026/2026-12-24.md#r29-the-catching-law-and-real-data-topic-026) (L133) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [UET_THEORY draft 21](2026/2026-12-24.md#uet_theory-draft-21) (L123) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [CM1: how much the later one catches (C_CATCH_BY_MATCHING, L1)](2026/2026-12-24.md#cm1-how-much-the-later-one-catches-c_catch_by_matching-l1) (L113) | research-core | explicit_stream_and_area |

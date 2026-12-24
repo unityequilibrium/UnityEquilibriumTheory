@@ -1,12 +1,12 @@
 # Why some things last, and what seeing them tells us: one set of rules for systems that must burn energy to persist
 
-> **English draft 1 of the first paper (2026-12-23).** Author: Jirawat Chitkhanti. Written, derived and coded by Claude Opus 5.6 from six statements that the author confirmed on 2026-12-21 and, in the form of Section 2, on 2026-12-23.
-> It follows [draft 3 in Thai](PAPER1_FOUNDATION_DRAFT_TH.md), which is the version the author checks. Where the two differ, the Thai draft holds.
-> **Not submitted anywhere.** The author has confirmed the six premises and, from an explanation in plain words, results R1–R8 (2026-12-23); R9 and the rest of the text are not yet confirmed. **[AI]** marks interpretations that the author may correct.
+> **English draft 2 of the first paper (2026-12-24).** Author: Jirawat Chitkhanti. Written, derived and coded by Claude Opus 5.6 from six statements that the author confirmed on 2026-12-21 and, in the form of Section 2, on 2026-12-23.
+> It follows [draft 4 in Thai](PAPER1_FOUNDATION_DRAFT_TH.md), which is the version the author checks. Where the two differ, the Thai draft holds.
+> **Not submitted anywhere.** The author has confirmed the six premises and, from an explanation in plain words, results R1–R8 (2026-12-23); R9 and the rest of the text are not yet confirmed. The idea of R10 was confirmed on 2026-12-24 from a separate page, not from this text. **[AI]** marks interpretations that the author may correct.
 
 ## Abstract
 
-Everything decays, yet some things last, and we know the things that last only through images older than the present. We treat both facts with one set of rules. We start from six premises: an energy balance, a necessary burn, an end, limited paths, delayed news, and traces. Four come from established physics; the necessary burn and the end define which systems we speak of. We show (a) that the six can hold together, (b) that none follows from the other five and that dropping any of them loses a conclusion, and (c) that the main results follow by mathematics that can be checked by hand. Anything older than its initial energy allows must have been supplied from outside. A system with enough energy in total can still lose some of its parts. Whether a system is open or closed depends on the time span in question. Being seen often, being numerous and lasting long are three different things. A system in balance looks as if nothing were happening until the balance is lost. We report the comparisons with data that failed along with those that passed. We claim no new law of nature, and the framework does not yet give a result that differs from existing theory.
+Everything decays, yet some things last, and we know the things that last only through images older than the present. We treat both facts with one set of rules. We start from six premises: an energy balance, a necessary burn, an end, limited paths, delayed news, and traces. Four come from established physics; the necessary burn and the end define which systems we speak of. We show (a) that the six can hold together, (b) that none follows from the other five and that dropping any of them loses a conclusion, and (c) that the main results follow by mathematics that can be checked by hand. Anything older than its initial energy allows must have been supplied from outside. A system with enough energy in total can still lose some of its parts. Whether a system is open or closed depends on the time span in question. Being seen often, being numerous and lasting long are three different things. A system in balance looks as if nothing were happening until the balance is lost. An end belongs to a system, not to the energy: what one system gives off is supply for those that come later, so the same energy can be used more than once, within a limit that can be worked out by hand. We report the comparisons with data that failed along with those that passed. We claim no new law of nature, and the framework does not yet give a result that differs from existing theory.
 
 ## 1. The question
 
@@ -18,7 +18,7 @@ We offer a list of premises that can be counted, the job each one does, and the 
 
 | Term | Meaning |
 |---|---|
-| **Usable energy F** | Energy that can still do work (free energy), relative to the place where waste is dumped. It is counted from the least level needed to keep the system's form, so F = 0 means that this level has been reached. |
+| **Usable energy F** | Energy that can still do work (free energy), relative to the place where waste is dumped. It is counted from the least level needed to keep the system's form, so F = 0 means that this level has been reached. "Usable" must therefore say for whom: the same energy can be useless to someone in warm surroundings and still usable to someone in colder ones (R10). |
 | **Burn P** | The rate at which usable energy becomes unusable: temperature times the rate of entropy production. |
 | **F₀** | Usable energy at the start. |
 
@@ -26,7 +26,7 @@ We offer a list of premises that can be counted, the job each one does, and the 
 |---|---|---|---|
 | **A1 Balance** | Usable energy does not appear from nothing. | `dF/dt = S − P − l + inflow from other systems − outflow to other systems` | Energy conservation and the second law |
 | **A2 Necessary burn** | While a system keeps its form it burns at least p. | `P ≥ p > 0` | Defines the systems we speak of; the value of p is from Horowitz et al. [1] |
-| **A3 End** | A system is gone when it reaches the least level or is destroyed from outside. | `F = 0`, or a hit | Definition |
+| **A3 End** | A system ends when it reaches the least level or is destroyed from outside. **That system** ends; the energy does not. | `F = 0`, or a hit | Definition |
 | **A4 Paths** | A path between systems carries a limited flow. | `0 ≤ J ≤ K` | Every real path has a limit |
 | **A5 News** | What is known about another system is always old. | age of the news `a > 0` | Finite signal speed |
 | **A6 Trace** | Burning leaves a change outside, and a system is seen only through what its burning gives off. | entropy `P/T` per unit time; weight in what is seen `(εP)^κ`, `κ > 0` | Second law and the nature of observation |
@@ -141,11 +141,30 @@ For example, let two systems both hold a steady F = 20, one taking in and giving
 - An outside observer has one more way to know, through what the burning gives off (A6), because burning goes on while F is steady.
 - This is not the cancellation in R1. There, flows between members cancel when the group is seen as one. Here, what crosses the edge inward equals what crosses it outward. Both statements require that the edge be stated first.
 
+### R10. The end of one is supply for the next
+The idea is the author's (2026-12-24): energy only changes; when a mass has decayed away its energy still exists, and what comes later can make use of it. The equations are by AI.
+
+A system at temperature T₁ burns and gives off heat at T₁. To someone at the same temperature that heat is useless. Someone in colder surroundings at T₂ can still turn up to `1 − T₂/T₁` of it into work, the same factor as in S of Section 2. What is spent for the first is thus a supply S for the second.
+
+Can this go on without end? It cannot. Let heat Q come in from a hot place at T₀, pass through any number of hands, and finally leave to the coldest place at T_c. The entropy produced in all is `Q/T_c − Q/T₀`. A user i at temperature T_i that burns B_i altogether produces `B_i/T_i` of it (first half of A6), and whatever else produces entropy does not count negatively (second law). Hence
+
+```
+B₁/T₁ + B₂/T₂ + …   ≤   Q · (1/T_c − 1/T₀)
+```
+
+- **What the users share is room for entropy, not energy.** Together they can therefore burn more than Q.
+- Example: one joule of sunlight (5,772 K). A user at 255 K can burn at most 1 − 255/5772 = 0.956 J, and a user at 2.725 K who takes over the heat a further 1 − 2.725/255 = 0.989 J: **1.945 J from one joule.** No energy has been added; it has been used twice.
+- Handed down through very many users in small steps, the total stays below `Q · ln(T₀/T_c)`, since `1 − x ≤ −ln x`. For sunlight and 2.725 K this is about 7.7 J per joule.
+- For a supply that is not heat, such as fuel, drop the term 1/T₀.
+- The later user goes on being supplied after the first has ended, for as long as the energy is on its way, since energy, like news, takes time to arrive.
+
+The limit is due to Hewitt, McKenzie and Weiss [17], who gave it for convection in planets and stars. This result uses more than the equation in A1: it uses what A1 rests on, that total energy is not lost and the second law. It adds no premise. It does not say how much the next user really catches, or whether there is a next user. Most light in space never meets anyone.
+
 ## 4. The six premises can hold together
 
 To show that premises do not contradict one another it is enough to give one case where all of them hold. This case is made up so that it can be worked by hand. It is not a real system.
 
-A **farm** has energy 100, takes in 10 and burns 3 per day. A **town** has 20, burns 4 and takes in nothing by itself; one road from the farm can carry 2 per day. A **hermit** has 20 and burns 4, like the town, but has no road and is therefore not counted with the farm and town. All dump heat at 300 K. An **observer** is far away, and news takes 15 days.
+A **farm** has energy 100, takes in 10 and burns 3 per day. A **town** has 20, burns 4 and takes in nothing by itself; one road from the farm can carry 2 per day. A **hermit** has 20 and burns 4, like the town, but has no road and is therefore not counted with the farm and town. All dump heat at 300 K. An **observer** is far away, and news takes 15 days. A **latecomer** at 200 K takes up all the heat the town gives off.
 
 | Question | By hand | Answer |
 |---|---|---|
@@ -157,6 +176,8 @@ A **farm** has energy 100, takes in 10 and burns 3 per day. A **town** has 20, b
 | How many rounds does the town burn? (R7) | 40 ÷ 20 | 2: one of its own, one by road |
 | The trace of the town (R7) | 40 ÷ 300 | 0.133 |
 | Until when does the observer see the town? (R6) | 10 + 15 | day 25, although it ended on day 10 |
+| How much more can the latecomer use of the heat from the town? (R10) | 40 × (1 − 200/300) | 13.3; with the town 53.3, from a supply of 40 |
+| Is that within the limit? (R10) | 40/300 + 13.3/200 against 40/200 | 0.2 = 0.2, exactly at the limit |
 | Lamps that burn 100 times more (R8, same total supply) | present 1/100; seen 100^1.5 ÷ 100 | 100 times fewer, yet seen 10 times more |
 
 If the road could carry 4 or more, the town would not run out. The hermit, with no road, would still end on day 5.
@@ -176,13 +197,14 @@ Drop one premise at a time while the other five still hold in the same case. Sin
 
 ## 6. Assumptions that had gone unstated
 
-While checking the argument for this paper we found five assumptions that had to be said aloud.
+While checking the argument for this paper we found six assumptions that had to be said aloud.
 
 1. **A least level of energy.** If a system burns less and less as its energy falls (`P = k·F`), the energy never runs out. "One round" holds only when energy is counted from the least level needed to keep the form. Counted from zero, the life is `ln(F₀/F_min)/k` and the system uses `1 − F_min/F₀` of a round.
 2. **Averages are not enough** (R4). Criteria written with averages apply to large steady groups, not to every single system.
 3. **Usable energies add only under conditions.** All parts must dump waste at the same temperature, and there is a further amount held in the correlation between two parts (T × mutual information) that belongs to neither.
 4. **The whole universe has no larger system to supply it.** These rules speak of parts of the universe, not of the whole. Gravity can also build structure in a closed system, because a self-gravitating system gets hotter as it loses energy (Lynden-Bell [7]). Such structure needs no burn to keep its form and does not fall under A2.
 5. **Visibility must depend on burning** (`κ > 0`). If quiet things could be counted in full, the difference between seen often and numerous would not arise.
+6. **Whose end it is.** Earlier drafts said in A3 only that a system "is gone", which can be read as if its energy were gone too. The system ends; the energy is elsewhere (R10).
 
 ## 7. Earlier work
 
@@ -199,6 +221,7 @@ Every premise and most of the results have been stated before in their own field
 | Condition for supplying every group (R5) | Gale [4] |
 | Separating levels by time scale (R3) | Simon and Ando [15] |
 | Systems on a single store that are loud are seen first (R8) | Kipping [6] |
+| The same heat used again, and the limit on it (R10) | Hewitt, McKenzie and Weiss, for convection [17] |
 | Traces and information (R7) | Esposito and Van den Broeck [5]; Rovelli [16] |
 
 The idea of structures that exist because energy flows through them is usually credited to Prigogine. We could not open his original texts, so we give the credit without attributing any particular statement to him.
@@ -217,14 +240,15 @@ Pass and fail criteria were fixed before every run. In most cases, however, we h
 | Trace (A6) | T006 mass lost by the Sun | T026 and T028 yeast and genomes | **T027** sugar left behind by yeast |
 
 - **What the failures suggest.** T018, T030 and T036 concern living bodies, which can adjust their burn and repair themselves, while those tests took the burn as a fixed law. [AI] This is a guess at the cause and has not been tested. T059 and T060 failed on added assumptions about wear and levelling that are not among the six premises.
+- **R10 has not been compared.** We looked for real data that could decide and found none. In hurricanes, which reuse the heat of their own friction, the measurements scatter more than the difference to be seen. Desalination plants with many stages do reuse heat, but they are built to do so, which is no test ([details, in Thai](../topics/0.26_Cosmic_Dynamic_Frame/Doc/R27_USED_AGAIN_FIELD_AND_DATA_2026-12-24.md)).
 - **What is missing.** Limited paths (A4) have never been compared with data, and the six premises have never been compared together in a single system.
 - **Other comparisons** in the project (gravity, dark energy, black holes, quantum matter, the atmosphere and technology) do not test these six premises directly and are not counted as evidence here. The full list, failures included, is in the [README](../README.md) and the [result records](../docs/standard/results/).
 
 ## 9. Limits, and what would show this to be wrong
 
-**Not given by the theory:** the values of S, P, l, K, c and T, which must be measured for each system; adaptation; and systems without a clear edge.
+**Not given in this paper:** the values of S, P, l, K, c and T, which must be measured for each system; the direction of time (we take it that what is done today affects tomorrow and not yesterday); adaptation; and systems without a clear edge.
 
-**In the wider theory but left out here:** four ways in which jams arise by themselves, stuck energy, wear per round, paths that adjust themselves, the effect of news on living together, and the link to gravity at horizons. All of these need assumptions beyond the six ([extensions](UET_THEORY_EXTENSIONS_TH.md) and [UET_THEORY](UET_THEORY.md), both in Thai). Among them, paths that adjust themselves have been compared with data once and **failed** (T061, gizzards of red knots).
+**In the wider theory but left out here:** four ways in which jams arise by themselves, stuck energy, wear per round, paths that adjust themselves, the effect of news on living together, how much of the arriving energy a thing without life can catch, and the links to gravity: horizons, the energy law as it comes out of Einstein's equation, the place that a body holds, and places that can still be seen but no longer returned to. All of these need assumptions beyond the six ([extensions](UET_THEORY_EXTENSIONS_TH.md) and [UET_THEORY](UET_THEORY.md), both in Thai). Among them, paths that adjust themselves have been compared with data once and **failed** (T061, gizzards of red knots).
 
 **The rules would be wrong if:**
 
@@ -232,21 +256,22 @@ Pass and fail criteria were fixed before every run. In most cases, however, we h
   A1 rests on energy conservation and the second law, so an unseen supply or an error of measurement must be looked for first. This part is hard to refute. What is more at risk is R5, R8 and the question of how useful these rules are for real systems.
 - stored energy, paths and burn were all measured, and every member of a group in deficit still stood after `t_A`. Then R5 does not apply to that system.
 - in a population seen by its own light, with birth rates known and brightness corrected for, the numbers did not follow the lifetimes. Then R8 is wrong.
+- a group were found whose sum of (energy burnt ÷ own temperature) exceeds the limit in R10 with no other supply. Then R10 is wrong. Like A1, it rests on the second law and is hard to refute.
 
 ## 10. How to check this without trusting us or an AI
 
 An AI (Claude Opus 5.5 and 5.6) wrote the derivations, the code and the tests, so passing tests are not a reason to believe the result. There are three ways to check it that do not depend on an AI.
 
-1. **By hand.** The results in Section 3 use only addition, subtraction and inequalities. Every line of the table in Section 4 can be done with a calculator.
+1. **By hand.** The results in Section 3 use only the four operations of arithmetic and inequalities. Every line of the table in Section 4 can be done with a calculator.
 2. **By counterexample.** Find a system for which A1–A6 hold and one of the results does not. One is enough.
-3. **With your own code.** Write A1 again from scratch, reproduce the numbers in Section 4, and only then compare with ours ([code](03_lanes/persistence/uet_foundation.py), [tests](05_tests/physics/test_foundation.py)).
+3. **With your own code.** Write A1 again from scratch, reproduce the numbers in Section 4, and only then compare with ours ([code](03_lanes/persistence/uet_foundation.py), [tests](05_tests/physics/test_foundation.py); for R10: [code](03_lanes/persistence/uet_passed_on.py), [tests](05_tests/physics/test_passed_on.py)).
 
-**Who did what.** The six statements and the meanings of the terms are the author's. Arranging them as premises, the derivations, the code and the search of earlier work were done by the AI; the author chose among and corrected the meanings.
+**Who did what.** The six statements, the ideas of R9 and R10 and the meanings of the terms are the author's. Arranging them as premises, the derivations, the code and the search of earlier work were done by the AI; the author chose among and corrected the meanings.
 
 ## References
 
 How far we read each source is stated, so that a reader can judge how much weight each citation bears.
-**F** = read in full or nearly so; **P** = only the parts cited; **A** = abstract only, the full text being behind a paywall.
+**F** = read in full or nearly so; **P** = only the parts cited; **A** = abstract only, the full text being behind a paywall; **S** = original not read, known through the source named.
 
 1. J. M. Horowitz, K. Zhou, J. L. England, Minimum energetic cost to maintain a target nonequilibrium state, *Phys. Rev. E* 95, 042102 (2017). [arXiv:1703.04722](https://arxiv.org/abs/1703.04722). P
 2. R. Landauer, Irreversibility and heat generation in the computing process, *IBM J. Res. Dev.* 5, 183–191 (1961). [doi](https://doi.org/10.1147/rd.53.0183). P (four of nine pages)
@@ -264,3 +289,4 @@ How far we read each source is stated, so that a reader can judge how much weigh
 14. T. M. Lenton, T. A. Kohler, P. A. Marquet, R. A. Boyle, M. Crucifix, D. M. Wilkinson, M. Scheffer, Survival of the systems, *Trends Ecol. Evol.* 36, 333–344 (2021). [doi](https://doi.org/10.1016/j.tree.2020.12.003). P
 15. H. A. Simon, A. Ando, Aggregation of variables in dynamic systems, *Econometrica* 29, 111 (1961). [doi](https://doi.org/10.2307/1909285). A; the theorem was read through M. Shpak, P. Stadler, G. Wagner, L. Altenberg, Simon-Ando decomposability and fitness landscapes (2004), [arXiv:q-bio/0403030](https://arxiv.org/abs/q-bio/0403030).
 16. C. Rovelli, Memory and entropy, *Entropy* 24, 1022 (2022). [doi](https://doi.org/10.3390/e24081022). P
+17. J. M. Hewitt, D. P. McKenzie, N. O. Weiss, Dissipative heating in convective flows, *J. Fluid Mech.* 68, 721–738 (1975). S; its equations are quoted in L. K. Currie, M. K. Browning, The magnitude of viscous dissipation in strongly stratified two-dimensional convection (2017), [arXiv:1707.08858](https://arxiv.org/abs/1707.08858).

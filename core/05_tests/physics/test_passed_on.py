@@ -72,6 +72,16 @@ def test_all_together_use_more_than_the_energy():
         assert -r == pytest.approx(po.best_total(1.0, 0.05, n), rel=1e-6)
 
 
+def test_the_case_worked_by_hand_in_paper_1():
+    """Result 10: a town burns 40 at 300 K, a latecomer at 200 K takes up its heat; and a joule of sunlight used twice."""
+    late = 40 * po.uses(300.0, [200.0])[0]
+    assert late == pytest.approx(40 / 3)
+    room = po.room_for_disorder(40.0, np.inf, 200.0)                            # the supply is not heat: 1/T0 = 0
+    assert 40 / 300 + late / 200 == pytest.approx(room, rel=1e-12) and room == pytest.approx(0.2)
+    assert po.uses(5772.0, [255.0, 2.725]) == pytest.approx([0.956, 0.989], abs=5e-4)
+    assert po.uses(5772.0, [255.0, 2.725]).sum() == pytest.approx(1.945, abs=5e-4)
+
+
 def test_no_row_uses_more_room_than_there_is():
     rng = np.random.default_rng(5)
     for _ in range(300):
