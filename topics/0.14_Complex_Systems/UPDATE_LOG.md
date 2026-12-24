@@ -118,3 +118,10 @@
 
 ## 2026-12-24 Note on R19-R21
 - The author: thinking in systems alone drops the physics and what can be observed. R19-R21 hold rates and signs, not where energy goes or who receives what; they stay sketches (L0) and are not to enter the theory before they are joined to R22 (topic 0.26).
+
+## 2026-12-24 R23: drifting together unseen; systems within systems joined to R22 (sandbox, L0, no claim)
+- If all inside depends on differences only, a shift of the whole can be neither seen nor undone from inside: what cannot be returned to and what cannot be observed come from one symmetry.
+- People who go by one another agree better and drift just as fast; what stops the drift is a mark outside, seen by some and passed on by the rest: offset v[1/(f c) + 1/(f K) - 1/K].
+- Corrects R21: a custom holds itself only if it is keep-or-not; a custom of degree wanders, in a time that grows only in proportion to the group.
+- Cases read, after the fact: the prototype kilogram, four centuries of drought records in China, Challenger, crowds of 200.
+- Next: unseen data; the sharp point is that going by one another more strongly does not slow the drift.

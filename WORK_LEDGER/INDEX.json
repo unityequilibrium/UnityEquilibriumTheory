@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1553,
+    "entries": 1554,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1294,
+      "research": 1295,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "97bc212e799393b00b829ffa87bfd7ea140749673280e2ecd82799e1d96e999e",
-      "entries": 1
+      "sha256": "dc145c45b6e2e827683d051c26ee0e3442ccdd2038b4255857e2c3a732dc0a1a",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -31621,9 +31621,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "r22-the-place-we-cannot-return-to-topic-026",
       "start_line": 3,
-      "end_line": 11,
+      "end_line": 12,
       "title": "R22: the place we cannot return to (topic 0.26)",
-      "entry_sha256": "d54f8d2d682a3b45dbc47c6f18f9248140ffc52f83ad523074b1a810ab3582e0",
+      "entry_sha256": "39e9cabf09e13bb1c209fff93f70c3ee19b1525b5a3c6e882107851e4d69164e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#r23-drifting-together-unseen-r19-r21-joined-to-r22-topic-014",
+      "source": "2026/2026-12-24.md",
+      "anchor": "r23-drifting-together-unseen-r19-r21-joined-to-r22-topic-014",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "R23: drifting together unseen; R19-R21 joined to R22 (topic 0.14)",
+      "entry_sha256": "377a340f07f2bfd6e489a701406e9efaf4e598b7f850d3c165caca9c7fbc9801",
       "stream": "research",
       "areas": [
         "research-core"

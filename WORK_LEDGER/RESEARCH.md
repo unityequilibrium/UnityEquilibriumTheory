@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1294. Counts describe records, not accomplishments.
+Indexed entries: 1295. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-24 | [R23: drifting together unseen; R19-R21 joined to R22 (topic 0.14)](2026/2026-12-24.md#r23-drifting-together-unseen-r19-r21-joined-to-r22-topic-014) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [R22: the place we cannot return to (topic 0.26)](2026/2026-12-24.md#r22-the-place-we-cannot-return-to-topic-026) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [R21: what holds the custom, three layers joined (topic 0.14)](2026/2026-12-23.md#r21-what-holds-the-custom-three-layers-joined-topic-014) (L233) | research-core | explicit_stream_and_area |
 | 2026-12-23 | [R20: calm lets the brake go; custom as the order of a higher layer (topic 0.14)](2026/2026-12-23.md#r20-calm-lets-the-brake-go-custom-as-the-order-of-a-higher-layer-topic-014) (L223) | research-core | explicit_stream_and_area |
