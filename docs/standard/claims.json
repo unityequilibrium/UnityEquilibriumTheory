@@ -2027,8 +2027,10 @@
       "claim_id": "C_CUT_OFF_PART_RUNS_DOWN",
       "statement": "A region of an electric grid that uses more than it makes, cut off from the rest by the loss of its one link, runs down in the first moments at the rate set by its store and its deficit alone, f0 D/(2 E), with E the energy of the machines on line and D the flow that the link carried, although the whole grid has enough.",
       "level": "L0_SPECULATIVE",
-      "evidence": [],
-      "note": "Test Card T062 (DRAFT, waiting for the author). First confrontation of premise 4 of paper 1 (C_JAM_PART_THRESHOLD, result 5). Mapping AI_FROM_FIELD: it is the field's swing equation, so a pass is a check of consistency and not evidence over the field. Not UET-distinct."
+      "evidence": [
+        "R_T062_GRID_SEPARATIONS"
+      ],
+      "note": "Test Card T062 INCONCLUSIVE (2026-12-24): only one of four plots shows the frequency after the cut; cause: question design. First attempt at premise 4 of paper 1 (C_JAM_PART_THRESHOLD, result 5). Mapping AI_FROM_FIELD: it is the field's swing equation, so a pass is a check of consistency and not evidence over the field. Not UET-distinct."
     },
     {
       "claim_id": "C_CATCH_BY_MATCHING",

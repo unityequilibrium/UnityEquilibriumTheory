@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1569,
+    "entries": 1570,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1310,
+      "research": 1311,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "c7ff4737ce28efe8bd21a5937fe5abcf011e29814393a8553ded1d0c6611241c",
-      "entries": 17
+      "sha256": "241147ad89c973f7ec87758e21a1519f98009b29d9eb1e2e70e9b226446e45e3",
+      "entries": 18
     },
     {
       "path": "2026-08-14.md",
@@ -31941,9 +31941,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "t062-drafted-does-a-region-cut-off-from-its-grid-run-down-as-the-law-says",
       "start_line": 163,
-      "end_line": 171,
+      "end_line": 172,
       "title": "T062 drafted: does a region cut off from its grid run down as the law says?",
-      "entry_sha256": "7495b614049de2b9c5729a0c5eac03cc623a625e509793017de0ff05b192a5ab",
+      "entry_sha256": "9b6371c60aaaa5935807cc30cef65d8480e77e308c5952c81f66c9c99bfe1835",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#t062-run-inconclusive-the-plots-do-not-show-the-moment-after-the-cut",
+      "source": "2026/2026-12-24.md",
+      "anchor": "t062-run-inconclusive-the-plots-do-not-show-the-moment-after-the-cut",
+      "start_line": 173,
+      "end_line": 181,
+      "title": "T062 run: INCONCLUSIVE, the plots do not show the moment after the cut",
+      "entry_sha256": "ac3146a61e57ffebce9e60724d3789b92852df51674374281b32809bf2e6f1fd",
       "stream": "research",
       "areas": [
         "research-core"

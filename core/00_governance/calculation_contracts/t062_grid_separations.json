@@ -255,5 +255,5 @@
     "docs/data/external/grid/sa_separations/sa_separations_request.json"
   ],
   "claim_boundary": "Methodological coverage of the T062 comparison only. The evidence level is set in docs/standard.",
-  "next_action": "Wait for the author's approval of T062; then fetch the report, read it by the fixed rule and run once."
+  "next_action": "None: run once on 2026-12-24, INCONCLUSIVE (R_T062_GRID_SEPARATIONS)."
 }

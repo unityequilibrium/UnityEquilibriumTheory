@@ -1,0 +1,49 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_T062_GRID_SEPARATIONS",
+  "claim_id": "C_CUT_OFF_PART_RUNS_DOWN",
+  "test_card_id": "T062",
+  "level": "L0_SPECULATIVE",
+  "outcome": "INCONCLUSIVE",
+  "numbers": [
+    {
+      "name": "events_usable",
+      "value": 1,
+      "uncertainty": "the card needs 4",
+      "unit": "events"
+    },
+    {
+      "name": "readings_1999",
+      "value": 0,
+      "uncertainty": "Para leaves the plot (floor 49.75 Hz) 0.05 s before the opening",
+      "unit": "readings"
+    },
+    {
+      "name": "readings_2004",
+      "value": 3,
+      "uncertainty": "plot floor 49.0 Hz",
+      "unit": "readings"
+    },
+    {
+      "name": "readings_2005",
+      "value": 1,
+      "uncertainty": "plot floor 49.5 Hz",
+      "unit": "readings"
+    },
+    {
+      "name": "readings_2016_kept_by_the_rule",
+      "value": 2,
+      "uncertainty": "a jump in the recording passes below 48.8 Hz at the second reading",
+      "unit": "readings"
+    }
+  ],
+  "producer": {
+    "script": "core/03_lanes/persistence/t062_grid_separations.py",
+    "commit": "72c19ac0b"
+  },
+  "artifacts": [
+    "docs/data/external/grid/sa_separations/sa_separations_reading.json"
+  ],
+  "date": "2026-12-24",
+  "note": "INCONCLUSIVE under Test Card T062 (approved before any number was read; one run). Only the event of 2004 shows Para at three moments after the opening of the link; the card needs four events, so no miss was judged and the law was neither supported nor hurt. Cause (STANDARD 16.3): question design. The brief checked, with digits masked, that a frequency plot existed for each event, but not that its axes reach the window after the opening; the report drew the older plots to show what happens before it. The window also starts on a jump of the recording at the opening, which the report itself doubts. No rescue: criteria stay, no second reading rule on this data. All numbers of this report now count as seen. The report does not say how the energies of the three older events were found. What would decide: recordings of other separations with the energy of the machines published, their time and frequency range checked before the card. Not UET-distinct."
+}

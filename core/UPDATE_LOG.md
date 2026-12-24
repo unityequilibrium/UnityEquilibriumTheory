@@ -1991,3 +1991,8 @@ commit: d07d30813 (code) + this commit (records)
 - First card for premise 4 of paper 1 (limited paths). South Australia, one link, four separations in one table (AEMO 2017). Law: f0 D/(2 E), no fitted number; it is the field's swing equation, so a check of consistency.
 - Made-up worlds: passes 93 / 69 % if true, at most 2.4 % if the store does not matter; it cannot tell whether the deficit matters.
 - No digit of the table or plots seen; 2016 is nearly known from general knowledge, the three older events are not. Waiting: approval and permission to fetch one PDF (20.9 MB).
+
+## 2026-12-24 T062 run: INCONCLUSIVE
+- Approved by the author, report fetched, readings committed before the run. One of four events usable (2004); the card needs four.
+- The plots of 1999 and 2005 stop above the frequencies after the cut; in 2016 a jump of the recording leaves two readings.
+- Cause: question design (AI): the existence of the plots was checked, their axes were not. The law was neither supported nor hurt; claim stays L0, premise 4 stays without data.
