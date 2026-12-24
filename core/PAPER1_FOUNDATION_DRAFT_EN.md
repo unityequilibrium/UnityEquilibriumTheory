@@ -2,7 +2,7 @@
 
 > **English draft 2 of the first paper (2026-12-24).** Author: Jirawat Chitkhanti. Written, derived and coded by Claude Opus 5.6 from six statements that the author confirmed on 2026-12-21 and, in the form of Section 2, on 2026-12-23.
 > It follows [draft 4 in Thai](PAPER1_FOUNDATION_DRAFT_TH.md), which is the version the author checks. Where the two differ, the Thai draft holds.
-> **Not submitted anywhere.** The author has confirmed the six premises and, from an explanation in plain words, results R1–R8 (2026-12-23); R9 and the rest of the text are not yet confirmed. The idea of R10 was confirmed on 2026-12-24 from a separate page, not from this text. **[AI]** marks interpretations that the author may correct.
+> **Not submitted anywhere.** The author has confirmed the six premises and, from an explanation in plain words, results R1–R8 (2026-12-23); R9 and the rest of the text are not yet confirmed. The author confirmed R10 on 2026-12-24. The new wording of A3 was pointed out to the author in the same exchange and has not been answered separately. **[AI]** marks interpretations that the author may correct.
 
 ## Abstract
 

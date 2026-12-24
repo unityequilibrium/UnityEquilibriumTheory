@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1567,
+    "entries": 1568,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1308,
+      "research": 1309,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "6f29480187a257dc6fe80425003ec39a8ec2b4abac98f8d753c5af7904da94d0",
-      "entries": 15
+      "sha256": "69226d5c90473c110904e2b2f658359b3e6b71798183302b3c1e8e11d23477ab",
+      "entries": 16
     },
     {
       "path": "2026-08-14.md",
@@ -31901,9 +31901,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "paper-1-in-step-with-the-theory-thai-draft-4-english-draft-2",
       "start_line": 143,
-      "end_line": 151,
+      "end_line": 152,
       "title": "Paper 1 in step with the theory: Thai draft 4, English draft 2",
-      "entry_sha256": "80c8f556399b8467f4851e4eeed643938ec353333aa696fb276276dcaeda8f47",
+      "entry_sha256": "3226f9cc6410cb406673dc1e25517604e4e85a5ee3a41ed8d1fc16193a7427ae",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#result-10-of-paper-1-confirmed-work-moved-to-a-new-branch",
+      "source": "2026/2026-12-24.md",
+      "anchor": "result-10-of-paper-1-confirmed-work-moved-to-a-new-branch",
+      "start_line": 153,
+      "end_line": 161,
+      "title": "Result 10 of paper 1 confirmed; work moved to a new branch",
+      "entry_sha256": "13c3940fb9590362968fe74d32c3d79ae687635efbe04b3757c1ef1981fc2330",
       "stream": "research",
       "areas": [
         "research-core"
