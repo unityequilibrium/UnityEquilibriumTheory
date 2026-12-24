@@ -2,7 +2,7 @@
 
 > **English draft 3 of the first paper (2026-12-24).** Author: Jirawat Chitkhanti. Written, derived and coded by Claude Opus 5.6 from six statements that the author confirmed on 2026-12-21 and, in the form of Section 2, on 2026-12-23.
 > It follows [draft 5 in Thai](PAPER1_FOUNDATION_DRAFT_TH.md), which is the version the author checks. Where the two differ, the Thai draft holds.
-> **Not submitted anywhere.** The author has confirmed the six premises and, from an explanation in plain words, results R1–R8 (2026-12-23); R9 and the rest of the text, including the new part of Section 8 on limited paths, are not yet confirmed. The author confirmed R10 on 2026-12-24. The new wording of A3 was pointed out to the author in the same exchange and has not been answered separately. **[AI]** marks interpretations that the author may correct.
+> **Not submitted anywhere.** The author has confirmed the six premises and, from an explanation in plain words, results R1–R8 (2026-12-23); R9 and the rest of the text, including the new part of Section 8 on limited paths, are not yet confirmed. The author confirmed R10 on 2026-12-24. The new wording of A3 was pointed out to the author in the same exchange and has not been answered separately. The longer explanation of A2 (2026-12-25) translates Thai wording that the author confirmed. **[AI]** marks interpretations that the author may correct.
 
 ## Abstract
 
@@ -35,7 +35,7 @@ S is the energy a system takes from a source by itself. If the supply R arrives 
 
 **Two points need to be explicit.**
 
-- **A2 is a choice, not a law of nature.** The second law gives only P ≥ 0. A2 states which systems we speak of. A stone, or a planet in orbit, needs no burn to keep its form and is outside this paper. Landauer [2] drew a similar line between memory devices that hold information without dissipation and those that dissipate steadily while holding it.
+- **A2 is a choice, not a law of nature.** Nothing stands still, but not everything must burn to keep its form. The second law gives only P ≥ 0, so zero is allowed. A stone keeps its form without burning, although it moves with the Earth all the time. A planet stays in orbit because that is the path it follows without resisting. A candle flame, a whirlpool and a living thing keep their form because energy flows through them and they burn all the time. A2 says that the systems of which we ask "how long can it last?" are of this second kind. When the supply is cut and such a system ends, the energy does not end with it (R10). Things that need no burn are not left out of the account either, because they can be supply for other systems: a dead tree becomes coal that those who come later burn. Landauer [2] drew a similar line between memory devices that hold information without dissipation and those that dissipate steadily while holding it.
 - **A6 has two halves.** The first, that burning leaves a change outside, already follows from the meaning of P and adds no assumption. The second, that systems are seen only through their burning, is the independent part. A full count that does not depend on burning (`κ = 0`) is therefore a case where A6 fails, and we use it only for comparison.
 
 **The least burn p can be measured.** Something held away from the state it would relax to begins to lose its form when the support stops. The least burn equals the rate at which the free energy of that form would fall just after the supply is cut:

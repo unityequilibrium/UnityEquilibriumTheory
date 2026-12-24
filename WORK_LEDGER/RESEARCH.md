@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1319. Counts describe records, not accomplishments.
+Indexed entries: 1320. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-25 | [Paper 1: longer explanation of premise 2, wording confirmed by the author](2026/2026-12-25.md#paper-1-longer-explanation-of-premise-2-wording-confirmed-by-the-author) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-25 | [Contracts of T062-T064 list all their data files; push of paper 1 branch](2026/2026-12-25.md#contracts-of-t062-t064-list-all-their-data-files-push-of-paper-1-branch) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [L2 for T064, and its result in paper 1](2026/2026-12-24.md#l2-for-t064-and-its-result-in-paper-1) (L243) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [T064 run: PASS on unused cable losses](2026/2026-12-24.md#t064-run-pass-on-unused-cable-losses) (L233) | research-core | explicit_stream_and_area |

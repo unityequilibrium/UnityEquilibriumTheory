@@ -2026,3 +2026,7 @@ commit: d07d30813 (code) + this commit (records)
 - The author approved L2 for T064 in chat.
 - Paper 1 (Thai draft 5, English draft 3), Section 8: T062, T063 and T064 with the weak point, the reading error and what is not tested. Premises and results unchanged.
 - UET_THEORY.md not touched; its table of comparisons does not list T062 to T064 yet.
+
+## 2026-12-25 Paper 1: the explanation of premise 2 is longer
+- The author asked for more on premise 2 and confirmed the new Thai wording in chat ("ตรง ใส่เลย"); the English draft follows it. Claude Opus 5.6.
+- Nothing stands still, but not everything must burn to keep its form; an end is not the end of the energy; things that need no burn can be supply for others (coal). Premise, equation and results unchanged.

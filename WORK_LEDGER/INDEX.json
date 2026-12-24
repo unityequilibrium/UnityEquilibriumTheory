@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 118,
-    "entries": 1578,
+    "entries": 1579,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1319,
+      "research": 1320,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -605,8 +605,8 @@
     },
     {
       "path": "2026/2026-12-25.md",
-      "sha256": "92e44c255487acd22e01916536cc459ad651e004d9df2bcc5da036e71f08ca29",
-      "entries": 1
+      "sha256": "457b61bdd61488dc4fc5e38fcf9f5162619b2aaa9c5053338aee57eb39caac0e",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -32126,9 +32126,29 @@
       "source": "2026/2026-12-25.md",
       "anchor": "contracts-of-t062-t064-list-all-their-data-files-push-of-paper-1-branch",
       "start_line": 3,
-      "end_line": 11,
+      "end_line": 12,
       "title": "Contracts of T062-T064 list all their data files; push of paper 1 branch",
-      "entry_sha256": "b2024dec888563579e4022ffd9790b50f7c8416f33d717870b6285ead4014595",
+      "entry_sha256": "3bdd2ab2e5e8a290057ce4fef61c5df1e3b2c8eeb998458afc5b3e28a03ee300",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-25",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-25.md#paper-1-longer-explanation-of-premise-2-wording-confirmed-by-the-author",
+      "source": "2026/2026-12-25.md",
+      "anchor": "paper-1-longer-explanation-of-premise-2-wording-confirmed-by-the-author",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "Paper 1: longer explanation of premise 2, wording confirmed by the author",
+      "entry_sha256": "0fbbff60bf047baf7b6a5d53fb1e0b58a961890a508fdaa815a431ef51f4c963",
       "stream": "research",
       "areas": [
         "research-core"
