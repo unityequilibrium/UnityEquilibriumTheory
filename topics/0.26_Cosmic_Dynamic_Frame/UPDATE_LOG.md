@@ -257,3 +257,9 @@
 - A lone body holds the volume V = M/(2 rho_Lambda); energy F sent away loses F/(2 rho_Lambda c^2), 0.95 cubic km per joule, when the light passes the edge.
 - Summed: a''/a = H_Lambda^2 (1 - phi), phi the share of space held (0.23 today; 1 at z = 0.63). Burning turns a lasting hold into one that fades as 1/a. Light past the cosmic horizon adds area worth F/T.
 - Limits: needs a constant Lambda; lone bodies; sizes far too small to measure; all pieces known. The second law, the need to burn and the limits of ways are not given by the space equation.
+
+## 2026-12-24 R26: why usable energy falls (sandbox, L0, no claim)
+- F = T D(state in the region still within reach || thermal there); the region only shrinks, D cannot grow, so F only falls while energy stays the same. No separate second law is put in.
+- It is lost for good under the same three conditions that make a place unreachable in R24: expansion, a need to burn and so an end, or running away. Expansion for ever and an end of life give the same shape of region.
+- Chain of 240 springs: full reach keeps 100 %; short reach loses all and gets all back after the echo; an end of life or running away never gets it back; 494 random looks, no rise.
+- Not explained: the direction of time (put in), the high usable energy at the start, entropy proportional to area (Jacobson's input). All pieces known.

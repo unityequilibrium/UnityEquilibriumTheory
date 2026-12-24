@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1556,
+    "entries": 1557,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1297,
+      "research": 1298,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "e23f89531b305a0bca7764c7bcde8b46a051f35a326483350cacb215177ffe9b",
-      "entries": 4
+      "sha256": "97a7697550713b4744ca1194455518a82e0d06da9b88ce7859219457370f73bd",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -31681,9 +31681,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "r25-the-place-a-body-holds-the-space-equation-gives-the-energy-law-topic-026",
       "start_line": 33,
-      "end_line": 41,
+      "end_line": 42,
       "title": "R25: the place a body holds; the space equation gives the energy law (topic 0.26)",
-      "entry_sha256": "0b8cc6ceaa0244a8e3241d2ba30d46f43694219ddc8fd84eb6e9548a7bbe74e5",
+      "entry_sha256": "7f98dff8298f6a295717e34217ad918b8db180344f1f3b3745f088f63c75fa2e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#r26-why-usable-energy-falls-when-energy-does-not-topic-026",
+      "source": "2026/2026-12-24.md",
+      "anchor": "r26-why-usable-energy-falls-when-energy-does-not-topic-026",
+      "start_line": 43,
+      "end_line": 51,
+      "title": "R26: why usable energy falls when energy does not (topic 0.26)",
+      "entry_sha256": "e608da0aaf92b45d772279af4f73fcf476bd676832e059212015730b9a055ad2",
       "stream": "research",
       "areas": [
         "research-core"
