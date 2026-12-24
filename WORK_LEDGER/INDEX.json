@@ -605,7 +605,7 @@
     },
     {
       "path": "2026/2026-12-25.md",
-      "sha256": "54ae59678b015def9ac78bd183844fd7d1f942275c999f050e89cf4d9814c5d0",
+      "sha256": "92e44c255487acd22e01916536cc459ad651e004d9df2bcc5da036e71f08ca29",
       "entries": 1
     },
     {
@@ -32128,7 +32128,7 @@
       "start_line": 3,
       "end_line": 11,
       "title": "Contracts of T062-T064 list all their data files; push of paper 1 branch",
-      "entry_sha256": "285c4ee5e52afb47808477900be2e2836c17e5cf0e611c384a7564c34c8f172f",
+      "entry_sha256": "b2024dec888563579e4022ffd9790b50f7c8416f33d717870b6285ead4014595",
       "stream": "research",
       "areas": [
         "research-core"
