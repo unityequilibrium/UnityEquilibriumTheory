@@ -125,3 +125,6 @@
 - Corrects R21: a custom holds itself only if it is keep-or-not; a custom of degree wanders, in a time that grows only in proportion to the group.
 - Cases read, after the fact: the prototype kilogram, four centuries of drought records in China, Challenger, crowds of 200.
 - Next: unseen data; the sharp point is that going by one another more strongly does not slow the drift.
+
+## 2026-12-24 Note: people, norms and organisations parked by the author
+- Far deeper than these models; the author's own book on it is unfinished and must be read first. R18-R21 and the part of R23 on people stay as they are and are not built on. Physics first: R24 in topic 0.26.

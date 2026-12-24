@@ -245,3 +245,9 @@
 - Energy to stop: F = (g - 1) M + sqrt(mu^2 + (g v M)^2) - mu, with a partner mu that carries the motion on. Chemical stores hold 1/1500 or less of the need at 370 km/s.
 - Those inside cannot tell that the whole has moved; only a message from outside (the CMB dipole) tells.
 - Limits: no absolute place; curved space (Wisdom 2003) is debated; expansion and horizons not yet put in. All equations known.
+
+## 2026-12-24 R24: still returnable? energy left, place and picture from one law (sandbox, L0, no claim)
+- One law, D p/d tau = -k: what is sent out carries mass away, pushes, and is what others see. Turning still possible <= ln(M/M0).
+- Constant expansion: farthest place still reachable is q c/H alone, sqrt(q) c/H pushing on something huge, q = F/(F + 2 M0); light reaches c/H, the horizon. Home, seen at redshift z, is still within reach only if z < q (or sqrt q).
+- Burning alone does not make a place unreachable for good: that needs expansion, a needed burning p (then F^2/(2 M0 c p) at most) or too great a speed. Waiting loses the place too.
+- Limits: given spacetime only, not what bends it; near black holes not done; pieces known, the short forms not found in the papers read.

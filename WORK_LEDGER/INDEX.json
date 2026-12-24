@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1554,
+    "entries": 1555,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1295,
+      "research": 1296,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "dc145c45b6e2e827683d051c26ee0e3442ccdd2038b4255857e2c3a732dc0a1a",
-      "entries": 2
+      "sha256": "b40e52b52966da0777f2ebdb1f2c6855159b5a52333452109b2d2b7ecb1519f5",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -31641,9 +31641,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "r23-drifting-together-unseen-r19-r21-joined-to-r22-topic-014",
       "start_line": 13,
-      "end_line": 21,
+      "end_line": 22,
       "title": "R23: drifting together unseen; R19-R21 joined to R22 (topic 0.14)",
-      "entry_sha256": "377a340f07f2bfd6e489a701406e9efaf4e598b7f850d3c165caca9c7fbc9801",
+      "entry_sha256": "98ba0bd577a0c60f267dae397ee66c8e6688688dc00eaa42ef706ca48820e10e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#r24-still-returnable-energy-left-place-and-picture-from-one-law-topic-026",
+      "source": "2026/2026-12-24.md",
+      "anchor": "r24-still-returnable-energy-left-place-and-picture-from-one-law-topic-026",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "R24: still returnable? energy left, place and picture from one law (topic 0.26)",
+      "entry_sha256": "c28e728c20da7dc2a37fbc5884800f9b5dc63e20e65080042b43cf065cc71e25",
       "stream": "research",
       "areas": [
         "research-core"
