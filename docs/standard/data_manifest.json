@@ -864,6 +864,18 @@
       "license": "NESO Open Data Licence",
       "visibility": "PUBLIC",
       "note": "Fetched by the script of T063 after its approval and before its run. Claude Opus 5.6."
+    },
+    {
+      "data_id": "GB_CABLE_FREQUENCY_WIDE",
+      "description": "Frequency of Great Britain, 1.5 h before and after the 8 losses of T063 whose records showed no fall",
+      "source": "NESO System Frequency Data",
+      "doi_or_url": "https://api.neso.energy/api/3/action/package_show?id=system-frequency-data",
+      "retrieved": "2026-12-24",
+      "path": "docs/data/external/grid/gb_cables/t063_eight_wide.json",
+      "sha256": "8534de9e37d3b4a294ced75d335585912711a80a467efaa6e245399bdb0ef670",
+      "license": "NESO Open Data Licence",
+      "visibility": "PUBLIC",
+      "note": "Read after the run of T063 to find the cause of the 8 records; not used for any verdict. Claude Opus 5.6."
     }
   ]
 }

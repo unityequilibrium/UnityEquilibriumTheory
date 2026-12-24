@@ -2006,3 +2006,8 @@ commit: d07d30813 (code) + this commit (records)
 - One run on 48 losses: mean 0.49 of the law, scatter 0.94; one rate for all leads by 9.2 and the store does not matter by 7.6 (limit 4).
 - 8 records show no fall at all, 7 of them all the summer losses from April 2025 to April 2026: data or data handling, cause not settled. Verdict stands, no rerun.
 - After the run and chosen by the outcome, no evidence: the other 40 give 0.74 of the law, scatter 0.20. Premise 4 still has no passed comparison.
+
+## 2026-12-24 T063: cause of the 8 odd records
+- Six were read an hour off: the monthly tables of April to September 2025 start at local midnight (AI error in data handling). Two show no fall in three hours and were probably no sudden losses.
+- With the hour put right the fall meets the clock of the cable flow within about 30 s in 46 of 48 losses. Verdict stays FAILED; all 48 with the right hour would have been INCONCLUSIVE.
+- For a next card, on unused losses only: the record must fall at the moment the flow gives, a rule fixed before.

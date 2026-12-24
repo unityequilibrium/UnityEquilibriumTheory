@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1573,
+    "entries": 1574,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1314,
+      "research": 1315,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "bf8bf2c2094d9b2ca7432c150aaf69eaf319e836aa4666a4be55d4f222f8521b",
-      "entries": 21
+      "sha256": "6032d1452b6922e1016fde47854797cfafd4f0403f82d7b4e271fd34eb6b5a28",
+      "entries": 22
     },
     {
       "path": "2026-08-14.md",
@@ -32021,9 +32021,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "t063-run-failed-with-8-records-that-show-no-loss",
       "start_line": 203,
-      "end_line": 211,
+      "end_line": 212,
       "title": "T063 run: FAILED, with 8 records that show no loss",
-      "entry_sha256": "2f15b39f2d4b8c00f16eac43a0cbcdd2513bc80fdcaf14a4fe09a8ac2def27ae",
+      "entry_sha256": "c3b1ceecdbbd4b400694ef6ba4a1d12824752856327580c3aa55401c97433f43",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#t063-cause-of-the-8-records-without-a-fall",
+      "source": "2026/2026-12-24.md",
+      "anchor": "t063-cause-of-the-8-records-without-a-fall",
+      "start_line": 213,
+      "end_line": 221,
+      "title": "T063: cause of the 8 records without a fall",
+      "entry_sha256": "9be1a0ebf9946aad8e779f9c01cdabcdb9b24843e413aa8ab51c100efdcae7b6",
       "stream": "research",
       "areas": [
         "research-core"

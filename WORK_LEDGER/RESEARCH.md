@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1314. Counts describe records, not accomplishments.
+Indexed entries: 1315. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-24 | [T063: cause of the 8 records without a fall](2026/2026-12-24.md#t063-cause-of-the-8-records-without-a-fall) (L213) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [T063 run: FAILED, with 8 records that show no loss](2026/2026-12-24.md#t063-run-failed-with-8-records-that-show-no-loss) (L203) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [T063 drafted: does an island that loses a sea cable run down as the law says?](2026/2026-12-24.md#t063-drafted-does-an-island-that-loses-a-sea-cable-run-down-as-the-law-says) (L193) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [New source for limited paths: Great Britain and its sea cables](2026/2026-12-24.md#new-source-for-limited-paths-great-britain-and-its-sea-cables) (L183) | research-core | explicit_stream_and_area |

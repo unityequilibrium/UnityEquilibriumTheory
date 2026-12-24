@@ -190,7 +190,7 @@ Test criteria were committed and approved before each comparison. None of these 
 | T059 | Battery wear at 40, 10 and 5 % depth of use from the dearness of the place and one power of depth (LFP) | FAILED: misses by 0.71, 1.77 and 3.24 times; narrow use around half charge loses capacity sooner, and much of that loss is store that is stuck and comes back, not wear |
 | T060 | Capacity a battery loses in ten windows of use from the voltage difference between the ends of the window (LFP) | FAILED: misses by 1.10 points rms, a line that knows only the depth by 0.92 |
 | T061 | Gizzards of red knots shrinking on soft food and growing back on hard food, by one law of paths kept and used | FAILED: a straight change that stops fits better (score -5.3, limit -4) |
-| T063 | Frequency of Great Britain falling after the loss of a sea cable, 48 losses | FAILED: half the rate of the law on average, two rivals fit better; 8 records show no loss at all, cause not settled |
+| T063 | Frequency of Great Britain falling after the loss of a sea cable, 48 losses | FAILED: half the rate of the law on average, two rivals fit better; six records were read an hour off (our error), no rerun |
 | T017 | Yeast cell cycles (biology) | L2 PASS: doubling time from single-cell cycle times matches the counted one in all five conditions |
 | T019 | Eöt-Wash equivalence-principle data (gravity) | L2 PASS: bounds the portal to g_c ≤ 1.30×10⁻¹² eV for ranges 2 m to 10⁵ m |
 | Route B | Lunar laser ranging (gravity, AI proposal) | L2 PASS: bounds a coupling to free-energy destruction, time constant ≤ 1.46×10⁸ yr |
