@@ -266,3 +266,7 @@
 
 ## 2026-12-24 One page for the author: what goes is the place we cannot return to
 - R22, R24, R25 and R26 told as one story, with the equations, what would change in the six premises of paper 1, what is not firm and how to check it by hand. L0; the author decides what, if anything, enters the core. Doc/PHYSICS_BASE_ONE_PAGE_TH_2026-12-24.md.
+
+## 2026-12-24 The author read the one page: not right yet
+- Energy only changes; when a mass has decayed away its energy is still in the universe, and what comes later can still use it. Going up against gravity can draw on energy from elsewhere. The page speaks for one body only.
+- Words recorded in core/AUTHOR_PROPOSITION.md section 4; the page carries a notice; R24-R26 hold for one body with nothing coming in. To be rewritten with many bodies, earlier and later, once the author confirms the reading.
