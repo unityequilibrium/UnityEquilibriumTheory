@@ -1,0 +1,80 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_T064_OTHER_LOSSES",
+  "claim_id": "C_LOST_PATH_IN_PROPORTION",
+  "test_card_id": "T064",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "losses used",
+      "value": 27,
+      "uncertainty": "28 read, 1 left out by the clock, 1 of 29 without a known hour",
+      "unit": "events"
+    },
+    {
+      "name": "seen over law, geometric mean",
+      "value": 0.742,
+      "uncertainty": "PASS needs 0.55 to 1.15",
+      "unit": "ratio"
+    },
+    {
+      "name": "scatter of ln(seen/law)",
+      "value": 0.283,
+      "uncertainty": "limit 0.35",
+      "unit": "ln"
+    },
+    {
+      "name": "lead over: the store does not matter",
+      "value": 17.1,
+      "uncertainty": "PASS needs > 4",
+      "unit": "n ln(var ratio)"
+    },
+    {
+      "name": "lead over: the deficit does not matter",
+      "value": 17.7,
+      "uncertainty": "same",
+      "unit": "n ln(var ratio)"
+    },
+    {
+      "name": "lead over: one rate for all",
+      "value": 30.4,
+      "uncertainty": "same",
+      "unit": "n ln(var ratio)"
+    },
+    {
+      "name": "after the run: smallest lead when any one loss is left out",
+      "value": 10.9,
+      "uncertainty": "verdict PASS in all 27",
+      "unit": "n ln(var ratio)"
+    },
+    {
+      "name": "after the run: lead over \"the deficit does not matter\" without the three losses of Greenlink",
+      "value": 1.5,
+      "uncertainty": "below 4",
+      "unit": "n ln(var ratio)"
+    },
+    {
+      "name": "after the run: free exponent of the loss D",
+      "value": 1.05,
+      "uncertainty": "90 % range 0.49 to 1.76; law 1",
+      "unit": "1"
+    },
+    {
+      "name": "after the run: free exponent of the store 1/E",
+      "value": 0.97,
+      "uncertainty": "90 % range 0.66 to 1.23; law 1",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/03_lanes/persistence/t064_other_losses.py",
+    "commit": "081041940"
+  },
+  "artifacts": [
+    "docs/data/external/grid/gb_cables/t064_run_output.json",
+    "docs/data/external/grid/gb_cables/gb_cable_frequency_other.json"
+  ],
+  "date": "2026-12-24",
+  "note": "PASS under Test Card T064, one run after the author's approval (ec3c6db4e) and the data intake (081041940). In 27 of 28 records the frequency falls within 60 s of the moment the cable flow gives, and the first fall goes with the loss over the energy of the machines better than with either alone or with one rate for all. What the pass does not say: the size is not the law's, the seen fall is 0.74 of it; the band had been widened below after T063 had shown 0.72. That the store matters stands firmly (lead 14 or more whichever loss is left out). That the size of the loss matters rests on three losses of the small cable to Ireland; without them the losses are nearly all of 1000 MW and the card would have been INCONCLUSIVE. Two of those three fall slower than the law by a half or more (0.54 and 0.34 of it). The help that slows the fall (load, batteries) is not modelled; the years 2017-2019 give 0.82, 2025-2026 about 0.65, few losses each. Not blind: the results of T063 on the same grid were known. The rescue of the line of T063 (STANDARD 16.4), with new losses and no new term; the FAILED of T063 stands. The first losses are of December 2017, not 2018 as the card's domain says. The law is the field's swing equation, already compared with such losses (Wright et al. 2024): consistency of premise 4 and result 5 of paper 1 with a real system in the first second, not evidence over the field, and no test of the end of the run-down. L2 waits for the author. Not UET-distinct. Claude Opus 5.6."
+}

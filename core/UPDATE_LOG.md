@@ -2016,3 +2016,8 @@ commit: d07d30813 (code) + this commit (records)
 - 29 new sudden losses of cable flow (324 to 1100 MW), chosen from the full 5-minute flows; gaps of the recorder removed. Same law, no new term; the one rescue of this line.
 - New rules fixed before: hour of each table against a second record, and the fall must come at the moment the flow gives. The hour check finds the known shift of 2025 in the old records of T063.
 - Made-up worlds: passes 100 / 88 % if true, 92 / 65 % if it slows with the years as in T063, at most 0.2 % for the rivals. Waiting for the author.
+
+## 2026-12-24 T064 run: PASS (L1, L2 waits for the author)
+- 27 unused losses: on time, 0.74 of the law, scatter 0.28, leads 17.1, 17.7, 30.4 over the rivals. First comparison with data that premise 4 of paper 1 passes.
+- Firm: the stored energy matters. Weak: that the size of the loss matters rests on three losses of Greenlink; without them INCONCLUSIVE.
+- Consistency with the field's swing equation in the first second; the slower fall (load, batteries) is not modelled. T063 stays FAILED.

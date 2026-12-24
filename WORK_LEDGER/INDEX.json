@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1575,
+    "entries": 1576,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1316,
+      "research": 1317,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "9b4c985bd9d7e0bec4bb4841734ca9be1b7ccad05623d70cdc10a11d663e9959",
-      "entries": 23
+      "sha256": "d48eeb8bdc3424e7c8092b59c91788f70acc311691315c0ef24c49344bf8c2ad",
+      "entries": 24
     },
     {
       "path": "2026-08-14.md",
@@ -32061,9 +32061,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "t064-drafted-do-unused-cable-losses-fall-on-time-and-in-proportion",
       "start_line": 223,
-      "end_line": 231,
+      "end_line": 232,
       "title": "T064 drafted: do unused cable losses fall on time and in proportion?",
-      "entry_sha256": "9f356668e1ab5816b59509b0da3a829b1d413a5b6976fe8d33ab6ab1cbd2e766",
+      "entry_sha256": "9866a46cda4eea8df9718ca1db6cf5209838a77ad51d726f9dd9e230a5aaf09a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#t064-run-pass-on-unused-cable-losses",
+      "source": "2026/2026-12-24.md",
+      "anchor": "t064-run-pass-on-unused-cable-losses",
+      "start_line": 233,
+      "end_line": 241,
+      "title": "T064 run: PASS on unused cable losses",
+      "entry_sha256": "e649046f4e86b6db6cf79694be0f19a282d6837318c8d671eb49983f1537f798",
       "stream": "research",
       "areas": [
         "research-core"

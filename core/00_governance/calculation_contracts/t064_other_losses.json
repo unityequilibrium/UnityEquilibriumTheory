@@ -262,5 +262,5 @@
     "docs/data/external/grid/gb_cables/gb_cable_losses_other.json"
   ],
   "claim_boundary": "Methodological coverage of the T064 comparison only. The evidence level is set in docs/standard.",
-  "next_action": "Wait for the author's approval of T064; then fetch the frequency, register it and run once."
+  "next_action": "None: run once on 2026-12-24, PASS (R_T064_OTHER_LOSSES)."
 }
