@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1298. Counts describe records, not accomplishments.
+Indexed entries: 1299. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-24 | [One page for the author on the physics base (topic 0.26)](2026/2026-12-24.md#one-page-for-the-author-on-the-physics-base-topic-026) (L53) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [R26: why usable energy falls when energy does not (topic 0.26)](2026/2026-12-24.md#r26-why-usable-energy-falls-when-energy-does-not-topic-026) (L43) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [R25: the place a body holds; the space equation gives the energy law (topic 0.26)](2026/2026-12-24.md#r25-the-place-a-body-holds-the-space-equation-gives-the-energy-law-topic-026) (L33) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [R24: still returnable? energy left, place and picture from one law (topic 0.26)](2026/2026-12-24.md#r24-still-returnable-energy-left-place-and-picture-from-one-law-topic-026) (L23) | research-core | explicit_stream_and_area |

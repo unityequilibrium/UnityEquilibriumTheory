@@ -263,3 +263,6 @@
 - It is lost for good under the same three conditions that make a place unreachable in R24: expansion, a need to burn and so an end, or running away. Expansion for ever and an end of life give the same shape of region.
 - Chain of 240 springs: full reach keeps 100 %; short reach loses all and gets all back after the echo; an end of life or running away never gets it back; 494 random looks, no rise.
 - Not explained: the direction of time (put in), the high usable energy at the start, entropy proportional to area (Jacobson's input). All pieces known.
+
+## 2026-12-24 One page for the author: what goes is the place we cannot return to
+- R22, R24, R25 and R26 told as one story, with the equations, what would change in the six premises of paper 1, what is not firm and how to check it by hand. L0; the author decides what, if anything, enters the core. Doc/PHYSICS_BASE_ONE_PAGE_TH_2026-12-24.md.

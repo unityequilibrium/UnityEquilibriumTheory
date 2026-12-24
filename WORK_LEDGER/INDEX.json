@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1557,
+    "entries": 1558,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1298,
+      "research": 1299,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "97a7697550713b4744ca1194455518a82e0d06da9b88ce7859219457370f73bd",
-      "entries": 5
+      "sha256": "9536c12404aaa46a8929d4ec01b08e661dd44b47d97c631ea2dda2aed3f64346",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -31701,9 +31701,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "r26-why-usable-energy-falls-when-energy-does-not-topic-026",
       "start_line": 43,
-      "end_line": 51,
+      "end_line": 52,
       "title": "R26: why usable energy falls when energy does not (topic 0.26)",
-      "entry_sha256": "e608da0aaf92b45d772279af4f73fcf476bd676832e059212015730b9a055ad2",
+      "entry_sha256": "44d8365977d14cf2beda987784fc0fcd7beb135e5116a86cef5edd067d3a786e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#one-page-for-the-author-on-the-physics-base-topic-026",
+      "source": "2026/2026-12-24.md",
+      "anchor": "one-page-for-the-author-on-the-physics-base-topic-026",
+      "start_line": 53,
+      "end_line": 61,
+      "title": "One page for the author on the physics base (topic 0.26)",
+      "entry_sha256": "afed62b3e38759b787e1db163fd678c4da3588afde7c78d137d9efbbefdf1266",
       "stream": "research",
       "areas": [
         "research-core"
