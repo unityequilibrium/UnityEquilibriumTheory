@@ -115,3 +115,6 @@
 - Three layers joined: one large outbreak lifts people over the divide, then calm without trouble being seen; with too many untaught newcomers the swings return.
 - Cases read, chosen after the fact: 600 years of local custom that vanishes in fast-growing towns; a 25 % minority overturns, 21 % does not.
 - Next: test on data not yet seen, the sharp point being collapse while a majority still keeps the custom.
+
+## 2026-12-24 Note on R19-R21
+- The author: thinking in systems alone drops the physics and what can be observed. R19-R21 hold rates and signs, not where energy goes or who receives what; they stay sketches (L0) and are not to enter the theory before they are joined to R22 (topic 0.26).

@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 116,
-    "entries": 1552,
+    "sources": 117,
+    "entries": 1553,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1293,
+      "research": 1294,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -597,6 +597,11 @@
       "path": "2026/2026-12-23.md",
       "sha256": "f0d874d739b2d2d23b30aa6c276f84d26ca55d3cbe07c59de6665172e2d5bc65",
       "entries": 24
+    },
+    {
+      "path": "2026/2026-12-24.md",
+      "sha256": "97bc212e799393b00b829ffa87bfd7ea140749673280e2ecd82799e1d96e999e",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -31609,6 +31614,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#r22-the-place-we-cannot-return-to-topic-026",
+      "source": "2026/2026-12-24.md",
+      "anchor": "r22-the-place-we-cannot-return-to-topic-026",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "R22: the place we cannot return to (topic 0.26)",
+      "entry_sha256": "d54f8d2d682a3b45dbc47c6f18f9248140ffc52f83ad523074b1a810ab3582e0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
       "legacy_root_path": false
     },
     {

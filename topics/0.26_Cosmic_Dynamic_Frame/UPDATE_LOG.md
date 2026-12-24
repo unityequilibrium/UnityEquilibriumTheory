@@ -238,3 +238,10 @@
 - Evidence R_T050_MU_DRIFT (PASS: methanol 3-line +0.13 sigma, clocks +1.56 sigma).
 - Limits kept on the record: primary value chosen after reading; 12 GHz value -5.2 sigma; clock close to 2 sigma.
 - Not UET-distinct: g_c = 0 (author's reading) and the field also pass. Counts 187 (L0 1, L1 150, L2 29).
+
+## 2026-12-24 R22: the place we cannot return to (sandbox, L0, no claim)
+- Author: energy does not vanish into information; what goes is the real position in the universe, to which the Earth would have to come back too. Recorded in core/AUTHOR_PROPOSITION.md section 4.
+- Leaving is free, returning is not: a system cannot shift itself from within. That is the law from which Einstein got E = mc^2 in 1906; the author reads its other side.
+- Energy to stop: F = (g - 1) M + sqrt(mu^2 + (g v M)^2) - mu, with a partner mu that carries the motion on. Chemical stores hold 1/1500 or less of the need at 370 km/s.
+- Those inside cannot tell that the whole has moved; only a message from outside (the CMB dipole) tells.
+- Limits: no absolute place; curved space (Wisdom 2003) is debated; expansion and horizons not yet put in. All equations known.
