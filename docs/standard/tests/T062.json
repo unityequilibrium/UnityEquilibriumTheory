@@ -1,7 +1,7 @@
 {
   "schema": "uet-test-card-v2",
   "test_id": "T062",
-  "status": "DRAFT",
+  "status": "APPROVED",
   "claim_id": "C_CUT_OFF_PART_RUNS_DOWN",
   "theory_card": {
     "card_id": "UET_PARENT",
@@ -35,5 +35,10 @@
   "pass_criterion": "PASS if rms(m) <= 0.35, every |m| <= 0.69, and rms(m) is below the rms of both judged rivals after their fit.",
   "fail_criterion": "FAILED if rms(m) > 0.69. INCONCLUSIVE otherwise, or if fewer than 4 events can be read, if the energies of the four differ by less than a factor 2, or if an inertia was worked out from the frequency.",
   "drafted_by": "claude",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-24",
+    "role": "AUTHOR"
+  },
   "note": "Drafted by Claude Opus 5.6 (2026-12-24). Brief: core/03_lanes/persistence/PROPOSAL_T062_CUT_OFF_REGION_2026-12-24.md. A check of consistency: the law is the field's swing equation. Known before: 2016 had much less inertia and fell much faster, about 900 MW were lost, and from unchecked memory about 3000 MW s and 6 Hz/s; nothing of the three older events. Made-up worlds (scatter 20 / 30 %): passes 93 / 69 % if the law is true, 0.4 / 2.4 % if the store does not matter, 0.9 / 2.0 % if all fall alike, 71 / 47 % if only the deficit does not matter, which the card cannot tell."
 }
