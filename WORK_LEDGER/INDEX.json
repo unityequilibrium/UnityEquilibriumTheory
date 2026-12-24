@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1565,
+    "entries": 1566,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1306,
+      "research": 1307,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "9af0e19969e3b5cd8592549ff2699999f253fd5831cfd68b3b62a1ddbd3e5892",
-      "entries": 13
+      "sha256": "75f47bda7670290495ef8fd2db681d5eda8dcab0f642aca7cc55850e1de7799e",
+      "entries": 14
     },
     {
       "path": "2026-08-14.md",
@@ -31861,9 +31861,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "uet_theory-draft-21",
       "start_line": 123,
-      "end_line": 131,
+      "end_line": 132,
       "title": "UET_THEORY draft 21",
-      "entry_sha256": "1f467834665c6c0bf58e9c4d7ab258edabfe048cbf3e8c031621da1327732abb",
+      "entry_sha256": "e3bd6ee8a0c6e01834ea7b30389fbf950ab2cb0195b43c61b073cbfb854b5fb5",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#r29-the-catching-law-and-real-data-topic-026",
+      "source": "2026/2026-12-24.md",
+      "anchor": "r29-the-catching-law-and-real-data-topic-026",
+      "start_line": 133,
+      "end_line": 141,
+      "title": "R29: the catching law and real data (topic 0.26)",
+      "entry_sha256": "52cad612395183482b33caeee7d57b387805e856c11d484e2850cfea524e8872",
       "stream": "research",
       "areas": [
         "research-core"

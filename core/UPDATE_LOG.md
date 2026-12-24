@@ -1977,3 +1977,7 @@ commit: d07d30813 (code) + this commit (records)
 ## 2026-12-24 UET_THEORY draft 21: c and P tied together for things without life
 - Author: "ใส่เลย". One line under the main equation (3), from C_CATCH_BY_MATCHING; the line on what the equation does not say, and open point 1, brought in step with it.
 - Marked as not yet set against real data. Headings and main equation unchanged. Paper 1 still follows draft 19.
+
+## 2026-12-24 CM1 and real data: no card (page R29, topic 0.26)
+- Gulfs cannot judge it; the field has already tested the formula in light and sound. The line in UET_THEORY says so now. Level of C_CATCH_BY_MATCHING unchanged.
+- Open: whether anything moves things without life toward the match.

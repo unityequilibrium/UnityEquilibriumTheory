@@ -289,3 +289,8 @@
 ## 2026-12-24 R28: how much the later one catches (C_CATCH_BY_MATCHING, L1)
 - The gap named in R27: for things without life the opening k and the burning g fix the share caught, 4kg/(k+o+g)^2 in step; the best burning is as fast as the opening, faster for rougher arrivals.
 - An empty thing cannot take what comes in step but takes heat best. A line for the theory text is proposed on the page, not applied.
+
+## 2026-12-24 R29: the catching law and real data (no card, no data opened)
+- Gulfs fail the screen: opening and friction of Hudson Strait come from size and a numerical model, the arriving energy is not separable, and near the match the share hardly depends on the inputs (30 % in the ratio, about 3 % in the share).
+- The field has tested the share in light (26 dB at the match, Cai and others 2000) and sound (Romero-Garcia and others 2016). Credit to the formula, not to UET; level unchanged.
+- Open and ours: do things without life sit near the match? The theory does not say yet.
