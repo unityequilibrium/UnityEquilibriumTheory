@@ -270,3 +270,8 @@
 ## 2026-12-24 The author read the one page: not right yet
 - Energy only changes; when a mass has decayed away its energy is still in the universe, and what comes later can still use it. Going up against gravity can draw on energy from elsewhere. The page speaks for one body only.
 - Words recorded in core/AUTHOR_PROPOSITION.md section 4; the page carries a notice; R24-R26 hold for one body with nothing coming in. To be rewritten with many bodies, earlier and later, once the author confirms the reading.
+
+## 2026-12-24 The one page, draft 2: energy is passed on (sandbox, L0, no claim)
+- The author confirmed the reading ("ใช่ เขียนใหม่"). Usable is said of energy and of who would use it: light the Earth sends out is 0 % usable on the Earth and 98.6 % usable in cold space (Petela's share).
+- Used by all in turn + T_c x disorder = usable at the start; the place a body holds passes on with the energy; rising against gravity draws on energy from elsewhere, and the height serves those who come later.
+- R24-R26 carry a note that they speak for one body. All pieces known; sandbox/return_to_place/passed_on.py.

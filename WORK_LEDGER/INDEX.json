@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1559,
+    "entries": 1560,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1300,
+      "research": 1301,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "235db58f3f1f6eb3fbc3638b08c6e9ed5912c3db9d66e166c6a9caf14bcd0269",
-      "entries": 7
+      "sha256": "e0b515b7b74d6253c0c1735844349c1a7472b7297fc03062f5ce5de94287f0ec",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -31741,9 +31741,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "the-authors-correction-of-the-one-page-topic-026",
       "start_line": 63,
-      "end_line": 71,
+      "end_line": 72,
       "title": "The author's correction of the one page (topic 0.26)",
-      "entry_sha256": "79aa6c4e040806489263f63dbe992c9af27bf729c9ba29211d352ab63d172e83",
+      "entry_sha256": "05c15859c0afeae889756cfcb1ed8bb9cd1dc5be423ca027a15689adef3ddddb",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#the-one-page-rewritten-energy-is-passed-on-topic-026",
+      "source": "2026/2026-12-24.md",
+      "anchor": "the-one-page-rewritten-energy-is-passed-on-topic-026",
+      "start_line": 73,
+      "end_line": 81,
+      "title": "The one page rewritten: energy is passed on (topic 0.26)",
+      "entry_sha256": "02267fe585f470e109b73b14cf2882604b5b7121f0983a652f0a399f5be20dc9",
       "stream": "research",
       "areas": [
         "research-core"
