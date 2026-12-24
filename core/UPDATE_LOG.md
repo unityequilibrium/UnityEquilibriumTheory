@@ -1950,3 +1950,9 @@ commit: d07d30813 (code) + this commit (records)
 - Shared information between a thing and the layer that holds it, times T, is the boundary store of C_PAIR_STORE.
 - 10 tests, 14 of 14 deliberate errors caught. Known mathematics (Adler, Kuramoto). Theory text not changed.
 - Next: unseen data; page R17.
+
+## 2026-12-24 RT1, HP1, PO1: energy, place and seeing in core code (L1)
+- C_ENERGY_PASSED_ON, C_PLACE_PASSES_WITH_ENERGY, C_STILL_RETURNABLE, from the page of topic 0.26 the author accepted ("ตรงแล้ว ทำต่อ").
+- New: users in a row that burn what they gain share room for disorder, not energy; their uses add up to ln(T0/Tc) at most, 7.7 for sunlight. This corrects draft 2 of the page.
+- Einstein's equation gives the law of what is sent out; R of the main equation gets its origin, the waste of those before.
+- 24 tests, 32 of 32 deliberate errors caught. Known physics put together; not UET-distinct. Theory text not changed; five additions proposed in topic 0.26 Doc/PROPOSAL_THEORY_DRAFT20_2026-12-24.md.

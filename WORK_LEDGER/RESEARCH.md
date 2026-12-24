@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1301. Counts describe records, not accomplishments.
+Indexed entries: 1302. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-24 | [RT1, HP1, PO1: the physics base in core code, three claims at L1](2026/2026-12-24.md#rt1-hp1-po1-the-physics-base-in-core-code-three-claims-at-l1) (L83) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [The one page rewritten: energy is passed on (topic 0.26)](2026/2026-12-24.md#the-one-page-rewritten-energy-is-passed-on-topic-026) (L73) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [The author's correction of the one page (topic 0.26)](2026/2026-12-24.md#the-authors-correction-of-the-one-page-topic-026) (L63) | research-core | explicit_stream_and_area |
 | 2026-12-24 | [One page for the author on the physics base (topic 0.26)](2026/2026-12-24.md#one-page-for-the-author-on-the-physics-base-topic-026) (L53) | research-core | explicit_stream_and_area |

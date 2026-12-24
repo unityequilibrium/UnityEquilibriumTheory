@@ -12,7 +12,8 @@ Physics in words
     A body holds place by its energy (held_place.py), so when another takes the energy up, the place goes with it.
 
     usable share of light of temperature T among surroundings T_c :  1 - (4/3) x + (1/3) x^4,  x = T_c/T  (Petela 1964)
-    used by all, one after another, + T_c x disorder made = usable at the start
+    used by all, one after another, + T_c x disorder made = usable at the start      (only if users KEEP the work they gain;
+        users that burn it hand it on as heat and it is used again: core/03_lanes/persistence/uet_passed_on.py, result 4)
     place: A loses E/(2 rho_L c^2), B gains the same when it takes E up; light on the way holds for itself, and fades
 
 Run: python sandbox/return_to_place/passed_on.py   (a few seconds)

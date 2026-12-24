@@ -2024,6 +2024,33 @@
       "note": "Test Card T061 FAILED (2026-12-23): a straight change that stops describes seven phases better (score -5.3, limit -4); the sign of p is not determined. Loss in proportion to size does not describe this organ. C_KEPT_PATHS as formal mathematics is not hit. Mapping AI_FROM_FIELD, confirmed with the approval. Not UET-distinct."
     },
     {
+      "claim_id": "C_ENERGY_PASSED_ON",
+      "statement": "What is over for one body is a source for those who come later. Usable belongs to the energy and to the one who would use it: of light of temperature T the share 1 - (4/3)x + x^4/3, x = Tc/T, is usable among surroundings Tc, so the light the Earth sends out is 0 % usable on the Earth and 98.6 % at 2.725 K. For users in a row that burn what they gain and hand it on as heat at their own temperature T_i, the source R of the main equation is the waste of the one before, arriving later; no energy is lost, a later user goes on after an earlier one has ended, and what they share is room for disorder, sum of burnt/T_i <= R(1/Tc - 1/T0), not energy. Their uses can therefore add up to more than the energy: n(1 - (Tc/T0)^(1/n)) at best, up to ln(T0/Tc), 7.7 for sunlight handed down to 2.725 K, while a single user gets less than 1. For one body usable energy falls only as its reach shrinks, F = T D(state in reach || thermal in reach), and comes back if its reach stays and the energy is sent back.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_PO1_PASSED_ON"
+      ],
+      "note": "Author, 2026-12-24: energy only changes; when a mass is gone its energy is still in the universe and later ones can use it. Topic 0.26, the one page and R26. Petela, Carnot and monotone relative entropy are known; joining them to the main equation as a row of users is AI. The direction of time is put in; most light meets nobody. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_PLACE_PASSES_WITH_ENERGY",
+      "statement": "In space with a constant dark energy density rho_L a lone body of energy M holds the volume V = M/(2 rho_L), inside which a thing let go at rest comes to it and outside which it is carried off: every joule holds the same volume, 0.95 cubic km. When the body sends energy E away it loses E/(2 rho_L); the light on its way holds 2E/(2 rho_L a) as space grows a times, and whoever takes it up gains E/(2 rho_L a), so the place changes hands if taken up soon and fades if not. Summed over everything, phi = (rho_m + 2 rho_r)/(2 rho_L) is the share of space held and a''/a = H^2(1 - phi). Energy lost through the cosmic horizon raises its area by E/T of entropy.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_HP1_HELD_PLACE"
+      ],
+      "note": "Topic 0.26, page R25. The author (2026-12-24): what goes, for the body, is place. Zero-gravity radius, turnaround bound, Friedmann equation and horizon heat are known; reading them as place that is passed on is AI. Lone bodies, things at rest; too small to measure. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_STILL_RETURNABLE",
+      "statement": "A body that nothing feeds, of rest energy M with F = M - M0 left to burn, can gather at most the rapidity ln(M/M0); this follows from Einstein's equation, which for a radiating, accelerating body with Lambda demands light carrying off energy -dm/du and momentum m alpha. From rest in space expanding at a constant rate H the farthest place it can still reach is q c/H with q = F/(F + 2 M0) alone, sqrt(q) c/H pushing on something far heavier, between for any partner, and burning at once is best. Home is seen at a redshift z equal to its distance in c/H, so the body can still return if and only if z < q (or sqrt(q)); up to z = 1 it can still send word; beyond it only sees old light. Waiting without burning also loses home, after ln(q/z)/H.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_RT1_STILL_RETURNABLE"
+      ],
+      "note": "Topic 0.26, pages R22 and R24. The author (2026-12-24): the region we cannot return to is the real place in the universe and is tied to what can be observed. Speaks for one body with nothing coming in; energy from others widens the reach, up to the horizon. Constant expansion is the late limit of our universe. Rocket and horizon physics are known; the short forms were not found in what was read. Not UET-distinct."
+    },
+    {
       "claim_id": "C_NEAR_LAYERS",
       "statement": "A thing that goes round at its own rate and is pulled by a layer of nearly the same rate with a weak sine pull of size K is held if and only if the difference of rates d is at most K, with the steady lead arcsin(d/K); otherwise it slips at the mean rate sqrt(d^2 - K^2), so a layer that does not hold it leaves only about K^2/(2 d). Pulls of one rate add as arrows: near agreement each phase counts with its share of the pull, and equal pulls half a turn apart hold nothing. Two that pull each other join if and only if |w1 - w2| <= k1 + k2 and then go at (k2 w1 + k1 w2)/(k1 + k2), a rate of neither; n small ones carry a large one once n k exceeds K; a tightly joined pair answers a third as one thing. Under noise D the shared information between a held thing and its layer is (K/D) r - ln I0(K/D) with r = I1/I0, the store of that boundary per T.",
       "level": "L1_CONSISTENT",

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1560,
+    "entries": 1561,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1301,
+      "research": 1302,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "e0b515b7b74d6253c0c1735844349c1a7472b7297fc03062f5ce5de94287f0ec",
-      "entries": 8
+      "sha256": "352b375b2b16bbc619aa54423a51c8aff2c982dda77107d025a1ba95a1ad938e",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -31761,9 +31761,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "the-one-page-rewritten-energy-is-passed-on-topic-026",
       "start_line": 73,
-      "end_line": 81,
+      "end_line": 82,
       "title": "The one page rewritten: energy is passed on (topic 0.26)",
-      "entry_sha256": "02267fe585f470e109b73b14cf2882604b5b7121f0983a652f0a399f5be20dc9",
+      "entry_sha256": "901ce1681095808bd04c54304160f73ee290bafe5f9a9a6ab41780b88670e830",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#rt1-hp1-po1-the-physics-base-in-core-code-three-claims-at-l1",
+      "source": "2026/2026-12-24.md",
+      "anchor": "rt1-hp1-po1-the-physics-base-in-core-code-three-claims-at-l1",
+      "start_line": 83,
+      "end_line": 91,
+      "title": "RT1, HP1, PO1: the physics base in core code, three claims at L1",
+      "entry_sha256": "a08348da8449b595b3762d8dc0bba7b72615b006c5842e5aa1b77f721ec86071",
       "stream": "research",
       "areas": [
         "research-core"

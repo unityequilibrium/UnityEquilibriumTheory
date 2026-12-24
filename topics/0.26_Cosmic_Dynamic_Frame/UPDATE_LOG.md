@@ -275,3 +275,8 @@
 - The author confirmed the reading ("ใช่ เขียนใหม่"). Usable is said of energy and of who would use it: light the Earth sends out is 0 % usable on the Earth and 98.6 % usable in cold space (Petela's share).
 - Used by all in turn + T_c x disorder = usable at the start; the place a body holds passes on with the energy; rising against gravity draws on energy from elsewhere, and the height serves those who come later.
 - R24-R26 carry a note that they speak for one body. All pieces known; sandbox/return_to_place/passed_on.py.
+
+## 2026-12-24 The one page, draft 3, and three L1 claims
+- The author accepted draft 2 ("ตรงแล้ว ทำต่อ"). Its relations are in core code with physics tests: C_ENERGY_PASSED_ON, C_PLACE_PASSES_WITH_ENERGY, C_STILL_RETURNABLE.
+- One statement of draft 2 was wrong (AI): together all get no more than was usable at the start. Users that burn what they gain hand it on as heat, so the same energy is used again: 1.95 J for a joule of sunlight used on the Earth and then in cold space.
+- Draft 20 of the theory text proposed, not applied: Doc/PROPOSAL_THEORY_DRAFT20_2026-12-24.md.

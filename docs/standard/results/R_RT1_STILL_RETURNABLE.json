@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_RT1_STILL_RETURNABLE",
+  "claim_id": "C_STILL_RETURNABLE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "light demanded by Einstein's equation for a radiating, accelerating body with Lambda",
+      "value": "energy -dm/du, momentum m alpha",
+      "uncertainty": "symbolic",
+      "unit": "1"
+    },
+    {
+      "name": "rapidity gathered against ln(M/M0), 300 random ways of sending out",
+      "value": "never more; equal when all is light and one way (1e-10)",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "farthest reach by falling freely against q and sqrt(q), F/M0 from 1e-3 to 1e3",
+      "value": "agree within 1e-8",
+      "uncertainty": "",
+      "unit": "c/H"
+    },
+    {
+      "name": "reach with 200 partners of any size",
+      "value": "always between q and sqrt(q)",
+      "uncertainty": "",
+      "unit": "c/H"
+    },
+    {
+      "name": "12 other ways of spreading the burning",
+      "value": "all fall short of burning at once",
+      "uncertainty": "",
+      "unit": "c/H"
+    },
+    {
+      "name": "redshift of home against its distance now, by following the light back",
+      "value": "equal within 1e-9",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "10 of 10",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_still_returnable.py",
+    "commit": "5322ae734"
+  },
+  "artifacts": [],
+  "date": "2026-12-24",
+  "note": "Lone body, nothing coming in, from rest, constant expansion. Pieces known (Ackeret; Henriques and Natario 2011; Podolsky 2008; Heyl 2005; Ord 2021); the short forms were not found in what was read. Author 2026-12-24: speaks for that body only; energy from others widens the reach. Not UET-distinct. Claude Opus 5.6."
+}
