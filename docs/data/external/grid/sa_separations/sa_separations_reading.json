@@ -1,0 +1,13 @@
+{
+  "source": "AEMO 2017, Black System South Australia 28 September 2016, final report; table of separations on printed page 55; plots Figures 6, 12, 64, 66, 68",
+  "pdf_sha256": "722bd04073ad3a0aa47c13a598e2adb0d54040b4a19081e8726d688af85dda71",
+  "how": "Pixels of the plots (images, not vectors); axes from two gridlines each; middle of the Para line every 0.1 s from the opening printed on the plot; stopped at 0.5 s, below 48.8 Hz, or where the line leaves the plot. Nothing below the edge of a plot was guessed.",
+  "read_by": "Claude Opus 5.6, 2026-12-24, after the approval of T062 and before its run",
+  "inertia": "2016: combined inertia of the thermal units on line (printed page 25). Older three: printed to the unit, method not stated in the report; nothing says that they come from the frequency.",
+  "events": [
+    {"id": "1999-12-02", "opening": "13:11:38.74", "inertia_mws": 10693, "peak_flow_mw": 950, "t_s": [], "para_hz": [], "plot_floor_hz": 49.75, "remark": "Para leaves the plot 0.05 s before the opening."},
+    {"id": "2004-03-08", "opening": "11:28:57.22", "inertia_mws": 7617, "peak_flow_mw": 825, "t_s": [0.0, 0.1, 0.2], "para_hz": [49.46, 49.26, 49.03], "plot_floor_hz": 49.0, "remark": "The first reading lies on the rebound of a jump in the recording at the opening."},
+    {"id": "2005-03-14", "opening": "06:39:32.08", "inertia_mws": 11127, "peak_flow_mw": 900, "t_s": [0.1], "para_hz": [49.51], "plot_floor_hz": 49.5, "remark": "Para is below the plot at the opening and from 0.12 s on."},
+    {"id": "2016-09-28", "opening": "16:18:15.80", "inertia_mws": 3000, "peak_flow_mw": 890, "t_s": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5], "para_hz": [49.43, 46.83, 48.98, 48.10, 47.28, 46.68], "plot_floor_hz": 46.0, "remark": "Figure 6, Para - Tungkillo. A jump in the recording takes the second reading below 48.8 Hz, so the rule leaves two. The second Para line (PGW) reads 49.40, 47.53, 49.04, 48.05, 47.24, 46.75 and gives the same. Figure 6 marks the opening at 15.84, Figure 12 and the text at 15.8. The report doubts that these readings are the true frequency of the grid just after the opening."}
+  ]
+}

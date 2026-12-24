@@ -828,6 +828,18 @@
       "license": "Record: ours; report under AEMO copyright, not redistributed",
       "visibility": "PUBLIC",
       "note": "Created for the draft of T062. No digit of the table or the plots seen. Prepared by Claude Opus 5.6."
+    },
+    {
+      "data_id": "AEMO_SA_SEPARATIONS_READING",
+      "description": "Four separations of South Australia: energy of the machines, peak flow on the link, and frequency at Para after the opening, as far as the plots show it",
+      "source": "AEMO, Black System South Australia 28 September 2016, final report (2017)",
+      "doi_or_url": "https://www.aemo.com.au/-/media/files/electricity/nem/market_notices_and_events/power_system_incident_reports/2017/integrated-final-report-sa-black-system-28-september-2016.pdf",
+      "retrieved": "2026-12-24",
+      "path": "docs/data/external/grid/sa_separations/sa_separations_reading.json",
+      "sha256": "34db54eddc7b29fb72751c32aeac5caec33fb4e10a87dd6656bf21639963b8ad",
+      "license": "Numbers read by us; report under AEMO copyright, not redistributed",
+      "visibility": "PUBLIC",
+      "note": "Read by Claude Opus 5.6 after the approval of T062 and before its run."
     }
   ]
 }
