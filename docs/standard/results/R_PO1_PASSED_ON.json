@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_PO1_PASSED_ON",
+  "claim_id": "C_ENERGY_PASSED_ON",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "usable share of radiation counted photon by photon against the closed form",
+      "value": "agree within 1e-6",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "light sent out by the Earth (255 K), usable among surroundings of 2.725 K",
+      "value": 0.9858,
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "energy and disorder in 12 random rows, users ending on the way",
+      "value": "both add up within 1e-9",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "steady burning of three users in the running model against the closed form",
+      "value": "agree within 1e-6",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "uses of one unit of energy from 5772 K to 2.725 K: one user, two, very many",
+      "value": "0.9995, 1.957, 7.66",
+      "uncertainty": "best equal steps",
+      "unit": "1"
+    },
+    {
+      "name": "later user after the first has ended",
+      "value": "goes on at full rate for the time the energy is on its way",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "usable energy in a shrinking reach, 15 random pulses",
+      "value": "never rises (1e-7); comes back whole if the walls send it back and the reach stays",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "13 of 13",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_passed_on.py",
+    "commit": "5322ae734"
+  },
+  "artifacts": [],
+  "date": "2026-12-24",
+  "note": "Users in a row at fixed warmth. Known: Hewitt, McKenzie and Weiss 1975 (limit and logarithm), Petela, Carnot, monotone relative entropy (used so by Wall 2011). Corrects draft 2 of the one page: the uses can add up to more than the energy when users burn what they gain; what they share is room for disorder. What sets c, P and the number of users is not given. Not UET-distinct. Claude Opus 5.6."
+}

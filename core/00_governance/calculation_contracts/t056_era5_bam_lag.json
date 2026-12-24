@@ -1,0 +1,269 @@
+{
+  "schema_version": "uet-calculation-contract-v1",
+  "contract_id": "t056_era5_bam_lag",
+  "profile": "PHYSICAL_COMPARISON",
+  "review": {
+    "status": "INCOMPLETE",
+    "reviewer": "agent:claude-t056",
+    "rationale": "Methodological contract for Test Card T056 (SW8 lag). The evidence decision lives in docs/standard. Prediction from the SW8 module with the registered BAM constants; comparison as described in the card.",
+    "coverage_evidence": [
+      "core/03_lanes/persistence/uet_damping_split_lag.py",
+      "core/05_tests/physics/test_t056_lag_method.py"
+    ]
+  },
+  "question": "Does the ERA5 BAM lag from the 850 hPa gradient index to the 850 hPa eddy heat-flux index lie in the store-law range or the field-placement range?",
+  "output": {
+    "quantity": "lag from the gradient peak to the eddy heat-flux peak and the PASS/FAIL/INCONCLUSIVE verdict",
+    "unit": "day",
+    "domain": "Southern Hemisphere baroclinic annular mode",
+    "accuracy": "Reading or bootstrap uncertainty as fixed in the card (at most 1 day for a verdict).",
+    "claim_intent": "DIAGNOSTIC"
+  },
+  "model": {
+    "formula_ids": [
+      "DAMPING_SPLIT_LAG"
+    ],
+    "assumptions": "Linearised two-store pair (RC4, Thompson-Barnes eqs. as in Moon et al. 2021); weather noise on the heat flux; store law: radiation alone restores the gradient (tau_b 40 d).",
+    "approximation": "Linear, stationary Ornstein-Uhlenbeck pair.",
+    "initial_boundary": "Stationary statistics.",
+    "drive_environment": "Weather noise only.",
+    "parameters": "No free parameter; alpha mu and r from BAM_OSCILLATOR_CONSTANTS, tau_b from Held-Suarez."
+  },
+  "data_policy": {
+    "uses_observations": true,
+    "calibration_ids": [
+      "BAM_OSCILLATOR_CONSTANTS"
+    ],
+    "comparison_ids": [
+      "ERA5_BAM_850_REQUEST"
+    ],
+    "independent_validation": false,
+    "holdout_policy": "No holdout. Comparison values unseen when T056 was drafted; CONSTRAINT card."
+  },
+  "observation": {
+    "system_partition": {
+      "role_mode": "RELATIONAL",
+      "accounting_component_id": "system_state",
+      "boundary": "Southern Hemisphere troposphere at 850 hPa: zonal-mean temperature gradient and eddy heat flux.",
+      "systems": [
+        {
+          "id": "populations",
+          "state": "Gradient store (zonal-mean temperature contrast) and storm store (eddy heat flux)",
+          "state_accounting": {
+            "kind": "INDEPENDENT",
+            "state_ids": [
+              "populations.state"
+            ],
+            "owner_ids": [],
+            "rule": "Each data value is judged once."
+          }
+        },
+        {
+          "id": "counts",
+          "state": "reanalysis fields (ERA5)",
+          "state_accounting": {
+            "kind": "INDEPENDENT",
+            "state_ids": [
+              "counts.record"
+            ],
+            "owner_ids": [],
+            "rule": "Observer record only."
+          }
+        }
+      ],
+      "couplings": [
+        {
+          "id": "population_signal",
+          "source": "populations",
+          "target": "counts",
+          "kind": "SIGNAL",
+          "component_id": "propagation",
+          "map": "Measurement chain handled upstream"
+        },
+        {
+          "id": "population_detection",
+          "source": "populations",
+          "target": "counts",
+          "kind": "DETECTION",
+          "component_id": "detector",
+          "map": "Published values"
+        },
+        {
+          "id": "counts_backaction",
+          "source": "counts",
+          "target": "populations",
+          "kind": "BACKACTION",
+          "component_id": "detector",
+          "map": "No admitted backaction"
+        }
+      ],
+      "observables": [
+        {
+          "id": "outcome",
+          "detector_id": "counts",
+          "target_systems": [
+            "populations"
+          ],
+          "backaction_targets": [
+            "populations"
+          ],
+          "backaction_scope_reason": "The populations are the only assessed owner.",
+          "quantity": "lag of peak correlation between gradient and later heat flux",
+          "readout_map": "indices from 6-hourly ERA5 fields; lag of peak correlation; year bootstrap",
+          "component_id": "detector"
+        }
+      ]
+    },
+    "source_state": "As described by the card.",
+    "generated_trace": "Gradient and heat-flux indices; not a UET trace variable.",
+    "carrier": "Atmospheric fields (reanalysis or published figure).",
+    "observer_state": "reanalysis fields (ERA5)",
+    "readout": "Per-system verdict and card outcome.",
+    "backaction": "None admitted.",
+    "frame": "Earth-fixed, zonal mean",
+    "time_convention": "days; positive lag when the flux peaks after the gradient",
+    "product_level": "reanalysis fields (ERA5)",
+    "corrections": [
+      {
+        "id": "selection_upstream",
+        "state": "APPLIED_UPSTREAM",
+        "evidence": "docs/data/external/climate/era5_bam/era5_bam_850_request.json"
+      },
+      {
+        "id": "measurement_upstream",
+        "state": "APPLIED_UPSTREAM",
+        "evidence": "docs/data/external/climate/era5_bam/era5_bam_850_request.json"
+      }
+    ]
+  },
+  "components": [
+    {
+      "id": "system_state",
+      "group": "system_state",
+      "disposition": "MODELED",
+      "reason": "Two-store pair of gradient and storms (SW8).",
+      "evidence": [
+        "docs/data/external/climate/era5_bam/era5_bam_850_request.json",
+        "core/03_lanes/persistence/uet_damping_split_lag.py"
+      ]
+    },
+    {
+      "id": "drive_environment",
+      "group": "drive_environment",
+      "disposition": "NOT_APPLICABLE",
+      "reason": "No external drive.",
+      "evidence": []
+    },
+    {
+      "id": "propagation",
+      "group": "propagation",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Applied upstream by Lange et al. 2021; not recomputed here.",
+      "evidence": [
+        "docs/data/external/climate/era5_bam/era5_bam_850_request.json",
+        "core/03_lanes/persistence/uet_damping_split_lag.py"
+      ]
+    },
+    {
+      "id": "frame_time",
+      "group": "frame_time",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Applied upstream by Lange et al. 2021; not recomputed here.",
+      "evidence": [
+        "docs/data/external/climate/era5_bam/era5_bam_850_request.json",
+        "core/03_lanes/persistence/uet_damping_split_lag.py"
+      ]
+    },
+    {
+      "id": "detector",
+      "group": "detector",
+      "disposition": "UPSTREAM_CORRECTED",
+      "reason": "Applied upstream by Lange et al. 2021; not recomputed here.",
+      "evidence": [
+        "docs/data/external/climate/era5_bam/era5_bam_850_request.json",
+        "core/03_lanes/persistence/uet_damping_split_lag.py"
+      ]
+    },
+    {
+      "id": "processing",
+      "group": "processing",
+      "disposition": "MODELED",
+      "reason": "Two inferred drifts, chi2 and card criteria as defined in Test Card T053.",
+      "evidence": [
+        "docs/data/external/climate/era5_bam/era5_bam_850_request.json",
+        "core/03_lanes/persistence/uet_damping_split_lag.py"
+      ]
+    },
+    {
+      "id": "numerics",
+      "group": "numerics",
+      "disposition": "MODELED",
+      "reason": "Closed-form charges; checked by AR1 physics tests.",
+      "evidence": [
+        "docs/data/external/climate/era5_bam/era5_bam_850_request.json",
+        "core/03_lanes/persistence/uet_damping_split_lag.py"
+      ]
+    }
+  ],
+  "error_budget": {
+    "unit": "day",
+    "numerical": "SW8 physics tests (rel < 1e-10).",
+    "approximation": "Linear pair; noise placement AI choice.",
+    "measurement": "Reading or year-bootstrap uncertainty, at most 1 day for a verdict.",
+    "systematic": "Index definitions are AI choices fixed before the data.",
+    "omissions": "Nonlinear storm dynamics and sub-daily eddies.",
+    "dependence": "Prediction constants and comparison come from different sources.",
+    "acceptance": "Outcome categories fixed in Test Card T056.",
+    "omission_limit": null
+  },
+  "identities": [
+    {
+      "path": "docs/data/external/climate/era5_bam/era5_bam_850_request.json",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "0bed8eebe8564d73bf7beaab921a317313eeb383423e5e20dca06f338d777f3e",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/climate/bam_oscillator/bam_constants.csv",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "58261323abab51cde2c2ce34b5b2770ba0eb726e59d2740c229c108e6c1be6c4",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/persistence/t056_era5_bam_lag.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "00de2a6051b561ab002251892934643e5300233051ce614a8ac1b1c5944d6866",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/03_lanes/persistence/uet_damping_split_lag.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "be4e6b1ce9409ac8dd03b16ddf3fcf6521c58f914eb3c08796c9e5ede7200926",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/05_tests/physics/test_t056_lag_method.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "63e6eb7f3742e453ec701358edd06772e72d72738616a5f032db4c878ac6d7f7",
+      "availability": "REQUIRED"
+    }
+  ],
+  "entrypoints": [
+    "core/03_lanes/persistence/t056_era5_bam_lag.py",
+    "core/03_lanes/persistence/uet_damping_split_lag.py"
+  ],
+  "evidence": [
+    "core/03_lanes/persistence/t056_era5_bam_lag.py",
+    "core/03_lanes/persistence/uet_damping_split_lag.py",
+    "core/05_tests/physics/test_t056_lag_method.py",
+    "docs/data/external/climate/era5_bam/era5_bam_850_request.json",
+    "docs/data/external/climate/bam_oscillator/bam_constants.csv"
+  ],
+  "claim_boundary": "Methodological coverage of the T056 comparison only. The evidence level is set in docs/standard.",
+  "next_action": "Author approval of T056, then the owner's CDS account and download permission; regenerate this contract with the run."
+}

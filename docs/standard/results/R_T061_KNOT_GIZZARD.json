@@ -1,0 +1,83 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_T061_KNOT_GIZZARD",
+  "claim_id": "C_GIZZARD_CARRYING_PATH",
+  "test_card_id": "T061",
+  "level": "FAILED",
+  "outcome": "FAIL",
+  "numbers": [
+    {
+      "name": "score against the straight change that stops, n ln(SS ratio)",
+      "value": -5.32,
+      "uncertainty": "limit for FAILED: -4",
+      "unit": "1"
+    },
+    {
+      "name": "score against one clock for both ways",
+      "value": 2.45,
+      "uncertainty": "needed for PASS: 4",
+      "unit": "1"
+    },
+    {
+      "name": "exponent p in the law",
+      "value": 0.53,
+      "uncertainty": "not determined: scatter about 1 in made-up worlds of the same scatter",
+      "unit": "1"
+    },
+    {
+      "name": "exponent p in the form with nothing kept",
+      "value": 0.88,
+      "uncertainty": "not determined",
+      "unit": "1"
+    },
+    {
+      "name": "clock k of the law",
+      "value": 0.294,
+      "uncertainty": "",
+      "unit": "1/day"
+    },
+    {
+      "name": "rms miss: law, one clock, straight change",
+      "value": "0.632, 0.646, 0.601",
+      "uncertainty": "53 points",
+      "unit": "g"
+    },
+    {
+      "name": "days of the straight change, down and up",
+      "value": "6.8, 6.2",
+      "uncertainty": "",
+      "unit": "day"
+    },
+    {
+      "name": "reading check: largest difference of a start mass to Table 2",
+      "value": 0.172,
+      "uncertainty": "limit 0.3; all seven phases inside",
+      "unit": "g"
+    },
+    {
+      "name": "not judged: without group C, p and score against the straight change",
+      "value": "-0.47, -9.17",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "not judged: clocks fitted apart, down and up",
+      "value": "0.220, 0.209",
+      "uncertainty": "",
+      "unit": "1/day"
+    },
+    {
+      "name": "after the run: share of made-up worlds with scatter 0.72 g that give FAILED, if the law is true with p = -1, 0, 0.5; if the straight change is true",
+      "value": "8, 18, 18; 70",
+      "uncertainty": "40 worlds each",
+      "unit": "percent"
+    }
+  ],
+  "producer": {
+    "script": "core/03_lanes/persistence/t061_knot_gizzard.py",
+    "commit": "36052b457"
+  },
+  "artifacts": [],
+  "date": "2026-12-23",
+  "note": "FAILED under Test Card T061, one run after the author's approval (ac09273d2) and the reading (6f8a4018f). A straight change that stops at a breakpoint, the picture of the data's authors, describes the seven phases better than the law of kept paths. The mapping as a carrying path (p < 0) is not supported either: p came out positive, negative without group C, so the data do not tell the side. Cause (STANDARD 16.3, item C of the brief): an assumption at the heart of PW1 to PW3, that a path is lost in proportion to its own size, does not describe this organ; the gizzard changes at a steady rate and stops, as if the body set an end size. Second cause, question design: group means scatter by about 0.7 g, more than twice the 0.15 to 0.3 g of the forecast, although Table 1 already gave standard errors near 0.3 g; at that scatter a PASS was unlikely even if the law were true, and a true law would still give FAILED in 8 to 18 % of made-up worlds, so the evidence against it is moderate. The verdict stands. Not hit: the balance equation of the store, and C_KEPT_PATHS as formal mathematics. No new term is added now. Not UET-distinct. Claude Opus 5.6."
+}

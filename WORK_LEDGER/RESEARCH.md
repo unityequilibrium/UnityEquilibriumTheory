@@ -6,10 +6,87 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1229. Counts describe records, not accomplishments.
+Indexed entries: 1306. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-24 | [UET_THEORY draft 21](2026/2026-12-24.md#uet_theory-draft-21) (L123) | research-core | explicit_stream_and_area |
+| 2026-12-24 | [CM1: how much the later one catches (C_CATCH_BY_MATCHING, L1)](2026/2026-12-24.md#cm1-how-much-the-later-one-catches-c_catch_by_matching-l1) (L113) | research-core | explicit_stream_and_area |
+| 2026-12-24 | [R27: can data judge the passing-on law? (topic 0.26)](2026/2026-12-24.md#r27-can-data-judge-the-passing-on-law-topic-026) (L103) | research-core | explicit_stream_and_area |
+| 2026-12-24 | [UET_THEORY draft 20](2026/2026-12-24.md#uet_theory-draft-20) (L93) | research-core | explicit_stream_and_area |
+| 2026-12-24 | [RT1, HP1, PO1: the physics base in core code, three claims at L1](2026/2026-12-24.md#rt1-hp1-po1-the-physics-base-in-core-code-three-claims-at-l1) (L83) | research-core | explicit_stream_and_area |
+| 2026-12-24 | [The one page rewritten: energy is passed on (topic 0.26)](2026/2026-12-24.md#the-one-page-rewritten-energy-is-passed-on-topic-026) (L73) | research-core | explicit_stream_and_area |
+| 2026-12-24 | [The author's correction of the one page (topic 0.26)](2026/2026-12-24.md#the-authors-correction-of-the-one-page-topic-026) (L63) | research-core | explicit_stream_and_area |
+| 2026-12-24 | [One page for the author on the physics base (topic 0.26)](2026/2026-12-24.md#one-page-for-the-author-on-the-physics-base-topic-026) (L53) | research-core | explicit_stream_and_area |
+| 2026-12-24 | [R26: why usable energy falls when energy does not (topic 0.26)](2026/2026-12-24.md#r26-why-usable-energy-falls-when-energy-does-not-topic-026) (L43) | research-core | explicit_stream_and_area |
+| 2026-12-24 | [R25: the place a body holds; the space equation gives the energy law (topic 0.26)](2026/2026-12-24.md#r25-the-place-a-body-holds-the-space-equation-gives-the-energy-law-topic-026) (L33) | research-core | explicit_stream_and_area |
+| 2026-12-24 | [R24: still returnable? energy left, place and picture from one law (topic 0.26)](2026/2026-12-24.md#r24-still-returnable-energy-left-place-and-picture-from-one-law-topic-026) (L23) | research-core | explicit_stream_and_area |
+| 2026-12-24 | [R23: drifting together unseen; R19-R21 joined to R22 (topic 0.14)](2026/2026-12-24.md#r23-drifting-together-unseen-r19-r21-joined-to-r22-topic-014) (L13) | research-core | explicit_stream_and_area |
+| 2026-12-24 | [R22: the place we cannot return to (topic 0.26)](2026/2026-12-24.md#r22-the-place-we-cannot-return-to-topic-026) (L3) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [R21: what holds the custom, three layers joined (topic 0.14)](2026/2026-12-23.md#r21-what-holds-the-custom-three-layers-joined-topic-014) (L233) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [R20: calm lets the brake go; custom as the order of a higher layer (topic 0.14)](2026/2026-12-23.md#r20-calm-lets-the-brake-go-custom-as-the-order-of-a-higher-layer-topic-014) (L223) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [R19: when order made by the parts settles, holds or never settles (topic 0.14)](2026/2026-12-23.md#r19-when-order-made-by-the-parts-settles-holds-or-never-settles-topic-014) (L213) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [Review: the Santa Fe Institute's way of studying complex systems (topic 0.14)](2026/2026-12-23.md#review-the-santa-fe-institutes-way-of-studying-complex-systems-topic-014) (L203) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [R18: work in one organisation, three causes of waiting (topic 0.14)](2026/2026-12-23.md#r18-work-in-one-organisation-three-causes-of-waiting-topic-014) (L193) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [Review: computing systems within systems, and the first scope (topic 0.14)](2026/2026-12-23.md#review-computing-systems-within-systems-and-the-first-scope-topic-014) (L183) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [NY1 and R17: layers of nearly one speed (core, topic 0.14)](2026/2026-12-23.md#ny1-and-r17-layers-of-nearly-one-speed-core-topic-014) (L173) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [R16: one thing in many layers (topic 0.14)](2026/2026-12-23.md#r16-one-thing-in-many-layers-topic-014) (L163) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [Field map: order and levels (core)](2026/2026-12-23.md#field-map-order-and-levels-core) (L153) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [The author accepts the core theory text (core)](2026/2026-12-23.md#the-author-accepts-the-core-theory-text-core) (L143) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [Theory text split into core and extensions (core)](2026/2026-12-23.md#theory-text-split-into-core-and-extensions-core) (L133) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [Redraft of the theory withdrawn (core)](2026/2026-12-23.md#redraft-of-the-theory-withdrawn-core) (L123) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [Theory redrafted around the author's chain (core)](2026/2026-12-23.md#theory-redrafted-around-the-authors-chain-core) (L113) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [The author's core theory book read against the theory text (core)](2026/2026-12-23.md#the-authors-core-theory-book-read-against-the-theory-text-core) (L103) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [Paper 1: results 1 to 8 confirmed, result 9 added (core)](2026/2026-12-23.md#paper-1-results-1-to-8-confirmed-result-9-added-core) (L93) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [Paper 1: author name and the last reference (core)](2026/2026-12-23.md#paper-1-author-name-and-the-last-reference-core) (L83) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [Paper 1: English draft 1 (core)](2026/2026-12-23.md#paper-1-english-draft-1-core) (L73) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [Paper 1 draft 3: words and logic (core)](2026/2026-12-23.md#paper-1-draft-3-words-and-logic-core) (L63) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [T061 run: gizzards of red knots, FAILED (core)](2026/2026-12-23.md#t061-run-gizzards-of-red-knots-failed-core) (L53) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [Draft of T061: gizzards of red knots and the law of kept paths (core)](2026/2026-12-23.md#draft-of-t061-gizzards-of-red-knots-and-the-law-of-kept-paths-core) (L43) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [Data that could decide the law of kept paths (core)](2026/2026-12-23.md#data-that-could-decide-the-law-of-kept-paths-core) (L33) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [Paths kept while idle (core)](2026/2026-12-23.md#paths-kept-while-idle-core) (L23) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [Field map of organs that follow food and use (core)](2026/2026-12-23.md#field-map-of-organs-that-follow-food-and-use-core) (L13) | research-core | explicit_stream_and_area |
+| 2026-12-23 | [Ways in that build themselves (core)](2026/2026-12-23.md#ways-in-that-build-themselves-core) (L3) | research-core | explicit_stream_and_area |
+| 2026-12-22 | [Paths that build themselves (core)](2026/2026-12-22.md#paths-that-build-themselves-core) (L143) | research-core | explicit_stream_and_area |
+| 2026-12-22 | [Paper 1, draft 2: references read, least burn sourced (core)](2026/2026-12-22.md#paper-1-draft-2-references-read-least-burn-sourced-core) (L133) | research-core | explicit_stream_and_area |
+| 2026-12-22 | [Paper 1 begun: the six statements as one account (core)](2026/2026-12-22.md#paper-1-begun-the-six-statements-as-one-account-core) (L123) | research-core | explicit_stream_and_area |
+| 2026-12-22 | [T060 run: FAILED (core)](2026/2026-12-22.md#t060-run-failed-core) (L113) | research-core | explicit_stream_and_area |
+| 2026-12-22 | [T060 drafted: stuck store in ten windows of use (battery)](2026/2026-12-22.md#t060-drafted-stuck-store-in-ten-windows-of-use-battery) (L103) | research-core | explicit_stream_and_area |
+| 2026-12-22 | [SK1: stuck store against broken store (core)](2026/2026-12-22.md#sk1-stuck-store-against-broken-store-core) (L93) | research-core | explicit_stream_and_area |
+| 2026-12-22 | [T059 run: FAILED (core)](2026/2026-12-22.md#t059-run-failed-core) (L83) | research-core | explicit_stream_and_area |
+| 2026-12-22 | [T059 drafted: depth and place of use (core)](2026/2026-12-22.md#t059-drafted-depth-and-place-of-use-core) (L73) | research-core | explicit_stream_and_area |
+| 2026-12-22 | [WR1: wear by place or by depth (core)](2026/2026-12-22.md#wr1-wear-by-place-or-by-depth-core) (L63) | research-core | explicit_stream_and_area |
+| 2026-12-22 | [T058 reader test now runs on GitHub too (core)](2026/2026-12-22.md#t058-reader-test-now-runs-on-github-too-core) (L53) | research-core | explicit_stream_and_area |
+| 2026-12-22 | [T058: author approves L2 (standards)](2026/2026-12-22.md#t058-author-approves-l2-standards) (L43) | research-standards | explicit_stream_and_area |
+| 2026-12-22 | [T058 run: PASS on average, opposite misses in single windows (core)](2026/2026-12-22.md#t058-run-pass-on-average-opposite-misses-in-single-windows-core) (L33) | research-core | explicit_stream_and_area |
+| 2026-12-22 | [T058 drafted: a second cell type (core)](2026/2026-12-22.md#t058-drafted-a-second-cell-type-core) (L23) | research-core | explicit_stream_and_area |
+| 2026-12-22 | [T057: author approves L2 (standards)](2026/2026-12-22.md#t057-author-approves-l2-standards) (L13) | research-standards | explicit_stream_and_area |
+| 2026-12-22 | [T057 run: PASS at the edge of its limit (core)](2026/2026-12-22.md#t057-run-pass-at-the-edge-of-its-limit-core) (L3) | research-core | explicit_stream_and_area |
+| 2026-12-21 | [T057 drafted: battery life at other paces from storage and one slow pace (core)](2026/2026-12-21.md#t057-drafted-battery-life-at-other-paces-from-storage-and-one-slow-pace-core) (L83) | research-core | explicit_stream_and_area |
+| 2026-12-21 | [SR1: lives counted in rounds of the own store; wear needs lasting parts, not life (core)](2026/2026-12-21.md#sr1-lives-counted-in-rounds-of-the-own-store-wear-needs-lasting-parts-not-life-core) (L73) | research-core | explicit_stream_and_area |
+| 2026-12-21 | [Real cases against the fed row of section 4: corrected, no card drafted (core)](2026/2026-12-21.md#real-cases-against-the-fed-row-of-section-4-corrected-no-card-drafted-core) (L63) | research-core | explicit_stream_and_area |
+| 2026-12-21 | [UET theory draft 4: the author's "sight says nothing about the future" put back (core)](2026/2026-12-21.md#uet-theory-draft-4-the-authors-sight-says-nothing-about-the-future-put-back-core) (L53) | research-core | explicit_stream_and_area |
+| 2026-12-21 | [VL1: joining persistence selection and detection bias; what sight says about fed systems (core)](2026/2026-12-21.md#vl1-joining-persistence-selection-and-detection-bias-what-sight-says-about-fed-systems-core) (L43) | research-core | explicit_stream_and_area |
+| 2026-12-21 | [Rivals read further; the joining point of the theory is already in Kipping 2025 (core)](2026/2026-12-21.md#rivals-read-further-the-joining-point-of-the-theory-is-already-in-kipping-2025-core) (L33) | research-core | explicit_stream_and_area |
+| 2026-12-21 | [JM1: the store threshold for every part; three ways a rich system starves a part (core)](2026/2026-12-21.md#jm1-the-store-threshold-for-every-part-three-ways-a-rich-system-starves-a-part-core) (L23) | research-core | explicit_stream_and_area |
+| 2026-12-21 | [UET theory written as one document, compared with its nearest rivals (core)](2026/2026-12-21.md#uet-theory-written-as-one-document-compared-with-its-nearest-rivals-core) (L13) | research-core | explicit_stream_and_area |
+| 2026-12-21 | [Report: is UET a theory yet, and what six weeks of work gave it (core)](2026/2026-12-21.md#report-is-uet-a-theory-yet-and-what-six-weeks-of-work-gave-it-core) (L3) | research-core | explicit_stream_and_area |
+| 2026-12-20 | [ST1: exact time step for the store law (core)](2026/2026-12-20.md#st1-exact-time-step-for-the-store-law-core) (L33) | research-core | explicit_stream_and_area |
+| 2026-12-20 | [T056: 5-year packages refused by CDS; back to one request per year (core)](2026/2026-12-20.md#t056-5-year-packages-refused-by-cds-back-to-one-request-per-year-core) (L23) | research-core | explicit_stream_and_area |
+| 2026-12-20 | [T056 amendment: ERA5 requested in 5-year packages (core)](2026/2026-12-20.md#t056-amendment-era5-requested-in-5-year-packages-core) (L13) | research-core | explicit_stream_and_area |
+| 2026-12-20 | [T056 approved by the author before any ERA5 download (core)](2026/2026-12-20.md#t056-approved-by-the-author-before-any-era5-download-core) (L3) | research-core | explicit_stream_and_area |
+| 2026-12-19 | [T056 drafted: ERA5 route for the BAM gradient-to-heat-flux lag (core)](2026/2026-12-19.md#t056-drafted-era5-route-for-the-bam-gradient-to-heat-flux-lag-core) (L3) | research-core | explicit_stream_and_area |
+| 2026-12-18 | [T055 drafted: measured BAM lag versus damping placement (core)](2026/2026-12-18.md#t055-drafted-measured-bam-lag-versus-damping-placement-core) (L83) | research-core | explicit_stream_and_area |
+| 2026-12-18 | [SW8: gradient-to-storm lag for two damping placements (core, L1)](2026/2026-12-18.md#sw8-gradient-to-storm-lag-for-two-damping-placements-core-l1) (L73) | research-core | explicit_stream_and_area |
+| 2026-12-18 | [Blind-target search and core notes (topic 0.10, core; no card)](2026/2026-12-18.md#blind-target-search-and-core-notes-topic-010-core-no-card) (L53) | research-core | explicit_stream_and_area |
+| 2026-12-18 | [Field map: L-H hysteresis versus dithering (core, no card)](2026/2026-12-18.md#field-map-l-h-hysteresis-versus-dithering-core-no-card) (L43) | research-core | explicit_stream_and_area |
+| 2026-12-18 | [SW7: zonal flow and L-H hysteresis (core)](2026/2026-12-18.md#sw7-zonal-flow-and-l-h-hysteresis-core) (L33) | research-core | explicit_stream_and_area |
+| 2026-12-18 | [SW6: L-H hysteresis from the drain alone (core)](2026/2026-12-18.md#sw6-l-h-hysteresis-from-the-drain-alone-core) (L23) | research-core | explicit_stream_and_area |
+| 2026-12-18 | [SW5: a consumer that raises its own supply (core)](2026/2026-12-18.md#sw5-a-consumer-that-raises-its-own-supply-core) (L13) | research-core | explicit_stream_and_area |
+| 2026-12-18 | [Topic 0.10 blind seasonal BAM line: brief, fit error, stop at the mapping](2026/2026-12-18.md#topic-010-blind-seasonal-bam-line-brief-fit-error-stop-at-the-mapping) (L3) | research-core | explicit_stream_and_area |
+| 2026-12-17 | [SW1 to SW4: one store law gives swing, self-sustained cycle and exit (core)](2026/2026-12-17.md#sw1-to-sw4-one-store-law-gives-swing-self-sustained-cycle-and-exit-core) (L13) | research-core | explicit_stream_and_area |
+| 2026-12-17 | [Mars BAM field map: forcing-only frequency does not carry over (no card)](2026/2026-12-17.md#mars-bam-field-map-forcing-only-frequency-does-not-carry-over-no-card) (L3) | research-core | explicit_stream_and_area |
+| 2026-12-16 | [Topic 0.10 RC3 to RC5, the sigma_E estimate and T054 (BAM natural frequency from forcing)](2026/2026-12-16.md#topic-010-rc3-to-rc5-the-sigma_e-estimate-and-t054-bam-natural-frequency-from-forcing) (L154) | research-core | explicit_stream_and_area |
 | 2026-12-16 | [RC2: eddies on two resources pin supercriticality (topic 0.10)](2026/2026-12-16.md#rc2-eddies-on-two-resources-pin-supercriticality-topic-010) (L144) | research-core | explicit_stream_and_area |
 | 2026-12-16 | [Topic 0.10 field map after RC1: the contrast is not pinned (no card)](2026/2026-12-16.md#topic-010-field-map-after-rc1-the-contrast-is-not-pinned-no-card) (L124) | research-core | explicit_stream_and_area |
 | 2026-12-16 | [RC1: heat-transport routes compete on one Carnot contrast (Q1 reopened)](2026/2026-12-16.md#rc1-heat-transport-routes-compete-on-one-carnot-contrast-q1-reopened) (L114) | research-core | explicit_stream_and_area |

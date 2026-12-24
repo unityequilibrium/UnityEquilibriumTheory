@@ -1,0 +1,47 @@
+{
+  "schema": "uet-test-card-v2",
+  "test_id": "T061",
+  "status": "APPROVED",
+  "claim_id": "C_GIZZARD_CARRYING_PATH",
+  "theory_card": {
+    "card_id": "UET_PARENT",
+    "version": 1
+  },
+  "hypothesis": "Gizzard mass of red knots follows dx/dt = B x^p + k (m - x) after changes between hard and soft food, with one k and one p < 0 for all groups and both directions: use builds on hard food only, the kept size m is the end size on soft food.",
+  "observable": {
+    "quantity": "mean gizzard mass of the group against days since the switch, first 14 days of seven phases",
+    "unit": "g",
+    "domain": "captive red knots, blue mussels and trout pellets in turn, ultrasound"
+  },
+  "test_kind": "CONSTRAINT",
+  "data_sources": [
+    {
+      "data_id": "DEKINGA_KNOT_REQUEST",
+      "role": "COMPARISON",
+      "exposure": "SEEN_SUMMARY"
+    }
+  ],
+  "prediction_method": {
+    "script": "core/03_lanes/persistence/t061_knot_gizzard.py",
+    "description": "The figure is read by a fixed rule after approval and kept as numbers. Least squares, points of equal weight; two end sizes free in each phase for every model. Rivals: one clock for both directions (p = 0); a straight change that stops at a breakpoint, one number of days down and one up. Score = n ln(SS of the rival / SS of the law). Reported, not judged: the form with nothing kept against two clocks, and the law without group C. Single run."
+  },
+  "free_parameters": [
+    "k and p, shared by all phases",
+    "two end sizes in each of seven phases, free in every model alike"
+  ],
+  "fixed_parameters": [
+    "use builds nothing on soft food (AI choice); the sign of p must also hold in the form with nothing kept",
+    "first 14 days of each phase; group means of equal weight (AI choice)",
+    "reading check: seven phases, at least 4 points each and 40 in all; start within 0.3 g of the printed one in at least 5 (AI choice)",
+    "score limit 4 (STANDARD 16.2, applied to n ln of the squares)"
+  ],
+  "pass_criterion": "PASS if p < 0 in the law and in the form with nothing kept, and the score is >= 4 against one clock and >= 4 against the straight change.",
+  "fail_criterion": "FAILED if p > 0 with a score >= 4 against one clock, or if the score against the straight change is <= -4. INCONCLUSIVE otherwise, or if the reading check is not met.",
+  "drafted_by": "claude",
+  "note": "Drafted by Claude Opus 5.6 (2026-12-23) after the author saved the paper. Brief: core/03_lanes/persistence/PROPOSAL_T061_KNOT_GIZZARD_2026-12-23.md. No figure opened. Known: the abstract gives 0.60 within 8.5 days down and 1.47 within 6.2 days up, so that growth is faster was known and favours p < 0; the authors saw clear breakpoints and a possible late start in group C, which favours the straight change. Made-up worlds (40 each, scatter 0.15 / 0.3 g): passes 100 / 62 % if p = -1, 65 / 32 % if p = -0.5, 5 % if one clock is true, 0 % if the straight change or a way in is true. Points are repeated measures of the same birds. Approved by the author in chat ('อนุมัติ T061', 2026-12-23), before the figure was opened.",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-23",
+    "role": "AUTHOR"
+  }
+}

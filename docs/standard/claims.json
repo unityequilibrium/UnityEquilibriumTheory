@@ -866,6 +866,87 @@
       "note": "Derived in RC4/RC5. T054 (CONSTRAINT, not blind, approved 2026-12-16) PASS with R = 0.866; L2 approved by the author 2026-12-16. Held-Suarez idealized forcing; alpha mu fitted without quoted error. Claude Opus 5.5."
     },
     {
+      "claim_id": "C_SW1_STORE_RESOURCE_SWING",
+      "statement": "For a consumer store on a resource refilled toward R0 in time tau, the swing's natural frequency squared is G(R)/tau + G F u' + (R0-R) G'/tau; with linear growth and resource-independent intake it is G(R0)/tau, free of the consumer's self-limit, which makes RC4's sigma_E/tau_b one case of the layer-3 store law (chemostat as another).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW1_STORE_RESOURCE_SWING"
+      ],
+      "note": "Derivation and physics tests only; forms of G and u are AI choices. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
+      "claim_id": "C_SW2_THREE_STORE_SWING",
+      "statement": "With a third store (zonal flow fed by turbulence on a refilled gradient), the swing coefficient A2 = gamma G0 + (gamma/b)(1/tau - gamma)(c g tau + inv_k) reduces to SW1's constant-free G0/tau when the flow damping equals the refill rate, and the three-store law alone is always stable, so a self-sustained cycle needs an added term.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW2_THREE_STORE_SWING"
+      ],
+      "note": "Derivation and physics tests only; forms are AI choices; nearest theory Kim-Diamond 2003. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
+      "claim_id": "C_SW3_CYCLE_TERM",
+      "statement": "In the gradient-turbulence-zonal-flow chain, a finite capacity of the transfer from turbulence to zonal flow (type-II saturation) is sufficient for a self-sustained cycle: the fixed point can lose stability only when the escape feedback D exceeds the turbulence self-limit, and raising the supply crosses a Hopf point.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW3_CYCLE_TERM"
+      ],
+      "note": "Derivation and physics tests; nearest theory Rosenzweig-MacArthur paradox of enrichment; Kim-Diamond uses a different term. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
+      "claim_id": "C_SW4_EXIT_TERM",
+      "statement": "A consumer growth that peaks in its resource (G(P) = g (P - P_c) - h P^2) closes SW3's cycle window: the consumer-free state is stable exactly when G(P0) < 0, so with rising supply the chain passes steady, cycling and quiet states, with no new kind of term in the store law.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW4_EXIT_TERM"
+      ],
+      "note": "Derivation and physics tests; nearest theory Kim-Diamond L-I-H model and substrate-inhibited chemostats; hysteresis not reproduced in the AI example. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
+      "claim_id": "C_SW5_SELF_SUPPLY",
+      "statement": "When the consumer adds a capped amount to its own supply (dP/dt = (P0 + a s(E) - P)/tau - c E), the store law gives det = -g E H'(E) with negative trace: more consumer at the same forcing, a larger share kept when forcing drops, a slower swing at a given consumer level, and, for a > inv_k/g + c tau, a subcritical onset with hysteresis below the forcing threshold.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW5_SELF_SUPPLY"
+      ],
+      "note": "Derivation and physics tests; structure from Hadas 2026 storm-cloud-SST model; nearest theory ecosystem engineering and saddle-node with hysteresis. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
+      "claim_id": "C_SW6_LH_HYSTERESIS",
+      "statement": "In the store law with a growth that peaks in the resource (SW4 without zonal flow), a consumer that drains its resource below the harmful level survives past the exit: two stable states between P_plus and P_up when c tau |G'(P_plus)| > inv_k, with det = -(E/tau) H'(E) as for a consumer that adds to its supply (SW5).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW6_LH_HYSTERESIS"
+      ],
+      "note": "Derivation and physics tests; nearest theory S-curve models of the L-H transition. Width depends on unmeasured constants; no comparison with ST40. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
+      "claim_id": "C_SW7_ZONAL_HYSTERESIS",
+      "statement": "With a zonal flow that caps the turbulence at E*, the SW4 store law keeps L-H hysteresis only if c tau E* exceeds P_plus - P_hi (a condition stricter than SW6's) and the turbulent state is steady in that band; where it dithers, the swing falls into the quiet state and the hysteresis is lost.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW7_ZONAL_HYSTERESIS"
+      ],
+      "note": "Derivation, physics tests and ODE examples; explains SW4's missing hysteresis. Nearest theory Kim-Diamond L-I-H dithering and S-curve models. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
+      "claim_id": "C_SW8_DAMPING_SPLIT_LAG",
+      "statement": "For the BAM's published frequency and decay, the two-store law (gradient restored only by radiation, the rest of the damping on the storms) gives a gradient-to-heat-flux lag of about 6 days, while the same oscillator with all damping on the gradient (Thompson and Barnes 2014) gives about 12 days; the measured lag can tell the placements apart.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SW8_DAMPING_SPLIT_LAG"
+      ],
+      "note": "Derived lags for the noise-driven linear pair; no data comparison yet. Noise placement and linearity are AI choices. Nearest theory Thompson-Barnes stochastic oscillator and Ornstein-Uhlenbeck lagged covariance. Not UET-distinct in method. Claude Opus 5.5."
+    },
+    {
+      "claim_id": "C_ST1_STORE_STEP",
+      "statement": "For the store law with intake proportional to the store and burn b F^m, the substitution u = F^(1-m) gives an exact step of any size: stores never go negative, a member below F* = (b/g)^(1/(1-m)) empties at t_d = ln(u*/(u* - u0))/((1-m) g) when m < 1, and exact sharing keeps the total; positivity-preserving Patankar steps remove such members late, at first order in the step.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_ST1_STORE_STEP"
+      ],
+      "note": "Derivation and physics tests; practical gain for simulations of the store law. Nearest theory Bernoulli ODE, von Bertalanffy growth, Allee threshold, MPRK. Not UET-distinct. Claude Opus 5.5."
+    },
+    {
       "claim_id": "C_FLUID_FROM_ACTION",
       "statement": "At long wavelengths the parent action's matter sector is a fluid obeying Navier-Stokes with one extra body force from psi, f = (1/2) g_c <|chi|^2> grad psi = -(dp/dm^2) g_c grad psi, which for a dilute gas is -n grad m_eff (each particle pushed down the gradient of its own mass); for chi = nucleon it is at most 5.1e-12 of gravity, so laboratory flows are unchanged.",
       "level": "L1_CONSISTENT",
@@ -1014,6 +1095,15 @@
         "R_S1_OBSERVED_SELECTION"
       ],
       "note": "Malmquist bias and the 1/V_max estimator; not UET-distinct. Stress test of author item 5: what we see is what persisted and also spent enough energy as light to reach us, so the best resource managers are the hardest to see. T002 unaffected (one distance); T008 unaffected (Hu, Wu and Wu 2007 use 1/(V_max - V_min) weights, checked 2026-11-21)."
+    },
+    {
+      "claim_id": "C_SEEN_AND_LASTING",
+      "statement": "Let a type be born at rate b with store F, burn P, take in c <= P, be killed at rate h, and be seen with weight (eps P)^kappa (3/2 for light above a flux limit in space, 1 for a thin disc or for remains left by burnt energy, 0 for a full count). Its mean life is T = (1 - exp(-hF/(P - c)))/h and its seen number b T (eps P)^kappa. If burn falls with life as T^(-m) across types with equal b and eps, the seen lean to the short-lived if and only if m > 1/kappa; one budget is m = 1. Fed systems limited by a shared food supply with small losses to hits are fewer as 1/P and seen as P^(kappa - 1), exactly as on one budget, but their life 1/h does not depend on P, so brightness misleads about number and says nothing about lasting. Reading life from sight needs the birth rates in every channel and the burn whenever kappa is not zero.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_VL1_SEEN_AND_LASTING"
+      ],
+      "note": "Section 4 of core/UET_THEORY.md; joins persistence selection (Lenton et al. 2021) with detection bias (Kipping 2025, whose eq. 4 is the case c = h = 0). Inputs: b, F, P, c, h, eps, kappa. Elementary mathematics; nobody found who states the fed case, after a short search. Mapping to societies, stars or civilisations is AI and untested. Not UET-distinct as mathematics. Scope checked against published work on 2026-12-21 (core/03_lanes/persistence/LITERATURE_MAP_SEEN_AND_LASTING_2026-12-21.md): h independent of P is an input, not a general fact. Across species in the wild mortality roughly follows the burn per mass (McCoy and Gillooly 2008; not in tropical forest size classes, Muller-Landau et al. 2006), so life goes as F/P there as on one budget; mice made to burn more lived as long (Vaanholt et al. 2009, press summary). The need for birth rates is already handled in paleobiology (Kidwell and Rothfus 2010)."
     },
     {
       "claim_id": "C_L3_SEEN_BUT_GONE",
@@ -1860,6 +1950,168 @@
         "R_OS2_STORE_NETWORK"
       ],
       "note": "Topic 0.14, step R5 of core/MAIN_LOGIC_DRAFT.md; the need came from an exploration (not a test) on published sockeye salmon means in which a constant hit rate is wrong in all six creeks. h, phi, X, y are inputs; well-mixed encounters, mean-zero noise, no learning or defence; the one-type result needs all heat eaten to be dumped in one sink. Field: condition-dependent predation and healthy herds (Packer et al. 2003 through Richards et al. 2023; no such effect in a laboratory test, Gutierrez et al. 2025), Lotka-Volterra, competitive exclusion. Stores of pairs, agreements and quantum parts are outside. Mapping to real systems is AI and untested. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_JAM_PART_THRESHOLD",
+      "statement": "In the store law with paths of limited capacity K, the survival threshold must hold for every group of members, not only for the whole: a group A that burns more than its own intake plus what its paths can bring loses a member no later than t_A = F_A/(P_A - S_A - K_in(A)) under any routing, even while the total store grows, and if no such group exists a steady routing feeds everyone. A path can deliver less than it could without any obstacle in three ways: it clogs (for a load below its top a push past the upper rest point jams it for good), members hold back (full payment and none are both self-consistent for p - z + h <= e <= h + nu z), or members act on old news (in a row of stores a ripple grows if and only if response slope times age of the news exceeds 1/2, while one store alone stays steady up to pi/2).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_JM1_JAM"
+      ],
+      "note": "Statement 4 of core/UET_THEORY.md; the author gave the meaning in chat 2026-12-21 (enough in total, not reaching those who need it). Capacities, burn, intake, slope, delay and reserve are inputs; the clogging form, equal members and the row are AI choices; burn that adapts and several kinds of resource are outside. Field: Gale 1957 and max-flow min-cut, Sen 1981, Helbing 2001 and 2003, Newell's delayed car following, El Kaissi 2026 (passages, abstracts or search summaries as marked in the module). Mapping to money, food or traffic is AI and untested. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_STUCK_STORE",
+      "statement": "Let store sit in two parts with shares m1, m2 and level mu(x), joined by a path k. The spread D of the fillings obeys dD/dt = (p - k (mu1 - mu2))/(m1 m2): it heals for mu' > 0 in tau = m1 m2/(k mu'), stays for mu' = 0 and grows by itself for mu' < 0. In use that sweeps a window evenly only the levels at its two ends count. Usable capacity is 1 - D; store drawn at pace u from mean X ends at R with X - R = m1 D0 exp(-R/(u tau)), so faster use reaches less. A part that lives on the path needs its shortfall to be at most k (mu(x1) - mu(0)): with flat levels an open path carries nothing, a fourth way to jam. A loss that later falls without anything added was at least by that much stuck, not broken.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SK1_STUCK_STORE"
+      ],
+      "note": "Refines C_JAM_PART_THRESHOLD and the store account. Formal; battery numbers in the result are exploration. What drives store to the wrong part is an input. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_STUCK_BY_WINDOW_LFP",
+      "statement": "For one lithium iron phosphate cell type at 1C/1C, the capacity lost after 350 full rounds in a window of charge follows, within 1.5 points rms and better than laws that know only the depth, from the loss in storage plus stuck store that heals in proportion to the voltage difference between the two ends of the window, with two numbers set on seven other windows.",
+      "level": "FAILED",
+      "evidence": [
+        "R_T060_BATTERY_STUCK"
+      ],
+      "note": "Test Card T060 FAILED (2026-12-22): rms miss 1.10 points, a straight line in the depth 0.92. In 10 % windows the loss hardly depends on the levels at the ends. C_STUCK_STORE as a formal relation is not hit. Second failure on this line after T059: stopped (STANDARD 16.4). Not UET-distinct."
+    },
+    {
+      "claim_id": "C_ONE_ACCOUNT_SIX_PREMISES",
+      "statement": "The six statements of the theory rest on six premises that can hold at once and of which none follows from the others: an account of store in which nothing is made from nothing, a least burn p > 0 of what must burn to keep its shape, an end when the store above its least need is empty or when struck, finite paths, news that is always old, and a trace of burning through which systems are seen. Then the account of any group has the form of the account of a member; what stands at age t has taken in at least p t - F0 net; a system fed at up to g passes for closed to within a share d of its store only up to t = d F/g, if burn does not fall as the store grows; barring hits, it lives to t if and only if its store exceeds the largest running deficit; a picture of age a showing a store F decides about the present only if a < F/(largest net drain) or a > F/(least net drain) > 0; and the trace of a life at fixed temperature is its rounds times F0/T.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_FN1_FOUNDATION"
+      ],
+      "note": "For the first paper, core/PAPER1_FOUNDATION_DRAFT_TH.md. The ordering into premises is AI; that 'open or closed' is relative to a time is confirmed by the author (chat, 2026-12-22). Assumed before without being said: a least store (a burn that fades with the store never empties it), averages that are necessary but not sufficient, one sink temperature and no pair store when stores are added, and parts of the universe rather than the whole. Structures bound by gravity need no burn and are outside. Rates, capacities and temperatures are inputs; burn that adapts is outside. The least burn p of a shape held at fixed temperature by an added drive is the rate at which its free energy would fall if the drive were cut (Horowitz, Zhou and England 2017), so p can be measured; it is zero for rest states and for some shapes held by stored motion. Elementary and known piece by piece. Not UET-distinct. Stated more exactly on 2026-12-23: the condition on the running deficit holds barring hits; of the sixth premise only the second half (systems are seen through their burning, kappa > 0) is independent, the first half follows from the meaning of burning."
+    },
+    {
+      "claim_id": "C_PATHS_ARE_STORES",
+      "statement": "Let each path of a system hold a store x_i, lose J_i^2/(a_i x_i^s) when it carries J_i, be built by a fixed part of that loss paid from the main store, and fade at a rate k_i. Then the burn in the store law is P = P0 + (1 + beta) sum D_i and is no longer a function of the store alone: a steady need raised q times raises P - P0 q^2 times at once and q^(2/(1+s)) times in the end; the least steady burn has beta = s; with paths side by side J^2/sum C + sum (s k_i/b) x_i never rises although each path answers only to its own flow; all paths stay for s < 1, the one with the largest a/k for s = 1, and one path with a threshold for newcomers for s > 1; and keeping an idle path costs more energy than letting it fade and building it again.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_PW1_PATH_STORES"
+      ],
+      "note": "Topic 0.14 and the theory page. The rule in words is agreed by the author (chat, 2026-12-22); the form and every mapping to organs, nerves or microbes are AI and untested. a, s, beta, eta, k and which paths are kept ready are inputs. The need is given; intake is C_WAYS_IN_ARE_STORES. Known pieces: Murray 1926; Tero, Kobayashi and Nakagaki 2007; Hu and Cai 2013. FAILED tests on living bodies stay FAILED. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_WAYS_IN_ARE_STORES",
+      "statement": "Let each way in hold a store x, bring in a x^s R at food level R, spend a share beta of it on building (eta of that stays) and fade at the rate k. Then the intake in the store law is c = (1 - beta) a x^s, set by the food of the past and not by the main store: at a held level it ends proportional to R^(1/(1-s)) for s < 1. For s = 1 this is the layer 3 selection law with R* = k/(eta beta a) and the lowest R* stays alone; for s < 1 all ways in stay; for s > 1 a small start dies out. The best share to build is s at a held food level and s times the part of the food that escapes when the pool can be emptied. After a famine that shrank the way in, the system lives through the return of the food only if its store exceeds the summed shortfall until intake covers the burn, so two systems with the same store and the same food can differ in fate.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_PW2_INTAKE_PATHS"
+      ],
+      "note": "Topic 0.14 and the theory page. With C_PATHS_ARE_STORES this gives both halves of the store law from one rule. Form and mapping to guts, roots or microbes are AI and untested. a, s, beta, eta, k are inputs. Known pieces: von Bertalanffy; Monod; Tilman; Phelps 1961. Exploration on seen numbers (2026-12-23, LITERATURE_MAP_ORGANS_THAT_FOLLOW_USE): too slow for guts, which go on being built from the store during a fast; the formal statement stands, the mapping to guts does not. FAILED tests on living bodies stay FAILED. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_KEPT_PATHS",
+      "statement": "Let a path hold a store x that breaks down at the rate k and is built by its use, B x^p, and by the main store, which pays k m/eta: dx/dt = B x^p + k (m - x), with p = s for a way in and p = -s for a carrying path under a given need. For m = 0 these are C_WAYS_IN_ARE_STORES and C_PATHS_ARE_STORES. Idle, the path shrinks at the clock k and stops at m. In use again, the last of the gap closes at k (1 - p (1 - m/x_e)): slower than the loss clock for a way in, faster for a carrying path. For 0 <= p <= 1 the gap after a time t of return lies between (1 - f) e^(-k t) and (1 - f) e^(-k t m/x_e), f the starting part of the end size x_e. A way in that would vanish stays while it is paid, and paid enough it drives out a better one on a shared pool. The kept size that costs the store least over a famine and the return is largest for a famine of a few 1/k and falls as T^(-1/p) for long ones.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_PW3_KEPT_PATHS"
+      ],
+      "note": "Topic 0.14 and the theory page. Form and mapping to organs are AI; the upkeep was added after seeing numbers from rats and frogs (LITERATURE_MAP_ORGANS_THAT_FOLLOW_USE), which are therefore no evidence. B, p, k, m, eta are inputs. Untested. FAILED tests on living bodies stay FAILED. Not UET-distinct. First confrontation, gizzards of red knots: FAILED (T061, C_GIZZARD_CARRYING_PATH)."
+    },
+    {
+      "claim_id": "C_GIZZARD_CARRYING_PATH",
+      "statement": "The gizzard of red knots shrinks on soft food and grows back on hard food by the law of kept paths as a carrying path: one clock and one exponent p < 0 for all groups and both directions, better than one clock for both ways and than a straight change that stops at a breakpoint.",
+      "level": "FAILED",
+      "evidence": [
+        "R_T061_KNOT_GIZZARD"
+      ],
+      "note": "Test Card T061 FAILED (2026-12-23): a straight change that stops describes seven phases better (score -5.3, limit -4); the sign of p is not determined. Loss in proportion to size does not describe this organ. C_KEPT_PATHS as formal mathematics is not hit. Mapping AI_FROM_FIELD, confirmed with the approval. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_CATCH_BY_MATCHING",
+      "statement": "For a thing without life that swings in one way, open toward the source at rate k, open elsewhere at o and burning at g (P = g F), the share of the arriving energy it burns is c = (4 k g/K)(K + s)/((K + s)^2 + 4 d^2), K = k + o + g, d the detuning and s how far what arrives is out of step (also the rate at which the source dies away). The best burning is sqrt((k + o)(k + o + s)): as fast as it is open when what arrives is in step, faster the rougher it is; then it catches k/(k + o), all with one opening and half with two equal ones. So the c(F) and P(F) of the main equation are not two free functions: in step the net intake is 2 sqrt(k F R) - (k + o) F, nothing when empty, most at F = k R/(k + o)^2 and nothing again when full, while for heat it is k(W - F), most when empty. Storing most, using most and lasting longest ask for different rates; no thing has all three. The same opening works both ways: heat passes at k g/(k + g) times the difference.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_CM1_CATCH"
+      ],
+      "note": "Topic 0.26, page R28; answers for things without life what the main equation left open. Critical coupling, coupled-mode theory and impedance matching are known; the reading as c(F) is AI. k and g still have to be measured. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_ENERGY_PASSED_ON",
+      "statement": "What is over for one body is a source for those who come later. Usable belongs to the energy and to the one who would use it: of light of temperature T the share 1 - (4/3)x + x^4/3, x = Tc/T, is usable among surroundings Tc, so the light the Earth sends out is 0 % usable on the Earth and 98.6 % at 2.725 K. For users in a row that burn what they gain and hand it on as heat at their own temperature T_i, the source R of the main equation is the waste of the one before, arriving later; no energy is lost, a later user goes on after an earlier one has ended, and what they share is room for disorder, sum of burnt/T_i <= R(1/Tc - 1/T0), not energy. Their uses can therefore add up to more than the energy: n(1 - (Tc/T0)^(1/n)) at best, up to ln(T0/Tc), 7.7 for sunlight handed down to 2.725 K, while a single user gets less than 1. For one body usable energy falls only as its reach shrinks, F = T D(state in reach || thermal in reach), and comes back if its reach stays and the energy is sent back.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_PO1_PASSED_ON"
+      ],
+      "note": "Author, 2026-12-24: energy only changes; when a mass is gone its energy is still in the universe and later ones can use it. Topic 0.26, the one page and R26. Petela, Carnot and monotone relative entropy are known, and the limit and the logarithm are those of Hewitt, McKenzie and Weiss (1975) for convection (found after registration, page R27); joining them to the main equation as a row of users is AI. The direction of time is put in; most light meets nobody. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_PLACE_PASSES_WITH_ENERGY",
+      "statement": "In space with a constant dark energy density rho_L a lone body of energy M holds the volume V = M/(2 rho_L), inside which a thing let go at rest comes to it and outside which it is carried off: every joule holds the same volume, 0.95 cubic km. When the body sends energy E away it loses E/(2 rho_L); the light on its way holds 2E/(2 rho_L a) as space grows a times, and whoever takes it up gains E/(2 rho_L a), so the place changes hands if taken up soon and fades if not. Summed over everything, phi = (rho_m + 2 rho_r)/(2 rho_L) is the share of space held and a''/a = H^2(1 - phi). Energy lost through the cosmic horizon raises its area by E/T of entropy.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_HP1_HELD_PLACE"
+      ],
+      "note": "Topic 0.26, page R25. The author (2026-12-24): what goes, for the body, is place. Zero-gravity radius, turnaround bound, Friedmann equation and horizon heat are known; reading them as place that is passed on is AI. Lone bodies, things at rest; too small to measure. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_STILL_RETURNABLE",
+      "statement": "A body that nothing feeds, of rest energy M with F = M - M0 left to burn, can gather at most the rapidity ln(M/M0); this follows from Einstein's equation, which for a radiating, accelerating body with Lambda demands light carrying off energy -dm/du and momentum m alpha. From rest in space expanding at a constant rate H the farthest place it can still reach is q c/H with q = F/(F + 2 M0) alone, sqrt(q) c/H pushing on something far heavier, between for any partner, and burning at once is best. Home is seen at a redshift z equal to its distance in c/H, so the body can still return if and only if z < q (or sqrt(q)); up to z = 1 it can still send word; beyond it only sees old light. Waiting without burning also loses home, after ln(q/z)/H.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_RT1_STILL_RETURNABLE"
+      ],
+      "note": "Topic 0.26, pages R22 and R24. The author (2026-12-24): the region we cannot return to is the real place in the universe and is tied to what can be observed. Speaks for one body with nothing coming in; energy from others widens the reach, up to the horizon. Constant expansion is the late limit of our universe. Rocket and horizon physics are known; the short forms were not found in what was read. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_NEAR_LAYERS",
+      "statement": "A thing that goes round at its own rate and is pulled by a layer of nearly the same rate with a weak sine pull of size K is held if and only if the difference of rates d is at most K, with the steady lead arcsin(d/K); otherwise it slips at the mean rate sqrt(d^2 - K^2), so a layer that does not hold it leaves only about K^2/(2 d). Pulls of one rate add as arrows: near agreement each phase counts with its share of the pull, and equal pulls half a turn apart hold nothing. Two that pull each other join if and only if |w1 - w2| <= k1 + k2 and then go at (k2 w1 + k1 w2)/(k1 + k2), a rate of neither; n small ones carry a large one once n k exceeds K; a tightly joined pair answers a third as one thing. Under noise D the shared information between a held thing and its layer is (K/D) r - ln I0(K/D) with r = I1/I0, the store of that boundary per T.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_NY1_NEAR_LAYERS"
+      ],
+      "note": "Topic 0.14, page R17; gives the third question of page R16 a number. Phase locking (Adler 1946) and coupled oscillators (Kuramoto) are known; the levels are read from them by AI. What sets K is not given; strong pulls, other shapes of pull and history are outside. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_STORE_ROUNDS",
+      "statement": "Count a life in rounds of the system's own store, N = (energy burnt)/F0. Then N = 1 - F_end/F0 + (net intake)/F0: a system without intake that runs empty lives exactly one round at any pace, and every further round is paid by intake. A fed system at pace u = P/F with outside danger h0 and unrepaired damage a per round (as a share of what kills) lives T = 1/(h0 + a u) and at most 1/a rounds; its life answers to pace, -d ln T/d ln u, by exactly the share of wear a u/(h0 + a u). With constant repair r and no outside danger wear never kills below the pace r/a. A system whose parts do not last from round to round has a = 0, and its life does not depend on its pace.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_SR1_STORE_ROUNDS"
+      ],
+      "note": "Statement 3 of core/UET_THEORY.md; the author's meaning of 'burns much, lives short' (chat 2026-12-21: relative to its own store). a, r, h0 and the choice of the own store are inputs. Known piece by piece (Miner's rule, battery calendar plus cycle ageing, rate of living, competing risks). Map: core/03_lanes/persistence/LITERATURE_MAP_STORE_ROUNDS_2026-12-21.md. Mapping to animals, batteries and flames is AI; no data comparison. Not UET-distinct as mathematics."
+    },
+    {
+      "claim_id": "C_WEAR_PLACE_OR_DEPTH",
+      "statement": "Let one sweep over a window of depth d of the own store do the damage d^s int w(x) dx. Then the wear per round is 2 d^s <w>. Windows centred on the rest level give a power of depth even for s = 0, so they cannot tell wear by place from wear by depth. Cutting a window into K equal windows can: a(wide)/mean a(tiles) = K^s for any w. For a store with quadratic energy about rest, s = 0 with w ~ |x - x*| is wear in proportion to the energy pushed away from rest and back, not to the energy passing through.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_WR1_WEAR_PLACE_OR_DEPTH"
+      ],
+      "note": "Refines C_STORE_ROUNDS, whose constant wear per round is s = 0 with constant w. Formal relation; no comparison with new data. Fatigue and battery ageing know the pieces. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_WEAR_DEPTH_POWER_LFP",
+      "statement": "For one lithium iron phosphate cell type at 40 C and 1C/1C, the wear per round of windows of 40, 10 and 5 % depth follows within a factor 1.2 in life from the dearness of the place, measured with three 20 % windows, times one power of the depth, measured with an 80 % window, added to the wear in storage.",
+      "level": "FAILED",
+      "evidence": [
+        "R_T059_BATTERY_WINDOWS"
+      ],
+      "note": "Test Card T059 FAILED (2026-12-22): q = 0.71, 1.77, 3.24 at 40, 10, 5 % depth. Capacity lost in shallow cycling of this cell type is in large part store that is present but cannot be reached and comes back (Spingler, Naumann, Jossen 2020), so it does not measure wear. C_WEAR_PLACE_OR_DEPTH as a formal relation is not hit."
+    },
+    {
+      "claim_id": "C_STORE_ROUNDS_BATTERY",
+      "statement": "For one lithium iron phosphate cell type at 40 C, mean charge 50 % and 80 % depth, the time to a capacity loss of 9 % at a pace of 6 to 16 full rounds of its own capacity per day is given within a factor 1.2 by T = 1/(h0 + a u), with h0 from storage and one wear per round a from the slowest pace (2.4 rounds per day).",
+      "level": "L2_CONFRONTED",
+      "evidence": [
+        "R_T057_BATTERY_ROUNDS"
+      ],
+      "note": "Test Card T057 PASS at the edge of its limit (2026-12-22): q = 1.19, 1.17, 1.20, 0.98, 1.07. Fragile: about one repeat in three would pass, and losses of 3-4 % give FAIL; wear per round varies between 4.5 and 5.9e-4. The field's own square-root form with C-rate dependence does equally well from the same two points. L2 approved by the author on 2026-12-22. Application of C_STORE_ROUNDS; not UET-distinct."
+    },
+    {
+      "claim_id": "C_STORE_ROUNDS_BATTERY_NMC",
+      "statement": "For one NMC / graphite-SiO cell type at 40 C, the time to a capacity loss of 6 to 11.5 % at three faster paces, averaged over three charge windows, is given within a factor 1.2 by h0 t + a N = 1, with h0 from stored cells and one wear per round a from the slowest pace in each window; in a single window the miss reaches a factor 1.3.",
+      "level": "L2_CONFRONTED",
+      "evidence": [
+        "R_T058_BATTERY_ROUNDS_NMC"
+      ],
+      "note": "Test Card T058 PASS (2026-12-22): q = 1.10, 1.11, 0.99, stable under redrawing the cells. The misses of the windows have opposite signs and partly cancel; no window alone would have passed. L2 approved by the author on 2026-12-22. Application of C_STORE_ROUNDS; not UET-distinct; the data authors' own model not compared."
     },
     {
       "claim_id": "C_PAIR_STORE",

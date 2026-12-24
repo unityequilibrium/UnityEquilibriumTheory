@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 109,
-    "entries": 1487,
+    "sources": 117,
+    "entries": 1565,
     "by_stream": {
       "book-history": 94,
-      "operations": 163,
-      "research": 1229,
+      "operations": 164,
+      "research": 1306,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -560,8 +560,48 @@
     },
     {
       "path": "2026/2026-12-16.md",
-      "sha256": "d520a02fa4e2e76cb19d3fecee66932ffc09fd0b73a800a48c5578a26855bba0",
+      "sha256": "90b215203bc9976da18027c5da1673c6eda713cbab5c48855c2db06ebe80dc29",
+      "entries": 16
+    },
+    {
+      "path": "2026/2026-12-17.md",
+      "sha256": "4041d981573e1bdeb3f9161bc2f742ab18ffa32d31d768df4f3f39e307df9454",
+      "entries": 2
+    },
+    {
+      "path": "2026/2026-12-18.md",
+      "sha256": "6b51eacf7f5f09a1ba6180182abda24376bd3aaf6158404ac5c98f3b8f3e2106",
+      "entries": 9
+    },
+    {
+      "path": "2026/2026-12-19.md",
+      "sha256": "cb270da7c93d29afab9d29b40e046adf481591ddb91d694445d71237ad542d6c",
+      "entries": 1
+    },
+    {
+      "path": "2026/2026-12-20.md",
+      "sha256": "4a91ba081e210da2f33ec810624fb96ba99410b69cfc02ee2e0f45735aa72879",
+      "entries": 4
+    },
+    {
+      "path": "2026/2026-12-21.md",
+      "sha256": "8fb32248e1638282354723e59625581ce62b46d2189077589d518ceb64ca55ad",
+      "entries": 9
+    },
+    {
+      "path": "2026/2026-12-22.md",
+      "sha256": "5824d12e8d555eb1fff4ce86731a6543312e37cd213508232a07eefab5966423",
       "entries": 15
+    },
+    {
+      "path": "2026/2026-12-23.md",
+      "sha256": "f0d874d739b2d2d23b30aa6c276f84d26ca55d3cbe07c59de6665172e2d5bc65",
+      "entries": 24
+    },
+    {
+      "path": "2026/2026-12-24.md",
+      "sha256": "9af0e19969e3b5cd8592549ff2699999f253fd5831cfd68b3b62a1ddbd3e5892",
+      "entries": 13
     },
     {
       "path": "2026-08-14.md",
@@ -30261,9 +30301,9 @@
       "source": "2026/2026-12-16.md",
       "anchor": "rc2-eddies-on-two-resources-pin-supercriticality-topic-010",
       "start_line": 144,
-      "end_line": 152,
+      "end_line": 153,
       "title": "RC2: eddies on two resources pin supercriticality (topic 0.10)",
-      "entry_sha256": "27b4a81d4e1ec3dd99fce94ba4a3ee17fd60dd7915f8106533bbd9173d34e96a",
+      "entry_sha256": "fd36a3481f19373629d9f29a91dbf0b4f874ea3f29d293084e8e12d5912ff67a",
       "stream": "research",
       "areas": [
         "research-core"
@@ -30274,6 +30314,1566 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-16.md#topic-010-rc3-to-rc5-the-sigma_e-estimate-and-t054-bam-natural-frequency-from-forcing",
+      "source": "2026/2026-12-16.md",
+      "anchor": "topic-010-rc3-to-rc5-the-sigma_e-estimate-and-t054-bam-natural-frequency-from-forcing",
+      "start_line": 154,
+      "end_line": 162,
+      "title": "Topic 0.10 RC3 to RC5, the sigma_E estimate and T054 (BAM natural frequency from forcing)",
+      "entry_sha256": "c0882ed8f5e9aae09cb13403f3a32cc15ab9159f74ba0ff06c14ba8052b6ed7b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-16",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-17.md#mars-bam-field-map-forcing-only-frequency-does-not-carry-over-no-card",
+      "source": "2026/2026-12-17.md",
+      "anchor": "mars-bam-field-map-forcing-only-frequency-does-not-carry-over-no-card",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Mars BAM field map: forcing-only frequency does not carry over (no card)",
+      "entry_sha256": "99d75236f9a1eb23811a2cf457a3c95665ff32bd0e5fa9e8acb775e861299f13",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-17",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-17.md#sw1-to-sw4-one-store-law-gives-swing-self-sustained-cycle-and-exit-core",
+      "source": "2026/2026-12-17.md",
+      "anchor": "sw1-to-sw4-one-store-law-gives-swing-self-sustained-cycle-and-exit-core",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "SW1 to SW4: one store law gives swing, self-sustained cycle and exit (core)",
+      "entry_sha256": "aba1b96c23adc1ab1d8d7910c286b8d738c0d0721d708f1a1e361bd0bde1e2a0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-17",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#topic-010-blind-seasonal-bam-line-brief-fit-error-stop-at-the-mapping",
+      "source": "2026/2026-12-18.md",
+      "anchor": "topic-010-blind-seasonal-bam-line-brief-fit-error-stop-at-the-mapping",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Topic 0.10 blind seasonal BAM line: brief, fit error, stop at the mapping",
+      "entry_sha256": "eec640e41ea9859ab8d9e649fffa18ac9c72377ea74797b19a359a2d5f7a43b7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#sw5-a-consumer-that-raises-its-own-supply-core",
+      "source": "2026/2026-12-18.md",
+      "anchor": "sw5-a-consumer-that-raises-its-own-supply-core",
+      "start_line": 13,
+      "end_line": 22,
+      "title": "SW5: a consumer that raises its own supply (core)",
+      "entry_sha256": "a957aadf7bba15635b3ca299262589285f1d5eaafe6fb6c0d223b66b9d8836ee",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#sw6-l-h-hysteresis-from-the-drain-alone-core",
+      "source": "2026/2026-12-18.md",
+      "anchor": "sw6-l-h-hysteresis-from-the-drain-alone-core",
+      "start_line": 23,
+      "end_line": 32,
+      "title": "SW6: L-H hysteresis from the drain alone (core)",
+      "entry_sha256": "60d0521c0dcaaddc482c9ec27cd540c7aff2d4e031ac8781d45ac25eb4ad53ea",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#sw7-zonal-flow-and-l-h-hysteresis-core",
+      "source": "2026/2026-12-18.md",
+      "anchor": "sw7-zonal-flow-and-l-h-hysteresis-core",
+      "start_line": 33,
+      "end_line": 42,
+      "title": "SW7: zonal flow and L-H hysteresis (core)",
+      "entry_sha256": "a24292f6908c662e63ef3dd3db764c9c2d10e53b03aee157ce121353349718f9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#field-map-l-h-hysteresis-versus-dithering-core-no-card",
+      "source": "2026/2026-12-18.md",
+      "anchor": "field-map-l-h-hysteresis-versus-dithering-core-no-card",
+      "start_line": 43,
+      "end_line": 52,
+      "title": "Field map: L-H hysteresis versus dithering (core, no card)",
+      "entry_sha256": "640a032c4c7856593d53b9e8081820f63980a02d2cdc018585dc341376ebd7f1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#blind-target-search-and-core-notes-topic-010-core-no-card",
+      "source": "2026/2026-12-18.md",
+      "anchor": "blind-target-search-and-core-notes-topic-010-core-no-card",
+      "start_line": 53,
+      "end_line": 62,
+      "title": "Blind-target search and core notes (topic 0.10, core; no card)",
+      "entry_sha256": "13e4ea7cfd4c072c6df7966e0c45776493184946b3246eb021220f7ca23429b9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#per-test-time-limit-for-core-tests-owner-chose-add-time-limit",
+      "source": "2026/2026-12-18.md",
+      "anchor": "per-test-time-limit-for-core-tests-owner-chose-add-time-limit",
+      "start_line": 63,
+      "end_line": 72,
+      "title": "Per-test time limit for core-tests (owner chose \"Add time limit\")",
+      "entry_sha256": "d90b91c281a650d80fb82011ec161124ff9f2aab5bbeaac2302b2d71252f1440",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#sw8-gradient-to-storm-lag-for-two-damping-placements-core-l1",
+      "source": "2026/2026-12-18.md",
+      "anchor": "sw8-gradient-to-storm-lag-for-two-damping-placements-core-l1",
+      "start_line": 73,
+      "end_line": 82,
+      "title": "SW8: gradient-to-storm lag for two damping placements (core, L1)",
+      "entry_sha256": "7a46351904cc894bea2e0141749d87d9dbd2332bba9f71e7e53a26b94f46f253",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-18.md#t055-drafted-measured-bam-lag-versus-damping-placement-core",
+      "source": "2026/2026-12-18.md",
+      "anchor": "t055-drafted-measured-bam-lag-versus-damping-placement-core",
+      "start_line": 83,
+      "end_line": 91,
+      "title": "T055 drafted: measured BAM lag versus damping placement (core)",
+      "entry_sha256": "6a5834b37d82974bd82d9fa000433a0cc3c61974c91eb25046f37a771eb2895b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-18",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-19.md#t056-drafted-era5-route-for-the-bam-gradient-to-heat-flux-lag-core",
+      "source": "2026/2026-12-19.md",
+      "anchor": "t056-drafted-era5-route-for-the-bam-gradient-to-heat-flux-lag-core",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "T056 drafted: ERA5 route for the BAM gradient-to-heat-flux lag (core)",
+      "entry_sha256": "a6b4d0d9a2589537204d98028d6cb52af781bff64e1f4b6c5524e09e2caafd69",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-19",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-20.md#t056-approved-by-the-author-before-any-era5-download-core",
+      "source": "2026/2026-12-20.md",
+      "anchor": "t056-approved-by-the-author-before-any-era5-download-core",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "T056 approved by the author before any ERA5 download (core)",
+      "entry_sha256": "7c53c5003fb4bcfdcba57c900b07bf7dfff4bbcda615d07c31ee9efbf3d3c91e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-20",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-20.md#t056-amendment-era5-requested-in-5-year-packages-core",
+      "source": "2026/2026-12-20.md",
+      "anchor": "t056-amendment-era5-requested-in-5-year-packages-core",
+      "start_line": 13,
+      "end_line": 22,
+      "title": "T056 amendment: ERA5 requested in 5-year packages (core)",
+      "entry_sha256": "0204979d6b08e18c43a61aca127553189f3c9e53508a347f8e80842c18ad0c41",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-20",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-20.md#t056-5-year-packages-refused-by-cds-back-to-one-request-per-year-core",
+      "source": "2026/2026-12-20.md",
+      "anchor": "t056-5-year-packages-refused-by-cds-back-to-one-request-per-year-core",
+      "start_line": 23,
+      "end_line": 32,
+      "title": "T056: 5-year packages refused by CDS; back to one request per year (core)",
+      "entry_sha256": "ec51f9a69c535a9ea70085858f8619905cdd385b2bbd7507ad65ceb799668fbf",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-20",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-20.md#st1-exact-time-step-for-the-store-law-core",
+      "source": "2026/2026-12-20.md",
+      "anchor": "st1-exact-time-step-for-the-store-law-core",
+      "start_line": 33,
+      "end_line": 41,
+      "title": "ST1: exact time step for the store law (core)",
+      "entry_sha256": "2d94a721bdd0292cc5b6a2913c9c90e123ba8fb129a1bf0bd48b86d6efdbcf25",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-20",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-21.md#report-is-uet-a-theory-yet-and-what-six-weeks-of-work-gave-it-core",
+      "source": "2026/2026-12-21.md",
+      "anchor": "report-is-uet-a-theory-yet-and-what-six-weeks-of-work-gave-it-core",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Report: is UET a theory yet, and what six weeks of work gave it (core)",
+      "entry_sha256": "277fd4f1b4b7692b3642f821981252a29838de550dedbc0a9dd333eb75275847",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-21",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-21.md#uet-theory-written-as-one-document-compared-with-its-nearest-rivals-core",
+      "source": "2026/2026-12-21.md",
+      "anchor": "uet-theory-written-as-one-document-compared-with-its-nearest-rivals-core",
+      "start_line": 13,
+      "end_line": 22,
+      "title": "UET theory written as one document, compared with its nearest rivals (core)",
+      "entry_sha256": "2c80fff0988aa36f194c02eb788bafddf683f5e4623d538489ea02c73ec7058c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-21",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-21.md#jm1-the-store-threshold-for-every-part-three-ways-a-rich-system-starves-a-part-core",
+      "source": "2026/2026-12-21.md",
+      "anchor": "jm1-the-store-threshold-for-every-part-three-ways-a-rich-system-starves-a-part-core",
+      "start_line": 23,
+      "end_line": 32,
+      "title": "JM1: the store threshold for every part; three ways a rich system starves a part (core)",
+      "entry_sha256": "f63df7bdbc57874d78d672c9c92de87368513c4f79cb38b1f4ce52a3c8ea9b55",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-21",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-21.md#rivals-read-further-the-joining-point-of-the-theory-is-already-in-kipping-2025-core",
+      "source": "2026/2026-12-21.md",
+      "anchor": "rivals-read-further-the-joining-point-of-the-theory-is-already-in-kipping-2025-core",
+      "start_line": 33,
+      "end_line": 42,
+      "title": "Rivals read further; the joining point of the theory is already in Kipping 2025 (core)",
+      "entry_sha256": "179960948210c06876dcc6f8ae1565d35f281dac3b6dadb9164384a79ce9e6bc",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-21",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-21.md#vl1-joining-persistence-selection-and-detection-bias-what-sight-says-about-fed-systems-core",
+      "source": "2026/2026-12-21.md",
+      "anchor": "vl1-joining-persistence-selection-and-detection-bias-what-sight-says-about-fed-systems-core",
+      "start_line": 43,
+      "end_line": 52,
+      "title": "VL1: joining persistence selection and detection bias; what sight says about fed systems (core)",
+      "entry_sha256": "09b9d717322f8320fba7d7c01fa4300bcc85bd18434b504de4b5854bd1a50e4b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-21",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-21.md#uet-theory-draft-4-the-authors-sight-says-nothing-about-the-future-put-back-core",
+      "source": "2026/2026-12-21.md",
+      "anchor": "uet-theory-draft-4-the-authors-sight-says-nothing-about-the-future-put-back-core",
+      "start_line": 53,
+      "end_line": 62,
+      "title": "UET theory draft 4: the author's \"sight says nothing about the future\" put back (core)",
+      "entry_sha256": "d4f13a335876e498d8ab48ee4cb397484b91c148a90401e65e2effa03e862b97",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-21",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-21.md#real-cases-against-the-fed-row-of-section-4-corrected-no-card-drafted-core",
+      "source": "2026/2026-12-21.md",
+      "anchor": "real-cases-against-the-fed-row-of-section-4-corrected-no-card-drafted-core",
+      "start_line": 63,
+      "end_line": 72,
+      "title": "Real cases against the fed row of section 4: corrected, no card drafted (core)",
+      "entry_sha256": "e7cd09b9a4aff5e98a5cbf46179d03335e07429ac72eebab90a22a3a7ef5604c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-21",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-21.md#sr1-lives-counted-in-rounds-of-the-own-store-wear-needs-lasting-parts-not-life-core",
+      "source": "2026/2026-12-21.md",
+      "anchor": "sr1-lives-counted-in-rounds-of-the-own-store-wear-needs-lasting-parts-not-life-core",
+      "start_line": 73,
+      "end_line": 82,
+      "title": "SR1: lives counted in rounds of the own store; wear needs lasting parts, not life (core)",
+      "entry_sha256": "b7e1e8e0cef9c51d226de8bc50ecf1556dd96a4acab1201cb7e5bf4085883187",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-21",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-21.md#t057-drafted-battery-life-at-other-paces-from-storage-and-one-slow-pace-core",
+      "source": "2026/2026-12-21.md",
+      "anchor": "t057-drafted-battery-life-at-other-paces-from-storage-and-one-slow-pace-core",
+      "start_line": 83,
+      "end_line": 91,
+      "title": "T057 drafted: battery life at other paces from storage and one slow pace (core)",
+      "entry_sha256": "6bb5354ddddd52b4fbe926a1e27b4594ad3662ead7c56e6e3a0e7dae71dbc25f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-21",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#t057-run-pass-at-the-edge-of-its-limit-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "t057-run-pass-at-the-edge-of-its-limit-core",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "T057 run: PASS at the edge of its limit (core)",
+      "entry_sha256": "bdbe5e534153b4e06a11b53119538cdd17e99b1337ef128a031e7b9b4c4d664b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#t057-author-approves-l2-standards",
+      "source": "2026/2026-12-22.md",
+      "anchor": "t057-author-approves-l2-standards",
+      "start_line": 13,
+      "end_line": 22,
+      "title": "T057: author approves L2 (standards)",
+      "entry_sha256": "d361792b4032f538ef767b18f78eb43815e42bc1ab64486758ad8820312cb6af",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#t058-drafted-a-second-cell-type-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "t058-drafted-a-second-cell-type-core",
+      "start_line": 23,
+      "end_line": 32,
+      "title": "T058 drafted: a second cell type (core)",
+      "entry_sha256": "f47eb6c44c93d64d7bb40914dca1d00aaa30f8a952ac6de220d5905def985124",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#t058-run-pass-on-average-opposite-misses-in-single-windows-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "t058-run-pass-on-average-opposite-misses-in-single-windows-core",
+      "start_line": 33,
+      "end_line": 42,
+      "title": "T058 run: PASS on average, opposite misses in single windows (core)",
+      "entry_sha256": "c1d4d464268f85c3a75429408b0f8b5e7eeaa59442ff1b0b2e638a6bb57be9b6",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#t058-author-approves-l2-standards",
+      "source": "2026/2026-12-22.md",
+      "anchor": "t058-author-approves-l2-standards",
+      "start_line": 43,
+      "end_line": 52,
+      "title": "T058: author approves L2 (standards)",
+      "entry_sha256": "69f151c6f23a878f54ac0e246e95f46476f2df5b17928706b25494bb5d7061a1",
+      "stream": "research",
+      "areas": [
+        "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#t058-reader-test-now-runs-on-github-too-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "t058-reader-test-now-runs-on-github-too-core",
+      "start_line": 53,
+      "end_line": 62,
+      "title": "T058 reader test now runs on GitHub too (core)",
+      "entry_sha256": "e8125d6785f6e956c3ba9bd722d6ef17ebeb754e6ad824f1cd6e9eaf3b75f5c0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#wr1-wear-by-place-or-by-depth-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "wr1-wear-by-place-or-by-depth-core",
+      "start_line": 63,
+      "end_line": 72,
+      "title": "WR1: wear by place or by depth (core)",
+      "entry_sha256": "3848c82290e0ecd2e408f683a1967ccb5d13ce685012862c7cedcbd18443c13e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#t059-drafted-depth-and-place-of-use-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "t059-drafted-depth-and-place-of-use-core",
+      "start_line": 73,
+      "end_line": 82,
+      "title": "T059 drafted: depth and place of use (core)",
+      "entry_sha256": "970a9e56fe8d8ed3cc540b5c0a705d4aa0d97f3ef2f506606e035fb1c2bf6a87",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#t059-run-failed-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "t059-run-failed-core",
+      "start_line": 83,
+      "end_line": 92,
+      "title": "T059 run: FAILED (core)",
+      "entry_sha256": "ee74c8d38d7246e69888cdb8679a594bede247461658137f90546d20bbce96d1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#sk1-stuck-store-against-broken-store-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "sk1-stuck-store-against-broken-store-core",
+      "start_line": 93,
+      "end_line": 102,
+      "title": "SK1: stuck store against broken store (core)",
+      "entry_sha256": "8fe88aa8f56509b43e297a58bad755890da7fd144be2fa30fe128c296145606e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#t060-drafted-stuck-store-in-ten-windows-of-use-battery",
+      "source": "2026/2026-12-22.md",
+      "anchor": "t060-drafted-stuck-store-in-ten-windows-of-use-battery",
+      "start_line": 103,
+      "end_line": 112,
+      "title": "T060 drafted: stuck store in ten windows of use (battery)",
+      "entry_sha256": "af2c70913f489f172f3ebfa7eaf6a669a4ef08b1039884e44a95a3afeefbebb5",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#t060-run-failed-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "t060-run-failed-core",
+      "start_line": 113,
+      "end_line": 122,
+      "title": "T060 run: FAILED (core)",
+      "entry_sha256": "429df8e4d4868c7be6ca277c58c7ef6b5c82d5e04bf50d1b68e7fcbac366ac71",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#paper-1-begun-the-six-statements-as-one-account-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "paper-1-begun-the-six-statements-as-one-account-core",
+      "start_line": 123,
+      "end_line": 132,
+      "title": "Paper 1 begun: the six statements as one account (core)",
+      "entry_sha256": "9837134f661537f82f45412fef8a289a40ead8ff085b7fd10d5a0051cb663fc4",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#paper-1-draft-2-references-read-least-burn-sourced-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "paper-1-draft-2-references-read-least-burn-sourced-core",
+      "start_line": 133,
+      "end_line": 142,
+      "title": "Paper 1, draft 2: references read, least burn sourced (core)",
+      "entry_sha256": "ddabc8f887b8058f5b0301f08287dffa36a65d3c82d03ed3d7b6199102069e48",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-22.md#paths-that-build-themselves-core",
+      "source": "2026/2026-12-22.md",
+      "anchor": "paths-that-build-themselves-core",
+      "start_line": 143,
+      "end_line": 151,
+      "title": "Paths that build themselves (core)",
+      "entry_sha256": "e7bcd4356dea11cf798ec534e00b703e61d34f2512cd1739930eab0f21da772d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-22",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#ways-in-that-build-themselves-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "ways-in-that-build-themselves-core",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Ways in that build themselves (core)",
+      "entry_sha256": "09f1cc6638ccbf53a5f723b5622d7e21792721646d5622ac738848bdb77a9940",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#field-map-of-organs-that-follow-food-and-use-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "field-map-of-organs-that-follow-food-and-use-core",
+      "start_line": 13,
+      "end_line": 22,
+      "title": "Field map of organs that follow food and use (core)",
+      "entry_sha256": "080fe1518434b74a62623f0234c47903c9d67146a8d1501e593d525eea27adea",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#paths-kept-while-idle-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "paths-kept-while-idle-core",
+      "start_line": 23,
+      "end_line": 32,
+      "title": "Paths kept while idle (core)",
+      "entry_sha256": "d7a8c661019c76b1fd2b2e651867644dae1fe43b001412079e9f7b4c45bbaf2b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#data-that-could-decide-the-law-of-kept-paths-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "data-that-could-decide-the-law-of-kept-paths-core",
+      "start_line": 33,
+      "end_line": 42,
+      "title": "Data that could decide the law of kept paths (core)",
+      "entry_sha256": "4f2c356cdcc4c23c8b1c1b103e7c575b2c1fceb81ac0cb0513cc4d4ced9d9e40",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#draft-of-t061-gizzards-of-red-knots-and-the-law-of-kept-paths-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "draft-of-t061-gizzards-of-red-knots-and-the-law-of-kept-paths-core",
+      "start_line": 43,
+      "end_line": 52,
+      "title": "Draft of T061: gizzards of red knots and the law of kept paths (core)",
+      "entry_sha256": "f4cf6a11471bcdd0ddaa05fd1bbbc7b2b6e291b686c39cb9fa1435e64cfa5e18",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#t061-run-gizzards-of-red-knots-failed-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "t061-run-gizzards-of-red-knots-failed-core",
+      "start_line": 53,
+      "end_line": 62,
+      "title": "T061 run: gizzards of red knots, FAILED (core)",
+      "entry_sha256": "8b38bd4b583210061d96d481e6bbe21023b54e2f2bf921d2756120c594114473",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#paper-1-draft-3-words-and-logic-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "paper-1-draft-3-words-and-logic-core",
+      "start_line": 63,
+      "end_line": 72,
+      "title": "Paper 1 draft 3: words and logic (core)",
+      "entry_sha256": "1dcbbe3ea3ac6ea941124edf0eb234855c82c1d58b8f8e7d7eac64c42c8e758a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#paper-1-english-draft-1-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "paper-1-english-draft-1-core",
+      "start_line": 73,
+      "end_line": 82,
+      "title": "Paper 1: English draft 1 (core)",
+      "entry_sha256": "44b271feb9587b8f6c8d5384155addb1b3136b2fa9deb748328e58e51be0dd68",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#paper-1-author-name-and-the-last-reference-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "paper-1-author-name-and-the-last-reference-core",
+      "start_line": 83,
+      "end_line": 92,
+      "title": "Paper 1: author name and the last reference (core)",
+      "entry_sha256": "7043253f7280c0eea3884a143c718f31b98a114e0016e6257890e5bd7a00a1aa",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#paper-1-results-1-to-8-confirmed-result-9-added-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "paper-1-results-1-to-8-confirmed-result-9-added-core",
+      "start_line": 93,
+      "end_line": 102,
+      "title": "Paper 1: results 1 to 8 confirmed, result 9 added (core)",
+      "entry_sha256": "b11a53d5a65208c5f96c8c29d1f909132bf11e8cb31df139f6c639058538772a",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#the-authors-core-theory-book-read-against-the-theory-text-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "the-authors-core-theory-book-read-against-the-theory-text-core",
+      "start_line": 103,
+      "end_line": 112,
+      "title": "The author's core theory book read against the theory text (core)",
+      "entry_sha256": "6ba27c178d2a750241cb27baf81b27508006c5ba8a4ec47e9a1301009a19a4f0",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#theory-redrafted-around-the-authors-chain-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "theory-redrafted-around-the-authors-chain-core",
+      "start_line": 113,
+      "end_line": 122,
+      "title": "Theory redrafted around the author's chain (core)",
+      "entry_sha256": "63dbffb816f96a8460636327e24f0e019f483da4f0da5f9309b6afd89138101e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#redraft-of-the-theory-withdrawn-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "redraft-of-the-theory-withdrawn-core",
+      "start_line": 123,
+      "end_line": 132,
+      "title": "Redraft of the theory withdrawn (core)",
+      "entry_sha256": "3e55f3c4bdd94d259492a49de6a661570d1c89ccbc6927e394deab255c765284",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#theory-text-split-into-core-and-extensions-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "theory-text-split-into-core-and-extensions-core",
+      "start_line": 133,
+      "end_line": 142,
+      "title": "Theory text split into core and extensions (core)",
+      "entry_sha256": "b000394f40988a4b1028a43f1d0f13aa887744493980df474175b9d9dc892675",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#the-author-accepts-the-core-theory-text-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "the-author-accepts-the-core-theory-text-core",
+      "start_line": 143,
+      "end_line": 152,
+      "title": "The author accepts the core theory text (core)",
+      "entry_sha256": "95f91527543078dffd19a3b5b08e961fccc8542325f859f414e03208da34cc58",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#field-map-order-and-levels-core",
+      "source": "2026/2026-12-23.md",
+      "anchor": "field-map-order-and-levels-core",
+      "start_line": 153,
+      "end_line": 162,
+      "title": "Field map: order and levels (core)",
+      "entry_sha256": "16130bf128d1ab12df965b4bc1502f4400ab4de10cb12e50a72c4551b4f98a59",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#r16-one-thing-in-many-layers-topic-014",
+      "source": "2026/2026-12-23.md",
+      "anchor": "r16-one-thing-in-many-layers-topic-014",
+      "start_line": 163,
+      "end_line": 172,
+      "title": "R16: one thing in many layers (topic 0.14)",
+      "entry_sha256": "7628c86c6c478edc913afc35c57b040637116a12d04cbd5b736e4a8e7081187f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#ny1-and-r17-layers-of-nearly-one-speed-core-topic-014",
+      "source": "2026/2026-12-23.md",
+      "anchor": "ny1-and-r17-layers-of-nearly-one-speed-core-topic-014",
+      "start_line": 173,
+      "end_line": 182,
+      "title": "NY1 and R17: layers of nearly one speed (core, topic 0.14)",
+      "entry_sha256": "5912e63fdf9ecf4ec96fbcad4d01dc2365b4910dcecc6bbed975386b51c6e758",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#review-computing-systems-within-systems-and-the-first-scope-topic-014",
+      "source": "2026/2026-12-23.md",
+      "anchor": "review-computing-systems-within-systems-and-the-first-scope-topic-014",
+      "start_line": 183,
+      "end_line": 192,
+      "title": "Review: computing systems within systems, and the first scope (topic 0.14)",
+      "entry_sha256": "37fdaa5010e3cd8682c5e9a15ff818ecec25b16545d8962327b4c986e68096fd",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#r18-work-in-one-organisation-three-causes-of-waiting-topic-014",
+      "source": "2026/2026-12-23.md",
+      "anchor": "r18-work-in-one-organisation-three-causes-of-waiting-topic-014",
+      "start_line": 193,
+      "end_line": 202,
+      "title": "R18: work in one organisation, three causes of waiting (topic 0.14)",
+      "entry_sha256": "5638944d82d73f446ee5de4b3cd64df2e2ba382440aa103a13718447f035756e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#review-the-santa-fe-institutes-way-of-studying-complex-systems-topic-014",
+      "source": "2026/2026-12-23.md",
+      "anchor": "review-the-santa-fe-institutes-way-of-studying-complex-systems-topic-014",
+      "start_line": 203,
+      "end_line": 212,
+      "title": "Review: the Santa Fe Institute's way of studying complex systems (topic 0.14)",
+      "entry_sha256": "1aa608b2051a2eb37bd1190fd30d8823751b78b5f66affc568f307b8a658356b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#r19-when-order-made-by-the-parts-settles-holds-or-never-settles-topic-014",
+      "source": "2026/2026-12-23.md",
+      "anchor": "r19-when-order-made-by-the-parts-settles-holds-or-never-settles-topic-014",
+      "start_line": 213,
+      "end_line": 222,
+      "title": "R19: when order made by the parts settles, holds or never settles (topic 0.14)",
+      "entry_sha256": "7bdcdabe106fa6296101ec6417a92f50651007a030b98424fd8744bf2c076124",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#r20-calm-lets-the-brake-go-custom-as-the-order-of-a-higher-layer-topic-014",
+      "source": "2026/2026-12-23.md",
+      "anchor": "r20-calm-lets-the-brake-go-custom-as-the-order-of-a-higher-layer-topic-014",
+      "start_line": 223,
+      "end_line": 232,
+      "title": "R20: calm lets the brake go; custom as the order of a higher layer (topic 0.14)",
+      "entry_sha256": "ef8f6fd0b0d566594bd59b24912975a7aef4532f7c1d2bc7c30816152a0c04b1",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-23.md#r21-what-holds-the-custom-three-layers-joined-topic-014",
+      "source": "2026/2026-12-23.md",
+      "anchor": "r21-what-holds-the-custom-three-layers-joined-topic-014",
+      "start_line": 233,
+      "end_line": 241,
+      "title": "R21: what holds the custom, three layers joined (topic 0.14)",
+      "entry_sha256": "9819e70e4ad4c6b3da62463a5174f9266a853af441183cb3b7a68862710f58f3",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-23",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#r22-the-place-we-cannot-return-to-topic-026",
+      "source": "2026/2026-12-24.md",
+      "anchor": "r22-the-place-we-cannot-return-to-topic-026",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "R22: the place we cannot return to (topic 0.26)",
+      "entry_sha256": "39e9cabf09e13bb1c209fff93f70c3ee19b1525b5a3c6e882107851e4d69164e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#r23-drifting-together-unseen-r19-r21-joined-to-r22-topic-014",
+      "source": "2026/2026-12-24.md",
+      "anchor": "r23-drifting-together-unseen-r19-r21-joined-to-r22-topic-014",
+      "start_line": 13,
+      "end_line": 22,
+      "title": "R23: drifting together unseen; R19-R21 joined to R22 (topic 0.14)",
+      "entry_sha256": "98ba0bd577a0c60f267dae397ee66c8e6688688dc00eaa42ef706ca48820e10e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#r24-still-returnable-energy-left-place-and-picture-from-one-law-topic-026",
+      "source": "2026/2026-12-24.md",
+      "anchor": "r24-still-returnable-energy-left-place-and-picture-from-one-law-topic-026",
+      "start_line": 23,
+      "end_line": 32,
+      "title": "R24: still returnable? energy left, place and picture from one law (topic 0.26)",
+      "entry_sha256": "6fbd9d9ea296bc68a85bdcbdc5636abbc683fc2628c6a1430d3cedacf3fcd560",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#r25-the-place-a-body-holds-the-space-equation-gives-the-energy-law-topic-026",
+      "source": "2026/2026-12-24.md",
+      "anchor": "r25-the-place-a-body-holds-the-space-equation-gives-the-energy-law-topic-026",
+      "start_line": 33,
+      "end_line": 42,
+      "title": "R25: the place a body holds; the space equation gives the energy law (topic 0.26)",
+      "entry_sha256": "7f98dff8298f6a295717e34217ad918b8db180344f1f3b3745f088f63c75fa2e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#r26-why-usable-energy-falls-when-energy-does-not-topic-026",
+      "source": "2026/2026-12-24.md",
+      "anchor": "r26-why-usable-energy-falls-when-energy-does-not-topic-026",
+      "start_line": 43,
+      "end_line": 52,
+      "title": "R26: why usable energy falls when energy does not (topic 0.26)",
+      "entry_sha256": "44d8365977d14cf2beda987784fc0fcd7beb135e5116a86cef5edd067d3a786e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#one-page-for-the-author-on-the-physics-base-topic-026",
+      "source": "2026/2026-12-24.md",
+      "anchor": "one-page-for-the-author-on-the-physics-base-topic-026",
+      "start_line": 53,
+      "end_line": 62,
+      "title": "One page for the author on the physics base (topic 0.26)",
+      "entry_sha256": "8e7ca8b6ca7a5b5a6d18a408c89a9ec9da85ec6a3245f8620e988a4bc98176dd",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#the-authors-correction-of-the-one-page-topic-026",
+      "source": "2026/2026-12-24.md",
+      "anchor": "the-authors-correction-of-the-one-page-topic-026",
+      "start_line": 63,
+      "end_line": 72,
+      "title": "The author's correction of the one page (topic 0.26)",
+      "entry_sha256": "05c15859c0afeae889756cfcb1ed8bb9cd1dc5be423ca027a15689adef3ddddb",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#the-one-page-rewritten-energy-is-passed-on-topic-026",
+      "source": "2026/2026-12-24.md",
+      "anchor": "the-one-page-rewritten-energy-is-passed-on-topic-026",
+      "start_line": 73,
+      "end_line": 82,
+      "title": "The one page rewritten: energy is passed on (topic 0.26)",
+      "entry_sha256": "901ce1681095808bd04c54304160f73ee290bafe5f9a9a6ab41780b88670e830",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#rt1-hp1-po1-the-physics-base-in-core-code-three-claims-at-l1",
+      "source": "2026/2026-12-24.md",
+      "anchor": "rt1-hp1-po1-the-physics-base-in-core-code-three-claims-at-l1",
+      "start_line": 83,
+      "end_line": 92,
+      "title": "RT1, HP1, PO1: the physics base in core code, three claims at L1",
+      "entry_sha256": "6ad35b26099ec367630ef19115f26b779e07cbd337888d0fab436f3b4e75fb36",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#uet_theory-draft-20",
+      "source": "2026/2026-12-24.md",
+      "anchor": "uet_theory-draft-20",
+      "start_line": 93,
+      "end_line": 102,
+      "title": "UET_THEORY draft 20",
+      "entry_sha256": "8ca2b956d7a0f25727d3c53c1ca9141be57336eddd2ba15f2c15117697d80beb",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#r27-can-data-judge-the-passing-on-law-topic-026",
+      "source": "2026/2026-12-24.md",
+      "anchor": "r27-can-data-judge-the-passing-on-law-topic-026",
+      "start_line": 103,
+      "end_line": 112,
+      "title": "R27: can data judge the passing-on law? (topic 0.26)",
+      "entry_sha256": "92bc46fbaea0064c38b606fe749e163508bf36ac576ba77355d17cfa9a7a58de",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#cm1-how-much-the-later-one-catches-c_catch_by_matching-l1",
+      "source": "2026/2026-12-24.md",
+      "anchor": "cm1-how-much-the-later-one-catches-c_catch_by_matching-l1",
+      "start_line": 113,
+      "end_line": 122,
+      "title": "CM1: how much the later one catches (C_CATCH_BY_MATCHING, L1)",
+      "entry_sha256": "2091c8505558cdb70f9fd58368e5cdf97000de10d1d0ea79545d0b68ed56ea43",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#uet_theory-draft-21",
+      "source": "2026/2026-12-24.md",
+      "anchor": "uet_theory-draft-21",
+      "start_line": 123,
+      "end_line": 131,
+      "title": "UET_THEORY draft 21",
+      "entry_sha256": "1f467834665c6c0bf58e9c4d7ab258edabfe048cbf3e8c031621da1327732abb",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
       "legacy_root_path": false
     },
     {

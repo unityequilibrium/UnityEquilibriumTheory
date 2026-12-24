@@ -1,0 +1,25 @@
+{
+  "dataset": "Naumann et al., ageing of a commercial LiFePO4/graphite cell (Sony/Murata), storage and cycling, 29 months",
+  "licence": "CC BY 4.0",
+  "files": [
+    {
+      "role": "storage",
+      "name_at_source": "DischargeCapacity.xlsx",
+      "dataset_doi": "10.17632/kxh42bfgtj.1",
+      "page": "https://data.mendeley.com/datasets/kxh42bfgtj/1",
+      "size_bytes": 18248,
+      "sha256": "c684bdb2adc7314d7cf943b472068694e20425af8f84fbf249d5d7554dc7e3f0",
+      "path": "docs/data/external/batteries/naumann_lfp/calendar_DischargeCapacity.xlsx"
+    },
+    {
+      "role": "use",
+      "name_at_source": "xCyC_80DOD_40°C_Capacity_CC_CV_FEC.mat",
+      "dataset_doi": "10.17632/6hgyr25h8d.1",
+      "page": "https://data.mendeley.com/datasets/6hgyr25h8d/1",
+      "size_bytes": 6982,
+      "sha256": "a5022e805a20a64a81e1699dec7bd63c73d8e7959543ec9df78cef99ef3ed782",
+      "path": "docs/data/external/batteries/naumann_lfp/cycle_xCyC_80DOD_40C_Capacity_CC_CV_FEC.mat"
+    }
+  ],
+  "note": "Fixed 2026-12-21 for T057, before any file was downloaded. Sizes and sha256 are the values the Mendeley Data repository publishes in its file list. No measured value has been seen; the authors' fitted constants are known from their public code. Prepared by Claude Opus 5.5."
+}

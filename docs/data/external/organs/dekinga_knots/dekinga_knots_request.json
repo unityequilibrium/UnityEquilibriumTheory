@@ -1,0 +1,48 @@
+{
+  "dataset": "Dekinga, Dietz, Koolhaas, Piersma 2001, Time course and reversibility of changes in the gizzards of red knots alternately eating hard and soft food, J. Exp. Biol. 204, 2167",
+  "source_page": "https://research.rug.nl/files/6664015/2001JExpBiolDekinga.pdf",
+  "licence": "Copyright of the journal; personal use. The PDF and its figures are not kept in the repository; only numbers read from them.",
+  "pdf_sha256": "3bf3e419ce679420ccc6cead03151980a3c78fe88ae7e9dc847c65981e7b1837",
+  "design": {
+    "groups": {
+      "A": 10,
+      "B": 9,
+      "C": 11
+    },
+    "phases": [
+      [
+        "A_down",
+        "hard to soft"
+      ],
+      [
+        "B1_down",
+        "hard to soft"
+      ],
+      [
+        "B2_down",
+        "hard to soft"
+      ],
+      [
+        "A_up",
+        "soft to hard"
+      ],
+      [
+        "B1_up",
+        "soft to hard"
+      ],
+      [
+        "B2_up",
+        "soft to hard"
+      ],
+      [
+        "C_up",
+        "soft to hard, first hard food in a year or more"
+      ]
+    ],
+    "measured": "ultrasound every second day in the group on trial, observer blind to group",
+    "mass_from_width": "M = -5.35 + 7.88 W, r2 = 0.700, 21 dead birds",
+    "repeatability_of_width": 0.66
+  },
+  "reading_rule": "After approval: the figure of gizzard mass against days since the switch; middle of each mark, axes from their ticks (vector coordinates of the file if it has them). Kept as knot_gizzard_reading.json: phases with id, up, days, grams, printed_start_g (initial mass of Table 2).",
+  "note": "Prepared 2026-12-23 by Claude Opus 5.6 for the draft of T061. The author saved the PDF. Methods read in full; digits in abstract, results and captions masked; no figure opened. Seen: end values in the abstract, start masses in Table 1."
+}

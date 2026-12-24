@@ -1,0 +1,266 @@
+# Why some things last, and what seeing them tells us: one set of rules for systems that must burn energy to persist
+
+> **English draft 1 of the first paper (2026-12-23).** Author: Jirawat Chitkhanti. Written, derived and coded by Claude Opus 5.6 from six statements that the author confirmed on 2026-12-21 and, in the form of Section 2, on 2026-12-23.
+> It follows [draft 3 in Thai](PAPER1_FOUNDATION_DRAFT_TH.md), which is the version the author checks. Where the two differ, the Thai draft holds.
+> **Not submitted anywhere.** The author has confirmed the six premises and, from an explanation in plain words, results R1–R8 (2026-12-23); R9 and the rest of the text are not yet confirmed. **[AI]** marks interpretations that the author may correct.
+
+## Abstract
+
+Everything decays, yet some things last, and we know the things that last only through images older than the present. We treat both facts with one set of rules. We start from six premises: an energy balance, a necessary burn, an end, limited paths, delayed news, and traces. Four come from established physics; the necessary burn and the end define which systems we speak of. We show (a) that the six can hold together, (b) that none follows from the other five and that dropping any of them loses a conclusion, and (c) that the main results follow by mathematics that can be checked by hand. Anything older than its initial energy allows must have been supplied from outside. A system with enough energy in total can still lose some of its parts. Whether a system is open or closed depends on the time span in question. Being seen often, being numerous and lasting long are three different things. A system in balance looks as if nothing were happening until the balance is lost. We report the comparisons with data that failed along with those that passed. We claim no new law of nature, and the framework does not yet give a result that differs from existing theory.
+
+## 1. The question
+
+A candle goes out when its wax is gone. A town can run short of food while the country has a surplus. A star seen tonight may no longer exist. Each field has its own account of such cases. We ask whether they can share **one set of rules** and, if so, what must be accepted first.
+
+We offer a list of premises that can be counted, the job each one does, and the limits beyond which the rules do not apply.
+
+## 2. Premises
+
+| Term | Meaning |
+|---|---|
+| **Usable energy F** | Energy that can still do work (free energy), relative to the place where waste is dumped. It is counted from the least level needed to keep the system's form, so F = 0 means that this level has been reached. |
+| **Burn P** | The rate at which usable energy becomes unusable: temperature times the rate of entropy production. |
+| **F₀** | Usable energy at the start. |
+
+| | Premise | As an equation | Origin |
+|---|---|---|---|
+| **A1 Balance** | Usable energy does not appear from nothing. | `dF/dt = S − P − l + inflow from other systems − outflow to other systems` | Energy conservation and the second law |
+| **A2 Necessary burn** | While a system keeps its form it burns at least p. | `P ≥ p > 0` | Defines the systems we speak of; the value of p is from Horowitz et al. [1] |
+| **A3 End** | A system is gone when it reaches the least level or is destroyed from outside. | `F = 0`, or a hit | Definition |
+| **A4 Paths** | A path between systems carries a limited flow. | `0 ≤ J ≤ K` | Every real path has a limit |
+| **A5 News** | What is known about another system is always old. | age of the news `a > 0` | Finite signal speed |
+| **A6 Trace** | Burning leaves a change outside, and a system is seen only through what its burning gives off. | entropy `P/T` per unit time; weight in what is seen `(εP)^κ`, `κ > 0` | Second law and the nature of observation |
+
+S is the energy a system takes from a source by itself. If the supply R arrives as heat, `S = (1 − Tc/Th)·c·R`, where Th is the source temperature, Tc the temperature at which waste is dumped, and c the uptake per unit of supply. The loss l is energy taken by outside events that do not destroy the system. ε is the share of the burn that is given off visibly, and κ says how strongly visibility grows with it.
+
+**Two points need to be explicit.**
+
+- **A2 is a choice, not a law of nature.** The second law gives only P ≥ 0. A2 states which systems we speak of. A stone, or a planet in orbit, needs no burn to keep its form and is outside this paper. Landauer [2] drew a similar line between memory devices that hold information without dissipation and those that dissipate steadily while holding it.
+- **A6 has two halves.** The first, that burning leaves a change outside, already follows from the meaning of P and adds no assumption. The second, that systems are seen only through their burning, is the independent part. A full count that does not depend on burning (`κ = 0`) is therefore a case where A6 fails, and we use it only for comparison.
+
+**The least burn p can be measured.** Something held away from the state it would relax to begins to lose its form when the support stops. The least burn equals the rate at which the free energy of that form would fall just after the supply is cut:
+
+```
+p = −(dF_form/dt)   just after the supply is cut
+```
+
+This is a result of Horowitz, Zhou and England [1], not ours. It holds at fixed temperature when support means adding a new pathway while the original decay pathways stay as they are. Real systems may burn more. There are two cases with p = 0, both outside A2:
+
+- Energy is spent once to make the form its own rest state, as with a stone.
+- Stored motion supports the form without a continuous burn, as in a pendulum held upright by a vibrating base. Under repeated disturbance the stored energy runs out and it falls (Allahverdyan and Khalafyan [3]), which returns us to a limited store of energy.
+
+## 3. Results
+
+### R1. Parts and wholes obey the same rule
+Add A1 over all members of a group A. Flows between members cancel, and only flows across the edge remain:
+
+```
+dF_A/dt = S_A − P_A − l_A + inflow across the edge − outflow across the edge
+```
+
+This has the form of A1. "A system inside a larger system" therefore needs no new rule at each level.
+
+### R2. What outlasts its initial energy must have been supplied
+Let G be the net energy received over an age t. By A1 what remains is `F₀ + G − burnt − lost`, and by A3 it must be positive. By A2 the energy burnt is at least p·t. So whatever still stands at age t has
+
+```
+G  >  p·t − F₀
+```
+
+- Without supply (G = 0) it lasts no longer than `F₀/p`.
+- Seeing something older than `F₀/p` means that some **process** has supplied it up to then. It does not mean that the system managed itself well, and it does not say that the process will continue.
+
+### R3. "Open" and "closed" need a time span
+The author confirmed this meaning on 2026-12-22; the equation is by AI.
+
+Assume that a system with more energy does not burn less. Compare a system that receives at most g per unit time with the same system fully closed. Their energies cannot separate faster than g, so they differ by at most g·t. If an error of a share d of F is accepted, then
+
+```
+the system may be treated as closed   while  t ≤ d·F/g ,   and must be treated as open beyond that.
+```
+
+The same system can thus be closed over a day and open over a million years without contradiction. With R2, no system of the kind we speak of can be fully closed for longer than F₀/p and still stand.
+
+### R4. Enough on average is not enough
+As long as it is not destroyed from outside, a system lasts to time t **if and only if** its initial energy exceeds the largest running deficit on the way (burnt and lost so far, minus received so far). "Average intake ≥ average burn + average loss" is therefore necessary for lasting indefinitely, but not sufficient. Stored energy carries a system across the gaps in supply.
+
+### R5. Enough in total, yet some parts run out
+Apply R1 to any group A. Energy enters across its edge at no more than the total capacity K_A of the paths leading in (A4). If `P_A > S_A + K_A`, with these values constant, at least one member of A must run out within
+
+```
+t_A = F_A / (P_A − S_A − K_A)
+```
+
+however the flows are arranged, and even while the total energy of the whole system grows. Conversely, if no group is in this position and there are no hits from outside, some arrangement of flows supplies every member. The condition is Gale's theorem [4], which concerns steady flows without storage. We add the stored energy and the time left, t_A. This is what we mean by a *jam*. Living together helps when there is a surplus **and** the paths can deliver it.
+
+### R6. What an old image says about the present
+An image of age a shows a system with energy F. Suppose its net loss since then lies between d₁ and d₂ per unit time and there were no hits:
+
+| Age of the news | Conclusion |
+|---|---|
+| `a < F/d₂` | It still stands. |
+| `a > F/d₁` (with d₁ > 0) | It is gone. |
+| in between | The image does not decide. |
+
+If we do not know whether it is still being supplied, d₁ may be zero or negative, and no age of the news shows that it has ended. With hits at a rate h, the chance that it still stands is multiplied by e^(−ha).
+
+### R7. The trace records how many times the initial energy was burnt
+Count a life in rounds, `N = energy burnt over the life ÷ F₀`. At fixed temperature the energy burnt divided by T is the entropy produced (Esposito and Van den Broeck [5]), so the whole trace is
+
+```
+Σ = N·F₀/T
+```
+
+With no supply and no losses to outside events, a system that runs out has used one round. Every further round came from energy it received. The part of the trace that can be read as information is at most Σ.
+
+### R8. Seen often, numerous, and long-lived are different things
+Compare kinds of system that arise equally often. The number present is the birth rate times the lifetime. The number seen carries the extra weight `(εP)^κ` (A6). If burn falls with lifetime as `P ∝ lifetime^(−m)` across kinds, with equal ε, the number seen goes as `lifetime^(1 − κm)`. What is seen leans toward the short-lived if and only if `m > 1/κ`.
+
+- For light in space κ = 3/2. Systems that spend a single store have m = 1, so what is seen leans toward the short-lived, in agreement with Kipping [6].
+- For remains in proportion to the energy burnt κ = 1 (from R7). With m = 1 there is no lean either way.
+- For comparison, a full count that does not depend on burning (κ = 0, A6 not satisfied) leans toward the long-lived, as the true numbers do.
+
+Systems with a continuing supply differ. If burning does not wear them out, brightness says nothing about their lifetime.
+
+### R9. Balance hides what sustains it, until it is lost
+The idea is the author's (2026-12-23): we do not notice what is in balance, as with breathing, and become aware of it only when something goes wrong. The equation is by AI.
+
+By A1, F stays constant when what comes in equals what goes out:
+
+```
+intake = burn + loss + outflow    →    dF/dt = 0 ,   however large or small the two sides are.
+```
+
+An observer who watches only F sees no change and cannot tell how much energy passes through. If the intake is cut, F at once falls at the rate at which energy was going out. The hidden flow appears when the balance is lost.
+
+For example, let two systems both hold a steady F = 20, one taking in and giving out 4 per day, the other 1 per day. They look the same. If the intake is cut and the outgoing rate stays as it was, the first has 5 days left and the second 20.
+
+- "Steady" refers here only to the level of F. The author has written earlier that balance is not stillness but a flow that can go on, so this result covers only the simplest case of balance.
+- Being steady does not mean that nothing is needed, nor does it say how much time is left once the balance is lost.
+- The measurement of p in Section 2 uses the same principle: cut the supply and see how fast the energy falls.
+- An outside observer has one more way to know, through what the burning gives off (A6), because burning goes on while F is steady.
+- This is not the cancellation in R1. There, flows between members cancel when the group is seen as one. Here, what crosses the edge inward equals what crosses it outward. Both statements require that the edge be stated first.
+
+## 4. The six premises can hold together
+
+To show that premises do not contradict one another it is enough to give one case where all of them hold. This case is made up so that it can be worked by hand. It is not a real system.
+
+A **farm** has energy 100, takes in 10 and burns 3 per day. A **town** has 20, burns 4 and takes in nothing by itself; one road from the farm can carry 2 per day. A **hermit** has 20 and burns 4, like the town, but has no road and is therefore not counted with the farm and town. All dump heat at 300 K. An **observer** is far away, and news takes 15 days.
+
+| Question | By hand | Answer |
+|---|---|---|
+| Do the farm and town together have enough? | 10 − 3 − 4 = +3 per day | yes |
+| How long does the hermit last? | 20 ÷ 4 | 5 days |
+| How long does the town last? (R5) | 20 ÷ (4 − 2) | 10 days |
+| How much do the farm and town hold when the town runs out? | 120 + 3 × 10 | 150, more than at the start |
+| How much must the town receive to reach day 10? (R2) | 4 × 10 − 20 | 20, which is what the road carries, 2 × 10 |
+| How many rounds does the town burn? (R7) | 40 ÷ 20 | 2: one of its own, one by road |
+| The trace of the town (R7) | 40 ÷ 300 | 0.133 |
+| Until when does the observer see the town? (R6) | 10 + 15 | day 25, although it ended on day 10 |
+| Lamps that burn 100 times more (R8, same total supply) | present 1/100; seen 100^1.5 ÷ 100 | 100 times fewer, yet seen 10 times more |
+
+If the road could carry 4 or more, the town would not run out. The hermit, with no road, would still end on day 5.
+
+## 5. No premise is idle
+
+Drop one premise at a time while the other five still hold in the same case. Since this can be done for each of the six, none of them follows from the other five.
+
+| Dropped | Change to the case | Conclusion lost |
+|---|---|---|
+| A1 Balance | Energy appears as needed | The hermit lasts forever with no supply; there is no jam |
+| A2 Necessary burn | Form is kept without burning, like a stone | the same |
+| A3 End | A system goes on below its least level | the same |
+| A4 Paths | The road carries any amount | Enough in total means enough for everyone with a road |
+| A5 News | News arrives at once | What is seen is the present |
+| A6 Trace (second half) | Everything is counted, whatever it burns | Seen often means numerous |
+
+## 6. Assumptions that had gone unstated
+
+While checking the argument for this paper we found five assumptions that had to be said aloud.
+
+1. **A least level of energy.** If a system burns less and less as its energy falls (`P = k·F`), the energy never runs out. "One round" holds only when energy is counted from the least level needed to keep the form. Counted from zero, the life is `ln(F₀/F_min)/k` and the system uses `1 − F_min/F₀` of a round.
+2. **Averages are not enough** (R4). Criteria written with averages apply to large steady groups, not to every single system.
+3. **Usable energies add only under conditions.** All parts must dump waste at the same temperature, and there is a further amount held in the correlation between two parts (T × mutual information) that belongs to neither.
+4. **The whole universe has no larger system to supply it.** These rules speak of parts of the universe, not of the whole. Gravity can also build structure in a closed system, because a self-gravitating system gets hotter as it loses energy (Lynden-Bell [7]). Such structure needs no burn to keep its form and does not fall under A2.
+5. **Visibility must depend on burning** (`κ > 0`). If quiet things could be counted in full, the difference between seen often and numerous would not arise.
+
+## 7. Earlier work
+
+Every premise and most of the results have been stated before in their own fields.
+
+| Subject | Source |
+|---|---|
+| Free energy balance of an open system: change = input − dissipation (A1) | Ge and Qian, eq. 5a [8] |
+| Least burn needed to keep a form (A2) | Horowitz, Zhou and England [1] |
+| Holding a state with and without steady dissipation (A2) | Landauer, for memory devices [2] |
+| Things that move on their own fuel and stop when it is gone | Liverpool et al. [9] |
+| Structure sustained by energy flow; nested systems | Odum [10]; Chaisson [11]; Wong et al. [12] |
+| Selection by survival without reproduction | Doolittle [13]; Lenton et al. [14] |
+| Condition for supplying every group (R5) | Gale [4] |
+| Separating levels by time scale (R3) | Simon and Ando [15] |
+| Systems on a single store that are loud are seen first (R8) | Kipping [6] |
+| Traces and information (R7) | Esposito and Van den Broeck [5]; Rovelli [16] |
+
+The idea of structures that exist because energy flows through them is usually credited to Prigogine. We could not open his original texts, so we give the credit without attributing any particular statement to him.
+
+Our own part is to place all of this on one countable set of premises, to show that the set is consistent and has no idle member, and to connect two lines of work that do not cite each other in the parts we read: selection by survival [14] and the bias of detection [6]. In one day of searching we did not find the case of continuing supply in R8 stated elsewhere. That says only that we have not found it.
+
+## 8. Comparison with data
+
+Pass and fail criteria were fixed before every run. In most cases, however, we had already seen the data or a summary of them, so these comparisons are **not predictions**. Wherever the rules passed, the established theory of the field passed as well.
+
+| Part of the rules | Passed | Not decisive | Failed |
+|---|---|---|---|
+| Energy, burn and lifetime (A1–A3) | T007 algae; T008 and T043 white dwarfs; T009 radioactive decay; T017 yeast; T057 and T058 batteries | T002 and T014 star fractions; T023 and T025 bats and birds; T033 power plants; T034 and T035 fasting | **T018** animal lifespan from equal energy per gram in all species; **T030 and T036** fasting; **T059 and T060** wear and stuck capacity in LiFePO4 batteries |
+| Paths (A4) | — | — | — |
+| News and seeing (A5) | T010–T013 and T022 speed and age of signals | — | — |
+| Trace (A6) | T006 mass lost by the Sun | T026 and T028 yeast and genomes | **T027** sugar left behind by yeast |
+
+- **What the failures suggest.** T018, T030 and T036 concern living bodies, which can adjust their burn and repair themselves, while those tests took the burn as a fixed law. [AI] This is a guess at the cause and has not been tested. T059 and T060 failed on added assumptions about wear and levelling that are not among the six premises.
+- **What is missing.** Limited paths (A4) have never been compared with data, and the six premises have never been compared together in a single system.
+- **Other comparisons** in the project (gravity, dark energy, black holes, quantum matter, the atmosphere and technology) do not test these six premises directly and are not counted as evidence here. The full list, failures included, is in the [README](../README.md) and the [result records](../docs/standard/results/).
+
+## 9. Limits, and what would show this to be wrong
+
+**Not given by the theory:** the values of S, P, l, K, c and T, which must be measured for each system; adaptation; and systems without a clear edge.
+
+**In the wider theory but left out here:** four ways in which jams arise by themselves, stuck energy, wear per round, paths that adjust themselves, the effect of news on living together, and the link to gravity at horizons. All of these need assumptions beyond the six ([extensions](UET_THEORY_EXTENSIONS_TH.md) and [UET_THEORY](UET_THEORY.md), both in Thai). Among them, paths that adjust themselves have been compared with data once and **failed** (T061, gizzards of red knots).
+
+**The rules would be wrong if:**
+
+- a system whose p has been measured (cut the supply and see how fast the energy of its form falls) lasted longer than `F₀/p` with nothing coming in. Then A1 or A2 is wrong.
+  A1 rests on energy conservation and the second law, so an unseen supply or an error of measurement must be looked for first. This part is hard to refute. What is more at risk is R5, R8 and the question of how useful these rules are for real systems.
+- stored energy, paths and burn were all measured, and every member of a group in deficit still stood after `t_A`. Then R5 does not apply to that system.
+- in a population seen by its own light, with birth rates known and brightness corrected for, the numbers did not follow the lifetimes. Then R8 is wrong.
+
+## 10. How to check this without trusting us or an AI
+
+An AI (Claude Opus 5.5 and 5.6) wrote the derivations, the code and the tests, so passing tests are not a reason to believe the result. There are three ways to check it that do not depend on an AI.
+
+1. **By hand.** The results in Section 3 use only addition, subtraction and inequalities. Every line of the table in Section 4 can be done with a calculator.
+2. **By counterexample.** Find a system for which A1–A6 hold and one of the results does not. One is enough.
+3. **With your own code.** Write A1 again from scratch, reproduce the numbers in Section 4, and only then compare with ours ([code](03_lanes/persistence/uet_foundation.py), [tests](05_tests/physics/test_foundation.py)).
+
+**Who did what.** The six statements and the meanings of the terms are the author's. Arranging them as premises, the derivations, the code and the search of earlier work were done by the AI; the author chose among and corrected the meanings.
+
+## References
+
+How far we read each source is stated, so that a reader can judge how much weight each citation bears.
+**F** = read in full or nearly so; **P** = only the parts cited; **A** = abstract only, the full text being behind a paywall.
+
+1. J. M. Horowitz, K. Zhou, J. L. England, Minimum energetic cost to maintain a target nonequilibrium state, *Phys. Rev. E* 95, 042102 (2017). [arXiv:1703.04722](https://arxiv.org/abs/1703.04722). P
+2. R. Landauer, Irreversibility and heat generation in the computing process, *IBM J. Res. Dev.* 5, 183–191 (1961). [doi](https://doi.org/10.1147/rd.53.0183). P (four of nine pages)
+3. A. E. Allahverdyan, E. A. Khalafyan, Energy cost of dynamical stabilization: stored versus dissipated energy, *Entropy* 24, 1020 (2022). [doi](https://doi.org/10.3390/e24081020). P
+4. D. Gale, A theorem on flows in networks, *Pacific J. Math.* 7, 1073–1082 (1957). [doi](https://doi.org/10.2140/pjm.1957.7.1073). F
+5. M. Esposito, C. Van den Broeck, Second law and Landauer principle far from equilibrium, *EPL* 95, 40004 (2011). [arXiv:1104.5165](https://arxiv.org/abs/1104.5165). P
+6. D. Kipping, The Eschatian hypothesis (2025). [arXiv:2512.09970](https://arxiv.org/abs/2512.09970). F
+7. D. Lynden-Bell, Negative specific heat in astronomy, physics and chemistry, *Physica A* 263, 293–304 (1999). [arXiv:cond-mat/9812172](https://arxiv.org/abs/cond-mat/9812172). P
+8. H. Ge, H. Qian, Dissipation, generalized free energy, and a self-consistent nonequilibrium thermodynamics of chemically driven open subsystems, *Phys. Rev. E* 87, 062125 (2013). [arXiv:1106.2564](https://arxiv.org/abs/1106.2564). P
+9. T. B. Liverpool, K. K. Müller-Nedebock, X. Chao, C. Yuan, The physics and mathematics of living and dying matter (2025). [arXiv:2507.14294](https://arxiv.org/abs/2507.14294). P
+10. H. T. Odum, Energy circuit language and energy transformation in asymptotic growth, in W. Gray, N. D. Rizzo (eds.), *Unity Through Diversity: A Festschrift for Ludwig von Bertalanffy*, Gordon and Breach, New York, pp. 361–375 (1973). [scan](https://www.emergysociety.com/wp-content/uploads/OdumHT.1973.Energy-Circuit-Language-and-Energy-Transformation-in-Asymptotic-Growth.pdf). F
+11. E. J. Chaisson, The natural science underlying big history, *Sci. World J.* 2014, 384912 (2014). [arXiv:1406.2730](https://arxiv.org/abs/1406.2730). P
+12. M. L. Wong, C. E. Cleland, D. Arend, S. Bartlett, H. J. Cleaves, H. Demarest, A. Prabhu, J. I. Lunine, R. M. Hazen, On the roles of function and selection in evolving systems, *PNAS* 120, e2310223120 (2023). [doi](https://doi.org/10.1073/pnas.2310223120). F
+13. W. F. Doolittle, Natural selection through survival alone, and the possibility of Gaia, *Biol. Philos.* 29, 415–423 (2014). [doi](https://doi.org/10.1007/s10539-013-9384-0). A
+14. T. M. Lenton, T. A. Kohler, P. A. Marquet, R. A. Boyle, M. Crucifix, D. M. Wilkinson, M. Scheffer, Survival of the systems, *Trends Ecol. Evol.* 36, 333–344 (2021). [doi](https://doi.org/10.1016/j.tree.2020.12.003). P
+15. H. A. Simon, A. Ando, Aggregation of variables in dynamic systems, *Econometrica* 29, 111 (1961). [doi](https://doi.org/10.2307/1909285). A; the theorem was read through M. Shpak, P. Stadler, G. Wagner, L. Altenberg, Simon-Ando decomposability and fitness landscapes (2004), [arXiv:q-bio/0403030](https://arxiv.org/abs/q-bio/0403030).
+16. C. Rovelli, Memory and entropy, *Entropy* 24, 1022 (2022). [doi](https://doi.org/10.3390/e24081022). P

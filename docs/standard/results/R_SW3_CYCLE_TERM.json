@@ -1,0 +1,40 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SW3_CYCLE_TERM",
+  "claim_id": "C_SW3_CYCLE_TERM",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "physics tests passed (fixed point, finite-difference Jacobian, escape feedback, coefficients, K -> infinity order, Hopf pair, nonlinear settle/cycle)",
+      "value": 65,
+      "uncertainty": "rel 1e-9 to 1e-6; order > 0.9",
+      "unit": "count"
+    },
+    {
+      "name": "draws with a Hopf crossing on the supply path",
+      "value": "20 of 20",
+      "uncertainty": "P0 from 1.001 to 6 times the coexistence threshold",
+      "unit": "count"
+    },
+    {
+      "name": "AI example (tau 10, c 0.02, g 1, P_c 1, inv_k 0.05, a 1, b 1, gamma 0.5, K 1): Hopf supply P0",
+      "value": 1.4097,
+      "uncertainty": "root 1e-14",
+      "unit": "model units"
+    },
+    {
+      "name": "same example, late relative swing of V at 0.97 / 1.03 of the Hopf supply",
+      "value": "7.5e-9 / 0.41",
+      "uncertainty": "LSODA rtol 1e-9",
+      "unit": "dimensionless"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_cycle_term.py",
+    "commit": "8e324575d"
+  },
+  "artifacts": [],
+  "date": "2026-12-17",
+  "note": "SW2 with a saturating transfer T(E) = E/(1 + E/K) between turbulence and zonal flow. The turbulence's net self-feedback D = a V (E/K)/(1 + E/K)^2 - inv_k E; the Hurwitz margin can vanish only when D > 0, and D grows with supply, so more heating crosses a Hopf point (Rosenzweig's paradox of enrichment). The cycle term is a finite intake capacity, which the store law already allows; Kim-Diamond's mean-shear suppression is a different route to the same cycle. Form of T is an AI choice. Not UET-distinct. Claude Opus 5.5."
+}

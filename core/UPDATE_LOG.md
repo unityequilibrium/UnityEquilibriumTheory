@@ -2,6 +2,99 @@
 
 Format: docs/STANDARD.md section 9. Earlier Core history stays in `08_history/update_logs/`.
 
+## 2026-12-19 T056 drafted: the ERA5 route for the BAM lag
+- Owner chose the ERA5 plan and "ร่างการ์ด T056 ไว้ก่อนเลย". t056_era5_bam_lag.py fixes bands, level, anomalies, lag search and year bootstrap before any download. Claude Opus 5.5.
+- Same criteria as T055. On 45 synthetic years the method recovers 11.3-12.6 d (field) and 5.6-5.8 d (store law); both resolvable.
+- Contracts for T055 and T056 added (the T055 script had none). Waiting: approval, CDS account, download permission.
+
+## 2026-12-18 T055 drafted: measured BAM lag against the two damping placements
+- Owner opened Thompson-Barnes 2014 and reported a heat-flux-versus-gradient lag panel (values unseen). Brief committed first (bed429cb8). Claude Opus 5.5.
+- T055 (CONSTRAINT, DRAFT): PASS if the lag is 3.7-6.9 d (store law), FAIL if 8.5-17.7 d (field placement), reading uncertainty at most 1 d. Data stub BAM_TB2014_LAG is PENDING until approval.
+- Waiting for the author's approval; then the owner reads the lag and the script runs once.
+
+## 2026-12-18 SW8: the gradient-to-storm lag tells where the damping sits (L1)
+- Owner chose "Derive the lag". uet_damping_split_lag.py; noise-driven linear pair, Lyapunov covariance and expm lags. Claude Opus 5.5.
+- Same BAM frequency (0.05 per day^2) and decay (0.25 per day): damping on the gradient (Thompson-Barnes) gives a lag of 11.7 d, damping on the storms with tau_b 40 d (store law) gives 5.8 d; ranges 8.5-17.7 versus 3.7-6.9 d over the AI's noise and constants.
+- 82 physics tests; C_SW8_DAMPING_SPLIT_LAG at L1. Not yet confronted: the measured BAM lag is still to be read.
+
+## 2026-12-18 Observed BAM lag: not found in readable texts
+- Owner chose "Find the lag". Three searches; Moon 2021 drops the lag (one second-order equation); Marcheggiani 2022 and Novak 2017 give a phase portrait, not days. Thompson-Barnes 2014 full text not readable here. Claude Opus 5.5.
+- Next options: the owner opens Thompson-Barnes 2014 lag figures, or ERA5 download (permission needed); derive the noise-driven lag first so data cannot steer it.
+
+## 2026-12-18 r versus the radiative time: where the fast damping sits
+- Owner chose "Compare r". Thompson-Barnes r about 4 d; Held-Suarez radiative time 40 d; about 90 percent of the BAM damping is not radiative. Claude Opus 5.5.
+- The field puts it on the gradient (vertical motion); the store law puts it on the storms (self-limit). Same frequency and decay, different lag (rough guess 5 d versus 9 d, not a result).
+- Next: find the observed gradient-to-heat-flux lag in the BAM, then a physics brief before any calculation.
+
+## 2026-12-18 Lag check: the field's two-variable oscillator already fixes the lag
+- Owner chose "Check the lag". Moon et al. 2021 eqs. 34-35 write Thompson-Barnes 2014 as two variables (heat flux, gradient), so the lag is fixed by the field's model; Novak 2017 and Marcheggiani 2022 observe the loop. Claude Opus 5.5.
+- AI error recorded: the note had called Thompson-Barnes one-variable. Verdict on (a): B1 yes, no card.
+- What remains is (b): the field fits recovery time r with no eddy self-damping; the store law fixes tau_b from outside. Question: does fitted r equal the radiative time?
+
+## 2026-12-18 Note: what the store law fixes that the field leaves free (no calculation)
+- Owner chose "Back to core" after the annulus check (Pedlosky's scaling is the field's). NOTE_CORE_FIXED_NUMBERS_2026-12-18.md. Claude Opus 5.5.
+- Candidates in words: (a) phase lag between gradient and storms from frequency, damping and the external refill time; (b) self-limit share of the damping (a consistency bound); (c) period trend with forcing (risk: storms make part of their gradient).
+- AI pick (a); first check whether Thompson-Barnes or Moon already report or fix the lag.
+
+## 2026-12-18 Field map: L-H hysteresis versus dithering (no card)
+- Owner chose "Map hysteresis data". LITERATURE_MAP_LH_HYSTERESIS_DITHERING_2026-12-18.md. Claude Opus 5.5.
+- The field already has SW7's result: Ball, Dewar and Sugama 2002 find oscillatory (dithering) transitions non-hysteretic, hysteretic ones damping-controlled. SW7 reproduces it (L1).
+- No paired data (dithering or not, with hysteresis width) found; ST40 plans a hysteresis campaign. No card.
+
+## 2026-12-18 SW7: zonal flow keeps hysteresis only with steady turbulence (C_SW7_ZONAL_HYSTERESIS, L1)
+- Owner chose "Zonal-flow check". The flow caps the turbulence at E*, so the drain is fixed at c tau E*; band iff c tau E* > P_plus - P_hi, stricter than SW6 (concavity).
+- Existence is not enough: in SW4's example the band 7.17-7.30 exists but the state dithers (margin -1.1e-3) and both starts end quiet. 5 of 5 AI grid sets with steady turbulence show hysteresis.
+- So dithering erases the memory; hysteresis needs a steady turbulent state near the transition. This explains SW4's "none found".
+- 43 physics tests; contract zonal_hysteresis_formal. Not UET-distinct.
+
+## 2026-12-18 SW6: L-H hysteresis from the drain alone (C_SW6_LH_HYSTERESIS, L1)
+- Owner chose "Test L-H hysteresis". SW4 without zonal flow: turbulence drains the gradient below the shear-kill level and survives above the exit root P_plus.
+- Hysteresis iff c tau |G'(P_plus)| > inv_k; band [P_plus, P_up], P_up closed form. det = -(E/tau) H'(E), same rule as SW5: no added supply term needed.
+- AI first guess (iff P_up > P_plus) was wrong; P_up >= P_plus always; a test caught it. Example width 0 to 112 percent with inv_k, so ST40's 10 percent is in range but untested.
+- 66 physics tests; contract lh_hysteresis_formal. Not UET-distinct.
+
+## 2026-12-18 SW5: a consumer that raises its own supply (C_SW5_SELF_SUPPLY, L1)
+- Owner chose "Derive in core" after the blind seasonal BAM line stopped (summer storms partly make their own gradient; Hadas 2026). Supply term (P0 + a s(E) - P)/tau with capped s(E).
+- det = -g E H'(E), trace < 0: no cycles. More storms at the same forcing; AI example keeps 0.25, 0.29, 0.40 of the storms when forcing excess drops fourfold (help 0, 0.5, 0.9 of A_c).
+- Slower swing at a given storm level. For a > A_c = inv_k/g + c tau: subcritical onset, hysteresis, storms kept below threshold (fold 0.13 vs Pc 1).
+- 130 physics tests; contract self_supply_formal. Not UET-distinct; no data comparison.
+
+## 2026-12-17 SW4: the exit term is a growth that peaks in the resource (C_SW4_EXIT_TERM, L1)
+- Owner chose "Test the exit term". G(P) = g (P - P_c) - h P^2 (Kim-Diamond mean-shear form; substrate inhibition). SW1 already allowed any G.
+- Quiet state E = V = 0 has eigenvalues -1/tau, G(P0), -gamma: H-mode is stable exactly when G(P0) < 0. Window = [Hopf entry, G(P0) = 0 exit]; AI example 1.65 to 7.17.
+- Full ODE in 5 of 5 draws: steady below entry, cycle mid-window, quiet above exit (the L, dithering, H order, qualitative). No hysteresis found; ST40 reports up to 10 percent (two plasmas).
+- 45 physics tests; contract exit_term_formal. Not UET-distinct.
+
+## 2026-12-17 Field map: L-H dithering against SW3 (no card)
+- Owner chose "Map L-H data". Map core/03_lanes/persistence/LITERATURE_MAP_LH_DITHERING_2026-12-17.md (ST40, EAST, AUG, DIII-D, HL-2A). Claude Opus 5.5.
+- SW3 matches the onset (cycles start as heating passes a threshold, predator-prey phase) but not the window: experiments exit to steady H-mode at higher power; SW3's cycle never ends.
+- Frequency needs a, b, K (not measured), so any comparison would be a fit; mapping is AI_GUESS. No card.
+- Next: is the field's exit term (suppression by the steepening gradient) itself a store-law term?
+
+## 2026-12-17 SW3: the cycle term is a finite transfer capacity (C_SW3_CYCLE_TERM, L1)
+- Owner chose "Find the cycle term". Saturating transfer T(E) = E/(1 + E/K) from turbulence to zonal flow (same T on both sides, energy kept).
+- Escape feedback D = a V (E/K)/(1 + E/K)^2 - inv_k E; Hurwitz margin can vanish only if D > 0; supply raises D, so heating crosses a Hopf point (paradox of enrichment). Hopf found in 20 of 20 draws.
+- Nonlinear check: settles at 0.97 of the Hopf supply, sustained swing (0.41 relative) at 1.03 in the AI example.
+- 65 physics tests; contract cycle_term_formal. Store-law reading: no new kind of term (SW1 already had saturating intake). Not UET-distinct.
+
+## 2026-12-17 SW2: gradient, turbulence, zonal flow (C_SW2_THREE_STORE_SWING, L1)
+- Owner chose "Three-store wave". Turbulence level is fixed by the zonal-flow balance, E* = gamma/b, not by the gradient.
+- A2 = gamma G0 + (gamma/b)(1/tau - gamma)(c g tau + inv_k): SW1's constant-free G0/tau exactly when flow damping = refill rate.
+- A1 A2 - A3 > 0 always: the store law with three stores gives only damped swings. L-H dithering cycles need an added term (Kim-Diamond mean-shear suppression); that term is outside the store law as written.
+- 80 physics tests; contract three_store_swing_formal. Forms are AI choices. Not UET-distinct.
+
+## 2026-12-17 Field map for SW1 swing data (no card)
+- Owner chose "Map swing data". Map core/03_lanes/persistence/LITERATURE_MAP_STORE_SWING_DATA_2026-12-17.md. Claude Opus 5.5.
+- Finding in words: eat-to-grow consumers (G = e u - m) cannot have u' = 0 with G' != 0, so every biological swing is the field's own chemostat Jacobian (B1). The constant-free swing belongs to gradient-driven instabilities (BAM).
+- Plasma L-H dithering (400-800 Hz on ST40) is gradient-driven but has a third store (zonal flow). AI hope that chemostat data would help was misplaced.
+- Next: three-store wave (gradient, turbulence, zonal flow), or search ocean eddy saturation and annulus vacillation.
+
+## 2026-12-17 SW1: swing of any store on a refilled resource (C_SW1_STORE_RESOURCE_SWING, L1)
+- Owner chose "Run the wave". dR/dt = (R0-R)/tau - F u(R), dF/dt = F (G(R) - inv_k F): exact det = G/tau + G F u' + (R0-R) G'/tau.
+- Linear growth and resource-free intake: det = G(R0)/tau for any self-limit, so RC4's sigma_E/tau_b is one case of the layer-3 store law; the Monod chemostat gives the field's D (S0-S*) mu'(S*).
+- Saturating intake brings the self-limit back, but only 0.1-14 percent over a hundredfold inv_k in the AI example. Damping floor 1/(2 tau) sets where a swing exists (Mars).
+- 120 physics tests; contract store_resource_swing_formal. Forms of G, u are AI choices. Not UET-distinct.
+
 ## 2026-12-16 RC1: heat-transport routes on one Carnot contrast (Q1 reopened, topic 0.10)
 - Author reopened Q1 ("Reopen Q1"). Route equation dF_i/dt = g_i F_i (eta - theta_i - F_i/k_i) on the two-box climate (AI_GUESS mapping, so a wave, not a card).
 - Threshold routes follow Tilman: lowest theta pins eta, d eta/d forcing = 0 (the field's baroclinic adjustment). Self-limited routes coexist and eta rises with forcing (0.51 in the AI example; flux-gradient end, Gallet-Ferrari).
@@ -1627,3 +1720,260 @@ commit: d07d30813 (code) + this commit (records)
 ## 2026-12-13 Dark-matter note addendum 16: route B's mass shift at BBN is invisible for dark-matter psi
 - Field: 2402.08626 bounds dv/v at BBN to ~0.01 (PDG helium 2 sigma: -0.001 to 0.008), with Lambda_QCD ~ v^(2/9) as in NP1.
 - BG3 psi_pre/Mbar 0.055-0.0055 (1e-22 to 1e-18 eV) times the T051 cap gives dln s_BBN <= 4.9e-7 to 4.9e-8, at least 2000x inside. BBN sees route A only through xi_c. Not UET-distinct.
+
+## 2026-12-20 ST1: exact time step for the store law
+- Question: which step keeps stores non-negative, the shared total exact and death times right at any step size (owner: equations strong enough for efficient simulation).
+- Intake g F, burn b F^m (AI choice): u = F^(1-m) makes each member linear, so one step of any size is exact; m < 1 below F* = (b/g)^(1/(1-m)) empties at t_d = ln(u*/(u* - u0))/((1-m) g).
+- Sharing step exact (total and sign kept); Strang splitting second order (4 grids). Patankar step (field) removes dying members late: 134 % at dt 0.5, 0.38 % at 0.001.
+- C_ST1_STORE_STEP at L1; not UET-distinct (Bernoulli ODE, von Bertalanffy, Allee, MPRK). Commit 9e3629bd1 (code).
+
+## 2026-12-21 JM1: enough in total, but it does not arrive (statement 4 of UET_THEORY.md)
+- Question: the author's 'jammed' = the total store is enough but does not reach those who need it. What does the store law say?
+- The threshold must hold for every part, not only the whole; a starving part has at most t_A = F_A/(P_A - S_A - K_in(A)) left, even while the total grows.
+- Without an obstacle: a path clogs after a push past its threshold; members hold back; old news breaks a row when slope x age > 1/2 (one store alone: pi/2).
+- C_JAM_PART_THRESHOLD at L1; every piece known (Gale, Helbing, Newell, El Kaissi); not UET-distinct, no data. Commit a8066686f (code).
+
+## 2026-12-21 VL1: does what we see still mislead when a system is fed? (section 4 of UET_THEORY.md)
+- Question: join persistence selection (Lenton 2021) and detection bias (Kipping 2025, one energy budget per system).
+- Fed systems on shared food: present ~ 1/P and seen ~ P^(kappa-1) as on one budget, but life 1/h does not know the burn.
+- The seen lean to the short-lived iff burn falls with life faster than T^(-1/kappa); remains (kappa 1) are level on one budget, a full count keeps the order.
+- C_SEEN_AND_LASTING at L1; elementary steps, nobody found who states the fed case (short search); no data. Commit 375ab2aa7 (code).
+
+## 2026-12-21 Field map: do fed systems that burn more live shorter? (section 4 of UET_THEORY.md corrected)
+- Question: is 'life does not know the burn' (C_SEEN_AND_LASTING, fed row) true of real systems? Read only; no card, no data taken in.
+- Across species, no: wild mortality roughly follows burn per mass, fast trees die younger. Within one species under experiment (cold mice), yes.
+- The fed row is now conditional on h not depending on P/F; if h ~ P/F, life ~ F/P as on one budget. No candidate data set passed all four criteria.
+- Open: does burning wear out non-living fed systems too, or only living ones? Map: 03_lanes/persistence/LITERATURE_MAP_SEEN_AND_LASTING_2026-12-21.md
+
+## 2026-12-21 SR1: lives counted in rounds of the own store (statement 3 of UET_THEORY.md)
+- Question: the author's 'burns much, lives short' is relative to the own store; does burning wear out only living systems?
+- One round without intake at any pace; every further round is intake. Fed: T = 1/(h0 + a P/F), at most 1/a rounds; repair keeps up below the pace r/a.
+- Wear needs parts that last from round to round, not life: rechargeable cells wear by rounds, a flame does not.
+- C_STORE_ROUNDS at L1; known piece by piece, no data comparison. Commit 4e39ba423 (code).
+
+## 2026-12-21 T057 drafted: do storage and one slow pace give a battery's life at the other paces?
+- C_STORE_ROUNDS_BATTERY at L0; Naumann et al. LiFePO4 data, two files, sha256 fixed from the repository's list before any download.
+- Forecast from the field's published constants: law within 10 % up to 1C, 1.4 times off at 2C; only-rounds rule 1.4 times off everywhere.
+- Criteria: PASS within a factor 1.2, FAIL outside 1.35 for every judged pace. Waits for the author's approval.
+
+## 2026-12-22 T057 run: battery life at five paces from storage and the slowest pace
+- PASS by the card's rule, at its edge: q = 1.19, 1.17, 1.20, 0.98, 1.07 (limit 1.2) at 9 % loss; run once (ade317da9).
+- Fragile: about one repeat in three would pass; at 3-4 % loss it would fail; middle paces live 17-20 % longer than the law.
+- Beats 'only rounds' (1.8 times off) and 'only the clock' (8 times); the field's own form from the same two points does equally well.
+- C_STORE_ROUNDS_BATTERY to L1; L2 waits for the author.
+
+## 2026-12-22 T057: author approves L2
+- C_STORE_ROUNDS_BATTERY to L2_CONFRONTED by the author in chat; numbers, limits and wording unchanged.
+- The PASS stays recorded as fragile; C_STORE_ROUNDS itself stays at L1.
+- Next: a second cell type, to see whether the wear per round is constant.
+
+## 2026-12-22 T058 drafted: is the wear per round constant in a second cell type?
+- C_STORE_ROUNDS_BATTERY_NMC at L0; Luh and Blank NMC cells at 40 C, 48 cells, archive and MD5 fixed before any download.
+- Stricter than T057: mean over loss levels and charge windows, and the outcome must survive redrawing the cells; T057 data would be INCONCLUSIVE under the averaging.
+- Made-up cells: a true law passes 73-95 % of the time with quiet cells, 5-18 % with noisy ones; it almost never fails.
+- Waits for the author's approval of the card and the 333 MB download.
+
+## 2026-12-22 T058 run: the store-round rule in a second cell chemistry
+- PASS by the card's rule: q = 1.10, 1.11, 0.99 (limit 1.2) over losses of 6-11.5 %, every redraw of the cells passes; run once (77e1fb537).
+- The average hides opposite misses: 0-100 % window down to 0.78, narrower windows up to 1.24; no window alone would pass.
+- On average the middle paces live longer than the law in both chemistries; constant wear per round is a fair average, not exact.
+- C_STORE_ROUNDS_BATTERY_NMC to L1; L2 waits for the author.
+
+## 2026-12-22 T058: author approves L2
+- C_STORE_ROUNDS_BATTERY_NMC to L2_CONFRONTED by the author in chat; numbers, limits and wording unchanged.
+- The claim keeps both halves: within 1.2 averaged over three charge windows, up to 1.3 in a single window; C_STORE_ROUNDS stays at L1.
+- Next: why the wear per round depends on the way of use.
+
+## 2026-12-22 WR1: does a round wear by how deep it goes or by where it goes?
+- Author's meaning (chat): pace against the own store and how deep each round draws on it, both.
+- Damage of a sweep d^s int w dx. Centred windows cannot separate the two; K equal tiles give K^s for any w (C_WEAR_PLACE_OR_DEPTH, L1).
+- Seen T058 cells (exploration): 1 : 1.7 : 5.5 for 10-90, 10-100, 0-100 %; one power of depth is out; bottom tenth about 40 times the middle if read as place.
+- Next: brief and card on the slid and centred windows of the Naumann LFP set, already on this computer; values not looked at.
+
+## 2026-12-22 T059 drafted: does wear at other depths follow from place and one memory of depth?
+- C_WEAR_DEPTH_POWER_LFP at L0; Naumann LFP cells at 40 C, 1C/1C, files already on this computer, hashes equal the published ones.
+- Set by three 20 % windows, the 80 % window and stored cells; judged on the 40, 10 and 5 % windows, each on its own.
+- Made-up cells: a true law fails at most 8 % of the time; the authors' published fit gives q = 0.89, 1.23, 1.42 and fails 78-88 %. Forecast: FAILED.
+- Waits for the author's approval; no capacity value of these windows has been read.
+
+## 2026-12-22 T059 run: FAILED
+- q = 0.71, 1.77, 3.24 at 40, 10, 5 % depth; no redraw inside the limit. C_WEAR_DEPTH_POWER_LFP is FAILED.
+- Narrow use around half charge loses 9 % in 31-45 days against 121 for the 80 % window, then part of it comes back.
+- Cause: 'capacity lost = damage' is wrong for this cell type; much of the loss is store that is present but out of reach (Spingler et al. 2020). The AI missed that paper before drafting.
+- The formal relation of WR1 and the store account are not hit. Next question: broken store against stuck store.
+
+## 2026-12-22 SK1: store that is there but stuck
+- Author's meaning (chat): stuck store is still the system's, but does not keep it going until it flows to where it is used.
+- Flow follows the difference of levels: rising levels heal a spread, flat ones keep it, falling ones widen it (C_STUCK_STORE, L1).
+- Usable = capacity minus spread; faster use reaches less; an open path with flat levels carries nothing, a fourth way to jam (JM1).
+- A loss that later falls was at least partly stuck. Seen battery data (exploration): at least 15 of 17 points after narrow use, 1.5 of 5 after full use.
+- Next: a possible card, loss in 17 charge windows against the voltage curve (Spingler et al. 2020, Fig. 2d); part of its outcome is known.
+
+## 2026-12-22 T060 drafted: stuck store from the levels at the ends of the window
+- Ten windows that are only in Fig. 2d of Spingler et al. 2020; two numbers set on the seven windows of T059; predictions fixed in the card.
+- Leaving out one seen window at a time: 1.46 points rms, rivals 2.46 or more. A rival world passes in at most 2 %; a smooth place curve in up to 36 %.
+- The figure is not opened. Waiting for the author: approval, and permission to download it (1.0 MB, CC BY 4.0).
+- A FAIL stops this line (second try after T059).
+
+## 2026-12-22 T060 run: FAILED
+- rms miss 1.10 points in ten windows; a straight line in the depth 0.92. C_STUCK_BY_WINDOW_LFP is FAILED.
+- In windows of 10 % depth the loss hardly depends on the levels at the ends (6.4-7.7 % for a six-fold range of slopes).
+- Hit: the added assumptions (mean slope between the ends, same push everywhere, cell voltage as the level). Not hit: C_STUCK_STORE as a formal relation, stuck against broken store.
+- Second failure after T059: the battery line stops (STANDARD 16.4). Next: back to the paper.
+
+## 2026-12-22 FN1: the six statements as one account; first draft of paper 1
+- Six premises hold together in one worked case that can be redone by hand; leaving out any one loses a conclusion (C_ONE_ACCOUNT_SIX_PREMISES, L1).
+- What stands at age t was fed at least p t - F0; 'closed' holds only up to t = d F/g.
+- Found assumed but unsaid: a least store, averages that do not suffice, one sink temperature, parts and not the whole universe.
+- Paper: core/PAPER1_FOUNDATION_DRAFT_TH.md (Thai, unread by the author). Finite paths (premise 4) have never met data.
+- Next: the author reads the draft and confirms the meaning of open or closed.
+
+## 2026-12-22 Paper 1, draft 2: the references read, and where the least burn comes from
+- The author confirmed: open or closed is relative to a span of time.
+- The least burn p is how fast the store of the shape would fall if the supply were cut (Horowitz, Zhou, England 2017; checked for two states). It is measurable, not a free number.
+- Outside premise 2: rest states, and shapes held by stored motion (Allahverdyan, Khalafyan 2022).
+- Result 5 without stores is Gale's theorem itself; only the store and the time left are added. New near neighbours: Ge and Qian; Liverpool et al. 2025.
+- Unread: Landauer, Prigogine; abstract only: Simon and Ando, Doolittle (paywall). Next: the author reads the draft.
+
+## 2026-12-22 PW1: the paths of a system are stores too (L1)
+- Rule agreed with the author in words after reading the biology notes: used paths are built, idle ones fade, some are kept ready (C_PATHS_ARE_STORES).
+- The burn is no longer a function of the store alone: a steady task q times larger costs q^2 at once, q^(2/(1+s)) in the end.
+- Each path answers only to its own flow, yet loss plus upkeep never rises. s < 1 keeps all paths, s > 1 one, with a threshold for newcomers.
+- Not done: intake limited by supply, signals, overuse, data. T018, T027, T030, T036 stay FAILED. (1 - Tc/Th) now stated for heat only.
+- Next: the intake side by the same rule, then a data set not used before.
+
+## 2026-12-23 PW2: the ways in are stores too (L1)
+- Same rule as PW1 for intake (C_WAYS_IN_ARE_STORES): c follows the food of the past, not the main store.
+- s = 1 is the layer 3 selection law, checked against its own code; s < 1 keeps all ways in, s > 1 has a threshold.
+- Best share to build: s at a held food level, s times the escaping part of the food on a pool that can be emptied.
+- A system can die after the food is back: it needs a store for the time its way in is rebuilt.
+- Not done: handling limit, signals, several foods, data. Next: a field map of organ size against food supply (birds, snakes) before any card.
+
+## 2026-12-23 Field map: organs that follow use; PW2 is too slow for guts
+- Rat mucosa down to 0.40 in 8 days is complete after 3 days; PW2 needs at least 22 days on the same food. Frog gut stops shrinking near 0.4 (5 months), PW2 says gone.
+- Cause: PW2 stops building when no food passes. Rat mucosa is made at 136 % per day, still 105 % in a fast: paid from the store.
+- "Kept ready" was in the rule agreed with the author and was left out of the equation. All numbers are seen: exploration only, no verdict.
+- Next: put the upkeep into the equation; then quail gizzards (Starck 1999, numbers not read) if the shape of the data allows.
+
+## 2026-12-23 PW3: paths kept from the store while idle (L1)
+- dx/dt = B x^p + k (m - x): one equation for ways in (p = s) and carrying paths (p = -s); m = 0 gives PW2 and PW1 (C_KEPT_PATHS).
+- Idle, a path shrinks at k and stops at m. A way in returns slower than it shrank, a carrying path faster; bounds need no free number.
+- A paid loser stays, and paid enough it drives out a better way in.
+- Keeping is worth most for a famine of a few 1/k and near the limit of intake. "Never zero" was wrong and corrected before the commit.
+- m was added after seeing rats and frogs: no evidence. Next: shape of an unread data set (quail gizzards), then a brief.
+
+## 2026-12-23 Which data could decide C_KEPT_PATHS (shape only, digits masked)
+- Quail paper is for sale and has no open copy: dropped. Locust gut and two muscle sets are open but cannot decide (forecast dchi2 at most 5, or one point of loss).
+- Red knot gizzards could tell the side of the path at 5 % error, and only just rule out one clock for both ways.
+- Next: the author opens the free copy of Dekinga et al. 2001; then shape, brief and card, or stop.
+
+## 2026-12-23 T061 drafted: do knot gizzards follow the law of kept paths? (waiting for the author)
+- Data: Dekinga et al. 2001, seven changes between hard and soft food, scans every second day. Paper saved by the author; figure not opened.
+- Law with one clock k and one exponent p for all phases against one clock both ways, and against a straight change that stops.
+- Made-up worlds: passes 100 / 62 % (p = -1, scatter 0.15 / 0.3 g), 65 / 32 % (p = -0.5), 5 % if one clock is true, 0 % if the straight change is.
+- Known before: growth is faster than loss (abstract), which favours p < 0; clear breakpoints, which favour the straight change. CONSTRAINT.
+- Next: the author approves or refuses the brief and card (C_GIZZARD_CARRYING_PATH, L0).
+
+## 2026-12-23 T061 run: FAILED
+- Knot gizzards, seven phases, 53 points: a straight change that stops beats the law of kept paths (score -5.3, limit -4). One clock both ways is not excluded (2.4).
+- p = +0.53, -0.47 without group C: the side of the path is not determined.
+- Hit: loss in proportion to size, for this organ. Not hit: the balance of the store, C_KEPT_PATHS as mathematics.
+- Design: scatter 0.7 g, over twice the forecast. A true law would still fail in 8 to 18 % of made-up worlds: moderate evidence, verdict unchanged.
+- Next: no new term on this data; back to paper 1.
+
+## 2026-12-23 Paper 1, draft 3: physics words and four repairs of the logic
+- Finance words replaced by physics words in the whole draft, as the author asked on 2026-12-22; UET_THEORY keeps its words for now.
+- Sixth premise: only 'seen through burning, kappa > 0' is independent; 'burning leaves entropy' follows from the meaning of P. Draft 2 used kappa = 0 inside the premise it negates.
+- 'Lives to t if and only if' now says barring hits; the worked case says that the farm and town are summed without the hermit; the end is reaching the least level.
+- Landauer 1961 read in part (4 of 9 pages): he bounds the heat of erasing, not the readable trace; citation moved. Prigogine could not be opened: credited, not cited.
+- Next: the author reads draft 3.
+
+## 2026-12-23 Paper 1: the author confirms the six premises; English draft 1
+- Author in chat ('ตรงแล้ว'): the six premises of section 2 of draft 3 are what they mean. The rest of the text is not yet confirmed.
+- core/PAPER1_FOUNDATION_DRAFT_EN.md follows the Thai draft line by line; the Thai one holds where they differ.
+- Abstract corrected in both: four premises come from physics, two (necessary burn, end) are definitions.
+- References completed from Crossref and arXiv; the book of Odum 1973 is not visible in the scan and is still missing.
+- Next: author name for the paper; the rest of the text read by the author; an outside reader.
+
+## 2026-12-23 Paper 1: author name and the last missing reference
+- The author gave the name to print on the paper; it stands on both drafts.
+- Odum 1973 is in the Festschrift for von Bertalanffy (Gray and Rizzo, eds.), pp. 361-375: page numbers fit the 15 scanned pages; one other list gives 361-65.
+- Next: the author reads sections 3 and 9; then an outside reader.
+
+## 2026-12-23 Paper 1: the author confirms results 1 to 8; result 9 from the author's own idea
+- After an explanation in plain words the author says the results are right, 2 and 8 by name, and that the edge of a system must be clear.
+- New result 9, the author's idea (what is in balance is not noticed, like breathing, until it is lost), put into A1 by AI: F constant fixes only that in = out, not how much passes; cutting the intake shows it. Two systems at F = 20 with 4 and 1 per day have 5 and 20 days left.
+- An immediate consequence of the balance equation, elementary and known; no code, no new claim. Not the same as the cancellation in result 1.
+- Next: the author checks result 9 and section 9; then an outside reader.
+
+## 2026-12-23 Correction: the idea of result 9 is older than today's chat
+- The author pointed to their own book of the core theory. It already says that balance is not stillness and that nature shows a lost balance through what goes wrong. The entry above credited only today's chat.
+- Result 9 now says that it covers the simplest case only: a constant level with a flow behind it.
+- Found while reading: the chain at the centre of that book (property, potential, need, outcome, effect as value or conflict, being needed by others) appears nowhere in UET_THEORY, the paper or AUTHOR_PROPOSITION.
+- Next: the author decides whether the theory text is rewritten around that chain.
+
+## 2026-12-23 Theory text redrafted around the author's own chain (draft 1, L0 where new)
+- core/UET_THEORY_V2_DRAFT_TH.md follows the author's book: property, potential, need, outcome, choice, effect (value or conflict), need of others, return. The old text stays in force until the author accepts it.
+- New, by hand: members that each fall short cannot stand by sharing alone; living together must raise outside intake or lower need by the summed shortfall. 20000 random groups: none breaks it.
+- New: j needs i when the value from i exceeds what j has left over. Near balance a pair returns by itself iff e12 e21 < k1 k2 (20000 random pairs agree).
+- Standard mathematics of ecology; not registered, no tests yet, no data. Differences from the book are listed in section 7.
+- Next: the author checks the meanings; then a wave with tests and a field map for steps 6 to 8.
+
+## 2026-12-23 The redraft around the book's chain is withdrawn
+- The author refused it: the book is where the thinking came from, written before the research and not physics. Rewriting the theory to look like it would undo the research.
+- core/UET_THEORY_V2_DRAFT_TH.md removed (kept in git at ae39dd80c). UET_THEORY draft 18 stands unchanged.
+- Its three new rules (value, need of others, return) are dropped with it; nothing was registered.
+- What was asked: understand why that way of thinking led to this theory. The book may explain the theory; it does not correct it.
+
+## 2026-12-23 UET_THEORY draft 19: core only; the rest moved to its own file
+- On the author's word ('แยกเลย'). UET_THEORY.md keeps the origin of the thinking (confirmed by the author), six statements, main equation, what is seen, gravity, limits, passes and failures.
+- UET_THEORY_EXTENSIONS_TH.md holds batteries, wear, paths, organs, causes of jams, the full text on seeing and the comparison with other theories, failures included.
+- Words of finance replaced by words of physics; 'ทุน' was the AI's own rendering of 'store'. Equations, numbers and levels unchanged: all 21 claim ids, 18 tests, 22 links and 134 numbers of draft 18 found again.
+- New section 7 says what is settled (six statements, main equation) and what is not (how c, P and l adapt; gravity beyond horizons).
+- Next: the author reads the core text.
+
+## 2026-12-23 The author accepts UET_THEORY draft 19 (core only)
+- Author in chat ('ตรงแล้ว') after the split. No evidence level changes: the acceptance is of the meaning, not of the tests.
+- Paper 1, section 9: says openly that A1 rests on conservation laws and is hard to refute; R5, R8 and usefulness are what is at risk.
+- Next: the author checks section 9 and result 9 of the paper; then an outside reader.
+
+## 2026-12-23 Order and levels: what the core lacks (field map, no calculation)
+- Author: draft 19 is not wrong but thin; the theory is about order and systems within systems. Four points told back and confirmed ('ใช่ แบบนี้').
+- The main equation only adds members up: no order between them, no effect of the larger system on them.
+- Pieces already here, outside the core: C_PAIR_STORE (whole = parts + T x shared information over every nested boundary), C_HOUSE_BIRTH (order is born when feeding beats fading), page R3D (levels are real when their speeds differ).
+- Field: Haken has birth and binding without energy; Sudo and Bruschi have energy without birth or levels; synchrony may raise or lower the burn. Not found joined, after one day of search.
+- Next: the physics in words, for the author's yes, before any equation. Paper 1 waits.
+
+## 2026-12-23 NY1: layers of nearly one speed (L1)
+- C_NEAR_LAYERS: phase locking read as the law between layers; gives page R16's third question a number, K over the difference of rates.
+- The simplest case of the missing steps of the order map: a joint beat that belongs to no part, and many small ones moving the large. The pull itself is put in by hand.
+- Shared information between a thing and the layer that holds it, times T, is the boundary store of C_PAIR_STORE.
+- 10 tests, 14 of 14 deliberate errors caught. Known mathematics (Adler, Kuramoto). Theory text not changed.
+- Next: unseen data; page R17.
+
+## 2026-12-24 RT1, HP1, PO1: energy, place and seeing in core code (L1)
+- C_ENERGY_PASSED_ON, C_PLACE_PASSES_WITH_ENERGY, C_STILL_RETURNABLE, from the page of topic 0.26 the author accepted ("ตรงแล้ว ทำต่อ").
+- New: users in a row that burn what they gain share room for disorder, not energy; their uses add up to ln(T0/Tc) at most, 7.7 for sunlight. This corrects draft 2 of the page.
+- Einstein's equation gives the law of what is sent out; R of the main equation gets its origin, the waste of those before.
+- 24 tests, 32 of 32 deliberate errors caught. Known physics put together; not UET-distinct. Theory text not changed; five additions proposed in topic 0.26 Doc/PROPOSAL_THEORY_DRAFT20_2026-12-24.md.
+
+## 2026-12-24 UET_THEORY draft 20: five additions
+- Author: "ใส่เลย". Added: over for one body, not for the energy (1); R is what those before gave off, used again and again (3); seen is not returnable (5); place passes with energy (6); the energy law comes out of the space equation (gravity section, open point 2).
+- The six headings, the main equation and the pass/fail table are unchanged. The glossary line for R now also names what earlier ones left.
+- Paper 1 still follows draft 19.
+
+## 2026-12-24 PO1 credit corrected; no card for the passing-on law
+- The limit on room for disorder and the logarithm of PO1 are those of Hewitt, McKenzie and Weiss (1975) for convection; found while looking for data, after registration. Credit added in code, claim, result and theory text; level unchanged.
+- Screen (STANDARD 16.2): hurricanes 0.7 sigma, engineered rows cannot fail, stars only in simulations. No Test Card drafted. Page R27 in topic 0.26.
+- What data could refute is not in the law yet: what the later one catches, burns, and how many there are.
+
+## 2026-12-24 CM1: how much the later one catches (L1)
+- C_CATCH_BY_MATCHING: opening and burning together fix the share; most when a thing burns as fast as it is open. Gives c(F) of the main equation for things without life: sqrt(F) hook for what comes in step, k(W - F) for heat.
+- c and P were two free functions; two rates are left. Storing most, using most and lasting longest exclude one another.
+- 11 tests, one with a wave on a grid and no rates put in; 13 of 13 deliberate errors caught. Known as critical coupling; credited before writing.
+- Open: whether things move toward the match. One line proposed for the theory text (page R28), not applied.
+- Next: a thing in nature whose opening and burning are measured apart from its share.
+
+## 2026-12-24 UET_THEORY draft 21: c and P tied together for things without life
+- Author: "ใส่เลย". One line under the main equation (3), from C_CATCH_BY_MATCHING; the line on what the equation does not say, and open point 1, brought in step with it.
+- Marked as not yet set against real data. Headings and main equation unchanged. Paper 1 still follows draft 19.

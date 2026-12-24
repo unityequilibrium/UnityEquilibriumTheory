@@ -1,0 +1,51 @@
+{
+  "schema": "uet-test-card-v2",
+  "test_id": "T060",
+  "status": "APPROVED",
+  "claim_id": "C_STUCK_BY_WINDOW_LFP",
+  "theory_card": {
+    "card_id": "UET_PARENT",
+    "version": 1
+  },
+  "hypothesis": "Capacity lost by a cell after 350 full rounds in a window of its charge = loss in storage + A (1 - exp(-c s))/(c s), s = (mu(b) - mu(a))/(b - a) the mean slope of the open-circuit voltage between the ends of the window; A and c are the same for all windows and are set on seven windows of other files.",
+  "observable": {
+    "quantity": "capacity lost after 350 full equivalent rounds, in ten windows (mean charge/depth 50/60, 40/10, 40/20, 45/10, 55/10, 60/10, 60/20, 65/10, 70/10, 75/10 %)",
+    "unit": "percentage points",
+    "domain": "Sony/Murata US26650FTC1 LiFePO4/graphite cell, 1C/1C, 25 or 40 C"
+  },
+  "test_kind": "CONSTRAINT",
+  "data_sources": [
+    {
+      "data_id": "NAUMANN_LFP_WINDOWS",
+      "role": "CALIBRATION",
+      "exposure": "SEEN_FULL"
+    },
+    {
+      "data_id": "SPINGLER_LFP_REQUEST",
+      "role": "COMPARISON",
+      "exposure": "SEEN_SUMMARY"
+    }
+  ],
+  "prediction_method": {
+    "script": "core/03_lanes/persistence/t060_battery_stuck.py",
+    "description": "Predictions, fixed here: 5.01, 5.13, 5.10, 6.59, 7.69, 7.55, 7.36, 7.09, 6.30, 5.09 points in the order above. Fig. 2d is read by a fixed rule (pixel of the middle of each mark and of the axis ticks, kept in a reading file); shades of colour are not read. Rivals set on the same seven windows: one loss for all, a straight line in the depth, and the authors' published fit; the best one counts. Reported, not judged: a smooth curve through the places. Single run."
+  },
+  "free_parameters": [
+    "A = 7.89 points and c = 0.0114 per mV, set on the seven calibration windows; none on the judged ones"
+  ],
+  "fixed_parameters": [
+    "loss in storage from nine stored charges, averaged over the window, 40 C, 29.2 days (AI choice)",
+    "levels = open-circuit voltage of the cell; same push in every window; two equal parts (AI choice)",
+    "reading check: at least 5 of 7 shared windows, rms difference to the files at most 1 point; at least 8 of 10 new windows (AI choice)",
+    "limits 1.5 and 2 points, ratios 0.8 and 1 (AI choice)"
+  ],
+  "pass_criterion": "PASS if the rms miss over the ten windows is <= 1.5 points and <= 0.8 times that of the best rival.",
+  "fail_criterion": "FAILED if the rms miss is > 2.0 points or >= that of the best rival. INCONCLUSIVE otherwise, or if the reading check is not met.",
+  "drafted_by": "claude",
+  "note": "Drafted by Claude Opus 5.6 on the author's word 'ทดสอบก่อน' (2026-12-22). Brief: core/03_lanes/persistence/PROPOSAL_T060_BATTERY_STUCK_2026-12-22.md. The figure has not been opened. Known from the article text: more than 8 % lost at 40-60 and 50-70 %; over 6 % in several other windows between 30 and 80 %; considerably less where the window goes past the plateaus 3 and 4. The authors gave the same idea in words. Leaving out one calibration window at a time the law misses by 1.46 points rms, the rivals by 2.46 or more. If a rival were true the card would pass in at most 2 % of made-up worlds; a smooth curve through the places could pass in up to 36 %, so a PASS does not rule that out. The figure (1.0 MB, CC BY 4.0) needs the author's permission to download. Approved by the author in chat ('อนุมัติ T060 โหลดได้', 2026-12-22), before the figure was downloaded and before the run.",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-22",
+    "role": "AUTHOR"
+  }
+}

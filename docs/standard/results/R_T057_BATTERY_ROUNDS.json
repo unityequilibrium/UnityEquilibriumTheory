@@ -1,0 +1,100 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_T057_BATTERY_ROUNDS",
+  "claim_id": "C_STORE_ROUNDS_BATTERY",
+  "test_card_id": "T057",
+  "level": "L2_CONFRONTED",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "common capacity loss reached by storage and every pace",
+      "value": 9.0,
+      "uncertainty": "rule of the card",
+      "unit": "percent"
+    },
+    {
+      "name": "life in storage (h0)",
+      "value": 848.6,
+      "uncertainty": "3 cells, mean",
+      "unit": "day"
+    },
+    {
+      "name": "wear per round from the slowest pace 0.2C/0.2C",
+      "value": 0.000575,
+      "uncertainty": "share of life per round",
+      "unit": "1/round"
+    },
+    {
+      "name": "q at 0.5C/0.5C",
+      "value": 1.193,
+      "uncertainty": "about 0.08 for 0.3 % scatter per check-up",
+      "unit": "1"
+    },
+    {
+      "name": "q at 0.5C/1C",
+      "value": 1.174,
+      "uncertainty": "about 0.08",
+      "unit": "1"
+    },
+    {
+      "name": "q at 1C/0.5C",
+      "value": 1.195,
+      "uncertainty": "about 0.08",
+      "unit": "1"
+    },
+    {
+      "name": "q at 1C/1C",
+      "value": 0.979,
+      "uncertainty": "about 0.08",
+      "unit": "1"
+    },
+    {
+      "name": "q at 1C/2C",
+      "value": 1.07,
+      "uncertainty": "about 0.09",
+      "unit": "1"
+    },
+    {
+      "name": "not judged: rounds lived at 0.2/0.2, 0.5/0.5, 0.5/1, 1/0.5, 1/1, 1/2 C",
+      "value": "938, 1546, 1625, 1655, 1455, 1650",
+      "uncertainty": "mean of the cells",
+      "unit": "round"
+    },
+    {
+      "name": "not judged: worst factor at 9 % for this law, only rounds, only the clock",
+      "value": "1.20, 1.76, 8.2",
+      "uncertainty": "",
+      "unit": "ratio"
+    },
+    {
+      "name": "not judged: worst factor of the field's form set from the same two points, with and without its C-rate dependence",
+      "value": "1.19, 1.67",
+      "uncertainty": "",
+      "unit": "ratio"
+    },
+    {
+      "name": "not judged: worst factor of this law at a loss of 3, 4, 5, 6, 7, 8 %",
+      "value": "1.47, 1.37, 1.25, 1.24, 1.21, 1.20",
+      "uncertainty": "would be FAIL, FAIL, then INCONCLUSIVE down to the edge at 8 %",
+      "unit": "ratio"
+    },
+    {
+      "name": "not judged: share of 2000 repeats with 0.3 % scatter added that give PASS, INCONCLUSIVE, FAIL",
+      "value": "0.36, 0.56, 0.08",
+      "uncertainty": "",
+      "unit": "share"
+    }
+  ],
+  "producer": {
+    "script": "core/03_lanes/persistence/t057_battery_rounds.py",
+    "commit": "ade317da9"
+  },
+  "artifacts": [],
+  "date": "2026-12-22",
+  "note": "T057 run once after author approval (8ed94e5bd) and after the reader was committed without looking at a capacity value (ade317da9). PASS by the card's rule, at its edge: two of five paces lie at 1.193 and 1.195 against the limit 1.2. Fragile: with the check-up scatter assumed in the brief a repeat passes about one time in three, and the outcome depends on the level the rule picked (a loss of 3 or 4 % would have FAILED). The misses are systematic: the middle paces live 17-20 % longer than the law, so the wear per round is not strictly constant (4.5 to 5.9e-4). What holds: two numbers from two points give the life within a factor 1.2 over a range of 6.7 in pace, where 'only rounds' misses by up to 1.8 and 'only the clock' by up to 8. Against the field: its square-root form set from the same two points and given its C-rate dependence does equally well (1.19), so nothing favours UET over it. The field's published constants miss by up to 1.75 in life here, but small errors in loss double in life under a square-root law and that fit covers many more conditions, so this is not a fair ranking. My forecast of the outcome (INCONCLUSIVE, weakest at 1C/2C) was wrong in both parts. Cause against item C of the brief: data and rule, not a clean confirmation of constant wear. Not blind (the authors' fitted constants were known). One cell type, one temperature. Drafted by Claude Opus 5.5, run and recorded by Claude Opus 5.6. The author approved L2 in chat on 2026-12-22 ('อนุมัติ ยก L2'), after being told that the PASS is fragile and advised to hold L1 until a second cell type is tried. L2 means confronted with data; it does not make the result stronger.",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-22",
+    "role": "AUTHOR"
+  }
+}

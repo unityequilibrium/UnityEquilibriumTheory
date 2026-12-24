@@ -1,0 +1,44 @@
+{
+  "schema": "uet-test-card-v2",
+  "test_id": "T057",
+  "status": "APPROVED",
+  "claim_id": "C_STORE_ROUNDS_BATTERY",
+  "theory_card": {
+    "card_id": "UET_PARENT",
+    "version": 1
+  },
+  "hypothesis": "The life of a rechargeable cell at a capacity-loss level follows T = 1/(h0 + a u), u the pace in full rounds of its own capacity per day, with h0 from storage and a from the slowest pace; no value is fitted to the other paces.",
+  "observable": {
+    "quantity": "q = measured time to the common capacity-loss level / time given by the law, for every pace not used to set h0 and a",
+    "unit": "1",
+    "domain": "Sony/Murata LiFePO4 cell, 40 C, mean charge 50 %, 80 % depth, all C-rates in the published sweep, up to 885 days"
+  },
+  "test_kind": "CONSTRAINT",
+  "data_sources": [
+    {
+      "data_id": "NAUMANN_LFP_REQUEST",
+      "role": "COMPARISON",
+      "exposure": "SEEN_SUMMARY"
+    }
+  ],
+  "prediction_method": {
+    "script": "core/03_lanes/persistence/t057_battery_rounds.py",
+    "description": "Mean capacity loss over the cells of each point; level X = highest multiple of 0.5 % reached by storage and every pace; time to X linear in sqrt(t) between check-ups; time from the file, else rounds / pace. h0 = 1/T(storage), a from the slowest pace, then T = 1/(h0 + a u) for the others. Reported but not judged: the authors' own fit (published constants), only-rounds and only-clock rules. The file reader is completed after the download from names, headings and shapes only, values masked, and committed before the single run."
+  },
+  "free_parameters": [],
+  "fixed_parameters": [
+    "h0 from the storage point at 40 C, 50 % and a from the slowest pace (AI choice; these two points are not judged)",
+    "pace 24/(1/C_charge + 1/C_discharge) rounds per day, pauses not counted (AI choice)",
+    "level step 0.5 %, minimum 3 % (AI choice)",
+    "factors 1.2 and 1.35 set from 0.3 % check-up scatter on made-up cells and from the 1.4 of the only-rounds rule (AI choice)"
+  ],
+  "pass_criterion": "PASS if every judged pace has 1/1.2 <= q <= 1.2.",
+  "fail_criterion": "FAILED if any judged pace has q < 1/1.35 or q > 1.35. INCONCLUSIVE otherwise, or with fewer than two judged paces, a common level below 3 %, or a slowest pace that does not live shorter than storage.",
+  "drafted_by": "claude",
+  "note": "Drafted by Claude Opus 5.5 on the author's word 'ร่างการ์ดเลย' (2026-12-21). Brief: core/03_lanes/persistence/PROPOSAL_T057_BATTERY_ROUNDS_2026-12-21.md. No file downloaded, no measured value seen; the authors' fitted constants are known, so the outcome is partly foreseen: consistent up to 1C, FAILED if the sweep holds 2C. A PASS is a consistency check, not evidence for UET over the field's model, which was fitted to these same data. Approved by the author in chat ('อนุมัติ T057', 2026-12-22), with the download of the two files, before any file was downloaded or read.",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-22",
+    "role": "AUTHOR"
+  }
+}

@@ -1,5 +1,6 @@
 pytest==9.1.1
 pytest-xdist==3.8.0
+pytest-timeout==2.4.0
 numpy==2.5.3
 scipy==1.18.1
 mpmath==1.3.0

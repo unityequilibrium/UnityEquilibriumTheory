@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SK1_STUCK_STORE",
+  "claim_id": "C_STUCK_STORE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "spread law against the two-part equations, 24 draws, slope of either sign",
+      "value": "agree within 1e-8",
+      "uncertainty": null,
+      "unit": "filling"
+    },
+    {
+      "name": "store used at a pace: closed form against running the equations, 20 draws",
+      "value": "agree within 1e-7",
+      "uncertainty": null,
+      "unit": "filling"
+    },
+    {
+      "name": "energy freed by levelling against heat, 20 draws",
+      "value": "agree within 1e-5",
+      "uncertainty": null,
+      "unit": "relative"
+    },
+    {
+      "name": "healing in swept windows against the levels at their two ends, 5 windows",
+      "value": "agree within 5e-3",
+      "uncertainty": null,
+      "unit": "relative"
+    },
+    {
+      "name": "exploration of seen data: least stuck store at the peak of the loss, T059 cells, 50 % charge, depth 40, 20, 10, 5 %",
+      "value": "1.1 of 18.4, 3.1 of 23.1, 2.6 of 21.7, 0.4 of 16.0",
+      "uncertainty": "mean of the cells; lower bounds",
+      "unit": "percentage points"
+    },
+    {
+      "name": "exploration: least stuck store after narrow use, 35 days held empty (Spingler et al. 2020)",
+      "value": "15 of 17",
+      "uncertainty": "their text, rounded",
+      "unit": "percentage points"
+    },
+    {
+      "name": "exploration: the same after full use",
+      "value": "1.5 of 5",
+      "uncertainty": "their text, rounded",
+      "unit": "percentage points"
+    },
+    {
+      "name": "exploration: relaxation time while held empty, their Table III, one exponential",
+      "value": 3.9,
+      "uncertainty": "rms miss 0.010 Ah; six readings",
+      "unit": "day"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_stuck_store.py",
+    "commit": "958902d72"
+  },
+  "artifacts": [],
+  "date": "2026-12-22",
+  "note": "The author confirmed in chat 2026-12-22 that stuck store still belongs to the system but does not keep it going until it flows to where it is used. Two parts joined by a path; flow follows the difference of levels mu(x). What drives store to the wrong part is an input: its cause is open in the battery case too. The lower bound holds only if nothing is added from outside. The battery numbers were seen before the equations: exploration, not a test. Field: diffusion in a chemical potential, spinodal separation, balancing of parallel cells, reversible capacity loss; Spingler, Naumann, Jossen 2020 propose the steep ends of the voltage curve as what re-levels lithium. Added here: the link to the survival threshold of every part (JM1). Mapping AI_FROM_FIELD. Not UET-distinct. Claude Opus 5.6."
+}

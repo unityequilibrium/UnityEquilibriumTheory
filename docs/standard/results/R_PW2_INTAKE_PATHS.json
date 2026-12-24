@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_PW2_INTAKE_PATHS",
+  "claim_id": "C_WAYS_IN_ARE_STORES",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "food given against heat, growth, food left and lost, and what reached the main store: 16 random runs of 3 ways in",
+      "value": "agree within 1e-9",
+      "uncertainty": null,
+      "unit": "store"
+    },
+    {
+      "name": "size of one way in against the closed form, 25 random cases",
+      "value": "agree within 1e-7",
+      "uncertainty": null,
+      "unit": "relative"
+    },
+    {
+      "name": "intake in the end for twice the food at a held level, s = 1/2",
+      "value": 4.0,
+      "uncertainty": "exact, 2^(1/(1-s)); 2 at once",
+      "unit": "1"
+    },
+    {
+      "name": "case s = 1 against the layer 3 code (simulate_competition), three types on one pool",
+      "value": "agree within 1e-9",
+      "uncertainty": null,
+      "unit": "relative"
+    },
+    {
+      "name": "best share to build at a held food level, 20 random cases",
+      "value": "s",
+      "uncertainty": "within 3e-5",
+      "unit": "1"
+    },
+    {
+      "name": "best share to build on a pool that can be emptied, 8 random cases",
+      "value": "s times the part of the food that escapes",
+      "uncertainty": "within 2e-5",
+      "unit": "1"
+    },
+    {
+      "name": "store needed after a famine, 15 random cases",
+      "value": "a run with 2 % less dies, with 2 % more lives; with the way in kept, 2 % less also lives",
+      "uncertainty": null,
+      "unit": "store"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "28 of 28",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_intake_paths.py",
+    "commit": "632a123c2"
+  },
+  "artifacts": [],
+  "date": "2026-12-23",
+  "note": "Wave PW2, on the author's word ('ทำต่อ') after PW1. Same rule as PW1 for the ways in; its form is AI. Known pieces: von Bertalanffy's growth law, Monod and Tilman (s = 1), the golden rule of saving (Phelps 1961; Solow model). Field evidence seen, not used as a test: birds enlarge the gut to eat more, and a meeting abstract says this takes more than 1 to 2 days (sicb.org; McWilliams and Karasov 2014, abstract, says the pace of organ change may limit intake; full text not opened). Not covered: limit to handling, signals, several foods, burn that follows. No data. T018, T027, T030, T036 stay FAILED. Not UET-distinct. Claude Opus 5.6."
+}

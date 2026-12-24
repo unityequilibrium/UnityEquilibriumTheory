@@ -1,0 +1,45 @@
+{
+  "schema": "uet-test-card-v2",
+  "test_id": "T058",
+  "status": "APPROVED",
+  "claim_id": "C_STORE_ROUNDS_BATTERY_NMC",
+  "theory_card": {
+    "card_id": "UET_PARENT",
+    "version": 1
+  },
+  "hypothesis": "In a second cell chemistry the loss of capacity reaches a given level when h0 t + a N(t) = 1, N the rounds of its own capacity, with h0 from stored cells and one wear per round a from the slowest pace; no value is fitted to the faster paces.",
+  "observable": {
+    "quantity": "q = measured time to a capacity-loss level / time given by the law, geometric mean over charge windows and levels, for each of the three paces not used to set a",
+    "unit": "1",
+    "domain": "LG INR18650HG2 (NMC, graphite with SiO), 40 C, charge windows 10-90, 10-100 and 0-100 %, 1/3 / 1, 1 / 1 and 5/3 / 1 C, up to about 600 days"
+  },
+  "test_kind": "CONSTRAINT",
+  "data_sources": [
+    {
+      "data_id": "LUH_NMC_REQUEST",
+      "role": "COMPARISON",
+      "exposure": "SEEN_SUMMARY"
+    }
+  ],
+  "prediction_method": {
+    "script": "core/03_lanes/persistence/t058_battery_rounds_nmc.py",
+    "description": "Mean capacity loss over the three cells of each point; levels in steps of 0.5 % from half of the common level to the common level; time and rounds from the file. h0 of a charge window = storage rates 1/T(X) weighted by the time a full sweep spends near each stored charge; a from the slowest pace 1/3 / 1/3 C in each window; then the other paces. 2000 redraws of the cells. Reported but not judged: square-root sum set from the same points, only rounds, only the clock, wear per round, each window. The file reader is completed after the download from names, headings, shapes and units only and committed before the single run."
+  },
+  "free_parameters": [],
+  "fixed_parameters": [
+    "40 C only, because charging in the cold is known to wear in another way (AI choice)",
+    "storage at 10, 50, 90, 100 % and the slowest pace set h0 and a and are not judged (AI choice)",
+    "rounds = charge moved / 2 / first measured capacity, check-ups included (AI choice)",
+    "level step 0.5 %, minimum common level 4 %, stored cells below the level run on as the square root of time (AI choice)",
+    "factors 1.2 and 1.35 as in T057; 80 % of 2000 redraws, seed 58 (AI choice)"
+  ],
+  "pass_criterion": "PASS if all three q satisfy 1/1.2 <= q <= 1.2 and this also holds in at least 80 % of 2000 redraws of the cells.",
+  "fail_criterion": "FAILED if any q < 1/1.35 or q > 1.35 and at least 80 % of the redraws have some q outside 1/1.2 to 1.2. INCONCLUSIVE otherwise, or with a common level below 4 %, or h0 or a not positive.",
+  "drafted_by": "claude",
+  "note": "Drafted by Claude Opus 5.6 on the author's word 'หาชนิดที่สอง' (2026-12-22). Brief: core/03_lanes/persistence/PROPOSAL_T058_BATTERY_ROUNDS_NMC_2026-12-22.md. No file downloaded and no value of a judged cell seen; a few result sentences of the data paper about other conditions were seen and are listed in the brief. Stricter than T057, whose data would be INCONCLUSIVE under the averaging rule of this card. A PASS is a consistency check, not evidence for UET over the field's models. Approved by the author in chat ('อนุมัติ T058', 2026-12-22), with the 333 MB download, before any file was downloaded or read.",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-22",
+    "role": "AUTHOR"
+  }
+}

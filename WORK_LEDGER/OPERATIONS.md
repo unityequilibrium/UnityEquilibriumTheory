@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 163. Counts describe records, not accomplishments.
+Indexed entries: 164. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-18 | [Per-test time limit for core-tests (owner chose "Add time limit")](2026/2026-12-18.md#per-test-time-limit-for-core-tests-owner-chose-add-time-limit) (L63) | repo-ops | explicit_stream_and_area |
 | 2026-12-16 | [Services — observer-specific simulation frames](2026/2026-12-16.md#services--observer-specific-simulation-frames) (L134) | services-tools | explicit_stream_and_area |
 | 2026-12-15 | [Checkpoint: push of 30 unpushed waves (ledger limit exceeded)](2026/2026-12-15.md#checkpoint-push-of-30-unpushed-waves-ledger-limit-exceeded) (L303) | repo-ops | explicit_stream_and_area |
 | 2026-12-11 | [CI: topic-only changes ran zero suites and failed (PR #120)](2026/2026-12-11.md#ci-topic-only-changes-ran-zero-suites-and-failed-pr-120) (L388) | repo-ops | explicit_stream_and_area |

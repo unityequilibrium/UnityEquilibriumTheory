@@ -1,0 +1,46 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SW4_EXIT_TERM",
+  "claim_id": "C_SW4_EXIT_TERM",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "physics tests passed (quiet-state Jacobian and eigenvalues, coexistence point, finite-difference Jacobian, coefficients, h -> 0 order, nonlinear window)",
+      "value": 45,
+      "uncertainty": "rel 1e-12 to 1e-6; order > 0.9",
+      "unit": "count"
+    },
+    {
+      "name": "AI example (SW3 example plus h = 0.12): entry (Hopf) supply",
+      "value": 1.6469,
+      "uncertainty": "root 1e-13",
+      "unit": "model units"
+    },
+    {
+      "name": "same example: exit supply, upper root of G(P0) = 0",
+      "value": 7.1713,
+      "uncertainty": "exact",
+      "unit": "model units"
+    },
+    {
+      "name": "nonlinear sequence across the window in 5 draws",
+      "value": "steady at 0.97 entry, cycle at mid-window, quiet at 1.02 exit (5 of 5)",
+      "uncertainty": "log-variable DOP853 rtol 1e-9",
+      "unit": "classification"
+    },
+    {
+      "name": "hysteresis between starts from turbulent and quiet states (AI example scan)",
+      "value": "none found",
+      "uncertainty": "scan 1.3-9.0",
+      "unit": "classification"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_exit_term.py",
+    "commit": "55741a5ee"
+  },
+  "artifacts": [],
+  "date": "2026-12-17",
+  "note": "SW3 with growth G(P) = g (P - P_c) - h P^2 (growth that peaks in the resource; Kim-Diamond mean-shear form; substrate inhibition in chemostat language). Quiet state E = V = 0, P = P0 has eigenvalues -1/tau, G(P0), -gamma, so it is stable exactly when G(P0) < 0. Window: entry at the Hopf supply, exit at G(P0) = 0; the full ODE shows steady turbulence, then cycles, then the quiet state, the order seen as L, dithering, H in tokamaks (qualitative). No hysteresis found in the AI example, whereas ST40 reports up to 10 percent from two plasmas. Forms are AI choices; not UET-distinct. Claude Opus 5.5."
+}

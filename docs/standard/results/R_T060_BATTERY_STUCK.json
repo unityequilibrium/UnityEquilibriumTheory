@@ -1,0 +1,71 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_T060_BATTERY_STUCK",
+  "claim_id": "C_STUCK_BY_WINDOW_LFP",
+  "test_card_id": "T060",
+  "level": "FAILED",
+  "outcome": "FAIL",
+  "numbers": [
+    {
+      "name": "rms miss of the law, ten windows",
+      "value": 1.1,
+      "uncertainty": "printed losses rounded to 0.1",
+      "unit": "percentage points"
+    },
+    {
+      "name": "rms miss of the best rival, a straight line in the depth",
+      "value": 0.92,
+      "uncertainty": "printed losses rounded to 0.1",
+      "unit": "percentage points"
+    },
+    {
+      "name": "ratio of the two",
+      "value": 1.2,
+      "uncertainty": "limit for FAILED: 1",
+      "unit": "1"
+    },
+    {
+      "name": "other rivals: one loss for all, published fit",
+      "value": "1.29, 3.32",
+      "uncertainty": "",
+      "unit": "percentage points"
+    },
+    {
+      "name": "reading check: rms difference to the files at the seven shared windows",
+      "value": 0.035,
+      "uncertainty": "limit 1",
+      "unit": "percentage points"
+    },
+    {
+      "name": "miss (read - predicted) at 20-80, 35-45, 30-50, 40-50, 50-60, 55-65, 50-70, 60-70, 65-75, 70-80 %",
+      "value": "-0.2, 1.3, 1.3, 0.2, -0.5, -0.3, 1.0, -0.4, 0.6, 2.6",
+      "uncertainty": "",
+      "unit": "percentage points"
+    },
+    {
+      "name": "not judged: rms miss of a smooth curve through the places",
+      "value": 0.79,
+      "uncertainty": "knows nothing of the levels",
+      "unit": "percentage points"
+    },
+    {
+      "name": "looked at after the run: losses of the seven windows of 10 % depth",
+      "value": "6.4 to 7.7",
+      "uncertainty": "slope between their ends 40 to 237 mV per unit filling",
+      "unit": "percentage points"
+    },
+    {
+      "name": "looked at after the run: losses of the five windows of 20 % depth, slope falling 353, 170, 146, 57, 57 mV",
+      "value": "2.0, 6.1, 6.4, 8.4, 8.6",
+      "uncertainty": "",
+      "unit": "percentage points"
+    }
+  ],
+  "producer": {
+    "script": "core/03_lanes/persistence/t060_battery_stuck.py",
+    "commit": "1c42af5d9"
+  },
+  "artifacts": [],
+  "date": "2026-12-22",
+  "note": "FAILED under Test Card T060, one run after the author's approval (1d5395ebe) and the data intake (f2c1ae554). The absolute miss is inside the limit of 1.5 points, but a line that knows only the depth does better, so the levels at the ends of the window add nothing here. Largest miss: 70-80 %, predicted 5.1, read 7.7. Cause (STANDARD 16.3): the added assumptions. In windows of 10 % depth the loss hardly depends on the slope, although the slope varies six-fold; 'only the mean slope between the ends counts, with the same push in every window' is therefore wrong for this cell, or the voltage of the whole cell is not the level that drives the levelling inside an electrode; the card cannot tell these apart. In the five windows of 20 % depth the loss does fall with the slope, but that was seen after the run (three of them set the law) and is no test. Question design: the law already missed the setting windows by 1.46 points when they were left out, about as much as the ten predictions differ from each other, so it had little room to beat a nearly constant rival; the brief gave a FAIL one chance in five. Not hit: C_STUCK_STORE as a formal relation and the author's meaning that stuck store differs from broken store (the recovery after rest stands by itself). Second failure after T059: this battery line stops (STANDARD 16.4), no new term is added. Claude Opus 5.6."
+}

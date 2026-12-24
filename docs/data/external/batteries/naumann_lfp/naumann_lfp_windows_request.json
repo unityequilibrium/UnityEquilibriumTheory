@@ -1,0 +1,34 @@
+{
+  "dataset": "Naumann et al., ageing of a commercial LiFePO4/graphite cell (Sony/Murata): storage at nine charges, and use at several depths and mean charges, 40 C",
+  "licence": "CC BY 4.0",
+  "files": [
+    {
+      "role": "storage",
+      "name_at_source": "DischargeCapacity.xlsx",
+      "dataset_doi": "10.17632/kxh42bfgtj.1",
+      "page": "https://data.mendeley.com/datasets/kxh42bfgtj/1",
+      "size_bytes": 18248,
+      "sha256": "c684bdb2adc7314d7cf943b472068694e20425af8f84fbf249d5d7554dc7e3f0",
+      "path": "docs/data/external/batteries/naumann_lfp/calendar_DischargeCapacity.xlsx"
+    },
+    {
+      "role": "depths",
+      "name_at_source": "xDOD_1C1C_40°C_Capacity_CC_CV_FEC.mat",
+      "dataset_doi": "10.17632/6hgyr25h8d.1",
+      "page": "https://data.mendeley.com/datasets/6hgyr25h8d/1",
+      "size_bytes": 7949,
+      "sha256": "2b3f640783d72dec17ec57d438d570e891057ecdf5690d444688dd1e1b2209da",
+      "path": "docs/data/external/batteries/naumann_lfp/cycle_xDOD_1C1C_40C_Capacity_CC_CV_FEC.mat"
+    },
+    {
+      "role": "windows",
+      "name_at_source": "xSOC_20DOD_1C1C_40°C_Capacity_CC_CV_FEC.mat",
+      "dataset_doi": "10.17632/6hgyr25h8d.1",
+      "page": "https://data.mendeley.com/datasets/6hgyr25h8d/1",
+      "size_bytes": 3885,
+      "sha256": "0cea4471ec3fe16dea2de9e464121f2813595ba3aca3c1dbec9a0f38b5e52e30",
+      "path": "docs/data/external/batteries/naumann_lfp/cycle_xSOC_20DOD_1C1C_40C_Capacity_CC_CV_FEC.mat"
+    }
+  ],
+  "note": "Fixed 2026-12-22 for T059. The author downloaded the archive for T057; only file names, legends, table shapes and headings of the two new files were read. Their sha256 equal the values the Mendeley Data repository publishes. The authors' fitted constants are known from their public code. Prepared by Claude Opus 5.6."
+}

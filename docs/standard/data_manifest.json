@@ -708,6 +708,114 @@
       "license": "numerical facts transcribed from article text; no figures or text redistributed",
       "visibility": "PUBLIC",
       "note": "TB and Moon values read in Moon et al. 2021 full text on 2026-12-16. Held-Suarez constants (315 K, 60 K, 10 K, 200 K, 40 d above sigma = 0.7, kappa 2/7, g 9.80, R 287.04) checked on 2026-12-16 against the benchmark as reproduced by Heng, Menou and Phillipps 2011 (arXiv 1010.1257, eqs. 14-16, Table 1); the 1994 paper itself was not opened. Transcribed by Claude Opus 5.5."
+    },
+    {
+      "data_id": "BAM_TB2014_LAG",
+      "description": "Lag from the temperature-gradient peak to the eddy heat-flux peak in the Southern Hemisphere baroclinic annular mode, read from a lag panel of Thompson and Barnes 2014",
+      "source": "D. W. J. Thompson and E. A. Barnes, Science 343, 641 (2014)",
+      "doi_or_url": "https://doi.org/10.1126/science.1247660",
+      "retrieved": "2026-12-18",
+      "path": "docs/data/external/climate/bam_lag/tb2014_lag.csv",
+      "sha256": "4b9d65c2b88c1d2165955a4c94897b46a107a1a9c56d366a23e209b5e757f5cb",
+      "license": "numerical facts read from a published figure by the owner; no figure or text redistributed",
+      "visibility": "PUBLIC",
+      "note": "Intake stub created 2026-12-18 before T055 approval: the owner has seen only the panel's quantities (heat flux versus gradient), not the lag values. The value rows are PENDING; after approval the owner reads them, the file is filled and this sha256 is updated in the same commit as the run. Prepared by Claude Opus 5.5."
+    },
+    {
+      "data_id": "ERA5_BAM_850_REQUEST",
+      "description": "Fixed CDS request for ERA5 6-hourly temperature and northward wind at 850 hPa, 20-70 S, 2.5 deg, 1979-2023, with the list of downloaded raw files and their sha256 (empty until download)",
+      "source": "Copernicus Climate Change Service, ERA5 hourly data on pressure levels (Hersbach et al. 2020, QJRMS 146, 1999)",
+      "doi_or_url": "https://doi.org/10.24381/cds.bd0915c6",
+      "retrieved": "2026-12-19",
+      "path": "docs/data/external/climate/era5_bam/era5_bam_850_request.json",
+      "sha256": "0bed8eebe8564d73bf7beaab921a317313eeb383423e5e20dca06f338d777f3e",
+      "license": "Copernicus licence; raw files kept local, only the request and hashes are public",
+      "visibility": "PUBLIC",
+      "note": "Created before T056 approval and before any download; no ERA5 value has been seen. Prepared by Claude Opus 5.5."
+    },
+    {
+      "data_id": "NAUMANN_LFP_REQUEST",
+      "description": "Fixed list of two files (storage capacity; capacity against rounds for several C-rates at 40 C, 80 % depth) with the sha256 published by the repository",
+      "source": "Naumann, Schimpe, Keil, Hesse, Jossen 2018 (J. Energy Storage 17, 153) and Naumann, Spingler, Jossen 2020 (J. Power Sources 451, 227666), Mendeley Data",
+      "doi_or_url": "https://doi.org/10.17632/6hgyr25h8d.1",
+      "retrieved": "2026-12-21",
+      "path": "docs/data/external/batteries/naumann_lfp/naumann_lfp_request.json",
+      "sha256": "849f778580f7b0ec496520082a1c2b4751265556983d6421a9c87ef1f5f1424d",
+      "license": "CC BY 4.0",
+      "visibility": "PUBLIC",
+      "note": "Created before T057 approval and before any download; storage file from 10.17632/kxh42bfgtj.1. Prepared by Claude Opus 5.5."
+    },
+    {
+      "data_id": "NAUMANN_LFP_WINDOWS",
+      "description": "Fixed list of three files (storage capacity at nine charges; capacity against rounds for several depths, and for 20 % windows at three mean charges, 40 C, 1C/1C) with the sha256 published by the repository",
+      "source": "Naumann, Schimpe, Keil, Hesse, Jossen 2018 (J. Energy Storage 17, 153) and Naumann, Spingler, Jossen 2020 (J. Power Sources 451, 227666), Mendeley Data",
+      "doi_or_url": "https://doi.org/10.17632/6hgyr25h8d.1",
+      "retrieved": "2026-12-22",
+      "path": "docs/data/external/batteries/naumann_lfp/naumann_lfp_windows_request.json",
+      "sha256": "b5f30a9d3551353eaa9ae1e2fb7cca293a2ba78d1d4357cad6f3efe887d5f6f0",
+      "license": "CC BY 4.0",
+      "visibility": "PUBLIC",
+      "note": "Created before T059 approval and before any capacity value of the depth and window files was read; storage file from 10.17632/kxh42bfgtj.1, its 50 % column used in T057. Prepared by Claude Opus 5.6."
+    },
+    {
+      "data_id": "SPINGLER_LFP_REQUEST",
+      "description": "Request record for Figure 2 of the article (capacity lost after 350 full rounds in 18 windows of use), with the open-circuit voltage of the same cell type at 41 charges",
+      "source": "Spingler, Naumann, Jossen 2020 (J. Electrochem. Soc. 167, 040526); voltage table from simses, TUM",
+      "doi_or_url": "https://doi.org/10.1149/1945-7111/ab7900",
+      "retrieved": "2026-12-22",
+      "path": "docs/data/external/batteries/spingler_lfp/spingler_lfp_request.json",
+      "sha256": "974105bf5114fec5e4bfbb35c4369256f9a7238687ef0bdf72b0ced0a4427d02",
+      "license": "CC BY 4.0 (figure); BSD 3-Clause (voltage table)",
+      "visibility": "PUBLIC",
+      "note": "Created for the draft of T060 before the figure was opened; the sha256 of the figure was added after the approved download. Prepared by Claude Opus 5.6."
+    },
+    {
+      "data_id": "SPINGLER_LFP_FIG2D",
+      "description": "Capacity lost after 350 full rounds in 18 windows of use, the numbers printed in Fig. 2d",
+      "source": "Spingler, Naumann, Jossen 2020 (J. Electrochem. Soc. 167, 040526)",
+      "doi_or_url": "https://doi.org/10.1149/1945-7111/ab7900",
+      "retrieved": "2026-12-22",
+      "path": "docs/data/external/batteries/spingler_lfp/spingler_fig2d_reading.json",
+      "sha256": "14ebae55cc2478a797f86686415a188c998d36021495ad2bd50060e5e2c7ae80",
+      "license": "CC BY 4.0",
+      "visibility": "PUBLIC",
+      "note": "Read by Claude Opus 5.6 after the approval of T060 and before its run; the figure is kept beside it."
+    },
+    {
+      "data_id": "LUH_NMC_REQUEST",
+      "description": "Request record for the result data (version 2) of 228 NMC / graphite-SiO cells: archive, published MD5, and after the download the sha256 of the cell files used",
+      "source": "Luh and Blank 2024 (Scientific Data 11, 1004), Karlsruhe Institute of Technology, RADAR4KIT",
+      "doi_or_url": "https://doi.org/10.35097/1969",
+      "retrieved": "2026-12-22",
+      "path": "docs/data/external/batteries/luh_nmc/luh_nmc_request.json",
+      "sha256": "cc6703a76b68c10427e46a9b9c304f43559539fc254f5b3a3a8a29c223d198d9",
+      "license": "CC BY 4.0; raw archive kept local because of its size",
+      "visibility": "PUBLIC",
+      "note": "Created before T058 approval and before any download. Prepared by Claude Opus 5.6."
+    },
+    {
+      "data_id": "DEKINGA_KNOT_REQUEST",
+      "description": "Request record for gizzard mass of red knots after seven changes between hard and soft food (group means, ultrasound every second day)",
+      "source": "Dekinga, Dietz, Koolhaas, Piersma 2001 (J. Exp. Biol. 204, 2167)",
+      "doi_or_url": "https://research.rug.nl/files/6664015/2001JExpBiolDekinga.pdf",
+      "retrieved": "2026-12-23",
+      "path": "docs/data/external/organs/dekinga_knots/dekinga_knots_request.json",
+      "sha256": "a440257b6e12c6ba36a431d9e5acdf53da9502e01d5d40e1e0e3029cc6a222c1",
+      "license": "Record: ours; article under copyright, not redistributed",
+      "visibility": "PUBLIC",
+      "note": "Created for the draft of T061. No figure opened. Prepared by Claude Opus 5.6."
+    },
+    {
+      "data_id": "DEKINGA_KNOT_READING",
+      "description": "Mean gizzard mass against days since the switch in seven phases, read from the figure",
+      "source": "Dekinga, Dietz, Koolhaas, Piersma 2001 (J. Exp. Biol. 204, 2167)",
+      "doi_or_url": "https://research.rug.nl/files/6664015/2001JExpBiolDekinga.pdf",
+      "retrieved": "2026-12-23",
+      "path": "docs/data/external/organs/dekinga_knots/knot_gizzard_reading.json",
+      "sha256": "a46b6629f11e27b2d3a40b738e318e6245fac787d7291dfd583a6f1cdf9b626a",
+      "license": "Numbers read by us; article under copyright, figure not redistributed",
+      "visibility": "PUBLIC",
+      "note": "Read by Claude Opus 5.6 after the approval of T061 and before its run."
     }
   ]
 }

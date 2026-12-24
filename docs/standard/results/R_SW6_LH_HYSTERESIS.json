@@ -1,0 +1,40 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SW6_LH_HYSTERESIS",
+  "claim_id": "C_SW6_LH_HYSTERESIS",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "physics tests passed (turbulent states, finite-difference Jacobian, det = -(E/tau) H'(E), quadratic form, discriminant identity, subcritical condition, no-drain limit, ODE hysteresis)",
+      "value": 66,
+      "uncertainty": "rel 1e-12 to 1e-6",
+      "unit": "count"
+    },
+    {
+      "name": "condition for hysteresis at the exit",
+      "value": "c tau |G'(P_plus)| > inv_k",
+      "uncertainty": "exact",
+      "unit": "expression"
+    },
+    {
+      "name": "top of the turbulent branch",
+      "value": "P_up = [(c tau g + inv_k)^2 - 4 h (c tau)^2 g Pc] / (4 h c tau inv_k)",
+      "uncertainty": "exact",
+      "unit": "expression"
+    },
+    {
+      "name": "AI example (tau 2, c 1, g 1, Pc 1, h 0.12; exit P_plus 7.171 as SW4): width (P_up - P_plus)/P_plus for inv_k = 0.2, 0.5, 1.0, 2.0",
+      "value": "1.12, 0.26, 0.028, 0 (supercritical)",
+      "uncertainty": "exact",
+      "unit": "ratio"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_lh_hysteresis.py",
+    "commit": "bcd36c448"
+  },
+  "artifacts": [],
+  "date": "2026-12-18",
+  "note": "SW4 without the zonal flow: dP/dt = (P0 - P)/tau - c E, dE/dt = E (G(P) - inv_k E), G = g (P - Pc) - h P^2. The turbulence drains the gradient below the level where shear kills it and so survives above the exit root P_plus of G: two stable states in [P_plus, P_up] when c tau |G'(P_plus)| > inv_k. det = -(E/tau) H'(E), the same rule as SW5; the tokamak needs no added supply term. AI first guess (hysteresis iff P_up > P_plus) was wrong, since P_up >= P_plus always; a test caught it. Width depends on unmeasured constants (0 to above 100 percent in the example), so ST40's up to 10 percent is inside the range but is not tested. Zonal flow (SW4) pins the turbulence and weakens the drain, the likely reason SW4's example showed none (not shown here). Nearest theory: S-curve L-H models (Hinton 1991; Malkov and Diamond 2009) [AI memory]. Not UET-distinct. Claude Opus 5.5."
+}

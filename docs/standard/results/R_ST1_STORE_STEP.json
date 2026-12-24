@@ -1,0 +1,40 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_ST1_STORE_STEP",
+  "claim_id": "C_ST1_STORE_STEP",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "physics tests passed (exact step vs DOP853 at 24 random points, death time vs quadrature at 20 points, g -> 0 and m -> 1 limits through the general path, carrying store, sharing conservation, Strang order on 4 grids, Patankar death delay)",
+      "value": 8,
+      "uncertainty": "rel 1e-10; order 2 +- 0.15",
+      "unit": "count"
+    },
+    {
+      "name": "death time of a member below F* = (b/g)^(1/(1-m)), m < 1",
+      "value": "t_d = ln(u*/(u* - u0)) / ((1-m) g), u = F^(1-m), u* = b/g",
+      "uncertainty": "exact",
+      "unit": "expression"
+    },
+    {
+      "name": "modified Patankar Euler: death too late (g 0.5, b 1, m 1/2, F0 1, t_d 2.773, floor 1e-6 F0) at dt 0.5, 0.1, 0.01, 0.001",
+      "value": "134 %, 33 %, 3.9 %, 0.38 %",
+      "uncertainty": "floor 1e-12 gives 171, 41, 5.3, 0.63 %",
+      "unit": "percent"
+    },
+    {
+      "name": "exact step: death time error at any step size",
+      "value": "below 1e-14 relative",
+      "uncertainty": "rounding",
+      "unit": "relative"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_store_step.py",
+    "commit": "9e3629bd1"
+  },
+  "artifacts": [],
+  "date": "2026-12-20",
+  "note": "Store law of OS1 with intake g F and burn b F^m (AI choice of forms). Bernoulli substitution u = F^(1-m) makes each member's law linear, so one step of any size is exact; for m < 1 a member below F* empties at a finite time, for m > 1 it settles at (g/b)^(1/(m-1)). Sharing towards the mean is exact, keeps the total and the sign; Strang splitting of the two is second order. The field's positivity-preserving Patankar step (Burchard et al. 2003) keeps stores positive but never empties a dying member in exact arithmetic, so its death time depends on step and removal floor (first order). Gain is practical (steps of any size, deaths on time), not a new prediction. Constant or saturating intake, noise, hits and division are outside. Nearest theory: Bernoulli ODE, von Bertalanffy growth, strong Allee threshold, MPRK schemes. Not UET-distinct; no data comparison. Claude Opus 5.5."
+}

@@ -1,0 +1,34 @@
+{
+  "dataset": "reanalysis-era5-pressure-levels",
+  "product_type": "reanalysis",
+  "variable": [
+    "temperature",
+    "v_component_of_wind"
+  ],
+  "pressure_level": [
+    "850"
+  ],
+  "time": [
+    "00:00",
+    "06:00",
+    "12:00",
+    "18:00"
+  ],
+  "area": [
+    -20,
+    -180,
+    -70,
+    177.5
+  ],
+  "grid": [
+    2.5,
+    2.5
+  ],
+  "years": "1979-2023, one request per year, all months and days",
+  "format": "netcdf",
+  "raw_path_pattern": "docs/data/external/climate/era5_bam/private/era5_t_v_850_{year}.nc",
+  "estimated_size": "about 0.8-1.6 GB in total",
+  "note": "Request fixed 2026-12-19 before any download, for T056. Raw files stay local (PRIVATE_LOCAL, Copernicus licence); after download their sha256 are listed in 'files' below and this file's sha256 is updated in the manifest, in the same commit that records the run. Prepared by Claude Opus 5.5.",
+  "files": [],
+  "amendment": "2026-12-20, before any value was read: the CDS queue held each yearly request about 2 h (3 of 45 years in 6.5 h), so the owner chose 'ขอทีละ 5 ปี'. Only the request packaging changes: same dataset, variables, level, times, area, grid and years. The loader cuts multi-year files into calendar years, so the whole-year bootstrap and all criteria are unchanged. Recorded by Claude Opus 5.5. Outcome the same day: CDS refused packages of 5, 3 and 2 years ('cost limits exceeded: your request is too large'), so all years stay one request per year as first fixed; the loader change is kept and is neutral for one-year files."
+}

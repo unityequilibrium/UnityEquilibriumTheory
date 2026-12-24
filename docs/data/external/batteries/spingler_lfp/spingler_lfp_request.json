@@ -1,0 +1,179 @@
+{
+  "dataset": "Spingler, Naumann, Jossen 2020, Capacity Recovery Effect in Commercial LiFePO4 / Graphite Cells, J. Electrochem. Soc. 167, 040526",
+  "doi": "10.1149/1945-7111/ab7900",
+  "licence": "CC BY 4.0",
+  "figure": {
+    "name": "Figure 2 (panel d is used)",
+    "url": "https://content.cld.iop.org/journals/1945-7111/167/4/040526/revision1/jesab7900f2_hr.jpg",
+    "size_bytes": 1040866,
+    "sha256": "679252a5d5d1eaacd2fbed2e3bd35bc5638d68b87fb0f599e332225189ad8a95",
+    "path": "docs/data/external/batteries/spingler_lfp/jesab7900f2_hr.jpg"
+  },
+  "windows_mean_and_depth_percent": [
+    [
+      25,
+      20
+    ],
+    [
+      40,
+      10
+    ],
+    [
+      40,
+      20
+    ],
+    [
+      45,
+      10
+    ],
+    [
+      50,
+      5
+    ],
+    [
+      50,
+      10
+    ],
+    [
+      50,
+      20
+    ],
+    [
+      50,
+      40
+    ],
+    [
+      50,
+      60
+    ],
+    [
+      50,
+      80
+    ],
+    [
+      50,
+      100
+    ],
+    [
+      55,
+      10
+    ],
+    [
+      60,
+      10
+    ],
+    [
+      60,
+      20
+    ],
+    [
+      65,
+      10
+    ],
+    [
+      70,
+      10
+    ],
+    [
+      75,
+      10
+    ],
+    [
+      75,
+      20
+    ]
+  ],
+  "level_curve": {
+    "what": "Open-circuit voltage of the same cell type (Sony/Murata US26650FTC1), rows at every 2.5 % of the charge taken unchanged from the source table",
+    "source": "https://raw.githubusercontent.com/tum-ees/simses/e80c28909a865183718fdc13d6971dfc19235c2b/src/simses/model/cell/data/CLFP_Sony_US26650_OCV.csv",
+    "source_sha256": "6a92c9a20a2ca273c48f8234515f988feeb10c821fc2d81b76762d1eb15ec691",
+    "licence": "BSD 3-Clause, Copyright (c) 2020-2026, Chair of Electrical Energy Storage Technology, TUM School of Engineering and Design, Technical University of Munich",
+    "charge_percent": [
+      0.0,
+      2.5,
+      5.0,
+      7.5,
+      10.0,
+      12.5,
+      15.0,
+      17.5,
+      20.0,
+      22.5,
+      25.0,
+      27.5,
+      30.0,
+      32.5,
+      35.0,
+      37.5,
+      40.0,
+      42.5,
+      45.0,
+      47.5,
+      50.0,
+      52.5,
+      55.0,
+      57.5,
+      60.0,
+      62.5,
+      65.0,
+      67.5,
+      70.0,
+      72.5,
+      75.0,
+      77.5,
+      80.0,
+      82.5,
+      85.0,
+      87.5,
+      90.0,
+      92.5,
+      95.0,
+      97.5,
+      100.0
+    ],
+    "volt": [
+      2.28619,
+      2.93443,
+      3.0647,
+      3.14554,
+      3.19666,
+      3.20675,
+      3.212,
+      3.22142,
+      3.23435,
+      3.24495,
+      3.25467,
+      3.26285,
+      3.27028,
+      3.27677,
+      3.2826,
+      3.28773,
+      3.29212,
+      3.29546,
+      3.29727,
+      3.29851,
+      3.29948,
+      3.30042,
+      3.30137,
+      3.30237,
+      3.30347,
+      3.30471,
+      3.3063,
+      3.30815,
+      3.31082,
+      3.31406,
+      3.31854,
+      3.3257,
+      3.33447,
+      3.33867,
+      3.34027,
+      3.34141,
+      3.34247,
+      3.34334,
+      3.34469,
+      3.34707,
+      3.53049
+    ]
+  },
+  "note": "Prepared 2026-12-22 by Claude Opus 5.6 for the draft of T060. The article text (including Table II, the list of windows) has been read; the figure had not been opened when the card was drafted and approved. Downloaded 2026-12-22 with the author's permission; its sha256 was added then."
+}

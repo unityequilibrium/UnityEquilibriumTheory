@@ -1,0 +1,89 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_T059_BATTERY_WINDOWS",
+  "claim_id": "C_WEAR_DEPTH_POWER_LFP",
+  "test_card_id": "T059",
+  "level": "FAILED",
+  "outcome": "FAIL",
+  "numbers": [
+    {
+      "name": "common capacity loss, highest level used",
+      "value": 9.0,
+      "uncertainty": "rule of the card",
+      "unit": "percent"
+    },
+    {
+      "name": "q at 40 % depth",
+      "value": 0.71,
+      "uncertainty": "spread of the cells 1.2 %",
+      "unit": "1"
+    },
+    {
+      "name": "q at 10 % depth",
+      "value": 1.766,
+      "uncertainty": "spread of the cells 1.3 %",
+      "unit": "1"
+    },
+    {
+      "name": "q at 5 % depth",
+      "value": 3.24,
+      "uncertainty": "spread of the cells 2.5 %",
+      "unit": "1"
+    },
+    {
+      "name": "share of 2000 redraws with all three q inside 1.2",
+      "value": 0.0,
+      "uncertainty": "rule of the card",
+      "unit": "share"
+    },
+    {
+      "name": "not judged: power of depth s set by the 80 % window",
+      "value": -0.516,
+      "uncertainty": "redraws 5-95 %: -0.542 to -0.489",
+      "unit": "1"
+    },
+    {
+      "name": "not judged: dearness of place at 25 % and 75 % charge over 50 %",
+      "value": "0.04, 0.47",
+      "uncertainty": "levels 4.5 to 9 %",
+      "unit": "ratio"
+    },
+    {
+      "name": "not judged: q with place only at 80, 40, 10, 5 % depth",
+      "value": "1.87, 0.99, 1.25, 1.62",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "not judged: days to 9 % loss, 50 % charge, depth 80, 40, 20, 10, 5 %",
+      "value": "121, 36, 31, 35, 45",
+      "uncertainty": "mean of the cells",
+      "unit": "day"
+    },
+    {
+      "name": "looked at after the run: largest later fall of the loss, depth 40, 20, 10, 5 %",
+      "value": "1.1 from 18.4, 3.1 from 23.1, 2.6 from 21.7, 0.4 from 16.0",
+      "uncertainty": "none at 80 % or in the 25 % and 75 % windows",
+      "unit": "percentage points"
+    },
+    {
+      "name": "looked at after the run: loss at day 885, depth 80, 40, 20, 10, 5 %",
+      "value": "27.1, 26.1, 24.4, 21.8, 17.9",
+      "uncertainty": "published fit of the authors: 27.8, 26.7, 23.0, 18.9, 16.2",
+      "unit": "percent"
+    },
+    {
+      "name": "looked at after the run: loss at day 885, 20 % windows at 25, 50, 75 % charge",
+      "value": "17.8, 24.4, 21.5",
+      "uncertainty": "storage at 50 %: 9.2",
+      "unit": "percent"
+    }
+  ],
+  "producer": {
+    "script": "core/03_lanes/persistence/t059_battery_windows.py",
+    "commit": "9fcb15ca8"
+  },
+  "artifacts": [],
+  "date": "2026-12-22",
+  "note": "FAILED under Test Card T059, one run after the author's approval (1cf93ca43). The brief forecast FAILED, but for another reason: narrow windows around half charge do not outlive the wide one, they lose capacity three to four times sooner, so the 80 % window sets a negative power of depth and the law then misses in both directions. The reader was checked after the run and is right. Cause (STANDARD 16.3): the mapping 'capacity lost = lasting damage', and question design. Part of the early loss comes back by itself in these files, which lasting wear cannot do, and the same group published the reason for this Sony cell type: after shallow cycling a large part of the lost capacity returns when the cell is held empty or full; they ascribe it to lithium spread unevenly in the electrodes (Spingler, Naumann, Jossen 2020, 10.1149/1945-7111/ab7900). The AI did not search for known effects in this data set before drafting; that search would have shown the card asks the wrong quantity. All loss levels used (4.5 to 9 %) lie in that early phase. Not hit: the store account, the formal relation C_WEAR_PLACE_OR_DEPTH, the author's meaning that depth counts; at day 885 the loss does grow with depth, but that was seen after the run and is no test. T057 used the same cell type in 80 % windows, where no fall-back is seen; a stuck part there is not excluded. No rescue: keeping stuck store apart from damage is a new question. Claude Opus 5.6."
+}

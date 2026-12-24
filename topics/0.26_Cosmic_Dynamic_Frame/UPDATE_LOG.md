@@ -238,3 +238,54 @@
 - Evidence R_T050_MU_DRIFT (PASS: methanol 3-line +0.13 sigma, clocks +1.56 sigma).
 - Limits kept on the record: primary value chosen after reading; 12 GHz value -5.2 sigma; clock close to 2 sigma.
 - Not UET-distinct: g_c = 0 (author's reading) and the field also pass. Counts 187 (L0 1, L1 150, L2 29).
+
+## 2026-12-24 R22: the place we cannot return to (sandbox, L0, no claim)
+- Author: energy does not vanish into information; what goes is the real position in the universe, to which the Earth would have to come back too. Recorded in core/AUTHOR_PROPOSITION.md section 4.
+- Leaving is free, returning is not: a system cannot shift itself from within. That is the law from which Einstein got E = mc^2 in 1906; the author reads its other side.
+- Energy to stop: F = (g - 1) M + sqrt(mu^2 + (g v M)^2) - mu, with a partner mu that carries the motion on. Chemical stores hold 1/1500 or less of the need at 370 km/s.
+- Those inside cannot tell that the whole has moved; only a message from outside (the CMB dipole) tells.
+- Limits: no absolute place; curved space (Wisdom 2003) is debated; expansion and horizons not yet put in. All equations known.
+
+## 2026-12-24 R24: still returnable? energy left, place and picture from one law (sandbox, L0, no claim)
+- One law, D p/d tau = -k: what is sent out carries mass away, pushes, and is what others see. Turning still possible <= ln(M/M0).
+- Constant expansion: farthest place still reachable is q c/H alone, sqrt(q) c/H pushing on something huge, q = F/(F + 2 M0); light reaches c/H, the horizon. Home, seen at redshift z, is still within reach only if z < q (or sqrt q).
+- Burning alone does not make a place unreachable for good: that needs expansion, a needed burning p (then F^2/(2 M0 c p) at most) or too great a speed. Waiting loses the place too.
+- Limits: given spacetime only, not what bends it; near black holes not done; pieces known, the short forms not found in the papers read.
+
+## 2026-12-24 R25: the place a body holds (sandbox, L0, no claim)
+- The law of R24 is not a separate law: Einstein's equation, worked out from scratch for a radiating, accelerating body with Lambda (Podolsky 0806.2966), demands light that carries away exactly -dm/du of energy and alpha m of momentum.
+- A lone body holds the volume V = M/(2 rho_Lambda); energy F sent away loses F/(2 rho_Lambda c^2), 0.95 cubic km per joule, when the light passes the edge.
+- Summed: a''/a = H_Lambda^2 (1 - phi), phi the share of space held (0.23 today; 1 at z = 0.63). Burning turns a lasting hold into one that fades as 1/a. Light past the cosmic horizon adds area worth F/T.
+- Limits: needs a constant Lambda; lone bodies; sizes far too small to measure; all pieces known. The second law, the need to burn and the limits of ways are not given by the space equation.
+
+## 2026-12-24 R26: why usable energy falls (sandbox, L0, no claim)
+- F = T D(state in the region still within reach || thermal there); the region only shrinks, D cannot grow, so F only falls while energy stays the same. No separate second law is put in.
+- It is lost for good under the same three conditions that make a place unreachable in R24: expansion, a need to burn and so an end, or running away. Expansion for ever and an end of life give the same shape of region.
+- Chain of 240 springs: full reach keeps 100 %; short reach loses all and gets all back after the echo; an end of life or running away never gets it back; 494 random looks, no rise.
+- Not explained: the direction of time (put in), the high usable energy at the start, entropy proportional to area (Jacobson's input). All pieces known.
+
+## 2026-12-24 One page for the author: what goes is the place we cannot return to
+- R22, R24, R25 and R26 told as one story, with the equations, what would change in the six premises of paper 1, what is not firm and how to check it by hand. L0; the author decides what, if anything, enters the core. Doc/PHYSICS_BASE_ONE_PAGE_TH_2026-12-24.md.
+
+## 2026-12-24 The author read the one page: not right yet
+- Energy only changes; when a mass has decayed away its energy is still in the universe, and what comes later can still use it. Going up against gravity can draw on energy from elsewhere. The page speaks for one body only.
+- Words recorded in core/AUTHOR_PROPOSITION.md section 4; the page carries a notice; R24-R26 hold for one body with nothing coming in. To be rewritten with many bodies, earlier and later, once the author confirms the reading.
+
+## 2026-12-24 The one page, draft 2: energy is passed on (sandbox, L0, no claim)
+- The author confirmed the reading ("ใช่ เขียนใหม่"). Usable is said of energy and of who would use it: light the Earth sends out is 0 % usable on the Earth and 98.6 % usable in cold space (Petela's share).
+- Used by all in turn + T_c x disorder = usable at the start; the place a body holds passes on with the energy; rising against gravity draws on energy from elsewhere, and the height serves those who come later.
+- R24-R26 carry a note that they speak for one body. All pieces known; sandbox/return_to_place/passed_on.py.
+
+## 2026-12-24 The one page, draft 3, and three L1 claims
+- The author accepted draft 2 ("ตรงแล้ว ทำต่อ"). Its relations are in core code with physics tests: C_ENERGY_PASSED_ON, C_PLACE_PASSES_WITH_ENERGY, C_STILL_RETURNABLE.
+- One statement of draft 2 was wrong (AI): together all get no more than was usable at the start. Users that burn what they gain hand it on as heat, so the same energy is used again: 1.95 J for a joule of sunlight used on the Earth and then in cold space.
+- Draft 20 of the theory text proposed, not applied: Doc/PROPOSAL_THEORY_DRAFT20_2026-12-24.md.
+
+## 2026-12-24 R27: used again, field and data (no card, no data opened)
+- Hewitt, McKenzie and Weiss 1975 had the limit and the logarithm; credit corrected.
+- Hurricane dispute (Bister and Emanuel against Makarieva and others): a gas cycle summed leg by leg gives used/sea = (Ts-To)/To; the critics' own equations give the same ratio. They differ in what is held fixed, which the law does not say.
+- Published spread of exchange coefficients makes the two bounds 0.7 sigma apart: below the minimum for a card.
+
+## 2026-12-24 R28: how much the later one catches (C_CATCH_BY_MATCHING, L1)
+- The gap named in R27: for things without life the opening k and the burning g fix the share caught, 4kg/(k+o+g)^2 in step; the best burning is as fast as the opening, faster for rougher arrivals.
+- An empty thing cannot take what comes in step but takes heat best. A line for the theory text is proposed on the page, not applied.

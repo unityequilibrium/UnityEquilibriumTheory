@@ -1,0 +1,94 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_T058_BATTERY_ROUNDS_NMC",
+  "claim_id": "C_STORE_ROUNDS_BATTERY_NMC",
+  "test_card_id": "T058",
+  "level": "L2_CONFRONTED",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "q at 1/3 C charge, 1 C discharge",
+      "value": 1.095,
+      "uncertainty": "second route 1.10",
+      "unit": "1"
+    },
+    {
+      "name": "q at 1 C / 1 C",
+      "value": 1.109,
+      "uncertainty": "second route 1.13",
+      "unit": "1"
+    },
+    {
+      "name": "q at 5/3 C / 1 C",
+      "value": 0.991,
+      "uncertainty": "second route 1.02",
+      "unit": "1"
+    },
+    {
+      "name": "share of 2000 redraws of the cells with every q within 1.2",
+      "value": 1.0,
+      "uncertainty": "seed 58",
+      "unit": "share"
+    },
+    {
+      "name": "loss levels used",
+      "value": "6.0 to 11.5 in steps of 0.5",
+      "uncertainty": "common level 11.5, set by storage at 50 %",
+      "unit": "percent"
+    },
+    {
+      "name": "share of the wear in the slowest pace",
+      "value": 0.81,
+      "uncertainty": "mean over windows and levels; 0.94, 0.79, 0.69 for 0-100, 10-100, 10-90 % taken alone",
+      "unit": "share"
+    },
+    {
+      "name": "not judged: q in the window 0-100 %",
+      "value": "1.07, 0.89, 0.78",
+      "uncertainty": "same order of paces",
+      "unit": "1"
+    },
+    {
+      "name": "not judged: q in the window 10-100 %",
+      "value": "1.15, 1.24, 1.18",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "not judged: q in the window 10-90 %",
+      "value": "1.07, 1.24, 1.06",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "not judged: worst factor of the mean over windows for this law, only rounds, square-root sum from the same points, only the clock",
+      "value": "1.11, 1.26, 1.29, 12.4",
+      "uncertainty": "",
+      "unit": "ratio"
+    },
+    {
+      "name": "not judged: worst factor in a single window for this law, only rounds, square-root sum",
+      "value": "1.29, 1.52, 1.56",
+      "uncertainty": "each window with its own levels for the last two",
+      "unit": "ratio"
+    },
+    {
+      "name": "not judged: q with the window 0-100 % left out",
+      "value": "1.11, 1.24, 1.12",
+      "uncertainty": "would be INCONCLUSIVE",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/03_lanes/persistence/t058_battery_rounds_nmc.py",
+    "commit": "77e1fb537"
+  },
+  "artifacts": [],
+  "date": "2026-12-22",
+  "note": "T058 run once after author approval (81341fae4) and after the reader was committed without looking at a capacity value (77e1fb537). PASS by the card's rule, and firm against scatter: every redraw of the cells passes. But the rule averages three charge windows, and the misses differ in sign between them: in 0-100 % the fast paces live shorter than the law (0.78 at 5/3 C), in 10-100 and 10-90 % longer (up to 1.24). No window alone would have passed (each INCONCLUSIVE), and leaving out 0-100 % would give INCONCLUSIVE. So one constant wear per round is a fair average, not a law that holds within 20 % for each way of use. This averaging was a weakness of the card, drafted by the AI, seen only after the run. On average the middle paces live longer than the law, as in T057. The wear dominates here (share 0.81), so the clock part is tested weakly. The square-root sum with constant wear, set from the same points, does worse here (1.29); the data authors' own fitted model (github.com/energystatusdata/bat-age-model) has not been compared, so this says nothing about UET against the field. Both forecasts in the brief were wrong (INCONCLUSIVE; then FAIL at 5/3 C after the check-up counts were seen). Exposure before the run: day and round counts showed when cells stopped; no capacity value was seen. Cause against item C of the brief: constant wear holds on average; its spread between windows points to the way of use (depth and charging rate), not explained by the law. Run and recorded by Claude Opus 5.6.",
+  "approval": {
+    "approved_by": "santxkoz",
+    "date": "2026-12-22",
+    "role": "AUTHOR"
+  }
+}

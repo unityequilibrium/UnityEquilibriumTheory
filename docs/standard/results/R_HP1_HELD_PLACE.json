@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_HP1_HELD_PLACE",
+  "claim_id": "C_PLACE_PASSES_WITH_ENERGY",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "held volume from the exact metric against M/(2 rho_L), 25 random bodies",
+      "value": "agree within 1e-10",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "volume held by one joule, Planck 2018 dark energy",
+      "value": 0.952,
+      "uncertainty": "",
+      "unit": "km^3"
+    },
+    {
+      "name": "things let go at rest in the lost part, before and after burning a fifth",
+      "value": "come back before, carried off after",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "acceleration of space against H^2 (1 - held share), 25 random contents",
+      "value": "agree within 1e-6",
+      "uncertainty": "",
+      "unit": "1/time^2"
+    },
+    {
+      "name": "held share while energy is on its way and after it is taken up, four growths of space",
+      "value": "agree with the Friedmann equation within 1e-8",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "horizon area gained against energy over temperature",
+      "value": "equal, miss falls in proportion to M H",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "9 of 9",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_held_place.py",
+    "commit": "5322ae734"
+  },
+  "artifacts": [],
+  "date": "2026-12-24",
+  "note": "Constant dark energy; the edge is for a lone body and things let go at rest. Known: Chernin, Bisnovatyi-Kogan, Pavlidou and Tomaras, Gibbons and Hawking, Friedmann. The mapping of the author's place that goes to the held volume is AI, read back to the author. Far too small to measure. Not UET-distinct. Claude Opus 5.6."
+}
