@@ -1966,3 +1966,10 @@ commit: d07d30813 (code) + this commit (records)
 - The limit on room for disorder and the logarithm of PO1 are those of Hewitt, McKenzie and Weiss (1975) for convection; found while looking for data, after registration. Credit added in code, claim, result and theory text; level unchanged.
 - Screen (STANDARD 16.2): hurricanes 0.7 sigma, engineered rows cannot fail, stars only in simulations. No Test Card drafted. Page R27 in topic 0.26.
 - What data could refute is not in the law yet: what the later one catches, burns, and how many there are.
+
+## 2026-12-24 CM1: how much the later one catches (L1)
+- C_CATCH_BY_MATCHING: opening and burning together fix the share; most when a thing burns as fast as it is open. Gives c(F) of the main equation for things without life: sqrt(F) hook for what comes in step, k(W - F) for heat.
+- c and P were two free functions; two rates are left. Storing most, using most and lasting longest exclude one another.
+- 11 tests, one with a wave on a grid and no rates put in; 13 of 13 deliberate errors caught. Known as critical coupling; credited before writing.
+- Open: whether things move toward the match. One line proposed for the theory text (page R28), not applied.
+- Next: a thing in nature whose opening and burning are measured apart from its share.

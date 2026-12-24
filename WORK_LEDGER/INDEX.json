@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1563,
+    "entries": 1564,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1304,
+      "research": 1305,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "4c25156704c8270d4c95a44b141e84e13281864fbc0ee91398058dafc244424c",
-      "entries": 11
+      "sha256": "ea223f9c5ecad4c404dd075e57ea79776210d985c71600dc29e79e7244e5079f",
+      "entries": 12
     },
     {
       "path": "2026-08-14.md",
@@ -31821,9 +31821,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "r27-can-data-judge-the-passing-on-law-topic-026",
       "start_line": 103,
-      "end_line": 111,
+      "end_line": 112,
       "title": "R27: can data judge the passing-on law? (topic 0.26)",
-      "entry_sha256": "d8270b3babd545e11355f38e4fc9eeda31746f9e7d85d616f74c5533982a8e37",
+      "entry_sha256": "92bc46fbaea0064c38b606fe749e163508bf36ac576ba77355d17cfa9a7a58de",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#cm1-how-much-the-later-one-catches-c_catch_by_matching-l1",
+      "source": "2026/2026-12-24.md",
+      "anchor": "cm1-how-much-the-later-one-catches-c_catch_by_matching-l1",
+      "start_line": 113,
+      "end_line": 121,
+      "title": "CM1: how much the later one catches (C_CATCH_BY_MATCHING, L1)",
+      "entry_sha256": "5b9be219085102bc7d74952da8d168451eb1106b3a7ec62aaee4f544b6819687",
       "stream": "research",
       "areas": [
         "research-core"

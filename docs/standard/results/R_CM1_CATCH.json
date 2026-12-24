@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_CM1_CATCH",
+  "claim_id": "C_CATCH_BY_MATCHING",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "share burnt by running the swing against the formula, 25 random cases",
+      "value": "agree within 1e-6; nothing lost",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "share burnt by a mass on a string with friction, wave on a grid, no rates put in",
+      "value": "0.500, 0.320, 0.300 against 0.500, 0.320, 0.300",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "share of a source that dies away, and of what arrives out of step",
+      "value": "one formula for both, within 1e-5",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "best burning rate against sqrt(L (L + spread)) by search, 20 cases",
+      "value": "agree within 1e-5",
+      "uncertainty": "",
+      "unit": "1/time"
+    },
+    {
+      "name": "store law with the intake 2 sqrt(k F R) - L F against the swing it stands for",
+      "value": "agree within 1e-6 at all times",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "heat passed between two warmths against k g/(k + g), equation and random runs",
+      "value": "agree within 1e-8; random runs within 0.06",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "area a body in the open burns from, matched",
+      "value": "lambda^2/4 pi, equal to what it throws about",
+      "uncertainty": "",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "13 of 13",
+      "uncertainty": "",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_catch.py",
+    "commit": "895e0405b"
+  },
+  "artifacts": [],
+  "date": "2026-12-24",
+  "note": "One swing, linear, rates that do not change. Known: critical coupling and coupled-mode theory (Haus), limit of one body in the open (Miroshnichenko and Tribelsky 2018), impedance matching; credited before the wave was written. Reading openings as openness, loss as burning and stored energy as F of the main equation is AI, from the field's own model. Does not say that things move toward the match. Not UET-distinct. Claude Opus 5.6."
+}

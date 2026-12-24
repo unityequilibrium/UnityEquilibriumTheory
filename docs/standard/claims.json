@@ -2024,6 +2024,15 @@
       "note": "Test Card T061 FAILED (2026-12-23): a straight change that stops describes seven phases better (score -5.3, limit -4); the sign of p is not determined. Loss in proportion to size does not describe this organ. C_KEPT_PATHS as formal mathematics is not hit. Mapping AI_FROM_FIELD, confirmed with the approval. Not UET-distinct."
     },
     {
+      "claim_id": "C_CATCH_BY_MATCHING",
+      "statement": "For a thing without life that swings in one way, open toward the source at rate k, open elsewhere at o and burning at g (P = g F), the share of the arriving energy it burns is c = (4 k g/K)(K + s)/((K + s)^2 + 4 d^2), K = k + o + g, d the detuning and s how far what arrives is out of step (also the rate at which the source dies away). The best burning is sqrt((k + o)(k + o + s)): as fast as it is open when what arrives is in step, faster the rougher it is; then it catches k/(k + o), all with one opening and half with two equal ones. So the c(F) and P(F) of the main equation are not two free functions: in step the net intake is 2 sqrt(k F R) - (k + o) F, nothing when empty, most at F = k R/(k + o)^2 and nothing again when full, while for heat it is k(W - F), most when empty. Storing most, using most and lasting longest ask for different rates; no thing has all three. The same opening works both ways: heat passes at k g/(k + g) times the difference.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_CM1_CATCH"
+      ],
+      "note": "Topic 0.26, page R28; answers for things without life what the main equation left open. Critical coupling, coupled-mode theory and impedance matching are known; the reading as c(F) is AI. k and g still have to be measured. Not UET-distinct."
+    },
+    {
       "claim_id": "C_ENERGY_PASSED_ON",
       "statement": "What is over for one body is a source for those who come later. Usable belongs to the energy and to the one who would use it: of light of temperature T the share 1 - (4/3)x + x^4/3, x = Tc/T, is usable among surroundings Tc, so the light the Earth sends out is 0 % usable on the Earth and 98.6 % at 2.725 K. For users in a row that burn what they gain and hand it on as heat at their own temperature T_i, the source R of the main equation is the waste of the one before, arriving later; no energy is lost, a later user goes on after an earlier one has ended, and what they share is room for disorder, sum of burnt/T_i <= R(1/Tc - 1/T0), not energy. Their uses can therefore add up to more than the energy: n(1 - (Tc/T0)^(1/n)) at best, up to ln(T0/Tc), 7.7 for sunlight handed down to 2.725 K, while a single user gets less than 1. For one body usable energy falls only as its reach shrinks, F = T D(state in reach || thermal in reach), and comes back if its reach stays and the energy is sent back.",
       "level": "L1_CONSISTENT",

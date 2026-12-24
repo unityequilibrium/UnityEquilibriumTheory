@@ -285,3 +285,7 @@
 - Hewitt, McKenzie and Weiss 1975 had the limit and the logarithm; credit corrected.
 - Hurricane dispute (Bister and Emanuel against Makarieva and others): a gas cycle summed leg by leg gives used/sea = (Ts-To)/To; the critics' own equations give the same ratio. They differ in what is held fixed, which the law does not say.
 - Published spread of exchange coefficients makes the two bounds 0.7 sigma apart: below the minimum for a card.
+
+## 2026-12-24 R28: how much the later one catches (C_CATCH_BY_MATCHING, L1)
+- The gap named in R27: for things without life the opening k and the burning g fix the share caught, 4kg/(k+o+g)^2 in step; the best burning is as fast as the opening, faster for rougher arrivals.
+- An empty thing cannot take what comes in step but takes heat best. A line for the theory text is proposed on the page, not applied.
