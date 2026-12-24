@@ -2001,3 +2001,8 @@ commit: d07d30813 (code) + this commit (records)
 - Second card for premise 4 of paper 1 after T062. 48 sudden losses of cables feeding Great Britain, chosen from the flows alone; law f0 D/(2 E), no fitted number.
 - Made-up worlds with the real losses and energies: passes 97 / 81 % if true, at most 1 % if the store or the deficit does not matter.
 - Frequency is published every second, so the moment after the loss is in the record; no value of it seen. The field has made this comparison (Wright et al. 2024). Waiting: approval and permission to fetch the frequency (about 3 MB).
+
+## 2026-12-24 T063 run: FAILED
+- One run on 48 losses: mean 0.49 of the law, scatter 0.94; one rate for all leads by 9.2 and the store does not matter by 7.6 (limit 4).
+- 8 records show no fall at all, 7 of them all the summer losses from April 2025 to April 2026: data or data handling, cause not settled. Verdict stands, no rerun.
+- After the run and chosen by the outcome, no evidence: the other 40 give 0.74 of the law, scatter 0.20. Premise 4 still has no passed comparison.

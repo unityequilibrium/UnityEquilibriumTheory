@@ -1,0 +1,74 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_T063_CABLE_LOSSES",
+  "claim_id": "C_LOST_PATH_SETS_RATE",
+  "test_card_id": "T063",
+  "level": "FAILED",
+  "outcome": "FAIL",
+  "numbers": [
+    {
+      "name": "losses judged",
+      "value": 48,
+      "uncertainty": "none left out",
+      "unit": "events"
+    },
+    {
+      "name": "seen over law, geometric mean",
+      "value": 0.492,
+      "uncertainty": "mean ln = -0.709; FAILED beyond 0.69",
+      "unit": "ratio"
+    },
+    {
+      "name": "scatter of ln(seen/law)",
+      "value": 0.94,
+      "uncertainty": "limit for PASS 0.35",
+      "unit": "ln"
+    },
+    {
+      "name": "lead over: the store does not matter",
+      "value": -7.62,
+      "uncertainty": "PASS needs > 4, FAILED below -4",
+      "unit": "n ln(var ratio)"
+    },
+    {
+      "name": "lead over: the deficit does not matter",
+      "value": -2.01,
+      "uncertainty": "same",
+      "unit": "n ln(var ratio)"
+    },
+    {
+      "name": "lead over: one rate for all",
+      "value": -9.19,
+      "uncertainty": "same",
+      "unit": "n ln(var ratio)"
+    },
+    {
+      "name": "losses whose record shows no fall at all",
+      "value": 8,
+      "uncertainty": "seen rate 0.006 to 0.016 Hz/s, all judged",
+      "unit": "events"
+    },
+    {
+      "name": "after the run, no verdict: seen over law in the other 40",
+      "value": 0.739,
+      "uncertainty": "chosen by outcome",
+      "unit": "ratio"
+    },
+    {
+      "name": "after the run, no verdict: scatter in the other 40",
+      "value": 0.201,
+      "uncertainty": "chosen by outcome",
+      "unit": "ln"
+    }
+  ],
+  "producer": {
+    "script": "core/03_lanes/persistence/t063_cable_losses.py",
+    "commit": "03631da6a"
+  },
+  "artifacts": [
+    "docs/data/external/grid/gb_cables/t063_run_output.json",
+    "docs/data/external/grid/gb_cables/gb_cable_frequency.json"
+  ],
+  "date": "2026-12-24",
+  "note": "FAILED under Test Card T063, one run after the author's approval (de6a3e03c) and the data intake (03631da6a). Two of the fail conditions are met: the mean size (0.49 of the law) and two rivals (one rate for all, the store does not matter) that lead by more than 4. The verdict stands. Cause (STANDARD 16.3): data or data handling (AI), not settled. In 8 of the 48 records the frequency does not fall anywhere in the 20 minutes, although the flow table shows a loss of 700 to 1400 MW; no law of the machines allows that, so these records do not show the losses they were taken for. Seven of the 8 are all the losses in British summer time from April 2025 to April 2026 in the list, the eighth is of 14 March 2022; the summer losses of 2021 to 2024 and of May and June 2026 do show their fall. A shift of an hour in those monthly tables would explain seven, but the time stamps at the clock changes of 2025 and 2026 do not show one, so the cause is unknown. My part: rows were taken by position after a check of the monthly tables that had stopped at July 2024, and the card had no rule for a record without any fall. Looked at after the run and chosen by the outcome, hence no evidence: in the other 40 the law leads all three rivals (25, 15, 36), sees 0.74 of its rate with scatter 0.20, and the ratio sinks from about 0.9 in 2019-2021 to about 0.65 in 2025-2026, as faster help from batteries would make it. Not hit: conservation of energy and premise 4 of paper 1, which stays without a passed comparison. No rerun on these losses. A new card would need losses not used here and a rule, fixed before, that a record must show the loss at the moment the flow says. Not UET-distinct. Claude Opus 5.6."
+}

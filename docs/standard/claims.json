@@ -2026,9 +2026,11 @@
     {
       "claim_id": "C_LOST_PATH_SETS_RATE",
       "statement": "When one of the cables that feed an island grid is lost, the island begins to run down at the rate set by the flow of the lost cable and the energy of its turning machines alone, f0 D/(2 E), although the grids beyond the cables have enough.",
-      "level": "L0_SPECULATIVE",
-      "evidence": [],
-      "note": "Test Card T063 (DRAFT, waiting for the author). Second attempt to confront premise 4 of paper 1 (C_JAM_PART_THRESHOLD, result 5) after T062 was INCONCLUSIVE. Mapping AI_FROM_FIELD: the field's swing equation, already compared with such losses by Wright et al. 2024; a pass is a check of consistency. Tests the rate at the start, not the end. Not UET-distinct."
+      "level": "FAILED",
+      "evidence": [
+        "R_T063_CABLE_LOSSES"
+      ],
+      "note": "Test Card T063 FAILED (2026-12-24): mean 0.49 of the law, two rivals lead. 8 of 48 records show no loss at all (data or data handling, cause not settled); the verdict stands. Second attempt to confront premise 4 of paper 1 (C_JAM_PART_THRESHOLD, result 5) after T062 was INCONCLUSIVE. Mapping AI_FROM_FIELD: the field's swing equation, already compared with such losses by Wright et al. 2024; a pass is a check of consistency. Tests the rate at the start, not the end. Not UET-distinct."
     },
     {
       "claim_id": "C_CUT_OFF_PART_RUNS_DOWN",
