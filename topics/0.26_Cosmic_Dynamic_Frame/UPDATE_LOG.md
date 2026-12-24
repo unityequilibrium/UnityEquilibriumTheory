@@ -251,3 +251,9 @@
 - Constant expansion: farthest place still reachable is q c/H alone, sqrt(q) c/H pushing on something huge, q = F/(F + 2 M0); light reaches c/H, the horizon. Home, seen at redshift z, is still within reach only if z < q (or sqrt q).
 - Burning alone does not make a place unreachable for good: that needs expansion, a needed burning p (then F^2/(2 M0 c p) at most) or too great a speed. Waiting loses the place too.
 - Limits: given spacetime only, not what bends it; near black holes not done; pieces known, the short forms not found in the papers read.
+
+## 2026-12-24 R25: the place a body holds (sandbox, L0, no claim)
+- The law of R24 is not a separate law: Einstein's equation, worked out from scratch for a radiating, accelerating body with Lambda (Podolsky 0806.2966), demands light that carries away exactly -dm/du of energy and alpha m of momentum.
+- A lone body holds the volume V = M/(2 rho_Lambda); energy F sent away loses F/(2 rho_Lambda c^2), 0.95 cubic km per joule, when the light passes the edge.
+- Summed: a''/a = H_Lambda^2 (1 - phi), phi the share of space held (0.23 today; 1 at z = 0.63). Burning turns a lasting hold into one that fades as 1/a. Light past the cosmic horizon adds area worth F/T.
+- Limits: needs a constant Lambda; lone bodies; sizes far too small to measure; all pieces known. The second law, the need to burn and the limits of ways are not given by the space equation.

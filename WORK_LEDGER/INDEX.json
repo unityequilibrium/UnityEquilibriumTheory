@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 117,
-    "entries": 1555,
+    "entries": 1556,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1296,
+      "research": 1297,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -600,8 +600,8 @@
     },
     {
       "path": "2026/2026-12-24.md",
-      "sha256": "b40e52b52966da0777f2ebdb1f2c6855159b5a52333452109b2d2b7ecb1519f5",
-      "entries": 3
+      "sha256": "e23f89531b305a0bca7764c7bcde8b46a051f35a326483350cacb215177ffe9b",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -31661,9 +31661,29 @@
       "source": "2026/2026-12-24.md",
       "anchor": "r24-still-returnable-energy-left-place-and-picture-from-one-law-topic-026",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "R24: still returnable? energy left, place and picture from one law (topic 0.26)",
-      "entry_sha256": "c28e728c20da7dc2a37fbc5884800f9b5dc63e20e65080042b43cf065cc71e25",
+      "entry_sha256": "6fbd9d9ea296bc68a85bdcbdc5636abbc683fc2628c6a1430d3cedacf3fcd560",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-24.md#r25-the-place-a-body-holds-the-space-equation-gives-the-energy-law-topic-026",
+      "source": "2026/2026-12-24.md",
+      "anchor": "r25-the-place-a-body-holds-the-space-equation-gives-the-energy-law-topic-026",
+      "start_line": 33,
+      "end_line": 41,
+      "title": "R25: the place a body holds; the space equation gives the energy law (topic 0.26)",
+      "entry_sha256": "0b8cc6ceaa0244a8e3241d2ba30d46f43694219ddc8fd84eb6e9548a7bbe74e5",
       "stream": "research",
       "areas": [
         "research-core"
