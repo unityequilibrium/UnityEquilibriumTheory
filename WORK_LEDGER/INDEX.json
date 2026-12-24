@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 117,
-    "entries": 1577,
+    "sources": 118,
+    "entries": 1578,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1318,
+      "research": 1319,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -602,6 +602,11 @@
       "path": "2026/2026-12-24.md",
       "sha256": "f5b1822ac299bdba0097b518326d6fe531441b805c578a6e1da9d6e1c8a510df",
       "entries": 25
+    },
+    {
+      "path": "2026/2026-12-25.md",
+      "sha256": "54ae59678b015def9ac78bd183844fd7d1f942275c999f050e89cf4d9814c5d0",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -32114,6 +32119,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-24",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-25.md#contracts-of-t062-t064-list-all-their-data-files-push-of-paper-1-branch",
+      "source": "2026/2026-12-25.md",
+      "anchor": "contracts-of-t062-t064-list-all-their-data-files-push-of-paper-1-branch",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "Contracts of T062-T064 list all their data files; push of paper 1 branch",
+      "entry_sha256": "285c4ee5e52afb47808477900be2e2836c17e5cf0e611c384a7564c34c8f172f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-25",
       "legacy_root_path": false
     },
     {

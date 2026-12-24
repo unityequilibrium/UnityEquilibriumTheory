@@ -223,6 +223,13 @@
       "availability": "REQUIRED"
     },
     {
+      "path": "docs/data/external/grid/sa_separations/sa_separations_reading.json",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "34db54eddc7b29fb72751c32aeac5caec33fb4e10a87dd6656bf21639963b8ad",
+      "availability": "REQUIRED"
+    },
+    {
       "path": "core/03_lanes/persistence/t062_grid_separations.py",
       "kind": "working_file",
       "role": "code",

@@ -223,6 +223,13 @@
       "availability": "REQUIRED"
     },
     {
+      "path": "docs/data/external/grid/gb_cables/gb_cable_frequency.json",
+      "kind": "working_file",
+      "role": "input",
+      "sha256": "5dc9007fe5e761a9db77ebc74f6af072838130bd2ecca4824f453ec851ae14d8",
+      "availability": "REQUIRED"
+    },
+    {
       "path": "core/03_lanes/persistence/t063_cable_losses.py",
       "kind": "working_file",
       "role": "code",
@@ -241,6 +248,20 @@
       "kind": "working_file",
       "role": "code",
       "sha256": "e1d2153b99778912939bd99eadb044d226ed2a5048dc4888ad95250269684690",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/grid/gb_cables/t063_run_output.json",
+      "kind": "working_file",
+      "role": "evidence",
+      "sha256": "5763eeef87d11500986397be3faef704f7b1f20d2ef6534b9f27f6167d467472",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "docs/data/external/grid/gb_cables/t063_eight_wide.json",
+      "kind": "working_file",
+      "role": "evidence",
+      "sha256": "8534de9e37d3b4a294ced75d335585912711a80a467efaa6e245399bdb0ef670",
       "availability": "REQUIRED"
     }
   ],
