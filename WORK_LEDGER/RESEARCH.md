@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1329. Counts describe records, not accomplishments.
+Indexed entries: 1330. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-25 | [Search for a group of single cells measured on all six premises](2026/2026-12-25.md#search-for-a-group-of-single-cells-measured-on-all-six-premises) (L113) | research-core | explicit_stream_and_area |
 | 2026-12-25 | [RS1: when what has ended can start again](2026/2026-12-25.md#rs1-when-what-has-ended-can-start-again) (L103) | research-core | explicit_stream_and_area |
 | 2026-12-25 | [Search for one real system measured on all six premises of paper 1](2026/2026-12-25.md#search-for-one-real-system-measured-on-all-six-premises-of-paper-1) (L93) | research-core | explicit_stream_and_area |
 | 2026-12-25 | [OG1: the energy of gravity itself, counted in the premises of paper 1](2026/2026-12-25.md#og1-the-energy-of-gravity-itself-counted-in-the-premises-of-paper-1) (L83) | research-core | explicit_stream_and_area |

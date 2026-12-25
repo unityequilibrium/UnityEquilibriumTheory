@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 118,
-    "entries": 1588,
+    "entries": 1589,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1329,
+      "research": 1330,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -605,8 +605,8 @@
     },
     {
       "path": "2026/2026-12-25.md",
-      "sha256": "65430c5e9bdb486183ca7a262a37974938aaede7a6a4c107b5809d89b4b77d42",
-      "entries": 11
+      "sha256": "a07b628ea854c96ef2d0e53e7821e08e11310624515ffff66bafff3649fd87da",
+      "entries": 12
     },
     {
       "path": "2026-08-14.md",
@@ -32326,9 +32326,29 @@
       "source": "2026/2026-12-25.md",
       "anchor": "rs1-when-what-has-ended-can-start-again",
       "start_line": 103,
-      "end_line": 111,
+      "end_line": 112,
       "title": "RS1: when what has ended can start again",
-      "entry_sha256": "3615a51752487f3272393846a935a0a3a5682aecf5db2541887913ebb15847c4",
+      "entry_sha256": "03ea71c8e66f8b34fa4889a5322317b6802777e4428874a49be8162cb1f9919b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-25",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-25.md#search-for-a-group-of-single-cells-measured-on-all-six-premises",
+      "source": "2026/2026-12-25.md",
+      "anchor": "search-for-a-group-of-single-cells-measured-on-all-six-premises",
+      "start_line": 113,
+      "end_line": 121,
+      "title": "Search for a group of single cells measured on all six premises",
+      "entry_sha256": "af781e987956a5990ea035d7cf9dc9fc44e8768e030a774e9339f07255a00737",
       "stream": "research",
       "areas": [
         "research-core"

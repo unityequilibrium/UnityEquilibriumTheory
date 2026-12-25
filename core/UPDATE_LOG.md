@@ -2083,3 +2083,9 @@ commit: d07d30813 (code) + this commit (records)
 - The guess that a standing form is enough was half right. A push weaker than p never starts it, whatever its total.
 - Premise 3 is the end of the running; it is final when the form ends by the same premise. R2 must use the time running, not the age.
 - Assumption 14 and five references in both drafts, not yet read by the author. UET_THEORY.md not touched. No evidence for UET over the field.
+
+## 2026-12-25 Groups measured cell by cell: none with all six premises (search, no calculation, no card)
+- The author asked for groups of glowing cells. Five studies of single cells compared; each covers two or three premises. Section added to SEARCH_ONE_SYSTEM_ALL_SIX_2026-12-25.md. Claude Opus 5.6.
+- The AI's reason for glowing cells was wrong: light does not follow burn one to one, so burn must be measured separately.
+- R8 has a real case now: in the sea the most numerous microbes respire very little (Munson-McGee and others 2022). One paragraph in both drafts, not yet read by the author. The finding is the field's own.
+- The six could be measured in one laboratory experiment that joins known methods; we cannot do it. No Test Card advised.
