@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 118,
-    "entries": 1583,
+    "entries": 1584,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1324,
+      "research": 1325,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -605,8 +605,8 @@
     },
     {
       "path": "2026/2026-12-25.md",
-      "sha256": "f1c16f37be55ee0f3a86f07a67a2cf03f37d0f7d5469b90fa92f66c99b6218c1",
-      "entries": 6
+      "sha256": "7fb4edc368fc52d348f07b762f8571383aed3e33be35462d9d8370e764c63fe3",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -32226,9 +32226,29 @@
       "source": "2026/2026-12-25.md",
       "anchor": "pl1-when-each-premise-of-paper-1-holds-and-what-breaks-it",
       "start_line": 53,
-      "end_line": 61,
+      "end_line": 62,
       "title": "PL1: when each premise of paper 1 holds, and what breaks it",
-      "entry_sha256": "76a5c5bc1de64945abc50b0155fa844fd4ac5228a0af66df6cb2427a1487f495",
+      "entry_sha256": "2a43f142ff08ae7c59fa40e9618acd801d4d81aa864381cfd2c46ff436331eb9",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-25",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-25.md#uet_theorymd-draft-22-seeing-is-not-only-through-burning",
+      "source": "2026/2026-12-25.md",
+      "anchor": "uet_theorymd-draft-22-seeing-is-not-only-through-burning",
+      "start_line": 63,
+      "end_line": 71,
+      "title": "UET_THEORY.md draft 22: seeing is not only through burning",
+      "entry_sha256": "8857aed5161edee6fe9e2582cba9c616dafccfe61c301820d539ce360c8e1a89",
       "stream": "research",
       "areas": [
         "research-core"

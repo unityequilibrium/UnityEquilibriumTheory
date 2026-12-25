@@ -2054,3 +2054,7 @@ commit: d07d30813 (code) + this commit (records)
 - Premise 6 was too wide: things are also seen by the light of others and by their pull. It is now a choice of how things are counted.
 - New conditions: a dump that cools gives usable energy; energy on the road is a member; the end can come with energy left (a jam inside one body); dormant p; surroundings that give back. The six stay independent.
 - Both drafts updated, not yet read by the author. UET_THEORY.md keeps the old wording of premise 6 in its summary.
+
+## 2026-12-25 UET_THEORY.md draft 22: seeing is not only through burning
+- The author allowed the change in chat ("แก้เลย"). Claude Opus 5.6. Two sentences: the one-paragraph summary and the opening of section 4, which made the same claim.
+- Equations, results and evidence levels unchanged; the reason is C_WHEN_PREMISES_HOLD.

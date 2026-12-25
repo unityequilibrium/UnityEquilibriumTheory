@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1324. Counts describe records, not accomplishments.
+Indexed entries: 1325. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-25 | [UET_THEORY.md draft 22: seeing is not only through burning](2026/2026-12-25.md#uet_theorymd-draft-22-seeing-is-not-only-through-burning) (L63) | research-core | explicit_stream_and_area |
 | 2026-12-25 | [PL1: when each premise of paper 1 holds, and what breaks it](2026/2026-12-25.md#pl1-when-each-premise-of-paper-1-holds-and-what-breaks-it) (L53) | research-core | explicit_stream_and_area |
 | 2026-12-25 | [LB1: the least burn of things with several temperatures; paper 1 updated](2026/2026-12-25.md#lb1-the-least-burn-of-things-with-several-temperatures-paper-1-updated) (L43) | research-core | explicit_stream_and_area |
 | 2026-12-25 | [The least burn beyond one temperature: whirlpools and the Sun](2026/2026-12-25.md#the-least-burn-beyond-one-temperature-whirlpools-and-the-sun) (L33) | research-core | explicit_stream_and_area |
