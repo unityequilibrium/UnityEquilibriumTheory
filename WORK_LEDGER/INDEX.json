@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 118,
-    "entries": 1580,
+    "entries": 1581,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1321,
+      "research": 1322,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -605,8 +605,8 @@
     },
     {
       "path": "2026/2026-12-25.md",
-      "sha256": "01c536e609b7960622f5e4076bef86fce6645d5623221ebee476d61244b64d6c",
-      "entries": 3
+      "sha256": "8b3c38135c3231d0e273351b9d1e7a60e8fd69f11ad3223f129e649ca25f165f",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -32166,9 +32166,29 @@
       "source": "2026/2026-12-25.md",
       "anchor": "field-map-why-some-things-must-burn-to-last-and-others-need-not",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "Field map: why some things must burn to last and others need not",
-      "entry_sha256": "d749fcab88d6a0addf33d1259c6269e35e009e7e3d4e72608f0534a0bf88eb0c",
+      "entry_sha256": "c4bd55b96ad21bcc0190b9a9e0ee87682b8316073948e2f1b9cd55c36b20cfc3",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-25",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-25.md#the-least-burn-beyond-one-temperature-whirlpools-and-the-sun",
+      "source": "2026/2026-12-25.md",
+      "anchor": "the-least-burn-beyond-one-temperature-whirlpools-and-the-sun",
+      "start_line": 33,
+      "end_line": 41,
+      "title": "The least burn beyond one temperature: whirlpools and the Sun",
+      "entry_sha256": "ddf28c6de028d529ef8fb4970d4470d78ec7ff05dfa766dc0dd66240d4b12752",
       "stream": "research",
       "areas": [
         "research-core"

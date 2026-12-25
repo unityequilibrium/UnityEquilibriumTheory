@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1321. Counts describe records, not accomplishments.
+Indexed entries: 1322. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-25 | [The least burn beyond one temperature: whirlpools and the Sun](2026/2026-12-25.md#the-least-burn-beyond-one-temperature-whirlpools-and-the-sun) (L33) | research-core | explicit_stream_and_area |
 | 2026-12-25 | [Field map: why some things must burn to last and others need not](2026/2026-12-25.md#field-map-why-some-things-must-burn-to-last-and-others-need-not) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-25 | [Paper 1: longer explanation of premise 2, wording confirmed by the author](2026/2026-12-25.md#paper-1-longer-explanation-of-premise-2-wording-confirmed-by-the-author) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-25 | [Contracts of T062-T064 list all their data files; push of paper 1 branch](2026/2026-12-25.md#contracts-of-t062-t064-list-all-their-data-files-push-of-paper-1-branch) (L3) | research-core | explicit_stream_and_area |

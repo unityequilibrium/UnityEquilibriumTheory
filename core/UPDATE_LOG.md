@@ -2036,3 +2036,9 @@ commit: d07d30813 (code) + this commit (records)
 - The field largely answers it: static against dynamic persistence (Wong and others 2023); the least burn is set by the distance from rest and the speed of the own decay (Horowitz and others 2017); a barrier replaces the burn for a time (Pascal 2012; Tanabe 2026, preprint).
 - Burning things live on energy held behind barriers; they start by a large enough spark or past a threshold.
 - For the author: premise 2 could state its reason instead of being a choice, and its credit should name Wong and others. Theory and paper texts not changed.
+
+## 2026-12-25 The least burn beyond one temperature: whirlpools and the Sun
+- The author asked to research the weak point of the new wording of premise 2. Section 8 of LITERATURE_MAP_WHY_SOME_MUST_BURN_2026-12-25.md. Claude Opus 5.6.
+- The argument of Horowitz and England (loss along each path is never negative) carries over to bodies with local temperatures [AI derivation]: P >= p = loss rate at the cut, under four conditions. Pipe flow at the cut: ratio 0.99992 at 1 ms.
+- The Sun without fusion lasts 9-31 Myr against an age of 4.6 Gyr, so it must be fed: statement 2 in a real case, made first by Kelvin (1862), not evidence for UET.
+- Limits found: an open way down is not enough (a ball at rest on a hilltop loses nothing at first); the shape must be named (hovering has no floor of its own). Theory and paper texts not changed.
