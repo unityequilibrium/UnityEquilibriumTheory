@@ -2070,3 +2070,9 @@ commit: d07d30813 (code) + this commit (records)
 - Two of our own statements corrected: things held by gravity do run out (OS2 result 7 holds for an ideal gas only), and the Sun's gravity could feed it 0.45 to 1.4 billion years, not 10 to 30 million; the conclusion that it was fed stands, by a factor of 3 to 10.
 - The store of a pair is one more member of the group; getting hotter is not gaining; left out safely below the size of planets.
 - Both drafts: the Sun in R2, assumption 13, three references. Not yet read by the author. UET_THEORY.md not touched. No evidence for UET over the field.
+
+## 2026-12-25 One real system measured on all six premises: not found (search, no calculation, no card)
+- The author asked for it. Seven candidates screened; choice and mapping by the AI. SEARCH_ONE_SYSTEM_ALL_SIX_2026-12-25.md. Claude Opus 5.6.
+- Closest: the Philae lander, published numbers for A1 to A5 from one object; A6 seen but without a value. No open raw power data found.
+- One single thing can never give all six: the exponent of A6 needs many things that burn differently. Gap line in both drafts now says so.
+- Philae went dark and woke about 161 days later: A3 does not say whether an end is final. Open question, not in the paper. No Test Card advised; no evidence for UET.

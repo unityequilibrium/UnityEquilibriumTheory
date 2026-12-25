@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 118,
-    "entries": 1586,
+    "entries": 1587,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1327,
+      "research": 1328,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -605,8 +605,8 @@
     },
     {
       "path": "2026/2026-12-25.md",
-      "sha256": "71806cd4002057e06e3fda4606d38d4a4b9dc7ff78b91598d8ea07bdeb1b0a59",
-      "entries": 9
+      "sha256": "a9fb7999db84b283e1bab5896edf264237f553fd947d671bf2b708bbde3b7b6f",
+      "entries": 10
     },
     {
       "path": "2026-08-14.md",
@@ -32286,9 +32286,29 @@
       "source": "2026/2026-12-25.md",
       "anchor": "og1-the-energy-of-gravity-itself-counted-in-the-premises-of-paper-1",
       "start_line": 83,
-      "end_line": 91,
+      "end_line": 92,
       "title": "OG1: the energy of gravity itself, counted in the premises of paper 1",
-      "entry_sha256": "2b4fce6dbe9269892d1a2a9e7980707275db1bc3a1ce473d3b08bc3fbc49e10c",
+      "entry_sha256": "0641e583cbaa2ac8c1c1bddfad37728c4317b3e0f04c64abb17c284f3bd3b29f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-25",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-25.md#search-for-one-real-system-measured-on-all-six-premises-of-paper-1",
+      "source": "2026/2026-12-25.md",
+      "anchor": "search-for-one-real-system-measured-on-all-six-premises-of-paper-1",
+      "start_line": 93,
+      "end_line": 101,
+      "title": "Search for one real system measured on all six premises of paper 1",
+      "entry_sha256": "cf66ff3b44bc43e2bdc95be0bc6587d19e337f0daa501417715aa923e101a430",
       "stream": "research",
       "areas": [
         "research-core"

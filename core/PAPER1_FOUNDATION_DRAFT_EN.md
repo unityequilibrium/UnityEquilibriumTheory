@@ -286,7 +286,7 @@ Pass and fail criteria were fixed before every run. In most cases, however, we h
   - *Weak point.* That the stored energy matters is firm. That the size of the deficit matters rests on three losses of one small cable; without them the result would not have been decisive.
   - *T063 failed.* Six of its 48 records were read one hour off by the AI, and two more were probably no sudden losses. That set was not run again. With the hour put right the result would have been not decisive, not a pass.
   - *Not tested:* the time to the end, `t_A`, because the island never ran out in these events.
-- **What is missing.** The six premises have never been compared together in a single system.
+- **What is missing.** The six premises have never been compared together in a single system. A search found no system in which all six were measured. One single thing cannot supply them all, because the second half of A6 is about counting many things; it takes a group whose members are measured one by one ([search record, in Thai](03_lanes/persistence/SEARCH_ONE_SYSTEM_ALL_SIX_2026-12-25.md)).
 - **Other comparisons** in the project (gravity, dark energy, black holes, quantum matter, the atmosphere and technology) do not test these six premises directly and are not counted as evidence here. The full list, failures included, is in the [README](../README.md) and the [result records](../docs/standard/results/).
 
 ## 9. Limits, and what would show this to be wrong
