@@ -2096,3 +2096,10 @@ commit: d07d30813 (code) + this commit (records)
 - Several temperatures around: heat from the warmer parts is intake and the balance closes. No dump: less can be got, nothing from a hot thing alone.
 - Assumption 15 and three references in both drafts, not yet read by the author. UET_THEORY.md not touched. The field had the answer; no evidence for UET over it.
 - Left open: star clusters held by gravity, quantum effects.
+
+## 2026-12-25 Paper 1 read in one pass: Thai draft 6, English draft 4
+- The author confirmed assumptions 5-15 from an account in plain words ("ตรงแล้ว"). Claude Opus 5.6 then read both drafts whole and corrected what disagreed.
+- R10 had counted sunlight as heat: as light the first user gets 0.941 J, not 0.956, and two users 1.930, not 1.945. The limit itself holds.
+- Assumption 15 had said that a hot thing alone can do no work; true only if it cannot expand. Claim narrowed the same way. The burn is said to use the temperature at which waste is dumped.
+- R1 and R2 point to the assumptions they need; one reference was listed twice; English references renumbered in order of appearance (45).
+- UET_THEORY.md line on sunlight has the same slip; it changes only with the author's leave.

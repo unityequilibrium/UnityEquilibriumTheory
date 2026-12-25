@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 118,
-    "entries": 1590,
+    "entries": 1591,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1331,
+      "research": 1332,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -605,8 +605,8 @@
     },
     {
       "path": "2026/2026-12-25.md",
-      "sha256": "3f46d5002919bc014d74bcc6f980149d6367787523638b10dede0da2991ed241",
-      "entries": 13
+      "sha256": "660252adb7195214d47a9f64144cd7b4545d5cc28fdd5334bb538aadfbf03412",
+      "entries": 14
     },
     {
       "path": "2026-08-14.md",
@@ -32366,9 +32366,29 @@
       "source": "2026/2026-12-25.md",
       "anchor": "nt1-the-premises-for-things-without-a-temperature",
       "start_line": 123,
-      "end_line": 131,
+      "end_line": 132,
       "title": "NT1: the premises for things without a temperature",
-      "entry_sha256": "cf3299fb01f7379431723b4a6e5f0abcc74e5fcd3b4ee5ea7d663e90913c98af",
+      "entry_sha256": "c1dda1a965b4b4c121b1266f840ba6156eedbc58aa9c517fef61bd5b22b18409",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-25",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-25.md#paper-1-read-whole-and-corrected-thai-draft-6-english-draft-4",
+      "source": "2026/2026-12-25.md",
+      "anchor": "paper-1-read-whole-and-corrected-thai-draft-6-english-draft-4",
+      "start_line": 133,
+      "end_line": 141,
+      "title": "Paper 1 read whole and corrected: Thai draft 6, English draft 4",
+      "entry_sha256": "a76a9502b0e9406cdbe213d644c019af28ef24a9506c5e3c7d8a38c96ba71f6d",
       "stream": "research",
       "areas": [
         "research-core"
