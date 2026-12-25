@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1326. Counts describe records, not accomplishments.
+Indexed entries: 1327. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-25 | [OG1: the energy of gravity itself, counted in the premises of paper 1](2026/2026-12-25.md#og1-the-energy-of-gravity-itself-counted-in-the-premises-of-paper-1) (L83) | research-core | explicit_stream_and_area |
 | 2026-12-25 | [SM1: how big one thing must be for the premises of paper 1 to hold for it alone](2026/2026-12-25.md#sm1-how-big-one-thing-must-be-for-the-premises-of-paper-1-to-hold-for-it-alone) (L73) | research-core | explicit_stream_and_area |
 | 2026-12-25 | [UET_THEORY.md draft 22: seeing is not only through burning](2026/2026-12-25.md#uet_theorymd-draft-22-seeing-is-not-only-through-burning) (L63) | research-core | explicit_stream_and_area |
 | 2026-12-25 | [PL1: when each premise of paper 1 holds, and what breaks it](2026/2026-12-25.md#pl1-when-each-premise-of-paper-1-holds-and-what-breaks-it) (L53) | research-core | explicit_stream_and_area |

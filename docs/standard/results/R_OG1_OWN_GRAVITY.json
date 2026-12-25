@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_OG1_OWN_GRAVITY",
+  "claim_id": "C_OWN_GRAVITY_COUNTED",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "years of the Sun's present light from its gravity down to a cold white dwarf, 1.17 and 2 mass units per electron",
+      "value": "0.45e9 and 1.36e9",
+      "uncertainty": null,
+      "unit": "yr"
+    },
+    {
+      "name": "the same down to its present size, even ball to coefficient 1",
+      "value": "9.4e6 to 31.4e6",
+      "uncertainty": null,
+      "unit": "yr"
+    },
+    {
+      "name": "largest mass of a cold star, 2 mass units per electron, against 1.456",
+      "value": "agree within 0.2 percent",
+      "uncertainty": null,
+      "unit": "solar mass"
+    },
+    {
+      "name": "share of all it can give that a stiffening ball gives while it gets hotter, 25 random cases",
+      "value": 0.5,
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "power into two groups against the change of their pair stores, 30 random cases",
+      "value": "closes only with the pairs counted",
+      "uncertainty": null,
+      "unit": "energy per time"
+    },
+    {
+      "name": "radius of a ball of density 5500 whose gravity holds as much per kilogram as wax gives",
+      "value": "6.98e6",
+      "uncertainty": null,
+      "unit": "m"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "21 of 21",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_own_gravity.py",
+    "commit": "1b9e36c45"
+  },
+  "artifacts": [],
+  "date": "2026-12-25",
+  "note": "Wave OG1. Derivation and tests by Claude Opus 5.6. The cold star is Newtonian, with ideal cold electrons and one composition; the Sun's light is held at its present value. The bound by M c^2 is taken from the literature (positive energy, area theorem) and concerns energy given off, not work done with warmth of the surroundings. The first half of what is given while heating is a result of the two-term model. No external comparison. Not UET-distinct."
+}

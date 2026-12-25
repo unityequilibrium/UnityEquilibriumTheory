@@ -2064,3 +2064,9 @@ commit: d07d30813 (code) + this commit (records)
 - Spread of life squared is at least 2 N kT/F0; the number of packets counts too (the guess that F0/kT decides alone was half right); enough on average can still end; sharing makes a group surer than its members.
 - Stops at: inertia (pendulum clock), an outside rhythm, things that adjust to their store. Known pieces, credited; no evidence for UET over the field.
 - Both drafts: assumption 12, one line in Section 9, seven references. Not yet read by the author. UET_THEORY.md not touched.
+
+## 2026-12-25 OG1: the energy of gravity itself, counted
+- The author said to go on ("ทำต่อเลย"). New: uet_own_gravity.py, C_OWN_GRAVITY_COUNTED at L1. Claude Opus 5.6.
+- Two of our own statements corrected: things held by gravity do run out (OS2 result 7 holds for an ideal gas only), and the Sun's gravity could feed it 0.45 to 1.4 billion years, not 10 to 30 million; the conclusion that it was fed stands, by a factor of 3 to 10.
+- The store of a pair is one more member of the group; getting hotter is not gaining; left out safely below the size of planets.
+- Both drafts: the Sun in R2, assumption 13, three references. Not yet read by the author. UET_THEORY.md not touched. No evidence for UET over the field.
