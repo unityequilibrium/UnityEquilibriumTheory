@@ -2,7 +2,7 @@
 
 > **English draft 3 of the first paper (2026-12-24).** Author: Jirawat Chitkhanti. Written, derived and coded by Claude Opus 5.6 from six statements that the author confirmed on 2026-12-21 and, in the form of Section 2, on 2026-12-23.
 > It follows [draft 5 in Thai](PAPER1_FOUNDATION_DRAFT_TH.md), which is the version the author checks. Where the two differ, the Thai draft holds.
-> **Not submitted anywhere.** The author has confirmed the six premises and, from an explanation in plain words, results R1–R8 (2026-12-23); R9 and the rest of the text, including the new part of Section 8 on limited paths, are not yet confirmed. The author confirmed R10 on 2026-12-24. The new wording of A3 was pointed out to the author in the same exchange and has not been answered separately. The longer explanation of A2 (2026-12-25) translates Thai wording that the author confirmed. **[AI]** marks interpretations that the author may correct.
+> **Not submitted anywhere.** The author has confirmed the six premises and, from an explanation in plain words, results R1–R8 (2026-12-23); R9 and the rest of the text, including the new part of Section 8 on limited paths, are not yet confirmed. The author confirmed R10 on 2026-12-24. The new wording of A3 was pointed out to the author in the same exchange and has not been answered separately. A2 was reworded on 2026-12-25 after further research, at the author's instruction to research first and then update: it now says which things it is about and why they must burn, with four conditions, and R2 has the Sun as an example. This wording is by the AI and the author has not read it yet; the equation and R1–R10 are unchanged. **[AI]** marks interpretations that the author may correct.
 
 ## Abstract
 
@@ -18,14 +18,14 @@ We offer a list of premises that can be counted, the job each one does, and the 
 
 | Term | Meaning |
 |---|---|
-| **Usable energy F** | Energy that can still do work (free energy), relative to the place where waste is dumped. It is counted from the least level needed to keep the system's form, so F = 0 means that this level has been reached. "Usable" must therefore say for whom: the same energy can be useless to someone in warm surroundings and still usable to someone in colder ones (R10). |
+| **Usable energy F** | Energy that can still do work (free energy), relative to the place where the system itself dumps its waste. It is counted from the least level needed to keep the system's form, so F = 0 means that this level has been reached. "Usable" must therefore say for whom: the same energy can be useless to someone in warm surroundings and still usable to someone in colder ones (R10). |
 | **Burn P** | The rate at which usable energy becomes unusable: temperature times the rate of entropy production. |
 | **F₀** | Usable energy at the start. |
 
 | | Premise | As an equation | Origin |
 |---|---|---|---|
 | **A1 Balance** | Usable energy does not appear from nothing. | `dF/dt = S − P − l + inflow from other systems − outflow to other systems` | Energy conservation and the second law |
-| **A2 Necessary burn** | While a system keeps its form it burns at least p. | `P ≥ p > 0` | Defines the systems we speak of; the value of p is from Horowitz et al. [1] |
+| **A2 Necessary burn** | The systems we speak of begin to lose usable energy as soon as the supply is cut. While such a system keeps its form it therefore burns at least as fast as that loss, p. | `P ≥ p > 0` | `p > 0` is the choice of the systems we speak of; `P ≥ p` follows from the second law [1, 19] |
 | **A3 End** | A system ends when it reaches the least level or is destroyed from outside. **That system** ends; the energy does not. | `F = 0`, or a hit | Definition |
 | **A4 Paths** | A path between systems carries a limited flow. | `0 ≤ J ≤ K` | Every real path has a limit |
 | **A5 News** | What is known about another system is always old. | age of the news `a > 0` | Finite signal speed |
@@ -35,19 +35,30 @@ S is the energy a system takes from a source by itself. If the supply R arrives 
 
 **Two points need to be explicit.**
 
-- **A2 is a choice, not a law of nature.** Nothing stands still, but not everything must burn to keep its form. The second law gives only P ≥ 0, so zero is allowed. A stone keeps its form without burning, although it moves with the Earth all the time. A planet stays in orbit because that is the path it follows without resisting. A candle flame, a whirlpool and a living thing keep their form because energy flows through them and they burn all the time. A2 says that the systems of which we ask "how long can it last?" are of this second kind. When the supply is cut and such a system ends, the energy does not end with it (R10). Things that need no burn are not left out of the account either, because they can be supply for other systems: a dead tree becomes coal that those who come later burn. Landauer [2] drew a similar line between memory devices that hold information without dissipation and those that dissipate steadily while holding it.
+- **A2 chooses the kind of thing we speak of; the second law then says that it must burn.** Nothing stands still, but not everything must burn to keep its form. Everything has a rest state, the state it goes to if left alone, and so there are three kinds of things.
+  - *Already at rest:* no burn is needed.
+  - *Above rest, with the way down blocked:* no burn is needed until the barrier is crossed. The wax of an unlit candle is of this kind.
+  - *Losing all the time:* a candle flame, a whirlpool and a living thing keep their form because energy flows through them and makes up for the loss.
+
+  A2 is about the last kind. Motion does not decide the matter: a stone keeps its form without burning although it moves with the Earth all the time, and a planet stays in orbit because that is the path it follows without resisting. A time span must also be named (R3), because most barriers do not hold for ever. When the supply is cut and such a system ends, the energy does not end with it (R10). Things that need no burn are not left out of the account either, because they can be supply for other systems: a dead tree becomes coal that those who come later burn. The division into things that persist statically and things that must dissipate is due to Wong et al. [12]; Landauer [2] had drawn a similar line between kinds of memory device.
 - **A6 has two halves.** The first, that burning leaves a change outside, already follows from the meaning of P and adds no assumption. The second, that systems are seen only through their burning, is the independent part. A full count that does not depend on burning (`κ = 0`) is therefore a case where A6 fails, and we use it only for comparison.
 
-**The least burn p can be measured.** Something held away from the state it would relax to begins to lose its form when the support stops. The least burn equals the rate at which the free energy of that form would fall just after the supply is cut:
+**The least burn p can be measured.** Cut the supply and see how fast the usable energy of the form begins to fall:
 
 ```
 p = −(dF_form/dt)   just after the supply is cut
 ```
 
-This is a result of Horowitz, Zhou and England [1], not ours. It holds at fixed temperature when support means adding a new pathway while the original decay pathways stay as they are. Real systems may burn more. There are two cases with p = 0, both outside A2:
+**Why it must burn at least this much.** None of the ways in which energy is lost, such as friction and leaking heat, ever gives usable energy back. What is added as support does not stop them, so it can only add to the burn. At the moment of the cut the form is still the same, so they go on consuming at the same rate. Horowitz, Zhou and England [1] and Horowitz and England [19] proved this for small systems in surroundings at one temperature, where the support may be at another. The same argument holds when the parts of the system have different temperatures, and so it covers flows and stars. This extension was written out by the AI and is tested ([code](03_lanes/persistence/uet_least_burn.py)). Real systems may burn more.
 
-- Energy is spent once to make the form its own rest state, as with a stone.
-- Stored motion supports the form without a continuous burn, as in a pendulum held upright by a vibrating base. Under repeated disturbance the stored energy runs out and it falls (Allahverdyan and Khalafyan [3]), which returns us to a limited store of energy.
+It holds under four conditions:
+
+1. **The support does not close a way of losing.** Insulation lowers p itself.
+2. **The loss begins at once.** Nothing blocks the way of a ball at rest on a hilltop, but while it rests it loses nothing, so p = 0 although it will fall. Such things are outside A2. So is a pendulum held upright by a vibrating base, which stored motion supports without a continuous burn; under repeated disturbance the stored energy runs out and it falls (Allahverdyan and Khalafyan [3]).
+3. **The form is stated.** A hovering helicopter needs less and less power as its rotor is made wider, so "hovering" as such has no least burn. The stream of air driven by a given rotor has one.
+4. **Waste is dumped at one temperature.** Between hot and cold surroundings even the rest state burns (Ge and Qian [21]), and that part must be separated first.
+
+If energy is spent once to make the form its own rest state, no further burn is needed.
 
 ## 3. Results
 
@@ -67,8 +78,11 @@ Let G be the net energy received over an age t. By A1 what remains is `F₀ + G 
 G  >  p·t − F₀
 ```
 
+Here p is its smallest value over the span in which the form counts as the same.
+
 - Without supply (G = 0) it lasts no longer than `F₀/p`.
 - Seeing something older than `F₀/p` means that some **process** has supplied it up to then. It does not mean that the system managed itself well, and it does not say that the process will continue.
+- **A real case: the Sun.** Without another source, the energy of its own contraction would feed its light for some 10–30 million years, but it is about 4,600 million years old, so something has been feeding it. Kelvin reasoned in this way in 1862 and allowed for sources not yet known, but chose to believe that the Sun was young; the source was found later (Kragh [20]). This illustrates the reasoning and is not new evidence. The estimate is made relative to the Sun's own surface, so its light counts as no longer usable for the Sun, while it is still usable for the colder Earth (R10).
 
 ### R3. "Open" and "closed" need a time span
 The author confirmed this meaning on 2026-12-22; the equation is by AI.
@@ -189,7 +203,7 @@ Drop one premise at a time while the other five still hold in the same case. Sin
 | Dropped | Change to the case | Conclusion lost |
 |---|---|---|
 | A1 Balance | Energy appears as needed | The hermit lasts forever with no supply; there is no jam |
-| A2 Necessary burn | Form is kept without burning, like a stone | the same |
+| A2 Necessary burn | Nothing is lost when the supply is cut (p = 0), like a stone | the same |
 | A3 End | A system goes on below its least level | the same |
 | A4 Paths | The road carries any amount | Enough in total means enough for everyone with a road |
 | A5 News | News arrives at once | What is seen is the present |
@@ -202,7 +216,7 @@ While checking the argument for this paper we found six assumptions that had to 
 1. **A least level of energy.** If a system burns less and less as its energy falls (`P = k·F`), the energy never runs out. "One round" holds only when energy is counted from the least level needed to keep the form. Counted from zero, the life is `ln(F₀/F_min)/k` and the system uses `1 − F_min/F₀` of a round.
 2. **Averages are not enough** (R4). Criteria written with averages apply to large steady groups, not to every single system.
 3. **Usable energies add only under conditions.** All parts must dump waste at the same temperature, and there is a further amount held in the correlation between two parts (T × mutual information) that belongs to neither.
-4. **The whole universe has no larger system to supply it.** These rules speak of parts of the universe, not of the whole. Gravity can also build structure in a closed system, because a self-gravitating system gets hotter as it loses energy (Lynden-Bell [7]). Such structure needs no burn to keep its form and does not fall under A2.
+4. **The whole universe has no larger system to supply it.** These rules speak of parts of the universe, not of the whole. Gravity can also build structure in a closed system, because a self-gravitating system gets hotter as it loses energy (Lynden-Bell [7]). Such structure needs no supply to arise. If it is hot and shines, however, it can keep its size only while something feeds it, as with the Sun (R2).
 5. **Visibility must depend on burning** (`κ > 0`). If quiet things could be counted in full, the difference between seen often and numerous would not arise.
 6. **Whose end it is.** Earlier drafts said in A3 only that a system "is gone", which can be read as if its energy were gone too. The system ends; the energy is elsewhere (R10).
 
@@ -213,8 +227,9 @@ Every premise and most of the results have been stated before in their own field
 | Subject | Source |
 |---|---|
 | Free energy balance of an open system: change = input − dissipation (A1) | Ge and Qian, eq. 5a [8] |
-| Least burn needed to keep a form (A2) | Horowitz, Zhou and England [1] |
-| Holding a state with and without steady dissipation (A2) | Landauer, for memory devices [2] |
+| Least burn needed to keep a form (A2) | Horowitz, Zhou and England [1]; Horowitz and England [19]; Avanzini et al., for chemical patterns [22] |
+| Outlasting the energy at hand requires another source (R2) | Kelvin 1862, for the Sun (through Kragh [20]) |
+| Holding a state with and without steady dissipation (A2) | Wong et al. [12]; Landauer, for memory devices [2] |
 | Things that move on their own fuel and stop when it is gone | Liverpool et al. [9] |
 | Structure sustained by energy flow; nested systems | Odum [10]; Chaisson [11]; Wong et al. [12] |
 | Selection by survival without reproduction | Doolittle [13]; Lenton et al. [14] |
@@ -269,7 +284,7 @@ An AI (Claude Opus 5.5 and 5.6) wrote the derivations, the code and the tests, s
 
 1. **By hand.** The results in Section 3 use only the four operations of arithmetic and inequalities. Every line of the table in Section 4 can be done with a calculator.
 2. **By counterexample.** Find a system for which A1–A6 hold and one of the results does not. One is enough.
-3. **With your own code.** Write A1 again from scratch, reproduce the numbers in Section 4, and only then compare with ours ([code](03_lanes/persistence/uet_foundation.py), [tests](05_tests/physics/test_foundation.py); for R10: [code](03_lanes/persistence/uet_passed_on.py), [tests](05_tests/physics/test_passed_on.py)).
+3. **With your own code.** Write A1 again from scratch, reproduce the numbers in Section 4, and only then compare with ours ([code](03_lanes/persistence/uet_foundation.py), [tests](05_tests/physics/test_foundation.py); for R10: [code](03_lanes/persistence/uet_passed_on.py), [tests](05_tests/physics/test_passed_on.py); for A2: [code](03_lanes/persistence/uet_least_burn.py), [tests](05_tests/physics/test_least_burn.py)).
 
 **Who did what.** The six statements, the ideas of R9 and R10 and the meanings of the terms are the author's. Arranging them as premises, the derivations, the code and the search of earlier work were done by the AI; the author chose among and corrected the meanings.
 
@@ -296,3 +311,7 @@ How far we read each source is stated, so that a reader can judge how much weigh
 16. C. Rovelli, Memory and entropy, *Entropy* 24, 1022 (2022). [doi](https://doi.org/10.3390/e24081022). P
 17. J. M. Hewitt, D. P. McKenzie, N. O. Weiss, Dissipative heating in convective flows, *J. Fluid Mech.* 68, 721–738 (1975). S; its equations are quoted in L. K. Currie, M. K. Browning, The magnitude of viscous dissipation in strongly stratified two-dimensional convection (2017), [arXiv:1707.08858](https://arxiv.org/abs/1707.08858).
 18. P. S. Wright, P. N. Davis, C. Grant, S. Lodetti, D. Ritzmann, A proposed reference method to verify electrical power system inertia measurements (2024), preprint, not peer reviewed. [doi](https://doi.org/10.36227/techrxiv.173202802.22056769). P, with its numbers masked.
+19. J. M. Horowitz, J. L. England, Information-theoretic bound on the entropy production to maintain a classical nonequilibrium distribution using ancillary control (2017). [arXiv:1707.00367](https://arxiv.org/abs/1707.00367). P
+20. H. Kragh, The source of solar energy, ca. 1840–1910: from meteoric hypothesis to radioactive speculations (2016). [arXiv:1609.02834](https://arxiv.org/abs/1609.02834). P; W. Thomson (Kelvin), On the age of the Sun's heat (1862), is known through it.
+21. H. Ge, H. Qian, The physical origins of entropy production, free energy dissipation and their mathematical representations, *Phys. Rev. E* 81, 051133 (2010). [arXiv:0911.3984](https://arxiv.org/abs/0911.3984). Abstract only.
+22. F. Avanzini, T. Aslyamov, É. Fodor, M. Esposito, Nonequilibrium thermodynamics of non-ideal reaction-diffusion systems: implications for active self-organization (2024). [doi](https://doi.org/10.1063/5.0231520). Abstract only.

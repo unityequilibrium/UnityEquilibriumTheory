@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 118,
-    "entries": 1581,
+    "entries": 1582,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1322,
+      "research": 1323,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -605,8 +605,8 @@
     },
     {
       "path": "2026/2026-12-25.md",
-      "sha256": "8b3c38135c3231d0e273351b9d1e7a60e8fd69f11ad3223f129e649ca25f165f",
-      "entries": 4
+      "sha256": "52fbd28ddb44a85faf6428d2e2e967b5e70d168528a51cf5d8afc76fb880a4ef",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -32186,9 +32186,29 @@
       "source": "2026/2026-12-25.md",
       "anchor": "the-least-burn-beyond-one-temperature-whirlpools-and-the-sun",
       "start_line": 33,
-      "end_line": 41,
+      "end_line": 42,
       "title": "The least burn beyond one temperature: whirlpools and the Sun",
-      "entry_sha256": "ddf28c6de028d529ef8fb4970d4470d78ec7ff05dfa766dc0dd66240d4b12752",
+      "entry_sha256": "02fb9d56ff41563991c2c0dbe690a3ca9837812c06927cf9a396ca63247acda5",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-25",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-25.md#lb1-the-least-burn-of-things-with-several-temperatures-paper-1-updated",
+      "source": "2026/2026-12-25.md",
+      "anchor": "lb1-the-least-burn-of-things-with-several-temperatures-paper-1-updated",
+      "start_line": 43,
+      "end_line": 51,
+      "title": "LB1: the least burn of things with several temperatures; paper 1 updated",
+      "entry_sha256": "aeaed58fb91d711112715594018ede1ee30d8135625953abe8617a1ccb9c22c4",
       "stream": "research",
       "areas": [
         "research-core"

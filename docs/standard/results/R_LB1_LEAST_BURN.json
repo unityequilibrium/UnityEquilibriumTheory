@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_LB1_LEAST_BURN",
+  "claim_id": "C_LEAST_BURN_MANY_TEMPERATURES",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "loss of usable energy right after the cut against the burn of the own ways, 40 random things of four parts",
+      "value": "agree within 1e-6",
+      "uncertainty": null,
+      "unit": "relative"
+    },
+    {
+      "name": "usable energy lost over a run against the own burn summed, 5 random things",
+      "value": "agree within 1e-7",
+      "uncertainty": null,
+      "unit": "relative"
+    },
+    {
+      "name": "held things burning less than p, 200 random things and 4 supports",
+      "value": 0,
+      "uncertainty": null,
+      "unit": "of 800"
+    },
+    {
+      "name": "life of the Sun on its own contraction, uniform sphere to G M^2/(R L)",
+      "value": "9.4 to 31.4",
+      "uncertainty": null,
+      "unit": "million years"
+    },
+    {
+      "name": "mass below which a black hole is hotter than the sky today",
+      "value": 4.5e+22,
+      "uncertainty": "1 percent",
+      "unit": "kg"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "13 of 13",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_least_burn.py",
+    "commit": "5f18afa17"
+  },
+  "artifacts": [],
+  "date": "2026-12-25",
+  "note": "Wave LB1. Derivation and tests by Claude Opus 5.6. The total burn is counted from outside (what baths and motor give) and the least from inside (process by process), so their agreement is not built in. Limits tested: a closed leak, a ball at rest on a hilltop, surroundings at two temperatures, hovering. Constant heat capacities and paths. The age of the Sun and the temperature of the sky are taken from the literature; no external comparison. Not UET-distinct."
+}

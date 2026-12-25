@@ -2042,3 +2042,9 @@ commit: d07d30813 (code) + this commit (records)
 - The argument of Horowitz and England (loss along each path is never negative) carries over to bodies with local temperatures [AI derivation]: P >= p = loss rate at the cut, under four conditions. Pipe flow at the cut: ratio 0.99992 at 1 ms.
 - The Sun without fusion lasts 9-31 Myr against an age of 4.6 Gyr, so it must be fed: statement 2 in a real case, made first by Kelvin (1862), not evidence for UET.
 - Limits found: an open way down is not enough (a ball at rest on a hilltop loses nothing at first); the shape must be named (hovering has no floor of its own). Theory and paper texts not changed.
+
+## 2026-12-25 LB1: the least burn of things with several temperatures; premise 2 reworded in both drafts
+- The author said to research first and then update. New: uet_least_burn.py, C_LEAST_BURN_MANY_TEMPERATURES at L1. Claude Opus 5.6.
+- P >= p holds for parts at different temperatures and one dump; it follows from the second law, so the premise proper is p > 0. The six stay independent; an earlier remark that they did under the conditional wording was wrong.
+- Stops at: a support that closes a leak, a ball at rest on a hilltop, surroundings at two temperatures, an unnamed form.
+- Drafts (Thai, English): A2, four conditions, the Sun in R2, credit to Wong and others, Horowitz and England, Kelvin. The author has not read this wording. UET_THEORY.md not touched.
