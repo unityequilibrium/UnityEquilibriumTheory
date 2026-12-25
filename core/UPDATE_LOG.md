@@ -2107,3 +2107,9 @@ commit: d07d30813 (code) + this commit (records)
 ## 2026-12-25 UET_THEORY.md draft 23: one sentence on sunlight
 - The 7.7 J per joule is for heat from a place as hot as the Sun's surface, not for sunlight, which gives less. Allowed by the author in chat ("แก้เลย"). Claude Opus 5.6.
 - Equations, results and levels unchanged; now agrees with paper 1.
+
+## 2026-12-26 Short version of paper 1 for outside readers
+- The author confirmed the remaining parts of paper 1 from plain words ("ตรงแล้ว") and asked for this. PAPER1_FOR_READERS_EN and _TH, two pages each, .md and .pdf. Claude Opus 5.6.
+- It states that no physicist has read the paper, and lists seven places to push with what would break each.
+- Found while writing: R8 took m = 1 for systems on a single store without saying that the stores must be of equal size. Added to Thai draft 7 and English draft 5; equations unchanged.
+- Not sent to anyone. Its links work only after a push.

@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1333. Counts describe records, not accomplishments.
+Indexed entries: 1334. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-26 | [Paper 1: short version for outside readers; Thai draft 7, English draft 5](2026/2026-12-26.md#paper-1-short-version-for-outside-readers-thai-draft-7-english-draft-5) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-25 | [UET_THEORY.md draft 23: the sentence on sunlight](2026/2026-12-25.md#uet_theorymd-draft-23-the-sentence-on-sunlight) (L143) | research-core | explicit_stream_and_area |
 | 2026-12-25 | [Paper 1 read whole and corrected: Thai draft 6, English draft 4](2026/2026-12-25.md#paper-1-read-whole-and-corrected-thai-draft-6-english-draft-4) (L133) | research-core | explicit_stream_and_area |
 | 2026-12-25 | [NT1: the premises for things without a temperature](2026/2026-12-25.md#nt1-the-premises-for-things-without-a-temperature) (L123) | research-core | explicit_stream_and_area |

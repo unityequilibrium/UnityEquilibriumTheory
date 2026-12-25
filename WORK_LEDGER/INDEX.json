@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 118,
-    "entries": 1592,
+    "sources": 119,
+    "entries": 1593,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1333,
+      "research": 1334,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -607,6 +607,11 @@
       "path": "2026/2026-12-25.md",
       "sha256": "63806bf6fd1d3b884b01d2a65ae0d763539e5b841cdc7d6747c47944a37eece9",
       "entries": 15
+    },
+    {
+      "path": "2026/2026-12-26.md",
+      "sha256": "588f5389d949b4ee9c78f4e0d8796f27a2976efe89efb545530226ab6e95e340",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -32419,6 +32424,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-25",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-26.md#paper-1-short-version-for-outside-readers-thai-draft-7-english-draft-5",
+      "source": "2026/2026-12-26.md",
+      "anchor": "paper-1-short-version-for-outside-readers-thai-draft-7-english-draft-5",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "Paper 1: short version for outside readers; Thai draft 7, English draft 5",
+      "entry_sha256": "e977627617d7cb48fba89e39ca09d89ae6ccf03cbd9ae71f99be18898892ac31",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-26",
       "legacy_root_path": false
     },
     {
