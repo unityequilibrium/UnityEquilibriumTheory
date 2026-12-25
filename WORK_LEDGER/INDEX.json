@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 118,
-    "entries": 1584,
+    "entries": 1585,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1325,
+      "research": 1326,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -605,8 +605,8 @@
     },
     {
       "path": "2026/2026-12-25.md",
-      "sha256": "7fb4edc368fc52d348f07b762f8571383aed3e33be35462d9d8370e764c63fe3",
-      "entries": 7
+      "sha256": "dd53fb395e05366e055552feea224be83eae3e903265f15c9da3eb2f74db6e00",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -32246,9 +32246,29 @@
       "source": "2026/2026-12-25.md",
       "anchor": "uet_theorymd-draft-22-seeing-is-not-only-through-burning",
       "start_line": 63,
-      "end_line": 71,
+      "end_line": 72,
       "title": "UET_THEORY.md draft 22: seeing is not only through burning",
-      "entry_sha256": "8857aed5161edee6fe9e2582cba9c616dafccfe61c301820d539ce360c8e1a89",
+      "entry_sha256": "b8b0636b64911bf62c30fc15f1734cb17ce328fb6b180b5b389333565a97cb7b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-25",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-25.md#sm1-how-big-one-thing-must-be-for-the-premises-of-paper-1-to-hold-for-it-alone",
+      "source": "2026/2026-12-25.md",
+      "anchor": "sm1-how-big-one-thing-must-be-for-the-premises-of-paper-1-to-hold-for-it-alone",
+      "start_line": 73,
+      "end_line": 81,
+      "title": "SM1: how big one thing must be for the premises of paper 1 to hold for it alone",
+      "entry_sha256": "1df33bdaa131630c77fa83cf240c70f868131d8b0717f67b5f866b07935d4161",
       "stream": "research",
       "areas": [
         "research-core"

@@ -2058,3 +2058,9 @@ commit: d07d30813 (code) + this commit (records)
 ## 2026-12-25 UET_THEORY.md draft 22: seeing is not only through burning
 - The author allowed the change in chat ("แก้เลย"). Claude Opus 5.6. Two sentences: the one-paragraph summary and the opening of section 4, which made the same claim.
 - Equations, results and evidence levels unchanged; the reason is C_WHEN_PREMISES_HOLD.
+
+## 2026-12-25 SM1: how big one thing must be for the premises to hold for it alone
+- The author asked to go on with the open questions; the AI chose very small systems. New: uet_small_systems.py, C_ONE_SMALL_THING at L1. Claude Opus 5.6.
+- Spread of life squared is at least 2 N kT/F0; the number of packets counts too (the guess that F0/kT decides alone was half right); enough on average can still end; sharing makes a group surer than its members.
+- Stops at: inertia (pendulum clock), an outside rhythm, things that adjust to their store. Known pieces, credited; no evidence for UET over the field.
+- Both drafts: assumption 12, one line in Section 9, seven references. Not yet read by the author. UET_THEORY.md not touched.

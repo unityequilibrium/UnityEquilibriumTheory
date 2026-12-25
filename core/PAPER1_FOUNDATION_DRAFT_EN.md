@@ -2,7 +2,7 @@
 
 > **English draft 3 of the first paper (2026-12-24).** Author: Jirawat Chitkhanti. Written, derived and coded by Claude Opus 5.6 from six statements that the author confirmed on 2026-12-21 and, in the form of Section 2, on 2026-12-23.
 > It follows [draft 5 in Thai](PAPER1_FOUNDATION_DRAFT_TH.md), which is the version the author checks. Where the two differ, the Thai draft holds.
-> **Not submitted anywhere.** The author has confirmed the six premises and, from an explanation in plain words, results R1–R8 (2026-12-23); R9 and the rest of the text, including the new part of Section 8 on limited paths, are not yet confirmed. The author confirmed R10 on 2026-12-24. The new wording of A3 was pointed out to the author in the same exchange and has not been answered separately. A2 was reworded on 2026-12-25 after further research, at the author's instruction to research first and then update: it now says which things it is about and why they must burn, with four conditions, and R2 has the Sun as an example. This wording is by the AI and the author has not read it yet; the equation and R1–R10 are unchanged. On the same day the other premises were examined in the same way: A6 now covers only counts of systems seen by what they give off themselves (it had said that systems are seen only in this way, which is wrong), and Section 6 states five more assumptions. The author has not read these changes either. **[AI]** marks interpretations that the author may correct.
+> **Not submitted anywhere.** The author has confirmed the six premises and, from an explanation in plain words, results R1–R8 (2026-12-23); R9 and the rest of the text, including the new part of Section 8 on limited paths, are not yet confirmed. The author confirmed R10 on 2026-12-24. The new wording of A3 was pointed out to the author in the same exchange and has not been answered separately. A2 was reworded on 2026-12-25 after further research, at the author's instruction to research first and then update: it now says which things it is about and why they must burn, with four conditions, and R2 has the Sun as an example. This wording is by the AI and the author has not read it yet; the equation and R1–R10 are unchanged. On the same day the other premises were examined in the same way: A6 now covers only counts of systems seen by what they give off themselves (it had said that systems are seen only in this way, which is wrong), and Section 6 states five more assumptions. The author has not read these changes either. A twelfth assumption, on very small things, was added later the same day in the same way (Section 6, item 12, and one line in Section 9). **[AI]** marks interpretations that the author may correct.
 
 ## Abstract
 
@@ -214,7 +214,7 @@ Drop one premise at a time while the other five still hold in the same case. Sin
 
 ## 6. Assumptions that had gone unstated
 
-While checking the argument for this paper we found eleven assumptions that had to be said aloud.
+While checking the argument for this paper we found twelve assumptions that had to be said aloud.
 
 1. **A least level of energy.** If a system burns less and less as its energy falls (`P = k·F`), the energy never runs out. "One round" holds only when energy is counted from the least level needed to keep the form. Counted from zero, the life is `ln(F₀/F_min)/k` and the system uses `1 − F_min/F₀` of a round.
 2. **Averages are not enough** (R4). Criteria written with averages apply to large steady groups, not to every single system.
@@ -227,6 +227,13 @@ While checking the argument for this paper we found eleven assumptions that had 
 9. **F is what can be drawn in time** (A3). A system can end with energy left if the part that needs it is not supplied fast enough from the system's own reserve. This is the shortage of R5 inside a single system. The upper limits on life in R2 and R5 still hold, but statements that something still stands (R4, R6) need the F that can be drawn in time.
 10. **p depends on the state** (A2). For things that can lie dormant the smallest p must be used (R2).
 11. **The surroundings must not store energy and give it back** (A2). If part of them does, the energy of the part we look at can rise for a while although the supply is cut (Strasberg and Esposito [26]). That part must be counted in; the sum only falls.
+12. **A single thing must not be too small** (A1 to A3). The warmth of the surroundings shakes everything with energies of size kT, where k is the Boltzmann constant. In a very small thing usable energy can therefore rise by itself now and then. The rules hold on average, but for a single thing luck must be allowed for. Let N be the number of rounds in R7.
+    - *Life.* If the supply does not adjust to what is left, single lives spread around their mean by at least `√(2·N·kT/F₀)` of that mean (for long lives). With an energy of 10 kT the spread is at least 45%, with 20,000 kT 1%. More rounds on the same store make the end harder to tell, because luck adds up while the store does not grow.
+    - *Packets.* Much energy is not enough; it must also be burnt in many small packets. A uranium-238 nucleus holds some 10⁸ kT but gives it off in one packet in its first step, so its time to decay is spread by a full 100%.
+    - *Enough on average.* A system that receives a share m more than it burns may still end some day, with a chance of at least about `e^(−m·F₀/kT)`. If it receives exactly enough (m = 0) it ends for certain. Systems that adjust their burn or intake to what is left are outside this statement.
+    - *Gain from nothing.* The chance that the energy ever stands x above its start with nothing coming in is at most `e^(−x/kT)`. A water drop of radius 1 µm rises by 1 µm on its own with a chance of about 5 in 100,000; at a radius of 10 µm this is about `e^(−9,900)`. For anything we can see with the eye the matter can be ignored.
+
+    The first two points and the least chance in the third are proved for things without inertia that are driven steadily; a pendulum clock can do better (Pietzonka [31]). These are least uncertainties, and real things are usually far less certain for other reasons. If k small things can share their energy, the spread of their common life is smaller by `√k`, so a group can be certain where its members are not ([code](03_lanes/persistence/uet_small_systems.py)).
 
 **A4 and A5 have a common root but are not the same premise.** Energy cannot travel faster than light, so every path has a limit: energy density × speed of light × area. But a slow path may be wide enough for everyone, and in the example of Section 4 a path without delay can still be too narrow. Real limits are usually far lower and must be measured ([code for items 5 and 7–11](03_lanes/persistence/uet_premise_limits.py)).
 
@@ -247,6 +254,7 @@ Every premise and most of the results have been stated before in their own field
 | Separating levels by time scale (R3) | Simon and Ando [15] |
 | Systems on a single store that are loud are seen first (R8) | Kipping [6] |
 | The same heat used again, and the limit on it (R10) | Hewitt, McKenzie and Weiss, for convection [17] |
+| Least uncertainty of burn and of time in very small things (Section 6, item 12) | Barato and Seifert [27]; Gingrich et al. [28, 29]; Neri [30]; seen in experiment by Wang et al. [33]; Brittain, Jones and Ouldridge [32] ask how large a store a molecular machine needs against bad luck |
 | Traces and information (R7) | Esposito and Van den Broeck [5]; Rovelli [16] |
 
 The idea of structures that exist because energy flows through them is usually credited to Prigogine. We could not open his original texts, so we give the credit without attributing any particular statement to him.
@@ -284,6 +292,7 @@ Pass and fail criteria were fixed before every run. In most cases, however, we h
 
 - a system whose p has been measured (cut the supply and see how fast the energy of its form falls) lasted longer than `F₀/p` with nothing coming in. Then A1 or A2 is wrong.
   A1 rests on energy conservation and the second law, so an unseen supply or an error of measurement must be looked for first. This part is hard to refute. What is more at risk is R5, R8 and the question of how useful these rules are for real systems.
+  A very small system can outlast `F₀/p` by luck, so there the mean over many must be used (Section 6, item 12).
 - stored energy, paths and burn were all measured, and every member of a group in deficit still stood after `t_A`. Then R5 does not apply to that system.
 - in a population seen by its own light, with birth rates known and brightness corrected for, the numbers did not follow the lifetimes. Then R8 is wrong.
 - a group were found whose sum of (energy burnt ÷ own temperature) exceeds the limit in R10 with no other supply. Then R10 is wrong. Like A1, it rests on the second law and is hard to refute.
@@ -294,7 +303,7 @@ An AI (Claude Opus 5.5 and 5.6) wrote the derivations, the code and the tests, s
 
 1. **By hand.** The results in Section 3 use only the four operations of arithmetic and inequalities. Every line of the table in Section 4 can be done with a calculator.
 2. **By counterexample.** Find a system for which A1–A6 hold and one of the results does not. One is enough.
-3. **With your own code.** Write A1 again from scratch, reproduce the numbers in Section 4, and only then compare with ours ([code](03_lanes/persistence/uet_foundation.py), [tests](05_tests/physics/test_foundation.py); for R10: [code](03_lanes/persistence/uet_passed_on.py), [tests](05_tests/physics/test_passed_on.py); for A2: [code](03_lanes/persistence/uet_least_burn.py), [tests](05_tests/physics/test_least_burn.py); for Section 6: [code](03_lanes/persistence/uet_premise_limits.py), [tests](05_tests/physics/test_premise_limits.py)).
+3. **With your own code.** Write A1 again from scratch, reproduce the numbers in Section 4, and only then compare with ours ([code](03_lanes/persistence/uet_foundation.py), [tests](05_tests/physics/test_foundation.py); for R10: [code](03_lanes/persistence/uet_passed_on.py), [tests](05_tests/physics/test_passed_on.py); for A2: [code](03_lanes/persistence/uet_least_burn.py), [tests](05_tests/physics/test_least_burn.py); for Section 6: [code](03_lanes/persistence/uet_premise_limits.py), [tests](05_tests/physics/test_premise_limits.py); for very small things: [code](03_lanes/persistence/uet_small_systems.py), [tests](05_tests/physics/test_small_systems.py)).
 
 **Who did what.** The six statements, the ideas of R9 and R10 and the meanings of the terms are the author's. Arranging them as premises, the derivations, the code and the search of earlier work were done by the AI; the author chose among and corrected the meanings.
 
@@ -329,3 +338,10 @@ How far we read each source is stated, so that a reader can judge how much weigh
 24. P. B. Price, T. Sowers, Temperature dependence of metabolic rates for microbial growth, maintenance, and survival, *PNAS* (2004). [doi](https://doi.org/10.1073/pnas.0400522101). P (abstract and the part on methods)
 25. J. Curry, N. Harris, N. White, Thermal energy harvesting from slow variations in environmental temperatures, *Micromachines* 14, 1202 (2023). [doi](https://doi.org/10.3390/mi14061202). Abstract only.
 26. P. Strasberg, M. Esposito, Non-Markovianity and negative entropy production rates, *Phys. Rev. E* 99, 012120 (2019). [doi](https://doi.org/10.1103/PhysRevE.99.012120). Abstract only.
+27. A. C. Barato, U. Seifert, Thermodynamic uncertainty relation for biomolecular processes, *Phys. Rev. Lett.* (2015). [arXiv:1502.05944](https://arxiv.org/abs/1502.05944). Abstract only.
+28. T. R. Gingrich, J. M. Horowitz, N. Perunov, J. L. England, Dissipation bounds all steady-state current fluctuations, *Phys. Rev. Lett.* (2016). [arXiv:1512.02212](https://arxiv.org/abs/1512.02212). P
+29. T. R. Gingrich, J. M. Horowitz, Fundamental bounds on first passage time fluctuations for currents, *Phys. Rev. Lett.* 119, 170601 (2017). [doi](https://doi.org/10.1103/PhysRevLett.119.170601). Abstract only; a form for any starting state is in A. Pal, S. Reuveni, S. Rahav (2021), [arXiv:2103.16578](https://arxiv.org/abs/2103.16578). P
+30. I. Neri, Universal tradeoff relation between speed, uncertainty, and dissipation in nonequilibrium stationary states, *SciPost Phys.* 12, 139 (2022). [arXiv:2103.15007](https://arxiv.org/abs/2103.15007). P
+31. P. Pietzonka, Classical pendulum clocks break the thermodynamic uncertainty relation, *Phys. Rev. Lett.* 128, 130606 (2022). [arXiv:2110.02213](https://arxiv.org/abs/2110.02213). P
+32. R. A. Brittain, N. S. Jones, T. E. Ouldridge, Biochemical Szilard engines for memory-limited inference (2018). [arXiv:1812.08401](https://arxiv.org/abs/1812.08401). P
+33. G. M. Wang, E. M. Sevick, E. Mittag, D. J. Searles, D. J. Evans, Experimental demonstration of violations of the second law of thermodynamics for small systems and short time scales, *Phys. Rev. Lett.* 89, 050601 (2002). [doi](https://doi.org/10.1103/PhysRevLett.89.050601). Abstract only.

@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_SM1_SMALL_SYSTEMS",
+  "claim_id": "C_ONE_SMALL_THING",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "variance of what is burnt against twice its mean, 40 random networks of 3 to 5 states",
+      "value": "never below; reached near rest within 0.2 percent",
+      "uncertainty": null,
+      "unit": "kT"
+    },
+    {
+      "name": "mean life of a store of packets against F0/p, 25 random cases",
+      "value": "agree within 1e-8",
+      "uncertainty": null,
+      "unit": "relative"
+    },
+    {
+      "name": "least spread of life for a store of 10 kT and of 20000 kT, one round",
+      "value": "0.447 and 0.010",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "spread of life at 2 and 5 rounds, 6000 simulated lives each, against N (kT/F0) A coth(A/2)",
+      "value": "squares agree within 12 percent",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "chance to end some day when fed 10 percent more than burnt, 10 and 100 packets of 20 kT",
+      "value": "0.39 and 7e-5",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "16 of 16",
+      "uncertainty": "unchanged copy passes; one was missed at first and a test was tightened",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_small_systems.py",
+    "commit": "09dc60b1f"
+  },
+  "artifacts": [],
+  "date": "2026-12-25",
+  "note": "Wave SM1. Derivation and tests by Claude Opus 5.6; the AI chose this question from the open ones. Toy models, no external comparison. The uncertainty relations, the martingale property and ruin theory are the field's; the bound for all z is Gingrich and others 2016. The spread for N rounds holds for long lives and a supply that is smooth or fluctuates independently of the store. Steady driving, no inertia, one temperature. Not UET-distinct."
+}
