@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_PL1_PREMISE_LIMITS",
+  "claim_id": "C_WHEN_PREMISES_HOLD",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "usable energy of a leaking body with a swinging dump against leak burn plus the dump term, 20 random cases",
+      "value": "agree within 1e-6",
+      "uncertainty": null,
+      "unit": "relative"
+    },
+    {
+      "name": "usable energy of 1 kg of water at 30 C when the air falls to 20 C",
+      "value": "690 to 720",
+      "uncertainty": null,
+      "unit": "J"
+    },
+    {
+      "name": "account of two members and a road, 20 random cases",
+      "value": "closes only with the road counted",
+      "uncertainty": null,
+      "unit": "store"
+    },
+    {
+      "name": "end of a body fed from its own reserve against a run, up to 30 random cases",
+      "value": "agree within 0.3 percent",
+      "uncertainty": null,
+      "unit": "time"
+    },
+    {
+      "name": "seen against present shares, 50 random mixes",
+      "value": "equal for equal weights, unequal otherwise",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "17 of 17",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_premise_limits.py",
+    "commit": "9da24b67d"
+  },
+  "artifacts": [],
+  "date": "2026-12-25",
+  "note": "Wave PL1. Derivation and tests by Claude Opus 5.6. Toy models with random numbers, no external comparison. That microbes in ice burn about a million times less than growing ones, and that microlensing does not depend on the light of the lens, are taken from the literature. Not UET-distinct."
+}

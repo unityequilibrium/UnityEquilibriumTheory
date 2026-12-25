@@ -2048,3 +2048,9 @@ commit: d07d30813 (code) + this commit (records)
 - P >= p holds for parts at different temperatures and one dump; it follows from the second law, so the premise proper is p > 0. The six stay independent; an earlier remark that they did under the conditional wording was wrong.
 - Stops at: a support that closes a leak, a ball at rest on a hilltop, surroundings at two temperatures, an unnamed form.
 - Drafts (Thai, English): A2, four conditions, the Sun in R2, credit to Wong and others, Horowitz and England, Kelvin. The author has not read this wording. UET_THEORY.md not touched.
+
+## 2026-12-25 PL1: when each premise of paper 1 holds, and what breaks it
+- The author asked for the remaining items; the AI read this as the other premises. New: uet_premise_limits.py, C_WHEN_PREMISES_HOLD at L1, NOTE_WHEN_EACH_PREMISE_HOLDS_2026-12-25.md. Claude Opus 5.6.
+- Premise 6 was too wide: things are also seen by the light of others and by their pull. It is now a choice of how things are counted.
+- New conditions: a dump that cools gives usable energy; energy on the road is a member; the end can come with energy left (a jam inside one body); dormant p; surroundings that give back. The six stay independent.
+- Both drafts updated, not yet read by the author. UET_THEORY.md keeps the old wording of premise 6 in its summary.

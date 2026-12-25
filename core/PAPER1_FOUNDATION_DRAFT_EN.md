@@ -2,7 +2,7 @@
 
 > **English draft 3 of the first paper (2026-12-24).** Author: Jirawat Chitkhanti. Written, derived and coded by Claude Opus 5.6 from six statements that the author confirmed on 2026-12-21 and, in the form of Section 2, on 2026-12-23.
 > It follows [draft 5 in Thai](PAPER1_FOUNDATION_DRAFT_TH.md), which is the version the author checks. Where the two differ, the Thai draft holds.
-> **Not submitted anywhere.** The author has confirmed the six premises and, from an explanation in plain words, results R1–R8 (2026-12-23); R9 and the rest of the text, including the new part of Section 8 on limited paths, are not yet confirmed. The author confirmed R10 on 2026-12-24. The new wording of A3 was pointed out to the author in the same exchange and has not been answered separately. A2 was reworded on 2026-12-25 after further research, at the author's instruction to research first and then update: it now says which things it is about and why they must burn, with four conditions, and R2 has the Sun as an example. This wording is by the AI and the author has not read it yet; the equation and R1–R10 are unchanged. **[AI]** marks interpretations that the author may correct.
+> **Not submitted anywhere.** The author has confirmed the six premises and, from an explanation in plain words, results R1–R8 (2026-12-23); R9 and the rest of the text, including the new part of Section 8 on limited paths, are not yet confirmed. The author confirmed R10 on 2026-12-24. The new wording of A3 was pointed out to the author in the same exchange and has not been answered separately. A2 was reworded on 2026-12-25 after further research, at the author's instruction to research first and then update: it now says which things it is about and why they must burn, with four conditions, and R2 has the Sun as an example. This wording is by the AI and the author has not read it yet; the equation and R1–R10 are unchanged. On the same day the other premises were examined in the same way: A6 now covers only counts of systems seen by what they give off themselves (it had said that systems are seen only in this way, which is wrong), and Section 6 states five more assumptions. The author has not read these changes either. **[AI]** marks interpretations that the author may correct.
 
 ## Abstract
 
@@ -29,7 +29,7 @@ We offer a list of premises that can be counted, the job each one does, and the 
 | **A3 End** | A system ends when it reaches the least level or is destroyed from outside. **That system** ends; the energy does not. | `F = 0`, or a hit | Definition |
 | **A4 Paths** | A path between systems carries a limited flow. | `0 ≤ J ≤ K` | Every real path has a limit |
 | **A5 News** | What is known about another system is always old. | age of the news `a > 0` | Finite signal speed |
-| **A6 Trace** | Burning leaves a change outside, and a system is seen only through what its burning gives off. | entropy `P/T` per unit time; weight in what is seen `(εP)^κ`, `κ > 0` | Second law and the nature of observation |
+| **A6 Trace** | Burning leaves a change outside, and in the counts we speak of a system is seen by what its own burning gives off. | entropy `P/T` per unit time; weight in what is seen `(εP)^κ`, `κ > 0` | Second law, and a choice of how things are counted |
 
 S is the energy a system takes from a source by itself. If the supply R arrives as heat, `S = (1 − Tc/Th)·c·R`, where Th is the source temperature, Tc the temperature at which waste is dumped, and c the uptake per unit of supply. The loss l is energy taken by outside events that do not destroy the system. ε is the share of the burn that is given off visibly, and κ says how strongly visibility grows with it.
 
@@ -41,7 +41,7 @@ S is the energy a system takes from a source by itself. If the supply R arrives 
   - *Losing all the time:* a candle flame, a whirlpool and a living thing keep their form because energy flows through them and makes up for the loss.
 
   A2 is about the last kind. Motion does not decide the matter: a stone keeps its form without burning although it moves with the Earth all the time, and a planet stays in orbit because that is the path it follows without resisting. A time span must also be named (R3), because most barriers do not hold for ever. When the supply is cut and such a system ends, the energy does not end with it (R10). Things that need no burn are not left out of the account either, because they can be supply for other systems: a dead tree becomes coal that those who come later burn. The division into things that persist statically and things that must dissipate is due to Wong et al. [12]; Landauer [2] had drawn a similar line between kinds of memory device.
-- **A6 has two halves.** The first, that burning leaves a change outside, already follows from the meaning of P and adds no assumption. The second, that systems are seen only through their burning, is the independent part. A full count that does not depend on burning (`κ = 0`) is therefore a case where A6 fails, and we use it only for comparison.
+- **A6 has two halves.** The first, that burning leaves a change outside, already follows from the meaning of P and adds no assumption. The second is the independent part. It chooses a way of counting and is not a law about all seeing: the Moon and animals are seen by sunlight, and planets that give off no light have been found by their pull, which does not depend on brightness at all (Mróz et al. [23]). Counts that do not depend on burning (`κ = 0`) therefore exist, and they are cases where A6 fails (see R8).
 
 **The least burn p can be measured.** Cut the supply and see how fast the usable energy of the form begins to fall:
 
@@ -82,6 +82,7 @@ Here p is its smallest value over the span in which the form counts as the same.
 
 - Without supply (G = 0) it lasts no longer than `F₀/p`.
 - Seeing something older than `F₀/p` means that some **process** has supplied it up to then. It does not mean that the system managed itself well, and it does not say that the process will continue.
+- If a system can lie dormant, p must be taken in that state and not while it is active. At the same temperature, microbes locked in ice burn about a million times less than when they grow, and no temperature was found at which they stop (Price and Sowers [24]). They can therefore last much longer without supply, but they do not escape A2.
 - **A real case: the Sun.** Without another source, the energy of its own contraction would feed its light for some 10–30 million years, but it is about 4,600 million years old, so something has been feeding it. Kelvin reasoned in this way in 1862 and allowed for sources not yet known, but chose to believe that the Sun was young; the source was found later (Kragh [20]). This illustrates the reasoning and is not new evidence. The estimate is made relative to the Sun's own surface, so its light counts as no longer usable for the Sun, while it is still usable for the colder Earth (R10).
 
 ### R3. "Open" and "closed" need a time span
@@ -96,7 +97,7 @@ the system may be treated as closed   while  t ≤ d·F/g ,   and must be treate
 The same system can thus be closed over a day and open over a million years without contradiction. With R2, no system of the kind we speak of can be fully closed for longer than F₀/p and still stand.
 
 ### R4. Enough on average is not enough
-As long as it is not destroyed from outside, a system lasts to time t **if and only if** its initial energy exceeds the largest running deficit on the way (burnt and lost so far, minus received so far). "Average intake ≥ average burn + average loss" is therefore necessary for lasting indefinitely, but not sufficient. Stored energy carries a system across the gaps in supply.
+As long as it is not destroyed from outside, a system lasts to time t **if and only if** its initial energy exceeds the largest running deficit on the way (burnt and lost so far, minus received so far). "Average intake ≥ average burn + average loss" is therefore necessary for lasting indefinitely, but not sufficient. Stored energy carries a system across the gaps in supply. Only energy that can be drawn in time counts here (Section 6).
 
 ### R5. Enough in total, yet some parts run out
 Apply R1 to any group A. Energy enters across its edge at no more than the total capacity K_A of the paths leading in (A4). If `P_A > S_A + K_A`, with these values constant, at least one member of A must run out within
@@ -135,6 +136,8 @@ Compare kinds of system that arise equally often. The number present is the birt
 - For comparison, a full count that does not depend on burning (κ = 0, A6 not satisfied) leans toward the long-lived, as the true numbers do.
 
 Systems with a continuing supply differ. If burning does not wear them out, brightness says nothing about their lifetime.
+
+**If things are seen in another way**, the weight is a different one. Things lit by the light of others are seen according to the area they turn to it, and things found by their pull according to their mass; their burn plays no part in either. What holds for every way of seeing is this: the seen shares equal the present shares in every case only if all kinds have the same weight, and if the weights are known the present shares can be recovered. The lean toward the short-lived belongs to things seen by their burning.
 
 ### R9. Balance hides what sustains it, until it is lost
 The idea is the author's (2026-12-23): we do not notice what is in balance, as with breathing, and become aware of it only when something goes wrong. The equation is by AI.
@@ -211,14 +214,21 @@ Drop one premise at a time while the other five still hold in the same case. Sin
 
 ## 6. Assumptions that had gone unstated
 
-While checking the argument for this paper we found six assumptions that had to be said aloud.
+While checking the argument for this paper we found eleven assumptions that had to be said aloud.
 
 1. **A least level of energy.** If a system burns less and less as its energy falls (`P = k·F`), the energy never runs out. "One round" holds only when energy is counted from the least level needed to keep the form. Counted from zero, the life is `ln(F₀/F_min)/k` and the system uses `1 − F_min/F₀` of a round.
 2. **Averages are not enough** (R4). Criteria written with averages apply to large steady groups, not to every single system.
 3. **Usable energies add only under conditions.** All parts must dump waste at the same temperature, and there is a further amount held in the correlation between two parts (T × mutual information) that belongs to neither.
 4. **The whole universe has no larger system to supply it.** These rules speak of parts of the universe, not of the whole. Gravity can also build structure in a closed system, because a self-gravitating system gets hotter as it loses energy (Lynden-Bell [7]). Such structure needs no supply to arise. If it is hot and shines, however, it can keep its size only while something feeds it, as with the Sun (R2).
-5. **Visibility must depend on burning** (`κ > 0`). If quiet things could be counted in full, the difference between seen often and numerous would not arise.
+5. **A6 covers one way of counting** (`κ > 0`), in which systems are seen by what they give off themselves. Other ways exist and give other weights (R8).
 6. **Whose end it is.** Earlier drafts said in A3 only that a system "is gone", which can be read as if its energy were gone too. The system ends; the energy is elsewhere (R10).
+7. **The place where waste is dumped can change temperature** (A1). When the surroundings get colder, a thing warmer than they are gains usable energy with nothing coming in. One kilogram of water as warm as the day, 30 °C, can do no work; when the night air is at 20 °C it can do up to about 700 joules. Devices that live on this exist (Curry, Harris and White [25]). It must be counted as intake S, or A1 is wrong: `dF/dt` has the further term `−(entropy above that at the dump temperature) × dTc/dt`.
+8. **Energy on its way must be counted** (A1 with A5). What has been sent and has not arrived is with nobody. The flows in R1 cancel exactly when the path is counted as one more member. A path that loses part of its load is a member that burns.
+9. **F is what can be drawn in time** (A3). A system can end with energy left if the part that needs it is not supplied fast enough from the system's own reserve. This is the shortage of R5 inside a single system. The upper limits on life in R2 and R5 still hold, but statements that something still stands (R4, R6) need the F that can be drawn in time.
+10. **p depends on the state** (A2). For things that can lie dormant the smallest p must be used (R2).
+11. **The surroundings must not store energy and give it back** (A2). If part of them does, the energy of the part we look at can rise for a while although the supply is cut (Strasberg and Esposito [26]). That part must be counted in; the sum only falls.
+
+**A4 and A5 have a common root but are not the same premise.** Energy cannot travel faster than light, so every path has a limit: energy density × speed of light × area. But a slow path may be wide enough for everyone, and in the example of Section 4 a path without delay can still be too narrow. Real limits are usually far lower and must be measured ([code for items 5 and 7–11](03_lanes/persistence/uet_premise_limits.py)).
 
 ## 7. Earlier work
 
@@ -284,7 +294,7 @@ An AI (Claude Opus 5.5 and 5.6) wrote the derivations, the code and the tests, s
 
 1. **By hand.** The results in Section 3 use only the four operations of arithmetic and inequalities. Every line of the table in Section 4 can be done with a calculator.
 2. **By counterexample.** Find a system for which A1–A6 hold and one of the results does not. One is enough.
-3. **With your own code.** Write A1 again from scratch, reproduce the numbers in Section 4, and only then compare with ours ([code](03_lanes/persistence/uet_foundation.py), [tests](05_tests/physics/test_foundation.py); for R10: [code](03_lanes/persistence/uet_passed_on.py), [tests](05_tests/physics/test_passed_on.py); for A2: [code](03_lanes/persistence/uet_least_burn.py), [tests](05_tests/physics/test_least_burn.py)).
+3. **With your own code.** Write A1 again from scratch, reproduce the numbers in Section 4, and only then compare with ours ([code](03_lanes/persistence/uet_foundation.py), [tests](05_tests/physics/test_foundation.py); for R10: [code](03_lanes/persistence/uet_passed_on.py), [tests](05_tests/physics/test_passed_on.py); for A2: [code](03_lanes/persistence/uet_least_burn.py), [tests](05_tests/physics/test_least_burn.py); for Section 6: [code](03_lanes/persistence/uet_premise_limits.py), [tests](05_tests/physics/test_premise_limits.py)).
 
 **Who did what.** The six statements, the ideas of R9 and R10 and the meanings of the terms are the author's. Arranging them as premises, the derivations, the code and the search of earlier work were done by the AI; the author chose among and corrected the meanings.
 
@@ -315,3 +325,7 @@ How far we read each source is stated, so that a reader can judge how much weigh
 20. H. Kragh, The source of solar energy, ca. 1840–1910: from meteoric hypothesis to radioactive speculations (2016). [arXiv:1609.02834](https://arxiv.org/abs/1609.02834). P; W. Thomson (Kelvin), On the age of the Sun's heat (1862), is known through it.
 21. H. Ge, H. Qian, The physical origins of entropy production, free energy dissipation and their mathematical representations, *Phys. Rev. E* 81, 051133 (2010). [arXiv:0911.3984](https://arxiv.org/abs/0911.3984). Abstract only.
 22. F. Avanzini, T. Aslyamov, É. Fodor, M. Esposito, Nonequilibrium thermodynamics of non-ideal reaction-diffusion systems: implications for active self-organization (2024). [doi](https://doi.org/10.1063/5.0231520). Abstract only.
+23. P. Mróz et al., No large population of unbound or wide-orbit Jupiter-mass planets, *Nature* (2017). [doi](https://doi.org/10.1038/nature23276). Abstract only.
+24. P. B. Price, T. Sowers, Temperature dependence of metabolic rates for microbial growth, maintenance, and survival, *PNAS* (2004). [doi](https://doi.org/10.1073/pnas.0400522101). P (abstract and the part on methods)
+25. J. Curry, N. Harris, N. White, Thermal energy harvesting from slow variations in environmental temperatures, *Micromachines* 14, 1202 (2023). [doi](https://doi.org/10.3390/mi14061202). Abstract only.
+26. P. Strasberg, M. Esposito, Non-Markovianity and negative entropy production rates, *Phys. Rev. E* 99, 012120 (2019). [doi](https://doi.org/10.1103/PhysRevE.99.012120). Abstract only.

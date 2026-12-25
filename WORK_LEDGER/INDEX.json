@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 118,
-    "entries": 1582,
+    "entries": 1583,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1323,
+      "research": 1324,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -605,8 +605,8 @@
     },
     {
       "path": "2026/2026-12-25.md",
-      "sha256": "52fbd28ddb44a85faf6428d2e2e967b5e70d168528a51cf5d8afc76fb880a4ef",
-      "entries": 5
+      "sha256": "f1c16f37be55ee0f3a86f07a67a2cf03f37d0f7d5469b90fa92f66c99b6218c1",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -32206,9 +32206,29 @@
       "source": "2026/2026-12-25.md",
       "anchor": "lb1-the-least-burn-of-things-with-several-temperatures-paper-1-updated",
       "start_line": 43,
-      "end_line": 51,
+      "end_line": 52,
       "title": "LB1: the least burn of things with several temperatures; paper 1 updated",
-      "entry_sha256": "aeaed58fb91d711112715594018ede1ee30d8135625953abe8617a1ccb9c22c4",
+      "entry_sha256": "0d3666f9150491eb357f10c6871a5b68f93db4f8ee48c342533ffd23795f9986",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-25",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-25.md#pl1-when-each-premise-of-paper-1-holds-and-what-breaks-it",
+      "source": "2026/2026-12-25.md",
+      "anchor": "pl1-when-each-premise-of-paper-1-holds-and-what-breaks-it",
+      "start_line": 53,
+      "end_line": 61,
+      "title": "PL1: when each premise of paper 1 holds, and what breaks it",
+      "entry_sha256": "76a5c5bc1de64945abc50b0155fa844fd4ac5228a0af66df6cb2427a1487f495",
       "stream": "research",
       "areas": [
         "research-core"
