@@ -1,12 +1,12 @@
 # Why some things last, and what seeing them tells us: one set of rules for systems that must burn energy to persist
 
-> **English draft 4 of the first paper (2026-12-25).** Author: Jirawat Chitkhanti. Written, derived and coded by Claude Opus 5.6 from six statements that the author confirmed on 2026-12-21. It follows [draft 6 in Thai](PAPER1_FOUNDATION_DRAFT_TH.md), which is the version the author checks. Where the two differ, the Thai draft holds. **Not submitted anywhere.**
+> **English draft 5 of the first paper (2026-12-26).** Author: Jirawat Chitkhanti. Written, derived and coded by Claude Opus 5.6 from six statements that the author confirmed on 2026-12-21. It follows [draft 7 in Thai](PAPER1_FOUNDATION_DRAFT_TH.md), which is the version the author checks. Where the two differ, the Thai draft holds. **Not submitted anywhere.**
 >
-> **Confirmed by the author**, in chat and from explanations in plain words, not from a reading of every line: the six premises and R1–R8 (2026-12-23); R10 (2026-12-24); the first explanation of why A2 must hold, and assumptions 5–15 of Section 6 (2026-12-25).
+> **Confirmed by the author**, in chat and from explanations in plain words, not from a reading of every line: the six premises and R1–R8 (2026-12-23); R10 (2026-12-24); the first explanation of why A2 must hold, and assumptions 5–15 of Section 6 (2026-12-25); the four conditions of A2, the Sun in R2, the microbes in R8, R9, Section 8 and the corrections of draft 4 (2026-12-26).
 >
-> **Not yet confirmed:** the four conditions of A2 and the Sun in R2, the marine microbes in R8, R9, Section 8, and the corrections of this draft.
+> **No physicist has read it yet.** A [short version for critical readers](PAPER1_FOR_READERS_EN.md) lists the places where we would look for an error first.
 >
-> **Changed from draft 3:** the whole text was read in one pass and places that disagreed were corrected. The example in R10 had treated sunlight as heat; light gives slightly less. The burn is now said to use the temperature at which waste is dumped. Assumption 15 had said that a hot thing alone can do no work, which holds only if it cannot expand. R1 and R2 point to the assumptions they need. References are numbered in order of appearance. The premises, equations and R1–R10 are unchanged. **[AI]** marks interpretations that the author may correct.
+> **Changed from draft 4:** R8 now says that m = 1 for a single store holds only if the stores are of equal size across kinds, which had been assumed without being said. Nothing else in the argument changed; earlier changes are in the [update log](UPDATE_LOG.md). **[AI]** marks interpretations that the author may correct.
 
 ## Abstract
 
@@ -135,7 +135,7 @@ With no supply and no losses to outside events, a system that runs out has used 
 ### R8. Seen often, numerous, and long-lived are different things
 Compare kinds of system that arise equally often. The number present is the birth rate times the lifetime. The number seen carries the extra weight `(εP)^κ` (A6). If burn falls with lifetime as `P ∝ lifetime^(−m)` across kinds, with equal ε, the number seen goes as `lifetime^(1 − κm)`. What is seen leans toward the short-lived if and only if `m > 1/κ`.
 
-- For light in space κ = 3/2. Systems that spend a single store have m = 1, so what is seen leans toward the short-lived, in agreement with Kipping [12].
+- For light in space κ = 3/2. Systems that spend a single store, of the same size in every kind, have m = 1, so what is seen leans toward the short-lived, in agreement with Kipping [12].
 - For remains in proportion to the energy burnt κ = 1 (from R7). With m = 1 there is no lean either way.
 - For comparison, a full count that does not depend on burning (κ = 0, A6 not satisfied) leans toward the long-lived, as the true numbers do.
 
