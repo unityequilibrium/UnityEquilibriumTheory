@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 118,
-    "entries": 1591,
+    "entries": 1592,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1332,
+      "research": 1333,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -605,8 +605,8 @@
     },
     {
       "path": "2026/2026-12-25.md",
-      "sha256": "660252adb7195214d47a9f64144cd7b4545d5cc28fdd5334bb538aadfbf03412",
-      "entries": 14
+      "sha256": "63806bf6fd1d3b884b01d2a65ae0d763539e5b841cdc7d6747c47944a37eece9",
+      "entries": 15
     },
     {
       "path": "2026-08-14.md",
@@ -32386,9 +32386,29 @@
       "source": "2026/2026-12-25.md",
       "anchor": "paper-1-read-whole-and-corrected-thai-draft-6-english-draft-4",
       "start_line": 133,
-      "end_line": 141,
+      "end_line": 142,
       "title": "Paper 1 read whole and corrected: Thai draft 6, English draft 4",
-      "entry_sha256": "a76a9502b0e9406cdbe213d644c019af28ef24a9506c5e3c7d8a38c96ba71f6d",
+      "entry_sha256": "f19d2b3730a47bae9e1586c2693b5d94c9efcb7c86eb0125f82956ffc22d213c",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-25",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-25.md#uet_theorymd-draft-23-the-sentence-on-sunlight",
+      "source": "2026/2026-12-25.md",
+      "anchor": "uet_theorymd-draft-23-the-sentence-on-sunlight",
+      "start_line": 143,
+      "end_line": 151,
+      "title": "UET_THEORY.md draft 23: the sentence on sunlight",
+      "entry_sha256": "912391b1bb3dc3c67c4edaefa0327de01ccb473f64b1ffae17a0f264af8c1883",
       "stream": "research",
       "areas": [
         "research-core"

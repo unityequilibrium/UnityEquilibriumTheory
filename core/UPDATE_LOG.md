@@ -2103,3 +2103,7 @@ commit: d07d30813 (code) + this commit (records)
 - Assumption 15 had said that a hot thing alone can do no work; true only if it cannot expand. Claim narrowed the same way. The burn is said to use the temperature at which waste is dumped.
 - R1 and R2 point to the assumptions they need; one reference was listed twice; English references renumbered in order of appearance (45).
 - UET_THEORY.md line on sunlight has the same slip; it changes only with the author's leave.
+
+## 2026-12-25 UET_THEORY.md draft 23: one sentence on sunlight
+- The 7.7 J per joule is for heat from a place as hot as the Sun's surface, not for sunlight, which gives less. Allowed by the author in chat ("แก้เลย"). Claude Opus 5.6.
+- Equations, results and levels unchanged; now agrees with paper 1.
