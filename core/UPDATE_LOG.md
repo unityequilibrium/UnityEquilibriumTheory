@@ -2089,3 +2089,10 @@ commit: d07d30813 (code) + this commit (records)
 - The AI's reason for glowing cells was wrong: light does not follow burn one to one, so burn must be measured separately.
 - R8 has a real case now: in the sea the most numerous microbes respire very little (Munson-McGee and others 2022). One paragraph in both drafts, not yet read by the author. The finding is the field's own.
 - The six could be measured in one laboratory experiment that joins known methods; we cannot do it. No Test Card advised.
+
+## 2026-12-25 NT1: things without a temperature (L1)
+- Last open limit on the list of wave PL1. uet_no_temperature.py, 11 tests, C_NO_TEMPERATURE_NEEDED at L1. Claude Opus 5.6.
+- The premises need the temperature of the place where waste goes, not one of the thing. An average temperature gives too little usable energy (wind: 8600 times).
+- Several temperatures around: heat from the warmer parts is intake and the balance closes. No dump: less can be got, nothing from a hot thing alone.
+- Assumption 15 and three references in both drafts, not yet read by the author. UET_THEORY.md not touched. The field had the answer; no evidence for UET over it.
+- Left open: star clusters held by gravity, quantum effects.

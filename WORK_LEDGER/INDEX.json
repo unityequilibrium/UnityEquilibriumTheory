@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 118,
-    "entries": 1589,
+    "entries": 1590,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1330,
+      "research": 1331,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -605,8 +605,8 @@
     },
     {
       "path": "2026/2026-12-25.md",
-      "sha256": "a07b628ea854c96ef2d0e53e7821e08e11310624515ffff66bafff3649fd87da",
-      "entries": 12
+      "sha256": "3f46d5002919bc014d74bcc6f980149d6367787523638b10dede0da2991ed241",
+      "entries": 13
     },
     {
       "path": "2026-08-14.md",
@@ -32346,9 +32346,29 @@
       "source": "2026/2026-12-25.md",
       "anchor": "search-for-a-group-of-single-cells-measured-on-all-six-premises",
       "start_line": 113,
-      "end_line": 121,
+      "end_line": 122,
       "title": "Search for a group of single cells measured on all six premises",
-      "entry_sha256": "af781e987956a5990ea035d7cf9dc9fc44e8768e030a774e9339f07255a00737",
+      "entry_sha256": "ec3d3a66817fe07a82d8ef8f41e3eadc1a01a98d90569a234f9c4559f4bbe985",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-25",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-25.md#nt1-the-premises-for-things-without-a-temperature",
+      "source": "2026/2026-12-25.md",
+      "anchor": "nt1-the-premises-for-things-without-a-temperature",
+      "start_line": 123,
+      "end_line": 131,
+      "title": "NT1: the premises for things without a temperature",
+      "entry_sha256": "cf3299fb01f7379431723b4a6e5f0abcc74e5fcd3b4ee5ea7d663e90913c98af",
       "stream": "research",
       "areas": [
         "research-core"

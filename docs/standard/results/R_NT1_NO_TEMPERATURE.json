@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_NT1_NO_TEMPERATURE",
+  "claim_id": "C_NO_TEMPERATURE_NEEDED",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "change of F against intake less burn, three temperatures around, 20 random cases",
+      "value": "closes within 1e-8",
+      "uncertainty": null,
+      "unit": "energy"
+    },
+    {
+      "name": "work reached by a slow path against F, shortfall per fourfold number of steps",
+      "value": "falls fourfold, below 0.2 percent at 1600 steps",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "usable energy of a 10 m/s wind over that of the same energy as warmth at 300 K",
+      "value": 8617,
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "usable share of direct sunlight among surroundings at 300 K",
+      "value": 0.931,
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "the same after scattering over the whole sky without loss of energy",
+      "value": 0.731,
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "unusable share of a 1 mW red laser 1 MHz wide",
+      "value": 9.5e-11,
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "energy a thin gas gives without a dump, sorted cells against the formula",
+      "value": "within 0.5 percent",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "26 of 26",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_no_temperature.py",
+    "commit": "9e7a0b2c5"
+  },
+  "artifacts": [],
+  "date": "2026-12-25",
+  "note": "Wave NT1. Derivation and tests by Claude Opus 5.6. The three guesses made before the calculation held. States of energy are discrete, jumps follow detailed balance with each part of the surroundings. Sky light is taken as evenly spread black-body light of 5772 K thinned by the Sun's share of the sky. No external comparison. Not UET-distinct."
+}

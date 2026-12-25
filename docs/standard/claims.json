@@ -2033,6 +2033,15 @@
       "note": "Wave RS1, for paper 1. The model is an AI choice, the simplest with both parts; the numbers depend on it, the need for a form and a push does not. Known pieces: hidden life (Keilin 1959, Clegg 2001), yeast spores that die below a threshold of gene expression (Maire and others 2020), reviving failed networks (Sanhedrai and others 2022), repair at rest outlasting a full stop (Johnson and others 2007), time without blood flow as one over the metabolic rate (McCullough and others 1999). No external comparison. Leaves out damage by the restart itself. Not UET-distinct."
     },
     {
+      "claim_id": "C_NO_TEMPERATURE_NEEDED",
+      "statement": "The premises of paper 1 hold for things that have no temperature of their own. Usable energy is F = T0 D(spread of the thing || thermal spread at T0) and needs only the temperature T0 of the place where waste goes. Of all spreads with the same energy the thermal one has the least F, so an average temperature gives too little: for a wind of 10 m/s by a factor of about 8600. With several temperatures around, dF/dt = sum (1 - T0/T_j) q_j - T0 (disorder made per time) with disorder made never negative, so heat from the warmer parts is intake when T0 is the coldest part. Without a dump only the work got by putting the most filled states lowest is left, never more than F, and nothing for a hot thing alone. Sunlight scattered over the whole sky without loss of energy keeps about 73 percent of its energy usable, against 93 percent for direct sunlight. The limit of result 10 is a sum of disorder made and does not need a temperature of each user.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_NT1_NO_TEMPERATURE"
+      ],
+      "note": "Wave NT1, for paper 1; closes the list of open limits of wave PL1. Known pieces: relative entropy as most work (Procaccia and Levine 1976, Hasegawa and others 2010, Esposito and Van den Broeck 2011), ergotropy (Allahverdyan and others 2004), available energy of plasmas (Gardner 1963, Helander and Mackenbach 2024), light without a temperature (Landsberg and Tonge 1980). Leaves out star clusters held by gravity, coherence, surroundings that remember. No external comparison. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PATHS_ARE_STORES",
       "statement": "Let each path of a system hold a store x_i, lose J_i^2/(a_i x_i^s) when it carries J_i, be built by a fixed part of that loss paid from the main store, and fade at a rate k_i. Then the burn in the store law is P = P0 + (1 + beta) sum D_i and is no longer a function of the store alone: a steady need raised q times raises P - P0 q^2 times at once and q^(2/(1+s)) times in the end; the least steady burn has beta = s; with paths side by side J^2/sum C + sum (s k_i/b) x_i never rises although each path answers only to its own flow; all paths stay for s < 1, the one with the largest a/k for s = 1, and one path with a threshold for newcomers for s > 1; and keeping an idle path costs more energy than letting it fade and building it again.",
       "level": "L1_CONSISTENT",
