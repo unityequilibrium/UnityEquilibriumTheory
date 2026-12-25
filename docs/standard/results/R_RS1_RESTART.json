@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_RS1_RESTART",
+  "claim_id": "C_END_CAN_BE_UNDONE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "longest stop found by waiting, wearing and pushing in 20 random cases, against ln[(S/p) E/(E+K)]/k",
+      "value": "agree within 0.2 percent of the longest possible stop",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "starting level found by an independent integrator, 25 random cases, against pK/(Sb - p)",
+      "value": "between 0.99 and 1.01 of it",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "a push of 0.9 p for 200 units of time (180 in total) and one of 3 p for 0.5 (1.5 in total), S/p = 3",
+      "value": "the weak one never starts it, the strong one does",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "waiting gained from a reserve at the edge over keeping the form whole",
+      "value": "S/p times",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "expected time until the last of ten thousand stopped members is lost, over the mean for one",
+      "value": 9.79,
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "23 of 23",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_restart.py",
+    "commit": "64c675801"
+  },
+  "artifacts": [],
+  "date": "2026-12-25",
+  "note": "Wave RS1. Derivation and tests by Claude Opus 5.6. The guess made before the calculation, that a standing form is enough, was half right: the push must also be strong enough. The two-part model with a saturating intake and one rate of wear is an AI choice. Philae, spores and brains are quoted as examples and were not fitted or compared. No external comparison. Not UET-distinct."
+}

@@ -2024,6 +2024,15 @@
       "note": "Wave OG1, for paper 1. Narrows the last sentence of C_L3_STORE_NETWORK, that things with negative heat capacity are never empty, and corrects the size, not the conclusion, of the Sun example of wave LB1. Known pieces: virial theorem, Kelvin-Helmholtz contraction, Lynden-Bell and Wood, Chandrasekhar's cold stars, Hsu 1998, tidal heating (Lainey and others 2009). That M c^2 / L alone does not show that the Sun was fed is part of the result: the reachable end state must be known. Gravity's energy has no place in general relativity, so the claim is for whole things seen from far away. Not UET-distinct."
     },
     {
+      "claim_id": "C_END_CAN_BE_UNDONE",
+      "statement": "Premise 3 of paper 1 marks the end of the running, not always a final end. In a two-part model, energy to run on (dF/dt = u + S b F/(F+K) - p) and a form b that wears at rate k, a stopped thing starts again only if something comes from outside, the form is still above b = p/S, and the push lifts F above pK/(Sb - p). The longest stop is ln(S/p)/k, without limit for a form that does not wear and zero for a thing that could take in only just what it burnt. A push weaker than p never starts it, whatever its total, and an older form needs a larger one. A reserve R spent on repair at cost c adds at most (R/c) S/(k p) of waiting. Over a stop the balance bounds the time running, not the age. The end is final when the form has ended by the same premise, so no new premise is needed.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_RS1_RESTART"
+      ],
+      "note": "Wave RS1, for paper 1. The model is an AI choice, the simplest with both parts; the numbers depend on it, the need for a form and a push does not. Known pieces: hidden life (Keilin 1959, Clegg 2001), yeast spores that die below a threshold of gene expression (Maire and others 2020), reviving failed networks (Sanhedrai and others 2022), repair at rest outlasting a full stop (Johnson and others 2007), time without blood flow as one over the metabolic rate (McCullough and others 1999). No external comparison. Leaves out damage by the restart itself. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PATHS_ARE_STORES",
       "statement": "Let each path of a system hold a store x_i, lose J_i^2/(a_i x_i^s) when it carries J_i, be built by a fixed part of that loss paid from the main store, and fade at a rate k_i. Then the burn in the store law is P = P0 + (1 + beta) sum D_i and is no longer a function of the store alone: a steady need raised q times raises P - P0 q^2 times at once and q^(2/(1+s)) times in the end; the least steady burn has beta = s; with paths side by side J^2/sum C + sum (s k_i/b) x_i never rises although each path answers only to its own flow; all paths stay for s < 1, the one with the largest a/k for s = 1, and one path with a threshold for newcomers for s > 1; and keeping an idle path costs more energy than letting it fade and building it again.",
       "level": "L1_CONSISTENT",

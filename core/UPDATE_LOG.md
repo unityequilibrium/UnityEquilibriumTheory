@@ -2076,3 +2076,10 @@ commit: d07d30813 (code) + this commit (records)
 - Closest: the Philae lander, published numbers for A1 to A5 from one object; A6 seen but without a value. No open raw power data found.
 - One single thing can never give all six: the exponent of A6 needs many things that burn differently. Gap line in both drafts now says so.
 - Philae went dark and woke about 161 days later: A3 does not say whether an end is final. Open question, not in the paper. No Test Card advised; no evidence for UET.
+
+## 2026-12-25 RS1: when what has ended can start again (L1)
+- The author said to go on with the question Philae raised. uet_restart.py, 10 tests, C_END_CAN_BE_UNDONE at L1. Claude Opus 5.6.
+- Two parts, energy to run on and a form that wears. Starting again needs supply from outside, a form above p/S and a push above a threshold; longest stop ln(S/p)/k.
+- The guess that a standing form is enough was half right. A push weaker than p never starts it, whatever its total.
+- Premise 3 is the end of the running; it is final when the form ends by the same premise. R2 must use the time running, not the age.
+- Assumption 14 and five references in both drafts, not yet read by the author. UET_THEORY.md not touched. No evidence for UET over the field.

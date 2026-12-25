@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 118,
-    "entries": 1587,
+    "entries": 1588,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1328,
+      "research": 1329,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -605,8 +605,8 @@
     },
     {
       "path": "2026/2026-12-25.md",
-      "sha256": "a9fb7999db84b283e1bab5896edf264237f553fd947d671bf2b708bbde3b7b6f",
-      "entries": 10
+      "sha256": "65430c5e9bdb486183ca7a262a37974938aaede7a6a4c107b5809d89b4b77d42",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -32306,9 +32306,29 @@
       "source": "2026/2026-12-25.md",
       "anchor": "search-for-one-real-system-measured-on-all-six-premises-of-paper-1",
       "start_line": 93,
-      "end_line": 101,
+      "end_line": 102,
       "title": "Search for one real system measured on all six premises of paper 1",
-      "entry_sha256": "cf66ff3b44bc43e2bdc95be0bc6587d19e337f0daa501417715aa923e101a430",
+      "entry_sha256": "87e5c2f500c54c7512d06e7453b43ef14d444def68de63fe8fb4561418ca1d84",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-25",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-25.md#rs1-when-what-has-ended-can-start-again",
+      "source": "2026/2026-12-25.md",
+      "anchor": "rs1-when-what-has-ended-can-start-again",
+      "start_line": 103,
+      "end_line": 111,
+      "title": "RS1: when what has ended can start again",
+      "entry_sha256": "3615a51752487f3272393846a935a0a3a5682aecf5db2541887913ebb15847c4",
       "stream": "research",
       "areas": [
         "research-core"
