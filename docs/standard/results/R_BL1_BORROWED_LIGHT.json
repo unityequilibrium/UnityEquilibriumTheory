@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_BL1_BORROWED_LIGHT",
+  "claim_id": "C_SEEN_BY_BORROWED_LIGHT",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "evidence of a black body against its background, summed over modes, over Petela's usable energy / kT",
+      "value": "equal within 1e-6",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "rate at which the bare background passes for the thing, exact counts, over the evidence",
+      "value": "tends to 1; within 3 percent at 30000 modes",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "usable energy of direct sunlight sent on by a stone that bounces 30 percent, surroundings 300 K",
+      "value": 0.229,
+      "uncertainty": "0.002",
+      "unit": "share"
+    },
+    {
+      "name": "burnt at that stone",
+      "value": 0.771,
+      "uncertainty": "0.002",
+      "unit": "share"
+    },
+    {
+      "name": "weight in space of things lit by a lamp near the viewer, and lit by their own star",
+      "value": "(r R^2)^(3/4) and (r R^2)^(3/2)",
+      "uncertainty": "checked with 4 million places drawn",
+      "unit": "expression"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "21 of 21",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_borrowed_light.py",
+    "commit": "561aeaf6e"
+  },
+  "artifacts": [],
+  "date": "2026-12-26",
+  "note": "Wave BL1, item 2 of core/RESEARCH_DESIGN_TH_2026-12-26.md, after the author asked how a stone can be seen if it does not burn. Derivation and tests by Claude Opus 5.6. The three guesses made before the calculation held. Light of the chaotic kind only; seeing by pull or touch left out. No external comparison. Not UET-distinct."
+}

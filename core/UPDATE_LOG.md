@@ -2125,3 +2125,15 @@ commit: d07d30813 (code) + this commit (records)
 - One chain of five steps; the strongest point is closing it, the weakest is that no gain over existing methods has been measured. The strongest rival is 1/V_max with Little's law, where a tie is expected when all data are there.
 - A work we had missed: Balbi and Grimaldi 2024. Added to Section 7 of both drafts.
 - The quantum question was already answered in part by C_HEAT_REVERSAL, C_PAIR_STORE and C_QUBIT_DARWINISM; the AI had told the author it was unchecked.
+
+## 2026-12-26 US1: from using energy to being seen, one ledger (L1)
+- The author said to start. uet_use_to_sight.py, 13 tests, C_LOST_AT_THE_SOURCE at L1. Claude Opus 5.6. Item 1 of the research design; no premise added.
+- Each step is measured by the bits it holds about 'is it still there now'. Most is lost at the source: light tells the burn at best, not the store left nor the age. The guess that most is lost on the way was wrong.
+- When hits decide the end, nothing known when the news left helps; a steady intake only stretches the life.
+- One paragraph under R6 in both drafts, not yet read by the author. Known mathematics; no comparison with existing methods yet; no evidence for UET over the field.
+
+## 2026-12-26 BL1: things seen by the light of others (L1)
+- The author asked for it. uet_borrowed_light.py, 11 tests, C_SEEN_BY_BORROWED_LIGHT at L1. Claude Opus 5.6. Item 2 of the research design; all three guesses held.
+- Evidence that a thing is there = usable energy of the light received / kT of the background. If all is at one temperature nothing can be seen (known). A stone sends on part of the Sun's usable energy and burns the rest.
+- Such light tells size and whiteness, not burn or store. The seen then lean to the long-lived if bigger things last longer, the opposite of R8.
+- Notes under A6 and R8 in both drafts, not yet read by the author. No evidence for UET over the field.

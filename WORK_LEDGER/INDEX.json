@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 119,
-    "entries": 1595,
+    "entries": 1597,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1336,
+      "research": 1338,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -610,8 +610,8 @@
     },
     {
       "path": "2026/2026-12-26.md",
-      "sha256": "cad9ab6d24563bc7c19fd6c631945121f13b003232753eb4c3f0cbc0e70bbdbe",
-      "entries": 3
+      "sha256": "6df9c1de144702f05cb4e8f1e141b56704eb717348e4107cc4c90a2566fb6d4b",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -32471,9 +32471,49 @@
       "source": "2026/2026-12-26.md",
       "anchor": "research-design-from-using-energy-to-being-seen-and-back",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "Research design: from using energy to being seen, and back",
-      "entry_sha256": "d3a668ffcdeb7eaea4c954191cf08053fa2d1089f3518e6d051d9dcddf9f036c",
+      "entry_sha256": "5a2d5b796bd5d6d9d0d4e67144cc391d72ff2b2df58f0942c1faa15e22bef185",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-26",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-26.md#wave-us1-from-using-energy-to-being-seen",
+      "source": "2026/2026-12-26.md",
+      "anchor": "wave-us1-from-using-energy-to-being-seen",
+      "start_line": 33,
+      "end_line": 42,
+      "title": "Wave US1: from using energy to being seen",
+      "entry_sha256": "cdb8ef816925f08ff03dcc6a00618b09f9b162a99dc61e46777a827cce06f27e",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-26",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-26.md#wave-bl1-things-seen-by-the-light-of-others",
+      "source": "2026/2026-12-26.md",
+      "anchor": "wave-bl1-things-seen-by-the-light-of-others",
+      "start_line": 43,
+      "end_line": 51,
+      "title": "Wave BL1: things seen by the light of others",
+      "entry_sha256": "f75678137dc695df11b176361b1541ff045193c9a142f37cfd8c5a44c936a6bc",
       "stream": "research",
       "areas": [
         "research-core"

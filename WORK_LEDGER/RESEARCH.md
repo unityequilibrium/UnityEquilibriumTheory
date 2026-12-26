@@ -6,10 +6,12 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1336. Counts describe records, not accomplishments.
+Indexed entries: 1338. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-26 | [Wave BL1: things seen by the light of others](2026/2026-12-26.md#wave-bl1-things-seen-by-the-light-of-others) (L43) | research-core | explicit_stream_and_area |
+| 2026-12-26 | [Wave US1: from using energy to being seen](2026/2026-12-26.md#wave-us1-from-using-energy-to-being-seen) (L33) | research-core | explicit_stream_and_area |
 | 2026-12-26 | [Research design: from using energy to being seen, and back](2026/2026-12-26.md#research-design-from-using-energy-to-being-seen-and-back) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-26 | [Wave GC1: star clusters and the premises of paper 1](2026/2026-12-26.md#wave-gc1-star-clusters-and-the-premises-of-paper-1) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-26 | [Paper 1: short version for outside readers; Thai draft 7, English draft 5](2026/2026-12-26.md#paper-1-short-version-for-outside-readers-thai-draft-7-english-draft-5) (L3) | research-core | explicit_stream_and_area |

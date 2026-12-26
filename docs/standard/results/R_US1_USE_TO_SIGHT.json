@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_US1_USE_TO_SIGHT",
+  "claim_id": "C_LOST_AT_THE_SOURCE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "how open the question is, example (spread of F and P a factor e, no hits, news of 0.3 mean lives)",
+      "value": 0.916,
+      "uncertainty": "0.002",
+      "unit": "bit"
+    },
+    {
+      "name": "held by the kind of thing (store, burn, intake)",
+      "value": 0.508,
+      "uncertainty": "0.002",
+      "unit": "bit"
+    },
+    {
+      "name": "held by the burn alone",
+      "value": 0.192,
+      "uncertainty": "0.002",
+      "unit": "bit"
+    },
+    {
+      "name": "held by a brightness blurred by a factor e",
+      "value": 0.089,
+      "uncertainty": "0.002",
+      "unit": "bit"
+    },
+    {
+      "name": "most that light from a Sun-like star at 10 pc can fix in an eye at body heat",
+      "value": 4100000.0,
+      "uncertainty": "2 percent",
+      "unit": "bit/s"
+    },
+    {
+      "name": "same bits from a simulated crowd of births and deaths, three settings",
+      "value": "within 0.01",
+      "uncertainty": null,
+      "unit": "bit"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "23 of 23",
+      "uncertainty": "one more test was added after a swap of names went unseen; unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_use_to_sight.py",
+    "commit": "3f78cd521"
+  },
+  "artifacts": [],
+  "date": "2026-12-26",
+  "note": "Wave US1, item 1 of core/RESEARCH_DESIGN_TH_2026-12-26.md. Derivation and tests by Claude Opus 5.6. Of two guesses made before the calculation one was wrong (that most is lost on the way) and one half right (that brightness says nothing of fed things: it says nothing when hits decide the end). The sizes belong to the example; the order of the chain is general. Steady births, constant burn within a life. No external comparison. Not UET-distinct."
+}
