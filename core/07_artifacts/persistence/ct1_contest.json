@@ -1,4 +1,22 @@
 {
+  "contract_id": "ct1_contest_formal",
+  "contract_sha256": "bf23f3f8e5045c236acb7ad1fe7f40fbb13ac6115c052d2d74c0315e03b500e5",
+  "identities": [
+    {
+      "path": "core/03_lanes/persistence/uet_contest.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "21545c98271c0d2b6747103a4871f670d541af1b19146811ac254b52f1577a7e",
+      "availability": "REQUIRED"
+    },
+    {
+      "path": "core/05_tests/physics/test_contest.py",
+      "kind": "working_file",
+      "role": "code",
+      "sha256": "3c0360145f8de5532b597f9acbc3152ffc7dbb4b971f6a458e3173d15b81afbe",
+      "availability": "REQUIRED"
+    }
+  ],
   "seed": 20261226,
   "pairs_per_world": 40000,
   "right_wrong_by_world": {
