@@ -2119,3 +2119,9 @@ commit: d07d30813 (code) + this commit (records)
 - The middle dumps into the outer part of the same cluster; the premises are said of the middle. Its least burn sets the supply: a source 10^4 times weaker is used at nearly the same rate (known: Henon 1975).
 - New for the paper: a form held by gravity also has a highest level of energy; too much ends it.
 - Item 13 in both drafts (Thai 8, English 6), three references. Notes under A6, after the author asked how a thing that does not burn can be seen: something must burn somewhere, not always the thing seen; a trace has three layers. Wording not yet read by the author. UET_THEORY.md and the short version not touched. No evidence for UET over the field.
+
+## 2026-12-26 Research design: from using energy to being seen, and back
+- The author asked for a plan that covers the latest talks, the gaps, the strongest point and a strict check against the field. core/RESEARCH_DESIGN_TH_2026-12-26.md. Claude Opus 5.6. A plan, not a result; not yet read by the author.
+- One chain of five steps; the strongest point is closing it, the weakest is that no gain over existing methods has been measured. The strongest rival is 1/V_max with Little's law, where a tie is expected when all data are there.
+- A work we had missed: Balbi and Grimaldi 2024. Added to Section 7 of both drafts.
+- The quantum question was already answered in part by C_HEAT_REVERSAL, C_PAIR_STORE and C_QUBIT_DARWINISM; the AI had told the author it was unchecked.

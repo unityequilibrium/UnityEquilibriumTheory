@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 119,
-    "entries": 1594,
+    "entries": 1595,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1335,
+      "research": 1336,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -610,8 +610,8 @@
     },
     {
       "path": "2026/2026-12-26.md",
-      "sha256": "8aa96ce5fa47ebf978f0a2b494a4342d4f841469bbe815a877e60d7695cc8520",
-      "entries": 2
+      "sha256": "cad9ab6d24563bc7c19fd6c631945121f13b003232753eb4c3f0cbc0e70bbdbe",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -32451,9 +32451,29 @@
       "source": "2026/2026-12-26.md",
       "anchor": "wave-gc1-star-clusters-and-the-premises-of-paper-1",
       "start_line": 13,
-      "end_line": 21,
+      "end_line": 22,
       "title": "Wave GC1: star clusters and the premises of paper 1",
-      "entry_sha256": "53182b94caa721b949adc3650ec540443bf3b3d6ab3b770e6c76e819cbc25ab1",
+      "entry_sha256": "3c2c5775a9478023b942af7bd1c47b9c2b44d52204ec0d7aac9f41584193dfe2",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-26",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-26.md#research-design-from-using-energy-to-being-seen-and-back",
+      "source": "2026/2026-12-26.md",
+      "anchor": "research-design-from-using-energy-to-being-seen-and-back",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "Research design: from using energy to being seen, and back",
+      "entry_sha256": "d3a668ffcdeb7eaea4c954191cf08053fa2d1089f3518e6d051d9dcddf9f036c",
       "stream": "research",
       "areas": [
         "research-core"

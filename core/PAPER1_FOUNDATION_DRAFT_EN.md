@@ -6,7 +6,7 @@
 >
 > **No physicist has read it yet.** A [short version for critical readers](PAPER1_FOR_READERS_EN.md) lists the places where we would look for an error first.
 >
-> **Changed from draft 5:** item 13 of Section 6 now covers star clusters, which had been left open. The notes under A6 now say who burns when a thing is seen, and tell three layers of a trace apart. The author has not yet read either part. The premises, equations and results are unchanged; earlier changes are in the [update log](UPDATE_LOG.md). **[AI]** marks interpretations that the author may correct.
+> **Changed from draft 5:** item 13 of Section 6 now covers star clusters, which had been left open. The notes under A6 now say who burns when a thing is seen, and tell three layers of a trace apart. Section 7 names a work we had missed [41]. The author has not yet read these parts. The premises, equations and results are unchanged; earlier changes are in the [update log](UPDATE_LOG.md). **[AI]** marks interpretations that the author may correct.
 
 ## Abstract
 
@@ -290,14 +290,15 @@ Every premise and most of the results have been stated before in their own field
 | Usable energy of things without a temperature (Section 6, item 15) | Esposito and Van den Broeck [11]; Allahverdyan et al. [31]; Helander and Mackenbach [32]; Petela, for light [14] |
 | Separating levels by time scale (R3) | Simon and Ando [40] |
 | Systems on a single store that are loud are seen first (R8) | Kipping [12] |
+| Long life costs energy and is therefore rare, while the long-lived are found more easily (signs of technology) | Balbi and Grimaldi [41] |
 | The same heat used again, and the limit on it (R10) | Hewitt, McKenzie and Weiss, for convection [15] |
-| Least uncertainty of burn and of time in very small things (Section 6, item 12) | Barato and Seifert [41]; Gingrich et al. [42, 43]; Neri [44]; seen in experiment by Wang et al. [45]; Brittain, Jones and Ouldridge [46] ask how large a store a molecular machine needs against bad luck |
+| Least uncertainty of burn and of time in very small things (Section 6, item 12) | Barato and Seifert [42]; Gingrich et al. [43, 44]; Neri [45]; seen in experiment by Wang et al. [46]; Brittain, Jones and Ouldridge [47] ask how large a store a molecular machine needs against bad luck |
 | Gravity: hotter as it loses energy, the limit on what can be given, cold stars held up by electrons (R2 and Section 6, item 13) | Lynden-Bell [16]; Hsu [20]; Chandrasekhar (textbook formulas) |
-| Traces and information (R7) | Esposito and Van den Broeck [11]; Rovelli [47] |
+| Traces and information (R7) | Esposito and Van den Broeck [11]; Rovelli [48] |
 
 The idea of structures that exist because energy flows through them is usually credited to Prigogine. We could not open his original texts, so we give the credit without attributing any particular statement to him.
 
-Our own part is to place all of this on one countable set of premises, to show that the set is consistent and has no idle member, and to connect two lines of work that do not cite each other in the parts we read: selection by survival [39] and the bias of detection [12]. In one day of searching we did not find the case of continuing supply in R8 stated elsewhere. That says only that we have not found it.
+Our own part is to place all of this on one countable set of premises, to show that the set is consistent and has no idle member, and to connect two lines of work that do not cite each other in the parts we read: selection by survival [39] and the bias of detection [12]. Balbi and Grimaldi [41] already weigh the energy cost of a long life against the bias of detection, for signs of technology; in the part we read they use neither a balance of energy nor a brightness that comes from burning. In one day of searching we did not find the case of continuing supply in R8 stated elsewhere. That says only that we have not found it.
 
 ## 8. Comparison with data
 
@@ -312,7 +313,7 @@ Pass and fail criteria were fixed before every run. In most cases, however, we h
 
 - **What the failures suggest.** T018, T030 and T036 concern living bodies, which can adjust their burn and repair themselves, while those tests took the burn as a fixed law. [AI] This is a guess at the cause and has not been tested. T059 and T060 failed on added assumptions about wear and levelling that are not among the six premises.
 - **R10 has not been compared.** We looked for real data that could decide and found none. In hurricanes, which reuse the heat of their own friction, the measurements scatter more than the difference to be seen. Desalination plants with many stages do reuse heat, but they are built to do so, which is no test ([details, in Thai](../topics/0.26_Cosmic_Dynamic_Frame/Doc/R27_USED_AGAIN_FIELD_AND_DATA_2026-12-24.md)).
-- **What the comparison of limited paths (A4) gives.** Europe has enough electric power, but Great Britain receives only what the sea cables carry. When a cable is lost, R5 says that the island begins to run down at the rate of the deficit divided by the stored energy, which in the first second is the rotation of the generators. This is the swing equation that power engineers already use, and they have compared it with such losses [48].
+- **What the comparison of limited paths (A4) gives.** Europe has enough electric power, but Great Britain receives only what the sea cables carry. When a cable is lost, R5 says that the island begins to run down at the rate of the deficit divided by the stored energy, which in the first second is the rotation of the generators. This is the swing equation that power engineers already use, and they have compared it with such losses [49].
   - *T064 passed.* In 27 losses the grid frequency fell at the moment the cable was lost, and its rate followed this ratio better than three rivals. The fall was only 0.74 of the rate in the equation. We had seen a similar value in T063 and had lowered the bottom of the accepted range before the run, so the comparison speaks for the proportion and does not confirm the size.
   - *Weak point.* That the stored energy matters is firm. That the size of the deficit matters rests on three losses of one small cable; without them the result would not have been decisive.
   - *T063 failed.* Six of its 48 records were read one hour off by the AI, and two more were probably no sudden losses. That set was not run again. With the hour put right the result would have been not decisive, not a pass.
@@ -390,11 +391,12 @@ How far we read each source is stated, so that a reader can judge how much weigh
 38. W. F. Doolittle, Natural selection through survival alone, and the possibility of Gaia, *Biol. Philos.* 29, 415–423 (2014). [doi](https://doi.org/10.1007/s10539-013-9384-0). A
 39. T. M. Lenton, T. A. Kohler, P. A. Marquet, R. A. Boyle, M. Crucifix, D. M. Wilkinson, M. Scheffer, Survival of the systems, *Trends Ecol. Evol.* 36, 333–344 (2021). [doi](https://doi.org/10.1016/j.tree.2020.12.003). P
 40. H. A. Simon, A. Ando, Aggregation of variables in dynamic systems, *Econometrica* 29, 111 (1961). [doi](https://doi.org/10.2307/1909285). A; the theorem was read through M. Shpak, P. Stadler, G. Wagner, L. Altenberg, Simon-Ando decomposability and fitness landscapes (2004), [arXiv:q-bio/0403030](https://arxiv.org/abs/q-bio/0403030).
-41. A. C. Barato, U. Seifert, Thermodynamic uncertainty relation for biomolecular processes, *Phys. Rev. Lett.* (2015). [arXiv:1502.05944](https://arxiv.org/abs/1502.05944). A
-42. T. R. Gingrich, J. M. Horowitz, N. Perunov, J. L. England, Dissipation bounds all steady-state current fluctuations, *Phys. Rev. Lett.* (2016). [arXiv:1512.02212](https://arxiv.org/abs/1512.02212). P
-43. T. R. Gingrich, J. M. Horowitz, Fundamental bounds on first passage time fluctuations for currents, *Phys. Rev. Lett.* 119, 170601 (2017). [doi](https://doi.org/10.1103/PhysRevLett.119.170601). A; a form for any starting state is in A. Pal, S. Reuveni, S. Rahav (2021), [arXiv:2103.16578](https://arxiv.org/abs/2103.16578). P
-44. I. Neri, Universal tradeoff relation between speed, uncertainty, and dissipation in nonequilibrium stationary states, *SciPost Phys.* 12, 139 (2022). [arXiv:2103.15007](https://arxiv.org/abs/2103.15007). P
-45. G. M. Wang, E. M. Sevick, E. Mittag, D. J. Searles, D. J. Evans, Experimental demonstration of violations of the second law of thermodynamics for small systems and short time scales, *Phys. Rev. Lett.* 89, 050601 (2002). [doi](https://doi.org/10.1103/PhysRevLett.89.050601). A
-46. R. A. Brittain, N. S. Jones, T. E. Ouldridge, Biochemical Szilard engines for memory-limited inference (2018). [arXiv:1812.08401](https://arxiv.org/abs/1812.08401). P
-47. C. Rovelli, Memory and entropy, *Entropy* 24, 1022 (2022). [doi](https://doi.org/10.3390/e24081022). P
-48. P. S. Wright, P. N. Davis, C. Grant, S. Lodetti, D. Ritzmann, A proposed reference method to verify electrical power system inertia measurements (2024), preprint, not peer reviewed. [doi](https://doi.org/10.36227/techrxiv.173202802.22056769). P, with its numbers masked.
+41. A. Balbi, C. Grimaldi, Technosignatures longevity and Lindy's law, *Astron. J.* 167 (2024). [arXiv:2405.00020](https://arxiv.org/abs/2405.00020). P (introduction and the first part of the model)
+42. A. C. Barato, U. Seifert, Thermodynamic uncertainty relation for biomolecular processes, *Phys. Rev. Lett.* (2015). [arXiv:1502.05944](https://arxiv.org/abs/1502.05944). A
+43. T. R. Gingrich, J. M. Horowitz, N. Perunov, J. L. England, Dissipation bounds all steady-state current fluctuations, *Phys. Rev. Lett.* (2016). [arXiv:1512.02212](https://arxiv.org/abs/1512.02212). P
+44. T. R. Gingrich, J. M. Horowitz, Fundamental bounds on first passage time fluctuations for currents, *Phys. Rev. Lett.* 119, 170601 (2017). [doi](https://doi.org/10.1103/PhysRevLett.119.170601). A; a form for any starting state is in A. Pal, S. Reuveni, S. Rahav (2021), [arXiv:2103.16578](https://arxiv.org/abs/2103.16578). P
+45. I. Neri, Universal tradeoff relation between speed, uncertainty, and dissipation in nonequilibrium stationary states, *SciPost Phys.* 12, 139 (2022). [arXiv:2103.15007](https://arxiv.org/abs/2103.15007). P
+46. G. M. Wang, E. M. Sevick, E. Mittag, D. J. Searles, D. J. Evans, Experimental demonstration of violations of the second law of thermodynamics for small systems and short time scales, *Phys. Rev. Lett.* 89, 050601 (2002). [doi](https://doi.org/10.1103/PhysRevLett.89.050601). A
+47. R. A. Brittain, N. S. Jones, T. E. Ouldridge, Biochemical Szilard engines for memory-limited inference (2018). [arXiv:1812.08401](https://arxiv.org/abs/1812.08401). P
+48. C. Rovelli, Memory and entropy, *Entropy* 24, 1022 (2022). [doi](https://doi.org/10.3390/e24081022). P
+49. P. S. Wright, P. N. Davis, C. Grant, S. Lodetti, D. Ritzmann, A proposed reference method to verify electrical power system inertia measurements (2024), preprint, not peer reviewed. [doi](https://doi.org/10.36227/techrxiv.173202802.22056769). P, with its numbers masked.
