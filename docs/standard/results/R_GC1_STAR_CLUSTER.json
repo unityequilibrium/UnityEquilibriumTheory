@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_GC1_STAR_CLUSTER",
+  "claim_id": "C_CLUSTER_DUMPS_INSIDE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "relaxation times to collapse without supply, 80 shells, three grids within 3 percent",
+      "value": 15.7,
+      "uncertainty": "0.2",
+      "unit": "half-mass relaxation times"
+    },
+    {
+      "name": "energy burnt per relaxation time over |E|, seven sources, strength changed 10^4 times and three laws",
+      "value": "0.065 to 0.081",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "the same in the literature (Henon 1965)",
+      "value": 0.0926,
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "slope of central temperature against density in collapse, 160 shells",
+      "value": 0.101,
+      "uncertainty": "known form 0.095",
+      "unit": "1"
+    },
+    {
+      "name": "feed needed by a cluster of 400000 stars of half a solar mass, half-mass radius 3 pc",
+      "value": 0.16,
+      "uncertainty": "zeta 0.08 assumed",
+      "unit": "luminosity of the Sun"
+    },
+    {
+      "name": "disorder among its stars counted against the cold sky, over its binding energy",
+      "value": 6.9e-61,
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "25 of 25",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_star_cluster.py",
+    "commit": "f6a3a6b92"
+  },
+  "artifacts": [],
+  "date": "2026-12-26",
+  "note": "Wave GC1. Derivation and tests by Claude Opus 5.6. The three guesses made before the calculation held. Gas model of equal stars, alone, no escape. The conduction constant is the usual value of the field, so collapse time and size of zeta are not independent checks; that zeta does not follow the source is. The energy error with a step is first order, below 0.2 percent. No external comparison. Not UET-distinct."
+}

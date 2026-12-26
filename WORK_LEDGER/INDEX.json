@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 119,
-    "entries": 1593,
+    "entries": 1594,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1334,
+      "research": 1335,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -610,8 +610,8 @@
     },
     {
       "path": "2026/2026-12-26.md",
-      "sha256": "588f5389d949b4ee9c78f4e0d8796f27a2976efe89efb545530226ab6e95e340",
-      "entries": 1
+      "sha256": "8aa96ce5fa47ebf978f0a2b494a4342d4f841469bbe815a877e60d7695cc8520",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -32431,9 +32431,29 @@
       "source": "2026/2026-12-26.md",
       "anchor": "paper-1-short-version-for-outside-readers-thai-draft-7-english-draft-5",
       "start_line": 3,
-      "end_line": 11,
+      "end_line": 12,
       "title": "Paper 1: short version for outside readers; Thai draft 7, English draft 5",
-      "entry_sha256": "e977627617d7cb48fba89e39ca09d89ae6ccf03cbd9ae71f99be18898892ac31",
+      "entry_sha256": "d342f0ec5f34a25bf9d0e3a90083c794e7d8016c63988ff1304a1a29c1a4c0c6",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-26",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-26.md#wave-gc1-star-clusters-and-the-premises-of-paper-1",
+      "source": "2026/2026-12-26.md",
+      "anchor": "wave-gc1-star-clusters-and-the-premises-of-paper-1",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "Wave GC1: star clusters and the premises of paper 1",
+      "entry_sha256": "53182b94caa721b949adc3650ec540443bf3b3d6ab3b770e6c76e819cbc25ab1",
       "stream": "research",
       "areas": [
         "research-core"

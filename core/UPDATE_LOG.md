@@ -2113,3 +2113,9 @@ commit: d07d30813 (code) + this commit (records)
 - It states that no physicist has read the paper, and lists seven places to push with what would break each.
 - Found while writing: R8 took m = 1 for systems on a single store without saying that the stores must be of equal size. Added to Thai draft 7 and English draft 5; equations unchanged.
 - Not sent to anyone. Its links work only after a push.
+
+## 2026-12-26 GC1: star clusters, and where they dump their waste (L1)
+- The author said to go on with what is open; the AI chose this one. uet_star_cluster.py, 12 tests, C_CLUSTER_DUMPS_INSIDE at L1. Claude Opus 5.6.
+- The middle dumps into the outer part of the same cluster; the premises are said of the middle. Its least burn sets the supply: a source 10^4 times weaker is used at nearly the same rate (known: Henon 1975).
+- New for the paper: a form held by gravity also has a highest level of energy; too much ends it.
+- Item 13 in both drafts (Thai 8, English 6), three references. Notes under A6, after the author asked how a thing that does not burn can be seen: something must burn somewhere, not always the thing seen; a trace has three layers. Wording not yet read by the author. UET_THEORY.md and the short version not touched. No evidence for UET over the field.
