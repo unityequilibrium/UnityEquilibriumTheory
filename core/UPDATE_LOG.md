@@ -2169,3 +2169,20 @@ commit: d07d30813 (code) + this commit (records)
 ## 2026-12-26 A real problem to try: phone masts in a blackout (question brief, L0)
 - The author asked whether the equation is of any use and told Claude to pick a real problem. Picked by AI (Claude Opus 5.6): the Iberian blackout of 28 April 2025.
 - Usefulness is only claimed if counting dependence and limited paths beats two simple rivals. No data opened, no card; some published figures were seen and are listed in the brief.
+
+## 2026-12-26 FB1: how a form comes to be
+- uet_form_birth.py, 10 tests, C_FORM_NEEDS_A_START at L1, page FORM_BIRTH_TH_2026-12-26.md. Claude Opus 5.6. Asked for by the author.
+- A thing with a least burn cannot begin from nothing; one whose burn fades with it can. Checked in the full equations of a heated layer.
+- Read against the real order (L0): first stars and fire on Earth fit; the first AI reading of the order was wrong and is corrected on the page; the origin of life decides nothing.
+- How gravity gathers although disorder grows: known in the field and already in two of our claims; joined on the page, no new claim.
+- Theory text and paper unchanged; the author decides. The phone-mast brief is set aside. No evidence for UET over the field.
+
+## 2026-12-26 FB2: what luck can start
+- uet_birth_by_chance.py, 7 tests, C_LUCK_STARTS_ONLY_SMALL_THINGS at L1. Claude Opus 5.6. Tests the weak point of FB1 before anything enters the core.
+- Luck gathers at most about 254 kT in the whole visible universe; larger things need a push, or stages that stay until the next one comes.
+- Lasting is thus also a condition for larger things to begin (AI reading; Simon 1962). No evidence for UET over the field.
+
+## 2026-12-26 FB3: which form stays
+- uet_which_form_stays.py, 6 tests, C_FIRST_OR_THRIFTIEST_STAYS at L1. Claude Opus 5.6.
+- Self-starters: the one that lives on the least difference stays. With a floor: the first one can keep a better one out, so being there does not mean being best.
+- Known in ecology (Tilman, priority effects); joined here to birth. No evidence for UET over the field.

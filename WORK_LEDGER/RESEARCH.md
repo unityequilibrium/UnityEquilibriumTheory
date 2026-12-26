@@ -6,10 +6,13 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1345. Counts describe records, not accomplishments.
+Indexed entries: 1348. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-26 | [Wave FB3: which form stays](2026/2026-12-26.md#wave-fb3-which-form-stays) (L143) | research-core | explicit_stream_and_area |
+| 2026-12-26 | [Wave FB2: what luck can start](2026/2026-12-26.md#wave-fb2-what-luck-can-start) (L133) | research-core | explicit_stream_and_area |
+| 2026-12-26 | [Wave FB1: how a form comes to be](2026/2026-12-26.md#wave-fb1-how-a-form-comes-to-be) (L123) | research-core | explicit_stream_and_area |
 | 2026-12-26 | [A real problem to try: phone masts in a blackout](2026/2026-12-26.md#a-real-problem-to-try-phone-masts-in-a-blackout) (L113) | research-core | explicit_stream_and_area |
 | 2026-12-26 | [Wave KS1: what stands behind knowing how the film began](2026/2026-12-26.md#wave-ks1-what-stands-behind-knowing-how-the-film-began) (L103) | research-core | explicit_stream_and_area |
 | 2026-12-26 | [UET_THEORY draft 24: one sentence on the direction of time](2026/2026-12-26.md#uet_theory-draft-24-one-sentence-on-the-direction-of-time) (L93) | research-core | explicit_stream_and_area |

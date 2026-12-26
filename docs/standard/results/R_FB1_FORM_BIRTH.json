@@ -1,0 +1,40 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_FB1_FORM_BIRTH",
+  "claim_id": "C_FORM_NEEDS_A_START",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "threshold of the first roll between free walls, from the growth rate alone",
+      "value": "657.51",
+      "uncertainty": "relative 1e-6 against 27 pi^4/4",
+      "unit": "Rayleigh number"
+    },
+    {
+      "name": "width of the first roll over the depth",
+      "value": 1.414,
+      "uncertainty": "0.001",
+      "unit": "1"
+    },
+    {
+      "name": "caught over burnt for the best form",
+      "value": "sqrt(Ra/Ra_c)",
+      "uncertainty": "exact; no random flow in 200 layers beats it",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "34 of 34",
+      "uncertainty": "unchanged copy passes; 3 were missed at first and tests were widened",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_form_birth.py",
+    "commit": "b0edc3a51"
+  },
+  "artifacts": [],
+  "date": "2026-12-26",
+  "note": "Wave FB1, asked for by the author ('how does form arise'). Derivation and tests by Claude Opus 5.6. Known parts: Rayleigh 1916, Chandrasekhar 1961 and Joseph 1965 (textbook knowledge, originals not opened); seeds from a lower tier in chemistry, Peng, Linderoth and Baum 2022 (read in part). The author has not yet read it. No external comparison. Not UET-distinct."
+}

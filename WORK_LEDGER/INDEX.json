@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 119,
-    "entries": 1604,
+    "entries": 1607,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1345,
+      "research": 1348,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -610,8 +610,8 @@
     },
     {
       "path": "2026/2026-12-26.md",
-      "sha256": "9af646858fda5294bb8842b9b332e4ddfd2baf60dcb9aa7312bc832f95361da6",
-      "entries": 12
+      "sha256": "6029702609243318925df85fc0e81549b1226687fda4245413e5bc17713ecb7e",
+      "entries": 15
     },
     {
       "path": "2026-08-14.md",
@@ -32651,9 +32651,69 @@
       "source": "2026/2026-12-26.md",
       "anchor": "a-real-problem-to-try-phone-masts-in-a-blackout",
       "start_line": 113,
-      "end_line": 121,
+      "end_line": 122,
       "title": "A real problem to try: phone masts in a blackout",
-      "entry_sha256": "9f5d96df2ee0b34212131a219e86163f7d9a775f72c00a44a0a87bacd16a8f45",
+      "entry_sha256": "8d43ae1c48706cb17f8c383c405d6db43df995f4bb8c7698a1ffc5efe4d1e5cb",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-26",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-26.md#wave-fb1-how-a-form-comes-to-be",
+      "source": "2026/2026-12-26.md",
+      "anchor": "wave-fb1-how-a-form-comes-to-be",
+      "start_line": 123,
+      "end_line": 132,
+      "title": "Wave FB1: how a form comes to be",
+      "entry_sha256": "73b816321cbddeff597b198ad150b169b3a52ccacb7715679358708168530976",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-26",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-26.md#wave-fb2-what-luck-can-start",
+      "source": "2026/2026-12-26.md",
+      "anchor": "wave-fb2-what-luck-can-start",
+      "start_line": 133,
+      "end_line": 142,
+      "title": "Wave FB2: what luck can start",
+      "entry_sha256": "73ee420940b38e75a0a38dac21b8f7a7805a0ebdf29da646c7e56ff406eb23e7",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-26",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-26.md#wave-fb3-which-form-stays",
+      "source": "2026/2026-12-26.md",
+      "anchor": "wave-fb3-which-form-stays",
+      "start_line": 143,
+      "end_line": 151,
+      "title": "Wave FB3: which form stays",
+      "entry_sha256": "58bc1e0c93efa52b13bd91aec9dd2a2d55a8cb06df709c7c63150dd88b169ef5",
       "stream": "research",
       "areas": [
         "research-core"

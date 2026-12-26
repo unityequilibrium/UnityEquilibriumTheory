@@ -1,0 +1,40 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_FB2_BIRTH_BY_CHANCE",
+  "claim_id": "C_LUCK_STARTS_ONLY_SMALL_THINGS",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "largest usable energy luck can gather once in the visible universe and its age, surroundings at rest",
+      "value": 254.8,
+      "uncertainty": "round inputs 1e80 atoms, 1e13 tries a second; 1e4 more tries add 9",
+      "unit": "k T"
+    },
+    {
+      "name": "the same at 300 K",
+      "value": 1.06e-18,
+      "uncertainty": "as above",
+      "unit": "J"
+    },
+    {
+      "name": "fewest stages that stay for 1000 k T",
+      "value": 4,
+      "uncertainty": "exact for the reach above",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "19 of 19",
+      "uncertainty": "unchanged copy passes; 1 was missed at first and a test was added",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_birth_by_chance.py",
+    "commit": "5c1ef3816"
+  },
+  "artifacts": [],
+  "date": "2026-12-26",
+  "note": "Wave FB2, tests the weak point of FB1. Derivation and tests by Claude Opus 5.6. Known parts: Einstein 1910 on fluctuations and Simon 1962 on stable stages (originals not opened), birth-and-death chains. The spark energy of hydrogen in air (0.02 mJ) is from memory of textbooks. The author has not yet read it. No external comparison. Not UET-distinct."
+}

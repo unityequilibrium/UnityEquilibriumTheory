@@ -2087,6 +2087,33 @@
       "note": "Wave KS1, topic 0.26 (R30). Joins the trace (C_TRACE_STORE, C_FRAME_STORE) with telling before from after (LC1): both are counted in the store. Known parts: Feng and Crooks 2008, Sagawa and Ueda 2009, Esposito and Van den Broeck 2011, Wolpert and Kipper 2024. Reading knowledge of the start as a store is AI. That a direction asks for so little makes the question why the past had so much usable energy sharper, it does not answer it; the state of rest of a whole world is assumed, which with gravity is not settled. No external comparison. Not UET-distinct."
     },
     {
+      "claim_id": "C_FORM_NEEDS_A_START",
+      "statement": "Under premises 1 and 2 of paper 1, a thing that catches usable energy only through its own form and must always burn at least p > 0 cannot begin from nothing, however large the difference: near zero size it catches less than it burns, so it lives only from a least size on, to which something other than its own catch must lift it: another system, chance, or a store that was gathering already, as in a shrinking cloud. A form whose burn fades with it can begin from a ripple, and with a threshold only if its catch grows in proportion to the form. In the full Boussinesq equations of a layer heated from below between free walls, the energy of the motion obeys premise 1 (work of buoyancy less friction), the best form catches sqrt(Ra/Ra_c) of what it burns in the measure of the energy method, every flow of any size dies below Ra_c = 27 pi^4/4 and a ripple grows above it, and the same balance sets the width of the first roll, sqrt 2 depths. When catch per store grows with the form at first, a form can live where it could not begin.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_FB1_FORM_BIRTH"
+      ],
+      "note": "Wave FB1, core. Joins C_HOUSE_BIRTH (three-mode model) to the premises. One form at a time; what luck can do is in C_LUCK_STARTS_ONLY_SMALL_THINGS. A first AI reading, that self-born burning forms come first and lift the others, does not fit history: the first stars were lifted by gas gathering under gravity, which burns nothing to keep its form. Fire on Earth, after plants gave fuel and oxygen, fits; examples chosen by AI, reading only, not a test. Which form stays is in C_FIRST_OR_THRIFTIEST_STAYS. Does not say where the first difference came from. All field parts known. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_LUCK_STARTS_ONLY_SMALL_THINGS",
+      "statement": "In surroundings at rest at T, chance gathers a usable energy F at one place with a frequency of order exp(-F/kT), so the most it can be expected to gather once is k T ln(number of tries): about 254 k T, 1e-18 J at 300 K, for all the atoms of the visible universe trying 1e13 times a second for its whole age. A thing that must burn and needs more than that to pass its least size is not started by such luck; it needs a push, or stages. Stages that stay add their times, m tau exp(F/(m kT)), so any height can be climbed; stages that fall back at a rate r while the next takes t multiply again, by 1 + r t each.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_FB2_BIRTH_BY_CHANCE"
+      ],
+      "note": "Wave FB2, core; limits C_FORM_NEEDS_A_START. Holds for surroundings at rest; where energy already flows, larger gatherings occur and count as a push. The energy a first living thing needed is not known, so nothing is said on how likely life is. Reading stages that stay as systems in systems is AI. Known: Einstein 1910, Simon 1962. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_FIRST_OR_THRIFTIEST_STAYS",
+      "statement": "Several forms on one steadily filled, leaking difference D. Self-starters (catch g D F, burn b F): the one with the least b/g is both the first that can begin while D builds up slowly and the one that stays, whoever was first; a sudden strong supply lets another lead for a while. It leaves the least of D unused, so the most of the supply, s - d b/g, goes through it; burn per form does not decide. Forms with a floor (catch g D F/(1 + F/K), burn p + b F) live only from D = (sqrt b + sqrt(p/K))^2/g on. One that is there holds D down, so a newcomer needs a larger push than on the empty field even if it could live on less, and below that push it dies: who came first can decide, and no rule says the best stays.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_FB3_WHICH_FORM_STAYS"
+      ],
+      "note": "Wave FB3, core; follows C_FORM_NEEDS_A_START. Extends the lowest-R* rule of layer 3 to forms with a least size. One well-mixed difference, steady supply, single stores, no help or harm between forms. Known in ecology as priority and Allee effects. Does not settle the most-entropy principle. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
       "statement": "Hypothesis: judging from what a viewer sees and an incomplete list of facts, the premises of paper 1 put together tell which of two kinds of thing lasts longer better than an expert who uses numbers over births, or store over net burn with missing facts taken as zero (score right less wrong, higher by 0.01 or more over seven simulated worlds).",
       "level": "FAILED",

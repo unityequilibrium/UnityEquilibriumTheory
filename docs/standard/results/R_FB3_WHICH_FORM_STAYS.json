@@ -1,0 +1,40 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_FB3_WHICH_FORM_STAYS",
+  "claim_id": "C_FIRST_OR_THRIFTIEST_STAYS",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "random sets of self-starters in which the one needing the least difference stayed",
+      "value": "12 of 12",
+      "uncertainty": "from a start 1000 times smaller",
+      "unit": "1"
+    },
+    {
+      "name": "least difference for a form with a floor",
+      "value": "(sqrt b + sqrt(p/K))^2/g",
+      "uncertainty": "exact; against a scan within 1e-6 on 20 random forms",
+      "unit": "1"
+    },
+    {
+      "name": "push a better form needs where another already is, over the push on the empty field",
+      "value": "more than 1.5 in the example",
+      "uncertainty": "example values chosen by AI",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "16 of 16",
+      "uncertainty": "unchanged copy passes; a first run was void because one test was wrong",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_which_form_stays.py",
+    "commit": "24fe1451d"
+  },
+  "artifacts": [],
+  "date": "2026-12-26",
+  "note": "Wave FB3. Derivation and tests by Claude Opus 5.6. Known parts: Tilman's rule, priority effects (Case 1990, abstract), Allee effects; Bruers 2007 and Han and others 2026 on the most-entropy principle (abstracts). The author has not yet read it. No external comparison. Not UET-distinct."
+}
