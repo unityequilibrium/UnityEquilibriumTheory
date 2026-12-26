@@ -4,7 +4,7 @@
 >
 > The Thai and English files have the same content. Edit both together.
 
-![Evidence](https://img.shields.io/badge/claims-208_L1_·_35_L2_·_12_FAILED-blue)
+![Evidence](https://img.shields.io/badge/claims-208_L1_·_35_L2_·_13_FAILED-blue)
 ![Topics](https://img.shields.io/badge/topics-6_research_·_13_future_concepts-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
@@ -146,7 +146,7 @@ What UET can add is a tested map of where one set of rules holds across fields, 
 ## 4. Evidence so far
 
 Levels follow [`docs/STANDARD.md`](docs/STANDARD.md): `L1` internally consistent, `L2` confronted with external data, `L3` externally replicated.
-The registry is [`docs/standard/claims.json`](docs/standard/claims.json) (258 claims: 3 at L0, 208 at L1, 35 at L2, 12 FAILED; none at L3).
+The registry is [`docs/standard/claims.json`](docs/standard/claims.json) (259 claims: 3 at L0, 208 at L1, 35 at L2, 13 FAILED; none at L3).
 Test criteria were committed and approved before each comparison. None of these comparisons was blind.
 
 **Failed** (kept as results, not hidden):

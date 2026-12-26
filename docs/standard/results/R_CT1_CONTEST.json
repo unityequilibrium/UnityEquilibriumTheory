@@ -1,0 +1,60 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_CT1_CONTEST",
+  "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
+  "level": "FAILED",
+  "outcome": "FAIL",
+  "numbers": [
+    {
+      "name": "score of the premises (right less wrong, mean of seven worlds)",
+      "value": 0.309,
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "score of the expert (count if births are known, else store over net burn, missing taken as zero)",
+      "value": 0.469,
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "difference; verdict fixed beforehand: LOSS at -0.01 or lower",
+      "value": -0.16,
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "answered and wrong among answers, premises",
+      "value": "31.0 percent; 0.11 percent",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "answered and wrong among answers, expert",
+      "value": "48.4 percent; 1.49 percent",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "wrong answer must cost this many right ones for the two to be equal",
+      "value": 24.3,
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
+      "name": "after the fact, other seed: wrong among answers when about 31 to 35 percent is answered, premises / plain count / expert",
+      "value": "0.16 / 0.33 (at 34.6 percent answered) / 0.59 percent",
+      "uncertainty": "exploratory; at 42 percent answered premises 1.9, count 2.0",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/03_lanes/persistence/uet_contest.py",
+    "commit": "2450721b8"
+  },
+  "artifacts": [
+    "core/07_artifacts/persistence/ct1_contest.json"
+  ],
+  "date": "2026-12-26",
+  "note": "Wave CT1, item 3 of core/RESEARCH_DESIGN_TH_2026-12-26.md. Rules, field, contestants, seed and verdict were committed (2450721b8) before the single run. Field and contestants were built by Claude Opus 5.6, so this is an internal contest. Cause, looked for afterwards with other seeds: the premises leave open what is not reported and are silent where an expert guess is still right 9 times in 10. At equal shares answered they are wrong less often than the expert but about as often as the plain count of numbers over births, so the added ranges bring next to nothing. The AI's expectation (fewer wrong answers, more silence) held; its expectation to be ahead in fed worlds did not. The failure hits the usefulness of the joined rules for this task, not the premises themselves."
+}

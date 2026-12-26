@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 119,
-    "entries": 1597,
+    "entries": 1598,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1338,
+      "research": 1339,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -610,8 +610,8 @@
     },
     {
       "path": "2026/2026-12-26.md",
-      "sha256": "6df9c1de144702f05cb4e8f1e141b56704eb717348e4107cc4c90a2566fb6d4b",
-      "entries": 5
+      "sha256": "e2be0063cd35837df7c6c7171846076ccae6246be73cd1d3973b449c5388d62d",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -32511,9 +32511,29 @@
       "source": "2026/2026-12-26.md",
       "anchor": "wave-bl1-things-seen-by-the-light-of-others",
       "start_line": 43,
-      "end_line": 51,
+      "end_line": 52,
       "title": "Wave BL1: things seen by the light of others",
-      "entry_sha256": "f75678137dc695df11b176361b1541ff045193c9a142f37cfd8c5a44c936a6bc",
+      "entry_sha256": "e16e044d74739d0e43f8610b25e3431911029c8e900393bd07867a73484fddd5",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-26",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-26.md#wave-ct1-contest-on-lifetimes-failed",
+      "source": "2026/2026-12-26.md",
+      "anchor": "wave-ct1-contest-on-lifetimes-failed",
+      "start_line": 53,
+      "end_line": 61,
+      "title": "Wave CT1: contest on lifetimes, FAILED",
+      "entry_sha256": "543082830af6ecbd537358849827288bf48c55dc84e9855d1b53388948cadd87",
       "stream": "research",
       "areas": [
         "research-core"

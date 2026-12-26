@@ -2137,3 +2137,9 @@ commit: d07d30813 (code) + this commit (records)
 - Evidence that a thing is there = usable energy of the light received / kT of the background. If all is at one temperature nothing can be seen (known). A stone sends on part of the Sun's usable energy and burns the rest.
 - Such light tells size and whiteness, not burn or store. The seen then lean to the long-lived if bigger things last longer, the opposite of R8.
 - Notes under A6 and R8 in both drafts, not yet read by the author. No evidence for UET over the field.
+
+## 2026-12-26 CT1: a contest where the answer is known: FAILED
+- Item 3 of the research design. Rules, field, seed and verdict committed (2450721b8) before the single run. Claude Opus 5.6 built field and contestants.
+- Which of two kinds lasts longer? The premises put together 0.31, an expert with known methods 0.47 (right less wrong): LOSS. C_PREMISES_RANK_LIVES_BETTER is FAILED.
+- Wrong less often (0.1 against 1.5 percent) but silent far more often. At equal shares answered no better than the plain count.
+- Both drafts say so in Section 9. The paper may not claim a better method. The planned test on real groups to show a gain has lost its reason.
