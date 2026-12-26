@@ -47,6 +47,34 @@ def test_evidence_in_a_film_is_the_energy_used_over_temperature():
         assert lc.evidence(lc.films(w, steps)) == pytest.approx(steps * lc.used_per_step(w), rel=1e-9)
 
 
+def test_a_known_start_adds_evidence_that_is_not_burnt_in_the_film():
+    for _ in range(20):
+        w, start = random_chain(), RNG.dirichlet([1.0, 1.0, 1.0]) * 0.97 + 0.01
+        steps = int(RNG.integers(1, 6))
+        used, end = lc.used_from(w, steps, start)
+        f = lc.films(w, steps, start)
+        assert used >= -1e-12 and lc.told_by_the_start(start, end) >= -1e-12
+        assert lc.evidence(f) == pytest.approx(used + lc.told_by_the_start(start, end), rel=1e-9)
+        assert lc.evidence(f) >= lc.least_sigma(lc.best_error(f)) - 1e-12
+    # steady: nothing is told by the start, and the two ways of counting what is used agree
+    w = random_chain()
+    used, end = lc.used_from(w, 4, lc.stationary(w))
+    assert used == pytest.approx(4 * lc.used_per_step(w), rel=1e-9)
+    assert lc.told_by_the_start(lc.stationary(w), end) == pytest.approx(0.0, abs=1e-12)
+
+
+def test_a_swing_known_to_start_on_the_left_tells_the_direction_for_nothing():
+    swing = np.array([[0.0, 1.0], [1.0, 0.0]])  # left goes to right and right to left, with no friction
+    used, _ = lc.used_from(swing, 1, [0.99, 0.01])
+    f = lc.films(swing, 1, [0.99, 0.01])
+    assert abs(used) < 1e-12
+    assert lc.best_error(f) == pytest.approx(0.01, rel=1e-12)
+    assert lc.evidence(f) == pytest.approx(lc.least_sigma(0.01), rel=1e-12)
+    # not knowing the start, a coin is as good; and after a full swing the known start tells nothing either
+    assert lc.best_error(lc.films(swing, 1, [0.5, 0.5])) == pytest.approx(0.5, rel=1e-12)
+    assert lc.best_error(lc.films(swing, 2, [0.99, 0.01])) == pytest.approx(0.5, rel=1e-12)
+
+
 def test_no_guess_on_any_film_beats_the_floor():
     gaps = []
     for _ in range(30):

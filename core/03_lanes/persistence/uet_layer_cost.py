@@ -20,6 +20,9 @@ Results [AI derivation; checked in core/05_tests/physics/test_layer_cost.py]
    A single step, or watching until one is sure, reaches the bound; many weak steps watched for a fixed time cost 10.8 k.
 3. To know the order of each neighbouring pair by itself costs that much for each pair. How many layers went by costs 2 N^2 k/Var for clocks
    without inertia, and has no such floor for others.
+   This holds for things in a steady state. If the viewer knows how the film began, the evidence is Sigma + D(end || start): a swing known to
+   start on the left tells before from after 99 times in 100 with nothing used up in the film. Such knowledge is a trace from before the
+   film; what it cost is not computed here.
 4. Anyone may pay. Seen in one film, a stone that uses nothing gets its direction from any neighbour that uses something; filmed apart it
    has none. What is not seen is lost as evidence, never gained.
 5. Who pays most. Per kilogram, what falls into a black hole: c^2/(k T_H). The hole in the middle of our galaxy, which is nearly idle, makes
@@ -27,7 +30,7 @@ Results [AI derivation; checked in core/05_tests/physics/test_layer_cost.py]
    Every horizon opens the same area for the same Sigma, 4 L_P^2 per k; the colder (larger) one opens more of it for one joule.
 
 Where it fails: Sigma is the most evidence there can be, not what an outside viewer gets (what goes into a hole shows only as area). The
-bound assumes that forward and backward are equally likely beforehand and that the process has reversible microscopic laws. The entropy of a
+bound assumes a steady state, that forward and backward are equally likely beforehand, and reversible microscopic laws. The entropy of a
 hole is Bekenstein and Hawking's, not counted in a laboratory. The number of layers is not a physical number, since anyone may slice time
 differently; Sigma between the same events is. Why the past had little entropy is not answered (R11). The mapping 'opening a layer' =
 'before and after can be told apart' is AI. Not UET-distinct.
@@ -66,9 +69,9 @@ def stationary(w):
     return np.linalg.lstsq(a, np.append(np.zeros(n), 1.0), rcond=None)[0]
 
 
-def films(w, steps):
-    """Every film of the given number of steps of the steady chain w, with its probability."""
-    p0 = stationary(w)
+def films(w, steps, start=None):
+    """Every film of the given number of steps of the chain w, with its probability; steady unless the shares at the start are given."""
+    p0 = stationary(w) if start is None else np.asarray(start, float)
     out = {}
     for path in itertools.product(range(len(w)), repeat=steps + 1):
         p = p0[path[0]]
@@ -103,6 +106,21 @@ def used_per_step(w):
     p = stationary(w)
     n = len(w)
     return sum((p[i] * w[i, j] - p[j] * w[j, i]) * log(w[i, j] / w[j, i]) for i in range(n) for j in range(i + 1, n))
+
+
+def used_from(w, steps, start):
+    """(entropy produced in k, shares at the end) when the chain runs from the given start: heat over temperature and the thing's own."""
+    p, total, n = np.asarray(start, float), 0.0, len(w)
+    for _ in range(steps):
+        q = p @ w
+        total += sum(p[i] * w[i, j] * log(p[i] * w[i, j] / (q[j] * w[j, i])) for i in range(n) for j in range(n) if p[i] * w[i, j] > 0.0)
+        p = q
+    return total, p
+
+
+def told_by_the_start(start, end):
+    """Evidence, in k, that comes from knowing the start alone: how far the shares at the end are from those at the start."""
+    return float(sum(e * log(e / s) for s, e in zip(start, end) if e > 0.0))
 
 
 def side_by_side(w1, w2):
