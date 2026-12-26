@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 119,
-    "entries": 1601,
+    "entries": 1602,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1342,
+      "research": 1343,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -610,8 +610,8 @@
     },
     {
       "path": "2026/2026-12-26.md",
-      "sha256": "67b73cdd531cd8ff7dcd39b13b5098a023e7af62b7b8ae5f4baccce98eab494a",
-      "entries": 9
+      "sha256": "3735e6db12c3c70254753d0bd7856623b7fed2c9449cddfabb7d8f67533a5423",
+      "entries": 10
     },
     {
       "path": "2026-08-14.md",
@@ -32591,9 +32591,29 @@
       "source": "2026/2026-12-26.md",
       "anchor": "wave-lc1-second-part-correction-and-the-join-to-the-premises",
       "start_line": 83,
-      "end_line": 91,
+      "end_line": 92,
       "title": "Wave LC1, second part: correction, and the join to the premises",
-      "entry_sha256": "0ffc3de7fa06db4c92549c734e89c82f643772bb27568b0b59960afda89cd0af",
+      "entry_sha256": "19086f534a5df36af22ed372f1a517f1100b96c9906d9692b7342d6114455624",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-26",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-26.md#uet_theory-draft-24-one-sentence-on-the-direction-of-time",
+      "source": "2026/2026-12-26.md",
+      "anchor": "uet_theory-draft-24-one-sentence-on-the-direction-of-time",
+      "start_line": 93,
+      "end_line": 101,
+      "title": "UET_THEORY draft 24: one sentence on the direction of time",
+      "entry_sha256": "0205d9cbdcfeac6fa3ebad91937ff050de11c73af3fb09da6b65cf94800015fc",
       "stream": "research",
       "areas": [
         "research-core"

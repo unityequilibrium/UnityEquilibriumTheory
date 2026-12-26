@@ -2155,3 +2155,6 @@ commit: d07d30813 (code) + this commit (records)
 - Correction: the floor of 4.5 kT holds in a steady state. A viewer who knows the start gains D(end || start) with nothing used up in the film. Two tests added, claim reworded.
 - Join: of the three kinds of things under A2, only those that must burn to keep their form have a before and after of their own; the others borrow it.
 - Both paper drafts say so under A2 and in Section 9, not yet read by the author. Why the past had more usable energy stays open. No evidence for UET over the field.
+
+## 2026-12-26 UET_THEORY draft 24
+- One sentence in Section 7, allowed by the author in chat ("แก้เลย"): why time has one direction is taken from the second law; which things carry a before and after of their own is answered (LC1). Equations, results and levels unchanged. Claude Opus 5.6.
