@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_LC1_LAYER_COST",
+  "claim_id": "C_BEFORE_AND_AFTER_IS_PAID_ONCE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "least entropy produced to tell the direction of a film with 1 percent error",
+      "value": 4.503,
+      "uncertainty": "exact expression (1 - 2e) ln[(1 - e)/e]",
+      "unit": "k"
+    },
+    {
+      "name": "the same when many weak steps are watched for a fixed time",
+      "value": 10.82,
+      "uncertainty": "0.01",
+      "unit": "k"
+    },
+    {
+      "name": "least usable energy used up for it among surroundings at 300 K",
+      "value": 1.87e-20,
+      "uncertainty": "0.01e-20",
+      "unit": "J"
+    },
+    {
+      "name": "a grain of 1 mg falling 1 mm and landing at 300 K, over that floor",
+      "value": 530000000000.0,
+      "uncertainty": "order of magnitude",
+      "unit": "1"
+    },
+    {
+      "name": "error of the best guess for a thing that uses nothing, filmed alone",
+      "value": 0.5,
+      "uncertainty": "exact",
+      "unit": "1"
+    },
+    {
+      "name": "entropy made by what falls into the hole in the middle of the galaxy, over that of 1e11 suns ending as heat at 2.7 K",
+      "value": "1.1e8 to 2.0e8",
+      "uncertainty": "published inflow 5.2e-9 to 9.5e-9 solar masses a year, from models",
+      "unit": "1"
+    },
+    {
+      "name": "the same per kilogram, over hydrogen burned in a star",
+      "value": 2e+16,
+      "uncertainty": "order of magnitude",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "33 of 33",
+      "uncertainty": "unchanged copy passes; 2 were missed at first and a test was added",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_layer_cost.py",
+    "commit": "a472b985d"
+  },
+  "artifacts": [],
+  "date": "2026-12-26",
+  "note": "Wave LC1, topic 0.26 page R30 and item 5 of core/RESEARCH_DESIGN_TH_2026-12-26.md, after the author confirmed that sinking means going forward in time. Derivation and tests by Claude Opus 5.6. The floor is Roldan and others 2015, eq. 9, not ours. Reading 'opening a layer' as 'before and after can be told apart' is AI. No external comparison. Not UET-distinct."
+}

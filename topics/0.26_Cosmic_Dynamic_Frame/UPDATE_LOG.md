@@ -300,3 +300,7 @@
 - Read "down" as "forward in time" [AI, not confirmed] and most of it is general relativity. "Opening the map" = each unit of time is paid for: clocks do cost usable energy; that a black hole dies each second does not fit.
 - Six points that do not fit what is measured are listed. The AI's earlier word on Hawking radiation for one who falls in is corrected.
 - Next question: the least usable energy to open one layer, and who pays.
+
+## 2026-12-26 R30, second part: what one layer costs and who pays (L1, core wave LC1)
+- The author confirmed the key: sinking is going forward in time. The page now answers the question it ended with.
+- Sinking is free; telling before from after is paid once, at least 4.5 k T0; what falls into black holes pays most. The hole receives and grows, it is not what is used up.

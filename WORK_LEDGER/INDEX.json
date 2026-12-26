@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 119,
-    "entries": 1599,
+    "entries": 1600,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1340,
+      "research": 1341,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -610,8 +610,8 @@
     },
     {
       "path": "2026/2026-12-26.md",
-      "sha256": "4f61ab0f65093fa05dd3b81791898a50fd4455d9b210439a20c1f1470c2b6b74",
-      "entries": 7
+      "sha256": "d421a0c090577f8f65d0ea3a303656e2a46d7dfde831a5fe74581019dc4d5479",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -32551,9 +32551,29 @@
       "source": "2026/2026-12-26.md",
       "anchor": "r30-the-authors-picture-of-layers-against-physics",
       "start_line": 63,
-      "end_line": 71,
+      "end_line": 72,
       "title": "R30: the author's picture of layers against physics",
-      "entry_sha256": "ee3ada2924648b85011ed03f966657f3e40afa140b53323e501e1d64faa0167b",
+      "entry_sha256": "9cefe11ac358f15974d887713a1c3822dc613b89cd5e0575da56f679db339b85",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-26",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-26.md#wave-lc1-what-it-costs-to-open-a-layer",
+      "source": "2026/2026-12-26.md",
+      "anchor": "wave-lc1-what-it-costs-to-open-a-layer",
+      "start_line": 73,
+      "end_line": 81,
+      "title": "Wave LC1: what it costs to open a layer",
+      "entry_sha256": "e9aadda38c4ecfeee9f531615add00b936d7b4921a9179dcbed3bdb50dc70c2d",
       "stream": "research",
       "areas": [
         "research-core"

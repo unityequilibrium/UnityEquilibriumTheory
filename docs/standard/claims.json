@@ -2069,6 +2069,15 @@
       "note": "Wave BL1, for paper 1, premise 6. Known: no sight at one temperature (Kirchhoff, Gabor, Brillouin 1951), no copies from light that is even from all sides (Riedel and Zurek 2010), Stein's lemma, Petela 1964, size and whiteness bias of asteroid counts. Leaves out sight by pull or touch, laser light, the viewer's own warmth. No external comparison. Not UET-distinct."
     },
     {
+      "claim_id": "C_BEFORE_AND_AFTER_IS_PAID_ONCE",
+      "statement": "Going forward in time costs nothing: a process that produces no entropy looks as likely run backward, and no guess of its direction beats a coin. To tell before from after with an error e, at least k (1 - 2e) ln[(1 - e)/e] of entropy must be produced, 4.50 k for 1 percent, so at least that times T0 of usable energy is used up. The floor is paid once and does not grow with the number of layers; the order of each neighbouring pair by itself costs it for each pair. The payer may be anything seen in the same film: a stone that uses nothing takes its direction from a neighbour that uses something, and has none when filmed alone; what is not seen is lost as evidence, never gained. Per kilogram, what falls into a black hole pays most, c^2/(k T_H), and at every horizon each k opens the same area, 4 L_P^2, so a colder horizon opens more area for each joule.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_LC1_LAYER_COST"
+      ],
+      "note": "Wave LC1, topic 0.26 (R30). Known: evidence in a film = entropy produced (Kawai and others 2007, Feng and Crooks 2008), the floor (Roldan and others 2015, eq. 9), area per entropy (Bekenstein, Hawking). Joined here with the author's layers and with who pays; that mapping is AI. Sigma is the most evidence there can be, not what an outside viewer gets. Does not say why the past had little entropy. No external comparison. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
       "statement": "Hypothesis: judging from what a viewer sees and an incomplete list of facts, the premises of paper 1 put together tell which of two kinds of thing lasts longer better than an expert who uses numbers over births, or store over net burn with missing facts taken as zero (score right less wrong, higher by 0.01 or more over seven simulated worlds).",
       "level": "FAILED",

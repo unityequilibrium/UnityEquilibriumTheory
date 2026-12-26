@@ -2143,3 +2143,9 @@ commit: d07d30813 (code) + this commit (records)
 - Which of two kinds lasts longer? The premises put together 0.31, an expert with known methods 0.47 (right less wrong): LOSS. C_PREMISES_RANK_LIVES_BETTER is FAILED.
 - Wrong less often (0.1 against 1.5 percent) but silent far more often. At equal shares answered no better than the plain count.
 - Both drafts say so in Section 9. The paper may not claim a better method. The planned test on real groups to show a gain has lost its reason.
+
+## 2026-12-26 LC1: what it costs to open a layer (L1)
+- The author confirmed that sinking = going forward in time. uet_layer_cost.py, 14 tests, C_BEFORE_AND_AFTER_IS_PAID_ONCE at L1. Claude Opus 5.6. Item 5 of the research design.
+- Sinking is free. Telling before from after costs at least 4.50 k T0 for 1 percent error, once, whatever the number of layers (floor: Roldan and others 2015).
+- Anyone in the same film may pay; what falls into a black hole pays most per kilogram, and only at a horizon does the payment open area.
+- Paper drafts not changed. The mapping to 'opening a layer' is AI. No evidence for UET over the field.
