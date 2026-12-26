@@ -2165,3 +2165,7 @@ commit: d07d30813 (code) + this commit (records)
 - A note does not say which end it is about; with its maker in the film and running steadily, LC1's floor of 4.50 k returns.
 - Trace and 'opening the map' are counted in the same thing, the store. Paper drafts: Thai 9, English 7, a note under A6, not yet read by the author.
 - Why the past had so much stays open, and is sharper: a direction needs 0.64 k, our part of the universe could hold about 1e122 k. No evidence for UET over the field.
+
+## 2026-12-26 A real problem to try: phone masts in a blackout (question brief, L0)
+- The author asked whether the equation is of any use and told Claude to pick a real problem. Picked by AI (Claude Opus 5.6): the Iberian blackout of 28 April 2025.
+- Usefulness is only claimed if counting dependence and limited paths beats two simple rivals. No data opened, no card; some published figures were seen and are listed in the brief.
