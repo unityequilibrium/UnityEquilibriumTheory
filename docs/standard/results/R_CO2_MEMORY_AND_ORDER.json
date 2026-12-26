@@ -1,0 +1,46 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_CO2_MEMORY_AND_ORDER",
+  "claim_id": "C_TRACE_LETS_A_FEW_BEGIN",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "least product of the chance to meet again and the chance to remember for order between two",
+      "value": 0.667,
+      "uncertainty": "exact in the model, 2/3",
+      "unit": "1"
+    },
+    {
+      "name": "least part of meetings with their own kind for a few to gain more, at product 0.9",
+      "value": 0.0909,
+      "uncertainty": "exact in the model, 1/11",
+      "unit": "1"
+    },
+    {
+      "name": "the same without memory",
+      "value": 0.5,
+      "uncertainty": "exact in the model",
+      "unit": "1"
+    },
+    {
+      "name": "least number of meetings in the time a trace lasts",
+      "value": 2,
+      "uncertainty": "exact when they always meet again; more otherwise",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "18 of 18",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_memory_and_order.py",
+    "commit": "565951def"
+  },
+  "artifacts": [],
+  "date": "2026-12-27",
+  "note": "Wave CO2, what CO1 left out. Derivation and tests by Claude Opus 5.6. Known: Trivers 1971, Axelrod and Hamilton 1981 (abstract), Nowak and Sigmund 1998 (abstract). The author has not yet read it. No external comparison. Not UET-distinct."
+}

@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 119,
-    "entries": 1609,
+    "sources": 120,
+    "entries": 1612,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1350,
+      "research": 1353,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -612,6 +612,11 @@
       "path": "2026/2026-12-26.md",
       "sha256": "c5232bb3dada17eb68f72ec5949de1bd11cf0c9946c90328684183a0371b66fe",
       "entries": 17
+    },
+    {
+      "path": "2026/2026-12-27.md",
+      "sha256": "bb2bc082c5c10ee73c263f6c2168cde03d78cb98c1509815c4330435b4a3c6c2",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -32764,6 +32769,66 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-26",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-27.md#wave-co1-conflict-and-order",
+      "source": "2026/2026-12-27.md",
+      "anchor": "wave-co1-conflict-and-order",
+      "start_line": 3,
+      "end_line": 12,
+      "title": "Wave CO1: conflict and order",
+      "entry_sha256": "bb8bb388a9a9d1ae7bf86cc63da7f56a7cc6593f498254576aaf19ed6102829d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-27",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-27.md#wave-co2-memory-and-the-beginning-of-order",
+      "source": "2026/2026-12-27.md",
+      "anchor": "wave-co2-memory-and-the-beginning-of-order",
+      "start_line": 13,
+      "end_line": 22,
+      "title": "Wave CO2: memory and the beginning of order",
+      "entry_sha256": "bc9552a46973c5a627f8c4a13477009029dc6940ddd248c8fdfdd2403349f9a5",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-27",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-27.md#the-birth-of-forms-read-against-pipe-flow",
+      "source": "2026/2026-12-27.md",
+      "anchor": "the-birth-of-forms-read-against-pipe-flow",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "The birth of forms read against pipe flow",
+      "entry_sha256": "3a3924127be0baad75ff07fdc842ebd81b78a882dff7f829908392ec54e8f0ff",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-27",
       "legacy_root_path": false
     },
     {

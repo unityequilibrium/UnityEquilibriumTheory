@@ -6,10 +6,13 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1350. Counts describe records, not accomplishments.
+Indexed entries: 1353. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-27 | [The birth of forms read against pipe flow](2026/2026-12-27.md#the-birth-of-forms-read-against-pipe-flow) (L23) | research-core | explicit_stream_and_area |
+| 2026-12-27 | [Wave CO2: memory and the beginning of order](2026/2026-12-27.md#wave-co2-memory-and-the-beginning-of-order) (L13) | research-core | explicit_stream_and_area |
+| 2026-12-27 | [Wave CO1: conflict and order](2026/2026-12-27.md#wave-co1-conflict-and-order) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-26 | [UET_THEORY draft 25: how a form begins, and small forms joining](2026/2026-12-26.md#uet_theory-draft-25-how-a-form-begins-and-small-forms-joining) (L163) | research-core | explicit_stream_and_area |
 | 2026-12-26 | [Wave FB4: when small forms become one larger form](2026/2026-12-26.md#wave-fb4-when-small-forms-become-one-larger-form) (L153) | research-core | explicit_stream_and_area |
 | 2026-12-26 | [Wave FB3: which form stays](2026/2026-12-26.md#wave-fb3-which-form-stays) (L143) | research-core | explicit_stream_and_area |

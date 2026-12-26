@@ -1,0 +1,40 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_CO1_CONFLICT_AND_ORDER",
+  "claim_id": "C_CONFLICT_DOES_NOT_START_ORDER",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "part of the supply burnt on the quarrel by ten equal contestants",
+      "value": 0.9,
+      "uncertainty": "exact in the model, (m-1)/m",
+      "unit": "1"
+    },
+    {
+      "name": "fewest of ten for whom joining pays",
+      "value": 8,
+      "uncertainty": "exact in the model",
+      "unit": "members"
+    },
+    {
+      "name": "fewest of a hundred for whom joining pays",
+      "value": 91,
+      "uncertainty": "exact in the model",
+      "unit": "members"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "14 of 14",
+      "uncertainty": "unchanged copy passes; 1 was missed at first and a test was widened",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_conflict_and_order.py",
+    "commit": "e2263b2ce"
+  },
+  "artifacts": [],
+  "date": "2026-12-27",
+  "note": "Wave CO1, the author's third point of 2026-12-23. Derivation and tests by Claude Opus 5.6. Known parts: Tullock 1980 and Salant, Switzer and Reynolds 1983 (textbook knowledge, originals not opened); Frank 1995, Reeve and Hoelldobler 2007 (abstracts). The author has not yet read it. No external comparison. Not UET-distinct."
+}

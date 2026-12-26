@@ -2195,3 +2195,18 @@ commit: d07d30813 (code) + this commit (records)
 ## 2026-12-26 UET_THEORY draft 25
 - Five sentences allowed by the author in chat ("ใส่เลย"), word for word: how a form begins (four, item 1) and small forms joining (one, item 2), from waves FB1 to FB4.
 - Main equation, earlier results and levels unchanged. Paper not changed. Claude Opus 5.6.
+
+## 2026-12-27 CO1: conflict and order
+- uet_conflict_and_order.py, 8 tests, C_CONFLICT_DOES_NOT_START_ORDER at L1. Claude Opus 5.6. The author's third point of 2026-12-23.
+- Order within a group moves the conflict up a level, as the author said. Conflict makes order worth having but does not start it unless most join (8 of 10).
+- Correction: the map of 2026-12-23 missed that biology has the second half (Frank 1995, Reeve and Hoelldobler 2007). Core text unchanged. No evidence for UET over the field.
+
+## 2026-12-27 CO2: memory and the beginning of order
+- uet_memory_and_order.py, 6 tests, C_TRACE_LETS_A_FEW_BEGIN at L1. Claude Opus 5.6.
+- Order between two stands if chance to meet again times chance to remember is at least 2/3; then a few can begin, if the quarrel is local. On one common supply memory does not help.
+- Joins the trace to the beginning of order. Known in repeated games; no evidence for UET over the field. Core text unchanged.
+
+## 2026-12-27 The birth of forms read against pipe flow (L0, no claim)
+- Fits: turbulence in a pipe needs a push, and the push needed falls as the flow gets faster. The power of that fall decides nothing: definitions differ between works and ours depends on a chosen exponent.
+- Correction on the page: three kinds of form, not two; one whose burn fades with it may still need a push because its catch fades faster (already in the FB1 code).
+- Open: chance can also end a form (puffs die at random). Claude Opus 5.6. Abstracts only.

@@ -2123,6 +2123,24 @@
       "note": "Wave FB4, core. Gives one case of the author's point of 2026-12-23 that the larger system is the common condition of the smaller ones, an effect downward the core lacked. Sharing a and holding h are inputs; equal members, one difference, no quarrel or division of work inside. Known pieces in biology and economics. Not UET-distinct."
     },
     {
+      "claim_id": "C_CONFLICT_DOES_NOT_START_ORDER",
+      "statement": "Equal forms that adjust, on one supply V, each taking a share in proportion to the effort it burns: m of them burn the part (m-1)/m of the supply on the quarrel and keep V/m^2 each. A rule that stops the quarrel inside groups leaves it between the groups, which burn (m-1)/m of the supply for m groups, so order moves the conflict up a level and only one group of all ends it. Order pays for all together while the rule takes less than V(m-1)/m^2 per member. It does not begin with a few: k of m that join keep V/(m-k+1)^2 together, less than before unless most join, 8 of 10 or 91 of 100 at least, while the rest gain without joining. A saving of another kind, such as a shared least burn, can start small groups.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_CO1_CONFLICT_AND_ORDER"
+      ],
+      "note": "Wave CO1, core; joins the author's point 'conflict squeezes out order, which leads to new conflict' to C_FORM_NEEDS_A_START and C_GROUP_BECOMES_THE_CONDITION. For forms that adjust their effort, not for stones or flames. No kinship; repeated dealings and memory are in C_TRACE_LETS_A_FEW_BEGIN. Both halves are known in biology and economics. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_TRACE_LETS_A_FEW_BEGIN",
+      "statement": "Two forms that adjust meet over V: quarrelling both keep V/4, holding back both keep V/2, one that goes on against one that holds back takes V. If they meet again with chance w and a wrong is remembered at a meeting with chance q, order between two that remember stands against one that always takes if and only if w q >= 2/3. Among many that always take, a few that remember gain more once more than (1 - w q)/(2 - w q) of their meetings are with their own kind: half without memory, 1 in 11 at w q = 0.9. A trace that fades must last for at least two meetings on average. This needs a quarrel that is local: on one common supply outsiders gain from those who stop, and memory does not change that (C_CONFLICT_DOES_NOT_START_ORDER).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_CO2_MEMORY_AND_ORDER"
+      ],
+      "note": "Wave CO2, core; joins the trace (C_TRACE_STORE) to the beginning of order. Only for forms that can remember. Two at a time, equal strength, no mistakes, one simple way of answering, gains compared while rememberers are few. All known in the theory of repeated games; reading memory as the trace of the theory is AI. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
       "statement": "Hypothesis: judging from what a viewer sees and an incomplete list of facts, the premises of paper 1 put together tell which of two kinds of thing lasts longer better than an expert who uses numbers over births, or store over net burn with missing facts taken as zero (score right less wrong, higher by 0.01 or more over seven simulated worlds).",
       "level": "FAILED",
