@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 119,
-    "entries": 1608,
+    "entries": 1609,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1349,
+      "research": 1350,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -610,8 +610,8 @@
     },
     {
       "path": "2026/2026-12-26.md",
-      "sha256": "47de6c39777113aeb10b953f85e99e7922771cdc724d05d167abac4dbb9183db",
-      "entries": 16
+      "sha256": "c5232bb3dada17eb68f72ec5949de1bd11cf0c9946c90328684183a0371b66fe",
+      "entries": 17
     },
     {
       "path": "2026-08-14.md",
@@ -32731,9 +32731,29 @@
       "source": "2026/2026-12-26.md",
       "anchor": "wave-fb4-when-small-forms-become-one-larger-form",
       "start_line": 153,
-      "end_line": 161,
+      "end_line": 162,
       "title": "Wave FB4: when small forms become one larger form",
-      "entry_sha256": "7741d8cbe5d8766e3255c08a6aa10d9d17a910312d5c08c32ce0be3a2294ba29",
+      "entry_sha256": "3496549a0d7c95cec6eeaef6182b6d4ce257afd817552a9c52a9581e58f49553",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-26",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-26.md#uet_theory-draft-25-how-a-form-begins-and-small-forms-joining",
+      "source": "2026/2026-12-26.md",
+      "anchor": "uet_theory-draft-25-how-a-form-begins-and-small-forms-joining",
+      "start_line": 163,
+      "end_line": 171,
+      "title": "UET_THEORY draft 25: how a form begins, and small forms joining",
+      "entry_sha256": "51acb2cbdb2469bc3728d01409271f31194d5c4a194c23f71a9ae596b1b1d9df",
       "stream": "research",
       "areas": [
         "research-core"

@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1349. Counts describe records, not accomplishments.
+Indexed entries: 1350. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-26 | [UET_THEORY draft 25: how a form begins, and small forms joining](2026/2026-12-26.md#uet_theory-draft-25-how-a-form-begins-and-small-forms-joining) (L163) | research-core | explicit_stream_and_area |
 | 2026-12-26 | [Wave FB4: when small forms become one larger form](2026/2026-12-26.md#wave-fb4-when-small-forms-become-one-larger-form) (L153) | research-core | explicit_stream_and_area |
 | 2026-12-26 | [Wave FB3: which form stays](2026/2026-12-26.md#wave-fb3-which-form-stays) (L143) | research-core | explicit_stream_and_area |
 | 2026-12-26 | [Wave FB2: what luck can start](2026/2026-12-26.md#wave-fb2-what-luck-can-start) (L133) | research-core | explicit_stream_and_area |

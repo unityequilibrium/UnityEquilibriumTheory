@@ -2191,3 +2191,7 @@ commit: d07d30813 (code) + this commit (records)
 - uet_joined_forms.py, 8 tests, C_GROUP_BECOMES_THE_CONDITION at L1. Claude Opus 5.6. Answers point 1 of the author's four (2026-12-23) in one case.
 - Joining pays when part of the least burn is shared and holding is cheap; there is a best size; with short supply members cannot go back, with plenty they can.
 - A first guess was too broad and is corrected on the page. Known pieces; no evidence for UET over the field.
+
+## 2026-12-26 UET_THEORY draft 25
+- Five sentences allowed by the author in chat ("ใส่เลย"), word for word: how a form begins (four, item 1) and small forms joining (one, item 2), from waves FB1 to FB4.
+- Main equation, earlier results and levels unchanged. Paper not changed. Claude Opus 5.6.
