@@ -304,3 +304,4 @@
 ## 2026-12-26 R30, second part: what one layer costs and who pays (L1, core wave LC1)
 - The author confirmed the key: sinking is going forward in time. The page now answers the question it ended with.
 - Sinking is free; telling before from after is paid once, at least 4.5 k T0; what falls into black holes pays most. The hole receives and grows, it is not what is used up.
+- The author confirmed "opening the map" = making before and after separable. Corrected: the floor needs a steady state; a viewer who knows the start needs nothing burnt in the film.

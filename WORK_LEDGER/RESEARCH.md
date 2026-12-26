@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1341. Counts describe records, not accomplishments.
+Indexed entries: 1342. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-26 | [Wave LC1, second part: correction, and the join to the premises](2026/2026-12-26.md#wave-lc1-second-part-correction-and-the-join-to-the-premises) (L83) | research-core | explicit_stream_and_area |
 | 2026-12-26 | [Wave LC1: what it costs to open a layer](2026/2026-12-26.md#wave-lc1-what-it-costs-to-open-a-layer) (L73) | research-core | explicit_stream_and_area |
 | 2026-12-26 | [R30: the author's picture of layers against physics](2026/2026-12-26.md#r30-the-authors-picture-of-layers-against-physics) (L63) | research-core | explicit_stream_and_area |
 | 2026-12-26 | [Wave CT1: contest on lifetimes, FAILED](2026/2026-12-26.md#wave-ct1-contest-on-lifetimes-failed) (L53) | research-core | explicit_stream_and_area |

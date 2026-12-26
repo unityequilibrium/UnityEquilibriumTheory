@@ -6,7 +6,7 @@
   "outcome": "PASS",
   "numbers": [
     {
-      "name": "least entropy produced to tell the direction of a film with 1 percent error",
+      "name": "least entropy produced in a steady state to tell the direction of a film with 1 percent error",
       "value": 4.503,
       "uncertainty": "exact expression (1 - 2e) ln[(1 - e)/e]",
       "unit": "k"
@@ -36,6 +36,12 @@
       "unit": "1"
     },
     {
+      "name": "evidence in a film with a known start, over entropy produced plus D(end || start)",
+      "value": "equal within 1e-9 on 20 random chains",
+      "uncertainty": null,
+      "unit": "1"
+    },
+    {
       "name": "entropy made by what falls into the hole in the middle of the galaxy, over that of 1e11 suns ending as heat at 2.7 K",
       "value": "1.1e8 to 2.0e8",
       "uncertainty": "published inflow 5.2e-9 to 9.5e-9 solar masses a year, from models",
@@ -49,16 +55,16 @@
     },
     {
       "name": "deliberate errors caught by the tests",
-      "value": "33 of 33",
+      "value": "38 of 38",
       "uncertainty": "unchanged copy passes; 2 were missed at first and a test was added",
       "unit": "1"
     }
   ],
   "producer": {
     "script": "core/05_tests/physics/test_layer_cost.py",
-    "commit": "a472b985d"
+    "commit": "7123ffd3b"
   },
   "artifacts": [],
   "date": "2026-12-26",
-  "note": "Wave LC1, topic 0.26 page R30 and item 5 of core/RESEARCH_DESIGN_TH_2026-12-26.md, after the author confirmed that sinking means going forward in time. Derivation and tests by Claude Opus 5.6. The floor is Roldan and others 2015, eq. 9, not ours. Reading 'opening a layer' as 'before and after can be told apart' is AI. No external comparison. Not UET-distinct."
+  "note": "Wave LC1, topic 0.26 page R30 and item 5 of core/RESEARCH_DESIGN_TH_2026-12-26.md, after the author confirmed that sinking means going forward in time. Derivation and tests by Claude Opus 5.6. The floor is Roldan and others 2015, eq. 9, not ours. Reading 'opening the map' as 'before and after can be told apart' was proposed by AI and confirmed by the author on 2026-12-26. First registered from a472b985d without the condition of a steady state; corrected in 7123ffd3b. No external comparison. Not UET-distinct."
 }
