@@ -305,3 +305,8 @@
 - The author confirmed the key: sinking is going forward in time. The page now answers the question it ended with.
 - Sinking is free; telling before from after is paid once, at least 4.5 k T0; what falls into black holes pays most. The hole receives and grows, it is not what is used up.
 - The author confirmed "opening the map" = making before and after separable. Corrected: the floor needs a steady state; a viewer who knows the start needs nothing burnt in the film.
+
+## 2026-12-26 R30, third part: knowing how the story began (L1, core wave KS1)
+- Such knowledge is a trace, and a trace needs an empty place: at least 0.64 kT of usable energy stands behind it for 1 percent error. It must be there, it need not be used up.
+- Three ways side by side: a candle 4.50, a drop that forgets 3.61, a swing 0.64 kT. With the one who wipes and writes in the film, 4.50 again.
+- The author's first kill (clearing a slot) matches the emptied page [AI].

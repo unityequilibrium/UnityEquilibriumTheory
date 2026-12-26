@@ -2158,3 +2158,10 @@ commit: d07d30813 (code) + this commit (records)
 
 ## 2026-12-26 UET_THEORY draft 24
 - One sentence in Section 7, allowed by the author in chat ("แก้เลย"): why time has one direction is taken from the second law; which things carry a before and after of their own is answered (LC1). Equations, results and levels unchanged. Claude Opus 5.6.
+
+## 2026-12-26 KS1: what stands behind knowing how the film began
+- uet_known_start.py, 22 tests, C_KNOWN_START_IS_A_STORE at L1. Claude Opus 5.6. Left open by LC1.
+- To tell before from after from a known start, a store of at least kT[ln 2 - h(e)] must be there, 0.64 kT for 1 percent; it is used up only if the thing forgets its start (then at least 3.61 kT).
+- A note does not say which end it is about; with its maker in the film and running steadily, LC1's floor of 4.50 k returns.
+- Trace and 'opening the map' are counted in the same thing, the store. Paper drafts: Thai 9, English 7, a note under A6, not yet read by the author.
+- Why the past had so much stays open, and is sharper: a direction needs 0.64 k, our part of the universe could hold about 1e122 k. No evidence for UET over the field.

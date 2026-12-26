@@ -2078,6 +2078,15 @@
       "note": "Wave LC1, topic 0.26 (R30). Corrected the same day: the first wording left out that the floor needs a steady state. Known: evidence in a film = entropy produced (Kawai and others 2007, Feng and Crooks 2008), the floor (Roldan and others 2015, eq. 9), area per entropy (Bekenstein, Hawking). Joined here with the author's layers and with who pays; the mapping of 'opening the map' to telling before from after was proposed by AI and confirmed by the author on 2026-12-26. Sigma is the most evidence there can be, not what an outside viewer gets. Does not say why the past had little entropy. No external comparison. Not UET-distinct."
     },
     {
+      "claim_id": "C_KNOWN_START_IS_A_STORE",
+      "statement": "Knowing how a film began stands on a store of usable energy. For a thing that uses nothing at rest, the information its film gives about the direction is D(start || rest) less what the even mixture of the film and its reverse keeps. So to tell before from after with an error e, a store of at least k T [ln 2 - h(e)] must be there at the start: 0.637 k T for 1 percent, k T ln 2 for never wrong. A swing reaches it with nothing used up, and only the first and the last picture count. A note about the start adds the information it holds to the store, and emptying the page for it takes at least as much, so setting a thing and noting where it is come to the same. A thing that ends by forgetting its start needs about k T [ln(1/e) - 1], 3.61 k T for 1 percent, all of it used up on the way. A note does not say which end of the film it is about: when that is not known the guess stays at one half, and when the machine that empties, writes and keeps the order is in the film and runs steadily, the floor of 4.50 k of C_BEFORE_AND_AFTER_IS_PAID_ONCE holds for all of it together. A whole world whose law has no direction must have begun away from rest by at least the same 0.64 k for any film in it to have one.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_KS1_KNOWN_START"
+      ],
+      "note": "Wave KS1, topic 0.26 (R30). Joins the trace (C_TRACE_STORE, C_FRAME_STORE) with telling before from after (LC1): both are counted in the store. Known parts: Feng and Crooks 2008, Sagawa and Ueda 2009, Esposito and Van den Broeck 2011, Wolpert and Kipper 2024. Reading knowledge of the start as a store is AI. That a direction asks for so little makes the question why the past had so much usable energy sharper, it does not answer it; the state of rest of a whole world is assumed, which with gravity is not settled. No external comparison. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
       "statement": "Hypothesis: judging from what a viewer sees and an incomplete list of facts, the premises of paper 1 put together tell which of two kinds of thing lasts longer better than an expert who uses numbers over births, or store over net burn with missing facts taken as zero (score right less wrong, higher by 0.01 or more over seven simulated worlds).",
       "level": "FAILED",

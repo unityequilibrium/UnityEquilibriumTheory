@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 119,
-    "entries": 1602,
+    "entries": 1603,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1343,
+      "research": 1344,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -610,8 +610,8 @@
     },
     {
       "path": "2026/2026-12-26.md",
-      "sha256": "3735e6db12c3c70254753d0bd7856623b7fed2c9449cddfabb7d8f67533a5423",
-      "entries": 10
+      "sha256": "7e15ebae0fcdec0da95aa778268a3470f6961ec68e9133020b4790692eea5ca8",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -32611,9 +32611,29 @@
       "source": "2026/2026-12-26.md",
       "anchor": "uet_theory-draft-24-one-sentence-on-the-direction-of-time",
       "start_line": 93,
-      "end_line": 101,
+      "end_line": 102,
       "title": "UET_THEORY draft 24: one sentence on the direction of time",
-      "entry_sha256": "0205d9cbdcfeac6fa3ebad91937ff050de11c73af3fb09da6b65cf94800015fc",
+      "entry_sha256": "46d4ae672c3c20046eda2a0061a677c32160149806f25f1abe6d0087f8b39906",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-26",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-26.md#wave-ks1-what-stands-behind-knowing-how-the-film-began",
+      "source": "2026/2026-12-26.md",
+      "anchor": "wave-ks1-what-stands-behind-knowing-how-the-film-began",
+      "start_line": 103,
+      "end_line": 111,
+      "title": "Wave KS1: what stands behind knowing how the film began",
+      "entry_sha256": "8988499adae78b28e5086a7ad86828be1d07594533cc22e62b56c0cf72b72f37",
       "stream": "research",
       "areas": [
         "research-core"

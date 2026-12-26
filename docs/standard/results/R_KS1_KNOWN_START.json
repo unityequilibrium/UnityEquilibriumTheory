@@ -1,0 +1,76 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_KS1_KNOWN_START",
+  "claim_id": "C_KNOWN_START_IS_A_STORE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "least store at the start to tell the direction with 1 percent error, for a thing that uses nothing at rest",
+      "value": 0.637,
+      "uncertainty": "exact expression ln 2 - h(e)",
+      "unit": "k T"
+    },
+    {
+      "name": "the same for never being wrong",
+      "value": 0.693,
+      "uncertainty": "exact, ln 2",
+      "unit": "k T"
+    },
+    {
+      "name": "least entropy produced in a steady state for 1 percent error, for comparison (LC1)",
+      "value": 4.503,
+      "uncertainty": "exact expression",
+      "unit": "k"
+    },
+    {
+      "name": "least store at the start for 1 percent error when the thing ends by forgetting its start",
+      "value": 3.605,
+      "uncertainty": "exact within the model; ln(1/e) - 1 for small e",
+      "unit": "k T"
+    },
+    {
+      "name": "work to empty a page by slow lifting, over the least store, when done in 800 stages, 1 percent error left",
+      "value": 1.0022,
+      "uncertainty": "falls as 1/stages",
+      "unit": "1"
+    },
+    {
+      "name": "error of the best guess with a perfect note about one end of the film, not known which",
+      "value": 0.5,
+      "uncertainty": "exact",
+      "unit": "1"
+    },
+    {
+      "name": "error of the best guess for a machine that empties, writes and swings with nothing used up",
+      "value": 0.5,
+      "uncertainty": "exact",
+      "unit": "1"
+    },
+    {
+      "name": "least energy that must stand behind the knowledge at 300 K, 1 percent error",
+      "value": 2.64e-21,
+      "uncertainty": "0.01e-21",
+      "unit": "J"
+    },
+    {
+      "name": "most entropy our part of the universe could hold (last horizon, Planck 2018)",
+      "value": 3.3e+122,
+      "uncertainty": "0.1e122; assumes flat Lambda-CDM",
+      "unit": "k"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "51 of 51",
+      "uncertainty": "unchanged copy passes; 5 of 52 were missed at first: one line was not needed and was removed, four tests were too symmetric and were widened",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_known_start.py",
+    "commit": "84f498e19"
+  },
+  "artifacts": [],
+  "date": "2026-12-26",
+  "note": "Wave KS1, topic 0.26 page R30, answers what LC1 left open. Derivation and tests by Claude Opus 5.6. Field: the information a film gives about its direction is a Jensen-Shannon divergence, at most ln 2 (Feng and Crooks 2008); measuring and wiping cost at least k T I (Sagawa and Ueda 2009); a memory of the past needs a ready state made by raising the entropy of the whole (Wolpert and Kipper 2024). The floors ln 2 - h(e) and ln(1/e) - 1 were not found written down in one evening of searching, which is weak evidence; they follow in a few lines. Classical separate states, one temperature, even odds beforehand. The author has not yet read it. No external comparison. Not UET-distinct."
+}
