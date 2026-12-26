@@ -2186,3 +2186,8 @@ commit: d07d30813 (code) + this commit (records)
 - uet_which_form_stays.py, 6 tests, C_FIRST_OR_THRIFTIEST_STAYS at L1. Claude Opus 5.6.
 - Self-starters: the one that lives on the least difference stays. With a floor: the first one can keep a better one out, so being there does not mean being best.
 - Known in ecology (Tilman, priority effects); joined here to birth. No evidence for UET over the field.
+
+## 2026-12-26 FB4: when small forms become one larger form
+- uet_joined_forms.py, 8 tests, C_GROUP_BECOMES_THE_CONDITION at L1. Claude Opus 5.6. Answers point 1 of the author's four (2026-12-23) in one case.
+- Joining pays when part of the least burn is shared and holding is cheap; there is a best size; with short supply members cannot go back, with plenty they can.
+- A first guess was too broad and is corrected on the page. Known pieces; no evidence for UET over the field.

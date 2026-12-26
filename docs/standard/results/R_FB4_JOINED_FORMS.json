@@ -1,0 +1,40 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_FB4_JOINED_FORMS",
+  "claim_id": "C_GROUP_BECOMES_THE_CONDITION",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "least difference on which n joined forms live",
+      "value": "(sqrt(b + h(n-1)) + sqrt(p n^(a-1)/K))^2/g",
+      "uncertainty": "exact for the model; checked against a scan within 1e-6",
+      "unit": "1"
+    },
+    {
+      "name": "best size in the example",
+      "value": 14.1,
+      "uncertainty": "inputs chosen by AI",
+      "unit": "members"
+    },
+    {
+      "name": "supplies for which six single ones could live but a member of the group cannot leave, example",
+      "value": "about 7.9 to 9.9",
+      "uncertainty": "leak 1; inputs chosen by AI",
+      "unit": "natural"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "15 of 15",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_joined_forms.py",
+    "commit": "456705f95"
+  },
+  "artifacts": [],
+  "date": "2026-12-26",
+  "note": "Wave FB4. Derivation and tests by Claude Opus 5.6. A first guess, that a group always shuts the door behind its members, was wrong and is corrected. Field: shared fixed costs, group size, ratchets in many-celled life (Libby and Ratcliff 2014, Libby and others 2016, abstracts). The author has not yet read it. No external comparison. Not UET-distinct."
+}

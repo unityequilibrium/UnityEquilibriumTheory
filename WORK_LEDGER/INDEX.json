@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 119,
-    "entries": 1607,
+    "entries": 1608,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1348,
+      "research": 1349,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -610,8 +610,8 @@
     },
     {
       "path": "2026/2026-12-26.md",
-      "sha256": "6029702609243318925df85fc0e81549b1226687fda4245413e5bc17713ecb7e",
-      "entries": 15
+      "sha256": "47de6c39777113aeb10b953f85e99e7922771cdc724d05d167abac4dbb9183db",
+      "entries": 16
     },
     {
       "path": "2026-08-14.md",
@@ -32711,9 +32711,29 @@
       "source": "2026/2026-12-26.md",
       "anchor": "wave-fb3-which-form-stays",
       "start_line": 143,
-      "end_line": 151,
+      "end_line": 152,
       "title": "Wave FB3: which form stays",
-      "entry_sha256": "58bc1e0c93efa52b13bd91aec9dd2a2d55a8cb06df709c7c63150dd88b169ef5",
+      "entry_sha256": "2113aad89d5d0a455fe39e69e831920f763bd0d8e16f4172ce5734faf841d65d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-26",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-26.md#wave-fb4-when-small-forms-become-one-larger-form",
+      "source": "2026/2026-12-26.md",
+      "anchor": "wave-fb4-when-small-forms-become-one-larger-form",
+      "start_line": 153,
+      "end_line": 161,
+      "title": "Wave FB4: when small forms become one larger form",
+      "entry_sha256": "7741d8cbe5d8766e3255c08a6aa10d9d17a910312d5c08c32ce0be3a2294ba29",
       "stream": "research",
       "areas": [
         "research-core"

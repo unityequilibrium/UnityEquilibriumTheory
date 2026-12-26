@@ -2114,6 +2114,15 @@
       "note": "Wave FB3, core; follows C_FORM_NEEDS_A_START. Extends the lowest-R* rule of layer 3 to forms with a least size. One well-mixed difference, steady supply, single stores, no help or harm between forms. Known in ecology as priority and Allee effects. Does not settle the most-entropy principle. Not UET-distinct."
     },
     {
+      "claim_id": "C_GROUP_BECOMES_THE_CONDITION",
+      "statement": "Forms with a floor that share part of it when joined (floor p n^a, a < 1, room n K) and burn h(n-1) more per unit of store for holding together live as a group of n from the difference (sqrt(b + h(n-1)) + sqrt(p n^(a-1)/K))^2/g on. Joining pays only when something is shared and holding is cheap, and there is a finite best size, larger for cheaper holding. Members put together grow at once if the floor saved exceeds the holding added. When supply is too short for single ones the group alone can live; in a window just above, single ones could live side by side but the group holds the difference below what one alone needs, so a member that leaves dies; with plenty it can leave. The larger system is then the condition of the smaller ones, without being there for their good.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_FB4_JOINED_FORMS"
+      ],
+      "note": "Wave FB4, core. Gives one case of the author's point of 2026-12-23 that the larger system is the common condition of the smaller ones, an effect downward the core lacked. Sharing a and holding h are inputs; equal members, one difference, no quarrel or division of work inside. Known pieces in biology and economics. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
       "statement": "Hypothesis: judging from what a viewer sees and an incomplete list of facts, the premises of paper 1 put together tell which of two kinds of thing lasts longer better than an expert who uses numbers over births, or store over net burn with missing facts taken as zero (score right less wrong, higher by 0.01 or more over seven simulated worlds).",
       "level": "FAILED",
