@@ -294,3 +294,9 @@
 - Gulfs fail the screen: opening and friction of Hudson Strait come from size and a numerical model, the arriving energy is not separable, and near the match the share hardly depends on the inputs (30 % in the ratio, about 3 % in the share).
 - The field has tested the share in light (26 dB at the match, Cai and others 2000) and sound (Romero-Garcia and others 2016). Credit to the formula, not to UET; level unchanged.
 - Open and ours: do things without life sit near the match? The theory does not say yet.
+
+## 2026-12-26 R30: sinking through layers, the author's picture against physics (reading only, L0)
+- The author asked for one page after rejecting two drawings. The picture was found in their own chats of May and October 2025, never read before by the AI. Claude Opus 5.6.
+- Read "down" as "forward in time" [AI, not confirmed] and most of it is general relativity. "Opening the map" = each unit of time is paid for: clocks do cost usable energy; that a black hole dies each second does not fit.
+- Six points that do not fit what is measured are listed. The AI's earlier word on Hawking radiation for one who falls in is corrected.
+- Next question: the least usable energy to open one layer, and who pays.

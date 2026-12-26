@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 119,
-    "entries": 1598,
+    "entries": 1599,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1339,
+      "research": 1340,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -610,8 +610,8 @@
     },
     {
       "path": "2026/2026-12-26.md",
-      "sha256": "e2be0063cd35837df7c6c7171846076ccae6246be73cd1d3973b449c5388d62d",
-      "entries": 6
+      "sha256": "4f61ab0f65093fa05dd3b81791898a50fd4455d9b210439a20c1f1470c2b6b74",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -32531,9 +32531,29 @@
       "source": "2026/2026-12-26.md",
       "anchor": "wave-ct1-contest-on-lifetimes-failed",
       "start_line": 53,
-      "end_line": 61,
+      "end_line": 62,
       "title": "Wave CT1: contest on lifetimes, FAILED",
-      "entry_sha256": "543082830af6ecbd537358849827288bf48c55dc84e9855d1b53388948cadd87",
+      "entry_sha256": "a97eec4fa16096f97d9400fde865809a029acb3bbc09829d61a0972106a6a558",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-26",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-26.md#r30-the-authors-picture-of-layers-against-physics",
+      "source": "2026/2026-12-26.md",
+      "anchor": "r30-the-authors-picture-of-layers-against-physics",
+      "start_line": 63,
+      "end_line": 71,
+      "title": "R30: the author's picture of layers against physics",
+      "entry_sha256": "ee3ada2924648b85011ed03f966657f3e40afa140b53323e501e1d64faa0167b",
       "stream": "research",
       "areas": [
         "research-core"

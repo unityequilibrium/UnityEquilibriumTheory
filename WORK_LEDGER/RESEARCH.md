@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1339. Counts describe records, not accomplishments.
+Indexed entries: 1340. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-26 | [R30: the author's picture of layers against physics](2026/2026-12-26.md#r30-the-authors-picture-of-layers-against-physics) (L63) | research-core | explicit_stream_and_area |
 | 2026-12-26 | [Wave CT1: contest on lifetimes, FAILED](2026/2026-12-26.md#wave-ct1-contest-on-lifetimes-failed) (L53) | research-core | explicit_stream_and_area |
 | 2026-12-26 | [Wave BL1: things seen by the light of others](2026/2026-12-26.md#wave-bl1-things-seen-by-the-light-of-others) (L43) | research-core | explicit_stream_and_area |
 | 2026-12-26 | [Wave US1: from using energy to being seen](2026/2026-12-26.md#wave-us1-from-using-energy-to-being-seen) (L33) | research-core | explicit_stream_and_area |
