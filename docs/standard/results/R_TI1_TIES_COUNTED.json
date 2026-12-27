@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_TI1_TIES_COUNTED",
+  "claim_id": "C_TIES_COUNTED",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "usable energy a part gains from its tie with no intake, two two-state parts, tie 1.5 T, B drawn by 1.5 T",
+      "value": 0.39,
+      "uncertainty": "example, exact",
+      "unit": "T"
+    },
+    {
+      "name": "largest overcount when N tightly tied parts are added",
+      "value": "N",
+      "uncertainty": "bound, reached by copies",
+      "unit": "1"
+    },
+    {
+      "name": "tie over what holds two equal uniform balls that touch, gravity",
+      "value": 0.4167,
+      "uncertainty": "exact, 5/12",
+      "unit": "1"
+    },
+    {
+      "name": "distance beyond which that share is below 1 %",
+      "value": 83.3,
+      "uncertainty": "exact for uniform balls",
+      "unit": "radii"
+    },
+    {
+      "name": "tie over the bonds inside two cubes of L cells a side",
+      "value": "1/(6 L)",
+      "uncertainty": "short pulls, three bonds a cell",
+      "unit": "1"
+    },
+    {
+      "name": "entropy of two equal holes joined with no loss over that of the two apart",
+      "value": 2.0,
+      "uncertainty": "exact in the known formula",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "30 of 30",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_ties_counted.py",
+    "commit": "d27403beb"
+  },
+  "artifacts": [],
+  "date": "2026-12-28",
+  "note": "Wave TI1, on tied parts whose energies do not add. Derivation and tests by Claude Opus 5.6. Reproduces known results; abstracts read, Tsallis 1988 known only from the talk. The author has not yet read it. Not UET-distinct."
+}

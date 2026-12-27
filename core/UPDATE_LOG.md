@@ -2268,3 +2268,9 @@ commit: d07d30813 (code) + this commit (records)
 - In endless surroundings a hole has a hill top and no floor, so premise 1's floor needs surroundings that can run out; shut in with light it rests if the light holds at most a quarter of its energy.
 - With dark energy the same mass is ordered stone < hole < empty space by total entropy. Used-up heat gets worth again beside something colder; the total entropy still rises.
 - Known results, joined to NR1 and KL1. No evidence for UET over the field. Core text unchanged.
+
+## 2026-12-28 TI1: ties must be counted
+- uet_ties_counted.py, 7 tests, C_TIES_COUNTED at L1. Claude Opus 5.6. Asked after the author sent a talk on Tsallis' entropy.
+- F_AB = F_A + F_B + W. With the tie W counted, premise 1 holds for the whole at any strength; a part can gain from its tie, and a held part keeps its shape for nothing.
+- Tightly tied parts added one by one overcount up to N times. Gravity's tie does not fade with size, only with distance. No single q replaces W.
+- Known results, joined to BR1, NL1 and PS1. No evidence for UET over the field. Core text unchanged.

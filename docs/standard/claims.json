@@ -2222,6 +2222,15 @@
       "note": "Wave HN1, core; answers what C_TOO_HEAVY_TO_REST left open, uses C_L3_BLACK_HOLE_DIVIDER, agrees with C_KEPT_UNTIL_A_FORM_COMES. Limits premise 1: 'falls until it reaches a floor' needs surroundings that can run out. All parts known (Hawking 1976; Gibbons and Perry 1978; Gibbons and Hawking 1977; Ginsparg and Perry 1983). Hole radiation is calculated, never seen from a real hole. No turning or charge; the last stage of a hole and the record of what fell in are not touched; entropy of the outer horizon taken as real; the order says what is favoured, not when. Reading it as step against rest is AI. Not UET-distinct."
     },
     {
+      "claim_id": "C_TIES_COUNTED",
+      "statement": "When parts pull on each other so strongly that their energies do not add, the premises hold for the whole with its ties and need a condition for a part. Exactly, F_AB = F_A + F_B + W with W = <V> + T I(A:B), the store of the tie. In a bath that touches loosely the whole obeys dF/dt = -P, P >= 0, for a tie of any strength; a part can gain with nothing coming in from outside, all parts together at most what W loses. A held part keeps a shape it would lose alone with P = 0, so energy must go through only for shapes that are not the rest of the whole with its ties. Measured from the tied rest no part shows more than the whole, but N parts that are copies of one another add up to N times too much; with an untied rest the sum is too small by T I. Short pulls fade as 1/(6 L) for cubes of L cells, gravity is 5/12 of what holds two equal balls that touch at any size and below 1 % beyond 83 radii. No single number q replaces W: it is not a function of F_A and F_B.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TI1_TIES_COUNTED"
+      ],
+      "note": "Wave TI1, core; asked after the author sent a talk on Tsallis' entropy. Lifts the loose-coupling limit of C_BR1_BURN_LAW_ANY_BATH for ties inside the whole, adds the pull left out of waves NL1 and PS1, limits premise 1 and the adding of stores in premises 2 to 4. All parts known (potential of mean force: Jarzynski, Seifert 2016, Talkner and Haenggi 2020; long-range pulls: Campa, Dauxois and Ruffo 2009). Classical states, small groups; a bath tied as strongly must be put inside the whole. Does not judge where Tsallis' form is right. The premise by premise reading is AI. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
       "statement": "Hypothesis: judging from what a viewer sees and an incomplete list of facts, the premises of paper 1 put together tell which of two kinds of thing lasts longer better than an expert who uses numbers over births, or store over net burn with missing facts taken as zero (score right less wrong, higher by 0.01 or more over seven simulated worlds).",
       "level": "FAILED",

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 121,
-    "entries": 1622,
+    "entries": 1623,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1363,
+      "research": 1364,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -620,8 +620,8 @@
     },
     {
       "path": "2026/2026-12-28.md",
-      "sha256": "8edcf2ea0862d548361104cfef192ce5a7781965ff638e982bef73c0a50b2436",
-      "entries": 1
+      "sha256": "df198c7fbef5f21c1f80fcd9c45af914830820e5972dd60247acfcaa6e3bce25",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -33021,9 +33021,29 @@
       "source": "2026/2026-12-28.md",
       "anchor": "wave-hn1-a-hole-is-a-step-not-a-rest",
       "start_line": 3,
-      "end_line": 11,
+      "end_line": 12,
       "title": "Wave HN1: a hole is a step, not a rest",
-      "entry_sha256": "776721639905dd2d575eab6e044cc99e0ae24d64b2a9ad63d0bf9e2ed104ac85",
+      "entry_sha256": "e40dec7ea43aab8bff1a1c03dd5f9b4ebd13ec684500c4b2b2748ad1e3af3c62",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-28",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-28.md#wave-ti1-ties-must-be-counted",
+      "source": "2026/2026-12-28.md",
+      "anchor": "wave-ti1-ties-must-be-counted",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "Wave TI1: ties must be counted",
+      "entry_sha256": "0d10cfb275805aa7b839afef924745ebe5f582277b7940c354701b161ea0b87f",
       "stream": "research",
       "areas": [
         "research-core"
