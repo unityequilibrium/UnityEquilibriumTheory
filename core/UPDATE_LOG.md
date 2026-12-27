@@ -2234,3 +2234,7 @@ commit: d07d30813 (code) + this commit (records)
 - A dwindling kind goes on by a flaw that helps, but only while members still make others; some live on where no change can come any more.
 - Some error between none and too much is best; two steps pass where one jump does not; on one common supply the way back is shut.
 - The field has the general answer (Iwasa, Michor and Nowak 2004; Loverdo and Lloyd-Smith 2013); no evidence for UET over it. Core text unchanged.
+
+## 2026-12-27 UET_THEORY draft 26
+- Five sentences on ending, making another, the trace handed on and change of kind, allowed by the author ("ใส่เลย") and applied word for word: three in premise 1, two in premise 6.
+- Main equation, earlier results and evidence levels unchanged. The paper is not changed.

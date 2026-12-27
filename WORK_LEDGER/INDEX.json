@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 120,
-    "entries": 1616,
+    "entries": 1617,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1357,
+      "research": 1358,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -615,8 +615,8 @@
     },
     {
       "path": "2026/2026-12-27.md",
-      "sha256": "333b29d6a69e41a439e7b706990016d88728e5e419c2860685fee15623079774",
-      "entries": 7
+      "sha256": "4e88d3caf5cda755082de5612617e36a90654ce66a05db514654ba0423e81ffc",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -32896,9 +32896,29 @@
       "source": "2026/2026-12-27.md",
       "anchor": "wave-kc1-how-one-kind-of-form-becomes-another",
       "start_line": 63,
-      "end_line": 71,
+      "end_line": 72,
       "title": "Wave KC1: how one kind of form becomes another",
-      "entry_sha256": "0034f6fa5730390f1f6954a72070fa488eeb802705a1e5cdda7811d3aaa65ffc",
+      "entry_sha256": "ae63deeede682e99571323c23fb24c5cc8ae362138819b2b6bd32b90d6fe0546",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-27",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-27.md#uet_theory-draft-26-ending-making-another-remembering-and-changing",
+      "source": "2026/2026-12-27.md",
+      "anchor": "uet_theory-draft-26-ending-making-another-remembering-and-changing",
+      "start_line": 73,
+      "end_line": 81,
+      "title": "UET_THEORY draft 26: ending, making another, remembering and changing",
+      "entry_sha256": "3f02c10190a718d7947add08326789c8b1adecca9bdd036f4dfdef6ead7e075b",
       "stream": "research",
       "areas": [
         "research-core"
