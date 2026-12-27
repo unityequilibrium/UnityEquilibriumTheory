@@ -2216,3 +2216,9 @@ commit: d07d30813 (code) + this commit (records)
 - A fed form of limited size ends for sure but does not age; its life grows exponentially with its size. The kind goes on if each member starts more than one other.
 - Size guards against own luck, separate places against blows from outside, neither against what hits all. Premise 3 covers it unchanged.
 - Known (Guan and Tao 2025, Avila and others 2011, Lande 1993); no evidence for UET over the field. Core text unchanged.
+
+## 2026-12-27 MC1: what it takes to make another
+- uet_making_another.py, 7 tests, C_LIVING_IS_NOT_MAKING_ANOTHER at L1. Claude Opus 5.6.
+- A maker must hold at least twice the least size (three times if half is wasted), however slowly it feeds the copy. So some forms live and leave none.
+- A kind needs a stronger difference than one member, even if nothing strikes. The flow through a steady kind keeps the living and replaces the dead.
+- Parts known (Zwicker and others 2016, Smith and Fretwell 1974); England's heat bound left out as disputed. No evidence for UET over the field. Core text unchanged.

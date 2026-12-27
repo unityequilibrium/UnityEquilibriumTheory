@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_MC1_MAKING_ANOTHER",
+  "claim_id": "C_LIVING_IS_NOT_MAKING_ANOTHER",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "least size of a maker in least sizes, nothing wasted",
+      "value": 2,
+      "uncertainty": "exact under the assumptions",
+      "unit": "1"
+    },
+    {
+      "name": "the same when half of what is given is lost",
+      "value": 3,
+      "uncertainty": "exact under the assumptions",
+      "unit": "1"
+    },
+    {
+      "name": "least gain on which one member lives, example",
+      "value": 2.914,
+      "uncertainty": "full 1, floor 0.5, fade 1",
+      "unit": "1"
+    },
+    {
+      "name": "least gain on which it can make another, same example",
+      "value": 3.0,
+      "uncertainty": "exact, 3",
+      "unit": "1"
+    },
+    {
+      "name": "least gain of the kind when struck at the rate 0.2, same example",
+      "value": 3.283,
+      "uncertainty": "numerical root",
+      "unit": "1"
+    },
+    {
+      "name": "part of the flow that replaces the dead in that steady kind",
+      "value": 0.101,
+      "uncertainty": "numerical integral",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "21 of 21",
+      "uncertainty": "unchanged copy passes; 20 before one test was widened",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_making_another.py",
+    "commit": "34be1920d"
+  },
+  "artifacts": [],
+  "date": "2026-12-27",
+  "note": "Wave MC1, what EC1 took as given. Derivation and tests by Claude Opus 5.6. Known: Zwicker and others 2016, Pichugin and Traulsen 2022, Kolchinsky 2024 (abstracts), Smith and Fretwell 1974, Kooijman, Euler and Lotka (textbooks). The author has not yet read it. No external comparison. Not UET-distinct."
+}

@@ -2150,6 +2150,15 @@
       "note": "Wave EC1, core; the other side of C_LUCK_STARTS_ONLY_SMALL_THINGS, and joins C_ONE_SMALL_THING (a fed thing can still end) to the least size of C_FORM_NEEDS_A_START. Premise 3 needs no change. Grains of one size, independent losses, one form of catch; slow changes of the supply shorten the life. The faster than exponential growth of life in pipe flow is not derived. What a copy burns is not counted. Reading members and kind as systems in systems is AI. All parts known (Guan and Tao 2025 nearest; Avila and others 2011; Lande 1993; Levins 1969). Not UET-distinct."
     },
     {
+      "claim_id": "C_LIVING_IS_NOT_MAKING_ANOTHER",
+      "statement": "Let a form catch less than it burns below a least size F_min and settle at F*, its catch less burn being concave in its store, and let it make another out of its own store, 1/y being spent for each unit that arrives in the copy. Then it can do so only if F* > F_min (1 + 1/y), at least twice the least size, however slowly the copy is fed. For the form with a floor this takes a gain above fade + floor/full + (1 + rho)/sqrt(rho) sqrt(floor fade/full) with rho = 1 + 1/y, while living takes only rho = 1: in between are forms that live and leave none. Struck at a rate h whatever its size, a kind that divides evenly goes on only if h T < ln 2, T the time between divisions; its least gain falls to that of making another, not to that of living, as h goes to zero. In a kind that just holds its number the catch is the burn, plus h times the mean store, plus the waste of copying: the flow keeps the living and replaces the dead.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_MC1_MAKING_ANOTHER"
+      ],
+      "note": "Wave MC1, core; gives C_FED_FORM_ENDS_WITHOUT_AGEING its price of copies and makes the maker the push of C_FORM_NEEDS_A_START. Fails where catch less burn is not concave, where the copy shares the maker's floor while it is made (C_GROUP_BECOMES_THE_CONDITION), and where several make one. Luck near F_min is left out and asks for larger copies. The bound on the heat of copying of England 2013 is not used (disputed by Kolchinsky 2024). Parts known; the inequality in this form not found in one short search, no priority claimed. Reading a kind as a system made of systems is AI. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
       "statement": "Hypothesis: judging from what a viewer sees and an incomplete list of facts, the premises of paper 1 put together tell which of two kinds of thing lasts longer better than an expert who uses numbers over births, or store over net burn with missing facts taken as zero (score right less wrong, higher by 0.01 or more over seven simulated worlds).",
       "level": "FAILED",

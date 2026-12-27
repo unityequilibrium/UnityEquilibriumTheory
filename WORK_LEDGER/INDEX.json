@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 120,
-    "entries": 1613,
+    "entries": 1614,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1354,
+      "research": 1355,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -615,8 +615,8 @@
     },
     {
       "path": "2026/2026-12-27.md",
-      "sha256": "0699205a4823690b83bec69f699b21ffdda21506745db9fc6685c7124cd4626d",
-      "entries": 4
+      "sha256": "6a94df330d5f2833cbc6ebe57c4dd1054a61278b3da5481605b263ea3bec7e8d",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -32836,9 +32836,29 @@
       "source": "2026/2026-12-27.md",
       "anchor": "wave-ec1-chance-as-an-end-of-a-form",
       "start_line": 33,
-      "end_line": 41,
+      "end_line": 42,
       "title": "Wave EC1: chance as an end of a form",
-      "entry_sha256": "7a2f3448fad09132b97dccaf77f1c95e7b0c6172b2848393a39ad90d76007eed",
+      "entry_sha256": "df3d596639e35e957490be99aed20a4765f8fb3a125dc596d98b7ae1dfeb7a5f",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-27",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-27.md#wave-mc1-what-a-form-needs-to-make-another",
+      "source": "2026/2026-12-27.md",
+      "anchor": "wave-mc1-what-a-form-needs-to-make-another",
+      "start_line": 43,
+      "end_line": 51,
+      "title": "Wave MC1: what a form needs to make another",
+      "entry_sha256": "eaf7484c72ec44f574b6fe1141b61cd57f53bc233de68064245a53f180321e2e",
       "stream": "research",
       "areas": [
         "research-core"
