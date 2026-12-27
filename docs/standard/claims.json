@@ -2141,6 +2141,15 @@
       "note": "Wave CO2, core; joins the trace (C_TRACE_STORE) to the beginning of order. Only for forms that can remember. Two at a time, equal strength, no mistakes, one simple way of answering, gains compared while rememberers are few. All known in the theory of repeated games; reading memory as the trace of the theory is AI. Not UET-distinct."
     },
     {
+      "claim_id": "C_FED_FORM_ENDS_WITHOUT_AGEING",
+      "statement": "A form with a floor that catches and burns grain by grain, and whose size is limited, ends for sure even on a steady supply: a run of losses takes it to its least size (premise 3, first case). Once settled it does not age, its mean time left being the same however long it has lived, while a thing that only uses up its store has less left the older it is; so F/P is the life of the second and not of the first. The mean life grows as exp(W S), W grains to a unit of size, S the integral of ln(catch/burn) from the least size to the settled one, and S opens as the power 3/2 above the least gain. A kind whose members copy themselves at a rate s and end at a rate d goes on for ever, with room without limit, only if s > d, with chance 1 - (d/s)^m from m members. A blow from outside at a rate k does not ask for size; N places struck independently and refilled at a rate r last about (r + k)^N/(N r k^N), but no number of places lasts longer than 1/q against a blow at a rate q that hits all.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_EC1_END_BY_CHANCE"
+      ],
+      "note": "Wave EC1, core; the other side of C_LUCK_STARTS_ONLY_SMALL_THINGS, and joins C_ONE_SMALL_THING (a fed thing can still end) to the least size of C_FORM_NEEDS_A_START. Premise 3 needs no change. Grains of one size, independent losses, one form of catch; slow changes of the supply shorten the life. The faster than exponential growth of life in pipe flow is not derived. What a copy burns is not counted. Reading members and kind as systems in systems is AI. All parts known (Guan and Tao 2025 nearest; Avila and others 2011; Lande 1993; Levins 1969). Not UET-distinct."
+    },
+    {
       "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
       "statement": "Hypothesis: judging from what a viewer sees and an incomplete list of facts, the premises of paper 1 put together tell which of two kinds of thing lasts longer better than an expert who uses numbers over births, or store over net burn with missing facts taken as zero (score right less wrong, higher by 0.01 or more over seven simulated worlds).",
       "level": "FAILED",

@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 120,
-    "entries": 1612,
+    "entries": 1613,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1353,
+      "research": 1354,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -615,8 +615,8 @@
     },
     {
       "path": "2026/2026-12-27.md",
-      "sha256": "bb2bc082c5c10ee73c263f6c2168cde03d78cb98c1509815c4330435b4a3c6c2",
-      "entries": 3
+      "sha256": "0699205a4823690b83bec69f699b21ffdda21506745db9fc6685c7124cd4626d",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -32816,9 +32816,29 @@
       "source": "2026/2026-12-27.md",
       "anchor": "the-birth-of-forms-read-against-pipe-flow",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "The birth of forms read against pipe flow",
-      "entry_sha256": "3a3924127be0baad75ff07fdc842ebd81b78a882dff7f829908392ec54e8f0ff",
+      "entry_sha256": "6c600f24541f85af3d84686e3b95d945930fb8f5da1a164d99e0f73d6f79597b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-27",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-27.md#wave-ec1-chance-as-an-end-of-a-form",
+      "source": "2026/2026-12-27.md",
+      "anchor": "wave-ec1-chance-as-an-end-of-a-form",
+      "start_line": 33,
+      "end_line": 41,
+      "title": "Wave EC1: chance as an end of a form",
+      "entry_sha256": "7a2f3448fad09132b97dccaf77f1c95e7b0c6172b2848393a39ad90d76007eed",
       "stream": "research",
       "areas": [
         "research-core"

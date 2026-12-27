@@ -2210,3 +2210,9 @@ commit: d07d30813 (code) + this commit (records)
 - Fits: turbulence in a pipe needs a push, and the push needed falls as the flow gets faster. The power of that fall decides nothing: definitions differ between works and ours depends on a chosen exponent.
 - Correction on the page: three kinds of form, not two; one whose burn fades with it may still need a push because its catch fades faster (already in the FB1 code).
 - Open: chance can also end a form (puffs die at random). Claude Opus 5.6. Abstracts only.
+
+## 2026-12-27 EC1: chance as an end
+- uet_end_by_chance.py, 8 tests, C_FED_FORM_ENDS_WITHOUT_AGEING at L1. Claude Opus 5.6.
+- A fed form of limited size ends for sure but does not age; its life grows exponentially with its size. The kind goes on if each member starts more than one other.
+- Size guards against own luck, separate places against blows from outside, neither against what hits all. Premise 3 covers it unchanged.
+- Known (Guan and Tao 2025, Avila and others 2011, Lande 1993); no evidence for UET over the field. Core text unchanged.

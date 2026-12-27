@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_EC1_END_BY_CHANCE",
+  "claim_id": "C_FED_FORM_ENDS_WITHOUT_AGEING",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "factor on the mean life when the example form has 46 grains and not 23",
+      "value": 46.9,
+      "uncertainty": "example, gain 4, full 1, floor 0.5, fade 1",
+      "unit": "1"
+    },
+    {
+      "name": "factor on the mean life when its gain is 4.5 and not 4, 20 grains to a unit of size",
+      "value": 180,
+      "uncertainty": "same example, rounded",
+      "unit": "1"
+    },
+    {
+      "name": "power with which the barrier opens above the least gain",
+      "value": 1.5,
+      "uncertainty": "limit",
+      "unit": "1"
+    },
+    {
+      "name": "two places against one, refilling ten times as fast as blows",
+      "value": 6.5,
+      "uncertainty": "exact in the model",
+      "unit": "1"
+    },
+    {
+      "name": "five places against one, the same",
+      "value": 3308,
+      "uncertainty": "exact in the model, rounded",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "26 of 26",
+      "uncertainty": "unchanged copy passes; 24 before two tests were sharpened",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_end_by_chance.py",
+    "commit": "49a77908d"
+  },
+  "artifacts": [],
+  "date": "2026-12-27",
+  "note": "Wave EC1, chance as an end. Derivation and tests by Claude Opus 5.6. Known: Avila and others 2011 (read in part), Guan and Tao 2025, Hof and others 2006, Lande 1993, Ovaskainen and Meerson 2010 (abstracts), Kramers 1940, Levins 1969 (textbook). The author has not yet read it. No external comparison. Not UET-distinct."
+}
