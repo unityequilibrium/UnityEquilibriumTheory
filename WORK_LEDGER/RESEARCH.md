@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1356. Counts describe records, not accomplishments.
+Indexed entries: 1357. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-27 | [Wave KC1: how one kind of form becomes another](2026/2026-12-27.md#wave-kc1-how-one-kind-of-form-becomes-another) (L63) | research-core | explicit_stream_and_area |
 | 2026-12-27 | [Wave TP1: how long a trace a kind can hand on](2026/2026-12-27.md#wave-tp1-how-long-a-trace-a-kind-can-hand-on) (L53) | research-core | explicit_stream_and_area |
 | 2026-12-27 | [Wave MC1: what a form needs to make another](2026/2026-12-27.md#wave-mc1-what-a-form-needs-to-make-another) (L43) | research-core | explicit_stream_and_area |
 | 2026-12-27 | [Wave EC1: chance as an end of a form](2026/2026-12-27.md#wave-ec1-chance-as-an-end-of-a-form) (L33) | research-core | explicit_stream_and_area |

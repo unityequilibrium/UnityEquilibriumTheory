@@ -2168,6 +2168,15 @@
       "note": "Wave TP1, core; joins C_LIVING_IS_NOT_MAKING_ANOTHER and C_FED_FORM_ENDS_WITHOUT_AGEING to the trace (C_TRACE_STORE). The greatest length is Eigen's of 1971; taking the superiority from the form's own balance of store was not found in one short search, no priority claimed. Fails for marks that do not matter, flaws that help or are mended, traces mixed between members, small numbers. That only a kind with a trace can change while its surroundings stay is an AI reading. Not UET-distinct."
     },
     {
+      "claim_id": "C_CHANGE_NEEDS_COPYING",
+      "statement": "Let a member live to divide with the chance p = exp(-h T), T from its balance of store, each copy be true with the chance q = (1 - e)^L and have a flaw that helps with the chance u, other flaws being fatal. The chance y that the line of one new member never ends obeys y = p (1 - (1 - q y - u y')^2), y' being that of the changed kind; alone it is (2 p q - 1)/(p q^2) above 2 p q = 1 and zero below. A dwindling kind can go on through a changed one only if 2 p' q > 1 and p > 0: under the gain at which a form can make another nothing new can come, though members still live, and only changed ones already present go on. The best error lies between none and that which the changed kind cannot bear. A weakening that takes two helping flaws is passed far more often in two steps than at once. On one common supply a changed kind that needs less draws the difference down to where the old one cannot hold its number.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_KC1_KIND_CHANGES"
+      ],
+      "note": "Wave KC1, core; follows C_DIFFERENCE_SETS_LENGTH_OF_TRACE and C_LIVING_IS_NOT_MAKING_ANOTHER, and joins C_FIRST_OR_THRIFTIEST_STAYS. The equation for y and the best error are the field's (Iwasa, Michor and Nowak 2004; Loverdo and Lloyd-Smith 2013). That a helping flaw lowers the floor by a given part is an AI choice; that some flaws help is put in, not derived. The difference is given, except in the last sentence. No mending or mixing of traces. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
       "statement": "Hypothesis: judging from what a viewer sees and an incomplete list of facts, the premises of paper 1 put together tell which of two kinds of thing lasts longer better than an expert who uses numbers over births, or store over net burn with missing facts taken as zero (score right less wrong, higher by 0.01 or more over seven simulated worlds).",
       "level": "FAILED",

@@ -2228,3 +2228,9 @@ commit: d07d30813 (code) + this commit (records)
 - Some forms are set by their surroundings and need no trace; others by a trace, whose greatest length is set by flaws, fading and the difference above the kind's bare need.
 - On one common supply a longer trace leaves a stronger difference standing, so it stays only if it earns more than its flaws take.
 - Known (Eigen 1971, Szathmary 2000); no evidence for UET over the field. Core text unchanged.
+
+## 2026-12-27 KC1: how a kind changes
+- uet_kind_changes.py, 10 tests, C_CHANGE_NEEDS_COPYING at L1. Claude Opus 5.6.
+- A dwindling kind goes on by a flaw that helps, but only while members still make others; some live on where no change can come any more.
+- Some error between none and too much is best; two steps pass where one jump does not; on one common supply the way back is shut.
+- The field has the general answer (Iwasa, Michor and Nowak 2004; Loverdo and Lloyd-Smith 2013); no evidence for UET over it. Core text unchanged.

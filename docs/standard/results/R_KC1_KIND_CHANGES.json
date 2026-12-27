@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_KC1_KIND_CHANGES",
+  "claim_id": "C_CHANGE_NEEDS_COPYING",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "least gain on which one member lives, example",
+      "value": 2.914,
+      "uncertainty": "full 1, floor 0.5, fade 1, blows 0.2, error 0.001; closed form",
+      "unit": "1"
+    },
+    {
+      "name": "least gain on which it makes another, so on which a new kind can come",
+      "value": 3.0,
+      "uncertainty": "closed form",
+      "unit": "1"
+    },
+    {
+      "name": "chance to pass a drop to gain 3.1 at once, two helping flaws needed, 10000 members, 60 marks",
+      "value": 0.0043,
+      "uncertainty": "full 1, floor 0.5, fade 1, blows 0.2, error 0.001; each helping flaw lowers the floor by a tenth (AI choice)",
+      "unit": "1"
+    },
+    {
+      "name": "the same drop in two steps, by way of 3.22, number restored between",
+      "value": 0.992,
+      "uncertainty": "same example",
+      "unit": "1"
+    },
+    {
+      "name": "best number of flaws in a copy at gain 3.2, 100 marks",
+      "value": 0.0427,
+      "uncertainty": "numerical maximum",
+      "unit": "1"
+    },
+    {
+      "name": "chance to go on at that best error, 10000 members",
+      "value": 0.736,
+      "uncertainty": "a tenth of the error gives 0.23, twice 0.24, four times 0",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "22 of 22",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_kind_changes.py",
+    "commit": "bdc2f9046"
+  },
+  "artifacts": [],
+  "date": "2026-12-27",
+  "note": "Wave KC1, joins the trace handed on to the ending and birth of kinds. Derivation and tests by Claude Opus 5.6. The field has answered the general question: Iwasa, Michor and Nowak 2004; Loverdo and Lloyd-Smith 2013; Hermisson and Pennings 2005; Lindsey and others 2013 (abstracts). Joined here: the chance of living to divide is taken from the balance of store. The author has not yet read it. No external comparison. Not UET-distinct."
+}

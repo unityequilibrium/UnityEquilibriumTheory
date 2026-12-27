@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 120,
-    "entries": 1615,
+    "entries": 1616,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1356,
+      "research": 1357,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -615,8 +615,8 @@
     },
     {
       "path": "2026/2026-12-27.md",
-      "sha256": "b837d1e821c83b2abd216a3e6e937f43c3cdb568bc9b198e973bad2256af4129",
-      "entries": 6
+      "sha256": "333b29d6a69e41a439e7b706990016d88728e5e419c2860685fee15623079774",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -32876,9 +32876,29 @@
       "source": "2026/2026-12-27.md",
       "anchor": "wave-tp1-how-long-a-trace-a-kind-can-hand-on",
       "start_line": 53,
-      "end_line": 61,
+      "end_line": 62,
       "title": "Wave TP1: how long a trace a kind can hand on",
-      "entry_sha256": "ff109c08958febe5a8130cc6dd0e8877131c00d7e452e4f524b13d5117c92daa",
+      "entry_sha256": "728d3c8bbc66cf15578651aa516425ad0b851badf7010f1ccf035a004bf07083",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-27",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-27.md#wave-kc1-how-one-kind-of-form-becomes-another",
+      "source": "2026/2026-12-27.md",
+      "anchor": "wave-kc1-how-one-kind-of-form-becomes-another",
+      "start_line": 63,
+      "end_line": 71,
+      "title": "Wave KC1: how one kind of form becomes another",
+      "entry_sha256": "0034f6fa5730390f1f6954a72070fa488eeb802705a1e5cdda7811d3aaa65ffc",
       "stream": "research",
       "areas": [
         "research-core"
