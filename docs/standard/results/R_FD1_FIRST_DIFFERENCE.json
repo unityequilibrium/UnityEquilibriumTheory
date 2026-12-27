@@ -1,0 +1,82 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_FD1_FIRST_DIFFERENCE",
+  "claim_id": "C_FIRST_DIFFERENCE_TWO_PARTS",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "temperature at which half of matter at rest is helium",
+      "value": 0.263,
+      "uncertainty": "Saha balance, no Coulomb or excited-state terms",
+      "unit": "MeV"
+    },
+    {
+      "name": "temperature at which half of matter at rest is iron",
+      "value": 0.199,
+      "uncertainty": "same",
+      "unit": "MeV"
+    },
+    {
+      "name": "fuel left against iron for each nucleon, 0.2436 helium by mass",
+      "value": 6.74,
+      "uncertainty": "atom masses; helium from Hsyu 2020",
+      "unit": "MeV"
+    },
+    {
+      "name": "the same as a share of the mass",
+      "value": 0.0072,
+      "uncertainty": "same",
+      "unit": "1"
+    },
+    {
+      "name": "disorder if all of it ends in a sky of 2.725 K, for each nucleon",
+      "value": 28700000000.0,
+      "uncertainty": "k; upper use, all burnt",
+      "unit": "1"
+    },
+    {
+      "name": "disorder of light and neutrinos now, for each nucleon",
+      "value": 11500000000.0,
+      "uncertainty": "k; 6.1e-10 nucleons for each photon",
+      "unit": "1"
+    },
+    {
+      "name": "growth of the room for the waste since 0.07 MeV",
+      "value": 298000000.0,
+      "uncertainty": "ratio of temperatures",
+      "unit": "1"
+    },
+    {
+      "name": "disorder for each nucleon in a hole of one solar mass",
+      "value": 8.8e+19,
+      "uncertainty": "k; Bekenstein and Hawking",
+      "unit": "1"
+    },
+    {
+      "name": "mass of the hole that holds as much for each nucleon as burning all the fuel",
+      "value": 6.5e+20,
+      "uncertainty": "0.9 % of the Moon",
+      "unit": "kg"
+    },
+    {
+      "name": "mass freed by falling to the last stable orbit, hole without spin",
+      "value": 0.0572,
+      "uncertainty": "exact, 1 - sqrt(8/9)",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "28 of 28",
+      "uncertainty": "27 at first, one test sharpened; unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_first_difference.py",
+    "commit": "0d16fbb9b"
+  },
+  "artifacts": [],
+  "date": "2026-12-27",
+  "note": "Wave FD1, on where the first difference comes from. Derivation and tests by Claude Opus 5.6. Constants are textbook values. Known: Frautschi 1982, Patel and Lineweaver 2017, Wald 2005 (abstracts), Rovelli 2019, Sharpe, Barnes and Lewis 2023 (main text). The field has not settled whether the fuel or the smoothness is the low start; here both are sized, the smoothness being larger by the measures used. The author has not yet read it. No external comparison. Not UET-distinct."
+}

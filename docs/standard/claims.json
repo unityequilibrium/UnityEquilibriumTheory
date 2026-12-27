@@ -2177,6 +2177,15 @@
       "note": "Wave KC1, core; follows C_DIFFERENCE_SETS_LENGTH_OF_TRACE and C_LIVING_IS_NOT_MAKING_ANOTHER, and joins C_FIRST_OR_THRIFTIEST_STAYS. The equation for y and the best error are the field's (Iwasa, Michor and Nowak 2004; Loverdo and Lloyd-Smith 2013). That a helping flaw lowers the floor by a given part is an AI choice; that some flaws help is put in, not derived. The difference is given, except in the last sentence. No mending or mixing of traces. Not UET-distinct."
     },
     {
+      "claim_id": "C_FIRST_DIFFERENCE_TWO_PARTS",
+      "statement": "A difference can open from a state of rest with nothing brought in: for a thing with entropy S in surroundings at T, dF = -(S - S_rest) dT less what is burnt, so cooling surroundings make energy usable that was there and useless, but only if the inside lags; usable energy is then capped by the energy frozen in while the disorder it can still make grows as 1/T. For matter in the early universe the rest state is single nucleons down to 0.26 MeV, then helium, and iron below 0.20 MeV, so the fuel of stars (6.74 MeV a nucleon, 0.72 % of the mass, for the measured helium) need not be put in at the start. The smooth spread of matter is not given by this and is the larger part: burning all fuel into a sky of 2.725 K makes 2.9e10 k a nucleon, a hole of one solar mass holds 8.8e19 k a nucleon, and every hole above about 6.5e20 kg holds more than the burning. To be given remain a hot start that expands, its smoothness, more matter than antimatter, and the second law.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_FD1_FIRST_DIFFERENCE"
+      ],
+      "note": "Wave FD1, core; joins C_MOTION_STORE and C_WHEN_PREMISES_HOLD to C_FORM_NEEDS_A_START. All parts known; the field disputes which part is 'the' low start (Penrose against Wallace and Rovelli). How much fuel is left is taken from the measured helium, not computed; Sharpe, Barnes and Lewis 2023 find it depends little on the speed of expansion. The disorder of gravity is defined for holes only. Dark matter left out. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
       "statement": "Hypothesis: judging from what a viewer sees and an incomplete list of facts, the premises of paper 1 put together tell which of two kinds of thing lasts longer better than an expert who uses numbers over births, or store over net burn with missing facts taken as zero (score right less wrong, higher by 0.01 or more over seven simulated worlds).",
       "level": "FAILED",

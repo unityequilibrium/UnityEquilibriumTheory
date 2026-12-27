@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 120,
-    "entries": 1617,
+    "entries": 1618,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1358,
+      "research": 1359,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -615,8 +615,8 @@
     },
     {
       "path": "2026/2026-12-27.md",
-      "sha256": "4e88d3caf5cda755082de5612617e36a90654ce66a05db514654ba0423e81ffc",
-      "entries": 8
+      "sha256": "ec246aac1baa129a6f607d3bfe9782902a2f6a515f0ae659e632334d6d3987a6",
+      "entries": 9
     },
     {
       "path": "2026-08-14.md",
@@ -32916,9 +32916,29 @@
       "source": "2026/2026-12-27.md",
       "anchor": "uet_theory-draft-26-ending-making-another-remembering-and-changing",
       "start_line": 73,
-      "end_line": 81,
+      "end_line": 82,
       "title": "UET_THEORY draft 26: ending, making another, remembering and changing",
-      "entry_sha256": "3f02c10190a718d7947add08326789c8b1adecca9bdd036f4dfdef6ead7e075b",
+      "entry_sha256": "12168c21e8e5b336443e5e669fca3ae8ac6983b5c49658ec1ceb0b32b5d2e169",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-27",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-27.md#wave-fd1-where-the-first-difference-comes-from",
+      "source": "2026/2026-12-27.md",
+      "anchor": "wave-fd1-where-the-first-difference-comes-from",
+      "start_line": 83,
+      "end_line": 91,
+      "title": "Wave FD1: where the first difference comes from",
+      "entry_sha256": "4a3a523b62dea8aab6933bcd590fc44c53110c5b3740072d55fc10cb61cc2f4a",
       "stream": "research",
       "areas": [
         "research-core"

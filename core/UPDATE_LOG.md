@@ -2238,3 +2238,9 @@ commit: d07d30813 (code) + this commit (records)
 ## 2026-12-27 UET_THEORY draft 26
 - Five sentences on ending, making another, the trace handed on and change of kind, allowed by the author ("ใส่เลย") and applied word for word: three in premise 1, two in premise 6.
 - Main equation, earlier results and evidence levels unchanged. The paper is not changed.
+
+## 2026-12-27 FD1: where the first difference comes from
+- uet_first_difference.py, 8 tests, C_FIRST_DIFFERENCE_TWO_PARTS at L1. Claude Opus 5.6.
+- The fuel of stars opens by itself: matter was at rest when hot, the rest state moved to iron as the surroundings cooled, and matter did not follow. No energy was added; the room for waste grew.
+- The smooth start is the larger part on both counts (disorder and energy) and stays an assumption, with the hot expanding start, the excess of matter and the second law.
+- R11 corrected: a specially fast expansion is not needed (Sharpe, Barnes and Lewis 2023). No evidence for UET over the field. Core text unchanged.
