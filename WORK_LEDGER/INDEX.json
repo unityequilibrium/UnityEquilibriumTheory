@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 120,
-    "entries": 1620,
+    "entries": 1621,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1361,
+      "research": 1362,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -615,8 +615,8 @@
     },
     {
       "path": "2026/2026-12-27.md",
-      "sha256": "1be294b57ef31240638b9ab65b43dc6079242e57df3a22640ee01c876d2524ce",
-      "entries": 11
+      "sha256": "e7129dd7e06ed3a40eb5971e40802ff0eb27aed191835740c8b07df989f8d4ba",
+      "entries": 12
     },
     {
       "path": "2026-08-14.md",
@@ -32976,9 +32976,29 @@
       "source": "2026/2026-12-27.md",
       "anchor": "wave-ll1-lit-by-its-own-loss",
       "start_line": 103,
-      "end_line": 111,
+      "end_line": 112,
       "title": "Wave LL1: lit by its own loss",
-      "entry_sha256": "bded56d216f6b0c9811c9caad7b0540a9a7a5561dc7974cf8acfd8390ebfc035",
+      "entry_sha256": "7f78c39185427fb3c40b105042b88c9de19327f7bacef6c9aaeeb368d8c000fd",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-27",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-27.md#wave-nr1-too-heavy-to-rest",
+      "source": "2026/2026-12-27.md",
+      "anchor": "wave-nr1-too-heavy-to-rest",
+      "start_line": 113,
+      "end_line": 121,
+      "title": "Wave NR1: too heavy to rest",
+      "entry_sha256": "1bf600fa88d73c30983748e25786522753bd4dbdd07d3e2ac68b9db8d89fa674",
       "stream": "research",
       "areas": [
         "research-core"

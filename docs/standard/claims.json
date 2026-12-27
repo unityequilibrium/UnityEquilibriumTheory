@@ -2204,6 +2204,15 @@
       "note": "Wave LL1, core; fills the case left out of C_KEPT_UNTIL_A_FORM_COMES and joins it to C_L3_GRAVITATING_DIVIDER and C_FORM_NEEDS_A_START. One zone, one power of the density^(1/3) for the loss and of the heat for each fuel, kinds of particles fixed, electrons slower than light: neither the greatest mass of a cold star nor collapse is here, and flashes only in outline. All parts known (Lynden-Bell 1998; Auddy, Basu and Valluri 2016; textbooks). Not UET-distinct."
     },
     {
+      "claim_id": "C_TOO_HEAVY_TO_REST",
+      "statement": "Not everything that cools comes to rest. The push of cold crowded particles outgrows the weight only while they are slow; near light speed both grow alike with squeezing, so the mass alone decides: a ball of two nucleons an electron has a cold rest only below 1.46 suns. Below that a losing ball passes a hottest state and goes cold; just above, up to 1.115 times, it passes one, cools a little and heats again; heavier ones only get hotter, so they stand only while hot and must go on using energy. For a cold body the danger is intake, not loss: added mass makes it smaller until the rest is gone. Stiffer stuff does not save it, since in Einstein's gravity the push has weight too: with sound no faster than light the limit is 4.07 suns (2.7e17 kg/m3 / d0)^(1/2), d0 the density where nothing presses it, no stable rest lies below 1.41 horizon radii (9/8 for any stuff), and at most a quarter of the rest mass is given on the way.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_NR1_NO_PLACE_TO_REST"
+      ],
+      "note": "Wave NR1, core; removes the limit of C_LIT_BY_ITS_OWN_LOSS to slow electrons and agrees with C_OWN_GRAVITY_COUNTED (store below M c^2). All parts known. No turning, magnetism, mass loss, capture of electrons, breaking of iron or blast; the heat above the limit is one zone. That what falls ends behind a horizon is taken from Einstein's gravity. Reading the limit as the line between a thing that can be a stone and one that must use energy is AI. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
       "statement": "Hypothesis: judging from what a viewer sees and an incomplete list of facts, the premises of paper 1 put together tell which of two kinds of thing lasts longer better than an expert who uses numbers over births, or store over net burn with missing facts taken as zero (score right less wrong, higher by 0.01 or more over seven simulated worlds).",
       "level": "FAILED",

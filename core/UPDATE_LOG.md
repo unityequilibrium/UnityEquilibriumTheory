@@ -2256,3 +2256,9 @@ commit: d07d30813 (code) + this commit (records)
 - A ball held by its own weight heats when it loses, so it reaches its fuel with no push if it is heavy enough; a flame needs a push. One sign tells them apart.
 - Lit, it burns what gets out: stronger fuel does not shorten its life. When a fuel runs out it heats and opens the next. Once crowded it cools, keeps its fuel and waits for a push, as wood does.
 - Known astrophysics, joined to KL1. Least mass about a third too large in one zone. No evidence for UET over the field. Core text unchanged.
+
+## 2026-12-27 NR1: too heavy to rest
+- uet_no_place_to_rest.py, 8 tests, C_TOO_HEAVY_TO_REST at L1. Claude Opus 5.6.
+- The push of crowded matter outgrows the weight only while its particles are slow; so above 1.46 suns a cooling ball has no cold rest and only heats on. A cold body is ended by intake, not by loss.
+- The stiffest stuff has a limit too (4.07 suns), rests no nearer than 1.41 horizon radii, and gives at most a quarter of its rest mass.
+- Known limits, reproduced and joined to LL1. No evidence for UET over the field. Core text unchanged.

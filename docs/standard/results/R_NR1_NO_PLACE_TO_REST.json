@@ -1,0 +1,64 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_NR1_NO_PLACE_TO_REST",
+  "claim_id": "C_TOO_HEAVY_TO_REST",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "greatest mass with a cold rest, two nucleons an electron",
+      "value": 1.456,
+      "uncertainty": "exact for electrons that do not attract, Newton's gravity",
+      "unit": "suns"
+    },
+    {
+      "name": "mass above which a losing ball only gets hotter, over that limit",
+      "value": 1.115,
+      "uncertainty": "one zone, index 3",
+      "unit": "1"
+    },
+    {
+      "name": "hottest state at the limit",
+      "value": 500000000.0,
+      "uncertainty": "one zone, 1.75 mass units a particle, plain sum of two pressures",
+      "unit": "K"
+    },
+    {
+      "name": "greatest mass of stuff with sound no faster than light, density 2.7e17 kg/m3 where nothing presses it",
+      "value": 4.07,
+      "uncertainty": "scales as density^(-1/2); 2.9 at twice the density of nuclei, as in Kalogera and Baym 1996",
+      "unit": "suns"
+    },
+    {
+      "name": "its radius over the horizon radius of its mass",
+      "value": 1.412,
+      "uncertainty": "numerical, 0.002",
+      "unit": "1"
+    },
+    {
+      "name": "share of the rest mass given on the way to that rest",
+      "value": 0.245,
+      "uncertainty": "numerical; about 25 % in Lattimer and Prakash 2010",
+      "unit": "1"
+    },
+    {
+      "name": "greatest mass of neutrons that do not push each other",
+      "value": 0.71,
+      "uncertainty": "numerical, 0.003; measured star 2.08 +- 0.07 (Fonseca and others 2021)",
+      "unit": "suns"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "34 of 34",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_no_place_to_rest.py",
+    "commit": "204d5e6a9"
+  },
+  "artifacts": [],
+  "date": "2026-12-27",
+  "note": "Wave NR1, on whether everything that cools comes to rest. Derivation and tests by Claude Opus 5.6. Reproduces known limits (Chandrasekhar, Landau, Oppenheimer and Volkoff, Rhoades and Ruffini, Buchdahl; textbooks, not opened; abstracts of the later papers read). The measured mass is quoted from an abstract, not a registered comparison. The author has not yet read it. Not UET-distinct."
+}
