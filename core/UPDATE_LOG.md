@@ -2222,3 +2222,9 @@ commit: d07d30813 (code) + this commit (records)
 - A maker must hold at least twice the least size (three times if half is wasted), however slowly it feeds the copy. So some forms live and leave none.
 - A kind needs a stronger difference than one member, even if nothing strikes. The flow through a steady kind keeps the living and replaces the dead.
 - Parts known (Zwicker and others 2016, Smith and Fretwell 1974); England's heat bound left out as disputed. No evidence for UET over the field. Core text unchanged.
+
+## 2026-12-27 TP1: the trace handed on
+- uet_trace_passed_on.py, 8 tests, C_DIFFERENCE_SETS_LENGTH_OF_TRACE at L1. Claude Opus 5.6.
+- Some forms are set by their surroundings and need no trace; others by a trace, whose greatest length is set by flaws, fading and the difference above the kind's bare need.
+- On one common supply a longer trace leaves a stronger difference standing, so it stays only if it earns more than its flaws take.
+- Known (Eigen 1971, Szathmary 2000); no evidence for UET over the field. Core text unchanged.

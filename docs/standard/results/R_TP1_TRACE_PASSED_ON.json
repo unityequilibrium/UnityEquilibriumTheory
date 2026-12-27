@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_TP1_TRACE_PASSED_ON",
+  "claim_id": "C_DIFFERENCE_SETS_LENGTH_OF_TRACE",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "greatest length of trace, one error in a hundred, both copies fresh, no blows, no fading",
+      "value": 69,
+      "uncertainty": "exact in the model, rounded",
+      "unit": "1"
+    },
+    {
+      "name": "the same with one error in a thousand million",
+      "value": 693000000.0,
+      "uncertainty": "exact in the model, rounded",
+      "unit": "1"
+    },
+    {
+      "name": "least gain to keep 100 marks, example",
+      "value": 3.338,
+      "uncertainty": "full 1, floor 0.5, fade 1, blows 0.2, error 0.001; numerical root",
+      "unit": "1"
+    },
+    {
+      "name": "least gain to keep 500 marks, same example",
+      "value": 4.111,
+      "uncertainty": "numerical root",
+      "unit": "1"
+    },
+    {
+      "name": "least gain of the kind with no trace, same example",
+      "value": 3.283,
+      "uncertainty": "numerical root",
+      "unit": "1"
+    },
+    {
+      "name": "factor on the length for each k T of better fit",
+      "value": 2.718,
+      "uncertainty": "limit, e",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "21 of 21",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_trace_passed_on.py",
+    "commit": "603578a52"
+  },
+  "artifacts": [],
+  "date": "2026-12-27",
+  "note": "Wave TP1, joins the trace to the birth of forms. Derivation and tests by Claude Opus 5.6. Known: Eigen 1971 and Hopfield 1974 (textbooks), Szathmary 2000, Vasas, Szathmary and Santos 2010, Sartori and Pigolotti 2015 (abstracts). The author has not yet read it. No external comparison. Not UET-distinct."
+}

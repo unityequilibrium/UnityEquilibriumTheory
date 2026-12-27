@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 120,
-    "entries": 1614,
+    "entries": 1615,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1355,
+      "research": 1356,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -615,8 +615,8 @@
     },
     {
       "path": "2026/2026-12-27.md",
-      "sha256": "6a94df330d5f2833cbc6ebe57c4dd1054a61278b3da5481605b263ea3bec7e8d",
-      "entries": 5
+      "sha256": "b837d1e821c83b2abd216a3e6e937f43c3cdb568bc9b198e973bad2256af4129",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -32856,9 +32856,29 @@
       "source": "2026/2026-12-27.md",
       "anchor": "wave-mc1-what-a-form-needs-to-make-another",
       "start_line": 43,
-      "end_line": 51,
+      "end_line": 52,
       "title": "Wave MC1: what a form needs to make another",
-      "entry_sha256": "eaf7484c72ec44f574b6fe1141b61cd57f53bc233de68064245a53f180321e2e",
+      "entry_sha256": "32b7f1380b6ac65f746c1bed19141d5745a1bc344ea8a263ab3c1c30f838b372",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-27",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-27.md#wave-tp1-how-long-a-trace-a-kind-can-hand-on",
+      "source": "2026/2026-12-27.md",
+      "anchor": "wave-tp1-how-long-a-trace-a-kind-can-hand-on",
+      "start_line": 53,
+      "end_line": 61,
+      "title": "Wave TP1: how long a trace a kind can hand on",
+      "entry_sha256": "ff109c08958febe5a8130cc6dd0e8877131c00d7e452e4f524b13d5117c92daa",
       "stream": "research",
       "areas": [
         "research-core"

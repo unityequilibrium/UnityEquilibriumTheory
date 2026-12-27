@@ -2159,6 +2159,15 @@
       "note": "Wave MC1, core; gives C_FED_FORM_ENDS_WITHOUT_AGEING its price of copies and makes the maker the push of C_FORM_NEEDS_A_START. Fails where catch less burn is not concave, where the copy shares the maker's floor while it is made (C_GROUP_BECOMES_THE_CONDITION), and where several make one. Luck near F_min is left out and asks for larger copies. The bound on the heat of copying of England 2013 is not used (disputed by Kolchinsky 2024). Parts known; the inequality in this form not found in one short search, no priority claimed. Reading a kind as a system made of systems is AI. Not UET-distinct."
     },
     {
+      "claim_id": "C_DIFFERENCE_SETS_LENGTH_OF_TRACE",
+      "statement": "A form set by its surroundings comes back the same without a trace; a form set by a trace of L marks lasts as a kind only while true copies do. Let a mark be copied wrong with the chance e and fade at a rate k, let a flaw end the use of the copy, T be the time between divisions and h the rate of blows. If both new members get fresh copies the kind keeps the trace only while L < (ln 2 - h T)/(k T - ln(1 - e)), at most about ln 2/e; if one keeps the old trace, while (1 + (1 - e)^L) exp(-(h + k L) T) > 1. With T from the balance of store the length is zero at the least gain of the kind and grows with the gain above it; on one common supply a longer trace therefore leaves a stronger difference standing. Beside a rival that lives without the trace and multiplies less by a factor s in each round, carriers stay only if s (1 - e)^L > 1.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_TP1_TRACE_PASSED_ON"
+      ],
+      "note": "Wave TP1, core; joins C_LIVING_IS_NOT_MAKING_ANOTHER and C_FED_FORM_ENDS_WITHOUT_AGEING to the trace (C_TRACE_STORE). The greatest length is Eigen's of 1971; taking the superiority from the form's own balance of store was not found in one short search, no priority claimed. Fails for marks that do not matter, flaws that help or are mended, traces mixed between members, small numbers. That only a kind with a trace can change while its surroundings stay is an AI reading. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
       "statement": "Hypothesis: judging from what a viewer sees and an incomplete list of facts, the premises of paper 1 put together tell which of two kinds of thing lasts longer better than an expert who uses numbers over births, or store over net burn with missing facts taken as zero (score right less wrong, higher by 0.01 or more over seven simulated worlds).",
       "level": "FAILED",
