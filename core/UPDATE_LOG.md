@@ -2250,3 +2250,9 @@ commit: d07d30813 (code) + this commit (records)
 - A form stands apart from plain running down only if the difference would wait many times longer than the form takes to use it: 55 times if opened by heat, 28 if by copies made by twos; by copies one by one there is no line and a trace is enough.
 - The form does not add to what is used; it brings the end nearer. A bar that holds the leak must be neither too low nor too high.
 - Known in chemistry and in work on the origin of life; joined here. No evidence for UET over the field. Core text unchanged.
+
+## 2026-12-27 LL1: lit by its own loss
+- uet_lit_by_loss.py, 7 tests, C_LIT_BY_ITS_OWN_LOSS at L1. Claude Opus 5.6.
+- A ball held by its own weight heats when it loses, so it reaches its fuel with no push if it is heavy enough; a flame needs a push. One sign tells them apart.
+- Lit, it burns what gets out: stronger fuel does not shorten its life. When a fuel runs out it heats and opens the next. Once crowded it cools, keeps its fuel and waits for a push, as wood does.
+- Known astrophysics, joined to KL1. Least mass about a third too large in one zone. No evidence for UET over the field. Core text unchanged.

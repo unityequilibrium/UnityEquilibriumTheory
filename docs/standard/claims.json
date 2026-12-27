@@ -2195,6 +2195,15 @@
       "note": "Wave KL1, core; joins C_FIRST_DIFFERENCE_TWO_PARTS (a difference opens because matter lags) to C_FORM_NEEDS_A_START (a form needs a difference that is there). Well stirred, one kind of step, supply and heat leaving at one rate; a flame in space also needs a least size; not for stars, whose gas swells when heated. The law of pushes is an assumption and a is an input. Known: van Heerden 1953 and Gray and Scott 1983 (excerpt and abstract), Pascal 2012, Wong and others 2023. Reading 'opens its own way' as what a form is, is AI. Not UET-distinct."
     },
     {
+      "claim_id": "C_LIT_BY_ITS_OWN_LOSS",
+      "statement": "In the balance dE/dt = H - L (H what the fuel gives, L what gets out) a lit state lasts if H grows more slowly with the energy held than L. A flame, which heats when it gains, runs away; a ball of plain gas held by its own weight heats when it loses, so (a) its own loss carries it to the fuel with no push, if its mass is large enough, since the greatest heat it reaches before its electrons are crowded grows as M^(4/3); (b) lit, it burns what gets out: fuel f times stronger changes its burning by f^(-g/(n + 3 - g)), not at all when the loss does not depend on its size (g = 0), so its life is set by the way out and not by the speed of the fuel; (c) when a fuel runs out it shrinks, heats and opens the next one, as far as its mass allows. Once crowded, past y* = 2 (n + 3 - g)/(2 n + 3 - g) in density^(1/3) over its value at the greatest heat, the sign turns: it cools, keeps the rest of its fuel, and is lit only by a push of definite size, as wood is.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_LL1_LIT_BY_LOSS"
+      ],
+      "note": "Wave LL1, core; fills the case left out of C_KEPT_UNTIL_A_FORM_COMES and joins it to C_L3_GRAVITATING_DIVIDER and C_FORM_NEEDS_A_START. One zone, one power of the density^(1/3) for the loss and of the heat for each fuel, kinds of particles fixed, electrons slower than light: neither the greatest mass of a cold star nor collapse is here, and flashes only in outline. All parts known (Lynden-Bell 1998; Auddy, Basu and Valluri 2016; textbooks). Not UET-distinct."
+    },
+    {
       "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
       "statement": "Hypothesis: judging from what a viewer sees and an incomplete list of facts, the premises of paper 1 put together tell which of two kinds of thing lasts longer better than an expert who uses numbers over births, or store over net burn with missing facts taken as zero (score right less wrong, higher by 0.01 or more over seven simulated worlds).",
       "level": "FAILED",

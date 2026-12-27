@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_LL1_LIT_BY_LOSS",
+  "claim_id": "C_LIT_BY_ITS_OWN_LOSS",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "greatest heat of a shrinking ball of 0.08 suns",
+      "value": 2100000.0,
+      "uncertainty": "one zone, index 3/2, plain sum of two pressures",
+      "unit": "K"
+    },
+    {
+      "name": "mass that reaches 3e6 K",
+      "value": 0.107,
+      "uncertainty": "same; 3e6 K is put in; full work gives 0.064 to 0.087 (Auddy and others 2016)",
+      "unit": "suns"
+    },
+    {
+      "name": "change of a star's life when its fuel is ten times stronger, loss independent of size",
+      "value": 1.0,
+      "uncertainty": "followed in time, 1 %",
+      "unit": "1"
+    },
+    {
+      "name": "change of the life of a heap in a flame for the same",
+      "value": 0.1,
+      "uncertainty": "exact",
+      "unit": "1"
+    },
+    {
+      "name": "energy lost before the Sun was lit over its fuel",
+      "value": "below 0.001",
+      "uncertainty": "upper bound from the heat of the middle",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "25 of 25",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_lit_by_loss.py",
+    "commit": "e7e67b9d3"
+  },
+  "artifacts": [],
+  "date": "2026-12-27",
+  "note": "Wave LL1, on how a star opens its fuel. Derivation and tests by Claude Opus 5.6. The least mass comes out about a third too large, which is the error of the one-zone sum of pressures, and is not a comparison with data. Known: Lynden-Bell 1998 and Auddy, Basu and Valluri 2016 (abstracts), textbooks not opened. The author has not yet read it. Not UET-distinct."
+}

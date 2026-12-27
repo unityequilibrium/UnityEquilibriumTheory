@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 120,
-    "entries": 1619,
+    "entries": 1620,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1360,
+      "research": 1361,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -615,8 +615,8 @@
     },
     {
       "path": "2026/2026-12-27.md",
-      "sha256": "52a1bf830e115e9367c1f2652ab642899c950a886d54f6ec0cef3e27b8be6878",
-      "entries": 10
+      "sha256": "1be294b57ef31240638b9ab65b43dc6079242e57df3a22640ee01c876d2524ce",
+      "entries": 11
     },
     {
       "path": "2026-08-14.md",
@@ -32956,9 +32956,29 @@
       "source": "2026/2026-12-27.md",
       "anchor": "wave-kl1-what-keeps-a-difference-until-a-form-comes",
       "start_line": 93,
-      "end_line": 101,
+      "end_line": 102,
       "title": "Wave KL1: what keeps a difference until a form comes",
-      "entry_sha256": "43b7c04d10ec7f21b21e51b7adeab81af0255f7a060d82e9ba9781469431c169",
+      "entry_sha256": "4d388a23d9a126e8a88ed19ff2f37866fff81a02208e35398384fdeb55323a5b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-27",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-27.md#wave-ll1-lit-by-its-own-loss",
+      "source": "2026/2026-12-27.md",
+      "anchor": "wave-ll1-lit-by-its-own-loss",
+      "start_line": 103,
+      "end_line": 111,
+      "title": "Wave LL1: lit by its own loss",
+      "entry_sha256": "bded56d216f6b0c9811c9caad7b0540a9a7a5561dc7974cf8acfd8390ebfc035",
       "stream": "research",
       "areas": [
         "research-core"
