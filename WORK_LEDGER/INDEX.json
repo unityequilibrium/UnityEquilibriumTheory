@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 120,
-    "entries": 1618,
+    "entries": 1619,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1359,
+      "research": 1360,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -615,8 +615,8 @@
     },
     {
       "path": "2026/2026-12-27.md",
-      "sha256": "ec246aac1baa129a6f607d3bfe9782902a2f6a515f0ae659e632334d6d3987a6",
-      "entries": 9
+      "sha256": "52a1bf830e115e9367c1f2652ab642899c950a886d54f6ec0cef3e27b8be6878",
+      "entries": 10
     },
     {
       "path": "2026-08-14.md",
@@ -32936,9 +32936,29 @@
       "source": "2026/2026-12-27.md",
       "anchor": "wave-fd1-where-the-first-difference-comes-from",
       "start_line": 83,
-      "end_line": 91,
+      "end_line": 92,
       "title": "Wave FD1: where the first difference comes from",
-      "entry_sha256": "4a3a523b62dea8aab6933bcd590fc44c53110c5b3740072d55fc10cb61cc2f4a",
+      "entry_sha256": "d77a1b6901705eb6ee8d752d0f1a7ba1993fbe84a849903b4e5d36a8c21b2b06",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-27",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-27.md#wave-kl1-what-keeps-a-difference-until-a-form-comes",
+      "source": "2026/2026-12-27.md",
+      "anchor": "wave-kl1-what-keeps-a-difference-until-a-form-comes",
+      "start_line": 93,
+      "end_line": 101,
+      "title": "Wave KL1: what keeps a difference until a form comes",
+      "entry_sha256": "43b7c04d10ec7f21b21e51b7adeab81af0255f7a060d82e9ba9781469431c169",
       "stream": "research",
       "areas": [
         "research-core"

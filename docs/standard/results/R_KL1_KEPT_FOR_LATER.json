@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_KL1_KEPT_FOR_LATER",
+  "claim_id": "C_KEPT_UNTIL_A_FORM_COMES",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "least Z for lit and unlit to be two states, opened by heat",
+      "value": 4,
+      "uncertainty": "exact, one kind of step, well stirred",
+      "unit": "1"
+    },
+    {
+      "name": "least ratio of waiting to use, opened by heat",
+      "value": 54.6,
+      "uncertainty": "e^4",
+      "unit": "1"
+    },
+    {
+      "name": "least ratio of waiting to use, opened by copies made by twos",
+      "value": 28,
+      "uncertainty": "exact",
+      "unit": "1"
+    },
+    {
+      "name": "Z for methane in air",
+      "value": 70.4,
+      "uncertainty": "one-step textbook values: 24400 K, 300 K, flame 2230 K",
+      "unit": "1"
+    },
+    {
+      "name": "least bar to stand apart, same fuel",
+      "value": 11.5,
+      "uncertainty": "same",
+      "unit": "kJ/mol"
+    },
+    {
+      "name": "bar to wait a hundred years at 300 K",
+      "value": 130,
+      "uncertainty": "half-life, 1e13 tries a second; Pascal 2012 gives 129",
+      "unit": "kJ/mol"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "27 of 27",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_kept_for_later.py",
+    "commit": "2ee0ce8ab"
+  },
+  "artifacts": [],
+  "date": "2026-12-27",
+  "note": "Wave KL1, on what keeps a difference until a form uses it. Derivation and tests by Claude Opus 5.6. The condition is checked against the heat and share followed separately in time. Known parts: van Heerden 1953 (excerpts), Gray and Scott 1983 (abstract), Pascal 2012, Wong and others 2023 (read earlier). The author has not yet read it. No external comparison. Not UET-distinct."
+}

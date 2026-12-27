@@ -2244,3 +2244,9 @@ commit: d07d30813 (code) + this commit (records)
 - The fuel of stars opens by itself: matter was at rest when hot, the rest state moved to iron as the surroundings cooled, and matter did not follow. No energy was added; the room for waste grew.
 - The smooth start is the larger part on both counts (disorder and energy) and stays an assumption, with the hot expanding start, the excess of matter and the second law.
 - R11 corrected: a specially fast expansion is not needed (Sharpe, Barnes and Lewis 2023). No evidence for UET over the field. Core text unchanged.
+
+## 2026-12-27 KL1: what keeps a difference until a form comes
+- uet_kept_for_later.py, 8 tests, C_KEPT_UNTIL_A_FORM_COMES at L1. Claude Opus 5.6.
+- A form stands apart from plain running down only if the difference would wait many times longer than the form takes to use it: 55 times if opened by heat, 28 if by copies made by twos; by copies one by one there is no line and a trace is enough.
+- The form does not add to what is used; it brings the end nearer. A bar that holds the leak must be neither too low nor too high.
+- Known in chemistry and in work on the origin of life; joined here. No evidence for UET over the field. Core text unchanged.

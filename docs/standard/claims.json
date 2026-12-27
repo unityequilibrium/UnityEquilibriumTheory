@@ -2186,6 +2186,15 @@
       "note": "Wave FD1, core; joins C_MOTION_STORE and C_WHEN_PREMISES_HOLD to C_FORM_NEEDS_A_START. All parts known; the field disputes which part is 'the' low start (Penrose against Wallace and Rovelli). How much fuel is left is taken from the measured helium, not computed; Sharpe, Barnes and Lewis 2023 find it depends little on the speed of expansion. The disorder of gravity is defined for holes only. Dark matter left out. Not UET-distinct."
     },
     {
+      "claim_id": "C_KEPT_UNTIL_A_FORM_COMES",
+      "statement": "Let a difference come in portions that each stay for a time s, X being the share used and r(X) the rate at which an unused bit goes. Lit and unlit are two states, for some s, if and only if d ln r/dX > 1/(X (1 - X)) somewhere, which is never below 4; otherwise there is no form apart from plain running down. For a way opened by its own heat, r = v exp(-B/T) with T = T0 + q X, this is exactly Z = B q/(T0 (T0 + q)) > 4, and exp(Z) is how many times longer the difference waits by itself than it lasts in the flame: more than 55. For a way opened by copies one by one there are never two states and a trace is enough; if two are needed for one more, the difference must wait more than 28 times longer. So the need of a push comes from the way of opening and not from the size of the difference. A difference that is not renewed ends used up with or without the form, which only brings the end nearer. If pushes are hindered by a part a < 1 of the bar b that holds the leak, most of the difference is reached only for ln(v/w)/(1 - a) < b < ln(w t)/a.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_KL1_KEPT_FOR_LATER"
+      ],
+      "note": "Wave KL1, core; joins C_FIRST_DIFFERENCE_TWO_PARTS (a difference opens because matter lags) to C_FORM_NEEDS_A_START (a form needs a difference that is there). Well stirred, one kind of step, supply and heat leaving at one rate; a flame in space also needs a least size; not for stars, whose gas swells when heated. The law of pushes is an assumption and a is an input. Known: van Heerden 1953 and Gray and Scott 1983 (excerpt and abstract), Pascal 2012, Wong and others 2023. Reading 'opens its own way' as what a form is, is AI. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
       "statement": "Hypothesis: judging from what a viewer sees and an incomplete list of facts, the premises of paper 1 put together tell which of two kinds of thing lasts longer better than an expert who uses numbers over births, or store over net burn with missing facts taken as zero (score right less wrong, higher by 0.01 or more over seven simulated worlds).",
       "level": "FAILED",
