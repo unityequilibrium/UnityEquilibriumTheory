@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_HN1_HOLE_NO_REST",
+  "claim_id": "C_HOLE_IS_A_STEP",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "usable energy at the top of the hill over M c^2, endless surroundings",
+      "value": 0.5,
+      "uncertainty": "exact; no floor for heavier holes",
+      "unit": "1"
+    },
+    {
+      "name": "most that light may hold for a hole to rest in a closed box, over the hole's energy",
+      "value": 0.25,
+      "uncertainty": "exact for light without its own weight",
+      "unit": "1"
+    },
+    {
+      "name": "share of the energy in the hole above which it is better than light alone",
+      "value": 0.977,
+      "uncertainty": "numerical",
+      "unit": "1"
+    },
+    {
+      "name": "radius of the largest closed box in which a hole of one sun rests",
+      "value": 105000000000000.0,
+      "uncertainty": "flat space, light only, walls and expansion left out",
+      "unit": "light year"
+    },
+    {
+      "name": "total entropy with the heaviest hole over that of empty space with dark energy",
+      "value": 0.6667,
+      "uncertainty": "exact, 2/3",
+      "unit": "1"
+    },
+    {
+      "name": "share of the energy of the sky's light that stays without worth beside a hole of one sun",
+      "value": 3.02e-08,
+      "uncertainty": "perfect engine, a bound",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "32 of 32",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_hole_no_rest.py",
+    "commit": "c34ba9cdb"
+  },
+  "artifacts": [],
+  "date": "2026-12-28",
+  "note": "Wave HN1, on whether a black hole is a place to stop. Derivation and tests by Claude Opus 5.6. Reproduces known results (Hawking 1976, Gibbons and Perry 1978, Gibbons and Hawking 1977, Ginsparg and Perry 1983; not opened; abstracts of Page 1981, Parentani and others 1994 and Morvan and others 2022 read). The author has not yet read it. Not UET-distinct."
+}

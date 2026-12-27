@@ -2262,3 +2262,9 @@ commit: d07d30813 (code) + this commit (records)
 - The push of crowded matter outgrows the weight only while its particles are slow; so above 1.46 suns a cooling ball has no cold rest and only heats on. A cold body is ended by intake, not by loss.
 - The stiffest stuff has a limit too (4.07 suns), rests no nearer than 1.41 horizon radii, and gives at most a quarter of its rest mass.
 - Known limits, reproduced and joined to LL1. No evidence for UET over the field. Core text unchanged.
+
+## 2026-12-28 HN1: a hole is a step, not a rest
+- uet_hole_no_rest.py, 9 tests, C_HOLE_IS_A_STEP at L1. Claude Opus 5.6.
+- In endless surroundings a hole has a hill top and no floor, so premise 1's floor needs surroundings that can run out; shut in with light it rests if the light holds at most a quarter of its energy.
+- With dark energy the same mass is ordered stone < hole < empty space by total entropy. Used-up heat gets worth again beside something colder; the total entropy still rises.
+- Known results, joined to NR1 and KL1. No evidence for UET over the field. Core text unchanged.

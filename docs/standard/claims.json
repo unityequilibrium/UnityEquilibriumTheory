@@ -2213,6 +2213,15 @@
       "note": "Wave NR1, core; removes the limit of C_LIT_BY_ITS_OWN_LOSS to slow electrons and agrees with C_OWN_GRAVITY_COUNTED (store below M c^2). All parts known. No turning, magnetism, mass loss, capture of electrons, breaking of iron or blast; the heat above the limit is one zone. That what falls ends behind a horizon is taken from Einstein's gravity. Reading the limit as the line between a thing that can be a stone and one that must use energy is AI. Not UET-distinct."
     },
     {
+      "claim_id": "C_HOLE_IS_A_STEP",
+      "statement": "A black hole is not the place to stop for a thing that has no cold rest, unless it is shut in. In endless surroundings at one temperature its usable energy M c^2 - T0 S has a top where it is as warm as they are and no floor above: lighter holes go to nothing, heavier ones take without end. Shut in with light it rests if and only if the light holds at most a quarter of the hole's energy (for one sun the box may be up to 1e14 light years in radius). With constant dark energy a hole is warmer than the outer horizon at every mass it can have, so once the sky is cold it gives until it is gone, and total entropy orders the same mass as stone < hole < empty space. The last end is thus the same for stone and hole; the stone waits because its way is shut. Heat of the same temperature everywhere, worth nothing, gets worth from a colder hole within reach (all but 3e-8 of the sky's light for a hole of one sun, as a bound), while the total entropy still rises.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_HN1_HOLE_NO_REST"
+      ],
+      "note": "Wave HN1, core; answers what C_TOO_HEAVY_TO_REST left open, uses C_L3_BLACK_HOLE_DIVIDER, agrees with C_KEPT_UNTIL_A_FORM_COMES. Limits premise 1: 'falls until it reaches a floor' needs surroundings that can run out. All parts known (Hawking 1976; Gibbons and Perry 1978; Gibbons and Hawking 1977; Ginsparg and Perry 1983). Hole radiation is calculated, never seen from a real hole. No turning or charge; the last stage of a hole and the record of what fell in are not touched; entropy of the outer horizon taken as real; the order says what is favoured, not when. Reading it as step against rest is AI. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
       "statement": "Hypothesis: judging from what a viewer sees and an incomplete list of facts, the premises of paper 1 put together tell which of two kinds of thing lasts longer better than an expert who uses numbers over births, or store over net burn with missing facts taken as zero (score right less wrong, higher by 0.01 or more over seven simulated worlds).",
       "level": "FAILED",

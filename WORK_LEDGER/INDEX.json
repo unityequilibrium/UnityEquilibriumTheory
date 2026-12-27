@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 120,
-    "entries": 1621,
+    "sources": 121,
+    "entries": 1622,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1362,
+      "research": 1363,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -617,6 +617,11 @@
       "path": "2026/2026-12-27.md",
       "sha256": "e7129dd7e06ed3a40eb5971e40802ff0eb27aed191835740c8b07df989f8d4ba",
       "entries": 12
+    },
+    {
+      "path": "2026/2026-12-28.md",
+      "sha256": "8edcf2ea0862d548361104cfef192ce5a7781965ff638e982bef73c0a50b2436",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -33009,6 +33014,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-27",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-28.md#wave-hn1-a-hole-is-a-step-not-a-rest",
+      "source": "2026/2026-12-28.md",
+      "anchor": "wave-hn1-a-hole-is-a-step-not-a-rest",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "Wave HN1: a hole is a step, not a rest",
+      "entry_sha256": "776721639905dd2d575eab6e044cc99e0ae24d64b2a9ad63d0bf9e2ed104ac85",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-28",
       "legacy_root_path": false
     },
     {

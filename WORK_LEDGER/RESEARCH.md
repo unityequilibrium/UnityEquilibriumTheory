@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1362. Counts describe records, not accomplishments.
+Indexed entries: 1363. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-28 | [Wave HN1: a hole is a step, not a rest](2026/2026-12-28.md#wave-hn1-a-hole-is-a-step-not-a-rest) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-27 | [Wave NR1: too heavy to rest](2026/2026-12-27.md#wave-nr1-too-heavy-to-rest) (L113) | research-core | explicit_stream_and_area |
 | 2026-12-27 | [Wave LL1: lit by its own loss](2026/2026-12-27.md#wave-ll1-lit-by-its-own-loss) (L103) | research-core | explicit_stream_and_area |
 | 2026-12-27 | [Wave KL1: what keeps a difference until a form comes](2026/2026-12-27.md#wave-kl1-what-keeps-a-difference-until-a-form-comes) (L93) | research-core | explicit_stream_and_area |
