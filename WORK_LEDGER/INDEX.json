@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 121,
-    "entries": 1625,
+    "entries": 1626,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1366,
+      "research": 1367,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -620,8 +620,8 @@
     },
     {
       "path": "2026/2026-12-28.md",
-      "sha256": "d45b7371c467544facbe3d8515e43b4c151e10fb56bdb0123419e6dfa01b61d1",
-      "entries": 4
+      "sha256": "af176522af8805674732bfb5bfa365871f3107f024e014c8a702bb216dbd6c2d",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -33081,9 +33081,29 @@
       "source": "2026/2026-12-28.md",
       "anchor": "wave-wb1-the-way-back",
       "start_line": 33,
-      "end_line": 41,
+      "end_line": 42,
       "title": "Wave WB1: the way back",
-      "entry_sha256": "9e46bfb717722ede8526855fc6e26eec58fe89150496c9090dc4ba45784e5680",
+      "entry_sha256": "d83e677ffa0c474f5a2b75ae54f4f1a7dc16ed7ef5908b1337cb024a5162df4b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-28",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-28.md#uet_theory-draft-27-where-used-energy-goes-and-what-keeps-its-shape-by-itself",
+      "source": "2026/2026-12-28.md",
+      "anchor": "uet_theory-draft-27-where-used-energy-goes-and-what-keeps-its-shape-by-itself",
+      "start_line": 43,
+      "end_line": 51,
+      "title": "UET_THEORY draft 27: where used energy goes, and what keeps its shape by itself",
+      "entry_sha256": "33e3d876acdbef54327ddae03fbdb66d4b3ed35dab03d44f058d1a17d96bd50e",
       "stream": "research",
       "areas": [
         "research-core"

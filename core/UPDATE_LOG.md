@@ -2286,3 +2286,8 @@ commit: d07d30813 (code) + this commit (records)
 - Counted in full, usable energy does not change; it goes from the thing into its surroundings and what the two know of each other.
 - The direction comes from a start where the two are unrelated. The way back needs all that was touched: the thing alone brings 0, a half about a quarter.
 - Known parts, joined to BR1, HR1 and R11. Why the start was so is not explained. No evidence for UET over the field. Core text unchanged.
+
+## 2026-12-28 UET_THEORY draft 27
+- Nine sentences from waves FD1 to WB1, shown in chat and allowed by the author ("ใส่เลย"): eight in premise 1, one on ties in premise 2.
+- They say where used energy goes, where differences come from, and which things keep their shape by themselves. The start is said to be taken as given.
+- Main equation, earlier results and levels unchanged. Paper unchanged.

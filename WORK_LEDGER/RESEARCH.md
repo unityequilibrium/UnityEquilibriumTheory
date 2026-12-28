@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1366. Counts describe records, not accomplishments.
+Indexed entries: 1367. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-28 | [UET_THEORY draft 27: where used energy goes, and what keeps its shape by itself](2026/2026-12-28.md#uet_theory-draft-27-where-used-energy-goes-and-what-keeps-its-shape-by-itself) (L43) | research-core | explicit_stream_and_area |
 | 2026-12-28 | [Wave WB1: the way back](2026/2026-12-28.md#wave-wb1-the-way-back) (L33) | research-core | explicit_stream_and_area |
 | 2026-12-28 | [Wave HF1: held or fed](2026/2026-12-28.md#wave-hf1-held-or-fed) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-28 | [Wave TI1: ties must be counted](2026/2026-12-28.md#wave-ti1-ties-must-be-counted) (L13) | research-core | explicit_stream_and_area |
