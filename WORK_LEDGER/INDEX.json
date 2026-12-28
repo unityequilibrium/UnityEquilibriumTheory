@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 121,
-    "entries": 1623,
+    "entries": 1624,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1364,
+      "research": 1365,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -620,8 +620,8 @@
     },
     {
       "path": "2026/2026-12-28.md",
-      "sha256": "df198c7fbef5f21c1f80fcd9c45af914830820e5972dd60247acfcaa6e3bce25",
-      "entries": 2
+      "sha256": "33a7a9ee10eb9bdf6441eae2c32326efe119cf49d2e74e7bc0c2762d5541f5e5",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -33041,9 +33041,29 @@
       "source": "2026/2026-12-28.md",
       "anchor": "wave-ti1-ties-must-be-counted",
       "start_line": 13,
-      "end_line": 21,
+      "end_line": 22,
       "title": "Wave TI1: ties must be counted",
-      "entry_sha256": "0d10cfb275805aa7b839afef924745ebe5f582277b7940c354701b161ea0b87f",
+      "entry_sha256": "52e0632dcde90057f5e84cb9496811e8cf0a972877b4c38a10ace2b3521ab6a6",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-28",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-28.md#wave-hf1-held-or-fed",
+      "source": "2026/2026-12-28.md",
+      "anchor": "wave-hf1-held-or-fed",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "Wave HF1: held or fed",
+      "entry_sha256": "7b444a48ec25dab29c595996ab709e9e561ea0ffd016a7c064e7e15f88d30adc",
       "stream": "research",
       "areas": [
         "research-core"

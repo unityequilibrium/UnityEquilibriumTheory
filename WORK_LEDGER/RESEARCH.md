@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1364. Counts describe records, not accomplishments.
+Indexed entries: 1365. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-28 | [Wave HF1: held or fed](2026/2026-12-28.md#wave-hf1-held-or-fed) (L23) | research-core | explicit_stream_and_area |
 | 2026-12-28 | [Wave TI1: ties must be counted](2026/2026-12-28.md#wave-ti1-ties-must-be-counted) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-28 | [Wave HN1: a hole is a step, not a rest](2026/2026-12-28.md#wave-hn1-a-hole-is-a-step-not-a-rest) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-27 | [Wave NR1: too heavy to rest](2026/2026-12-27.md#wave-nr1-too-heavy-to-rest) (L113) | research-core | explicit_stream_and_area |

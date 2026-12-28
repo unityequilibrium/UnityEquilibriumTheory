@@ -2231,6 +2231,15 @@
       "note": "Wave TI1, core; asked after the author sent a talk on Tsallis' entropy. Lifts the loose-coupling limit of C_BR1_BURN_LAW_ANY_BATH for ties inside the whole, adds the pull left out of waves NL1 and PS1, limits premise 1 and the adding of stores in premises 2 to 4. All parts known (potential of mean force: Jarzynski, Seifert 2016, Talkner and Haenggi 2020; long-range pulls: Campa, Dauxois and Ruffo 2009). Classical states, small groups; a bath tied as strongly must be put inside the whole. Does not judge where Tsallis' form is right. The premise by premise reading is AI. Not UET-distinct."
     },
     {
+      "claim_id": "C_HELD_OR_FED",
+      "statement": "A form held by ties begins and ends the other way round from a form that is fed: it is born by giving energy away once the surroundings are cool enough (below T* = E/s), with no push for single ties, and shut in it stops its own birth by the warmth it makes; energy coming in ends it, while a cut of supply ends a fed form. Two numbers join the kinds in one balance: the sign of G (usable energy given when a tie is made) says whether keeping it costs anything, the hill B over T says how fast. The least power to keep a share x that is not the rest times the time a tie holds by itself is close to x (|G| + T ln[x/(1 - x)]) a tie, so the price falls as exp(-B/T). At 300 K a tie lasts a second with 0.76 eV, a year with 1.21 eV, the age of the Earth with 1.78 eV. Held is the rest while the sky cools as space grows, but no longer if the warmth stays steady and each part has more room than l^3 exp(E/T).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_HF1_HELD_OR_FED"
+      ],
+      "note": "Wave HF1, core; follows C_TIES_COUNTED, agrees with C_TOO_HEAVY_TO_REST (ended by intake) and C_HOLE_IS_A_STEP (last end), complements C_FORM_NEEDS_A_START, which is for fed forms. All parts known (Arrhenius, Eyring; Horowitz, Zhou and England 2017; dissipative self-assembly). Ties that do not help each other, one hill, tries k T/h a second; a least power, real upkeep is far larger; examples placed by known facts, not measured. That a living body is made of ties not at rest behind a high hill is an AI reading. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
       "statement": "Hypothesis: judging from what a viewer sees and an incomplete list of facts, the premises of paper 1 put together tell which of two kinds of thing lasts longer better than an expert who uses numbers over births, or store over net burn with missing facts taken as zero (score right less wrong, higher by 0.01 or more over seven simulated worlds).",
       "level": "FAILED",

@@ -2274,3 +2274,9 @@ commit: d07d30813 (code) + this commit (records)
 - F_AB = F_A + F_B + W. With the tie W counted, premise 1 holds for the whole at any strength; a part can gain from its tie, and a held part keeps its shape for nothing.
 - Tightly tied parts added one by one overcount up to N times. Gravity's tie does not fade with size, only with distance. No single q replaces W.
 - Known results, joined to BR1, NL1 and PS1. No evidence for UET over the field. Core text unchanged.
+
+## 2026-12-28 HF1: held or fed
+- uet_held_or_fed.py, 7 tests, C_HELD_OR_FED at L1. Claude Opus 5.6.
+- A form held by ties is born by loss and ended by intake, the reverse of a fed form.
+- Two numbers tell stone, raindrop, body and flame apart: is the tied state the rest, and how high is the hill out of it. Least upkeep times a tie's own life is close to fixed.
+- Known parts, joined to TI1, NR1 and HN1. No evidence for UET over the field. Core text unchanged.

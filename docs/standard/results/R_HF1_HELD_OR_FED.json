@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_HF1_HELD_OR_FED",
+  "claim_id": "C_HELD_OR_FED",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "hill over which a tie lasts one second at 300 K",
+      "value": 0.762,
+      "uncertainty": "one hill, k T/h tries a second",
+      "unit": "eV"
+    },
+    {
+      "name": "hill over which it lasts a year",
+      "value": 1.208,
+      "uncertainty": "same",
+      "unit": "eV"
+    },
+    {
+      "name": "hill over which it lasts 4.5e9 years",
+      "value": 1.783,
+      "uncertainty": "same",
+      "unit": "eV"
+    },
+    {
+      "name": "rise of the least power from 310 to 320 K with a hill of 1 eV",
+      "value": 3.22,
+      "uncertainty": "same",
+      "unit": "1"
+    },
+    {
+      "name": "share of water cooled 10 K below freezing that turns to ice before it is at 0 C again, shut in",
+      "value": 0.125,
+      "uncertainty": "334 kJ/kg and 4.186 kJ/kg/K, taken steady",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "27 of 27",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_held_or_fed.py",
+    "commit": "f3b954ef9"
+  },
+  "artifacts": [],
+  "date": "2026-12-28",
+  "note": "Wave HF1, on forms held by ties. Derivation and tests by Claude Opus 5.6. Reproduces known results; abstracts read, textbooks not opened. The author has not yet read it. Not UET-distinct."
+}
