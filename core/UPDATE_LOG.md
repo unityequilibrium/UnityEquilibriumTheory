@@ -2291,3 +2291,13 @@ commit: d07d30813 (code) + this commit (records)
 - Nine sentences from waves FD1 to WB1, shown in chat and allowed by the author ("ใส่เลย"): eight in premise 1, one on ties in premise 2.
 - They say where used energy goes, where differences come from, and which things keep their shape by themselves. The start is said to be taken as given.
 - Main equation, earlier results and levels unchanged. Paper unchanged.
+
+## 2026-12-28 LM1: the last mirror
+- uet_last_turn.py, 6 tests, C_LAST_TURN at L1. Claude Opus 5.6.
+- What is out of reach for good from our side is F_L + T I. Last mirror for light leaving now: 11.9 Gyr from now; only dark energy shuts the door.
+- Main point is Bousso and Susskind's (2011); dates and the tie to usable energy are ours. Not UET-distinct.
+
+## 2026-12-28 OD1: one direction for all
+- uet_one_direction.py, 9 tests, C_ONE_START_ONE_DIRECTION at L1. Claude Opus 5.6.
+- Touch alone and counting alone do not give the common direction; opposite pairs are as many as parallel ones. One start for all is needed and is taken as given.
+- core/WHOLE_PICTURE_TH_2026-12-28.md joins the core and the birth-of-forms waves into one story; no new claim, core text unchanged, not yet read by the author.

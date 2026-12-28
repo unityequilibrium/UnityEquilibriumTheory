@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 121,
-    "entries": 1626,
+    "entries": 1627,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1367,
+      "research": 1368,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -620,8 +620,8 @@
     },
     {
       "path": "2026/2026-12-28.md",
-      "sha256": "af176522af8805674732bfb5bfa365871f3107f024e014c8a702bb216dbd6c2d",
-      "entries": 5
+      "sha256": "705c4975fdb07df3bf3ee4e3cddf963c18d0e9ade3b2933b6e9df4038fb22e5b",
+      "entries": 6
     },
     {
       "path": "2026-08-14.md",
@@ -33101,9 +33101,29 @@
       "source": "2026/2026-12-28.md",
       "anchor": "uet_theory-draft-27-where-used-energy-goes-and-what-keeps-its-shape-by-itself",
       "start_line": 43,
-      "end_line": 51,
+      "end_line": 52,
       "title": "UET_THEORY draft 27: where used energy goes, and what keeps its shape by itself",
-      "entry_sha256": "33e3d876acdbef54327ddae03fbdb66d4b3ed35dab03d44f058d1a17d96bd50e",
+      "entry_sha256": "e5eaaaf8d16fa58f9cd3bae40c503c48e1b01409f62ffa94e796e1428aa611b3",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-28",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-28.md#waves-lm1-and-od1-and-the-whole-picture-on-one-page",
+      "source": "2026/2026-12-28.md",
+      "anchor": "waves-lm1-and-od1-and-the-whole-picture-on-one-page",
+      "start_line": 53,
+      "end_line": 61,
+      "title": "Waves LM1 and OD1, and the whole picture on one page",
+      "entry_sha256": "215d19196f9c36e52d61a06f3334af0d369ff34f078b3790055cce5405ca7dd7",
       "stream": "research",
       "areas": [
         "research-core"

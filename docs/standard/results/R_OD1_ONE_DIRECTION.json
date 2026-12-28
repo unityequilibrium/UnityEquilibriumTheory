@@ -1,0 +1,52 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_OD1_ONE_DIRECTION",
+  "claim_id": "C_ONE_START_ONE_DIRECTION",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "share of joint states with opposite directions over the square of the cell share, touch 0.1",
+      "value": 1.001,
+      "uncertainty": "sampling 0.004",
+      "unit": "1"
+    },
+    {
+      "name": "largest departure from equal shares among the 8 patterns of three things",
+      "value": "below 0.03",
+      "uncertainty": "asserted, touch 0 and 0.1",
+      "unit": "1"
+    },
+    {
+      "name": "share of its first usable energy a rise still reaches at step 12, touch 1e-3 set at one time",
+      "value": "below 0.01",
+      "uncertainty": "asserted",
+      "unit": "1"
+    },
+    {
+      "name": "chance that a hundred things agree if each had a start of its own",
+      "value": 1.58e-30,
+      "uncertainty": "either side counted alike",
+      "unit": "1"
+    },
+    {
+      "name": "chance of a reverse given one start over exp(-F/kT)",
+      "value": 0.997,
+      "uncertainty": "sampling 0.004",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "26 of 26",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_one_direction.py",
+    "commit": "c26c21ead"
+  },
+  "artifacts": [],
+  "date": "2026-12-28",
+  "note": "Wave OD1, what the common direction rests on. Derivation, model and tests by Claude Opus 5.6. The field disputes the point (Schulman 1999, Zeh 2003, Kupervasser, Nikolic and Zlatic 2012, passages read; Reichenbach from memory). The author has not yet read it. Not UET-distinct."
+}

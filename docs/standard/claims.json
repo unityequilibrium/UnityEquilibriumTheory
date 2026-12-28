@@ -2249,6 +2249,24 @@
       "note": "Wave WB1, core. Gives C_BR1_BURN_LAW_ANY_BATH its condition, extends C_QUBIT_SIGMA_I_D and C_HEAT_REVERSAL, and says why C_WHEN_PREMISES_HOLD needs surroundings that do not return what they took. All parts known (Esposito, Lindenberg and Van den Broeck 2010; Ding and Cates 2025; Goldstein, Tumulka and Zanghi 2016; Loschmidt echo). The f^2 rule and the times belong to the models. That thing and surroundings begin unrelated is taken as given; why is not explained. That all things fall the same way because they share one start is argued, not derived. No gravity, no horizon. Reading the author's 'cannot return' as 'cannot turn back all that was touched' is AI. Not UET-distinct."
     },
     {
+      "claim_id": "C_LAST_TURN",
+      "statement": "Used energy that is hard to turn back becomes energy that cannot be turned back from our side at a definite moment. Split what was touched into ours A and beyond L: F_all = F_A + F_L + T I(A:L), and by anything done on our side the thing holds at most F_A plus the work brought in. Light leaving at conformal time e and turned at m is home only if m < (e + end)/2, end being the conformal time of the endless future: ln2/H after leaving with dark energy only, 11.9 billion years from now for light leaving now (Planck 2018), while light that left this place more than 10.3 billion years ago is already past turning and the first light of the Sun has 7.0 billion years left. A mirror does not turn the growth of space: only the share a(leaving)/a(home) of the energy is home again. Without dark energy there is no last mirror. Of light sent out evenly by a thing held near a black hole one half falls in at 3 G M/c^2 and 15 percent at 6.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_LM1_LAST_TURN"
+      ],
+      "note": "Wave LM1, core. Extends C_BACK_NEEDS_ALL_IT_TOUCHED to horizons and C_L3_EVAPORATION_RECORD (ln2/H) to our space. Main point known (Bousso and Susskind 2011). Holds for ever only if dark energy stays constant; light only, free path; does not explain the direction of time. Mapping to the author's region of no return is AI. Not UET-distinct."
+    },
+    {
+      "claim_id": "C_ONE_START_ONE_DIRECTION",
+      "statement": "That the usable energy of all things around us falls the same way needs one start for all. In a joint motion that has no direction (two clouds under the cat map with an equal and opposite push): with everything set at one time a touch of strength e spoils the rise of a thing whose start lies more than about ln(cell/e)/lam steps ahead and never the fall of one whose start is behind; with one condition at each of two times both directions live side by side at any touch; and once mixed, the states with opposite directions are as many as those with the same direction (share v^2 each, v^N for each of the 2^N patterns). So if each of N things had a start of its own, all would agree with the chance 2^(1-N). Given one start for all, a part runs the other way only by luck, with the chance exp(-F/kT).",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_OD1_ONE_DIRECTION"
+      ],
+      "note": "Wave OD1, core. Derives in a model what C_BACK_NEEDS_ALL_IT_TOUCHED only argued. The two sides of the field's dispute (Schulman 1999; Zeh 2003, Kupervasser, Nikolic and Zlatic 2012) answer two questions. A fast mixing map, not a gas; counting states evenly is a choice; why there was one start is not explained; regions that never touch us are not excluded. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
       "statement": "Hypothesis: judging from what a viewer sees and an incomplete list of facts, the premises of paper 1 put together tell which of two kinds of thing lasts longer better than an expert who uses numbers over births, or store over net burn with missing facts taken as zero (score right less wrong, higher by 0.01 or more over seven simulated worlds).",
       "level": "FAILED",

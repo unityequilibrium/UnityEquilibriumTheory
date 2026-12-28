@@ -1,0 +1,70 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_LM1_LAST_TURN",
+  "claim_id": "C_LAST_TURN",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "last mirror for light leaving now, from now",
+      "value": 11.9,
+      "uncertainty": "Planck 2018 inputs, dark energy constant for ever",
+      "unit": "Gyr"
+    },
+    {
+      "name": "its distance now",
+      "value": 8.34,
+      "uncertainty": "Planck 2018 inputs, dark energy constant for ever",
+      "unit": "billion light years"
+    },
+    {
+      "name": "light leaving longer ago than this is already past turning",
+      "value": 10.3,
+      "uncertainty": "Planck 2018 inputs, dark energy constant for ever",
+      "unit": "Gyr"
+    },
+    {
+      "name": "last mirror for light of the newborn Sun (4.57 Gyr ago), from now",
+      "value": 7.01,
+      "uncertainty": "Planck 2018 inputs, dark energy constant for ever",
+      "unit": "Gyr"
+    },
+    {
+      "name": "share of the energy home again, turned after 0.5 Gyr",
+      "value": 0.933,
+      "uncertainty": "Planck 2018 inputs, dark energy constant for ever",
+      "unit": "1"
+    },
+    {
+      "name": "share of the energy home again, turned after 4.63 Gyr",
+      "value": 0.5,
+      "uncertainty": "Planck 2018 inputs, dark energy constant for ever",
+      "unit": "1"
+    },
+    {
+      "name": "last mirror with dark energy only, in units of 1/H",
+      "value": 0.6931,
+      "uncertainty": "ln 2 to 1e-7",
+      "unit": "1"
+    },
+    {
+      "name": "share of light that falls into a hole, sender held at 6 G M/c^2",
+      "value": 0.1464,
+      "uncertainty": "against rays followed one by one, 1e-5",
+      "unit": "1"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "36 of 36",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_last_turn.py",
+    "commit": "83c8272ee"
+  },
+  "artifacts": [],
+  "date": "2026-12-28",
+  "note": "Wave LM1, the way back with holes and an expanding space. Derivation and tests by Claude Opus 5.6. Main point known (Bousso and Susskind 2011); passages of three papers read, Synge from memory. The author has not yet read it. Not UET-distinct."
+}
