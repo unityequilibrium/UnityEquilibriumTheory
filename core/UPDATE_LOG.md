@@ -2280,3 +2280,9 @@ commit: d07d30813 (code) + this commit (records)
 - A form held by ties is born by loss and ended by intake, the reverse of a fed form.
 - Two numbers tell stone, raindrop, body and flame apart: is the tied state the rest, and how high is the hill out of it. Least upkeep times a tie's own life is close to fixed.
 - Known parts, joined to TI1, NR1 and HN1. No evidence for UET over the field. Core text unchanged.
+
+## 2026-12-28 WB1: the way back
+- uet_way_back.py, 7 tests, C_BACK_NEEDS_ALL_IT_TOUCHED at L1. Claude Opus 5.6.
+- Counted in full, usable energy does not change; it goes from the thing into its surroundings and what the two know of each other.
+- The direction comes from a start where the two are unrelated. The way back needs all that was touched: the thing alone brings 0, a half about a quarter.
+- Known parts, joined to BR1, HR1 and R11. Why the start was so is not explained. No evidence for UET over the field. Core text unchanged.

@@ -2240,6 +2240,15 @@
       "note": "Wave HF1, core; follows C_TIES_COUNTED, agrees with C_TOO_HEAVY_TO_REST (ended by intake) and C_HOLE_IS_A_STEP (last end), complements C_FORM_NEEDS_A_START, which is for fed forms. All parts known (Arrhenius, Eyring; Horowitz, Zhou and England 2017; dissipative self-assembly). Ties that do not help each other, one hill, tries k T/h a second; a least power, real upkeep is far larger; examples placed by known facts, not measured. That a living body is made of ties not at rest behind a high hill is an AI reading. Not UET-distinct."
     },
     {
+      "claim_id": "C_BACK_NEEDS_ALL_IT_TOUCHED",
+      "statement": "Used up means out of reach, not gone. For a thing and its surroundings moving by a closed law with no direction, F_S + F_B + T I + <V> does not change: what the thing loses goes into the surroundings and into what the two know of each other, so premise 1 holds exactly as long as that sum does not fall. From a start where the surroundings are at rest and unrelated to the thing, F_S falls equally on both sides of the start; the direction comes from the start, not from the law. The way back exists: with all motion turned round F_S climbs to its first value with nothing brought in. In a linear model turning the thing alone brings back nothing, and turning a share f of what had gone out brings back about f^2. Where near paths part at rate lam an error eps allows a way back of only ln(s/eps)/lam steps, s being the size of the start.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_WB1_WAY_BACK"
+      ],
+      "note": "Wave WB1, core. Gives C_BR1_BURN_LAW_ANY_BATH its condition, extends C_QUBIT_SIGMA_I_D and C_HEAT_REVERSAL, and says why C_WHEN_PREMISES_HOLD needs surroundings that do not return what they took. All parts known (Esposito, Lindenberg and Van den Broeck 2010; Ding and Cates 2025; Goldstein, Tumulka and Zanghi 2016; Loschmidt echo). The f^2 rule and the times belong to the models. That thing and surroundings begin unrelated is taken as given; why is not explained. That all things fall the same way because they share one start is argued, not derived. No gravity, no horizon. Reading the author's 'cannot return' as 'cannot turn back all that was touched' is AI. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
       "statement": "Hypothesis: judging from what a viewer sees and an incomplete list of facts, the premises of paper 1 put together tell which of two kinds of thing lasts longer better than an expert who uses numbers over births, or store over net burn with missing facts taken as zero (score right less wrong, higher by 0.01 or more over seven simulated worlds).",
       "level": "FAILED",

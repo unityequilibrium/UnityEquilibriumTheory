@@ -1,0 +1,58 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_WB1_WAY_BACK",
+  "claim_id": "C_BACK_NEEDS_ALL_IT_TOUCHED",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "largest change of the whole ledger, relative",
+      "value": 1e-09,
+      "uncertainty": "upper limit asserted over 24 random cases",
+      "unit": "1"
+    },
+    {
+      "name": "share of the pushed energy back when only the thing is turned",
+      "value": 0.0,
+      "uncertainty": "below 1e-4",
+      "unit": "1"
+    },
+    {
+      "name": "share back when half of what had gone out is turned",
+      "value": 0.25,
+      "uncertainty": "linear model, mean over blind picks, 0.01 around the square of the share turned",
+      "unit": "1"
+    },
+    {
+      "name": "share back by itself after 2 pi/d_omega, evenly spaced band",
+      "value": 0.587,
+      "uncertainty": "0.01; even spacing helps",
+      "unit": "1"
+    },
+    {
+      "name": "collisions of an air molecule until 1 kg moved 1 m on the Moon spoils the way back",
+      "value": 24.0,
+      "uncertainty": "order-of-magnitude estimate, classical mechanics only",
+      "unit": "1"
+    },
+    {
+      "name": "the same as a time",
+      "value": 3.5e-09,
+      "uncertainty": "same",
+      "unit": "s"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "38 of 38",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_way_back.py",
+    "commit": "b5e4fdb83"
+  },
+  "artifacts": [],
+  "date": "2026-12-28",
+  "note": "Wave WB1, on what premise 1 stands on. Derivation and tests by Claude Opus 5.6. Reproduces known results; passages of three papers read, Borel and Hahn from memory. The author has not yet read it. Not UET-distinct."
+}

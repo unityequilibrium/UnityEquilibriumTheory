@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 121,
-    "entries": 1624,
+    "entries": 1625,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1365,
+      "research": 1366,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -620,8 +620,8 @@
     },
     {
       "path": "2026/2026-12-28.md",
-      "sha256": "33a7a9ee10eb9bdf6441eae2c32326efe119cf49d2e74e7bc0c2762d5541f5e5",
-      "entries": 3
+      "sha256": "d45b7371c467544facbe3d8515e43b4c151e10fb56bdb0123419e6dfa01b61d1",
+      "entries": 4
     },
     {
       "path": "2026-08-14.md",
@@ -33061,9 +33061,29 @@
       "source": "2026/2026-12-28.md",
       "anchor": "wave-hf1-held-or-fed",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "Wave HF1: held or fed",
-      "entry_sha256": "7b444a48ec25dab29c595996ab709e9e561ea0ffd016a7c064e7e15f88d30adc",
+      "entry_sha256": "831d698cf8eca84f392b7d41d10c8fbcbeb6935f31d2aa5b6acb5c2d447e0921",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-28",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-28.md#wave-wb1-the-way-back",
+      "source": "2026/2026-12-28.md",
+      "anchor": "wave-wb1-the-way-back",
+      "start_line": 33,
+      "end_line": 41,
+      "title": "Wave WB1: the way back",
+      "entry_sha256": "9e46bfb717722ede8526855fc6e26eec58fe89150496c9090dc4ba45784e5680",
       "stream": "research",
       "areas": [
         "research-core"
