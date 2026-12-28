@@ -2267,6 +2267,15 @@
       "note": "Wave OD1, core. Derives in a model what C_BACK_NEEDS_ALL_IT_TOUCHED only argued. The two sides of the field's dispute (Schulman 1999; Zeh 2003, Kupervasser, Nikolic and Zlatic 2012) answer two questions. A fast mixing map, not a gas; counting states evenly is a choice; why there was one start is not explained; regions that never touch us are not excluded. Not UET-distinct."
     },
     {
+      "claim_id": "C_HOLE_GIVES_ENERGY_RECORD_OPEN",
+      "statement": "Of what falls into a black hole the energy comes back as light whether or not the record does; losing the record need cost no energy, only usable energy, exactly T0 times the entropy the light is left with. Beside M c^2 that is beta T0/(2 T_H), beta = 1.48: below 0.74 where a hole can shrink at all and 3e-23 for one sun in the coldest sky. If the hole mixes thoroughly and returns the record, what was in it from the start shows only after 54 % of its life, 6e66 years for one sun, and before that no test on the light can tell the answers apart by more than exp((S_r - S_h)/2)/4 on average. With constant dark energy one who starts to gather the light later than 65 % of its life plus 12 billion years has less than half of it and gets none of that record even if it is returned; without gathering beforehand only holes that live less than 34 billion years would do. Premise 1 (dF/dt = -P, P >= 0) holds under every answer.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_GB1_GIVEN_BACK"
+      ],
+      "note": "Wave GB1, core. Whether the record is returned is NOT answered; the field disputes it (Page 1993 and 2013, Hayden and Preskill 2007, Almheiri and others 2020; Unruh and Wald 2017; Bianchi and others 2026). Joins C_BACK_NEEDS_ALL_IT_TOUCHED, C_LAST_TURN and C_HOLE_IS_A_STEP. The hole is a blind mixer, not gravity; photons and gravitons only; nobody has seen light from a hole. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
       "statement": "Hypothesis: judging from what a viewer sees and an incomplete list of facts, the premises of paper 1 put together tell which of two kinds of thing lasts longer better than an expert who uses numbers over births, or store over net burn with missing facts taken as zero (score right less wrong, higher by 0.01 or more over seven simulated worlds).",
       "level": "FAILED",

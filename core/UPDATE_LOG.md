@@ -2306,3 +2306,9 @@ commit: d07d30813 (code) + this commit (records)
 - Two sentences in premise 1 from waves LM1 and OD1, shown in chat and allowed by the author ("ใส่เลย").
 - They say when the way back closes for good (as long as dark energy stays constant) and that the start taken as given is one start for all.
 - Main equation, earlier results and levels unchanged. Paper unchanged.
+
+## 2026-12-28 Wave GB1: does a black hole give back what fell in
+- uet_given_back.py, 11 tests, C_HOLE_GIVES_ENERGY_RECORD_OPEN at L1. Claude Opus 5.6.
+- The energy comes back under every answer; only the record is in dispute, and it weighs next to nothing in usable energy. Premise 1 does not hang on it.
+- A returned record shows after 54 % of the life (Page). One who did not gather the light from early on does not get it: the early light is past its last mirror.
+- Whether the record is returned is not answered. Mixing model, not gravity. No evidence for UET over the field. Core text unchanged.

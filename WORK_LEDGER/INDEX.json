@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 121,
-    "entries": 1628,
+    "entries": 1629,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1369,
+      "research": 1370,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -620,8 +620,8 @@
     },
     {
       "path": "2026/2026-12-28.md",
-      "sha256": "62fb5a21bcd025be91e3472e8263f5df4436e169dfaa0e3dc6b0c8d61553f909",
-      "entries": 7
+      "sha256": "e932560963c3be5ed3a77c4cd0be721b5885cff3810ecaa76bf91f048d45f7d5",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -33141,9 +33141,29 @@
       "source": "2026/2026-12-28.md",
       "anchor": "uet_theory-draft-28-when-the-way-back-closes-and-one-start-for-all",
       "start_line": 63,
-      "end_line": 71,
+      "end_line": 72,
       "title": "UET_THEORY draft 28: when the way back closes, and one start for all",
-      "entry_sha256": "3993fbcb94940cc797671ff336dfaad465c60f0099f21a41905e01f4741b726d",
+      "entry_sha256": "08b6c0d11cbde4f2a394d31ff4486372cf43d638cb8cba527bd330cdf06a8ee5",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-28",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-28.md#wave-gb1-does-a-black-hole-give-back-what-fell-in",
+      "source": "2026/2026-12-28.md",
+      "anchor": "wave-gb1-does-a-black-hole-give-back-what-fell-in",
+      "start_line": 73,
+      "end_line": 81,
+      "title": "Wave GB1: does a black hole give back what fell in",
+      "entry_sha256": "5af218043d453b53040c20d4088399107ee5fced748e152da9ce63dba180838b",
       "stream": "research",
       "areas": [
         "research-core"

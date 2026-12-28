@@ -1,0 +1,70 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_GB1_GIVEN_BACK",
+  "claim_id": "C_HOLE_GIVES_ENERGY_RECORD_OPEN",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "usable energy that hangs on the record over M c^2, one sun, surroundings at 2.2e-30 K",
+      "value": 2.64e-23,
+      "uncertainty": "beta from Page 2013",
+      "unit": "1"
+    },
+    {
+      "name": "the same at the hole's own temperature, the most possible where a hole shrinks",
+      "value": 0.742,
+      "uncertainty": "beta/2",
+      "unit": "1"
+    },
+    {
+      "name": "share of the hole's life when a returned record begins to show",
+      "value": 0.5381,
+      "uncertainty": "thorough mixing assumed; as Page 2013",
+      "unit": "1"
+    },
+    {
+      "name": "that moment for one sun",
+      "value": 6.24e+66,
+      "uncertainty": "photons and gravitons only",
+      "unit": "yr"
+    },
+    {
+      "name": "share of the life after which gathering is too late, plus 12.1 Gyr",
+      "value": 0.6464,
+      "uncertainty": "constant dark energy",
+      "unit": "1"
+    },
+    {
+      "name": "longest life of a hole whose record is still within reach at its end without gathering",
+      "value": 34.4,
+      "uncertainty": "constant dark energy",
+      "unit": "Gyr"
+    },
+    {
+      "name": "mass of such a hole",
+      "value": 290000000000.0,
+      "uncertainty": "rough: photons and gravitons only",
+      "unit": "kg"
+    },
+    {
+      "name": "time to give the record out late, one sun",
+      "value": 1.9e+103,
+      "uncertainty": "order of magnitude",
+      "unit": "yr"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "41 of 41",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_given_back.py",
+    "commit": "d798b99ad"
+  },
+  "artifacts": [],
+  "date": "2026-12-28",
+  "note": "Wave GB1, what a black hole gives back. Derivation, model and tests by Claude Opus 5.6. Does not answer whether the record is returned. Page 1993 and 2013, Hayden and Preskill 2007, Unruh and Wald 2017 and Almheiri and others 2020: passages read; Carlitz and Willey 1987 and Bianchi and others 2026: abstracts only. The author has not yet read it. Not UET-distinct."
+}
