@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 121,
-    "entries": 1627,
+    "entries": 1628,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1368,
+      "research": 1369,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -620,8 +620,8 @@
     },
     {
       "path": "2026/2026-12-28.md",
-      "sha256": "705c4975fdb07df3bf3ee4e3cddf963c18d0e9ade3b2933b6e9df4038fb22e5b",
-      "entries": 6
+      "sha256": "62fb5a21bcd025be91e3472e8263f5df4436e169dfaa0e3dc6b0c8d61553f909",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -33121,9 +33121,29 @@
       "source": "2026/2026-12-28.md",
       "anchor": "waves-lm1-and-od1-and-the-whole-picture-on-one-page",
       "start_line": 53,
-      "end_line": 61,
+      "end_line": 62,
       "title": "Waves LM1 and OD1, and the whole picture on one page",
-      "entry_sha256": "215d19196f9c36e52d61a06f3334af0d369ff34f078b3790055cce5405ca7dd7",
+      "entry_sha256": "9933da29bfaaeffe921a46a60c6e9e6ce6932293021fbcb81fe5c1d0ffb4f7e5",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-28",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-28.md#uet_theory-draft-28-when-the-way-back-closes-and-one-start-for-all",
+      "source": "2026/2026-12-28.md",
+      "anchor": "uet_theory-draft-28-when-the-way-back-closes-and-one-start-for-all",
+      "start_line": 63,
+      "end_line": 71,
+      "title": "UET_THEORY draft 28: when the way back closes, and one start for all",
+      "entry_sha256": "3993fbcb94940cc797671ff336dfaad465c60f0099f21a41905e01f4741b726d",
       "stream": "research",
       "areas": [
         "research-core"

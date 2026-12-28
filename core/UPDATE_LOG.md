@@ -2301,3 +2301,8 @@ commit: d07d30813 (code) + this commit (records)
 - uet_one_direction.py, 9 tests, C_ONE_START_ONE_DIRECTION at L1. Claude Opus 5.6.
 - Touch alone and counting alone do not give the common direction; opposite pairs are as many as parallel ones. One start for all is needed and is taken as given.
 - core/WHOLE_PICTURE_TH_2026-12-28.md joins the core and the birth-of-forms waves into one story; no new claim, core text unchanged, not yet read by the author.
+
+## 2026-12-28 UET_THEORY draft 28
+- Two sentences in premise 1 from waves LM1 and OD1, shown in chat and allowed by the author ("ใส่เลย").
+- They say when the way back closes for good (as long as dark energy stays constant) and that the start taken as given is one start for all.
+- Main equation, earlier results and levels unchanged. Paper unchanged.
