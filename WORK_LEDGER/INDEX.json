@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 121,
-    "entries": 1629,
+    "sources": 122,
+    "entries": 1630,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1370,
+      "research": 1371,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -622,6 +622,11 @@
       "path": "2026/2026-12-28.md",
       "sha256": "e932560963c3be5ed3a77c4cd0be721b5885cff3810ecaa76bf91f048d45f7d5",
       "entries": 8
+    },
+    {
+      "path": "2026/2026-12-30.md",
+      "sha256": "6e5790026989af0a31cf2e4a55c38792a023eb3185192765d3e2db56aae338c4",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -33174,6 +33179,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-28",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-30.md#uet_theory-draft-29-what-comes-back-from-a-black-hole",
+      "source": "2026/2026-12-30.md",
+      "anchor": "uet_theory-draft-29-what-comes-back-from-a-black-hole",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "UET_THEORY draft 29: what comes back from a black hole",
+      "entry_sha256": "c0ffcde8e796779068168810049825641e6d72e779baaae7ae87e28cf3070cea",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-30",
       "legacy_root_path": false
     },
     {

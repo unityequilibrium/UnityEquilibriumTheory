@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1370. Counts describe records, not accomplishments.
+Indexed entries: 1371. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-30 | [UET_THEORY draft 29: what comes back from a black hole](2026/2026-12-30.md#uet_theory-draft-29-what-comes-back-from-a-black-hole) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-28 | [Wave GB1: does a black hole give back what fell in](2026/2026-12-28.md#wave-gb1-does-a-black-hole-give-back-what-fell-in) (L73) | research-core | explicit_stream_and_area |
 | 2026-12-28 | [UET_THEORY draft 28: when the way back closes, and one start for all](2026/2026-12-28.md#uet_theory-draft-28-when-the-way-back-closes-and-one-start-for-all) (L63) | research-core | explicit_stream_and_area |
 | 2026-12-28 | [Waves LM1 and OD1, and the whole picture on one page](2026/2026-12-28.md#waves-lm1-and-od1-and-the-whole-picture-on-one-page) (L53) | research-core | explicit_stream_and_area |

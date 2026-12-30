@@ -2312,3 +2312,7 @@ commit: d07d30813 (code) + this commit (records)
 - The energy comes back under every answer; only the record is in dispute, and it weighs next to nothing in usable energy. Premise 1 does not hang on it.
 - A returned record shows after 54 % of the life (Page). One who did not gather the light from early on does not get it: the early light is past its last mirror.
 - Whether the record is returned is not answered. Mixing model, not gravity. No evidence for UET over the field. Core text unchanged.
+
+## 2026-12-30 UET_THEORY draft 29
+- One sentence in premise 1 from wave GB1, shown in chat and allowed by the author ("ใส่เลย"): the energy of what falls into a hole comes back; whether the record does is open.
+- Main equation, earlier results and levels unchanged. Paper unchanged.
