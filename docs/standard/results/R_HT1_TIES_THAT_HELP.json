@@ -1,0 +1,70 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_HT1_TIES_THAT_HELP",
+  "claim_id": "C_FORM_IS_NOT_ITS_PARTS",
+  "level": "L1_CONSISTENT",
+  "outcome": "PASS",
+  "numbers": [
+    {
+      "name": "sharpness of turning of 16 helping parts over a part alone, T = J",
+      "value": 15.4,
+      "uncertainty": "all states listed",
+      "unit": "1"
+    },
+    {
+      "name": "time a block of 16 keeps its state over that of a part alone, T = J",
+      "value": 4697,
+      "uncertainty": "all states listed",
+      "unit": "1"
+    },
+    {
+      "name": "times each part comes loose or is made again meanwhile",
+      "value": 78,
+      "uncertainty": "all states listed",
+      "unit": "1"
+    },
+    {
+      "name": "most a row of any length reaches, T = J",
+      "value": 27.8,
+      "uncertainty": "1/(1 - tanh 2)",
+      "unit": "1"
+    },
+    {
+      "name": "kelvin over which ice would melt if its molecules did not help each other",
+      "value": 454,
+      "uncertainty": "90 % to 10 %",
+      "unit": "K"
+    },
+    {
+      "name": "hill to the least ball of ice at 10 K below freezing",
+      "value": 896,
+      "uncertainty": "edge energy 0.029 J/m^2, recalled",
+      "unit": "k T"
+    },
+    {
+      "name": "radius of the least ball at 15 K below",
+      "value": 3.45,
+      "uncertainty": "Sanz and others 2013: 4 nm",
+      "unit": "nm"
+    },
+    {
+      "name": "degrees below freezing at which luck of 254 k T is enough",
+      "value": 19.1,
+      "uncertainty": "15.2 to 23.4 for edge energy 0.025 to 0.033",
+      "unit": "K"
+    },
+    {
+      "name": "deliberate errors caught by the tests",
+      "value": "38 of 38",
+      "uncertainty": "unchanged copy passes",
+      "unit": "1"
+    }
+  ],
+  "producer": {
+    "script": "core/05_tests/physics/test_ties_that_help.py",
+    "commit": "18b9c22c5"
+  },
+  "artifacts": [],
+  "date": "2026-12-30",
+  "note": "Wave HT1, ties that help each other. Derivation, model and tests by Claude Opus 5.6. Day and Barrett 2012: passages read; the other works: abstracts or from memory. The author has not yet read it. Not UET-distinct."
+}

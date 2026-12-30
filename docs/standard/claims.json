@@ -2276,6 +2276,15 @@
       "note": "Wave GB1, core. Whether the record is returned is NOT answered; the field disputes it (Page 1993 and 2013, Hayden and Preskill 2007, Almheiri and others 2020; Unruh and Wald 2017; Bianchi and others 2026). Joins C_BACK_NEEDS_ALL_IT_TOUCHED, C_LAST_TURN and C_HOLE_IS_A_STEP. The hole is a blind mixer, not gravity; photons and gravitons only; nobody has seen light from a hole. Not UET-distinct."
     },
     {
+      "claim_id": "C_FORM_IS_NOT_ITS_PARTS",
+      "statement": "When neighbours hold each other, a held form gains three things that ties without help do not have. Its n parts turn between made and loose n times as sharply, at one point. It needs a seed, because the edge has a price: the hill is 8 J l - G l^2 for a flat clump of side l, highest near l = 4 J/G; for ice in water at 10 K below freezing it is about 900 k T, so pure water less than about 19 K below freezing would not freeze by luck in the whole visible universe. And it outlasts its parts: at T = J a block of 16 keeps its state 4700 times as long as a part alone while each part comes loose and is made again 78 times, with no power used; the time grows exponentially with the side in a square, stays below 1/(1 - tanh(2 J/T)) in a row, and gains next to nothing above T = 2.27 J.",
+      "level": "L1_CONSISTENT",
+      "evidence": [
+        "R_HT1_TIES_THAT_HELP"
+      ],
+      "note": "Wave HT1, core. Closes the gap named in C_HELD_OR_FED (ties that do not help each other). Held and fed forms both need a start; they differ in what they need after it. All parts are known (Ising, Peierls, Onsager; Day and Barrett 2012; Neves and Schonmann; classical nucleation). At most 16 parts, flat, made and loose are mirror images; real melting is not derived; ice numbers are bulk values. Not UET-distinct."
+    },
+    {
       "claim_id": "C_PREMISES_RANK_LIVES_BETTER",
       "statement": "Hypothesis: judging from what a viewer sees and an incomplete list of facts, the premises of paper 1 put together tell which of two kinds of thing lasts longer better than an expert who uses numbers over births, or store over net burn with missing facts taken as zero (score right less wrong, higher by 0.01 or more over seven simulated worlds).",
       "level": "FAILED",

@@ -2316,3 +2316,9 @@ commit: d07d30813 (code) + this commit (records)
 ## 2026-12-30 UET_THEORY draft 29
 - One sentence in premise 1 from wave GB1, shown in chat and allowed by the author ("ใส่เลย"): the energy of what falls into a hole comes back; whether the record does is open.
 - Main equation, earlier results and levels unchanged. Paper unchanged.
+
+## 2026-12-30 Wave HT1: ties that help each other
+- uet_ties_that_help.py, 12 tests, C_FORM_IS_NOT_ITS_PARTS at L1. Claude Opus 5.6.
+- Help of neighbours gives one melting point, a seed (the edge has a price) and a form that outlasts its parts with nothing fed to it; parts in a row get none of this for good.
+- Ice and flame both need a start, for different reasons; ice keeps itself afterwards. Closes the gap named in HF1.
+- Small flat model, real melting not derived. All parts known. No evidence for UET over the field. Core text unchanged.

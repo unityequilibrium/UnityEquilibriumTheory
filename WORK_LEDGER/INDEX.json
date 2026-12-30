@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 122,
-    "entries": 1630,
+    "entries": 1631,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1371,
+      "research": 1372,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -625,8 +625,8 @@
     },
     {
       "path": "2026/2026-12-30.md",
-      "sha256": "6e5790026989af0a31cf2e4a55c38792a023eb3185192765d3e2db56aae338c4",
-      "entries": 1
+      "sha256": "fc4618b55db18403856a206e67c937bada07b75f10aa990273906b54c1c9047b",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -33186,9 +33186,29 @@
       "source": "2026/2026-12-30.md",
       "anchor": "uet_theory-draft-29-what-comes-back-from-a-black-hole",
       "start_line": 3,
-      "end_line": 11,
+      "end_line": 12,
       "title": "UET_THEORY draft 29: what comes back from a black hole",
-      "entry_sha256": "c0ffcde8e796779068168810049825641e6d72e779baaae7ae87e28cf3070cea",
+      "entry_sha256": "4c804d057a2c5e3215b3032c37bb9e8b12664dc0221a95b9acdab4311a94693b",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-30.md#wave-ht1-ties-that-help-each-other",
+      "source": "2026/2026-12-30.md",
+      "anchor": "wave-ht1-ties-that-help-each-other",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "Wave HT1: ties that help each other",
+      "entry_sha256": "69e31a2ec1d50d53dcfb1c11659eb0d2076e8cdba97cdd522ca58f012ba9f723",
       "stream": "research",
       "areas": [
         "research-core"
