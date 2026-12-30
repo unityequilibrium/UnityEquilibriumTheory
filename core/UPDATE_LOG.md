@@ -2322,3 +2322,7 @@ commit: d07d30813 (code) + this commit (records)
 - Help of neighbours gives one melting point, a seed (the edge has a price) and a form that outlasts its parts with nothing fed to it; parts in a row get none of this for good.
 - Ice and flame both need a start, for different reasons; ice keeps itself afterwards. Closes the gap named in HF1.
 - Small flat model, real melting not derived. All parts known. No evidence for UET over the field. Core text unchanged.
+
+## 2026-12-30 T056 run: INCONCLUSIVE
+- ERA5 850 hPa, 1979-2023: gradient-to-heat-flux lag 2.30 d (+-0.07), peak correlation 0.13. Card ranges 3.7-6.9 (store law) and 8.5-17.7 (field).
+- Neither predicted the measured lag. Cause not known. C_SW8_DAMPING_SPLIT_LAG stays L1. Claude Sonnet 5.6.

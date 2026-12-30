@@ -158,7 +158,7 @@
       "id": "propagation",
       "group": "propagation",
       "disposition": "UPSTREAM_CORRECTED",
-      "reason": "Applied upstream by Lange et al. 2021; not recomputed here.",
+      "reason": "Applied upstream in the ERA5 reanalysis; not recomputed here.",
       "evidence": [
         "docs/data/external/climate/era5_bam/era5_bam_850_request.json",
         "core/03_lanes/persistence/uet_damping_split_lag.py"
@@ -168,7 +168,7 @@
       "id": "frame_time",
       "group": "frame_time",
       "disposition": "UPSTREAM_CORRECTED",
-      "reason": "Applied upstream by Lange et al. 2021; not recomputed here.",
+      "reason": "Applied upstream in the ERA5 reanalysis; not recomputed here.",
       "evidence": [
         "docs/data/external/climate/era5_bam/era5_bam_850_request.json",
         "core/03_lanes/persistence/uet_damping_split_lag.py"
@@ -178,7 +178,7 @@
       "id": "detector",
       "group": "detector",
       "disposition": "UPSTREAM_CORRECTED",
-      "reason": "Applied upstream by Lange et al. 2021; not recomputed here.",
+      "reason": "Applied upstream in the ERA5 reanalysis; not recomputed here.",
       "evidence": [
         "docs/data/external/climate/era5_bam/era5_bam_850_request.json",
         "core/03_lanes/persistence/uet_damping_split_lag.py"
@@ -188,7 +188,7 @@
       "id": "processing",
       "group": "processing",
       "disposition": "MODELED",
-      "reason": "Two inferred drifts, chi2 and card criteria as defined in Test Card T053.",
+      "reason": "Daily indices, annual cycle and trend removal, lag of peak correlation and year bootstrap as fixed in Test Card T056.",
       "evidence": [
         "docs/data/external/climate/era5_bam/era5_bam_850_request.json",
         "core/03_lanes/persistence/uet_damping_split_lag.py"
@@ -198,7 +198,7 @@
       "id": "numerics",
       "group": "numerics",
       "disposition": "MODELED",
-      "reason": "Closed-form charges; checked by AR1 physics tests.",
+      "reason": "Lag recovery checked on 45 synthetic years of the SW8 pair.",
       "evidence": [
         "docs/data/external/climate/era5_bam/era5_bam_850_request.json",
         "core/03_lanes/persistence/uet_damping_split_lag.py"
@@ -221,7 +221,7 @@
       "path": "docs/data/external/climate/era5_bam/era5_bam_850_request.json",
       "kind": "working_file",
       "role": "input",
-      "sha256": "0bed8eebe8564d73bf7beaab921a317313eeb383423e5e20dca06f338d777f3e",
+      "sha256": "ee485804aafddec6f302da8bc8a46aa7d4aec03e7449b897b61975351ef0fe08",
       "availability": "REQUIRED"
     },
     {
@@ -265,5 +265,5 @@
     "docs/data/external/climate/bam_oscillator/bam_constants.csv"
   ],
   "claim_boundary": "Methodological coverage of the T056 comparison only. The evidence level is set in docs/standard.",
-  "next_action": "Author approval of T056, then the owner's CDS account and download permission; regenerate this contract with the run."
+  "next_action": "Single run of the approved card; the result is in docs/standard/results."
 }

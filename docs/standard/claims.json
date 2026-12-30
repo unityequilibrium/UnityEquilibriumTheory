@@ -933,9 +933,10 @@
       "statement": "For the BAM's published frequency and decay, the two-store law (gradient restored only by radiation, the rest of the damping on the storms) gives a gradient-to-heat-flux lag of about 6 days, while the same oscillator with all damping on the gradient (Thompson and Barnes 2014) gives about 12 days; the measured lag can tell the placements apart.",
       "level": "L1_CONSISTENT",
       "evidence": [
-        "R_SW8_DAMPING_SPLIT_LAG"
+        "R_SW8_DAMPING_SPLIT_LAG",
+        "R_T056_ERA5_BAM_LAG"
       ],
-      "note": "Derived lags for the noise-driven linear pair; no data comparison yet. Noise placement and linearity are AI choices. Nearest theory Thompson-Barnes stochastic oscillator and Ornstein-Uhlenbeck lagged covariance. Not UET-distinct in method. Claude Opus 5.5."
+      "note": "Derived lags for the noise-driven linear pair; T056 (ERA5, 2026-12-30) INCONCLUSIVE: measured lag 2.3 d, shorter than both ranges; neither placement predicted it. Noise placement and linearity are AI choices. Nearest theory Thompson-Barnes stochastic oscillator and Ornstein-Uhlenbeck lagged covariance. Not UET-distinct in method. Claude Opus 5.5."
     },
     {
       "claim_id": "C_ST1_STORE_STEP",

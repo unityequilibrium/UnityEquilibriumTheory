@@ -73,3 +73,10 @@ whole-year bootstrap, the method and every criterion stay as approved. Only the 
 Outcome the same day: CDS refused 5-, 3- and 2-year packages ("cost limits exceeded: your request is too large").
 All years stay one request per year, as first fixed. The calendar-year loader is kept; for one-year files it gives the
 same series as before.
+
+## Outcome 2026-12-30: T056 INCONCLUSIVE
+
+One run on ERA5 1979-2023. Lag 2.30 d (year-bootstrap half-width 0.07 d), peak correlation 0.13. The store law gave 3.7-6.9 d and
+the field placement 8.5-17.7 d: **neither predicted the measured lag**. Not a PASS and not the card's FAIL. Cause not known; untested
+possibilities are that the fixed band indices do not isolate the annular mode, or that the linear pair does not describe these
+fields. Nothing is changed after seeing the number. A new attempt would need a new claim that says something else. Claude Sonnet 5.6.

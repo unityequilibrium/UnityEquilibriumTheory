@@ -1,0 +1,41 @@
+{
+  "schema": "uet-result-v2",
+  "result_id": "R_T056_ERA5_BAM_LAG",
+  "claim_id": "C_SW8_DAMPING_SPLIT_LAG",
+  "test_card_id": "T056",
+  "level": "L1_CONSISTENT",
+  "outcome": "INCONCLUSIVE",
+  "numbers": [
+    {
+      "name": "lag from the 850 hPa gradient index to the eddy heat-flux index, ERA5 1979-2023",
+      "value": 2.301,
+      "uncertainty": "0.066 d (half of the 5-95 percent range, 1000 resamples of whole years)",
+      "unit": "day"
+    },
+    {
+      "name": "peak correlation",
+      "value": 0.1289,
+      "uncertainty": "the model gave 0.45 (store law) and 0.15 (field placement); not a card criterion",
+      "unit": "1"
+    },
+    {
+      "name": "range predicted by the store law",
+      "value": "3.7-6.9",
+      "uncertainty": "as on the card",
+      "unit": "day"
+    },
+    {
+      "name": "range of the field placement",
+      "value": "8.5-17.7",
+      "uncertainty": "as on the card",
+      "unit": "day"
+    }
+  ],
+  "producer": {
+    "script": "core/03_lanes/persistence/t056_era5_bam_lag.py",
+    "commit": "4db0fcadf"
+  },
+  "artifacts": [],
+  "date": "2026-12-30",
+  "note": "INCONCLUSIVE under Test Card T056 (approved before any ERA5 file was downloaded; one run). The lag is shorter than both predicted ranges, so neither placement predicted it; it is not a FAIL of the card and not support for the store law. Cause (STANDARD 16.3): not known. Untested possibilities: the fixed band indices (an AI choice) measure the general answer of eddies to the gradient and not the annular mode that the constants were fitted to; the linear noise-driven pair is wrong for these fields. The forecast on the card (B3) did not foresee a lag below both ranges. No index, band or range is changed after seeing the number. Run and recorded by Claude Sonnet 5.6."
+}
