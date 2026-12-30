@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 122,
-    "entries": 1631,
+    "entries": 1632,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1372,
+      "research": 1373,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -625,8 +625,8 @@
     },
     {
       "path": "2026/2026-12-30.md",
-      "sha256": "fc4618b55db18403856a206e67c937bada07b75f10aa990273906b54c1c9047b",
-      "entries": 2
+      "sha256": "d7a4fb4cd4d5e192ce80e4d3bb32a33ae7d2497b2747a4e1c54932f7b9fd8dff",
+      "entries": 3
     },
     {
       "path": "2026-08-14.md",
@@ -33206,12 +33206,32 @@
       "source": "2026/2026-12-30.md",
       "anchor": "wave-ht1-ties-that-help-each-other",
       "start_line": 13,
-      "end_line": 21,
+      "end_line": 22,
       "title": "Wave HT1: ties that help each other",
-      "entry_sha256": "69e31a2ec1d50d53dcfb1c11659eb0d2076e8cdba97cdd522ca58f012ba9f723",
+      "entry_sha256": "c769217f172725baba72c440fd0be9cbbf0ebba379a35e6450e691abf2d31606",
       "stream": "research",
       "areas": [
         "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2026-12-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2026/2026-12-30.md#handover-report-for-a-new-chat",
+      "source": "2026/2026-12-30.md",
+      "anchor": "handover-report-for-a-new-chat",
+      "start_line": 23,
+      "end_line": 31,
+      "title": "Handover report for a new chat",
+      "entry_sha256": "4b3e95e7b7a1c5a2e9177c69cdeb5e22a8ea9dfc0430c3c5d5f11fae120120d9",
+      "stream": "research",
+      "areas": [
+        "research-standards"
       ],
       "related_streams": [
         "research"

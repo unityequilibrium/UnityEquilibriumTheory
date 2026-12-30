@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1372. Counts describe records, not accomplishments.
+Indexed entries: 1373. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2026-12-30 | [Handover report for a new chat](2026/2026-12-30.md#handover-report-for-a-new-chat) (L23) | research-standards | explicit_stream_and_area |
 | 2026-12-30 | [Wave HT1: ties that help each other](2026/2026-12-30.md#wave-ht1-ties-that-help-each-other) (L13) | research-core | explicit_stream_and_area |
 | 2026-12-30 | [UET_THEORY draft 29: what comes back from a black hole](2026/2026-12-30.md#uet_theory-draft-29-what-comes-back-from-a-black-hole) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-28 | [Wave GB1: does a black hole give back what fell in](2026/2026-12-28.md#wave-gb1-does-a-black-hole-give-back-what-fell-in) (L73) | research-core | explicit_stream_and_area |
