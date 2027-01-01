@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 123,
-    "entries": 1636,
+    "entries": 1638,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1377,
+      "research": 1379,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -630,8 +630,8 @@
     },
     {
       "path": "2027/2027-01-02.md",
-      "sha256": "132445a5b543f22537787a8501a32b5449c653bbd15cb3c93e0256708429e0a3",
-      "entries": 3
+      "sha256": "e86719c568f05f30d9cd92ded8346405df2642cf6006d6315cc9ac0724866b87",
+      "entries": 5
     },
     {
       "path": "2026-08-14.md",
@@ -33311,12 +33311,52 @@
       "source": "2027/2027-01-02.md",
       "anchor": "the-author-approves-the-three-stream-system",
       "start_line": 23,
-      "end_line": 31,
+      "end_line": 32,
       "title": "The author approves the three-stream system",
-      "entry_sha256": "5bd19031eae3b370f2a9dac3cea32ac11dbb87388ec5b38ac125840aef6950c5",
+      "entry_sha256": "92bf13c8a37aa86d62a4bf6004111ef1b132a2fac655786ef91468bf95059518",
       "stream": "research",
       "areas": [
         "research-standards"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2027-01-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2027/2027-01-02.md#book-case-sunlight-against-internal-heat-book-01-chapter-0",
+      "source": "2027/2027-01-02.md",
+      "anchor": "book-case-sunlight-against-internal-heat-book-01-chapter-0",
+      "start_line": 33,
+      "end_line": 42,
+      "title": "Book case: sunlight against internal heat (book 0.1 chapter 0)",
+      "entry_sha256": "d068f71a1d164a5529f104782702bccc56c77703190a1135573fba343733a85d",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2027-01-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2027/2027-01-02.md#stream-a-question-2-which-terms-of-the-store-law-cannot-be-wrong",
+      "source": "2027/2027-01-02.md",
+      "anchor": "stream-a-question-2-which-terms-of-the-store-law-cannot-be-wrong",
+      "start_line": 43,
+      "end_line": 51,
+      "title": "Stream A question 2: which terms of the store law cannot be wrong",
+      "entry_sha256": "e69874833b568ce09f289de121e574fbaf080e522fa701849c56a46c8825d5c6",
+      "stream": "research",
+      "areas": [
+        "research-core"
       ],
       "related_streams": [
         "research"
