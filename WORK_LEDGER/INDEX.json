@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 123,
-    "entries": 1639,
+    "entries": 1640,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1380,
+      "research": 1381,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -630,8 +630,8 @@
     },
     {
       "path": "2027/2027-01-02.md",
-      "sha256": "0e683b15b4118994903ec9e614f113d4a62e2f1fe12f6339eff7bc20e6262517",
-      "entries": 6
+      "sha256": "19d74a1f105dfc854a6acd48cb94bcc09a3f68d4828d051d58c43f2165ea24b0",
+      "entries": 7
     },
     {
       "path": "2026-08-14.md",
@@ -33371,9 +33371,29 @@
       "source": "2027/2027-01-02.md",
       "anchor": "stream-a-the-authors-nested-systems-idea-checked-against-core-records-and-field",
       "start_line": 53,
-      "end_line": 61,
+      "end_line": 62,
       "title": "Stream A: the author's nested-systems idea checked against core, records and field",
-      "entry_sha256": "2a4f06a9056d6ad8f212cbfaad12f8161fa96127f103f4d8c801b293ac070605",
+      "entry_sha256": "65cabf2608b9bc9552f3b955b3011f3b14c506edfda9cff80dbe8ae49deb0cbb",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2027-01-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2027/2027-01-02.md#study-is-the-way-of-thinking-useful",
+      "source": "2027/2027-01-02.md",
+      "anchor": "study-is-the-way-of-thinking-useful",
+      "start_line": 63,
+      "end_line": 71,
+      "title": "Study: is the way of thinking useful",
+      "entry_sha256": "490f651fb3bdf7ffec373cd2fff654e45744c785207e884a6351afa8a956a963",
       "stream": "research",
       "areas": [
         "research-core"
