@@ -6,10 +6,11 @@
 
 These are source-linked historical records, not proof of completed research, successful publication, or current scientific readiness.
 
-Indexed entries: 1376. Counts describe records, not accomplishments.
+Indexed entries: 1377. Counts describe records, not accomplishments.
 
 | Date | Record | Area | Notes |
 | --- | --- | --- | --- |
+| 2027-01-02 | [The author approves the three-stream system](2027/2027-01-02.md#the-author-approves-the-three-stream-system) (L23) | research-standards | explicit_stream_and_area |
 | 2027-01-02 | [Working system: three streams](2027/2027-01-02.md#working-system-three-streams) (L13) | research-standards | explicit_stream_and_area |
 | 2027-01-02 | [Equations, the field, and why no one engine exists yet](2027/2027-01-02.md#equations-the-field-and-why-no-one-engine-exists-yet) (L3) | research-core | explicit_stream_and_area |
 | 2026-12-30 | [T056: the BAM lag from ERA5, one run](2026/2026-12-30.md#t056-the-bam-lag-from-era5-one-run) (L33) | research-core | explicit_stream_and_area |
