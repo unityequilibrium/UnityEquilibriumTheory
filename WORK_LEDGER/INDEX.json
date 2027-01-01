@@ -4,12 +4,12 @@
   "generator_sha256": "b32005e4bdbf59da6681ae630fa1d9d4415c361f7523be18c8b52a86dc8c93e9",
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
-    "sources": 122,
-    "entries": 1633,
+    "sources": 123,
+    "entries": 1634,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1374,
+      "research": 1375,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -627,6 +627,11 @@
       "path": "2026/2026-12-30.md",
       "sha256": "400b3d7c1c06f7c52206c3a2dd9818e8cc725360c0395f19972175170d7dbf79",
       "entries": 4
+    },
+    {
+      "path": "2027/2027-01-02.md",
+      "sha256": "934a3de9d1c2e8b46be8eb888d36cb9e94bde59441be698a9af883ddca574225",
+      "entries": 1
     },
     {
       "path": "2026-08-14.md",
@@ -33259,6 +33264,26 @@
       "basis": "explicit_stream_and_area",
       "flags": [],
       "date": "2026-12-30",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2027/2027-01-02.md#equations-the-field-and-why-no-one-engine-exists-yet",
+      "source": "2027/2027-01-02.md",
+      "anchor": "equations-the-field-and-why-no-one-engine-exists-yet",
+      "start_line": 3,
+      "end_line": 11,
+      "title": "Equations, the field, and why no one engine exists yet",
+      "entry_sha256": "253b6c3b00cf16d12a0823d392783ebfe285e52cff706204ce26863aa7005647",
+      "stream": "research",
+      "areas": [
+        "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2027-01-02",
       "legacy_root_path": false
     },
     {
