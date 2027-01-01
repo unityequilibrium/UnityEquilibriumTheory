@@ -5,11 +5,11 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 123,
-    "entries": 1634,
+    "entries": 1635,
     "by_stream": {
       "book-history": 94,
       "operations": 164,
-      "research": 1375,
+      "research": 1376,
       "review": 1
     },
     "exact_duplicates": 0,
@@ -630,8 +630,8 @@
     },
     {
       "path": "2027/2027-01-02.md",
-      "sha256": "934a3de9d1c2e8b46be8eb888d36cb9e94bde59441be698a9af883ddca574225",
-      "entries": 1
+      "sha256": "910cd46b91a16daae44e40e3e27e188b87367c24384ded19945390b454c95cd8",
+      "entries": 2
     },
     {
       "path": "2026-08-14.md",
@@ -33271,12 +33271,32 @@
       "source": "2027/2027-01-02.md",
       "anchor": "equations-the-field-and-why-no-one-engine-exists-yet",
       "start_line": 3,
-      "end_line": 11,
+      "end_line": 12,
       "title": "Equations, the field, and why no one engine exists yet",
-      "entry_sha256": "253b6c3b00cf16d12a0823d392783ebfe285e52cff706204ce26863aa7005647",
+      "entry_sha256": "e9b431af2425f7ad3d52a70017a07e34367065ec51792094dca7777515b6a581",
       "stream": "research",
       "areas": [
         "research-core"
+      ],
+      "related_streams": [
+        "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2027-01-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2027/2027-01-02.md#working-system-three-streams",
+      "source": "2027/2027-01-02.md",
+      "anchor": "working-system-three-streams",
+      "start_line": 13,
+      "end_line": 21,
+      "title": "Working system: three streams",
+      "entry_sha256": "cdc4e55a46582199e0428e22adfacb9daa11cdd4e4a62f55110635453c8986ad",
+      "stream": "research",
+      "areas": [
+        "research-standards"
       ],
       "related_streams": [
         "research"
