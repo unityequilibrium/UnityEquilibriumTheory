@@ -630,7 +630,7 @@
     },
     {
       "path": "2027/2027-01-02.md",
-      "sha256": "d6150775678dc7c3c6a720700aa86c296e0114fdec6b7ae105bbd644f047096e",
+      "sha256": "0e683b15b4118994903ec9e614f113d4a62e2f1fe12f6339eff7bc20e6262517",
       "entries": 6
     },
     {
@@ -33371,9 +33371,9 @@
       "source": "2027/2027-01-02.md",
       "anchor": "stream-a-the-authors-nested-systems-idea-checked-against-core-records-and-field",
       "start_line": 53,
-      "end_line": 62,
+      "end_line": 61,
       "title": "Stream A: the author's nested-systems idea checked against core, records and field",
-      "entry_sha256": "65cabf2608b9bc9552f3b955b3011f3b14c506edfda9cff80dbe8ae49deb0cbb",
+      "entry_sha256": "2a4f06a9056d6ad8f212cbfaad12f8161fa96127f103f4d8c801b293ac070605",
       "stream": "research",
       "areas": [
         "research-core"
