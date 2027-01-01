@@ -630,7 +630,7 @@
     },
     {
       "path": "2027/2027-01-02.md",
-      "sha256": "e86719c568f05f30d9cd92ded8346405df2642cf6006d6315cc9ac0724866b87",
+      "sha256": "872f3cd98bf2da023191a49bdfd881bc229f87e87737c99da96d5ccdfca35b37",
       "entries": 5
     },
     {
@@ -33353,7 +33353,7 @@
       "start_line": 43,
       "end_line": 51,
       "title": "Stream A question 2: which terms of the store law cannot be wrong",
-      "entry_sha256": "e69874833b568ce09f289de121e574fbaf080e522fa701849c56a46c8825d5c6",
+      "entry_sha256": "97d438c5e4e3ea8079dbc1a39cd1e412474fc7edb872356890ef73574a2bf7cd",
       "stream": "research",
       "areas": [
         "research-core"
