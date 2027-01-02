@@ -5,10 +5,10 @@
   "scope": "daily ledger metadata only; not scientific validation or verified publication status",
   "summary": {
     "sources": 123,
-    "entries": 1640,
+    "entries": 1641,
     "by_stream": {
       "book-history": 94,
-      "operations": 164,
+      "operations": 165,
       "research": 1381,
       "review": 1
     },
@@ -630,8 +630,8 @@
     },
     {
       "path": "2027/2027-01-02.md",
-      "sha256": "19d74a1f105dfc854a6acd48cb94bcc09a3f68d4828d051d58c43f2165ea24b0",
-      "entries": 7
+      "sha256": "7e9554f7684a3c87a96f21bfe90b6156420bd8c741d753c357d7c1c3bffd5715",
+      "entries": 8
     },
     {
       "path": "2026-08-14.md",
@@ -33391,15 +33391,35 @@
       "source": "2027/2027-01-02.md",
       "anchor": "study-is-the-way-of-thinking-useful",
       "start_line": 63,
-      "end_line": 71,
+      "end_line": 72,
       "title": "Study: is the way of thinking useful",
-      "entry_sha256": "490f651fb3bdf7ffec373cd2fff654e45744c785207e884a6351afa8a956a963",
+      "entry_sha256": "b479d93b26c17db90621dc5a62010062a88d57a716725676a8e796c7d3e6be7f",
       "stream": "research",
       "areas": [
         "research-core"
       ],
       "related_streams": [
         "research"
+      ],
+      "basis": "explicit_stream_and_area",
+      "flags": [],
+      "date": "2027-01-02",
+      "legacy_root_path": false
+    },
+    {
+      "id": "2027/2027-01-02.md#remove-ai-credit-lines-from-unpushed-commits",
+      "source": "2027/2027-01-02.md",
+      "anchor": "remove-ai-credit-lines-from-unpushed-commits",
+      "start_line": 73,
+      "end_line": 81,
+      "title": "Remove AI credit lines from unpushed commits",
+      "entry_sha256": "0fae36b1406c670b50e4a446c50de4b205d3c038940fd586ac0d7585ff88ee40",
+      "stream": "operations",
+      "areas": [
+        "repo-ops"
+      ],
+      "related_streams": [
+        "operations"
       ],
       "basis": "explicit_stream_and_area",
       "flags": [],
